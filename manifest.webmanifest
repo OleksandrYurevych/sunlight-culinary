@@ -1,0 +1,18 @@
+{
+  "id": "/sunlight-culinary/",
+  "name": "Sunlight Culinary — Light of the Sun",
+  "short_name": "Sunlight Culinary",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#170e0b",
+  "theme_color": "#211812",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
