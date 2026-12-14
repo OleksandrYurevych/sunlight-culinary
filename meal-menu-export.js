@@ -6,6 +6,9 @@ const url='https://oleksandryurevych.github.io/sunlight-culinary/meal-planner.ht
 const $=id=>document.getElementById(id),lang=$('lang'),png=$('downloadImage'),pdf=$('downloadPdf'),status=$('menuStatus');
 if(!lang||!png||!pdf||!status)return;
 const tr=k=>labels[k].split('|')[Math.max(0,locales.indexOf(lang.value))];
+const blogHeading="Create your culinary blog with Light of the Sun!|Создавайте свой кулинарный блог вместе с Light of the Sun!|Створюйте свій кулінарний блог разом із Light of the Sun!|Twórz swój blog kulinarny z Light of the Sun!|Creează-ți blogul culinar cu Light of the Sun!|Erstelle deinen Kochblog mit Light of the Sun!|Créez votre blog culinaire avec Light of the Sun !|¡Crea tu blog de cocina con Light of the Sun!|Crea il tuo blog di cucina con Light of the Sun!|Cria o teu blogue de culinária com Light of the Sun!|Maak je eigen kookblog met Light of the Sun!|Tvořte svůj kulinářský blog s Light of the Sun!|Tvorte svoj kulinársky blog s Light of the Sun!|Készíts saját gasztroblogot a Light of the Sun segítségével!|Създайте свой кулинарен блог с Light of the Sun!|Креирајте свој кулинарски блог уз Light of the Sun!|Kreirajte svoj kulinarski blog uz Light of the Sun!|Δημιουργήστε το δικό σας ιστολόγιο μαγειρικής με το Light of the Sun!|Light of the Sun ile kendi yemek blogunuzu oluşturun!|Skapa din egen matblogg med Light of the Sun!|Skab din egen madblog med Light of the Sun!|Lag din egen matblogg med Light of the Sun!|Luo oma ruokablogisi Light of the Sunin kanssa!|Loo oma kokandusblogi koos Light of the Suniga!|Veido savu kulinārijas blogu kopā ar Light of the Sun!|Kurk savo kulinarijos tinklaraštį su Light of the Sun!|შექმენით თქვენი კულინარიული ბლოგი Light of the Sun-თან ერთად!|Ստեղծեք ձեր խոհարարական բլոգը Light of the Sun-ի հետ։|Light of the Sun ilə öz kulinariya bloqunuzu yaradın!|أنشئ مدونتك الخاصة بالطبخ مع Light of the Sun!|צרו בלוג אוכל משלכם עם Light of the Sun!|وبلاگ آشپزی خود را با Light of the Sun بسازید!|与 Light of the Sun 一起创建你的美食博客！|Light of the Sun と一緒に料理ブログを始めましょう！|Light of the Sun과 함께 나만의 요리 블로그를 만들어 보세요!|Light of the Sun के साथ अपना पाक-कला ब्लॉग बनाएँ!|Buat blog kuliner Anda bersama Light of the Sun!|Hãy tạo blog ẩm thực của bạn cùng Light of the Sun!|สร้างบล็อกอาหารของคุณกับ Light of the Sun!|Light of the Sun жобасымен бірге өз аспаздық блогыңызды жасаңыз!";
+const blogBody="We provide recipes, menus and useful nutrition information. Cook, share your discoveries and inspire others!|Мы предоставляем рецепты, меню и полезную информацию о питании. Готовьте, делитесь своими открытиями и вдохновляйте других!|Ми надаємо рецепти, меню та корисну інформацію про харчування. Готуйте, діліться своїми відкриттями та надихайте інших!|Udostępniamy przepisy, jadłospisy i przydatne informacje o żywieniu. Gotuj, dziel się odkryciami i inspiruj innych!|Îți oferim rețete, meniuri și informații utile despre nutriție. Gătește, împărtășește descoperirile și inspiră-i pe ceilalți!|Wir bieten Rezepte, Speisepläne und nützliche Ernährungsinformationen. Koche, teile deine Entdeckungen und inspiriere andere!|Nous proposons des recettes, des menus et des informations utiles sur la nutrition. Cuisinez, partagez vos découvertes et inspirez les autres !|Te ofrecemos recetas, menús e información útil sobre nutrición. ¡Cocina, comparte tus descubrimientos e inspira a otros!|Offriamo ricette, menu e informazioni utili sulla nutrizione. Cucina, condividi le tue scoperte e ispira gli altri!|Oferecemos receitas, ementas e informações úteis sobre nutrição. Cozinha, partilha as tuas descobertas e inspira os outros!|Wij bieden recepten, menu’s en nuttige voedingsinformatie. Kook, deel je ontdekkingen en inspireer anderen!|Nabízíme recepty, jídelníčky a užitečné informace o výživě. Vařte, sdílejte své objevy a inspirujte ostatní!|Ponúkame recepty, jedálničky a užitočné informácie o výžive. Varte, zdieľajte svoje objavy a inšpirujte ostatných!|Recepteket, étrendeket és hasznos táplálkozási információkat kínálunk. Főzz, oszd meg felfedezéseidet és inspirálj másokat!|Предлагаме рецепти, менюта и полезна информация за храненето. Гответе, споделяйте откритията си и вдъхновявайте другите!|Нудимо рецепте, јеловнике и корисне информације о исхрани. Кувајте, делите своја открића и инспиришите друге!|Nudimo recepte, jelovnike i korisne informacije o prehrani. Kuhajte, dijelite svoja otkrića i nadahnjujte druge!|Προσφέρουμε συνταγές, μενού και χρήσιμες πληροφορίες για τη διατροφή. Μαγειρέψτε, μοιραστείτε τις ανακαλύψεις σας και εμπνεύστε άλλους!|Tarifler, menüler ve faydalı beslenme bilgileri sunuyoruz. Yemek yapın, keşiflerinizi paylaşın ve başkalarına ilham verin!|Vi erbjuder recept, menyer och användbar näringsinformation. Laga mat, dela dina upptäckter och inspirera andra!|Vi tilbyder opskrifter, menuer og nyttig information om ernæring. Lav mad, del dine opdagelser og inspirer andre!|Vi tilbyr oppskrifter, menyer og nyttig informasjon om ernæring. Lag mat, del oppdagelsene dine og inspirer andre!|Tarjoamme reseptejä, ruokalistoja ja hyödyllistä ravitsemustietoa. Kokkaa, jaa löytösi ja inspiroi muita!|Pakume retsepte, menüüsid ja kasulikku toitumisteavet. Valmista toitu, jaga avastusi ja inspireeri teisi!|Piedāvājam receptes, ēdienkartes un noderīgu informāciju par uzturu. Gatavo, dalies atklājumos un iedvesmo citus!|Siūlome receptus, valgiaraščius ir naudingą informaciją apie mitybą. Gamink, dalykis atradimais ir įkvėpk kitus!|გთავაზობთ რეცეპტებს, მენიუებსა და სასარგებლო ინფორმაციას კვებაზე. მოამზადეთ კერძები, გაუზიარეთ სხვებს თქვენი აღმოჩენები და შთააგონეთ ისინი!|Մենք առաջարկում ենք բաղադրատոմսեր, ճաշացանկեր և սննդի մասին օգտակար տեղեկություններ։ Պատրաստեք ուտեստներ, կիսվեք ձեր բացահայտումներով և ոգեշնչեք ուրիշներին։|Reseptlər, menyular və qidalanma haqqında faydalı məlumatlar təqdim edirik. Yemək bişirin, kəşflərinizi paylaşın və başqalarını ilhamlandırın!|نقدم وصفات وقوائم طعام ومعلومات مفيدة عن التغذية. اطهوا وشاركوا اكتشافاتكم وألهموا الآخرين!|אנחנו מציעים מתכונים, תפריטים ומידע שימושי על תזונה. בשלו, שתפו את התגליות שלכם והעניקו השראה לאחרים!|ما دستورهای غذا، منوها و اطلاعات مفید تغذیه ارائه می‌دهیم. آشپزی کنید، یافته‌هایتان را به اشتراک بگذارید و الهام‌بخش دیگران باشید!|我们提供食谱、菜单和实用的营养知识。动手烹饪，分享你的发现，启发他人！|レシピ、献立、役立つ栄養情報を提供します。料理を作り、発見を共有して、ほかの人に刺激を与えましょう！|레시피, 식단, 유용한 영양 정보를 제공합니다. 요리하고, 발견한 것을 공유하며, 다른 사람에게 영감을 주세요!|हम व्यंजन विधियाँ, मेनू और पोषण की उपयोगी जानकारी देते हैं। खाना बनाएँ, अपनी खोजें साझा करें और दूसरों को प्रेरित करें!|Kami menyediakan resep, menu, dan informasi gizi yang bermanfaat. Masak, bagikan temuan Anda, dan inspirasi orang lain!|Chúng tôi cung cấp công thức, thực đơn và thông tin dinh dưỡng hữu ích. Hãy nấu ăn, chia sẻ khám phá và truyền cảm hứng cho người khác!|เรามีสูตรอาหาร เมนู และข้อมูลโภชนาการที่เป็นประโยชน์ ทำอาหาร แบ่งปันสิ่งที่คุณค้นพบ และสร้างแรงบันดาลใจให้ผู้อื่น!|Біз рецептілер, ас мәзірлері және тамақтану туралы пайдалы ақпарат ұсынамыз. Ас дайындаңыз, жаңалықтарыңызбен бөлісіңіз және өзгелерді шабыттандырыңыз!";
+const blogText=(locale=lang.value)=>{const i=Math.max(0,locales.indexOf(locale));return [blogHeading.split('|')[i],blogBody.split('|')[i]]};
 let busy=false;
 const quick=$('quickResult');
 function sync(){
@@ -61,6 +64,12 @@ async function render(data){
  }
  if(data.kind==='dish')data.notes.forEach(s=>block(s,{size:16,color:'#685d4c',gap:4}));
  if(data.shopping.length){ensure(120);block(data.shoppingTitle,{size:29,bold:true,color:'#78501b',shade:true});data.shopping.forEach(s=>block('• '+s,{size:19,indent:12,gap:2}));block(data.shoppingNote,{size:16,color:'#685d4c'});}
+ // Keep the full invitation together on the final export page.
+ const [invite,description]=blogText(data.lang);
+ font(24,true);const headLines=wrap(ctx,invite,W-2*M).length;
+ font(19);const bodyLines=wrap(ctx,description,W-2*M).length;
+ ensure(headLines*30+bodyLines*25+42);
+ rule();block(invite,{size:24,bold:true,color:'#78501b',shade:true,gap:10});block(description,{size:19,gap:8});
  pages.forEach((p,i)=>{const g=p.getContext('2d');g.fillStyle='#d9bf91';g.fillRect(M,1210,W-2*M,1);g.font='14px system-ui,Arial,sans-serif';g.direction='ltr';g.textAlign='left';g.textBaseline='top';g.fillStyle='#66543b';g.fillText(url,M,1223);g.textAlign='right';g.fillText((i+1)+' / '+pages.length,W-M,1241);});
  return pages;
 }
@@ -73,10 +82,15 @@ async function pdfBlob(pages){
  const start=length;add('xref\n0 '+offsets.length+'\n0000000000 65535 f \n');for(let i=1;i<offsets.length;i++)add(String(offsets[i]).padStart(10,'0')+' 00000 n \n');add('trailer\n<< /Size '+offsets.length+' /Root 1 0 R >>\nstartxref\n'+start+'\n%%EOF\n');return new Blob(parts,{type:'application/pdf'});
 }
 function brandStrip(host){
- if(!host||host.querySelector('.sunlight-share-brand'))return;
+ if(!host)return;
+ const existing=host.querySelector(':scope > .sunlight-share-brand');
+ const [invite,description]=blogText();
+ if(existing){const title=existing.querySelector('.sunlight-blog-title'),body=existing.querySelector('.sunlight-blog-body');if(title&&title.textContent!==invite)title.textContent=invite;if(body&&body.textContent!==description)body.textContent=description;return;}
  const wrap=document.createElement('div');wrap.className='sunlight-share-brand';
  const words=document.createElement('div'),strong=document.createElement('strong'),link=document.createElement('a');
- strong.textContent='☀ Sunlight Culinary';link.href=url;link.textContent=url;link.target='_blank';link.rel='noopener';words.append(strong,link);
+ strong.textContent='☀ Sunlight Culinary';link.href=url;link.textContent=url;link.target='_blank';link.rel='noopener';const inviteTitle=document.createElement('b'),inviteBody=document.createElement('p');
+ inviteTitle.className='sunlight-blog-title';inviteTitle.textContent=invite;inviteBody.className='sunlight-blog-body';inviteBody.textContent=description;
+ words.append(strong,inviteTitle,inviteBody,link);
  const qrCanvas=canvas(135,135);drawQR(qrCanvas.getContext('2d'),0,0);qrCanvas.setAttribute('role','img');qrCanvas.setAttribute('aria-label','Sunlight Culinary QR');
  wrap.append(words,qrCanvas);host.append(wrap);
 }
@@ -93,14 +107,16 @@ function mountQuick(){
  }
  brandStrip(quick);sync();
 }
-const summary=$('summary');brandStrip(summary);
+const summary=$('summary'),guide=$('foodGuide'),shopping=$('shoppingPanel');
+function mountBlog(){brandStrip(summary);brandStrip(guide);brandStrip(shopping);if(quick&&!quick.hidden)brandStrip(quick)}
+mountBlog();lang.addEventListener('change',mountBlog);
 if(quick){new MutationObserver(mountQuick).observe(quick,{childList:true,attributes:true,attributeFilter:['hidden']});mountQuick();}
 function report(kind,key){const el=kind==='dish'?$('quickShareStatus'):status;if(el)el.textContent=tr(key)}
 function copiedText(data){
  const lines=['☀ Sunlight Culinary',data.title,...data.stats,...data.notes];
  for(const day of data.days){lines.push('',day.heading,...day.meta);for(const meal of day.meals)lines.push('',meal.name,meal.heading,...meal.meta,...meal.items,meal.recipeTitle,meal.recipe)}
  if(data.shopping.length)lines.push('',data.shoppingTitle,...data.shopping,data.shoppingNote);
- lines.push('',url);return lines.filter(v=>v!==undefined&&v!==null).join('\n');
+ lines.push('',...blogText(data.lang),url);return lines.filter(v=>v!==undefined&&v!==null).join('\n');
 }
 async function copy(kind){try{const value=copiedText(snapshot(kind));if(navigator.clipboard?.writeText){await navigator.clipboard.writeText(value)}else{const t=document.createElement('textarea');t.value=value;t.style.position='fixed';t.style.opacity='0';document.body.append(t);t.select();const ok=document.execCommand('copy');t.remove();if(!ok)throw Error('Copy unavailable')}report(kind,'ready')}catch(e){console.error(e);report(kind,'error')}}
 async function printPages(pages){
