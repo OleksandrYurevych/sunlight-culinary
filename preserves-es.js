@@ -1,4 +1,4 @@
-/* Spanish translation: 88/200. */
+/* Spanish translation: 140/200. */
 window.SUNLIGHT_PRESERVES_ES={
  "canned-dill": [
   "Pepinos con eneldo en conserva",
@@ -527,5 +527,317 @@ window.SUNLIGHT_PRESERVES_ES={
   "500 g de pulpa de mango, 200 g de azúcar, 15 ml de zumo de limón.",
   "Cortar la pulpa de mango en dados.|Añadir azúcar y zumo de limón.|Cocinar a fuego lento 15–25 min hasta espesar, removiendo.|Enfriar rápidamente.",
   "Refrigerar a ≤4 °C hasta 3 días o congelar en porciones. No preparar como conserva."
+ ],
+ "pineapple-jam-fridge": [
+  "Mermelada de piña refrigerada",
+  "500 g de piña pelada, 200 g de azúcar, 15 ml de zumo de limón.",
+  "Retirar el centro duro y triturar la pulpa.|Añadir azúcar y zumo de limón.|Cocinar a fuego lento 15–25 min hasta espesar, removiendo.|Enfriar rápidamente.",
+  "Refrigerar a ≤4 °C hasta 3 días o congelar en porciones. No preparar como conserva."
+ ],
+ "carrot-apple-chutney": [
+  "Chutney de zanahoria y manzana",
+  "250 g de zanahorias, 250 g de manzanas, 60 ml de vinagre al 5 %, 40 g de azúcar, 5 g de jengibre.",
+  "Pelar zanahorias y manzanas; retirar corazones.|Rallar y mezclar con los demás ingredientes.|Cocinar a fuego lento 30 min hasta ablandar.",
+  "Enfriar a ≤4 °C antes de 2 h; consumir en 2 días o congelar. No preparar como conserva."
+ ],
+ "onion-relish": [
+  "Relish de cebolla",
+  "300 g de cebolla, 60 ml de vinagre al 5 %, 40 g de azúcar, 3 g de sal.",
+  "Cortar cebolla en láminas finas.|Mezclar con vinagre, azúcar y sal.|Cocinar a fuego lento 20–30 min, removiendo.",
+  "Enfriar a ≤4 °C antes de 2 h; consumir en 2 días o congelar. No preparar como conserva."
+ ],
+ "beet-relish": [
+  "Relish de remolacha",
+  "300 g de remolacha, 50 g de cebolla, 50 ml de vinagre al 5 %, 20 g de azúcar, 3 g de sal.",
+  "Hervir remolacha hasta ablandar; pelar.|Rallar remolacha y picar cebolla.|Mezclar y cocinar a fuego lento 10 min.",
+  "Enfriar a ≤4 °C antes de 2 h; consumir en 2 días o congelar. No preparar como conserva."
+ ],
+ "pear-chutney": [
+  "Chutney de pera",
+  "400 g de peras, 80 g de cebolla, 60 ml de vinagre al 5 %, 40 g de azúcar, 5 g de jengibre.",
+  "Pelar peras y retirar corazones.|Picar peras y cebolla; mezclar todos los ingredientes.|Cocinar a fuego lento 25–35 min hasta espesar.",
+  "Enfriar a ≤4 °C antes de 2 h; consumir en 2 días o congelar. No preparar como conserva."
+ ],
+ "pumpkin-spread": [
+  "Pasta de calabaza para untar",
+  "400 g de calabaza, 80 g de zanahorias, 60 g de cebolla, 15 ml de aceite, 3 g de sal.",
+  "Pelar y picar las verduras.|Cocinar a fuego lento con aceite y un poco de agua 25–35 min hasta ablandar.|Añadir sal y triturar.",
+  "Enfriar a ≤4 °C antes de 2 h; consumir en 2 días o congelar. No preparar como conserva."
+ ],
+ "quick-kohlrabi": [
+  "Colinabo encurtido rápido",
+  "250 g de colinabo, 100 ml de vinagre al 5 %, 100 ml de agua, 5 g de sal, 10 g de azúcar.",
+  "Pelar y cortar en bastones finos.|Disolver sal y azúcar en vinagre y agua.|Cubrir con marinada y refrigerar 2–4 h.",
+  "Conservar a ≤4 °C hasta 2 días. No preparar como conserva."
+ ],
+ "quick-red-cabbage": [
+  "Col lombarda encurtida rápida",
+  "250 g de col lombarda, 100 ml de vinagre al 5 %, 100 ml de agua, 5 g de sal, 10 g de azúcar.",
+  "Cortar finamente.|Disolver sal y azúcar en vinagre y agua.|Cubrir con marinada y refrigerar 2–4 h.",
+  "Conservar a ≤4 °C hasta 2 días. No preparar como conserva."
+ ],
+ "quick-cucumber-sesame": [
+  "Pepinos rápidos con sésamo",
+  "250 g de pepinos, 5 g de semillas de sésamo, 100 ml de vinagre al 5 %, 100 ml de agua, 5 g de sal, 10 g de azúcar.",
+  "Lavar y cortar pepinos; añadir sésamo.|Disolver sal y azúcar en vinagre y agua.|Cubrir con marinada y refrigerar 2–4 h.",
+  "Conservar a ≤4 °C hasta 2 días. No preparar como conserva."
+ ],
+ "quick-broccoli": [
+  "Brócoli encurtido rápido",
+  "250 g de brócoli, 100 ml de vinagre al 5 %, 100 ml de agua, 5 g de sal, 10 g de azúcar.",
+  "Separar ramilletes, escaldar 2 min y enfriar.|Disolver sal y azúcar en vinagre y agua.|Cubrir con marinada y refrigerar 2–4 h.",
+  "Conservar a ≤4 °C hasta 2 días. No preparar como conserva."
+ ],
+ "apricot-infusion": [
+  "Licor de albaricoque",
+  "250 g de albaricoques deshuesados, 500 ml de vodka apto para consumo al 40 %, 30 g de azúcar.",
+  "Lavar, deshuesar y cortar fruta.|Poner en tarro limpio, añadir vodka y azúcar.|Refrigerar 7 días, removiendo periódicamente.|Colar en botella limpia.",
+  "Solo adultos. Conservar refrigerado; no para almacenamiento prolongado. Grado alcohólico final desconocido."
+ ],
+ "plum-infusion": [
+  "Licor de ciruela",
+  "250 g de ciruelas deshuesadas, 500 ml de vodka apto para consumo al 40 %, 30 g de azúcar.",
+  "Lavar, deshuesar y cortar fruta.|Poner en tarro limpio, añadir vodka y azúcar.|Refrigerar 7 días, removiendo periódicamente.|Colar en botella limpia.",
+  "Solo adultos. Conservar refrigerado; no para almacenamiento prolongado. Grado alcohólico final desconocido."
+ ],
+ "canned-apricots": [
+  "Albaricoques en conserva",
+  "1–1,15 kg de albaricoques maduros por quart de producto final; agua o zumo de manzana.",
+  "Lavar, partir por la mitad y deshuesar.|Llevar fruta a ebullición en agua o zumo.|Llenar en caliente con fruta y líquido, dejar ½ pulgada de espacio libre; eliminar burbujas y colocar tapas.|Procesar al baño de agua hirviendo según la tabla.",
+  "Pint: 20/25/30/35 min; quart: 25/30/35/40 min a altitudes de 0–1000 / 1001–3000 / 3001–6000 / más de 6000 pies. Comprobar sellado tras 12–24 h."
+ ],
+ "canned-nectarines": [
+  "Nectarinas en conserva",
+  "1–1,15 kg de nectarinas maduras por quart de producto final; agua o zumo de manzana.",
+  "Lavar, partir por la mitad y deshuesar.|Llevar fruta a ebullición en agua o zumo.|Llenar en caliente con fruta y líquido, dejar ½ pulgada de espacio libre; eliminar burbujas y colocar tapas.|Procesar al baño de agua hirviendo según la tabla.",
+  "Pint: 20/25/30/35 min; quart: 25/30/35/40 min a altitudes de 0–1000 / 1001–3000 / 3001–6000 / más de 6000 pies. Comprobar sellado tras 12–24 h."
+ ],
+ "crock-cabbage-turnip": [
+  "Col y nabos fermentados en recipiente de barro",
+  "350 g de col, 150 g de nabos; 2 cucharaditas de sal para encurtidos. Peso y salmuera adicional: 3 cucharadas de sal por quart estadounidense de agua.",
+  "Lavar y cortar verduras finamente; amasar con sal hasta que suelten jugo.|Compactar en recipiente alimentario limpio hasta tres cuartos; usar peso lleno de salmuera.|Comprobar inmersión a diario y añadir salmuera si hace falta. Fermentar a 20–22 °C unas 2–4 semanas.|Al cesar burbujas, comprobar pH (≤4,6) y refrigerar.",
+  "Variante de método general de verduras mixtas, no probada por separado. Mantener sumergidas a ≤4 °C. No preparar como conserva. Desechar lote entero si hay moho, viscosidad o mal olor."
+ ],
+ "crock-cabbage-parsnip": [
+  "Col y chirivía fermentadas en recipiente de barro",
+  "400 g de col, 100 g de chirivía; 2 cucharaditas de sal para encurtidos. Peso y salmuera adicional: 3 cucharadas de sal por quart estadounidense de agua.",
+  "Lavar y cortar verduras finamente; amasar con sal hasta que suelten jugo.|Compactar en recipiente alimentario limpio hasta tres cuartos; usar peso lleno de salmuera.|Comprobar inmersión a diario y añadir salmuera si hace falta. Fermentar a 20–22 °C unas 2–4 semanas.|Al cesar burbujas, comprobar pH (≤4,6) y refrigerar.",
+  "Variante de método general de verduras mixtas, no probada por separado. Mantener sumergidas a ≤4 °C. No preparar como conserva. Desechar lote entero si hay moho, viscosidad o mal olor."
+ ],
+ "crock-cabbage-beet": [
+  "Col y remolacha fermentadas en recipiente de barro",
+  "450 g de col, 50 g de remolacha; 2 cucharaditas de sal para encurtidos. Peso y salmuera adicional: 3 cucharadas de sal por quart estadounidense de agua.",
+  "Lavar y cortar verduras finamente; amasar con sal hasta que suelten jugo.|Compactar en recipiente alimentario limpio hasta tres cuartos; usar peso lleno de salmuera.|Comprobar inmersión a diario y añadir salmuera si hace falta. Fermentar a 20–22 °C unas 2–4 semanas.|Al cesar burbujas, comprobar pH (≤4,6) y refrigerar.",
+  "Variante de método general de verduras mixtas, no probada por separado. Mantener sumergidas a ≤4 °C. No preparar como conserva. Desechar lote entero si hay moho, viscosidad o mal olor."
+ ],
+ "fermented-cabbage-cauliflower": [
+  "Col y coliflor fermentadas",
+  "300 g de col, 200 g de coliflor; 2 cucharaditas de sal para encurtidos. Peso y salmuera adicional: 3 cucharadas de sal por quart estadounidense de agua.",
+  "Lavar y cortar verduras finamente; amasar con sal hasta que suelten jugo.|Compactar en recipiente alimentario limpio hasta tres cuartos; usar peso lleno de salmuera.|Comprobar inmersión a diario y añadir salmuera si hace falta. Fermentar a 20–22 °C unas 2–4 semanas.|Al cesar burbujas, comprobar pH (≤4,6) y refrigerar.",
+  "Variante de método general de verduras mixtas, no probada por separado. Mantener sumergidas a ≤4 °C. No preparar como conserva. Desechar lote entero si hay moho, viscosidad o mal olor."
+ ],
+ "fermented-cabbage-pepper": [
+  "Col y pimientos fermentados",
+  "400 g de col, 100 g de pimientos dulces; 2 cucharaditas de sal para encurtidos. Peso y salmuera adicional: 3 cucharadas de sal por quart estadounidense de agua.",
+  "Lavar y cortar verduras finamente; amasar con sal hasta que suelten jugo.|Compactar en recipiente alimentario limpio hasta tres cuartos; usar peso lleno de salmuera.|Comprobar inmersión a diario y añadir salmuera si hace falta. Fermentar a 20–22 °C unas 2–4 semanas.|Al cesar burbujas, comprobar pH (≤4,6) y refrigerar.",
+  "Variante de método general de verduras mixtas, no probada por separado. Mantener sumergidas a ≤4 °C. No preparar como conserva. Desechar lote entero si hay moho, viscosidad o mal olor."
+ ],
+ "fermented-cabbage-celeriac": [
+  "Col y apionabo fermentados",
+  "400 g de col, 100 g de apionabo; 2 cucharaditas de sal para encurtidos. Peso y salmuera adicional: 3 cucharadas de sal por quart estadounidense de agua.",
+  "Lavar y cortar verduras finamente; amasar con sal hasta que suelten jugo.|Compactar en recipiente alimentario limpio hasta tres cuartos; usar peso lleno de salmuera.|Comprobar inmersión a diario y añadir salmuera si hace falta. Fermentar a 20–22 °C unas 2–4 semanas.|Al cesar burbujas, comprobar pH (≤4,6) y refrigerar.",
+  "Variante de método general de verduras mixtas, no probada por separado. Mantener sumergidas a ≤4 °C. No preparar como conserva. Desechar lote entero si hay moho, viscosidad o mal olor."
+ ],
+ "quick-cucumber-lemon": [
+  "Pepinos rápidos con limón",
+  "500 g de pepinos, 20 ml de zumo de limón, 5 g de sal, eneldo",
+  "Lavar y cortar las verduras finamente.|Mezclar demás ingredientes y añadir a las verduras.|Refrigerar 2–4 h.",
+  "Conservar a ≤4 °C hasta 2 días. No preparar como conserva."
+ ],
+ "quick-fennel-orange": [
+  "Hinojo con naranja",
+  "250 g de hinojo, 100 ml de vinagre al 5 %, 100 ml de agua, 5 g de sal, 10 g de azúcar, ralladura de naranja",
+  "Lavar y cortar las verduras finamente.|Mezclar demás ingredientes y añadir a las verduras.|Refrigerar 2–4 h.",
+  "Conservar a ≤4 °C hasta 2 días. No preparar como conserva."
+ ],
+ "quick-carrot-cumin": [
+  "Zanahorias rápidas con alcaravea",
+  "250 g de zanahorias, 100 ml de vinagre al 5 %, 100 ml de agua, 5 g de sal, 10 g de azúcar, 1 cucharadita de alcaravea",
+  "Lavar y cortar las verduras finamente.|Mezclar demás ingredientes y añadir a las verduras.|Refrigerar 2–4 h.",
+  "Conservar a ≤4 °C hasta 2 días. No preparar como conserva."
+ ],
+ "cranberry-jam-fridge": [
+  "Mermelada de arándano rojo refrigerada",
+  "500 g de arándanos rojos, 250 g de azúcar, 30 ml de agua.",
+  "Lavar y picar fruta o tallos.|Añadir azúcar y agua.|Cocinar a fuego lento 20–30 min hasta espesar, removiendo.|Enfriar rápidamente.",
+  "Refrigerar a ≤4 °C hasta 3 días o congelar. No preparar como conserva."
+ ],
+ "orange-marmalade-fridge": [
+  "Mermelada de naranja refrigerada",
+  "500 g de pulpa de naranjas peladas, 250 g de azúcar, 30 ml de agua.",
+  "Lavar y picar fruta o tallos.|Añadir azúcar y agua.|Cocinar a fuego lento 20–30 min hasta espesar, removiendo.|Enfriar rápidamente.",
+  "Refrigerar a ≤4 °C hasta 3 días o congelar. No preparar como conserva."
+ ],
+ "rhubarb-jam-fridge": [
+  "Mermelada de ruibarbo refrigerada",
+  "500 g de tallos de ruibarbo sin hojas, 250 g de azúcar, 30 ml de agua.",
+  "Lavar y picar fruta o tallos.|Añadir azúcar y agua.|Cocinar a fuego lento 20–30 min hasta espesar, removiendo.|Enfriar rápidamente.",
+  "Refrigerar a ≤4 °C hasta 3 días o congelar. No preparar como conserva."
+ ],
+ "pear-infusion": [
+  "Licor de pera",
+  "250 g de peras sin corazón, 500 ml de vodka apto para consumo al 40 %, 30 g de azúcar.",
+  "Lavar y cortar fruta.|Poner en tarro limpio; añadir vodka y azúcar.|Refrigerar 7 días, removiendo periódicamente.|Colar.",
+  "Solo adultos. Conservar refrigerado; no para almacenamiento prolongado. Grado alcohólico final desconocido."
+ ],
+ "apple-infusion": [
+  "Licor de manzana",
+  "250 g de manzanas sin corazón, 500 ml de vodka apto para consumo al 40 %, 30 g de azúcar.",
+  "Lavar y cortar fruta.|Poner en tarro limpio; añadir vodka y azúcar.|Refrigerar 7 días, removiendo periódicamente.|Colar.",
+  "Solo adultos. Conservar refrigerado; no para almacenamiento prolongado. Grado alcohólico final desconocido."
+ ],
+ "peach-infusion": [
+  "Licor de melocotón",
+  "250 g de melocotones deshuesados, 500 ml de vodka apto para consumo al 40 %, 30 g de azúcar.",
+  "Lavar y cortar fruta.|Poner en tarro limpio; añadir vodka y azúcar.|Refrigerar 7 días, removiendo periódicamente.|Colar.",
+  "Solo adultos. Conservar refrigerado; no para almacenamiento prolongado. Grado alcohólico final desconocido."
+ ],
+ "apple-cranberry-sauce": [
+  "Salsa de manzana y arándano rojo",
+  "250 g de manzanas, 150 g de arándanos rojos, 60 g de azúcar, 80 ml de agua",
+  "Lavar y picar fruta; retirar corazones o huesos.|Mezclar todos los ingredientes y cocinar a fuego lento 25–30 min.|Enfriar rápidamente en recipiente limpio.",
+  "Enfriar a ≤4 °C antes de 2 h; consumir en 2 días o congelar. No preparar como conserva."
+ ],
+ "apricot-chutney": [
+  "Chutney de albaricoque",
+  "400 g de albaricoques deshuesados, 60 g de cebolla, 60 ml de vinagre al 5 %, 40 g de azúcar",
+  "Lavar y picar fruta; retirar corazones o huesos.|Mezclar todos los ingredientes y cocinar a fuego lento 25–30 min.|Enfriar rápidamente en recipiente limpio.",
+  "Enfriar a ≤4 °C antes de 2 h; consumir en 2 días o congelar. No preparar como conserva."
+ ],
+ "peach-chutney": [
+  "Chutney de melocotón",
+  "400 g de melocotones deshuesados, 60 g de cebolla, 60 ml de vinagre al 5 %, 40 g de azúcar, 5 g de jengibre",
+  "Lavar y picar fruta; retirar corazones o huesos.|Mezclar todos los ingredientes y cocinar a fuego lento 25–30 min.|Enfriar rápidamente en recipiente limpio.",
+  "Enfriar a ≤4 °C antes de 2 h; consumir en 2 días o congelar. No preparar como conserva."
+ ],
+ "canned-tomato-juice": [
+  "Zumo de tomate en conserva",
+  "Tomates maduros; por pint añadir 1 cucharada de zumo de limón embotellado o ¼ cucharadita de ácido cítrico; por quart 2 cucharadas o ½ cucharadita.",
+  "Lavar, cortar y triturar tomates; llevar a ebullición y cocinar a fuego lento 5 min.|Pasar por tamiz para quitar semillas y pieles, volver a hervir el zumo.|Acidificar cada tarro, llenar con zumo caliente dejando ½ pulgada de espacio libre.|Procesar al baño de agua hirviendo.",
+  "Pint: 35/40/45/50 min; quart: 40/45/50/55 min a 0–1000 / 1001–3000 / 3001–6000 / más de 6000 pies. Nunca omitir la acidificación. Comprobar sellado."
+ ],
+ "canned-grape-juice": [
+  "Zumo de uva en conserva",
+  "Unas 3½ lb de uvas maduras por quart de zumo; agua para cubrir y azúcar opcional.",
+  "Lavar, desgranar, triturar y cubrir con agua hirviendo; cocinar 10 min.|Colar, refrigerar 24–48 h y decantar el zumo claro.|Endulzar si se desea, hervir y llenar tarros calientes esterilizados dejando ¼ de pulgada de espacio libre.|Procesar al baño de agua hirviendo.",
+  "Pint/quart: 5/10/15 min a 0–1000 / 1001–6000 / más de 6000 pies. Comprobar sellado."
+ ],
+ "canned-pickled-beets": [
+  "Remolachas encurtidas en conserva",
+  "7 lb de remolachas (diámetro 2–2½ pulgadas), 4 tazas estadounidenses de vinagre al 5 %, 2 tazas de agua, 2 tazas de azúcar, 1½ cucharaditas de sal para encurtidos, 2 ramas de canela, 12 clavos, 4–6 cebollas opcionales.",
+  "Hervir remolachas 25–30 min, desechar agua de cocción; enfriar, pelar y cortar a ¼ de pulgada.|Hervir vinagre, agua fresca, sal, azúcar y especias en bolsita.|Añadir remolachas y cebolla cortada; cocinar 5 min y retirar bolsita.|Llenar tarros con remolachas y marinada, dejar ½ pulgada de espacio libre; procesar en agua hirviendo.",
+  "Pint/quart: 30/35/40/45 min a 0–1000 / 1001–3000 / 3001–6000 / más de 6000 pies. No cambiar proporciones de vinagre y agua."
+ ],
+ "canned-rhubarb": [
+  "Ruibarbo cocido en conserva",
+  "½ taza estadounidense de azúcar por quart de tallos de ruibarbo cortados. Desechar hojas.",
+  "Lavar tallos limpios y cortar en trozos de ½–1 pulgada.|Mezclar con azúcar hasta que salga jugo.|Llevar suavemente a ebullición y llenar de inmediato tarros calientes dejando ½ pulgada de espacio libre.|Colocar tapas y procesar en agua hirviendo.",
+  "Pint/quart: 15/20/25 min a 0–1000 / 1001–6000 / más de 6000 pies. Comprobar sellado."
+ ],
+ "canned-whole-grapes": [
+  "Uvas enteras en conserva",
+  "Unas 2 lb de uvas firmes poco maduras por quart; almíbar ligero (5¾ tazas estadounidenses de agua y 1½ de azúcar).",
+  "Desgranar y lavar uvas.|Preparar almíbar caliente.|Escaldar uvas 30 s y escurrir; llenar con uvas y almíbar dejando 1 pulgada de espacio libre.|Procesar en agua hirviendo.",
+  "Pint/quart: 10/15/15/20 min a 0–1000 / 1001–3000 / 3001–6000 / más de 6000 pies. Solo envasado en caliente. Comprobar sellado."
+ ],
+ "raspberry-juice-wine": [
+  "Vino de zumo de frambuesa",
+  "4 l de zumo de frambuesa pasteurizado sin conservantes; levadura de vino y nutriente según instrucciones; azúcar según densímetro.",
+  "Desinfectar equipo; comprobar densidad y acidez, ajustar azúcar si hace falta a SG 1,085–1,090; ajustar acidez según fuente.|Añadir levadura y nutriente; colocar válvula de fermentación.|Controlar densidad y temperatura específica de levadura; trasvasar bajo válvula según fuente.|Tras confirmar fin de fermentación, trasvasar y madurar hasta clarificar.",
+  "Solo adultos. Adaptación de método general, receta no probada por separado. Nunca cerrar herméticamente fermentación activa; embotellar solo tras confirmar su finalización."
+ ],
+ "blueberry-juice-wine": [
+  "Vino de zumo de arándanos",
+  "4 l de zumo de arándanos pasteurizado sin conservantes; levadura de vino y nutriente según instrucciones; azúcar según densímetro.",
+  "Desinfectar equipo; comprobar densidad y acidez, ajustar azúcar si hace falta a SG 1,085–1,090; ajustar acidez según fuente.|Añadir levadura y nutriente; colocar válvula de fermentación.|Controlar densidad y temperatura específica de levadura; trasvasar bajo válvula según fuente.|Tras confirmar fin de fermentación, trasvasar y madurar hasta clarificar.",
+  "Solo adultos. Adaptación de método general, receta no probada por separado. Nunca cerrar herméticamente fermentación activa; embotellar solo tras confirmar su finalización."
+ ],
+ "plum-juice-wine": [
+  "Vino de zumo de ciruela",
+  "4 l de zumo de ciruela pasteurizado sin conservantes; levadura de vino y nutriente según instrucciones; azúcar según densímetro.",
+  "Desinfectar equipo; comprobar densidad y acidez, ajustar azúcar si hace falta a SG 1,085–1,090; ajustar acidez según fuente.|Añadir levadura y nutriente; colocar válvula de fermentación.|Controlar densidad y temperatura específica de levadura; trasvasar bajo válvula según fuente.|Tras confirmar fin de fermentación, trasvasar y madurar hasta clarificar.",
+  "Solo adultos. Adaptación de método general, receta no probada por separado. Nunca cerrar herméticamente fermentación activa; embotellar solo tras confirmar su finalización."
+ ],
+ "peach-juice-wine": [
+  "Vino de zumo de melocotón",
+  "4 l de zumo de melocotón pasteurizado sin conservantes; levadura de vino y nutriente según instrucciones; azúcar según densímetro.",
+  "Desinfectar equipo; comprobar densidad y acidez, ajustar azúcar si hace falta a SG 1,085–1,090; ajustar acidez según fuente.|Añadir levadura y nutriente; colocar válvula de fermentación.|Controlar densidad y temperatura específica de levadura; trasvasar bajo válvula según fuente.|Tras confirmar fin de fermentación, trasvasar y madurar hasta clarificar.",
+  "Solo adultos. Adaptación de método general, receta no probada por separado. Nunca cerrar herméticamente fermentación activa; embotellar solo tras confirmar su finalización."
+ ],
+ "blackberry-juice-wine": [
+  "Vino de zumo de mora",
+  "4 l de zumo de mora pasteurizado sin conservantes; levadura de vino y nutriente según instrucciones; azúcar según densímetro.",
+  "Desinfectar equipo; comprobar densidad y acidez, ajustar azúcar si hace falta a SG 1,085–1,090; ajustar acidez según fuente.|Añadir levadura y nutriente; colocar válvula de fermentación.|Controlar densidad y temperatura específica de levadura; trasvasar bajo válvula según fuente.|Tras confirmar fin de fermentación, trasvasar y madurar hasta clarificar.",
+  "Solo adultos. Adaptación de método general, receta no probada por separado. Nunca cerrar herméticamente fermentación activa; embotellar solo tras confirmar su finalización."
+ ],
+ "kiwi-jam-fridge": [
+  "Mermelada de kiwi refrigerada",
+  "500 g de kiwis pelados, 250 g de azúcar, 50 ml de agua.",
+  "Lavar y picar fruta o tallos preparados.|Mezclar con azúcar y agua.|Cocinar a fuego lento 20–30 min hasta espesar, removiendo.|Enfriar rápidamente.",
+  "Refrigerar a ≤4 °C hasta 3 días o congelar. No preparar como conserva."
+ ],
+ "nectarine-jam-fridge": [
+  "Mermelada de nectarina refrigerada",
+  "500 g de nectarinas deshuesadas, 250 g de azúcar, 50 ml de agua.",
+  "Lavar y picar fruta o tallos preparados.|Mezclar con azúcar y agua.|Cocinar a fuego lento 20–30 min hasta espesar, removiendo.|Enfriar rápidamente.",
+  "Refrigerar a ≤4 °C hasta 3 días o congelar. No preparar como conserva."
+ ],
+ "lemon-jam-fridge": [
+  "Mermelada de limón refrigerada",
+  "500 g de pulpa de limón sin semillas, 250 g de azúcar, 50 ml de agua.",
+  "Lavar y picar fruta o tallos preparados.|Mezclar con azúcar y agua.|Cocinar a fuego lento 20–30 min hasta espesar, removiendo.|Enfriar rápidamente.",
+  "Refrigerar a ≤4 °C hasta 3 días o congelar. No preparar como conserva."
+ ],
+ "strawberry-rhubarb-jam": [
+  "Mermelada de fresa y ruibarbo refrigerada",
+  "500 g de fresas y tallos de ruibarbo (250 g de cada uno; desechar hojas), 250 g de azúcar, 50 ml de agua.",
+  "Lavar y picar fruta o tallos preparados.|Mezclar con azúcar y agua.|Cocinar a fuego lento 20–30 min hasta espesar, removiendo.|Enfriar rápidamente.",
+  "Refrigerar a ≤4 °C hasta 3 días o congelar. No preparar como conserva."
+ ],
+ "zucchini-relish": [
+  "Relish de calabacín",
+  "300 g de calabacines, 80 g de cebolla, 60 ml de vinagre al 5 %, 40 g de azúcar, 3 g de sal",
+  "Lavar, limpiar y picar finamente ingredientes.|Mezclar y cocinar a fuego lento 25–30 min, removiendo.|Pasar a recipiente limpio y enfriar rápidamente.",
+  "Refrigerar a ≤4 °C hasta 2 días o congelar. No preparar como conserva."
+ ],
+ "tomato-pepper-sauce": [
+  "Salsa de tomate y pimiento",
+  "350 g de tomates, 150 g de pimientos dulces, 10 ml de aceite, 3 g de sal",
+  "Lavar, limpiar y picar finamente ingredientes.|Mezclar y cocinar a fuego lento 25–30 min, removiendo.|Pasar a recipiente limpio y enfriar rápidamente.",
+  "Refrigerar a ≤4 °C hasta 2 días o congelar. No preparar como conserva."
+ ],
+ "pineapple-chutney": [
+  "Chutney de piña",
+  "400 g de piña pelada, 60 g de cebolla, 60 ml de vinagre al 5 %, 40 g de azúcar, 5 g de jengibre",
+  "Lavar, limpiar y picar finamente ingredientes.|Mezclar y cocinar a fuego lento 25–30 min, removiendo.|Pasar a recipiente limpio y enfriar rápidamente.",
+  "Refrigerar a ≤4 °C hasta 2 días o congelar. No preparar como conserva."
+ ],
+ "strawberry-infusion": [
+  "Licor de fresa",
+  "250 g de fresas sin tallos, 500 ml de vodka apto para consumo al 40 %, 30 g de azúcar.",
+  "Lavar fruta, cortar o triturar.|Poner en tarro limpio con vodka y azúcar.|Refrigerar 7 días, removiendo periódicamente.|Colar en botella limpia.",
+  "Solo adultos. Conservar refrigerado; no para almacenamiento prolongado. Grado alcohólico final desconocido."
+ ],
+ "quince-infusion": [
+  "Licor de membrillo",
+  "250 g de membrillos sin corazón, 500 ml de vodka apto para consumo al 40 %, 30 g de azúcar.",
+  "Lavar fruta, cortar o triturar.|Poner en tarro limpio con vodka y azúcar.|Refrigerar 7 días, removiendo periódicamente.|Colar en botella limpia.",
+  "Solo adultos. Conservar refrigerado; no para almacenamiento prolongado. Grado alcohólico final desconocido."
+ ],
+ "cranberry-infusion": [
+  "Licor de arándanos rojos",
+  "250 g de arándanos rojos, 500 ml de vodka apto para consumo al 40 %, 30 g de azúcar.",
+  "Lavar fruta, cortar o triturar.|Poner en tarro limpio con vodka y azúcar.|Refrigerar 7 días, removiendo periódicamente.|Colar en botella limpia.",
+  "Solo adultos. Conservar refrigerado; no para almacenamiento prolongado. Grado alcohólico final desconocido."
  ]
 };
