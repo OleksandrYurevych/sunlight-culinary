@@ -1,4 +1,4 @@
-/* Hungarian translation in progress: 120/200 recipes. Not enabled in language menu. */
+/* Complete Hungarian translation: 200 recipes. */
 window.SUNLIGHT_PRESERVES_HU={
  "canned-dill": [
   "Kapros uborka befőzve",
@@ -719,5 +719,485 @@ window.SUNLIGHT_PRESERVES_HU={
   "400 g kimagozott őszibarack, 60 g hagyma, 60 ml 5%-os ecet, 40 g cukor, 5 g gyömbér",
   "Mossa meg és aprítsa fel a gyümölcsöt; távolítsa el a magházat vagy a magokat.|Keverje össze az összes hozzávalót és kis lángon főzze 25–30 percig.|Tiszta edényben gyorsan hűtse le.",
   "2 órán belül hűtse le legfeljebb 4 °C-ra; 2 napon belül fogyassza el vagy fagyassza le. Ne tegye el befőttként."
+ ],
+ "canned-tomato-juice": [
+  "Paradicsomlé befőzve",
+  "Érett paradicsom; pint üvegenként 1 evőkanál palackozott citromlé vagy ¼ teáskanál citromsav; quart üvegenként 2 evőkanál vagy ½ teáskanál.",
+  "Mossa meg, aprítsa fel és törje össze a paradicsomot; forralja fel és kis lángon főzze 5 percig.|Passzírozza át, távolítsa el a magokat és héjakat, majd forralja fel újra a levet.|Savanyítsa az egyes üvegeket, töltse meg forró lével ½ hüvelyk szabad helyet hagyva.|Forrásban lévő vízben hőkezelje.",
+  "Pint: 35/40/45/50 perc; quart: 40/45/50/55 perc 0–1000 / 1001–3000 / 3001–6000 / 6000 láb feletti magasságban. Soha ne hagyja ki a savanyítást. Ellenőrizze a zárást."
+ ],
+ "canned-grape-juice": [
+  "Szőlőlé befőzve",
+  "Kb. 3½ lb érett szőlő 1 quart léhez; víz a felöntéshez, cukor opcionális.",
+  "Mossa meg, szemezze le és törje össze a szőlőt, öntse fel forró vízzel; kis lángon főzze 10 percig.|Szűrje le, hűtse 24–48 órán át, majd öntse le a tiszta levet.|Ízlés szerint édesítse, forralja fel és töltse forró steril üvegekbe ¼ hüvelyk szabad helyet hagyva.|Forrásban lévő vízben hőkezelje.",
+  "Pint/quart: 5/10/15 perc 0–1000 / 1001–6000 / 6000 láb feletti magasságban. Ellenőrizze a zárást."
+ ],
+ "canned-pickled-beets": [
+  "Savanyított cékla befőzve",
+  "7 lb cékla (2–2½ hüvelyk átmérőjű), 4 amerikai csésze 5%-os ecet, 2 csésze víz, 2 csésze cukor, 1½ teáskanál befőzősó, 2 fahéjrúd, 12 szegfűszeg, opcionálisan 4–6 hagyma.",
+  "Főzze a céklát 25–30 percig, öntse ki a főzővizet; hűtse le, hámozza meg és vágja ¼ hüvelyk vastag szeletekre.|Forralja fel az ecetet, friss vizet, sót, cukrot és a fűszerzacskót.|Adja hozzá a céklát és a szeletelt hagymát; kis lángon főzze 5 percig és vegye ki a zacskót.|Töltse az üvegekbe a céklát és a felöntőlevet, ½ hüvelyk szabad helyet hagyva; forrásban lévő vízben hőkezelje.",
+  "Pint/quart: 30/35/40/45 perc 0–1000 / 1001–3000 / 3001–6000 / 6000 láb feletti magasságban. Ne változtassa meg az ecet és a víz arányát."
+ ],
+ "canned-rhubarb": [
+  "Párolt rebarbara befőzve",
+  "½ amerikai csésze cukor 1 quart aprított rebarbara-levélnyélhez. A leveleket dobja ki.",
+  "Mossa meg a megtisztított levélnyeleket és vágja ½–1 hüvelykes darabokra.|Keverje össze a cukorral, amíg levet ereszt.|Lassan forralja fel és azonnal töltse forró üvegekbe ½ hüvelyk szabad helyet hagyva.|Zárja le és forrásban lévő vízben hőkezelje.",
+  "Pint/quart: 15/20/25 perc 0–1000 / 1001–6000 / 6000 láb feletti magasságban. Ellenőrizze a zárást."
+ ],
+ "canned-whole-grapes": [
+  "Egész szőlő befőzve",
+  "Kb. 2 lb kemény, éretlen szőlő egy quart üveghez; könnyű szirup (5¾ amerikai csésze víz és 1½ csésze cukor).",
+  "Szemezze le és mossa meg a szőlőt.|Készítsen forró szirupot.|Blansírozza a szőlőt 30 másodpercig, csepegtesse le; töltse meg az üvegeket szőlővel és sziruppal 1 hüvelyk szabad helyet hagyva.|Forrásban lévő vízben hőkezelje.",
+  "Pint/quart: 10/15/15/20 perc 0–1000 / 1001–3000 / 3001–6000 / 6000 láb feletti magasságban. Csak forró töltés. Ellenőrizze a zárást."
+ ],
+ "raspberry-juice-wine": [
+  "Bor málnaléből",
+  "4 l tartósítószer nélküli pasztőrözött málnalé; borélesztő és élesztőtáp az útmutató szerint; cukor a sűrűségmérő alapján.",
+  "Fertőtlenítse a felszerelést; mérje meg a sűrűséget és a savasságot, szükség esetén cukorral állítsa be 1,085–1,090 SG-re; a savasságot a forrás szerint állítsa be.|Adja hozzá az élesztőt és az élesztőtápot; helyezze fel a kotyogót.|Figyelje a sűrűséget és az élesztőnek megfelelő hőmérsékletet; a forrás szerint fejtse át kotyogóval ellátott edénybe.|Az erjedés befejezésének igazolása után fejtse le és érlelje tisztulásig.",
+  "Csak felnőtteknek. Általános módszer módosítása, önállóan nem ellenőrzött recept. Aktív erjedés közben soha ne zárja le légmentesen; csak az erjedés végének igazolása után palackozza."
+ ],
+ "blueberry-juice-wine": [
+  "Bor áfonyaléből",
+  "4 l tartósítószer nélküli pasztőrözött áfonyalé; borélesztő és élesztőtáp az útmutató szerint; cukor a sűrűségmérő alapján.",
+  "Fertőtlenítse a felszerelést; mérje meg a sűrűséget és a savasságot, szükség esetén cukorral állítsa be 1,085–1,090 SG-re; a savasságot a forrás szerint állítsa be.|Adja hozzá az élesztőt és az élesztőtápot; helyezze fel a kotyogót.|Figyelje a sűrűséget és az élesztőnek megfelelő hőmérsékletet; a forrás szerint fejtse át kotyogóval ellátott edénybe.|Az erjedés befejezésének igazolása után fejtse le és érlelje tisztulásig.",
+  "Csak felnőtteknek. Általános módszer módosítása, önállóan nem ellenőrzött recept. Aktív erjedés közben soha ne zárja le légmentesen; csak az erjedés végének igazolása után palackozza."
+ ],
+ "plum-juice-wine": [
+  "Bor szilvaléből",
+  "4 l tartósítószer nélküli pasztőrözött szilvalé; borélesztő és élesztőtáp az útmutató szerint; cukor a sűrűségmérő alapján.",
+  "Fertőtlenítse a felszerelést; mérje meg a sűrűséget és a savasságot, szükség esetén cukorral állítsa be 1,085–1,090 SG-re; a savasságot a forrás szerint állítsa be.|Adja hozzá az élesztőt és az élesztőtápot; helyezze fel a kotyogót.|Figyelje a sűrűséget és az élesztőnek megfelelő hőmérsékletet; a forrás szerint fejtse át kotyogóval ellátott edénybe.|Az erjedés befejezésének igazolása után fejtse le és érlelje tisztulásig.",
+  "Csak felnőtteknek. Általános módszer módosítása, önállóan nem ellenőrzött recept. Aktív erjedés közben soha ne zárja le légmentesen; csak az erjedés végének igazolása után palackozza."
+ ],
+ "peach-juice-wine": [
+  "Bor őszibarackléből",
+  "4 l tartósítószer nélküli pasztőrözött őszibaracklé; borélesztő és élesztőtáp az útmutató szerint; cukor a sűrűségmérő alapján.",
+  "Fertőtlenítse a felszerelést; mérje meg a sűrűséget és a savasságot, szükség esetén cukorral állítsa be 1,085–1,090 SG-re; a savasságot a forrás szerint állítsa be.|Adja hozzá az élesztőt és az élesztőtápot; helyezze fel a kotyogót.|Figyelje a sűrűséget és az élesztőnek megfelelő hőmérsékletet; a forrás szerint fejtse át kotyogóval ellátott edénybe.|Az erjedés befejezésének igazolása után fejtse le és érlelje tisztulásig.",
+  "Csak felnőtteknek. Általános módszer módosítása, önállóan nem ellenőrzött recept. Aktív erjedés közben soha ne zárja le légmentesen; csak az erjedés végének igazolása után palackozza."
+ ],
+ "blackberry-juice-wine": [
+  "Bor szederléből",
+  "4 l tartósítószer nélküli pasztőrözött szederlé; borélesztő és élesztőtáp az útmutató szerint; cukor a sűrűségmérő alapján.",
+  "Fertőtlenítse a felszerelést; mérje meg a sűrűséget és a savasságot, szükség esetén cukorral állítsa be 1,085–1,090 SG-re; a savasságot a forrás szerint állítsa be.|Adja hozzá az élesztőt és az élesztőtápot; helyezze fel a kotyogót.|Figyelje a sűrűséget és az élesztőnek megfelelő hőmérsékletet; a forrás szerint fejtse át kotyogóval ellátott edénybe.|Az erjedés befejezésének igazolása után fejtse le és érlelje tisztulásig.",
+  "Csak felnőtteknek. Általános módszer módosítása, önállóan nem ellenőrzött recept. Aktív erjedés közben soha ne zárja le légmentesen; csak az erjedés végének igazolása után palackozza."
+ ],
+ "kiwi-jam-fridge": [
+  "Kivilekvár hűtőbe",
+  "500 g hámozott kivi, 250 g cukor, 50 ml víz.",
+  "Mossa meg és aprítsa fel az előkészített gyümölcsöt vagy levélnyeleket.|Keverje össze a cukorral és a vízzel.|Kevergetve, kis lángon főzze 20–30 percig, amíg besűrűsödik.|Gyorsan hűtse le.",
+  "Legfeljebb 4 °C-on tárolja legfeljebb 3 napig, vagy fagyassza le. Ne tegye el befőttként."
+ ],
+ "nectarine-jam-fridge": [
+  "Nektarinlekvár hűtőbe",
+  "500 g kimagozott nektarin, 250 g cukor, 50 ml víz.",
+  "Mossa meg és aprítsa fel az előkészített gyümölcsöt vagy levélnyeleket.|Keverje össze a cukorral és a vízzel.|Kevergetve, kis lángon főzze 20–30 percig, amíg besűrűsödik.|Gyorsan hűtse le.",
+  "Legfeljebb 4 °C-on tárolja legfeljebb 3 napig, vagy fagyassza le. Ne tegye el befőttként."
+ ],
+ "lemon-jam-fridge": [
+  "Citromlekvár hűtőbe",
+  "500 g mag nélküli citromhús, 250 g cukor, 50 ml víz.",
+  "Mossa meg és aprítsa fel az előkészített gyümölcsöt vagy levélnyeleket.|Keverje össze a cukorral és a vízzel.|Kevergetve, kis lángon főzze 20–30 percig, amíg besűrűsödik.|Gyorsan hűtse le.",
+  "Legfeljebb 4 °C-on tárolja legfeljebb 3 napig, vagy fagyassza le. Ne tegye el befőttként."
+ ],
+ "strawberry-rhubarb-jam": [
+  "Epres-rebarbarás lekvár hűtőbe",
+  "500 g eper és rebarbara-levélnyél (mindegyikből 250 g; a leveleket dobja ki), 250 g cukor, 50 ml víz.",
+  "Mossa meg és aprítsa fel az előkészített gyümölcsöt vagy levélnyeleket.|Keverje össze a cukorral és a vízzel.|Kevergetve, kis lángon főzze 20–30 percig, amíg besűrűsödik.|Gyorsan hűtse le.",
+  "Legfeljebb 4 °C-on tárolja legfeljebb 3 napig, vagy fagyassza le. Ne tegye el befőttként."
+ ],
+ "zucchini-relish": [
+  "Cukkinis relish",
+  "300 g cukkini, 80 g hagyma, 60 ml 5%-os ecet, 40 g cukor, 3 g só",
+  "Mossa meg, tisztítsa meg és aprítsa finomra a hozzávalókat.|Keverje össze és kevergetve, kis lángon főzze 25–30 percig.|Tegye tiszta edénybe és gyorsan hűtse le.",
+  "Legfeljebb 4 °C-on tárolja legfeljebb 2 napig, vagy fagyassza le. Ne tegye el befőttként."
+ ],
+ "tomato-pepper-sauce": [
+  "Paradicsomos-paprikás szósz",
+  "350 g paradicsom, 150 g édes paprika, 10 ml olaj, 3 g só",
+  "Mossa meg, tisztítsa meg és aprítsa finomra a hozzávalókat.|Keverje össze és kevergetve, kis lángon főzze 25–30 percig.|Tegye tiszta edénybe és gyorsan hűtse le.",
+  "Legfeljebb 4 °C-on tárolja legfeljebb 2 napig, vagy fagyassza le. Ne tegye el befőttként."
+ ],
+ "pineapple-chutney": [
+  "Ananászcsatni",
+  "400 g hámozott ananász, 60 g hagyma, 60 ml 5%-os ecet, 40 g cukor, 5 g gyömbér",
+  "Mossa meg, tisztítsa meg és aprítsa finomra a hozzávalókat.|Keverje össze és kevergetve, kis lángon főzze 25–30 percig.|Tegye tiszta edénybe és gyorsan hűtse le.",
+  "Legfeljebb 4 °C-on tárolja legfeljebb 2 napig, vagy fagyassza le. Ne tegye el befőttként."
+ ],
+ "strawberry-infusion": [
+  "Eperlikőr",
+  "250 g szár nélküli eper, 500 ml fogyasztásra alkalmas vodka (40%), 30 g cukor.",
+  "Mossa meg a gyümölcsöt, aprítsa fel vagy törje össze.|Tegye tiszta üvegbe a vodkával és a cukorral.|Hagyja 7 napig hűtőszekrényben, időnként keverje meg.|Szűrje tiszta palackba.",
+  "Csak felnőtteknek. Hűtőszekrényben tárolja, ne hosszú ideig. A végső alkoholtartalom nem ismert."
+ ],
+ "quince-infusion": [
+  "Birslikőr",
+  "250 g magház nélküli birs, 500 ml fogyasztásra alkalmas vodka (40%), 30 g cukor.",
+  "Mossa meg a gyümölcsöt, aprítsa fel vagy törje össze.|Tegye tiszta üvegbe a vodkával és a cukorral.|Hagyja 7 napig hűtőszekrényben, időnként keverje meg.|Szűrje tiszta palackba.",
+  "Csak felnőtteknek. Hűtőszekrényben tárolja, ne hosszú ideig. A végső alkoholtartalom nem ismert."
+ ],
+ "cranberry-infusion": [
+  "Tőzegáfonya-likőr",
+  "250 g tőzegáfonya, 500 ml fogyasztásra alkalmas vodka (40%), 30 g cukor.",
+  "Mossa meg a gyümölcsöt, aprítsa fel vagy törje össze.|Tegye tiszta üvegbe a vodkával és a cukorral.|Hagyja 7 napig hűtőszekrényben, időnként keverje meg.|Szűrje tiszta palackba.",
+  "Csak felnőtteknek. Hűtőszekrényben tárolja, ne hosszú ideig. A végső alkoholtartalom nem ismert."
+ ],
+ "canned-pickled-carrots": [
+  "Savanyított sárgarépa befőzve",
+  "2¾ lb hámozott sárgarépa; 5½ amerikai csésze 5%-os ecet, 1 csésze víz, 2 csésze cukor, 2 teáskanál befőzősó, 8 teáskanál mustármag, 4 teáskanál zellermag.",
+  "Vágja a megmosott sárgarépát ½ hüvelyk vastag karikákra.|Forralja az ecetet, vizet, cukrot és sót 3 percig; adja hozzá a sárgarépát és kis lángon főzze körülbelül 10 percig.|Minden forró pint üvegbe tegyen 2 teáskanál mustármagot és 1 teáskanál zellermagot; a sárgarépa fölött hagyjon 1 hüvelyk, a folyadék fölött ½ hüvelyk szabad helyet.|Zárja le befőzőfedővel és forrásban lévő vízben hőkezelje.",
+  "Pint: 15/20/25 perc 0–1000 / 1001–6000 / 6000 láb feletti magasságban. Ne változtassa meg az arányokat. 12–24 óra múlva ellenőrizze a zárást."
+ ],
+ "canned-bread-butter-cucumber": [
+  "Édes-savanyú uborka",
+  "6 lb savanyításra való uborka, 8 amerikai csésze szeletelt hagyma, ½ csésze befőzősó, 4 csésze 5%-os ecet, 4½ csésze cukor, 2 evőkanál mustármag, 1½ evőkanál zellermag, 1 evőkanál kurkuma.",
+  "Mossa meg, vágja le a virág felőli végeket és szeletelje 3/16 hüvelyk vastagra; keverje össze a hagymával és a sóval.|Fedje be jéggel, hűtse 3–4 órán át és csepegtesse le.|Forralja a többi hozzávalót 10 percig; adja hozzá a zöldséget, forralja fel újra és töltse üvegekbe a folyadékkal együtt, ½ hüvelyk szabad helyet hagyva.|Zárja le befőzőfedővel és forrásban lévő vízben hőkezelje.",
+  "Pint vagy quart: 10/15/20 perc 0–1000 / 1001–6000 / 6000 láb feletti magasságban. Ne változtassa meg az arányokat. 12–24 óra múlva ellenőrizze a zárást."
+ ],
+ "canned-bread-butter-zucchini": [
+  "Édes-savanyú cukkini",
+  "6 lb karcsú cukkini (1–1½ hüvelyk átmérőjű), 8 amerikai csésze szeletelt hagyma, ½ csésze befőzősó, 4 csésze 5%-os ecet, 4½ csésze cukor, 2 evőkanál mustármag, 1½ evőkanál zellermag, 1 evőkanál kurkuma.",
+  "Mossa meg, vágja le a virág felőli végeket és szeletelje 3/16 hüvelyk vastagra; keverje össze a hagymával és a sóval.|Fedje be jéggel, hűtse 3–4 órán át és csepegtesse le.|Forralja a többi hozzávalót 10 percig; adja hozzá a zöldséget, forralja fel újra és töltse üvegekbe a folyadékkal együtt, ½ hüvelyk szabad helyet hagyva.|Zárja le befőzőfedővel és forrásban lévő vízben hőkezelje.",
+  "Pint vagy quart: 10/15/20 perc 0–1000 / 1001–6000 / 6000 láb feletti magasságban. Ne változtassa meg az arányokat. 12–24 óra múlva ellenőrizze a zárást."
+ ],
+ "canned-pickled-cauliflower": [
+  "Savanyított karfiol befőzve",
+  "12 amerikai csésze karfiolrózsa (1–2 hüvelyk), 4 csésze 5%-os ecet, 2 csésze cukor, 2 csésze aprított hagyma, 1 csésze kockázott piros paprika, 2 evőkanál mustármag, 1 evőkanál zellermag, 1 teáskanál kurkuma, 1 teáskanál chilipehely; só a blansírozáshoz.",
+  "Mossa meg, tisztítsa meg és főzze 3 percig vízben, amelyhez amerikai gallononként 4 teáskanál befőzősót adott; szűrje le és hűtse le.|Kis lángon forralja az ecetet, cukrot, hagymát, paprikát és fűszereket 5 percig.|Ossza el a hagymát és paprikát az üvegekben; adja hozzá a zöldséget és a felöntőlevet, ½ hüvelyk szabad helyet hagyva.|Zárja le befőzőfedővel és forrásban lévő vízben hőkezelje.",
+  "Half-pint vagy pint: 10/15/20 perc 0–1000 / 1001–6000 / 6000 láb feletti magasságban. Ne változtassa meg az arányokat. 12–24 óra múlva ellenőrizze a zárást."
+ ],
+ "canned-pickled-brussels": [
+  "Savanyított kelbimbó befőzve",
+  "12 amerikai csésze apró kelbimbó, 4 csésze 5%-os ecet, 2 csésze cukor, 2 csésze aprított hagyma, 1 csésze kockázott piros paprika, 2 evőkanál mustármag, 1 evőkanál zellermag, 1 teáskanál kurkuma, 1 teáskanál chilipehely; só a blansírozáshoz.",
+  "Mossa meg, tisztítsa meg és főzze 4 percig vízben, amelyhez amerikai gallononként 4 teáskanál befőzősót adott; szűrje le és hűtse le.|Kis lángon forralja az ecetet, cukrot, hagymát, paprikát és fűszereket 5 percig.|Ossza el a hagymát és paprikát az üvegekben; adja hozzá a zöldséget és a felöntőlevet, ½ hüvelyk szabad helyet hagyva.|Zárja le befőzőfedővel és forrásban lévő vízben hőkezelje.",
+  "Half-pint vagy pint: 10/15/20 perc 0–1000 / 1001–6000 / 6000 láb feletti magasságban. Ne változtassa meg az arányokat. 12–24 óra múlva ellenőrizze a zárást."
+ ],
+ "canned-pickled-okra": [
+  "Kapros savanyított okra",
+  "7 lb apró okra, 6 kis chilipaprika, 4 teáskanál kapormag, 8–9 gerezd fokhagyma, ⅔ amerikai csésze befőzősó, 6 csésze víz, 6 csésze 5%-os ecet.",
+  "Mossa meg és tisztítsa meg az okrát.|Minden pint üvegbe tegyen egész hüvelyeket és egy gerezd fokhagymát, ½ hüvelyk szabad helyet hagyva.|Forralja fel a többi hozzávalót és töltse az üvegeket a perem alatt ½ hüvelykig.|Zárja le befőzőfedővel és forrásban lévő vízben hőkezelje.",
+  "Pint: 10/15/20 perc 0–1000 / 1001–6000 / 6000 láb feletti magasságban. Ne változtassa meg az arányokat. 12–24 óra múlva ellenőrizze a zárást."
+ ],
+ "canned-pickled-bell-peppers": [
+  "Savanyított édes paprika befőzve",
+  "7 lb édes paprika, 3½ amerikai csésze cukor, 3 csésze 5%-os ecet, 3 csésze víz, 9 gerezd fokhagyma, 4½ teáskanál befőzősó.",
+  "Mossa meg, távolítsa el a magházat és vágja csíkokra.|Forralja a cukrot, ecetet és vizet 1 percig; adja hozzá a paprikát és forralja fel újra.|Minden steril half-pint üvegbe tegyen ½ gerezd fokhagymát és ¼ teáskanál sót (pint esetén kétszer ennyit); töltse meg paprikával és felöntőlével, ½ hüvelyk szabad helyet hagyva.|Zárja le befőzőfedővel és forrásban lévő vízben hőkezelje.",
+  "Half-pint vagy pint: 5/10/15 perc 0–1000 / 1001–6000 / 6000 láb feletti magasságban. Ne változtassa meg az arányokat. 12–24 óra múlva ellenőrizze a zárást."
+ ],
+ "canned-pickled-hot-peppers": [
+  "Savanyított chilipaprika befőzve",
+  "4 lb chilipaprika és 3 lb édes paprika; 5 amerikai csésze 5%-os ecet, 1 csésze víz, 4 teáskanál befőzősó, 2 evőkanál cukor, 2 gerezd fokhagyma.",
+  "Viseljen kesztyűt; mossa meg a paprikákat, a kisebbeket 2–4 helyen vágja be, a nagyokat negyedelje.|Süsse 400 °F-on 6–8 percig, amíg a héj felhólyagosodik; hűtse le, hámozza meg és lapítsa ki a kisebb paprikákat. Töltse üvegekbe ½ hüvelyk szabad helyet hagyva.|Kis lángon főzze a többi hozzávalót 10 percig, vegye ki a fokhagymát, és töltse fel forró lével a perem alatt ½ hüvelykig.|Zárja le befőzőfedővel és forrásban lévő vízben hőkezelje.",
+  "Half-pint vagy pint: 10/15/20 perc 0–1000 / 1001–6000 / 6000 láb feletti magasságban. Ne változtassa meg az arányokat. 12–24 óra múlva ellenőrizze a zárást."
+ ],
+ "crock-red-cabbage": [
+  "Erjesztett vöröskáposzta edényben",
+  "500 g vöröskáposzta; 2¼ amerikai teáskanál befőzősó; kotyogó, nehezék és pH-mérő.",
+  "Mossa meg és gyalulja vagy reszelje finomra a hozzávalókat.|Gyúrja össze a sóval, amíg levet ereszt; tömörítse tiszta, élelmiszerbiztos edénybe.|Nehezékkel tartsa a lé alatt; szükség esetén adjon hozzá 2%-os sóoldatot (20 g só literenként). Helyezze fel a kotyogót, tartsa sötétben 20–22 °C-on.|Figyelje a pH-t és a lé alatti állapotot; általában 3–4 hét, a buborékképződés megszűnésekor és pH ≤4,6 értéknél kész.",
+  "Az általános száraz sózási módszer módosítása, önállóan nem ellenőrzött. Elkészítés előtt használjon ellenőrzött receptet. Hűtse legfeljebb 4 °C-on. Ne tegye el befőttként. A penészes, nyálkás vagy kellemetlen szagú adagokat dobja ki."
+ ],
+ "crock-cabbage-carrot": [
+  "Erjesztett káposzta sárgarépával edényben",
+  "450 g káposzta, 50 g sárgarépa; 2¼ amerikai teáskanál befőzősó; kotyogó, nehezék és pH-mérő.",
+  "Mossa meg és gyalulja vagy reszelje finomra a hozzávalókat.|Gyúrja össze a sóval, amíg levet ereszt; tömörítse tiszta, élelmiszerbiztos edénybe.|Nehezékkel tartsa a lé alatt; szükség esetén adjon hozzá 2%-os sóoldatot (20 g só literenként). Helyezze fel a kotyogót, tartsa sötétben 20–22 °C-on.|Figyelje a pH-t és a lé alatti állapotot; általában 3–4 hét, a buborékképződés megszűnésekor és pH ≤4,6 értéknél kész.",
+  "Az általános száraz sózási módszer módosítása, önállóan nem ellenőrzött. Elkészítés előtt használjon ellenőrzött receptet. Hűtse legfeljebb 4 °C-on. Ne tegye el befőttként. A penészes, nyálkás vagy kellemetlen szagú adagokat dobja ki."
+ ],
+ "crock-cabbage-apple": [
+  "Erjesztett káposzta almával edényben",
+  "450 g káposzta, 50 g magház nélküli alma; 2¼ amerikai teáskanál befőzősó; kotyogó, nehezék és pH-mérő.",
+  "Mossa meg és gyalulja vagy reszelje finomra a hozzávalókat.|Gyúrja össze a sóval, amíg levet ereszt; tömörítse tiszta, élelmiszerbiztos edénybe.|Nehezékkel tartsa a lé alatt; szükség esetén adjon hozzá 2%-os sóoldatot (20 g só literenként). Helyezze fel a kotyogót, tartsa sötétben 20–22 °C-on.|Figyelje a pH-t és a lé alatti állapotot; általában 3–4 hét, a buborékképződés megszűnésekor és pH ≤4,6 értéknél kész.",
+  "Az általános száraz sózási módszer módosítása, önállóan nem ellenőrzött. Elkészítés előtt használjon ellenőrzött receptet. Hűtse legfeljebb 4 °C-on. Ne tegye el befőttként. A penészes, nyálkás vagy kellemetlen szagú adagokat dobja ki."
+ ],
+ "crock-cabbage-kohlrabi": [
+  "Erjesztett káposzta karalábéval edényben",
+  "400 g káposzta, 100 g karalábé; 2¼ amerikai teáskanál befőzősó; kotyogó, nehezék és pH-mérő.",
+  "Mossa meg és gyalulja vagy reszelje finomra a hozzávalókat.|Gyúrja össze a sóval, amíg levet ereszt; tömörítse tiszta, élelmiszerbiztos edénybe.|Nehezékkel tartsa a lé alatt; szükség esetén adjon hozzá 2%-os sóoldatot (20 g só literenként). Helyezze fel a kotyogót, tartsa sötétben 20–22 °C-on.|Figyelje a pH-t és a lé alatti állapotot; általában 3–4 hét, a buborékképződés megszűnésekor és pH ≤4,6 értéknél kész.",
+  "Az általános száraz sózási módszer módosítása, önállóan nem ellenőrzött. Elkészítés előtt használjon ellenőrzött receptet. Hűtse legfeljebb 4 °C-on. Ne tegye el befőttként. A penészes, nyálkás vagy kellemetlen szagú adagokat dobja ki."
+ ],
+ "fermented-grated-carrot": [
+  "Erjesztett reszelt sárgarépa",
+  "500 g sárgarépa; 2¼ amerikai teáskanál befőzősó; kotyogó, nehezék és pH-mérő.",
+  "Mossa meg és gyalulja vagy reszelje finomra a hozzávalókat.|Gyúrja össze a sóval, amíg levet ereszt; tömörítse tiszta, élelmiszerbiztos edénybe.|Nehezékkel tartsa a lé alatt; szükség esetén adjon hozzá 2%-os sóoldatot (20 g só literenként). Helyezze fel a kotyogót, tartsa sötétben 20–22 °C-on.|Figyelje a pH-t és a lé alatti állapotot; általában 3–4 hét, a buborékképződés megszűnésekor és pH ≤4,6 értéknél kész.",
+  "Az általános száraz sózási módszer módosítása, önállóan nem ellenőrzött. Elkészítés előtt használjon ellenőrzött receptet. Hűtse legfeljebb 4 °C-on. Ne tegye el befőttként. A penészes, nyálkás vagy kellemetlen szagú adagokat dobja ki."
+ ],
+ "fermented-red-white-cabbage": [
+  "Erjesztett fehér- és vöröskáposzta",
+  "250 g fehér- és 250 g vöröskáposzta; 2¼ amerikai teáskanál befőzősó; kotyogó, nehezék és pH-mérő.",
+  "Mossa meg és gyalulja vagy reszelje finomra a hozzávalókat.|Gyúrja össze a sóval, amíg levet ereszt; tömörítse tiszta, élelmiszerbiztos edénybe.|Nehezékkel tartsa a lé alatt; szükség esetén adjon hozzá 2%-os sóoldatot (20 g só literenként). Helyezze fel a kotyogót, tartsa sötétben 20–22 °C-on.|Figyelje a pH-t és a lé alatti állapotot; általában 3–4 hét, a buborékképződés megszűnésekor és pH ≤4,6 értéknél kész.",
+  "Az általános száraz sózási módszer módosítása, önállóan nem ellenőrzött. Elkészítés előtt használjon ellenőrzött receptet. Hűtse legfeljebb 4 °C-on. Ne tegye el befőttként. A penészes, nyálkás vagy kellemetlen szagú adagokat dobja ki."
+ ],
+ "fermented-turnip-carrot": [
+  "Erjesztett tarlórépa sárgarépával",
+  "300 g tarlórépa, 200 g sárgarépa; 2¼ amerikai teáskanál befőzősó; kotyogó, nehezék és pH-mérő.",
+  "Mossa meg és gyalulja vagy reszelje finomra a hozzávalókat.|Gyúrja össze a sóval, amíg levet ereszt; tömörítse tiszta, élelmiszerbiztos edénybe.|Nehezékkel tartsa a lé alatt; szükség esetén adjon hozzá 2%-os sóoldatot (20 g só literenként). Helyezze fel a kotyogót, tartsa sötétben 20–22 °C-on.|Figyelje a pH-t és a lé alatti állapotot; általában 3–4 hét, a buborékképződés megszűnésekor és pH ≤4,6 értéknél kész.",
+  "Az általános száraz sózási módszer módosítása, önállóan nem ellenőrzött. Elkészítés előtt használjon ellenőrzött receptet. Hűtse legfeljebb 4 °C-on. Ne tegye el befőttként. A penészes, nyálkás vagy kellemetlen szagú adagokat dobja ki."
+ ],
+ "fermented-cabbage-ginger": [
+  "Erjesztett káposzta gyömbérrel",
+  "495 g káposzta, 5 g gyömbér; 2¼ amerikai teáskanál befőzősó; kotyogó, nehezék és pH-mérő.",
+  "Mossa meg és gyalulja vagy reszelje finomra a hozzávalókat.|Gyúrja össze a sóval, amíg levet ereszt; tömörítse tiszta, élelmiszerbiztos edénybe.|Nehezékkel tartsa a lé alatt; szükség esetén adjon hozzá 2%-os sóoldatot (20 g só literenként). Helyezze fel a kotyogót, tartsa sötétben 20–22 °C-on.|Figyelje a pH-t és a lé alatti állapotot; általában 3–4 hét, a buborékképződés megszűnésekor és pH ≤4,6 értéknél kész.",
+  "Az általános száraz sózási módszer módosítása, önállóan nem ellenőrzött. Elkészítés előtt használjon ellenőrzött receptet. Hűtse legfeljebb 4 °C-on. Ne tegye el befőttként. A penészes, nyálkás vagy kellemetlen szagú adagokat dobja ki."
+ ],
+ "apricot-juice-wine": [
+  "Bor sárgabarackléből",
+  "4 l tartósítószer nélküli pasztőrözött sárgabaracklé; borélesztő és élesztőtáp az útmutató szerint; cukor a sűrűségmérő alapján.",
+  "Fertőtlenítse a felszerelést, mérje meg a savasságot és a sűrűséget; a forrás szerint állítsa be a célértéket 1,085–1,090 SG-re.|Adja hozzá az élesztőt és az élesztőtápot, helyezze fel a kotyogót.|Figyelje a sűrűséget és az élesztőnek megfelelő hőmérsékletet; fejtse le a forrás szerint.|Az erjedés befejezésének igazolása után fejtse le és érlelje tisztulásig.",
+  "Csak felnőtteknek. Általános módszer módosítása, önállóan nem ellenőrzött recept. Aktív erjedés közben soha ne zárja le gázkivezetés nélkül."
+ ],
+ "cranberry-juice-wine": [
+  "Bor tőzegáfonyaléből",
+  "4 l tartósítószer nélküli pasztőrözött tőzegáfonyalé; borélesztő és élesztőtáp az útmutató szerint; cukor a sűrűségmérő alapján.",
+  "Fertőtlenítse a felszerelést, mérje meg a savasságot és a sűrűséget; a forrás szerint állítsa be a célértéket 1,085–1,090 SG-re.|Adja hozzá az élesztőt és az élesztőtápot, helyezze fel a kotyogót.|Figyelje a sűrűséget és az élesztőnek megfelelő hőmérsékletet; fejtse le a forrás szerint.|Az erjedés befejezésének igazolása után fejtse le és érlelje tisztulásig.",
+  "Csak felnőtteknek. Általános módszer módosítása, önállóan nem ellenőrzött recept. Aktív erjedés közben soha ne zárja le gázkivezetés nélkül."
+ ],
+ "plain-kombucha": [
+  "Fekete teás kombucha",
+  "1 amerikai gallon szűrt víz, 4–8 filter fekete tea, 1 csésze cukor, 1–2 csésze érett indító kombucha, 1 SCOBY.",
+  "Áztassa a teát 10 percig, vegye ki a filtereket, oldja fel a cukrot és hűtse le.|Tiszta, élelmiszerbiztos edénybe adja a SCOBY-t és az indítófolyadékot.|Fedje le tiszta kendővel; erjessze 7–14 napig 18–26 °C-on, figyelje a savasságot.|Töltse tiszta edényekbe, és azonnal hűtse le másodlagos szénsavasítás nélkül.",
+  "Alkoholt tartalmazhat. Penész esetén dobja ki az egész adagot. Hűtőszekrényben tárolja."
+ ],
+ "baechu-kimchi": [
+  "Kínai kelből készült kimcsi",
+  "6–8 lb kínai kel, 1½ amerikai csésze durva jódozatlan só, 1 gallon és ½ csésze víz, 2 evőkanál ragacsos rizsliszt, 1–10 gerezd fokhagyma, 3 szelet gyömbér, 1 csésze koreai chilipor, 1–1½ lb jégcsapretek, 10 újhagyma; opcionálisan ázsiai körte és 1 teáskanál halszósz.",
+  "Vágja a káposztát 2 hüvelykes darabokra, merítse 1 gallon vízben feloldott ½ csésze sóba, csepegtesse le; dörzsölje bele a maradék sót és hagyja állni 3–6 órán át.|Öblítse le 3–4 alkalommal és csepegtesse 30 percig. Főzze meg a rizslisztet ½ csésze vízben, hűtse le, adja hozzá a fűszereket és a csíkokra vágott zöldséget.|Keverje össze a káposztával, töltse a tiszta edényt kétharmadáig; biztosítsa a gáz távozását.|Erjessze körülbelül 20 °C-on 1–2 napig vagy hűtőszekrényben 3–4 napig; ellenőrizze, hogy pH ≤4,6.",
+  "Legfeljebb 4 °C-on tárolja; lehetőleg 2 héten belül fogyassza el. Penész esetén dobja ki. Kövesse a forrás teljes útmutatóját."
+ ],
+ "canned-asparagus": [
+  "Savanyított spárga",
+  "10 lb spárga, 6 nagy gerezd fokhagyma, 4½–4½ amerikai csésze víz és 5%-os ecet, ½ csésze befőzősó, 3 teáskanál kapormag; opcionálisan 6 kis chilipaprika.",
+  "Mossa meg és vágja rövidebbre a hajtásokat, hogy beleférjenek az üvegekbe. Mind a hat forró, széles szájú pint üvegbe tegyen egy gerezd fokhagymát.|Töltse meg spárgával, forralja fel a többi hozzávalót, ossza el az opcionális paprikákat és öntse rá a forró levet ½ hüvelyk szabad helyet hagyva.|Távolítsa el a buborékokat, törölje le a peremet, zárja le fedővel és forrásban lévő vízben hőkezelje.",
+  "Pint: 10/15/20 perc 0–1000 / 1001–6000 / 6000 láb feletti magasságban. 12–24 óra múlva ellenőrizze a zárást; ne változtassa meg az arányokat."
+ ],
+ "canned-dilled-green-beans": [
+  "Kapros savanyított zöldbab",
+  "4 lb zöld babhüvely, 8–16 kaporvirágzat, ½ amerikai csésze befőzősó, 4 csésze 5%-os ecet, 4 csésze víz; opcionálisan 8 gerezd fokhagyma és 1 teáskanál chilipehely.",
+  "Mossa meg, tisztítsa meg és vágja a hüvelyeket 4 hüvelyk hosszúra.|Minden steril pint üvegbe tegyen 1–2 kaporvirágzatot és opcionálisan egy gerezd fokhagymát; a hüvelyeket állítsa függőlegesen.|Forralja fel a vizet, ecetet, sót és chilit; öntse rá, hagyjon ½ hüvelyk szabad helyet, zárja le és forrásban lévő vízben hőkezelje.",
+  "Pint: 5/10/15 perc 0–1000 / 1001–6000 / 6000 láb feletti magasságban. 12–24 óra múlva ellenőrizze a zárást; ne változtassa meg az arányokat."
+ ],
+ "canned-dilled-yellow-beans": [
+  "Kapros savanyított sárgabab",
+  "4 lb sárga babhüvely, 8–16 kaporvirágzat, ½ amerikai csésze befőzősó, 4 csésze 5%-os ecet, 4 csésze víz; opcionálisan 8 gerezd fokhagyma és 1 teáskanál chilipehely.",
+  "Mossa meg, tisztítsa meg és vágja a hüvelyeket 4 hüvelyk hosszúra.|Minden steril pint üvegbe tegyen 1–2 kaporvirágzatot és opcionálisan egy gerezd fokhagymát; a hüvelyeket állítsa függőlegesen.|Forralja fel a vizet, ecetet, sót és chilit; öntse rá, hagyjon ½ hüvelyk szabad helyet, zárja le és forrásban lévő vízben hőkezelje.",
+  "Pint: 5/10/15 perc 0–1000 / 1001–6000 / 6000 láb feletti magasságban. 12–24 óra múlva ellenőrizze a zárást; ne változtassa meg az arányokat."
+ ],
+ "canned-mixed-pickled-vegetables": [
+  "Vegyes savanyúság befőzve",
+  "4 lb uborka, 2 lb apró hagyma, 4 amerikai csésze szárzeller, 2–2 csésze sárgarépa, piros paprika és karfiol; 5 csésze 5%-os ecet, ¼ csésze kész mustár, ½ csésze befőzősó, 3½ csésze cukor, 3 evőkanál zellermag, 2 evőkanál mustármag, ½–½ teáskanál szegfűszeg és kurkuma.",
+  "Készítse elő a zöldségeket a forrás szerinti méretre, keverje össze és hűtse jég alatt 3–4 órán át.|Forralja fel az ecetet, mustárt, sót, cukrot és fűszereket; csepegtesse le a zöldséget, adja a léhez és lassan forralja fel újra.|Válassza külön a zöldséget és tartsa meg a levet. Töltse a steril pint vagy tiszta quart üvegeket zöldséggel és folyadékkal, ½ hüvelyk szabad helyet hagyva.|Zárja le befőzőfedővel és forrásban lévő vízben hőkezelje.",
+  "Pint: 5/10/15 perc; quart: 10/15/20 perc 0–1000 / 1001–6000 / 6000 láb feletti magasságban. 12–24 óra múlva ellenőrizze a zárást; ne változtassa meg az arányokat."
+ ],
+ "canned-three-bean-salad": [
+  "Savanyított háromhüvelyes-saláta",
+  "1½ amerikai csésze blansírozott babhüvely, 1½ csésze lecsepegtetett konzerv vörösbab, 1 csésze lecsepegtetett konzerv csicseriborsó, ½–½ csésze hagyma, zeller, zöld paprika és 5%-os ecet, ¼ csésze palackozott citromlé, ¾ csésze cukor, ¼ csésze olaj, ½ teáskanál befőzősó, 1¼ csésze víz.",
+  "Vágja a hüvelyeket 1–2 hüvelykes darabokra, blansírozza 3 percig és hűtse le; a vörösbabot öblítse le és csepegtesse le.|Forralja fel az ecetet, citromlevet, cukrot és vizet; vegye le a tűzről és keverje bele az olajat és sót.|Adja hozzá a zöldségeket és hüvelyeseket, forralja fel gyengén; pácolja hűtőszekrényben 12–14 órán át és forralja fel újra.|Töltse a tiszta üvegeket zöldséggel és forró folyadékkal ½ hüvelyk szabad helyet hagyva; forrásban lévő vízben hőkezelje.",
+  "Half-pint vagy pint: 15/20/25 perc 0–1000 / 1001–6000 / 6000 láb feletti magasságban. 12–24 óra múlva ellenőrizze a zárást; ne változtassa meg az arányokat."
+ ],
+ "crock-cabbage-caraway": [
+  "Erjesztett káposzta köménnyel edényben",
+  "500 g káposzta, 1 teáskanál kömény; 2 amerikai teáskanál befőzősó; kotyogó, nehezék és pH-mérő.",
+  "Mossa meg és gyalulja vagy reszelje finomra a zöldséget; adja hozzá a sót és a megadott fűszereket.|Gyúrja, amíg levet ereszt, majd tömörítse tiszta, élelmiszerbiztos edénybe.|Nehezékkel tartsa 1–2 hüvelykkel a lé alatt; szükség esetén pótolja 2%-os sóoldattal (20 g só literenként).|Helyezze fel a kotyogót és tartsa sötétben 20–22 °C-on, figyelje a pH-t és a lé alatti állapotot. Általában 3–4 hét: csak pH ≤4,6 és a buborékképződés megszűnése után fejezze be.",
+  "Az UMN általános ajánlásainak módosítása, önállóan nem ellenőrzött. Elkészítés előtt használjon ellenőrzött receptet. Hűtse legfeljebb 4 °C-on; ne tegye el befőttként. A penészes, nyálkás vagy kellemetlen szagú adagokat dobja ki."
+ ],
+ "crock-cabbage-dill": [
+  "Erjesztett káposzta kaporral edényben",
+  "500 g káposzta, 1 teáskanál kapormag; 2 amerikai teáskanál befőzősó; kotyogó, nehezék és pH-mérő.",
+  "Mossa meg és gyalulja vagy reszelje finomra a zöldséget; adja hozzá a sót és a megadott fűszereket.|Gyúrja, amíg levet ereszt, majd tömörítse tiszta, élelmiszerbiztos edénybe.|Nehezékkel tartsa 1–2 hüvelykkel a lé alatt; szükség esetén pótolja 2%-os sóoldattal (20 g só literenként).|Helyezze fel a kotyogót és tartsa sötétben 20–22 °C-on, figyelje a pH-t és a lé alatti állapotot. Általában 3–4 hét: csak pH ≤4,6 és a buborékképződés megszűnése után fejezze be.",
+  "Az UMN általános ajánlásainak módosítása, önállóan nem ellenőrzött. Elkészítés előtt használjon ellenőrzött receptet. Hűtse legfeljebb 4 °C-on; ne tegye el befőttként. A penészes, nyálkás vagy kellemetlen szagú adagokat dobja ki."
+ ],
+ "crock-cabbage-juniper": [
+  "Erjesztett káposzta borókával edényben",
+  "500 g káposzta, 3 ehető borókabogyó; 2 amerikai teáskanál befőzősó; kotyogó, nehezék és pH-mérő.",
+  "Mossa meg és gyalulja vagy reszelje finomra a zöldséget; adja hozzá a sót és a megadott fűszereket.|Gyúrja, amíg levet ereszt, majd tömörítse tiszta, élelmiszerbiztos edénybe.|Nehezékkel tartsa 1–2 hüvelykkel a lé alatt; szükség esetén pótolja 2%-os sóoldattal (20 g só literenként).|Helyezze fel a kotyogót és tartsa sötétben 20–22 °C-on, figyelje a pH-t és a lé alatti állapotot. Általában 3–4 hét: csak pH ≤4,6 és a buborékképződés megszűnése után fejezze be.",
+  "Az UMN általános ajánlásainak módosítása, önállóan nem ellenőrzött. Elkészítés előtt használjon ellenőrzött receptet. Hűtse legfeljebb 4 °C-on; ne tegye el befőttként. A penészes, nyálkás vagy kellemetlen szagú adagokat dobja ki."
+ ],
+ "crock-cabbage-mustard": [
+  "Erjesztett káposzta mustármaggal edényben",
+  "500 g káposzta, 1 teáskanál mustármag; 2 amerikai teáskanál befőzősó; kotyogó, nehezék és pH-mérő.",
+  "Mossa meg és gyalulja vagy reszelje finomra a zöldséget; adja hozzá a sót és a megadott fűszereket.|Gyúrja, amíg levet ereszt, majd tömörítse tiszta, élelmiszerbiztos edénybe.|Nehezékkel tartsa 1–2 hüvelykkel a lé alatt; szükség esetén pótolja 2%-os sóoldattal (20 g só literenként).|Helyezze fel a kotyogót és tartsa sötétben 20–22 °C-on, figyelje a pH-t és a lé alatti állapotot. Általában 3–4 hét: csak pH ≤4,6 és a buborékképződés megszűnése után fejezze be.",
+  "Az UMN általános ajánlásainak módosítása, önállóan nem ellenőrzött. Elkészítés előtt használjon ellenőrzött receptet. Hűtse legfeljebb 4 °C-on; ne tegye el befőttként. A penészes, nyálkás vagy kellemetlen szagú adagokat dobja ki."
+ ],
+ "crock-cabbage-coriander": [
+  "Erjesztett káposzta korianderrel edényben",
+  "500 g káposzta, 1 teáskanál koriandermag; 2 amerikai teáskanál befőzősó; kotyogó, nehezék és pH-mérő.",
+  "Mossa meg és gyalulja vagy reszelje finomra a zöldséget; adja hozzá a sót és a megadott fűszereket.|Gyúrja, amíg levet ereszt, majd tömörítse tiszta, élelmiszerbiztos edénybe.|Nehezékkel tartsa 1–2 hüvelykkel a lé alatt; szükség esetén pótolja 2%-os sóoldattal (20 g só literenként).|Helyezze fel a kotyogót és tartsa sötétben 20–22 °C-on, figyelje a pH-t és a lé alatti állapotot. Általában 3–4 hét: csak pH ≤4,6 és a buborékképződés megszűnése után fejezze be.",
+  "Az UMN általános ajánlásainak módosítása, önállóan nem ellenőrzött. Elkészítés előtt használjon ellenőrzött receptet. Hűtse legfeljebb 4 °C-on; ne tegye el befőttként. A penészes, nyálkás vagy kellemetlen szagú adagokat dobja ki."
+ ],
+ "fermented-kohlrabi-carrot": [
+  "Erjesztett karalábé sárgarépával",
+  "300 g karalábé, 200 g sárgarépa; 2 amerikai teáskanál befőzősó; kotyogó, nehezék és pH-mérő.",
+  "Mossa meg és gyalulja vagy reszelje finomra a zöldséget; adja hozzá a sót és a megadott fűszereket.|Gyúrja, amíg levet ereszt, majd tömörítse tiszta, élelmiszerbiztos edénybe.|Nehezékkel tartsa 1–2 hüvelykkel a lé alatt; szükség esetén pótolja 2%-os sóoldattal (20 g só literenként).|Helyezze fel a kotyogót és tartsa sötétben 20–22 °C-on, figyelje a pH-t és a lé alatti állapotot. Általában 3–4 hét: csak pH ≤4,6 és a buborékképződés megszűnése után fejezze be.",
+  "Az UMN általános ajánlásainak módosítása, önállóan nem ellenőrzött. Elkészítés előtt használjon ellenőrzött receptet. Hűtse legfeljebb 4 °C-on; ne tegye el befőttként. A penészes, nyálkás vagy kellemetlen szagú adagokat dobja ki."
+ ],
+ "fermented-red-cabbage-beet": [
+  "Erjesztett vöröskáposzta céklával",
+  "450 g vöröskáposzta, 50 g cékla; 2 amerikai teáskanál befőzősó; kotyogó, nehezék és pH-mérő.",
+  "Mossa meg és gyalulja vagy reszelje finomra a zöldséget; adja hozzá a sót és a megadott fűszereket.|Gyúrja, amíg levet ereszt, majd tömörítse tiszta, élelmiszerbiztos edénybe.|Nehezékkel tartsa 1–2 hüvelykkel a lé alatt; szükség esetén pótolja 2%-os sóoldattal (20 g só literenként).|Helyezze fel a kotyogót és tartsa sötétben 20–22 °C-on, figyelje a pH-t és a lé alatti állapotot. Általában 3–4 hét: csak pH ≤4,6 és a buborékképződés megszűnése után fejezze be.",
+  "Az UMN általános ajánlásainak módosítása, önállóan nem ellenőrzött. Elkészítés előtt használjon ellenőrzött receptet. Hűtse legfeljebb 4 °C-on; ne tegye el befőttként. A penészes, nyálkás vagy kellemetlen szagú adagokat dobja ki."
+ ],
+ "fermented-carrot-ginger": [
+  "Erjesztett sárgarépa gyömbérrel",
+  "495 g sárgarépa, 5 g gyömbér; 2 amerikai teáskanál befőzősó; kotyogó, nehezék és pH-mérő.",
+  "Mossa meg és gyalulja vagy reszelje finomra a zöldséget; adja hozzá a sót és a megadott fűszereket.|Gyúrja, amíg levet ereszt, majd tömörítse tiszta, élelmiszerbiztos edénybe.|Nehezékkel tartsa 1–2 hüvelykkel a lé alatt; szükség esetén pótolja 2%-os sóoldattal (20 g só literenként).|Helyezze fel a kotyogót és tartsa sötétben 20–22 °C-on, figyelje a pH-t és a lé alatti állapotot. Általában 3–4 hét: csak pH ≤4,6 és a buborékképződés megszűnése után fejezze be.",
+  "Az UMN általános ajánlásainak módosítása, önállóan nem ellenőrzött. Elkészítés előtt használjon ellenőrzött receptet. Hűtse legfeljebb 4 °C-on; ne tegye el befőttként. A penészes, nyálkás vagy kellemetlen szagú adagokat dobja ki."
+ ],
+ "fermented-cabbage-radish": [
+  "Erjesztett káposzta retekkel",
+  "400 g káposzta, 100 g retek; 2 amerikai teáskanál befőzősó; kotyogó, nehezék és pH-mérő.",
+  "Mossa meg és gyalulja vagy reszelje finomra a zöldséget; adja hozzá a sót és a megadott fűszereket.|Gyúrja, amíg levet ereszt, majd tömörítse tiszta, élelmiszerbiztos edénybe.|Nehezékkel tartsa 1–2 hüvelykkel a lé alatt; szükség esetén pótolja 2%-os sóoldattal (20 g só literenként).|Helyezze fel a kotyogót és tartsa sötétben 20–22 °C-on, figyelje a pH-t és a lé alatti állapotot. Általában 3–4 hét: csak pH ≤4,6 és a buborékképződés megszűnése után fejezze be.",
+  "Az UMN általános ajánlásainak módosítása, önállóan nem ellenőrzött. Elkészítés előtt használjon ellenőrzött receptet. Hűtse legfeljebb 4 °C-on; ne tegye el befőttként. A penészes, nyálkás vagy kellemetlen szagú adagokat dobja ki."
+ ],
+ "redcurrant-juice-wine": [
+  "Bor piros ribizli levéből",
+  "4 l tartósítószer nélküli pasztőrözött pirosribizli-lé; borélesztő és élesztőtáp az útmutató szerint; cukor a sűrűségmérő alapján.",
+  "Fertőtlenítse a felszerelést, mérje meg a savasságot és a sűrűséget; a forrás szerint állítsa be a célértéket 1,085–1,090 SG-re.|Adja hozzá az élesztőt és az élesztőtápot, helyezze fel a kotyogót.|Figyelje a sűrűséget és az élesztőnek megfelelő hőmérsékletet; fejtse le a forrás szerint.|Az erjedés befejezésének igazolása után fejtse le és érlelje tisztulásig.",
+  "Csak felnőtteknek. Általános módszer módosítása, önállóan nem ellenőrzött. Csak az erjedés végének igazolása után palackozza; aktív erjedés közben soha ne zárja le légmentesen."
+ ],
+ "gooseberry-juice-wine": [
+  "Bor egresléből",
+  "4 l tartósítószer nélküli pasztőrözött egreslé; borélesztő és élesztőtáp az útmutató szerint; cukor a sűrűségmérő alapján.",
+  "Fertőtlenítse a felszerelést, mérje meg a savasságot és a sűrűséget; a forrás szerint állítsa be a célértéket 1,085–1,090 SG-re.|Adja hozzá az élesztőt és az élesztőtápot, helyezze fel a kotyogót.|Figyelje a sűrűséget és az élesztőnek megfelelő hőmérsékletet; fejtse le a forrás szerint.|Az erjedés befejezésének igazolása után fejtse le és érlelje tisztulásig.",
+  "Csak felnőtteknek. Általános módszer módosítása, önállóan nem ellenőrzött. Csak az erjedés végének igazolása után palackozza; aktív erjedés közben soha ne zárja le légmentesen."
+ ],
+ "pineapple-juice-wine": [
+  "Bor ananászléből",
+  "4 l tartósítószer nélküli pasztőrözött ananászlé; borélesztő és élesztőtáp az útmutató szerint; cukor a sűrűségmérő alapján.",
+  "Fertőtlenítse a felszerelést, mérje meg a savasságot és a sűrűséget; a forrás szerint állítsa be a célértéket 1,085–1,090 SG-re.|Adja hozzá az élesztőt és az élesztőtápot, helyezze fel a kotyogót.|Figyelje a sűrűséget és az élesztőnek megfelelő hőmérsékletet; fejtse le a forrás szerint.|Az erjedés befejezésének igazolása után fejtse le és érlelje tisztulásig.",
+  "Csak felnőtteknek. Általános módszer módosítása, önállóan nem ellenőrzött. Csak az erjedés végének igazolása után palackozza; aktív erjedés közben soha ne zárja le légmentesen."
+ ],
+ "traditional-still-mead": [
+  "Hagyományos szénsavmentes mézbor",
+  "14 lb méz, 4 amerikai gallon víz, két 5 g-os tasak pezsgőélesztő, ½ teáskanál élesztőtáp (vagy a termék szerinti adag).",
+  "Keverje össze a mézet és a vizet, tartsa 71 °C-on 20 percig; hűtse az élesztő hozzáadásához megfelelő hőmérsékletre.|Fertőtlenítse az erjesztőedényt, adja hozzá az élesztőtápot és az előkészített élesztőt; helyezze fel a kotyogót és figyelje a sűrűséget.|Szükség szerint fejtse le; az erjedés után hagyja tisztulni és érni 3–4 hónapig.|Csak az erjedés végének igazolása után palackozza; ne adjon hozzá cukrot szénsavasításhoz.",
+  "Csak felnőtteknek. Aktív erjedés közben soha ne zárja le légmentesen; az alkoholtartalom a kezdeti és a végső sűrűségtől függ."
+ ],
+ "kombucha-ginger-serving": [
+  "Gyömbéres kombucha",
+  "250 ml kész, lehűtött kombucha, 5 g friss gyömbér, 1 teáskanál méz, jég.",
+  "Mossa meg a friss hozzávalókat, aprítsa fel vagy törje össze.|Keverje össze a kész kombuchával tiszta pohárban.|Jéggel tálalja. Ne hagyja másodlagosan erjedni.",
+  "Azonnal fogyassza el, vagy hűtse legfeljebb 4 °C-on legfeljebb 2 napig. Alkoholt tartalmazhat; szénsavasításhoz ne zárja le."
+ ],
+ "kombucha-strawberry-basil": [
+  "Epres-bazsalikomos kombucha",
+  "250 ml kész, lehűtött kombucha, 50 g eper, 3 bazsalikomlevél, jég.",
+  "Mossa meg a friss hozzávalókat, aprítsa fel vagy törje össze.|Keverje össze a kész kombuchával tiszta pohárban.|Jéggel tálalja. Ne hagyja másodlagosan erjedni.",
+  "Azonnal fogyassza el, vagy hűtse legfeljebb 4 °C-on legfeljebb 2 napig. Alkoholt tartalmazhat; szénsavasításhoz ne zárja le."
+ ],
+ "green-tomato-relish": [
+  "Zöldparadicsomos relish",
+  "10 lb zöld paradicsom, 1½–1½ lb piros és zöld paprika, 2 lb hagyma, ½ amerikai csésze befőzősó, 4 csésze víz, 4 csésze cukor, 4 csésze 5%-os ecet, ⅓ csésze kész sárga mustár, 2 evőkanál kukoricakeményítő.",
+  "Aprítsa fel a zöldségeket; öntse rá a vízben feloldott sót.|Forralja fel, kis lángon főzze 5 percig és szűrje le.|Adja hozzá a többi hozzávalót és lassan főzze 5 percig.|Töltse steril pint üvegekbe ½ hüvelyk szabad helyet hagyva.|Zárja le befőzőfedővel és forrásban lévő vízben hőkezelje.",
+  "Pint: 5/10/15 perc 0–1000 / 1001–6000 / 6000 láb feletti magasságban. Elkészítés előtt olvassa el a forrás teljes receptjét; ne változtassa meg az arányokat. Ellenőrizze a zárást."
+ ],
+ "cucumber-relish": [
+  "Uborkás relish",
+  "12 amerikai csésze aprított uborka, 3–3 csésze piros és zöld paprika, 1 csésze hagyma, ¾ csésze befőzősó, 4 csésze jég, 8 csésze víz, 2 csésze cukor, 4–4 teáskanál mustármag, kurkuma, szegfűbors és szegfűszeg, 6 csésze 5%-os fehér ecet.",
+  "Áztassa a zöldséget sós, jeges vízben 4 órán át; szűrje le, öntse fel friss jeges vízzel 1 órára és ismét szűrje le.|Forralja fel az ecetet és cukrot a fűszerzacskóval; öntse a zöldségre és hűtse 24 órán át.|Forralja fel újra és forrón töltse tiszta üvegekbe, ½ hüvelyk szabad helyet hagyva.|Zárja le befőzőfedővel és forrásban lévő vízben hőkezelje.",
+  "Half-pint/pint: 10/15/20 perc 0–1000 / 1001–6000 / 6000 láb feletti magasságban. Elkészítés előtt olvassa el a forrás teljes receptjét; ne változtassa meg az arányokat. Ellenőrizze a zárást."
+ ],
+ "corn-relish": [
+  "Savanyított kukoricás relish",
+  "10 amerikai csésze kukoricaszem, 2½–2½ csésze piros és zöld paprika és zeller, 1¼ csésze hagyma, 1¾ csésze cukor, 5 csésze 5%-os ecet, 2½ evőkanál befőzősó, 2½ teáskanál zellermag, 2½ evőkanál őrölt mustár, 1¼ teáskanál kurkuma.",
+  "Főzze a kukoricacsöveket 5 percig, hűtse le és vágja le a szemeket.|A kukorica kivételével a felaprított zöldséget ecettel, cukorral, sóval és zellermaggal kis lángon főzze 5 percig.|Keverje el a mustárt és a kurkumát ½ csésze forró keverékben, adja vissza a kukoricával együtt és kis lángon főzze 5 percig.|Forrón töltse üvegekbe ½ hüvelyk szabad helyet hagyva.|Zárja le befőzőfedővel és forrásban lévő vízben hőkezelje.",
+  "Half-pint/pint: 15/20/25 perc 0–1000 / 1001–6000 / 6000 láb feletti magasságban. Elkészítés előtt olvassa el a forrás teljes receptjét; ne változtassa meg az arányokat. Ellenőrizze a zárást."
+ ],
+ "sweet-green-tomatoes": [
+  "Édes-savanyú zöld paradicsom",
+  "10–11 lb zöld paradicsom (16 amerikai csésze aprítva), 2 csésze szeletelt hagyma, ¼ csésze befőzősó, 3 csésze barna cukor, 4 csésze 5%-os ecet, 1–1 evőkanál mustármag, szegfűbors, zellermag és szegfűszeg.",
+  "Aprítsa fel a paradicsomot és a hagymát; sózza be 4–6 órára és csepegtesse le.|Oldja fel a cukrot az ecetben, adja hozzá a fűszerzacskót és a zöldséget; szükség esetén csak annyi vizet adjon hozzá, amennyi a fedéshez szükséges.|Kis lángon főzze 30 percig, amíg a paradicsom áttetszővé válik; vegye ki a fűszereket.|Töltse forró paradicsommal és felöntőlével ½ hüvelyk szabad helyet hagyva.|Zárja le befőzőfedővel és forrásban lévő vízben hőkezelje.",
+  "Pint: 10/15/20; quart: 15/20/25 perc 0–1000 / 1001–6000 / 6000 láb feletti magasságban. Elkészítés előtt olvassa el a forrás teljes receptjét; ne változtassa meg az arányokat. Ellenőrizze a zárást."
+ ],
+ "crock-garlic-dill": [
+  "Erjesztett uborka fokhagymával és kaporral",
+  "1 amerikai gallon térfogatú edényhez: 4 lb uborka, 8 csésze víz, ½ csésze befőzősó, ¼ csésze 5%-os ecet, 2 evőkanál kapormag, 2 gerezd fokhagyma.",
+  "Mossa meg az uborkákat, vágjon le 1/16 hüvelyket a virág felőli végükből.|Rétegezze a kapor felét, az uborkát és a többi fűszert.|Oldja fel a sót a vízben és az ecetben; öntse rá és súlyozza le élelmiszerbiztos nehezékkel.|Erjessze 3–4 hétig 21–24 °C-on, hetente többször ellenőrizze.",
+  "Változat opcionális fűszerekkel a forrás szerint. Ne változtassa meg a felöntőlevet. A kész uborkát hűtse; a puha, nyálkás vagy kellemetlen szagú uborkát dobja ki."
+ ],
+ "crock-garlic-hot-dill": [
+  "Erjesztett uborka fokhagymával és chilivel",
+  "1 amerikai gallon térfogatú edényhez: 4 lb uborka, 8 csésze víz, ½ csésze befőzősó, ¼ csésze 5%-os ecet, 2 evőkanál kapormag, 2 gerezd fokhagyma, 2 szárított chilipaprika.",
+  "Mossa meg az uborkákat, vágjon le 1/16 hüvelyket a virág felőli végükből.|Rétegezze a kapor felét, az uborkát és a többi fűszert.|Oldja fel a sót a vízben és az ecetben; öntse rá és súlyozza le élelmiszerbiztos nehezékkel.|Erjessze 3–4 hétig 21–24 °C-on, hetente többször ellenőrizze.",
+  "Változat opcionális fűszerekkel a forrás szerint. Ne változtassa meg a felöntőlevet. A kész uborkát hűtse; a puha, nyálkás vagy kellemetlen szagú uborkát dobja ki."
+ ],
+ "crock-garlic-spiced-dill": [
+  "Erjesztett uborka fokhagymával és fűszerekkel",
+  "1 amerikai gallon térfogatú edényhez: 4 lb uborka, 8 csésze víz, ½ csésze befőzősó, ¼ csésze 5%-os ecet, 2 evőkanál kapormag, 2 gerezd fokhagyma, 2 teáskanál egész savanyítófűszer.",
+  "Mossa meg az uborkákat, vágjon le 1/16 hüvelyket a virág felőli végükből.|Rétegezze a kapor felét, az uborkát és a többi fűszert.|Oldja fel a sót a vízben és az ecetben; öntse rá és súlyozza le élelmiszerbiztos nehezékkel.|Erjessze 3–4 hétig 21–24 °C-on, hetente többször ellenőrizze.",
+  "Változat opcionális fűszerekkel a forrás szerint. Ne változtassa meg a felöntőlevet. A kész uborkát hűtse; a puha, nyálkás vagy kellemetlen szagú uborkát dobja ki."
+ ],
+ "crock-hot-spiced-dill": [
+  "Erjesztett uborka chilivel és fűszerekkel",
+  "1 amerikai gallon térfogatú edényhez: 4 lb uborka, 8 csésze víz, ½ csésze befőzősó, ¼ csésze 5%-os ecet, 2 evőkanál kapormag, 2 szárított chilipaprika, 2 teáskanál egész savanyítófűszer.",
+  "Mossa meg az uborkákat, vágjon le 1/16 hüvelyket a virág felőli végükből.|Rétegezze a kapor felét, az uborkát és a többi fűszert.|Oldja fel a sót a vízben és az ecetben; öntse rá és súlyozza le élelmiszerbiztos nehezékkel.|Erjessze 3–4 hétig 21–24 °C-on, hetente többször ellenőrizze.",
+  "Változat opcionális fűszerekkel a forrás szerint. Ne változtassa meg a felöntőlevet. A kész uborkát hűtse; a puha, nyálkás vagy kellemetlen szagú uborkát dobja ki."
+ ],
+ "crock-full-spice-dill": [
+  "Erjesztett uborka háromféle ízesítővel",
+  "1 amerikai gallon térfogatú edényhez: 4 lb uborka, 8 csésze víz, ½ csésze befőzősó, ¼ csésze 5%-os ecet, 2 evőkanál kapormag, 2 gerezd fokhagyma, 2 szárított chilipaprika, 2 teáskanál egész savanyítófűszer.",
+  "Mossa meg az uborkákat, vágjon le 1/16 hüvelyket a virág felőli végükből.|Rétegezze a kapor felét, az uborkát és a többi fűszert.|Oldja fel a sót a vízben és az ecetben; öntse rá és súlyozza le élelmiszerbiztos nehezékkel.|Erjessze 3–4 hétig 21–24 °C-on, hetente többször ellenőrizze.",
+  "Változat opcionális fűszerekkel a forrás szerint. Ne változtassa meg a felöntőlevet. A kész uborkát hűtse; a puha, nyálkás vagy kellemetlen szagú uborkát dobja ki."
+ ],
+ "fermented-cabbage-fennel": [
+  "Erjesztett káposzta édesköménnyel",
+  "2 kg káposzta, 270 g édeskömény; 3 amerikai evőkanál befőzősó; kotyogó, nehezék és pH-mérő.",
+  "Mossa meg és gyalulja finomra a hozzávalókat.|Gyúrja össze a sóval, amíg levet ereszt; tömörítse tiszta, élelmiszerbiztos edénybe.|Nehezékkel tartsa a lé alatt, szükség esetén adjon hozzá 2%-os sóoldatot. Helyezze fel a kotyogót és tartsa 20–22 °C-on.|Figyelje a pH-t és a lé alatti állapotot; általában 3–4 hét. Hűtse a buborékképződés megszűnésekor és pH ≤4,6 értéknél.",
+  "Általános módszer módosítása, önállóan nem ellenőrzött; használja a forrás ellenőrzött receptjeit. Ne tegye el befőttként; tárolja legfeljebb 4 °C-on. A romlott adagokat dobja ki."
+ ],
+ "fermented-cabbage-daikon": [
+  "Erjesztett káposzta jégcsapretekkel",
+  "2 kg káposzta, 270 g jégcsapretek; 3 amerikai evőkanál befőzősó; kotyogó, nehezék és pH-mérő.",
+  "Mossa meg és gyalulja finomra a hozzávalókat.|Gyúrja össze a sóval, amíg levet ereszt; tömörítse tiszta, élelmiszerbiztos edénybe.|Nehezékkel tartsa a lé alatt, szükség esetén adjon hozzá 2%-os sóoldatot. Helyezze fel a kotyogót és tartsa 20–22 °C-on.|Figyelje a pH-t és a lé alatti állapotot; általában 3–4 hét. Hűtse a buborékképződés megszűnésekor és pH ≤4,6 értéknél.",
+  "Általános módszer módosítása, önállóan nem ellenőrzött; használja a forrás ellenőrzött receptjeit. Ne tegye el befőttként; tárolja legfeljebb 4 °C-on. A romlott adagokat dobja ki."
+ ],
+ "fermented-carrot-beet": [
+  "Erjesztett sárgarépa céklával",
+  "1,8 kg sárgarépa, 470 g cékla; 3 amerikai evőkanál befőzősó; kotyogó, nehezék és pH-mérő.",
+  "Mossa meg és gyalulja finomra a hozzávalókat.|Gyúrja össze a sóval, amíg levet ereszt; tömörítse tiszta, élelmiszerbiztos edénybe.|Nehezékkel tartsa a lé alatt, szükség esetén adjon hozzá 2%-os sóoldatot. Helyezze fel a kotyogót és tartsa 20–22 °C-on.|Figyelje a pH-t és a lé alatti állapotot; általában 3–4 hét. Hűtse a buborékképződés megszűnésekor és pH ≤4,6 értéknél.",
+  "Általános módszer módosítása, önállóan nem ellenőrzött; használja a forrás ellenőrzött receptjeit. Ne tegye el befőttként; tárolja legfeljebb 4 °C-on. A romlott adagokat dobja ki."
+ ],
+ "fermented-red-cabbage-apple": [
+  "Erjesztett vöröskáposzta almával",
+  "2 kg vöröskáposzta, 270 g magház nélküli alma; 3 amerikai evőkanál befőzősó; kotyogó, nehezék és pH-mérő.",
+  "Mossa meg és gyalulja finomra a hozzávalókat.|Gyúrja össze a sóval, amíg levet ereszt; tömörítse tiszta, élelmiszerbiztos edénybe.|Nehezékkel tartsa a lé alatt, szükség esetén adjon hozzá 2%-os sóoldatot. Helyezze fel a kotyogót és tartsa 20–22 °C-on.|Figyelje a pH-t és a lé alatti állapotot; általában 3–4 hét. Hűtse a buborékképződés megszűnésekor és pH ≤4,6 értéknél.",
+  "Általános módszer módosítása, önállóan nem ellenőrzött; használja a forrás ellenőrzött receptjeit. Ne tegye el befőttként; tárolja legfeljebb 4 °C-on. A romlott adagokat dobja ki."
+ ],
+ "pomegranate-juice-wine": [
+  "Bor gránátalmaléből",
+  "4 l tartósítószer nélküli pasztőrözött gránátalmalé; borélesztő és élesztőtáp az útmutató szerint; cukor a sűrűségmérő alapján.",
+  "Fertőtlenítse a felszerelést; mérje meg a sűrűséget és savasságot, állítsa be a forrás szerint.|Adja hozzá az élesztőt és az élesztőtápot; helyezze fel a kotyogót.|Figyelje a sűrűséget és az élesztőnek megfelelő hőmérsékletet; fejtse le a forrás szerint.|Az erjedés befejezésének igazolása után fejtse le és érlelje tisztulásig.",
+  "Csak felnőtteknek. Általános módszer módosítása, önállóan nem ellenőrzött. Csak az erjedés végének igazolása után palackozza; aktív erjedés közben soha ne zárja le légmentesen."
+ ],
+ "quince-juice-wine": [
+  "Bor birsléből",
+  "4 l tartósítószer nélküli pasztőrözött birslé; borélesztő és élesztőtáp az útmutató szerint; cukor a sűrűségmérő alapján.",
+  "Fertőtlenítse a felszerelést; mérje meg a sűrűséget és savasságot, állítsa be a forrás szerint.|Adja hozzá az élesztőt és az élesztőtápot; helyezze fel a kotyogót.|Figyelje a sűrűséget és az élesztőnek megfelelő hőmérsékletet; fejtse le a forrás szerint.|Az erjedés befejezésének igazolása után fejtse le és érlelje tisztulásig.",
+  "Csak felnőtteknek. Általános módszer módosítása, önállóan nem ellenőrzött. Csak az erjedés végének igazolása után palackozza; aktív erjedés közben soha ne zárja le légmentesen."
+ ],
+ "mulberry-juice-wine": [
+  "Bor eperfa gyümölcsének levéből",
+  "4 l tartósítószer nélküli pasztőrözött eperfa gyümölcsének leve; borélesztő és élesztőtáp az útmutató szerint; cukor a sűrűségmérő alapján.",
+  "Fertőtlenítse a felszerelést; mérje meg a sűrűséget és savasságot, állítsa be a forrás szerint.|Adja hozzá az élesztőt és az élesztőtápot; helyezze fel a kotyogót.|Figyelje a sűrűséget és az élesztőnek megfelelő hőmérsékletet; fejtse le a forrás szerint.|Az erjedés befejezésének igazolása után fejtse le és érlelje tisztulásig.",
+  "Csak felnőtteknek. Általános módszer módosítása, önállóan nem ellenőrzött. Csak az erjedés végének igazolása után palackozza; aktív erjedés közben soha ne zárja le légmentesen."
+ ],
+ "milk-kefir": [
+  "Házi tejkefir",
+  "2 amerikai csésze pasztőrözött tej (nem UHT), 2 evőkanál aktív tejkefirszem.",
+  "Mosson kezet és fertőtlenítse a felszerelést.|Keverje össze a kefirszemeket a tejjel tiszta üvegben; fedje le tiszta kendővel.|Tartsa sötétben 18–29 °C-on 18–24 órán át; ellenőrizze a 4,0–4,5 pH-t.|Szűrje tiszta edénybe és azonnal hűtse le.",
+  "Legfeljebb 4 °C-on tárolja; 3 napon belül fogyassza el. Dobja ki, ha 24 órán belül nem éri el a célzott savasságot, vagy penész jelenik meg."
+ ],
+ "kvass-mint-serving": [
+  "Mentás kenyérkvasz",
+  "250 ml kész kenyérkvasz, 3 mentalevél, 10 ml citromlé.",
+  "Készítse elő a hozzávalókat és mossa meg a friss alapanyagokat.|Keverje össze a kész, lehűtött itallal.|Azonnal tálalja; ne hagyja másodlagosan erjedni.",
+  "Tálalási recept, nem indítókultúra készítésére szolgál. Szénsavasításhoz ne zárja le; alkoholt tartalmazhat. Hűtse legfeljebb 4 °C-on legfeljebb 24 órán át."
+ ],
+ "kefir-berry-serving": [
+  "Bogyósgyümölcsös kefirital",
+  "250 ml kész kefir, 50 g megmosott bogyós gyümölcs.",
+  "Készítse elő a hozzávalókat és mossa meg a friss alapanyagokat.|Keverje össze a kész, lehűtött itallal.|Azonnal tálalja; ne hagyja másodlagosan erjedni.",
+  "Tálalási recept, nem indítókultúra készítésére szolgál. Szénsavasításhoz ne zárja le; alkoholt tartalmazhat. Hűtse legfeljebb 4 °C-on legfeljebb 24 órán át."
+ ],
+ "kombucha-lemon-serving": [
+  "Citromos kombucha",
+  "250 ml kész kombucha, 10 ml citromlé, 2 mentalevél.",
+  "Készítse elő a hozzávalókat és mossa meg a friss alapanyagokat.|Keverje össze a kész, lehűtött itallal.|Azonnal tálalja; ne hagyja másodlagosan erjedni.",
+  "Tálalási recept, nem indítókultúra készítésére szolgál. Szénsavasításhoz ne zárja le; alkoholt tartalmazhat. Hűtse legfeljebb 4 °C-on legfeljebb 24 órán át."
  ]
 };
