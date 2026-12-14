@@ -41,36 +41,37 @@ function snapshotDish(){
 function drawQR(ctx,x,y){ctx.fillStyle='#fff';ctx.fillRect(x,y,135,135);ctx.fillStyle='#1b1b1b';qr.forEach((r,j)=>{for(let i=0;i<r.length;i++)if(r[i]==='1')ctx.fillRect(x+i*3,y+j*3,3,3)});}
 function wrap(ctx,value,width){const out=[];for(const paragraph of String(value).split('\n')){let line='';let words=paragraph.match(/\S+\s*/gu)||[''];for(let w of words){if(ctx.measureText(line+w).width<=width){line+=w;continue}if(line.trim())out.push(line.trim());line='';if(ctx.measureText(w).width<=width){line=w;continue}for(const char of Array.from(w)){if(line&&ctx.measureText(line+char).width>width){out.push(line.trim());line=''}line+=char}}if(line.trim()||!out.length)out.push(line.trim())}return out}
 async function render(data){
+ const theme=window.SunlightMealTheme?.get()||{bg:'#160c09',surface:'#241a15',surface2:'#1d1511',control:'#38281e',border:'#ad895a',accent:'#ebc987',text:'#fff1db',muted:'#decbb6',hero:theme.hero};
  if(document.fonts?.ready)await document.fonts.ready.catch(()=>{});
  const pages=[];let c,ctx,y;
  const rtl=['ar','he','fa'].includes(data.lang);
  const font=(size,bold=false)=>{ctx.font=(bold?'bold ':'')+size+'px system-ui, Arial, sans-serif';ctx.direction=rtl?'rtl':'ltr';ctx.textAlign=rtl?'right':'left';ctx.textBaseline='top'};
- function page(){c=canvas(W,H);ctx=c.getContext('2d');pages.push(c);ctx.fillStyle='#fffdf6';ctx.fillRect(0,0,W,H);ctx.strokeStyle='#bd964b';ctx.lineWidth=3;ctx.strokeRect(18,18,W-36,H-36);
- ctx.fillStyle='#322417';ctx.fillRect(22,22,W-44,153);drawQR(ctx,W-185,31);font(32,true);ctx.direction='ltr';ctx.textAlign='left';ctx.fillStyle='#f5d48e';ctx.fillText('Sunlight Culinary',M,43);font(24,true);ctx.fillStyle='#fff8e7';let lines=wrap(ctx,data.title,605);lines.slice(0,2).forEach((s,i)=>ctx.fillText(s,rtl?650:M,87+i*28));font(16);ctx.direction='ltr';ctx.textAlign='left';ctx.fillStyle='#e5d4b7';ctx.fillText(new Intl.DateTimeFormat(data.lang,{dateStyle:'medium'}).format(new Date()),M,143);y=195;}
+ function page(){c=canvas(W,H);ctx=c.getContext('2d');pages.push(c);ctx.fillStyle=theme.bg;ctx.fillRect(0,0,W,H);ctx.strokeStyle=theme.border;ctx.lineWidth=3;ctx.strokeRect(18,18,W-36,H-36);
+ ctx.fillStyle=theme.hero;ctx.fillRect(22,22,W-44,153);drawQR(ctx,W-185,31);font(32,true);ctx.direction='ltr';ctx.textAlign='left';ctx.fillStyle=theme.accent;ctx.fillText('Sunlight Culinary',M,43);font(24,true);ctx.fillStyle=theme.text;let lines=wrap(ctx,data.title,605);lines.slice(0,2).forEach((s,i)=>ctx.fillText(s,rtl?650:M,87+i*28));font(16);ctx.direction='ltr';ctx.textAlign='left';ctx.fillStyle=theme.muted;ctx.fillText(new Intl.DateTimeFormat(data.lang,{dateStyle:'medium'}).format(new Date()),M,143);y=195;}
  function ensure(n){if(!ctx||y+n>BOTTOM)page()}
- function block(value,{size=22,bold=false,color='#332719',indent=0,gap=7,shade=false}={}){if(!value)return;ensure(size+gap+6);font(size,bold);const lines=wrap(ctx,value,W-2*M-indent);for(const line of lines){ensure(size+7);font(size,bold);if(shade){ctx.fillStyle='#f1e5ce';ctx.fillRect(M-7,y-3,W-2*M+14,size+9)}ctx.fillStyle=color;ctx.fillText(line,rtl?W-M-indent:M+indent,y);y+=size+6}y+=gap}
- function rule(){ensure(16);ctx.strokeStyle='#d9bf91';ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(M,y+3);ctx.lineTo(W-M,y+3);ctx.stroke();y+=16}
+ function block(value,{size=22,bold=false,color=theme.text,indent=0,gap=7,shade=false}={}){if(!value)return;ensure(size+gap+6);font(size,bold);const lines=wrap(ctx,value,W-2*M-indent);for(const line of lines){ensure(size+7);font(size,bold);if(shade){ctx.fillStyle=theme.control;ctx.fillRect(M-7,y-3,W-2*M+14,size+9)}ctx.fillStyle=color;ctx.fillText(line,rtl?W-M-indent:M+indent,y);y+=size+6}y+=gap}
+ function rule(){ensure(16);ctx.strokeStyle=theme.border;ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(M,y+3);ctx.lineTo(W-M,y+3);ctx.stroke();y+=16}
  function loadImage(src){return new Promise(resolve=>{if(!src){resolve(null);return}let done=false;const img=new Image();const finish=v=>{if(done)return;done=true;clearTimeout(timer);resolve(v)};const timer=setTimeout(()=>finish(null),2500);img.onload=()=>finish(img);img.onerror=()=>finish(null);img.src=src;})}
  page();
  // Load only the generated menu's own same-origin illustrations.
  const images=await Promise.all(data.days.flatMap(d=>d.meals).map(m=>{try{const u=new URL(m.image,location.href);return m.image&&(u.origin===location.origin||/^data:image\/(?:svg\+xml|png|jpeg|webp)[;,]/i.test(m.image))?loadImage(u.href):Promise.resolve(null)}catch{return Promise.resolve(null)}}));
  let idx=0;
- data.stats.forEach(s=>block(s,{size:24,bold:true,color:'#79541b',gap:5}));
- if(data.kind!=='dish'){data.notes.forEach(s=>block(s,{size:16,color:'#685d4c',gap:4}));rule();}
- for(const day of data.days){ensure(145);block(day.heading,{size:29,bold:true,color:'#78501b',shade:true});day.meta.forEach(s=>block(s,{size:19,gap:3}));
-  for(const meal of day.meals){const img=images[idx++];ensure(img?320:155);block(meal.heading,{size:23,bold:true,color:'#805a24'});block(meal.name,{size:24,bold:true});if(img){ensure(196);const iw=data.kind==='dish'?440:250,ih=data.kind==='dish'?240:180;const ratio=Math.min(iw/img.width,ih/img.height);const dw=img.width*ratio,dh=img.height*ratio;ctx.drawImage(img,rtl?W-M-dw:M,y,dw,dh);y+=dh+10}
+ data.stats.forEach(s=>block(s,{size:24,bold:true,color:theme.accent,gap:5}));
+ if(data.kind!=='dish'){data.notes.forEach(s=>block(s,{size:16,color:theme.muted,gap:4}));rule();}
+ for(const day of data.days){ensure(145);block(day.heading,{size:29,bold:true,color:theme.accent,shade:true});day.meta.forEach(s=>block(s,{size:19,gap:3}));
+  for(const meal of day.meals){const img=images[idx++];ensure(img?320:155);block(meal.heading,{size:23,bold:true,color:theme.accent});block(meal.name,{size:24,bold:true});if(img){ensure(196);const iw=data.kind==='dish'?440:250,ih=data.kind==='dish'?240:180;const ratio=Math.min(iw/img.width,ih/img.height);const dw=img.width*ratio,dh=img.height*ratio;ctx.drawImage(img,rtl?W-M-dw:M,y,dw,dh);y+=dh+10}
    meal.meta.forEach(s=>block(s,{size:18,gap:3}));meal.items.forEach(s=>block('• '+s,{size:19,indent:12,gap:2}));if(meal.recipe){block(meal.recipeTitle,{size:18,bold:true,gap:2});block(meal.recipe,{size:19,gap:6})}rule();
   }
  }
- if(data.kind==='dish')data.notes.forEach(s=>block(s,{size:16,color:'#685d4c',gap:4}));
- if(data.shopping.length){ensure(120);block(data.shoppingTitle,{size:29,bold:true,color:'#78501b',shade:true});data.shopping.forEach(s=>block('• '+s,{size:19,indent:12,gap:2}));block(data.shoppingNote,{size:16,color:'#685d4c'});}
+ if(data.kind==='dish')data.notes.forEach(s=>block(s,{size:16,color:theme.muted,gap:4}));
+ if(data.shopping.length){ensure(120);block(data.shoppingTitle,{size:29,bold:true,color:theme.accent,shade:true});data.shopping.forEach(s=>block('• '+s,{size:19,indent:12,gap:2}));block(data.shoppingNote,{size:16,color:theme.muted});}
  // Keep the full invitation together on the final export page.
  const [invite,description]=blogText(data.lang);
  font(24,true);const headLines=wrap(ctx,invite,W-2*M).length;
  font(19);const bodyLines=wrap(ctx,description,W-2*M).length;
  ensure(headLines*30+bodyLines*25+42);
- rule();block(invite,{size:24,bold:true,color:'#78501b',shade:true,gap:10});block(description,{size:19,gap:8});
- pages.forEach((p,i)=>{const g=p.getContext('2d');g.fillStyle='#d9bf91';g.fillRect(M,1210,W-2*M,1);g.font='14px system-ui,Arial,sans-serif';g.direction='ltr';g.textAlign='left';g.textBaseline='top';g.fillStyle='#66543b';g.fillText(url,M,1223);g.textAlign='right';g.fillText((i+1)+' / '+pages.length,W-M,1241);});
+ rule();block(invite,{size:24,bold:true,color:theme.accent,shade:true,gap:10});block(description,{size:19,gap:8});
+ pages.forEach((p,i)=>{const g=p.getContext('2d');g.fillStyle=theme.border;g.fillRect(M,1210,W-2*M,1);g.font='14px system-ui,Arial,sans-serif';g.direction='ltr';g.textAlign='left';g.textBaseline='top';g.fillStyle=theme.muted;g.fillText(url,M,1223);g.textAlign='right';g.fillText((i+1)+' / '+pages.length,W-M,1241);});
  return pages;
 }
 const toBlob=(c,type,quality)=>new Promise((resolve,reject)=>c.toBlob(b=>b?resolve(b):reject(Error('Canvas export failed')),type,quality));
