@@ -1,4 +1,4 @@
-/* Spanish translation: 140/200. */
+/* Complete Spanish translation: 200 recipes. */
 window.SUNLIGHT_PRESERVES_ES={
  "canned-dill": [
   "Pepinos con eneldo en conserva",
@@ -839,5 +839,365 @@ window.SUNLIGHT_PRESERVES_ES={
   "250 g de arándanos rojos, 500 ml de vodka apto para consumo al 40 %, 30 g de azúcar.",
   "Lavar fruta, cortar o triturar.|Poner en tarro limpio con vodka y azúcar.|Refrigerar 7 días, removiendo periódicamente.|Colar en botella limpia.",
   "Solo adultos. Conservar refrigerado; no para almacenamiento prolongado. Grado alcohólico final desconocido."
+ ],
+ "canned-pickled-carrots": [
+  "Zanahorias encurtidas en conserva",
+  "2¾ lb de zanahorias peladas; 5½ tazas estadounidenses de vinagre al 5 %, 1 taza de agua, 2 tazas de azúcar, 2 cucharaditas de sal para encurtidos, 8 cucharaditas de semillas de mostaza, 4 cucharaditas de semillas de apio.",
+  "Cortar las zanahorias lavadas en rodajas de ½ pulgada.|Hervir vinagre, agua, azúcar y sal 3 min; añadir las zanahorias y cocinar a fuego lento unos 10 min.|Poner 2 cucharaditas de mostaza y 1 de semillas de apio en cada tarro pint caliente; dejar 1 pulgada sobre las zanahorias y ½ pulgada sobre el líquido.|Colocar tapas y procesar en agua hirviendo.",
+  "Pint: 15/20/25 min a altitudes de 0–1000 / 1001–6000 / más de 6000 pies. No cambiar las proporciones. Comprobar el sellado tras 12–24 h."
+ ],
+ "canned-bread-butter-cucumber": [
+  "Pepinos agridulces",
+  "6 lb de pepinos para encurtir, 8 tazas estadounidenses de cebolla cortada, ½ taza de sal para encurtidos, 4 tazas de vinagre al 5 %, 4½ tazas de azúcar, 2 cucharadas de semillas de mostaza, 1½ cucharadas de semillas de apio, 1 cucharada de cúrcuma.",
+  "Lavar, cortar extremos florales, cortar en rodajas de 3/16 de pulgada; mezclar con cebolla y sal.|Cubrir con hielo, refrigerar 3–4 h y escurrir.|Hervir los demás ingredientes 10 min; añadir verduras, volver a hervir y envasar con líquido dejando ½ pulgada de espacio libre.|Colocar tapas y procesar en agua hirviendo.",
+  "Pint o quart: 10/15/20 min a altitudes de 0–1000 / 1001–6000 / más de 6000 pies. No cambiar las proporciones. Comprobar el sellado tras 12–24 h."
+ ],
+ "canned-bread-butter-zucchini": [
+  "Calabacines agridulces",
+  "6 lb de calabacines finos (diámetro 1–1½ pulgadas), 8 tazas estadounidenses de cebolla cortada, ½ taza de sal para encurtidos, 4 tazas de vinagre al 5 %, 4½ tazas de azúcar, 2 cucharadas de semillas de mostaza, 1½ cucharadas de semillas de apio, 1 cucharada de cúrcuma.",
+  "Lavar, cortar extremos florales, cortar en rodajas de 3/16 de pulgada; mezclar con cebolla y sal.|Cubrir con hielo, refrigerar 3–4 h y escurrir.|Hervir los demás ingredientes 10 min; añadir verduras, volver a hervir y envasar con líquido dejando ½ pulgada de espacio libre.|Colocar tapas y procesar en agua hirviendo.",
+  "Pint o quart: 10/15/20 min a altitudes de 0–1000 / 1001–6000 / más de 6000 pies. No cambiar las proporciones. Comprobar el sellado tras 12–24 h."
+ ],
+ "canned-pickled-cauliflower": [
+  "Coliflor encurtida en conserva",
+  "12 tazas estadounidenses de ramilletes de coliflor (1–2 pulgadas), 4 tazas de vinagre al 5 %, 2 tazas de azúcar, 2 tazas de cebolla cortada, 1 taza de pimiento rojo en dados, 2 cucharadas de semillas de mostaza, 1 cucharada de semillas de apio, 1 cucharadita de cúrcuma, 1 cucharadita de copos de guindilla; sal para escaldar.",
+  "Lavar, limpiar y hervir 3 min en agua con 4 cucharaditas de sal para encurtidos por galón estadounidense; escurrir y enfriar.|Cocinar a fuego lento vinagre, azúcar, cebolla, pimiento rojo y especias 5 min.|Distribuir cebolla y pimiento en tarros; añadir verduras y marinada dejando ½ pulgada de espacio libre.|Colocar tapas y procesar en agua hirviendo.",
+  "Half-pint o pint: 10/15/20 min a altitudes de 0–1000 / 1001–6000 / más de 6000 pies. No cambiar las proporciones. Comprobar el sellado tras 12–24 h."
+ ],
+ "canned-pickled-brussels": [
+  "Coles de Bruselas encurtidas en conserva",
+  "12 tazas estadounidenses de coles de Bruselas pequeñas, 4 tazas de vinagre al 5 %, 2 tazas de azúcar, 2 tazas de cebolla cortada, 1 taza de pimiento rojo en dados, 2 cucharadas de semillas de mostaza, 1 cucharada de semillas de apio, 1 cucharadita de cúrcuma, 1 cucharadita de copos de guindilla; sal para escaldar.",
+  "Lavar, limpiar y hervir 4 min en agua con 4 cucharaditas de sal para encurtidos por galón estadounidense; escurrir y enfriar.|Cocinar a fuego lento vinagre, azúcar, cebolla, pimiento rojo y especias 5 min.|Distribuir cebolla y pimiento en tarros; añadir verduras y marinada dejando ½ pulgada de espacio libre.|Colocar tapas y procesar en agua hirviendo.",
+  "Half-pint o pint: 10/15/20 min a altitudes de 0–1000 / 1001–6000 / más de 6000 pies. No cambiar las proporciones. Comprobar el sellado tras 12–24 h."
+ ],
+ "canned-pickled-okra": [
+  "Okra encurtida con eneldo",
+  "7 lb de okra pequeña, 6 guindillas pequeñas, 4 cucharaditas de semillas de eneldo, 8–9 dientes de ajo, ⅔ taza estadounidense de sal para encurtidos, 6 tazas de agua, 6 tazas de vinagre al 5 %.",
+  "Lavar y limpiar la okra.|Colocar vainas enteras y un diente de ajo en cada tarro pint, dejando ½ pulgada de espacio libre.|Hervir los demás ingredientes y llenar hasta ½ pulgada del borde.|Colocar tapas y procesar en agua hirviendo.",
+  "Pint: 10/15/20 min a altitudes de 0–1000 / 1001–6000 / más de 6000 pies. No cambiar las proporciones. Comprobar el sellado tras 12–24 h."
+ ],
+ "canned-pickled-bell-peppers": [
+  "Pimientos dulces encurtidos en conserva",
+  "7 lb de pimientos dulces, 3½ tazas estadounidenses de azúcar, 3 tazas de vinagre al 5 %, 3 tazas de agua, 9 dientes de ajo, 4½ cucharaditas de sal para encurtidos.",
+  "Lavar, retirar semillas y cortar en tiras.|Hervir azúcar, vinagre y agua 1 min; añadir pimientos y volver a hervir.|Poner ½ diente de ajo y ¼ cucharadita de sal en cada tarro half-pint esterilizado (el doble para pint); llenar con pimientos y marinada dejando ½ pulgada de espacio libre.|Colocar tapas y procesar en agua hirviendo.",
+  "Half-pint o pint: 5/10/15 min a altitudes de 0–1000 / 1001–6000 / más de 6000 pies. No cambiar las proporciones. Comprobar el sellado tras 12–24 h."
+ ],
+ "canned-pickled-hot-peppers": [
+  "Guindillas encurtidas en conserva",
+  "4 lb de guindillas y 3 lb de pimientos dulces; 5 tazas estadounidenses de vinagre al 5 %, 1 taza de agua, 4 cucharaditas de sal para encurtidos, 2 cucharadas de azúcar, 2 dientes de ajo.",
+  "Usar guantes; lavar, hacer 2–4 cortes en las guindillas pequeñas y cortar las grandes en cuartos.|Asar a 400 °F durante 6–8 min hasta que la piel forme ampollas, enfriar y pelar; aplanar las pequeñas. Llenar tarros dejando ½ pulgada de espacio libre.|Cocinar los demás ingredientes a fuego lento 10 min, retirar ajo y verter marinada caliente hasta ½ pulgada del borde.|Colocar tapas y procesar en agua hirviendo.",
+  "Half-pint o pint: 10/15/20 min a altitudes de 0–1000 / 1001–6000 / más de 6000 pies. No cambiar las proporciones. Comprobar el sellado tras 12–24 h."
+ ],
+ "crock-red-cabbage": [
+  "Col lombarda fermentada en recipiente de barro",
+  "500 g de col lombarda; 2¼ cucharaditas estadounidenses de sal para encurtidos; válvula de fermentación, peso y medidor de pH.",
+  "Lavar y cortar finamente o rallar los ingredientes.|Amasar con sal hasta que suelten jugo; compactar en recipiente alimentario limpio.|Mantener bajo salmuera con un peso; añadir salmuera al 2 % (20 g de sal por litro de agua) si es necesario. Colocar válvula de fermentación; mantener a oscuras a 20–22 °C.|Controlar pH e inmersión; normalmente 3–4 semanas, listo cuando cesen las burbujas y pH ≤4,6.",
+  "Adaptación del método general de salado en seco, no probada por separado. Refrigerar a ≤4 °C. No preparar como conserva. Desechar lotes con moho, viscosidad u olor a putrefacción."
+ ],
+ "crock-cabbage-carrot": [
+  "Col y zanahoria fermentadas en recipiente de barro",
+  "450 g de col, 50 g de zanahorias; 2¼ cucharaditas estadounidenses de sal para encurtidos; válvula de fermentación, peso y medidor de pH.",
+  "Lavar y cortar finamente o rallar los ingredientes.|Amasar con sal hasta que suelten jugo; compactar en recipiente alimentario limpio.|Mantener bajo salmuera con un peso; añadir salmuera al 2 % (20 g de sal por litro de agua) si es necesario. Colocar válvula de fermentación; mantener a oscuras a 20–22 °C.|Controlar pH e inmersión; normalmente 3–4 semanas, listo cuando cesen las burbujas y pH ≤4,6.",
+  "Adaptación del método general de salado en seco, no probada por separado. Refrigerar a ≤4 °C. No preparar como conserva. Desechar lotes con moho, viscosidad u olor a putrefacción."
+ ],
+ "crock-cabbage-apple": [
+  "Col y manzana fermentadas en recipiente de barro",
+  "450 g de col, 50 g de manzanas sin corazón; 2¼ cucharaditas estadounidenses de sal para encurtidos; válvula de fermentación, peso y medidor de pH.",
+  "Lavar y cortar finamente o rallar los ingredientes.|Amasar con sal hasta que suelten jugo; compactar en recipiente alimentario limpio.|Mantener bajo salmuera con un peso; añadir salmuera al 2 % (20 g de sal por litro de agua) si es necesario. Colocar válvula de fermentación; mantener a oscuras a 20–22 °C.|Controlar pH e inmersión; normalmente 3–4 semanas, listo cuando cesen las burbujas y pH ≤4,6.",
+  "Adaptación del método general de salado en seco, no probada por separado. Refrigerar a ≤4 °C. No preparar como conserva. Desechar lotes con moho, viscosidad u olor a putrefacción."
+ ],
+ "crock-cabbage-kohlrabi": [
+  "Col y colinabo fermentados en recipiente de barro",
+  "400 g de col, 100 g de colinabo; 2¼ cucharaditas estadounidenses de sal para encurtidos; válvula de fermentación, peso y medidor de pH.",
+  "Lavar y cortar finamente o rallar los ingredientes.|Amasar con sal hasta que suelten jugo; compactar en recipiente alimentario limpio.|Mantener bajo salmuera con un peso; añadir salmuera al 2 % (20 g de sal por litro de agua) si es necesario. Colocar válvula de fermentación; mantener a oscuras a 20–22 °C.|Controlar pH e inmersión; normalmente 3–4 semanas, listo cuando cesen las burbujas y pH ≤4,6.",
+  "Adaptación del método general de salado en seco, no probada por separado. Refrigerar a ≤4 °C. No preparar como conserva. Desechar lotes con moho, viscosidad u olor a putrefacción."
+ ],
+ "fermented-grated-carrot": [
+  "Zanahoria rallada fermentada",
+  "500 g de zanahorias; 2¼ cucharaditas estadounidenses de sal para encurtidos; válvula de fermentación, peso y medidor de pH.",
+  "Lavar y cortar finamente o rallar los ingredientes.|Amasar con sal hasta que suelten jugo; compactar en recipiente alimentario limpio.|Mantener bajo salmuera con un peso; añadir salmuera al 2 % (20 g de sal por litro de agua) si es necesario. Colocar válvula de fermentación; mantener a oscuras a 20–22 °C.|Controlar pH e inmersión; normalmente 3–4 semanas, listo cuando cesen las burbujas y pH ≤4,6.",
+  "Adaptación del método general de salado en seco, no probada por separado. Refrigerar a ≤4 °C. No preparar como conserva. Desechar lotes con moho, viscosidad u olor a putrefacción."
+ ],
+ "fermented-red-white-cabbage": [
+  "Col blanca y lombarda fermentadas",
+  "250 g de col blanca y 250 g de col lombarda; 2¼ cucharaditas estadounidenses de sal para encurtidos; válvula de fermentación, peso y medidor de pH.",
+  "Lavar y cortar finamente o rallar los ingredientes.|Amasar con sal hasta que suelten jugo; compactar en recipiente alimentario limpio.|Mantener bajo salmuera con un peso; añadir salmuera al 2 % (20 g de sal por litro de agua) si es necesario. Colocar válvula de fermentación; mantener a oscuras a 20–22 °C.|Controlar pH e inmersión; normalmente 3–4 semanas, listo cuando cesen las burbujas y pH ≤4,6.",
+  "Adaptación del método general de salado en seco, no probada por separado. Refrigerar a ≤4 °C. No preparar como conserva. Desechar lotes con moho, viscosidad u olor a putrefacción."
+ ],
+ "fermented-turnip-carrot": [
+  "Nabos y zanahorias fermentados",
+  "300 g de nabos, 200 g de zanahorias; 2¼ cucharaditas estadounidenses de sal para encurtidos; válvula de fermentación, peso y medidor de pH.",
+  "Lavar y cortar finamente o rallar los ingredientes.|Amasar con sal hasta que suelten jugo; compactar en recipiente alimentario limpio.|Mantener bajo salmuera con un peso; añadir salmuera al 2 % (20 g de sal por litro de agua) si es necesario. Colocar válvula de fermentación; mantener a oscuras a 20–22 °C.|Controlar pH e inmersión; normalmente 3–4 semanas, listo cuando cesen las burbujas y pH ≤4,6.",
+  "Adaptación del método general de salado en seco, no probada por separado. Refrigerar a ≤4 °C. No preparar como conserva. Desechar lotes con moho, viscosidad u olor a putrefacción."
+ ],
+ "fermented-cabbage-ginger": [
+  "Col fermentada con jengibre",
+  "495 g de col, 5 g de jengibre; 2¼ cucharaditas estadounidenses de sal para encurtidos; válvula de fermentación, peso y medidor de pH.",
+  "Lavar y cortar finamente o rallar los ingredientes.|Amasar con sal hasta que suelten jugo; compactar en recipiente alimentario limpio.|Mantener bajo salmuera con un peso; añadir salmuera al 2 % (20 g de sal por litro de agua) si es necesario. Colocar válvula de fermentación; mantener a oscuras a 20–22 °C.|Controlar pH e inmersión; normalmente 3–4 semanas, listo cuando cesen las burbujas y pH ≤4,6.",
+  "Adaptación del método general de salado en seco, no probada por separado. Refrigerar a ≤4 °C. No preparar como conserva. Desechar lotes con moho, viscosidad u olor a putrefacción."
+ ],
+ "apricot-juice-wine": [
+  "Vino de zumo de albaricoque",
+  "4 l de zumo de albaricoque pasteurizado sin conservantes; levadura de vino y nutriente según instrucciones; azúcar según densímetro.",
+  "Desinfectar equipo, comprobar acidez y densidad; ajustar según fuente, con objetivo de SG 1,085–1,090.|Añadir levadura y nutriente, colocar válvula de fermentación.|Controlar densidad y temperatura específica de levadura; trasvasar según fuente.|Tras confirmar fin de fermentación, trasvasar y madurar hasta clarificar.",
+  "Solo adultos. Adaptación de método general, receta no probada por separado. Nunca cerrar herméticamente fermentación activa sin salida de gas."
+ ],
+ "cranberry-juice-wine": [
+  "Vino de zumo de arándanos rojos",
+  "4 l de zumo de arándanos rojos pasteurizado sin conservantes; levadura de vino y nutriente según instrucciones; azúcar según densímetro.",
+  "Desinfectar equipo, comprobar acidez y densidad; ajustar según fuente, con objetivo de SG 1,085–1,090.|Añadir levadura y nutriente, colocar válvula de fermentación.|Controlar densidad y temperatura específica de levadura; trasvasar según fuente.|Tras confirmar fin de fermentación, trasvasar y madurar hasta clarificar.",
+  "Solo adultos. Adaptación de método general, receta no probada por separado. Nunca cerrar herméticamente fermentación activa sin salida de gas."
+ ],
+ "plain-kombucha": [
+  "Kombucha de té negro",
+  "1 galón estadounidense de agua filtrada, 4–8 bolsitas de té negro, 1 taza de azúcar, 1–2 tazas de kombucha madura iniciadora, 1 SCOBY.",
+  "Infusionar té 10 min, retirar bolsitas, disolver azúcar y enfriar.|Añadir SCOBY y líquido iniciador en recipiente alimentario limpio.|Cubrir con tela limpia; fermentar a 18–26 °C durante 7–14 días, controlar acidez.|Pasar a recipientes limpios y refrigerar de inmediato sin carbonatación secundaria.",
+  "Puede contener alcohol. Desechar el lote entero si aparece moho. Conservar refrigerado."
+ ],
+ "baechu-kimchi": [
+  "Kimchi de col china",
+  "6–8 lb de col china, 1½ tazas estadounidenses de sal gruesa no yodada, 1 galón + ½ taza de agua, 2 cucharadas de harina de arroz glutinoso, 1–10 dientes de ajo, 3 rodajas de jengibre, 1 taza de chile coreano en polvo, 1–1½ lb de daikon, 10 cebolletas; pera asiática y 1 cucharadita de salsa de pescado opcionales.",
+  "Cortar col en trozos de 2 pulgadas, sumergir en ½ taza de sal disuelta en un galón de agua, escurrir; frotar con la sal restante y dejar 3–6 h.|Enjuagar 3–4 veces y escurrir 30 min. Cocer harina de arroz en ½ taza de agua, enfriar y añadir especias y verduras en juliana.|Mezclar con col, llenar recipiente limpio hasta dos tercios; permitir salida de gas.|Fermentar a unos 20 °C durante 1–2 días o refrigerado 3–4 días; comprobar pH ≤4,6.",
+  "Refrigerar a ≤4 °C; mejor consumir en 2 semanas. Desechar si aparece moho. Seguir método completo de la fuente."
+ ],
+ "canned-asparagus": [
+  "Espárragos encurtidos",
+  "10 lb de espárragos, 6 dientes grandes de ajo, 4½ tazas estadounidenses de agua y otras 4½ de vinagre al 5 %, ½ taza de sal para conservas, 3 cucharaditas de semillas de eneldo; 6 guindillas pequeñas opcionales.",
+  "Lavar y cortar los espárragos para que quepan en los tarros. Poner un diente de ajo en cada uno de seis tarros pint calientes de boca ancha.|Colocar espárragos, hervir los demás ingredientes, distribuir guindillas opcionales y cubrir con marinada caliente dejando ½ pulgada de espacio libre.|Eliminar burbujas, limpiar bordes, colocar tapas y procesar en agua hirviendo.",
+  "Pint: 10/15/20 min a altitudes de 0–1000 / 1001–6000 / más de 6000 pies. Comprobar el sellado tras 12–24 h; no cambiar proporciones."
+ ],
+ "canned-dilled-green-beans": [
+  "Judías verdes encurtidas con eneldo",
+  "4 lb de judías verdes, 8–16 umbelas de eneldo, ½ taza estadounidense de sal para encurtidos, 4 tazas de vinagre al 5 %, 4 tazas de agua; 8 dientes de ajo y 1 cucharadita de copos de guindilla opcionales.",
+  "Lavar, limpiar y cortar judías en trozos de 4 pulgadas.|Poner 1–2 umbelas de eneldo y un diente de ajo opcional en cada tarro pint esterilizado; colocar judías verticalmente.|Hervir agua, vinagre, sal y copos de guindilla; verter dejando ½ pulgada de espacio libre, colocar tapas y procesar en agua hirviendo.",
+  "Pint: 5/10/15 min a altitudes de 0–1000 / 1001–6000 / más de 6000 pies. Comprobar el sellado tras 12–24 h; no cambiar proporciones."
+ ],
+ "canned-dilled-yellow-beans": [
+  "Judías amarillas encurtidas con eneldo",
+  "4 lb de judías amarillas, 8–16 umbelas de eneldo, ½ taza estadounidense de sal para encurtidos, 4 tazas de vinagre al 5 %, 4 tazas de agua; 8 dientes de ajo y 1 cucharadita de copos de guindilla opcionales.",
+  "Lavar, limpiar y cortar judías en trozos de 4 pulgadas.|Poner 1–2 umbelas de eneldo y un diente de ajo opcional en cada tarro pint esterilizado; colocar judías verticalmente.|Hervir agua, vinagre, sal y copos de guindilla; verter dejando ½ pulgada de espacio libre, colocar tapas y procesar en agua hirviendo.",
+  "Pint: 5/10/15 min a altitudes de 0–1000 / 1001–6000 / más de 6000 pies. Comprobar el sellado tras 12–24 h; no cambiar proporciones."
+ ],
+ "canned-mixed-pickled-vegetables": [
+  "Surtido de verduras encurtidas en conserva",
+  "4 lb de pepinos, 2 lb de cebollas pequeñas, 4 tazas estadounidenses de apio, 2 tazas de cada uno: zanahorias, pimientos rojos y coliflor; 5 tazas de vinagre al 5 %, ¼ taza de mostaza preparada, ½ taza de sal para encurtidos, 3½ tazas de azúcar, 3 cucharadas de semillas de apio, 2 cucharadas de semillas de mostaza, ½ cucharadita de clavos y otra de cúrcuma.",
+  "Preparar verduras con tamaños indicados en fuente, mezclar y refrigerar cubiertas de hielo 3–4 h.|Hervir vinagre, mostaza, sal, azúcar y especias; escurrir verduras, añadir a marinada y volver lentamente a hervir.|Separar verduras y reservar líquido. Llenar tarros pint esterilizados o quart limpios con verduras y líquido dejando ½ pulgada de espacio libre.|Colocar tapas y procesar en agua hirviendo.",
+  "Pint: 5/10/15 min; quart: 10/15/20 min a altitudes de 0–1000 / 1001–6000 / más de 6000 pies. Comprobar el sellado tras 12–24 h; no cambiar proporciones."
+ ],
+ "canned-three-bean-salad": [
+  "Ensalada encurtida de tres legumbres",
+  "1½ tazas estadounidenses de judías verdes escaldadas, 1½ tazas de alubias rojas en conserva escurridas, 1 taza de garbanzos en conserva escurridos, ½ taza de cada uno: cebolla, apio, pimiento verde y vinagre al 5 %, ¼ taza de zumo de limón embotellado, ¾ taza de azúcar, ¼ taza de aceite, ½ cucharadita de sal para encurtidos, 1¼ tazas de agua.",
+  "Cortar judías verdes en trozos de 1–2 pulgadas, escaldar 3 min y enfriar; enjuagar y escurrir alubias rojas.|Hervir vinagre, zumo de limón, azúcar y agua; retirar del fuego y añadir aceite y sal.|Añadir verduras y legumbres, llevar a hervor suave; marinar en frigorífico 12–14 h y luego hervir.|Llenar tarros limpios con verduras y líquido caliente dejando ½ pulgada de espacio libre; procesar en agua hirviendo.",
+  "Half-pint o pint: 15/20/25 min a altitudes de 0–1000 / 1001–6000 / más de 6000 pies. Comprobar el sellado tras 12–24 h; no cambiar proporciones."
+ ],
+ "crock-cabbage-caraway": [
+  "Col con alcaravea fermentada en recipiente de barro",
+  "500 g de col, 1 cucharadita de alcaravea; 2 cucharaditas estadounidenses de sal para encurtidos, peso, válvula de fermentación y medidor de pH.",
+  "Lavar y cortar finamente o rallar verduras; añadir sal y especias indicadas.|Amasar hasta que suelten jugo, compactar en recipiente alimentario limpio.|Mantener bajo 1–2 pulgadas de salmuera con un peso; añadir salmuera al 2 % (20 g de sal por litro de agua) si es necesario.|Colocar válvula de fermentación y mantener a oscuras a 20–22 °C, controlando pH e inmersión. Normalmente 3–4 semanas: terminar solo con pH ≤4,6 y cuando cesen las burbujas.",
+  "Adaptación de recomendaciones generales UMN, no probada por separado. Refrigerar a ≤4 °C; no preparar como conserva. Desechar lotes con moho, viscosidad u olor a putrefacción."
+ ],
+ "crock-cabbage-dill": [
+  "Col con eneldo fermentada en recipiente de barro",
+  "500 g de col, 1 cucharadita de semillas de eneldo; 2 cucharaditas estadounidenses de sal para encurtidos, peso, válvula de fermentación y medidor de pH.",
+  "Lavar y cortar finamente o rallar verduras; añadir sal y especias indicadas.|Amasar hasta que suelten jugo, compactar en recipiente alimentario limpio.|Mantener bajo 1–2 pulgadas de salmuera con un peso; añadir salmuera al 2 % (20 g de sal por litro de agua) si es necesario.|Colocar válvula de fermentación y mantener a oscuras a 20–22 °C, controlando pH e inmersión. Normalmente 3–4 semanas: terminar solo con pH ≤4,6 y cuando cesen las burbujas.",
+  "Adaptación de recomendaciones generales UMN, no probada por separado. Refrigerar a ≤4 °C; no preparar como conserva. Desechar lotes con moho, viscosidad u olor a putrefacción."
+ ],
+ "crock-cabbage-juniper": [
+  "Col con enebro fermentada en recipiente de barro",
+  "500 g de col, 3 bayas de enebro comestibles; 2 cucharaditas estadounidenses de sal para encurtidos, peso, válvula de fermentación y medidor de pH.",
+  "Lavar y cortar finamente o rallar verduras; añadir sal y especias indicadas.|Amasar hasta que suelten jugo, compactar en recipiente alimentario limpio.|Mantener bajo 1–2 pulgadas de salmuera con un peso; añadir salmuera al 2 % (20 g de sal por litro de agua) si es necesario.|Colocar válvula de fermentación y mantener a oscuras a 20–22 °C, controlando pH e inmersión. Normalmente 3–4 semanas: terminar solo con pH ≤4,6 y cuando cesen las burbujas.",
+  "Adaptación de recomendaciones generales UMN, no probada por separado. Refrigerar a ≤4 °C; no preparar como conserva. Desechar lotes con moho, viscosidad u olor a putrefacción."
+ ],
+ "crock-cabbage-mustard": [
+  "Col con mostaza fermentada en recipiente de barro",
+  "500 g de col, 1 cucharadita de semillas de mostaza; 2 cucharaditas estadounidenses de sal para encurtidos, peso, válvula de fermentación y medidor de pH.",
+  "Lavar y cortar finamente o rallar verduras; añadir sal y especias indicadas.|Amasar hasta que suelten jugo, compactar en recipiente alimentario limpio.|Mantener bajo 1–2 pulgadas de salmuera con un peso; añadir salmuera al 2 % (20 g de sal por litro de agua) si es necesario.|Colocar válvula de fermentación y mantener a oscuras a 20–22 °C, controlando pH e inmersión. Normalmente 3–4 semanas: terminar solo con pH ≤4,6 y cuando cesen las burbujas.",
+  "Adaptación de recomendaciones generales UMN, no probada por separado. Refrigerar a ≤4 °C; no preparar como conserva. Desechar lotes con moho, viscosidad u olor a putrefacción."
+ ],
+ "crock-cabbage-coriander": [
+  "Col con cilantro fermentada en recipiente de barro",
+  "500 g de col, 1 cucharadita de semillas de cilantro; 2 cucharaditas estadounidenses de sal para encurtidos, peso, válvula de fermentación y medidor de pH.",
+  "Lavar y cortar finamente o rallar verduras; añadir sal y especias indicadas.|Amasar hasta que suelten jugo, compactar en recipiente alimentario limpio.|Mantener bajo 1–2 pulgadas de salmuera con un peso; añadir salmuera al 2 % (20 g de sal por litro de agua) si es necesario.|Colocar válvula de fermentación y mantener a oscuras a 20–22 °C, controlando pH e inmersión. Normalmente 3–4 semanas: terminar solo con pH ≤4,6 y cuando cesen las burbujas.",
+  "Adaptación de recomendaciones generales UMN, no probada por separado. Refrigerar a ≤4 °C; no preparar como conserva. Desechar lotes con moho, viscosidad u olor a putrefacción."
+ ],
+ "fermented-kohlrabi-carrot": [
+  "Colinabo y zanahorias fermentados",
+  "300 g de colinabo, 200 g de zanahorias; 2 cucharaditas estadounidenses de sal para encurtidos, peso, válvula de fermentación y medidor de pH.",
+  "Lavar y cortar finamente o rallar verduras; añadir sal y especias indicadas.|Amasar hasta que suelten jugo, compactar en recipiente alimentario limpio.|Mantener bajo 1–2 pulgadas de salmuera con un peso; añadir salmuera al 2 % (20 g de sal por litro de agua) si es necesario.|Colocar válvula de fermentación y mantener a oscuras a 20–22 °C, controlando pH e inmersión. Normalmente 3–4 semanas: terminar solo con pH ≤4,6 y cuando cesen las burbujas.",
+  "Adaptación de recomendaciones generales UMN, no probada por separado. Refrigerar a ≤4 °C; no preparar como conserva. Desechar lotes con moho, viscosidad u olor a putrefacción."
+ ],
+ "fermented-red-cabbage-beet": [
+  "Col lombarda y remolacha fermentadas",
+  "450 g de col lombarda, 50 g de remolacha; 2 cucharaditas estadounidenses de sal para encurtidos, peso, válvula de fermentación y medidor de pH.",
+  "Lavar y cortar finamente o rallar verduras; añadir sal y especias indicadas.|Amasar hasta que suelten jugo, compactar en recipiente alimentario limpio.|Mantener bajo 1–2 pulgadas de salmuera con un peso; añadir salmuera al 2 % (20 g de sal por litro de agua) si es necesario.|Colocar válvula de fermentación y mantener a oscuras a 20–22 °C, controlando pH e inmersión. Normalmente 3–4 semanas: terminar solo con pH ≤4,6 y cuando cesen las burbujas.",
+  "Adaptación de recomendaciones generales UMN, no probada por separado. Refrigerar a ≤4 °C; no preparar como conserva. Desechar lotes con moho, viscosidad u olor a putrefacción."
+ ],
+ "fermented-carrot-ginger": [
+  "Zanahorias fermentadas con jengibre",
+  "495 g de zanahorias, 5 g de jengibre; 2 cucharaditas estadounidenses de sal para encurtidos, peso, válvula de fermentación y medidor de pH.",
+  "Lavar y cortar finamente o rallar verduras; añadir sal y especias indicadas.|Amasar hasta que suelten jugo, compactar en recipiente alimentario limpio.|Mantener bajo 1–2 pulgadas de salmuera con un peso; añadir salmuera al 2 % (20 g de sal por litro de agua) si es necesario.|Colocar válvula de fermentación y mantener a oscuras a 20–22 °C, controlando pH e inmersión. Normalmente 3–4 semanas: terminar solo con pH ≤4,6 y cuando cesen las burbujas.",
+  "Adaptación de recomendaciones generales UMN, no probada por separado. Refrigerar a ≤4 °C; no preparar como conserva. Desechar lotes con moho, viscosidad u olor a putrefacción."
+ ],
+ "fermented-cabbage-radish": [
+  "Col y rábanos fermentados",
+  "400 g de col, 100 g de rábanos; 2 cucharaditas estadounidenses de sal para encurtidos, peso, válvula de fermentación y medidor de pH.",
+  "Lavar y cortar finamente o rallar verduras; añadir sal y especias indicadas.|Amasar hasta que suelten jugo, compactar en recipiente alimentario limpio.|Mantener bajo 1–2 pulgadas de salmuera con un peso; añadir salmuera al 2 % (20 g de sal por litro de agua) si es necesario.|Colocar válvula de fermentación y mantener a oscuras a 20–22 °C, controlando pH e inmersión. Normalmente 3–4 semanas: terminar solo con pH ≤4,6 y cuando cesen las burbujas.",
+  "Adaptación de recomendaciones generales UMN, no probada por separado. Refrigerar a ≤4 °C; no preparar como conserva. Desechar lotes con moho, viscosidad u olor a putrefacción."
+ ],
+ "redcurrant-juice-wine": [
+  "Vino de zumo de grosella roja",
+  "4 l de zumo de grosella roja pasteurizado sin conservantes; levadura de vino y nutriente según instrucciones; azúcar según densímetro.",
+  "Desinfectar equipo, comprobar acidez y densidad; ajustar según fuente, con objetivo de SG 1,085–1,090.|Añadir levadura y nutriente, colocar válvula de fermentación.|Controlar densidad y temperatura específica de levadura; trasvasar según fuente.|Tras confirmar fin de fermentación, trasvasar y madurar hasta clarificar.",
+  "Solo adultos. Adaptación de método general, no probada por separado. Embotellar solo tras confirmar fin de fermentación; nunca cerrar herméticamente fermentación activa."
+ ],
+ "gooseberry-juice-wine": [
+  "Vino de zumo de grosella espinosa",
+  "4 l de zumo de grosella espinosa pasteurizado sin conservantes; levadura de vino y nutriente según instrucciones; azúcar según densímetro.",
+  "Desinfectar equipo, comprobar acidez y densidad; ajustar según fuente, con objetivo de SG 1,085–1,090.|Añadir levadura y nutriente, colocar válvula de fermentación.|Controlar densidad y temperatura específica de levadura; trasvasar según fuente.|Tras confirmar fin de fermentación, trasvasar y madurar hasta clarificar.",
+  "Solo adultos. Adaptación de método general, no probada por separado. Embotellar solo tras confirmar fin de fermentación; nunca cerrar herméticamente fermentación activa."
+ ],
+ "pineapple-juice-wine": [
+  "Vino de zumo de piña",
+  "4 l de zumo de piña pasteurizado sin conservantes; levadura de vino y nutriente según instrucciones; azúcar según densímetro.",
+  "Desinfectar equipo, comprobar acidez y densidad; ajustar según fuente, con objetivo de SG 1,085–1,090.|Añadir levadura y nutriente, colocar válvula de fermentación.|Controlar densidad y temperatura específica de levadura; trasvasar según fuente.|Tras confirmar fin de fermentación, trasvasar y madurar hasta clarificar.",
+  "Solo adultos. Adaptación de método general, no probada por separado. Embotellar solo tras confirmar fin de fermentación; nunca cerrar herméticamente fermentación activa."
+ ],
+ "traditional-still-mead": [
+  "Hidromiel tradicional sin gas",
+  "14 lb de miel, 4 galones estadounidenses de agua, dos sobres de 5 g de levadura Champagne, ½ cucharadita de nutriente de levadura (o dosis del producto).",
+  "Mezclar miel y agua, mantener a 71 °C durante 20 min; enfriar hasta temperatura de inoculación.|Desinfectar fermentador, añadir nutriente y levadura preparada; colocar válvula y controlar densidad.|Trasvasar según necesidad; tras fermentación, clarificar y madurar 3–4 meses.|Embotellar solo tras confirmar fin de fermentación; no añadir azúcar para carbonatar.",
+  "Solo adultos. Nunca cerrar herméticamente fermentación activa; grado alcohólico depende de densidades inicial y final."
+ ],
+ "kombucha-ginger-serving": [
+  "Kombucha con jengibre",
+  "250 ml de kombucha preparada y fría, 5 g de jengibre fresco, 1 cucharadita de miel, hielo.",
+  "Lavar ingredientes frescos, cortar o triturar.|Mezclar con kombucha preparada en vaso limpio.|Servir con hielo. No dejar para fermentación secundaria.",
+  "Consumir inmediatamente o refrigerar a ≤4 °C hasta 2 días. Puede contener alcohol; no cerrar herméticamente para carbonatar."
+ ],
+ "kombucha-strawberry-basil": [
+  "Kombucha con fresas y albahaca",
+  "250 ml de kombucha preparada y fría, 50 g de fresas, 3 hojas de albahaca, hielo.",
+  "Lavar ingredientes frescos, cortar o triturar.|Mezclar con kombucha preparada en vaso limpio.|Servir con hielo. No dejar para fermentación secundaria.",
+  "Consumir inmediatamente o refrigerar a ≤4 °C hasta 2 días. Puede contener alcohol; no cerrar herméticamente para carbonatar."
+ ],
+ "green-tomato-relish": [
+  "Relish de tomates verdes",
+  "10 lb de tomates verdes, 1½ lb de pimientos rojos y 1½ lb de verdes, 2 lb de cebollas, ½ taza estadounidense de sal para encurtidos, 4 tazas de agua, 4 tazas de azúcar, 4 tazas de vinagre al 5 %, ⅓ taza de mostaza amarilla preparada, 2 cucharadas de almidón de maíz.",
+  "Picar verduras; cubrir con sal disuelta en agua.|Llevar a ebullición, cocinar 5 min y escurrir.|Añadir los demás ingredientes y hervir suavemente 5 min.|Llenar tarros pint esterilizados dejando ½ pulgada de espacio libre.|Colocar tapas y procesar al baño de agua hirviendo.",
+  "Pint: 5/10/15 min a altitudes de 0–1000 / 1001–6000 / más de 6000 pies. Leer receta completa de la fuente antes de comenzar; no cambiar proporciones. Comprobar sellado."
+ ],
+ "cucumber-relish": [
+  "Relish de pepino",
+  "12 tazas estadounidenses de pepinos picados, 3 tazas de pimientos rojos y 3 de verdes, 1 taza de cebolla, ¾ taza de sal para encurtidos, 4 tazas de hielo, 8 tazas de agua, 2 tazas de azúcar, 4 cucharaditas de cada uno: semillas de mostaza, cúrcuma, pimienta de Jamaica y clavos, 6 tazas de vinagre blanco al 5 %.",
+  "Remojar verduras en agua, sal y hielo 4 h; escurrir, cubrir con agua helada fresca 1 h y escurrir de nuevo.|Hervir vinagre y azúcar con especias en bolsita; verter sobre verduras y refrigerar 24 h.|Volver a hervir y llenar tarros limpios en caliente dejando ½ pulgada de espacio libre.|Colocar tapas y procesar al baño de agua hirviendo.",
+  "Half-pint/pint: 10/15/20 min a altitudes de 0–1000 / 1001–6000 / más de 6000 pies. Leer receta completa de la fuente antes de comenzar; no cambiar proporciones. Comprobar sellado."
+ ],
+ "corn-relish": [
+  "Relish de maíz encurtido",
+  "10 tazas estadounidenses de granos de maíz, 2½ tazas de cada uno: pimientos rojos, verdes y apio, 1¼ tazas de cebolla, 1¾ tazas de azúcar, 5 tazas de vinagre al 5 %, 2½ cucharadas de sal para encurtidos, 2½ cucharaditas de semillas de apio, 2½ cucharadas de mostaza seca, 1¼ cucharaditas de cúrcuma.",
+  "Hervir mazorcas 5 min, enfriar y separar granos.|Cocinar verduras picadas excepto maíz con vinagre, azúcar, sal y semillas de apio 5 min a fuego lento.|Mezclar mostaza y cúrcuma con ½ taza de mezcla caliente, devolver con maíz y cocinar 5 min.|Envasar en caliente dejando ½ pulgada de espacio libre.|Colocar tapas y procesar al baño de agua hirviendo.",
+  "Half-pint/pint: 15/20/25 min a altitudes de 0–1000 / 1001–6000 / más de 6000 pies. Leer receta completa de la fuente antes de comenzar; no cambiar proporciones. Comprobar sellado."
+ ],
+ "sweet-green-tomatoes": [
+  "Tomates verdes agridulces",
+  "10–11 lb de tomates verdes (16 tazas estadounidenses cortados), 2 tazas de cebolla cortada, ¼ taza de sal para encurtidos, 3 tazas de azúcar moreno, 4 tazas de vinagre al 5 %, 1 cucharada de cada uno: semillas de mostaza, pimienta de Jamaica, semillas de apio y clavos.",
+  "Cortar tomates y cebolla; salar 4–6 h y escurrir.|Disolver azúcar en vinagre, añadir especias en bolsita y verduras; añadir solo el mínimo de agua para cubrir si hace falta.|Cocinar a fuego lento 30 min hasta que tomates estén translúcidos; retirar especias.|Llenar con tomates y marinada calientes dejando ½ pulgada de espacio libre.|Colocar tapas y procesar al baño de agua hirviendo.",
+  "Pint: 10/15/20; quart: 15/20/25 min a altitudes de 0–1000 / 1001–6000 / más de 6000 pies. Leer receta completa de la fuente antes de comenzar; no cambiar proporciones. Comprobar sellado."
+ ],
+ "crock-garlic-dill": [
+  "Pepinos fermentados con ajo y eneldo",
+  "Por recipiente de 1 galón estadounidense: 4 lb de pepinos, 8 tazas de agua, ½ taza de sal para encurtidos, ¼ taza de vinagre al 5 %, 2 cucharadas de semillas de eneldo, 2 dientes de ajo.",
+  "Lavar pepinos, cortar 1/16 de pulgada del extremo floral.|Colocar mitad del eneldo, pepinos y demás condimentos.|Disolver sal en agua y vinagre; cubrir con salmuera y mantener sumergidos con peso alimentario.|Fermentar a 21–24 °C durante 3–4 semanas, comprobando varias veces por semana.",
+  "Variante con condimentos opcionales de la fuente. No cambiar salmuera. Refrigerar pepinos terminados; desechar los blandos, viscosos o malolientes."
+ ],
+ "crock-garlic-hot-dill": [
+  "Pepinos fermentados con ajo y guindilla",
+  "Por recipiente de 1 galón estadounidense: 4 lb de pepinos, 8 tazas de agua, ½ taza de sal para encurtidos, ¼ taza de vinagre al 5 %, 2 cucharadas de semillas de eneldo, 2 dientes de ajo, 2 guindillas secas.",
+  "Lavar pepinos, cortar 1/16 de pulgada del extremo floral.|Colocar mitad del eneldo, pepinos y demás condimentos.|Disolver sal en agua y vinagre; cubrir con salmuera y mantener sumergidos con peso alimentario.|Fermentar a 21–24 °C durante 3–4 semanas, comprobando varias veces por semana.",
+  "Variante con condimentos opcionales de la fuente. No cambiar salmuera. Refrigerar pepinos terminados; desechar los blandos, viscosos o malolientes."
+ ],
+ "crock-garlic-spiced-dill": [
+  "Pepinos fermentados con ajo y especias",
+  "Por recipiente de 1 galón estadounidense: 4 lb de pepinos, 8 tazas de agua, ½ taza de sal para encurtidos, ¼ taza de vinagre al 5 %, 2 cucharadas de semillas de eneldo, 2 dientes de ajo, 2 cucharaditas de especias enteras para encurtidos.",
+  "Lavar pepinos, cortar 1/16 de pulgada del extremo floral.|Colocar mitad del eneldo, pepinos y demás condimentos.|Disolver sal en agua y vinagre; cubrir con salmuera y mantener sumergidos con peso alimentario.|Fermentar a 21–24 °C durante 3–4 semanas, comprobando varias veces por semana.",
+  "Variante con condimentos opcionales de la fuente. No cambiar salmuera. Refrigerar pepinos terminados; desechar los blandos, viscosos o malolientes."
+ ],
+ "crock-hot-spiced-dill": [
+  "Pepinos fermentados con guindilla y especias",
+  "Por recipiente de 1 galón estadounidense: 4 lb de pepinos, 8 tazas de agua, ½ taza de sal para encurtidos, ¼ taza de vinagre al 5 %, 2 cucharadas de semillas de eneldo, 2 guindillas secas, 2 cucharaditas de especias enteras para encurtidos.",
+  "Lavar pepinos, cortar 1/16 de pulgada del extremo floral.|Colocar mitad del eneldo, pepinos y demás condimentos.|Disolver sal en agua y vinagre; cubrir con salmuera y mantener sumergidos con peso alimentario.|Fermentar a 21–24 °C durante 3–4 semanas, comprobando varias veces por semana.",
+  "Variante con condimentos opcionales de la fuente. No cambiar salmuera. Refrigerar pepinos terminados; desechar los blandos, viscosos o malolientes."
+ ],
+ "crock-full-spice-dill": [
+  "Pepinos fermentados con tres condimentos",
+  "Por recipiente de 1 galón estadounidense: 4 lb de pepinos, 8 tazas de agua, ½ taza de sal para encurtidos, ¼ taza de vinagre al 5 %, 2 cucharadas de semillas de eneldo, 2 dientes de ajo, 2 guindillas secas, 2 cucharaditas de especias enteras para encurtidos.",
+  "Lavar pepinos, cortar 1/16 de pulgada del extremo floral.|Colocar mitad del eneldo, pepinos y demás condimentos.|Disolver sal en agua y vinagre; cubrir con salmuera y mantener sumergidos con peso alimentario.|Fermentar a 21–24 °C durante 3–4 semanas, comprobando varias veces por semana.",
+  "Variante con condimentos opcionales de la fuente. No cambiar salmuera. Refrigerar pepinos terminados; desechar los blandos, viscosos o malolientes."
+ ],
+ "fermented-cabbage-fennel": [
+  "Col e hinojo fermentados",
+  "2 kg de col, 270 g de hinojo; 3 cucharadas estadounidenses de sal para encurtidos, válvula de fermentación, peso y medidor de pH.",
+  "Lavar y cortar finamente ingredientes.|Amasar con sal hasta que suelten jugo; compactar en recipiente alimentario limpio.|Mantener sumergidos en salmuera con peso, añadir salmuera al 2 % si hace falta. Colocar válvula y mantener a 20–22 °C.|Controlar pH e inmersión; normalmente 3–4 semanas. Refrigerar cuando cesen burbujas y pH ≤4,6.",
+  "Adaptación de método general, no probada por separado; para formulación validada usar recetas probadas de la fuente. No preparar como conserva; conservar a ≤4 °C. Desechar lotes deteriorados."
+ ],
+ "fermented-cabbage-daikon": [
+  "Col y daikon fermentados",
+  "2 kg de col, 270 g de daikon; 3 cucharadas estadounidenses de sal para encurtidos, válvula de fermentación, peso y medidor de pH.",
+  "Lavar y cortar finamente ingredientes.|Amasar con sal hasta que suelten jugo; compactar en recipiente alimentario limpio.|Mantener sumergidos en salmuera con peso, añadir salmuera al 2 % si hace falta. Colocar válvula y mantener a 20–22 °C.|Controlar pH e inmersión; normalmente 3–4 semanas. Refrigerar cuando cesen burbujas y pH ≤4,6.",
+  "Adaptación de método general, no probada por separado; para formulación validada usar recetas probadas de la fuente. No preparar como conserva; conservar a ≤4 °C. Desechar lotes deteriorados."
+ ],
+ "fermented-carrot-beet": [
+  "Zanahorias y remolacha fermentadas",
+  "1,8 kg de zanahorias, 470 g de remolacha; 3 cucharadas estadounidenses de sal para encurtidos, válvula de fermentación, peso y medidor de pH.",
+  "Lavar y cortar finamente ingredientes.|Amasar con sal hasta que suelten jugo; compactar en recipiente alimentario limpio.|Mantener sumergidos en salmuera con peso, añadir salmuera al 2 % si hace falta. Colocar válvula y mantener a 20–22 °C.|Controlar pH e inmersión; normalmente 3–4 semanas. Refrigerar cuando cesen burbujas y pH ≤4,6.",
+  "Adaptación de método general, no probada por separado; para formulación validada usar recetas probadas de la fuente. No preparar como conserva; conservar a ≤4 °C. Desechar lotes deteriorados."
+ ],
+ "fermented-red-cabbage-apple": [
+  "Col lombarda y manzana fermentadas",
+  "2 kg de col lombarda, 270 g de manzanas sin corazón; 3 cucharadas estadounidenses de sal para encurtidos, válvula de fermentación, peso y medidor de pH.",
+  "Lavar y cortar finamente ingredientes.|Amasar con sal hasta que suelten jugo; compactar en recipiente alimentario limpio.|Mantener sumergidos en salmuera con peso, añadir salmuera al 2 % si hace falta. Colocar válvula y mantener a 20–22 °C.|Controlar pH e inmersión; normalmente 3–4 semanas. Refrigerar cuando cesen burbujas y pH ≤4,6.",
+  "Adaptación de método general, no probada por separado; para formulación validada usar recetas probadas de la fuente. No preparar como conserva; conservar a ≤4 °C. Desechar lotes deteriorados."
+ ],
+ "pomegranate-juice-wine": [
+  "Vino de zumo de granada",
+  "4 l de zumo de granada pasteurizado sin conservantes; levadura de vino y nutriente según instrucciones; azúcar según densímetro.",
+  "Desinfectar equipo; medir densidad y acidez, ajustar según fuente.|Añadir levadura y nutriente; colocar válvula de fermentación.|Controlar densidad y temperatura específica de levadura; trasvasar según fuente.|Tras confirmar fin de fermentación, trasvasar y madurar hasta clarificar.",
+  "Solo adultos. Adaptación de método general, no probada por separado. Embotellar solo tras confirmar fin de fermentación; nunca cerrar herméticamente fermentación activa."
+ ],
+ "quince-juice-wine": [
+  "Vino de zumo de membrillo",
+  "4 l de zumo de membrillo pasteurizado sin conservantes; levadura de vino y nutriente según instrucciones; azúcar según densímetro.",
+  "Desinfectar equipo; medir densidad y acidez, ajustar según fuente.|Añadir levadura y nutriente; colocar válvula de fermentación.|Controlar densidad y temperatura específica de levadura; trasvasar según fuente.|Tras confirmar fin de fermentación, trasvasar y madurar hasta clarificar.",
+  "Solo adultos. Adaptación de método general, no probada por separado. Embotellar solo tras confirmar fin de fermentación; nunca cerrar herméticamente fermentación activa."
+ ],
+ "mulberry-juice-wine": [
+  "Vino de zumo de moras de morera",
+  "4 l de zumo de moras de morera pasteurizado sin conservantes; levadura de vino y nutriente según instrucciones; azúcar según densímetro.",
+  "Desinfectar equipo; medir densidad y acidez, ajustar según fuente.|Añadir levadura y nutriente; colocar válvula de fermentación.|Controlar densidad y temperatura específica de levadura; trasvasar según fuente.|Tras confirmar fin de fermentación, trasvasar y madurar hasta clarificar.",
+  "Solo adultos. Adaptación de método general, no probada por separado. Embotellar solo tras confirmar fin de fermentación; nunca cerrar herméticamente fermentación activa."
+ ],
+ "milk-kefir": [
+  "Kéfir de leche casero",
+  "2 tazas estadounidenses de leche pasteurizada (no UHT), 2 cucharadas de gránulos activos de kéfir de leche.",
+  "Lavarse manos y desinfectar equipo.|Mezclar gránulos y leche en tarro limpio; cubrir con tela limpia.|Mantener a oscuras a 18–29 °C durante 18–24 h; comprobar pH 4,0–4,5.|Colar en recipiente limpio y refrigerar inmediatamente.",
+  "Conservar a ≤4 °C; consumir en 3 días. Desechar si no se alcanza acidez objetivo en 24 h o aparece moho."
+ ],
+ "kvass-mint-serving": [
+  "Kvas de pan con menta",
+  "250 ml de kvas de pan preparado, 3 hojas de menta, 10 ml de zumo de limón.",
+  "Preparar complementos y lavar ingredientes frescos.|Mezclar con bebida preparada y fría.|Servir inmediatamente; no dejar para fermentación secundaria.",
+  "Receta de servicio, no de preparación del cultivo iniciador. No cerrar herméticamente para carbonatar; puede contener alcohol. Refrigerar a ≤4 °C hasta 24 h."
+ ],
+ "kefir-berry-serving": [
+  "Kéfir con frutos del bosque",
+  "250 ml de kéfir preparado, 50 g de frutos del bosque lavados.",
+  "Preparar complementos y lavar ingredientes frescos.|Mezclar con bebida preparada y fría.|Servir inmediatamente; no dejar para fermentación secundaria.",
+  "Receta de servicio, no de preparación del cultivo iniciador. No cerrar herméticamente para carbonatar; puede contener alcohol. Refrigerar a ≤4 °C hasta 24 h."
+ ],
+ "kombucha-lemon-serving": [
+  "Kombucha con limón",
+  "250 ml de kombucha preparada, 10 ml de zumo de limón, 2 hojas de menta.",
+  "Preparar complementos y lavar ingredientes frescos.|Mezclar con bebida preparada y fría.|Servir inmediatamente; no dejar para fermentación secundaria.",
+  "Receta de servicio, no de preparación del cultivo iniciador. No cerrar herméticamente para carbonatar; puede contener alcohol. Refrigerar a ≤4 °C hasta 24 h."
  ]
 };
