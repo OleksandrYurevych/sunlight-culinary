@@ -1,4 +1,4 @@
-/* Czech translation: 44/200. */
+/* Czech translation: 88/200. */
 window.SUNLIGHT_PRESERVES_CS={
  "canned-dill": [
   "Zavařované okurky s koprem",
@@ -263,5 +263,269 @@ window.SUNLIGHT_PRESERVES_CS={
   "Asi 2½ lb žlutomasých broskví na quart; voda nebo jablečná šťáva. Nepoužívejte bělomasé broskve.",
   "Spařte 30–60 s, zchlaďte, oloupejte a vypeckujte.|Nakrájejte a ošetřete proti hnědnutí podle zdroje.|Přiveďte ovoce ve vodě nebo šťávě k varu; plňte horké s ½ palce volného prostoru.|Zavařujte ve vroucí vodě.",
   "Pint: 20/25/30/35 min; quart: 25/30/35/40 min v nadmořské výšce 0–1000 / 1001–3000 / 3001–6000 / nad 6000 stop. Zkontrolujte těsnost."
+ ],
+ "canned-plums": [
+  "Zavařené švestky",
+  "2 lb švestek na quart; voda na zalití.",
+  "Omyjte; rozpulte a vypeckujte švestky s volnou peckou.|Vařte ve vodě 2 min, přikryjte a nechte 20–30 min stát.|Naplňte horké sklenice horkým ovocem a tekutinou; ponechte ½ palce volného prostoru, odstraňte bubliny, otřete okraje a uzavřete víčky.|Zavařujte ve vroucí vodě podle tabulky.",
+  "Plnění za horka: pint 20/25/30/35 min; quart 25/30/35/40 min ve výšce 0–1000 / 1001–3000 / 3001–6000 / nad 6000 stop. Čas měřte od obnovení varu. Po 12–24 h zkontrolujte těsnost."
+ ],
+ "canned-cherries": [
+  "Zavařené třešně",
+  "2½ lb třešní na quart; ½ šálku vody na quart okapaného ovoce; kyselina askorbová podle zdroje.",
+  "Omyjte, odstopkujte, vypeckujte a ošetřete proti hnědnutí.|Přidejte vodu a přiveďte k varu.|Naplňte horké sklenice horkým ovocem a tekutinou; ponechte ½ palce volného prostoru, odstraňte bubliny, otřete okraje a uzavřete víčky.|Zavařujte ve vroucí vodě podle tabulky.",
+  "Plnění za horka: pint 15/20/20/25 min; quart 20/25/30/35 min ve výšce 0–1000 / 1001–3000 / 3001–6000 / nad 6000 stop. Čas měřte od obnovení varu. Po 12–24 h zkontrolujte těsnost."
+ ],
+ "canned-pears": [
+  "Zavařené evropské hrušky",
+  "2½ lb evropských hrušek na quart; voda nebo jablečná šťáva, kyselina askorbová podle zdroje. Nepoužívejte asijské hrušky.",
+  "Oloupejte, rozpulte, odstraňte jádřince a ošetřete proti hnědnutí.|Vařte ovoce v tekutině 5 min.|Naplňte horké sklenice horkým ovocem a tekutinou; ponechte ½ palce volného prostoru, odstraňte bubliny, otřete okraje a uzavřete víčky.|Zavařujte ve vroucí vodě podle tabulky.",
+  "Plnění za horka: pint 20/25/30/35 min; quart 25/30/35/40 min ve výšce 0–1000 / 1001–3000 / 3001–6000 / nad 6000 stop. Čas měřte od obnovení varu. Po 12–24 h zkontrolujte těsnost."
+ ],
+ "canned-plum-preserves": [
+  "Zavařená švestková zavařenina",
+  "5 amerických šálků vypeckovaných kyselých švestek (asi 2½ lb), 4 šálky cukru, 1 šálek vody.",
+  "Sterilizujte sklenice.|Smíchejte suroviny a zahřívejte do rozpuštění cukru.|Vařte za míchání asi 15 min téměř do bodu želírování.|Naplňte horké sklenice s ¼ palce volného prostoru, otřete okraje, uzavřete a zavařujte ve vroucí vodě.",
+  "Half-pint nebo pint: 5/10/15 min ve výšce 0–1000 / 1001–6000 / nad 6000 stop. Nesnižujte cukr. Po otevření chlaďte."
+ ],
+ "roasted-pepper-sauce": [
+  "Omáčka z pečených paprik",
+  "400 g paprik, 15 ml citronové šťávy, 15 ml oleje, 3 g soli.",
+  "Pečte papriky při 220 °C doměkka (25–35 min).|Oloupejte a odstraňte semena.|Rozmixujte se zbývajícími surovinami.",
+  "Do 2 hodin zchlaďte na nejvýše 4 °C; spotřebujte do 2 dnů nebo zmrazte. Nezavařujte."
+ ],
+ "cranberry-sauce": [
+  "Brusinková omáčka",
+  "300 g klikvy, 100 ml vody, 80 g cukru, 2 g pomerančové kůry.",
+  "Opláchněte bobule.|Přiveďte vodu s cukrem k varu, přidejte bobule.|Mírně vařte 10–15 min, přidejte kůru.",
+  "Do 2 hodin zchlaďte na nejvýše 4 °C; spotřebujte do 2 dnů nebo zmrazte. Nezavařujte."
+ ],
+ "mango-chutney": [
+  "Mangové čatní",
+  "400 g manga, 60 g cibule, 60 ml octa (5 %), 40 g cukru, 5 g zázvoru.",
+  "Oloupejte a nakrájejte mango a cibuli.|Smíchejte všechny suroviny.|Mírně vařte 25 min do zhoustnutí.",
+  "Do 2 hodin zchlaďte na nejvýše 4 °C; spotřebujte do 2 dnů nebo zmrazte. Nezavařujte."
+ ],
+ "homemade-ketchup": [
+  "Kečup do lednice",
+  "600 g rajčat, 60 g cibule, 30 ml octa (5 %), 15 g cukru, 4 g soli.",
+  "Nakrájejte rajčata a cibuli.|Mírně vařte 25 min; rozmixujte.|Přidejte zbytek surovin a vařte do zhoustnutí.",
+  "Do 2 hodin zchlaďte na nejvýše 4 °C; spotřebujte do 2 dnů nebo zmrazte. Nezavařujte."
+ ],
+ "eggplant-spread": [
+  "Pomazánka z pečeného lilku",
+  "500 g lilku, 100 g rajčat, 50 g cibule, 15 ml oleje, 3 g soli.",
+  "Pečte lilek při 200 °C doměkka.|Oloupejte a nasekejte dužinu.|Mírně vařte se zbývajícími surovinami 15 min.",
+  "Do 2 hodin zchlaďte na nejvýše 4 °C; spotřebujte do 2 dnů nebo zmrazte. Nezavařujte."
+ ],
+ "orange-infusion": [
+  "Pomerančový likér",
+  "kůra ze 2 omytých pomerančů bez bílé vrstvy; 500 ml konzumní vodky (40 %), 20 g cukru.",
+  "Vložte připravené suroviny do čisté sklenice.|Přidejte vodku a cukr, promíchejte.|Nechte 3 dny/dnů v lednici; přeceďte.",
+  "Pouze pro dospělé. Uchovávejte v chladu, ne dlouhodobě; konečný obsah alkoholu není stanoven."
+ ],
+ "lemon-infusion": [
+  "Citronový likér",
+  "kůra ze 2 omytých citronů bez bílé vrstvy; 500 ml konzumní vodky (40 %), 20 g cukru.",
+  "Vložte připravené suroviny do čisté sklenice.|Přidejte vodku a cukr, promíchejte.|Nechte 3 dny/dnů v lednici; přeceďte.",
+  "Pouze pro dospělé. Uchovávejte v chladu, ne dlouhodobě; konečný obsah alkoholu není stanoven."
+ ],
+ "ginger-infusion": [
+  "Zázvorový likér",
+  "30 g oloupaného zázvoru; 500 ml konzumní vodky (40 %), 20 g cukru.",
+  "Vložte připravené suroviny do čisté sklenice.|Přidejte vodku a cukr, promíchejte.|Nechte 3 dny/dnů v lednici; přeceďte.",
+  "Pouze pro dospělé. Uchovávejte v chladu, ne dlouhodobě; konečný obsah alkoholu není stanoven."
+ ],
+ "cinnamon-infusion": [
+  "Skořicový likér",
+  "1 tyčinka skořice; 500 ml konzumní vodky (40 %), 20 g cukru.",
+  "Vložte připravené suroviny do čisté sklenice.|Přidejte vodku a cukr, promíchejte.|Nechte 2 dny/dnů v lednici; přeceďte.",
+  "Pouze pro dospělé. Uchovávejte v chladu, ne dlouhodobě; konečný obsah alkoholu není stanoven."
+ ],
+ "vanilla-infusion": [
+  "Vanilkový likér",
+  "1 rozříznutý vanilkový lusk; 500 ml konzumní vodky (40 %), 20 g cukru.",
+  "Vložte připravené suroviny do čisté sklenice.|Přidejte vodku a cukr, promíchejte.|Nechte 7 dny/dnů v lednici; přeceďte.",
+  "Pouze pro dospělé. Uchovávejte v chladu, ne dlouhodobě; konečný obsah alkoholu není stanoven."
+ ],
+ "quick-zucchini": [
+  "Rychlé nakládané cukety",
+  "250 g mladých cuket, 100 ml octa (5 %), 100 ml vody, 5 g soli, 10 g cukru.",
+  "Nakrájejte na tenká kolečka.|Rozpusťte sůl a cukr v octu a vodě.|Zalijte a chlaďte 4 hodiny.",
+  "Uchovávejte při nejvýše 4 °C nejdéle 2 dny. Nezavařujte."
+ ],
+ "quick-cauliflower": [
+  "Rychlý nakládaný květák",
+  "250 g květáku, 100 ml octa (5 %), 100 ml vody, 5 g soli, 10 g cukru.",
+  "Rozdělte na malé růžičky.|Rozpusťte sůl a cukr v octu a vodě.|Zalijte a chlaďte 4 hodiny.",
+  "Uchovávejte při nejvýše 4 °C nejdéle 2 dny. Nezavařujte."
+ ],
+ "quick-turnip": [
+  "Rychlá nakládaná vodnice",
+  "250 g vodnice, 100 ml octa (5 %), 100 ml vody, 5 g soli, 10 g cukru.",
+  "Oloupejte a nakrájejte na tyčinky.|Rozpusťte sůl a cukr v octu a vodě.|Zalijte a chlaďte 4 hodiny.",
+  "Uchovávejte při nejvýše 4 °C nejdéle 2 dny. Nezavařujte."
+ ],
+ "still-pear-cider": [
+  "Neperlivý hruškový cider",
+  "4 l pasterované hruškové šťávy bez konzervantů; ciderové kvasinky podle výrobce.",
+  "Dezinfikujte vybavení a změřte počáteční hustotu.|Přidejte kvasinky a nasaďte kvasnou zátku.|Sledujte hustotu a teplotu podle návodu ke kvasinkám.|Po potvrzení konce kvašení stočte; nepřidávejte cukr pro sycení.",
+  "Pouze pro dospělé. Aktivní kvašení nikdy neuzavírejte bez odvodu plynu. Obsah alkoholu závisí na počáteční a konečné hustotě."
+ ],
+ "canned-apple-slices": [
+  "Zavařené plátky jablek",
+  "5 lb nakrájených jablek, 1 americký pint vody; kyselina askorbová podle zdroje.",
+  "Oloupejte, odstraňte jádřince, nakrájejte a ošetřete proti hnědnutí.|Nechte okapat, přidejte vodu a vařte 5 min.|Naplňte horké sklenice horkými jablky a tekutinou, ponechte ½ palce volného prostoru.|Uzavřete víčky a zavařujte ve vroucí vodě.",
+  "Pint nebo quart: 20/25/30/35 min ve výšce 0–1000 / 1001–3000 / 3001–6000 / nad 6000 stop. Po 12–24 h zkontrolujte těsnost."
+ ],
+ "canned-blueberries": [
+  "Zavařené borůvky",
+  "Asi 1¾ lb borůvek na quart; voda nebo ovocná šťáva.",
+  "Omyjte a odstopkujte ovoce; u angreštu odstraňte konce.|Do každé čisté sklenice přidejte ½ šálku tekutiny.|Blanšírujte ovoce 30 s a nechte okapat; naplňte sklenice a doplňte horkou šťávou s ½ palce volného prostoru.|Uzavřete zavařovacími víčky a zavařujte ve vroucí vodě.",
+  "Plnění za horka, pint nebo quart: 15/20/20/25 min ve výšce 0–1000 / 1001–3000 / 3001–6000 / nad 6000 stop. Zkontrolujte těsnost."
+ ],
+ "canned-currants": [
+  "Zavařený rybíz",
+  "Asi 1¾ lb rybízu na quart; voda nebo ovocná šťáva.",
+  "Omyjte a odstopkujte ovoce; u angreštu odstraňte konce.|Do každé čisté sklenice přidejte ½ šálku tekutiny.|Blanšírujte ovoce 30 s a nechte okapat; naplňte sklenice a doplňte horkou šťávou s ½ palce volného prostoru.|Uzavřete zavařovacími víčky a zavařujte ve vroucí vodě.",
+  "Plnění za horka, pint nebo quart: 15/20/20/25 min ve výšce 0–1000 / 1001–3000 / 3001–6000 / nad 6000 stop. Zkontrolujte těsnost."
+ ],
+ "canned-gooseberries": [
+  "Zavařený angrešt",
+  "Asi 1¾ lb angreštu na quart; voda nebo ovocná šťáva.",
+  "Omyjte a odstopkujte ovoce; u angreštu odstraňte konce.|Do každé čisté sklenice přidejte ½ šálku tekutiny.|Blanšírujte ovoce 30 s a nechte okapat; naplňte sklenice a doplňte horkou šťávou s ½ palce volného prostoru.|Uzavřete zavařovacími víčky a zavařujte ve vroucí vodě.",
+  "Plnění za horka, pint nebo quart: 15/20/20/25 min ve výšce 0–1000 / 1001–3000 / 3001–6000 / nad 6000 stop. Zkontrolujte těsnost."
+ ],
+ "barrel-hot-dill": [
+  "Pikantní kvašené okurky s koprem",
+  "Na nádobu o objemu 1 americký galon: 4 lb okurek, 8 šálků vody, ½ šálku zavařovací soli, ¼ šálku octa (5 %), 2 lžíce koprových semínek, 2 sušené chilli papričky.",
+  "Omyjte a odřízněte květní konce.|Vrstvěte okurky a koření v potravinářské nádobě.|Rozpusťte sůl v octu a vodě; zalijte a zatižte.|Nechte kvasit 3–4 týdny při 21–24 °C; kontrolujte několikrát týdně.",
+  "Po vykvašení chlaďte. Neměňte poměry. Slizké, měkké nebo zapáchající dávky vyhoďte."
+ ],
+ "barrel-spiced-dill": [
+  "Kořeněné kvašené okurky s koprem",
+  "Na nádobu o objemu 1 americký galon: 4 lb okurek, 8 šálků vody, ½ šálku zavařovací soli, ¼ šálku octa (5 %), 2 lžíce koprových semínek, 2 lžičky celého nakládacího koření.",
+  "Omyjte a odřízněte květní konce.|Vrstvěte okurky a koření v potravinářské nádobě.|Rozpusťte sůl v octu a vodě; zalijte a zatižte.|Nechte kvasit 3–4 týdny při 21–24 °C; kontrolujte několikrát týdně.",
+  "Po vykvašení chlaďte. Neměňte poměry. Slizké, měkké nebo zapáchající dávky vyhoďte."
+ ],
+ "fermented-carrot-sticks": [
+  "Kvašené mrkvové tyčinky",
+  "500 g mrkve, 1 americký quart vody, 2 lžíce nejodované zavařovací soli; potravinářská nádoba, kvasná zátka, pH metr.",
+  "Opláchněte zeleninu. Nakrájejte na tyčinky.|Rozpusťte sůl; závažím udržujte zeleninu 1–2 palce pod nálevem.|Nechte kvasit ve tmě při 20–22 °C s kvasnou zátkou asi 3–4 týdny.|Sledujte pH; ukončete až po ustání bublinek a při pH ≤4,6.",
+  "Obecný postup UMN, nikoli samostatně laboratorně ověřená receptura. Před přípravou použijte ověřený recept. Nezavařujte. Hotový výrobek chlaďte při nejvýše 4 °C; při známkách zkažení vyhoďte."
+ ],
+ "fermented-sweet-peppers": [
+  "Kvašené sladké papriky",
+  "500 g sladkých paprik, 1 americký quart vody, 2 lžíce nejodované zavařovací soli; potravinářská nádoba, kvasná zátka, pH metr.",
+  "Opláchněte zeleninu. Odstraňte semena a nakrájejte na větší kusy.|Rozpusťte sůl; závažím udržujte zeleninu 1–2 palce pod nálevem.|Nechte kvasit ve tmě při 20–22 °C s kvasnou zátkou asi 3–4 týdny.|Sledujte pH; ukončete až po ustání bublinek a při pH ≤4,6.",
+  "Obecný postup UMN, nikoli samostatně laboratorně ověřená receptura. Před přípravou použijte ověřený recept. Nezavařujte. Hotový výrobek chlaďte při nejvýše 4 °C; při známkách zkažení vyhoďte."
+ ],
+ "fermented-hot-peppers": [
+  "Kvašené chilli papričky",
+  "500 g chilli papriček, 1 americký quart vody, 2 lžíce nejodované zavařovací soli; potravinářská nádoba, kvasná zátka, pH metr.",
+  "Opláchněte zeleninu. Použijte rukavice; odstopkujte a rozřízněte papričky.|Rozpusťte sůl; závažím udržujte zeleninu 1–2 palce pod nálevem.|Nechte kvasit ve tmě při 20–22 °C s kvasnou zátkou asi 3–4 týdny.|Sledujte pH; ukončete až po ustání bublinek a při pH ≤4,6.",
+  "Obecný postup UMN, nikoli samostatně laboratorně ověřená receptura. Před přípravou použijte ověřený recept. Nezavařujte. Hotový výrobek chlaďte při nejvýše 4 °C; při známkách zkažení vyhoďte."
+ ],
+ "white-grape-juice-wine": [
+  "Víno z bílé hroznové šťávy",
+  "4 l pasterované bílé hroznové šťávy bez konzervantů; vinné kvasinky a živná sůl podle návodu; cukr podle hustoměru.",
+  "Dezinfikujte vybavení. Změřte počáteční hustotu; případně upravte cukrem na SG 1,085–1,090.|Přidejte kvasinky a živnou sůl podle návodu a nasaďte kvasnou zátku.|Udržujte 18–24 °C a sledujte SG; kolem 1,020–1,030 stočte pod kvasnou zátku.|Po potvrzeném konci kvašení stočte a nechte zrát do vyčeření.",
+  "Pouze pro dospělé. Obecný postup, nikoli samostatně ověřený recept. Lahvujte až po potvrzení konce kvašení; obsah alkoholu závisí na hustotě."
+ ],
+ "pear-juice-wine": [
+  "Víno z hruškové šťávy",
+  "4 l pasterované hruškové šťávy bez konzervantů; vinné kvasinky a živná sůl podle návodu; cukr podle hustoměru.",
+  "Dezinfikujte vybavení. Změřte počáteční hustotu; případně upravte cukrem na SG 1,085–1,090.|Přidejte kvasinky a živnou sůl podle návodu a nasaďte kvasnou zátku.|Udržujte 18–24 °C a sledujte SG; kolem 1,020–1,030 stočte pod kvasnou zátku.|Po potvrzeném konci kvašení stočte a nechte zrát do vyčeření.",
+  "Pouze pro dospělé. Obecný postup, nikoli samostatně ověřený recept. Lahvujte až po potvrzení konce kvašení; obsah alkoholu závisí na hustotě."
+ ],
+ "lime-infusion": [
+  "Limetkový likér",
+  "kůra ze 2 omytých limet bez bílé vrstvy, 500 ml konzumní vodky (40 %), 30 g cukru.",
+  "Vložte suroviny do čisté sklenice.|Přidejte vodku a cukr.|Nechte 3 dny v lednici, občas promíchejte.|Přeceďte do čisté lahve.",
+  "Pouze pro dospělé. Uchovávejte v chladu, ne dlouhodobě; konečný obsah alkoholu není stanoven."
+ ],
+ "coffee-infusion": [
+  "Kávový likér",
+  "30 g pražených kávových zrn, 500 ml konzumní vodky (40 %), 30 g cukru.",
+  "Vložte suroviny do čisté sklenice.|Přidejte vodku a cukr.|Nechte 3 dny v lednici, občas promíchejte.|Přeceďte do čisté lahve.",
+  "Pouze pro dospělé. Uchovávejte v chladu, ne dlouhodobě; konečný obsah alkoholu není stanoven."
+ ],
+ "blueberry-infusion": [
+  "Borůvkový likér",
+  "250 g opláchnutých borůvek, 500 ml konzumní vodky (40 %), 30 g cukru.",
+  "Vložte suroviny do čisté sklenice.|Přidejte vodku a cukr.|Nechte 7 dnů v lednici, občas promíchejte.|Přeceďte do čisté lahve.",
+  "Pouze pro dospělé. Uchovávejte v chladu, ne dlouhodobě; konečný obsah alkoholu není stanoven."
+ ],
+ "blackberry-infusion": [
+  "Ostružinový likér",
+  "250 g opláchnutých ostružin, 500 ml konzumní vodky (40 %), 30 g cukru.",
+  "Vložte suroviny do čisté sklenice.|Přidejte vodku a cukr.|Nechte 7 dnů v lednici, občas promíchejte.|Přeceďte do čisté lahve.",
+  "Pouze pro dospělé. Uchovávejte v chladu, ne dlouhodobě; konečný obsah alkoholu není stanoven."
+ ],
+ "apple-jam-fridge": [
+  "Jablečný džem do lednice",
+  "500 g oloupaných jablek, 200 g cukru, 15 ml citronové šťávy.",
+  "Omyjte a rozmačkejte nebo nakrájejte ovoce.|Smíchejte s cukrem a šťávou.|Mírně vařte 15–25 min za míchání.|Rychle zchlaďte.",
+  "Uchovávejte při nejvýše 4 °C nejdéle 3 dny nebo zmrazte po porcích. Nezavařujte."
+ ],
+ "cherry-jam-fridge": [
+  "Třešňový džem do lednice",
+  "500 g vypeckovaných třešní, 200 g cukru, 15 ml citronové šťávy.",
+  "Omyjte a rozmačkejte nebo nakrájejte ovoce.|Smíchejte s cukrem a šťávou.|Mírně vařte 15–25 min za míchání.|Rychle zchlaďte.",
+  "Uchovávejte při nejvýše 4 °C nejdéle 3 dny nebo zmrazte po porcích. Nezavařujte."
+ ],
+ "currant-jam-fridge": [
+  "Rybízový džem do lednice",
+  "500 g rybízu, 200 g cukru, 15 ml citronové šťávy.",
+  "Omyjte a rozmačkejte nebo nakrájejte ovoce.|Smíchejte s cukrem a šťávou.|Mírně vařte 15–25 min za míchání.|Rychle zchlaďte.",
+  "Uchovávejte při nejvýše 4 °C nejdéle 3 dny nebo zmrazte po porcích. Nezavařujte."
+ ],
+ "dried-parsley": [
+  "Sušená petržel",
+  "100 g čerstvé petržele.",
+  "Opláchněte a setřeste vodu; odstraňte poškozené části.|Rozložte v jedné vrstvě do sušičky při 35–46 °C.|Sušte, dokud se listy nedrolí, asi 1–4 h; pravidelně kontrolujte.|Nechte vychladnout a vzduchotěsně uzavřete.",
+  "Uchovávejte v suchu a temnu; při vlhkosti či plísni vyhoďte."
+ ],
+ "dried-thyme": [
+  "Sušený tymián",
+  "100 g čerstvého tymiánu.",
+  "Opláchněte a setřeste vodu; odstraňte poškozené části.|Rozložte v jedné vrstvě do sušičky při 35–46 °C.|Sušte, dokud se listy nedrolí, asi 1–4 h; pravidelně kontrolujte.|Nechte vychladnout a vzduchotěsně uzavřete.",
+  "Uchovávejte v suchu a temnu; při vlhkosti či plísni vyhoďte."
+ ],
+ "dried-rosemary": [
+  "Sušený rozmarýn",
+  "100 g čerstvého rozmarýnu.",
+  "Opláchněte a setřeste vodu; odstraňte poškozené části.|Rozložte v jedné vrstvě do sušičky při 35–46 °C.|Sušte, dokud se listy nedrolí, asi 1–4 h; pravidelně kontrolujte.|Nechte vychladnout a vzduchotěsně uzavřete.",
+  "Uchovávejte v suchu a temnu; při vlhkosti či plísni vyhoďte."
+ ],
+ "dried-oregano": [
+  "Sušené oregano",
+  "100 g čerstvého oregana.",
+  "Opláchněte a setřeste vodu; odstraňte poškozené části.|Rozložte v jedné vrstvě do sušičky při 35–46 °C.|Sušte, dokud se listy nedrolí, asi 1–4 h; pravidelně kontrolujte.|Nechte vychladnout a vzduchotěsně uzavřete.",
+  "Uchovávejte v suchu a temnu; při vlhkosti či plísni vyhoďte."
+ ],
+ "quince-jam-fridge": [
+  "Kdoulový džem do lednice",
+  "500 g kdoulí bez jádřinců, 200 g cukru, 15 ml citronové šťávy, 100 ml vody.",
+  "Oloupejte, nakrájejte na kostky a vařte se 100 ml vody doměkka.|Přidejte cukr a citronovou šťávu.|Mírně vařte 15–25 min do zhoustnutí, míchejte.|Rychle zchlaďte.",
+  "Uchovávejte při nejvýše 4 °C nejdéle 3 dny nebo zmrazte po porcích. Nezavařujte."
+ ],
+ "gooseberry-jam-fridge": [
+  "Angreštový džem do lednice",
+  "500 g angreštu, 200 g cukru, 15 ml citronové šťávy.",
+  "Omyjte, odstraňte konce a rozmačkejte ovoce.|Přidejte cukr a citronovou šťávu.|Mírně vařte 15–25 min do zhoustnutí, míchejte.|Rychle zchlaďte.",
+  "Uchovávejte při nejvýše 4 °C nejdéle 3 dny nebo zmrazte po porcích. Nezavařujte."
+ ],
+ "fig-jam-fridge": [
+  "Fíkový džem do lednice",
+  "500 g fíků, 200 g cukru, 15 ml citronové šťávy.",
+  "Omyjte fíky, odstraňte stopky a nakrájejte.|Přidejte cukr a citronovou šťávu.|Mírně vařte 15–25 min do zhoustnutí, míchejte.|Rychle zchlaďte.",
+  "Uchovávejte při nejvýše 4 °C nejdéle 3 dny nebo zmrazte po porcích. Nezavařujte."
+ ],
+ "mango-jam-fridge": [
+  "Mangový džem do lednice",
+  "500 g dužiny manga, 200 g cukru, 15 ml citronové šťávy.",
+  "Nakrájejte dužinu manga na kostky.|Přidejte cukr a citronovou šťávu.|Mírně vařte 15–25 min do zhoustnutí, míchejte.|Rychle zchlaďte.",
+  "Uchovávejte při nejvýše 4 °C nejdéle 3 dny nebo zmrazte po porcích. Nezavařujte."
  ]
 };
