@@ -1,4 +1,4 @@
-/* Italian translation: 88/200. */
+/* Italian translation: 140/200. */
 window.SUNLIGHT_PRESERVES_IT={
  "canned-dill": [
   "Cetrioli all'aneto in conserva",
@@ -527,5 +527,317 @@ window.SUNLIGHT_PRESERVES_IT={
   "500 g di polpa di mango, 200 g di zucchero, 15 ml di succo di limone.",
   "Tagliare la polpa di mango a cubetti.|Aggiungere zucchero e succo di limone.|Cuocere a fuoco lento 15–25 min fino ad addensamento, mescolando.|Raffreddare rapidamente.",
   "Refrigerare a ≤4 °C fino a 3 giorni o congelare in porzioni. Non preparare come conserva da dispensa."
+ ],
+ "pineapple-jam-fridge": [
+  "Confettura di ananas da frigorifero",
+  "500 g di ananas sbucciato, 200 g di zucchero, 15 ml di succo di limone.",
+  "Togliere il centro duro e schiacciare la polpa.|Aggiungere zucchero e succo di limone.|Cuocere a fuoco lento 15–25 min fino ad addensamento, mescolando.|Raffreddare rapidamente.",
+  "Refrigerare a ≤4 °C fino a 3 giorni o congelare in porzioni. Non preparare come conserva da dispensa."
+ ],
+ "carrot-apple-chutney": [
+  "Chutney di carote e mele",
+  "250 g di carote, 250 g di mele, 60 ml di aceto al 5%, 40 g di zucchero, 5 g di zenzero.",
+  "Pelare carote e mele; togliere i torsoli.|Grattugiare e mescolare con gli altri ingredienti.|Cuocere a fuoco lento 30 min fino a renderle tenere.",
+  "Raffreddare a ≤4 °C entro 2 ore; consumare entro 2 giorni o congelare. Non preparare come conserva da dispensa."
+ ],
+ "onion-relish": [
+  "Relish di cipolle",
+  "300 g di cipolle, 60 ml di aceto al 5%, 40 g di zucchero, 3 g di sale.",
+  "Affettare finemente le cipolle.|Mescolare con aceto, zucchero e sale.|Cuocere a fuoco lento 20–30 min, mescolando.",
+  "Raffreddare a ≤4 °C entro 2 ore; consumare entro 2 giorni o congelare. Non preparare come conserva da dispensa."
+ ],
+ "beet-relish": [
+  "Relish di barbabietole",
+  "300 g di barbabietole, 50 g di cipolla, 50 ml di aceto al 5%, 20 g di zucchero, 3 g di sale.",
+  "Lessare le barbabietole fino a renderle tenere; pelare.|Grattugiare le barbabietole e tritare la cipolla.|Mescolare e cuocere a fuoco lento 10 min.",
+  "Raffreddare a ≤4 °C entro 2 ore; consumare entro 2 giorni o congelare. Non preparare come conserva da dispensa."
+ ],
+ "pear-chutney": [
+  "Chutney di pere",
+  "400 g di pere, 80 g di cipolla, 60 ml di aceto al 5%, 40 g di zucchero, 5 g di zenzero.",
+  "Sbucciare le pere e togliere i torsoli.|Tritare pere e cipolla; mescolare tutti gli ingredienti.|Cuocere a fuoco lento 25–35 min fino ad addensamento.",
+  "Raffreddare a ≤4 °C entro 2 ore; consumare entro 2 giorni o congelare. Non preparare come conserva da dispensa."
+ ],
+ "pumpkin-spread": [
+  "Crema di zucca da spalmare",
+  "400 g di zucca, 80 g di carote, 60 g di cipolla, 15 ml di olio, 3 g di sale.",
+  "Pelare e tritare le verdure.|Cuocere a fuoco lento con olio e poca acqua 25–35 min fino a renderle tenere.|Aggiungere sale e frullare.",
+  "Raffreddare a ≤4 °C entro 2 ore; consumare entro 2 giorni o congelare. Non preparare come conserva da dispensa."
+ ],
+ "quick-kohlrabi": [
+  "Cavolo rapa marinato rapido",
+  "250 g di cavolo rapa, 100 ml di aceto al 5%, 100 ml d'acqua, 5 g di sale, 10 g di zucchero.",
+  "Pelare e tagliare a bastoncini sottili.|Sciogliere sale e zucchero in aceto e acqua.|Coprire con la marinata e refrigerare 2–4 ore.",
+  "Conservare a ≤4 °C fino a 2 giorni. Non preparare come conserva da dispensa."
+ ],
+ "quick-red-cabbage": [
+  "Cavolo rosso marinato rapido",
+  "250 g di cavolo rosso, 100 ml di aceto al 5%, 100 ml d'acqua, 5 g di sale, 10 g di zucchero.",
+  "Affettare finemente.|Sciogliere sale e zucchero in aceto e acqua.|Coprire con la marinata e refrigerare 2–4 ore.",
+  "Conservare a ≤4 °C fino a 2 giorni. Non preparare come conserva da dispensa."
+ ],
+ "quick-cucumber-sesame": [
+  "Cetrioli rapidi al sesamo",
+  "250 g di cetrioli, 5 g di semi di sesamo, 100 ml di aceto al 5%, 100 ml d'acqua, 5 g di sale, 10 g di zucchero.",
+  "Lavare e affettare i cetrioli; aggiungere il sesamo.|Sciogliere sale e zucchero in aceto e acqua.|Coprire con la marinata e refrigerare 2–4 ore.",
+  "Conservare a ≤4 °C fino a 2 giorni. Non preparare come conserva da dispensa."
+ ],
+ "quick-broccoli": [
+  "Broccoli marinati rapidi",
+  "250 g di broccoli, 100 ml di aceto al 5%, 100 ml d'acqua, 5 g di sale, 10 g di zucchero.",
+  "Dividere in cimette, sbollentare 2 min e raffreddare.|Sciogliere sale e zucchero in aceto e acqua.|Coprire con la marinata e refrigerare 2–4 ore.",
+  "Conservare a ≤4 °C fino a 2 giorni. Non preparare come conserva da dispensa."
+ ],
+ "apricot-infusion": [
+  "Liquore di albicocche",
+  "250 g di albicocche denocciolate, 500 ml di vodka alimentare al 40%, 30 g di zucchero.",
+  "Lavare, denocciolare e affettare la frutta.|Mettere in un vaso pulito, aggiungere vodka e zucchero.|Refrigerare 7 giorni, mescolando periodicamente.|Filtrare in una bottiglia pulita.",
+  "Solo per adulti. Conservare in frigorifero; non a lungo. Grado alcolico finale sconosciuto."
+ ],
+ "plum-infusion": [
+  "Liquore di prugne",
+  "250 g di prugne denocciolate, 500 ml di vodka alimentare al 40%, 30 g di zucchero.",
+  "Lavare, denocciolare e affettare la frutta.|Mettere in un vaso pulito, aggiungere vodka e zucchero.|Refrigerare 7 giorni, mescolando periodicamente.|Filtrare in una bottiglia pulita.",
+  "Solo per adulti. Conservare in frigorifero; non a lungo. Grado alcolico finale sconosciuto."
+ ],
+ "canned-apricots": [
+  "Albicocche in conserva",
+  "1–1,15 kg di albicocche mature per quart di prodotto finito; acqua o succo di mele.",
+  "Lavare, dimezzare e denocciolare.|Portare la frutta a ebollizione in acqua o succo.|Riempire a caldo con frutta e liquido, lasciare ½ pollice di spazio libero; eliminare le bolle e applicare i coperchi.|Trattare in acqua bollente secondo la tabella.",
+  "Pint: 20/25/30/35 min; quart: 25/30/35/40 min a quote di 0–1000 / 1001–3000 / 3001–6000 / oltre 6000 piedi. Verificare la tenuta dopo 12–24 ore."
+ ],
+ "canned-nectarines": [
+  "Nettarine in conserva",
+  "1–1,15 kg di nettarine mature per quart di prodotto finito; acqua o succo di mele.",
+  "Lavare, dimezzare e denocciolare.|Portare la frutta a ebollizione in acqua o succo.|Riempire a caldo con frutta e liquido, lasciare ½ pollice di spazio libero; eliminare le bolle e applicare i coperchi.|Trattare in acqua bollente secondo la tabella.",
+  "Pint: 20/25/30/35 min; quart: 25/30/35/40 min a quote di 0–1000 / 1001–3000 / 3001–6000 / oltre 6000 piedi. Verificare la tenuta dopo 12–24 ore."
+ ],
+ "crock-cabbage-turnip": [
+  "Cavolo e rape fermentati in orcio",
+  "350 g di cavolo, 150 g di rape; 2 cucchiaini di sale per conserve. Peso e salamoia supplementare: 3 cucchiai di sale per quart USA d'acqua.",
+  "Lavare e affettare finemente le verdure; massaggiare con sale fino alla fuoriuscita del succo.|Pressare nel recipiente alimentare pulito fino a tre quarti; usare un peso riempito di salamoia.|Controllare ogni giorno l'immersione e aggiungere salamoia se necessario. Fermentare a 20–22 °C circa 2–4 settimane.|Quando cessano le bolle, verificare il pH (≤4,6) e refrigerare.",
+  "Variante del metodo generale per verdure miste, non testata separatamente. Tenere immerse a ≤4 °C. Non preparare come conserva da dispensa. Gettare l'intera partita in caso di muffa, viscosità o cattivo odore."
+ ],
+ "crock-cabbage-parsnip": [
+  "Cavolo e pastinaca fermentati in orcio",
+  "400 g di cavolo, 100 g di pastinaca; 2 cucchiaini di sale per conserve. Peso e salamoia supplementare: 3 cucchiai di sale per quart USA d'acqua.",
+  "Lavare e affettare finemente le verdure; massaggiare con sale fino alla fuoriuscita del succo.|Pressare nel recipiente alimentare pulito fino a tre quarti; usare un peso riempito di salamoia.|Controllare ogni giorno l'immersione e aggiungere salamoia se necessario. Fermentare a 20–22 °C circa 2–4 settimane.|Quando cessano le bolle, verificare il pH (≤4,6) e refrigerare.",
+  "Variante del metodo generale per verdure miste, non testata separatamente. Tenere immerse a ≤4 °C. Non preparare come conserva da dispensa. Gettare l'intera partita in caso di muffa, viscosità o cattivo odore."
+ ],
+ "crock-cabbage-beet": [
+  "Cavolo e barbabietola fermentati in orcio",
+  "450 g di cavolo, 50 g di barbabietola; 2 cucchiaini di sale per conserve. Peso e salamoia supplementare: 3 cucchiai di sale per quart USA d'acqua.",
+  "Lavare e affettare finemente le verdure; massaggiare con sale fino alla fuoriuscita del succo.|Pressare nel recipiente alimentare pulito fino a tre quarti; usare un peso riempito di salamoia.|Controllare ogni giorno l'immersione e aggiungere salamoia se necessario. Fermentare a 20–22 °C circa 2–4 settimane.|Quando cessano le bolle, verificare il pH (≤4,6) e refrigerare.",
+  "Variante del metodo generale per verdure miste, non testata separatamente. Tenere immerse a ≤4 °C. Non preparare come conserva da dispensa. Gettare l'intera partita in caso di muffa, viscosità o cattivo odore."
+ ],
+ "fermented-cabbage-cauliflower": [
+  "Cavolo e cavolfiore fermentati",
+  "300 g di cavolo, 200 g di cavolfiore; 2 cucchiaini di sale per conserve. Peso e salamoia supplementare: 3 cucchiai di sale per quart USA d'acqua.",
+  "Lavare e affettare finemente le verdure; massaggiare con sale fino alla fuoriuscita del succo.|Pressare nel recipiente alimentare pulito fino a tre quarti; usare un peso riempito di salamoia.|Controllare ogni giorno l'immersione e aggiungere salamoia se necessario. Fermentare a 20–22 °C circa 2–4 settimane.|Quando cessano le bolle, verificare il pH (≤4,6) e refrigerare.",
+  "Variante del metodo generale per verdure miste, non testata separatamente. Tenere immerse a ≤4 °C. Non preparare come conserva da dispensa. Gettare l'intera partita in caso di muffa, viscosità o cattivo odore."
+ ],
+ "fermented-cabbage-pepper": [
+  "Cavolo e peperoni fermentati",
+  "400 g di cavolo, 100 g di peperoni dolci; 2 cucchiaini di sale per conserve. Peso e salamoia supplementare: 3 cucchiai di sale per quart USA d'acqua.",
+  "Lavare e affettare finemente le verdure; massaggiare con sale fino alla fuoriuscita del succo.|Pressare nel recipiente alimentare pulito fino a tre quarti; usare un peso riempito di salamoia.|Controllare ogni giorno l'immersione e aggiungere salamoia se necessario. Fermentare a 20–22 °C circa 2–4 settimane.|Quando cessano le bolle, verificare il pH (≤4,6) e refrigerare.",
+  "Variante del metodo generale per verdure miste, non testata separatamente. Tenere immerse a ≤4 °C. Non preparare come conserva da dispensa. Gettare l'intera partita in caso di muffa, viscosità o cattivo odore."
+ ],
+ "fermented-cabbage-celeriac": [
+  "Cavolo e sedano rapa fermentati",
+  "400 g di cavolo, 100 g di sedano rapa; 2 cucchiaini di sale per conserve. Peso e salamoia supplementare: 3 cucchiai di sale per quart USA d'acqua.",
+  "Lavare e affettare finemente le verdure; massaggiare con sale fino alla fuoriuscita del succo.|Pressare nel recipiente alimentare pulito fino a tre quarti; usare un peso riempito di salamoia.|Controllare ogni giorno l'immersione e aggiungere salamoia se necessario. Fermentare a 20–22 °C circa 2–4 settimane.|Quando cessano le bolle, verificare il pH (≤4,6) e refrigerare.",
+  "Variante del metodo generale per verdure miste, non testata separatamente. Tenere immerse a ≤4 °C. Non preparare come conserva da dispensa. Gettare l'intera partita in caso di muffa, viscosità o cattivo odore."
+ ],
+ "quick-cucumber-lemon": [
+  "Cetrioli rapidi al limone",
+  "500 g di cetrioli, 20 ml di succo di limone, 5 g di sale, aneto",
+  "Lavare e affettare finemente le verdure.|Mescolare gli altri ingredienti e aggiungere alle verdure.|Refrigerare 2–4 ore.",
+  "Conservare a ≤4 °C fino a 2 giorni. Non preparare come conserva da dispensa."
+ ],
+ "quick-fennel-orange": [
+  "Finocchio all'arancia",
+  "250 g di finocchio, 100 ml di aceto al 5%, 100 ml d'acqua, 5 g di sale, 10 g di zucchero, scorza d'arancia",
+  "Lavare e affettare finemente le verdure.|Mescolare gli altri ingredienti e aggiungere alle verdure.|Refrigerare 2–4 ore.",
+  "Conservare a ≤4 °C fino a 2 giorni. Non preparare come conserva da dispensa."
+ ],
+ "quick-carrot-cumin": [
+  "Carote rapide al carvi",
+  "250 g di carote, 100 ml di aceto al 5%, 100 ml d'acqua, 5 g di sale, 10 g di zucchero, 1 cucchiaino di carvi",
+  "Lavare e affettare finemente le verdure.|Mescolare gli altri ingredienti e aggiungere alle verdure.|Refrigerare 2–4 ore.",
+  "Conservare a ≤4 °C fino a 2 giorni. Non preparare come conserva da dispensa."
+ ],
+ "cranberry-jam-fridge": [
+  "Confettura di mirtilli rossi americani da frigorifero",
+  "500 g di mirtilli rossi americani, 250 g di zucchero, 30 ml d'acqua.",
+  "Lavare e tagliare la frutta o i gambi.|Aggiungere zucchero e acqua.|Cuocere a fuoco lento 20–30 min, mescolando fino ad addensamento.|Raffreddare rapidamente.",
+  "Refrigerare a ≤4 °C fino a 3 giorni o congelare. Non preparare come conserva da dispensa."
+ ],
+ "orange-marmalade-fridge": [
+  "Marmellata di arance da frigorifero",
+  "500 g di polpa di arance sbucciate, 250 g di zucchero, 30 ml d'acqua.",
+  "Lavare e tagliare la frutta o i gambi.|Aggiungere zucchero e acqua.|Cuocere a fuoco lento 20–30 min, mescolando fino ad addensamento.|Raffreddare rapidamente.",
+  "Refrigerare a ≤4 °C fino a 3 giorni o congelare. Non preparare come conserva da dispensa."
+ ],
+ "rhubarb-jam-fridge": [
+  "Confettura di rabarbaro da frigorifero",
+  "500 g di gambi di rabarbaro senza foglie, 250 g di zucchero, 30 ml d'acqua.",
+  "Lavare e tagliare la frutta o i gambi.|Aggiungere zucchero e acqua.|Cuocere a fuoco lento 20–30 min, mescolando fino ad addensamento.|Raffreddare rapidamente.",
+  "Refrigerare a ≤4 °C fino a 3 giorni o congelare. Non preparare come conserva da dispensa."
+ ],
+ "pear-infusion": [
+  "Liquore di pere",
+  "250 g di pere senza torsolo, 500 ml di vodka alimentare al 40%, 30 g di zucchero.",
+  "Lavare e affettare la frutta.|Mettere in un vaso pulito; aggiungere vodka e zucchero.|Refrigerare 7 giorni, mescolando periodicamente.|Filtrare.",
+  "Solo per adulti. Conservare in frigorifero; non a lungo. Grado alcolico finale sconosciuto."
+ ],
+ "apple-infusion": [
+  "Liquore di mele",
+  "250 g di mele senza torsolo, 500 ml di vodka alimentare al 40%, 30 g di zucchero.",
+  "Lavare e affettare la frutta.|Mettere in un vaso pulito; aggiungere vodka e zucchero.|Refrigerare 7 giorni, mescolando periodicamente.|Filtrare.",
+  "Solo per adulti. Conservare in frigorifero; non a lungo. Grado alcolico finale sconosciuto."
+ ],
+ "peach-infusion": [
+  "Liquore di pesche",
+  "250 g di pesche denocciolate, 500 ml di vodka alimentare al 40%, 30 g di zucchero.",
+  "Lavare e affettare la frutta.|Mettere in un vaso pulito; aggiungere vodka e zucchero.|Refrigerare 7 giorni, mescolando periodicamente.|Filtrare.",
+  "Solo per adulti. Conservare in frigorifero; non a lungo. Grado alcolico finale sconosciuto."
+ ],
+ "apple-cranberry-sauce": [
+  "Salsa di mele e mirtilli rossi americani",
+  "250 g di mele, 150 g di mirtilli rossi americani, 60 g di zucchero, 80 ml d'acqua",
+  "Lavare e tagliare la frutta; togliere torsoli o noccioli.|Mescolare tutti gli ingredienti e cuocere a fuoco lento 25–30 min.|Raffreddare rapidamente in un recipiente pulito.",
+  "Raffreddare a ≤4 °C entro 2 ore; consumare entro 2 giorni o congelare. Non preparare come conserva da dispensa."
+ ],
+ "apricot-chutney": [
+  "Chutney di albicocche",
+  "400 g di albicocche denocciolate, 60 g di cipolla, 60 ml di aceto al 5%, 40 g di zucchero",
+  "Lavare e tagliare la frutta; togliere torsoli o noccioli.|Mescolare tutti gli ingredienti e cuocere a fuoco lento 25–30 min.|Raffreddare rapidamente in un recipiente pulito.",
+  "Raffreddare a ≤4 °C entro 2 ore; consumare entro 2 giorni o congelare. Non preparare come conserva da dispensa."
+ ],
+ "peach-chutney": [
+  "Chutney di pesche",
+  "400 g di pesche denocciolate, 60 g di cipolla, 60 ml di aceto al 5%, 40 g di zucchero, 5 g di zenzero",
+  "Lavare e tagliare la frutta; togliere torsoli o noccioli.|Mescolare tutti gli ingredienti e cuocere a fuoco lento 25–30 min.|Raffreddare rapidamente in un recipiente pulito.",
+  "Raffreddare a ≤4 °C entro 2 ore; consumare entro 2 giorni o congelare. Non preparare come conserva da dispensa."
+ ],
+ "canned-tomato-juice": [
+  "Succo di pomodoro in conserva",
+  "Pomodori maturi; per pint aggiungere 1 cucchiaio di succo di limone imbottigliato o ¼ cucchiaino di acido citrico; per quart 2 cucchiai o ½ cucchiaino.",
+  "Lavare, tagliare e schiacciare i pomodori; portare a ebollizione e cuocere 5 min.|Passare al setaccio per eliminare semi e bucce, riportare il succo a ebollizione.|Acidificare ogni vasetto, riempire con succo caldo lasciando ½ pollice di spazio libero.|Trattare in acqua bollente.",
+  "Pint: 35/40/45/50 min; quart: 40/45/50/55 min a quote di 0–1000 / 1001–3000 / 3001–6000 / oltre 6000 piedi. Non omettere mai l'acidificazione. Verificare la tenuta."
+ ],
+ "canned-grape-juice": [
+  "Succo d'uva in conserva",
+  "Circa 3½ lb di uva matura per quart di succo; acqua per coprire e zucchero facoltativo.",
+  "Lavare, separare gli acini, schiacciare e coprire con acqua bollente; cuocere 10 min.|Filtrare, refrigerare 24–48 ore e decantare il succo limpido.|Dolcificare se desiderato, portare a ebollizione e riempire vasetti caldi sterilizzati lasciando ¼ di pollice di spazio libero.|Trattare in acqua bollente.",
+  "Pint/quart: 5/10/15 min a quote di 0–1000 / 1001–6000 / oltre 6000 piedi. Verificare la tenuta."
+ ],
+ "canned-pickled-beets": [
+  "Barbabietole sottaceto in conserva",
+  "7 lb di barbabietole (diametro 2–2½ pollici), 4 tazze USA di aceto al 5%, 2 tazze d'acqua, 2 tazze di zucchero, 1½ cucchiaini di sale per conserve, 2 stecche di cannella, 12 chiodi di garofano, 4–6 cipolle facoltative.",
+  "Lessare le barbabietole 25–30 min, gettare l'acqua di cottura; raffreddare, pelare e affettare a ¼ di pollice.|Bollire aceto, acqua fresca, sale, zucchero e spezie in un sacchetto.|Aggiungere barbabietole e cipolle affettate; cuocere 5 min e togliere il sacchetto.|Riempire vasetti con barbabietole e marinata lasciando ½ pollice di spazio libero; trattare in acqua bollente.",
+  "Pint/quart: 30/35/40/45 min a quote di 0–1000 / 1001–3000 / 3001–6000 / oltre 6000 piedi. Non modificare le proporzioni di aceto e acqua."
+ ],
+ "canned-rhubarb": [
+  "Rabarbaro cotto in conserva",
+  "½ tazza USA di zucchero per quart di gambi di rabarbaro tagliati. Gettare le foglie.",
+  "Lavare i gambi puliti e tagliare in pezzi da ½–1 pollice.|Mescolare con lo zucchero fino alla fuoriuscita del succo.|Portare lentamente a ebollizione e riempire subito vasetti caldi lasciando ½ pollice di spazio libero.|Applicare i coperchi e trattare in acqua bollente.",
+  "Pint/quart: 15/20/25 min a quote di 0–1000 / 1001–6000 / oltre 6000 piedi. Verificare la tenuta."
+ ],
+ "canned-whole-grapes": [
+  "Uva intera in conserva",
+  "Circa 2 lb di uva soda non completamente matura per quart; sciroppo leggero (5¾ tazze USA d'acqua e 1½ tazze di zucchero).",
+  "Separare e lavare gli acini.|Preparare lo sciroppo caldo.|Scottare gli acini 30 s e scolare; riempire con uva e sciroppo lasciando 1 pollice di spazio libero.|Trattare in acqua bollente.",
+  "Pint/quart: 10/15/15/20 min a quote di 0–1000 / 1001–3000 / 3001–6000 / oltre 6000 piedi. Solo riempimento a caldo. Verificare la tenuta."
+ ],
+ "raspberry-juice-wine": [
+  "Vino da succo di lamponi",
+  "4 l di succo di lamponi pastorizzato senza conservanti; lievito enologico e nutriente secondo istruzioni; zucchero secondo densimetro.",
+  "Sanificare l'attrezzatura; controllare densità e acidità, regolare lo zucchero se necessario a SG 1,085–1,090; regolare l'acidità secondo la fonte.|Aggiungere lievito e nutriente; montare il gorgogliatore.|Controllare densità e temperatura specifica del lievito; travasare sotto gorgogliatore secondo la fonte.|Dopo aver confermato la fine della fermentazione, travasare e maturare fino a chiarificazione.",
+  "Solo per adulti. Adattamento di un metodo generale, ricetta non testata separatamente. Non sigillare mai una fermentazione attiva; imbottigliare solo dopo aver confermato la fine."
+ ],
+ "blueberry-juice-wine": [
+  "Vino da succo di mirtilli",
+  "4 l di succo di mirtilli pastorizzato senza conservanti; lievito enologico e nutriente secondo istruzioni; zucchero secondo densimetro.",
+  "Sanificare l'attrezzatura; controllare densità e acidità, regolare lo zucchero se necessario a SG 1,085–1,090; regolare l'acidità secondo la fonte.|Aggiungere lievito e nutriente; montare il gorgogliatore.|Controllare densità e temperatura specifica del lievito; travasare sotto gorgogliatore secondo la fonte.|Dopo aver confermato la fine della fermentazione, travasare e maturare fino a chiarificazione.",
+  "Solo per adulti. Adattamento di un metodo generale, ricetta non testata separatamente. Non sigillare mai una fermentazione attiva; imbottigliare solo dopo aver confermato la fine."
+ ],
+ "plum-juice-wine": [
+  "Vino da succo di prugne",
+  "4 l di succo di prugne pastorizzato senza conservanti; lievito enologico e nutriente secondo istruzioni; zucchero secondo densimetro.",
+  "Sanificare l'attrezzatura; controllare densità e acidità, regolare lo zucchero se necessario a SG 1,085–1,090; regolare l'acidità secondo la fonte.|Aggiungere lievito e nutriente; montare il gorgogliatore.|Controllare densità e temperatura specifica del lievito; travasare sotto gorgogliatore secondo la fonte.|Dopo aver confermato la fine della fermentazione, travasare e maturare fino a chiarificazione.",
+  "Solo per adulti. Adattamento di un metodo generale, ricetta non testata separatamente. Non sigillare mai una fermentazione attiva; imbottigliare solo dopo aver confermato la fine."
+ ],
+ "peach-juice-wine": [
+  "Vino da succo di pesche",
+  "4 l di succo di pesche pastorizzato senza conservanti; lievito enologico e nutriente secondo istruzioni; zucchero secondo densimetro.",
+  "Sanificare l'attrezzatura; controllare densità e acidità, regolare lo zucchero se necessario a SG 1,085–1,090; regolare l'acidità secondo la fonte.|Aggiungere lievito e nutriente; montare il gorgogliatore.|Controllare densità e temperatura specifica del lievito; travasare sotto gorgogliatore secondo la fonte.|Dopo aver confermato la fine della fermentazione, travasare e maturare fino a chiarificazione.",
+  "Solo per adulti. Adattamento di un metodo generale, ricetta non testata separatamente. Non sigillare mai una fermentazione attiva; imbottigliare solo dopo aver confermato la fine."
+ ],
+ "blackberry-juice-wine": [
+  "Vino da succo di more",
+  "4 l di succo di more pastorizzato senza conservanti; lievito enologico e nutriente secondo istruzioni; zucchero secondo densimetro.",
+  "Sanificare l'attrezzatura; controllare densità e acidità, regolare lo zucchero se necessario a SG 1,085–1,090; regolare l'acidità secondo la fonte.|Aggiungere lievito e nutriente; montare il gorgogliatore.|Controllare densità e temperatura specifica del lievito; travasare sotto gorgogliatore secondo la fonte.|Dopo aver confermato la fine della fermentazione, travasare e maturare fino a chiarificazione.",
+  "Solo per adulti. Adattamento di un metodo generale, ricetta non testata separatamente. Non sigillare mai una fermentazione attiva; imbottigliare solo dopo aver confermato la fine."
+ ],
+ "kiwi-jam-fridge": [
+  "Confettura di kiwi da frigorifero",
+  "500 g di kiwi sbucciati, 250 g di zucchero, 50 ml d'acqua.",
+  "Lavare e tagliare la frutta o i gambi preparati.|Mescolare con zucchero e acqua.|Cuocere a fuoco lento 20–30 min fino ad addensamento, mescolando.|Raffreddare rapidamente.",
+  "Refrigerare a ≤4 °C fino a 3 giorni o congelare. Non preparare come conserva da dispensa."
+ ],
+ "nectarine-jam-fridge": [
+  "Confettura di nettarine da frigorifero",
+  "500 g di nettarine denocciolate, 250 g di zucchero, 50 ml d'acqua.",
+  "Lavare e tagliare la frutta o i gambi preparati.|Mescolare con zucchero e acqua.|Cuocere a fuoco lento 20–30 min fino ad addensamento, mescolando.|Raffreddare rapidamente.",
+  "Refrigerare a ≤4 °C fino a 3 giorni o congelare. Non preparare come conserva da dispensa."
+ ],
+ "lemon-jam-fridge": [
+  "Marmellata di limoni da frigorifero",
+  "500 g di polpa di limoni senza semi, 250 g di zucchero, 50 ml d'acqua.",
+  "Lavare e tagliare la frutta o i gambi preparati.|Mescolare con zucchero e acqua.|Cuocere a fuoco lento 20–30 min fino ad addensamento, mescolando.|Raffreddare rapidamente.",
+  "Refrigerare a ≤4 °C fino a 3 giorni o congelare. Non preparare come conserva da dispensa."
+ ],
+ "strawberry-rhubarb-jam": [
+  "Confettura di fragole e rabarbaro da frigorifero",
+  "500 g di fragole e gambi di rabarbaro (250 g ciascuno; gettare le foglie), 250 g di zucchero, 50 ml d'acqua.",
+  "Lavare e tagliare la frutta o i gambi preparati.|Mescolare con zucchero e acqua.|Cuocere a fuoco lento 20–30 min fino ad addensamento, mescolando.|Raffreddare rapidamente.",
+  "Refrigerare a ≤4 °C fino a 3 giorni o congelare. Non preparare come conserva da dispensa."
+ ],
+ "zucchini-relish": [
+  "Relish di zucchine",
+  "300 g di zucchine, 80 g di cipolla, 60 ml di aceto al 5%, 40 g di zucchero, 3 g di sale",
+  "Lavare, pulire e tritare finemente gli ingredienti.|Mescolare e cuocere a fuoco lento 25–30 min, mescolando.|Trasferire in un recipiente pulito e raffreddare rapidamente.",
+  "Refrigerare a ≤4 °C fino a 2 giorni o congelare. Non preparare come conserva da dispensa."
+ ],
+ "tomato-pepper-sauce": [
+  "Salsa di pomodori e peperoni",
+  "350 g di pomodori, 150 g di peperoni dolci, 10 ml di olio, 3 g di sale",
+  "Lavare, pulire e tritare finemente gli ingredienti.|Mescolare e cuocere a fuoco lento 25–30 min, mescolando.|Trasferire in un recipiente pulito e raffreddare rapidamente.",
+  "Refrigerare a ≤4 °C fino a 2 giorni o congelare. Non preparare come conserva da dispensa."
+ ],
+ "pineapple-chutney": [
+  "Chutney di ananas",
+  "400 g di ananas sbucciato, 60 g di cipolla, 60 ml di aceto al 5%, 40 g di zucchero, 5 g di zenzero",
+  "Lavare, pulire e tritare finemente gli ingredienti.|Mescolare e cuocere a fuoco lento 25–30 min, mescolando.|Trasferire in un recipiente pulito e raffreddare rapidamente.",
+  "Refrigerare a ≤4 °C fino a 2 giorni o congelare. Non preparare come conserva da dispensa."
+ ],
+ "strawberry-infusion": [
+  "Liquore di fragole",
+  "250 g di fragole senza picciolo, 500 ml di vodka alimentare al 40%, 30 g di zucchero.",
+  "Lavare la frutta, affettare o schiacciare.|Mettere in un vaso pulito con vodka e zucchero.|Refrigerare 7 giorni, mescolando periodicamente.|Filtrare in una bottiglia pulita.",
+  "Solo per adulti. Conservare in frigorifero; non a lungo. Grado alcolico finale sconosciuto."
+ ],
+ "quince-infusion": [
+  "Liquore di mele cotogne",
+  "250 g di mele cotogne senza torsolo, 500 ml di vodka alimentare al 40%, 30 g di zucchero.",
+  "Lavare la frutta, affettare o schiacciare.|Mettere in un vaso pulito con vodka e zucchero.|Refrigerare 7 giorni, mescolando periodicamente.|Filtrare in una bottiglia pulita.",
+  "Solo per adulti. Conservare in frigorifero; non a lungo. Grado alcolico finale sconosciuto."
+ ],
+ "cranberry-infusion": [
+  "Liquore di mirtilli rossi americani",
+  "250 g di mirtilli rossi americani, 500 ml di vodka alimentare al 40%, 30 g di zucchero.",
+  "Lavare la frutta, affettare o schiacciare.|Mettere in un vaso pulito con vodka e zucchero.|Refrigerare 7 giorni, mescolando periodicamente.|Filtrare in una bottiglia pulita.",
+  "Solo per adulti. Conservare in frigorifero; non a lungo. Grado alcolico finale sconosciuto."
  ]
 };
