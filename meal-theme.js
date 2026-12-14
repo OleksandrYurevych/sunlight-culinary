@@ -17,7 +17,7 @@ function init(){
   const name=document.createElement('span');name.textContent=p[0]+' '+p[1];const tick=document.createElement('span');tick.className='meal-theme-tick';tick.textContent='✓';tick.setAttribute('aria-hidden','true');b.append(name,tick);buttons.push([key,b]);choices.append(b);
   b.addEventListener('click',()=>{selected=key;root.dataset.mealTheme=key;try{localStorage.setItem(storage,key)}catch{}sync();show(false);toggle.focus()});
  }
- function sync(){by('mealThemeLabel').textContent=tr('style');by('mealThemeFree').textContent=tr('free');by('mealTelegramLabel').textContent='Telegram · '+tr('telegram');toggle.title=tr('style')+': '+palettes[selected][1];toggle.setAttribute('aria-label',toggle.title);buttons.forEach(([k,b])=>b.setAttribute('aria-pressed',String(k===selected)))}
+ function sync(){by('mealThemeLabel').textContent=tr('style');by('mealThemeFree').textContent=tr('free');toggle.title=tr('style')+': '+palettes[selected][1];toggle.setAttribute('aria-label',toggle.title);buttons.forEach(([k,b])=>b.setAttribute('aria-pressed',String(k===selected)))}
  function show(open){panel.hidden=!open;toggle.setAttribute('aria-expanded',String(open))}
  toggle.addEventListener('click',()=>show(panel.hidden));lang.addEventListener('change',sync);
  document.addEventListener('click',e=>{if(!panel.hidden&&!panel.contains(e.target)&&!toggle.contains(e.target))show(false)});
