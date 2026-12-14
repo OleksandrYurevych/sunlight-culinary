@@ -623,5 +623,437 @@ window.SUNLIGHT_PRESERVE_RECIPES=[
    "Sort and rinse berries.|Combine with vodka and sugar in a clean jar.|Refrigerate 7–14 days, stirring occasionally.|Strain.",
    "Adults only. Keep refrigerated; final ABV unknown. Not for long-term storage."
   ]
+ },
+ {
+  "cat": 2,
+  "id": "quick-cabbage",
+  "icons": "🥬🥣❄️",
+  "url": "https://extension.umn.edu/food/preparing/cooking-at-home/food-preservation/pickling",
+  "uk": [
+   "Швидка маринована капуста",
+   "250 г капусти, 100 мл оцту 5%, 100 мл води, 5 г солі, 10 г цукру.",
+   "Нашаткуйте капусту.|Розчиніть сіль і цукор у воді з оцтом.|Залийте овочі, охолодіть 2–4 год.",
+   "Зберігати при ≤4 °C до 2 діб. Не закатувати."
+  ],
+  "ru": [
+   "Быстрая маринованная капуста",
+   "250 г капусты, 100 мл уксуса 5%, 100 мл воды, 5 г соли, 10 г сахара.",
+   "Нашинкуйте капусту.|Растворите соль и сахар в воде с уксусом.|Залейте овощи, охладите 2–4 ч.",
+   "Хранить при ≤4 °C до 2 суток. Не закатывать."
+  ],
+  "en": [
+   "Quick pickled cabbage",
+   "250 g cabbage, 100 mL 5% vinegar, 100 mL water, 5 g salt, 10 g sugar.",
+   "Shred the cabbage.|Dissolve salt and sugar in vinegar and water.|Cover vegetables and chill 2–4 h.",
+   "Refrigerate at ≤4°C for up to 2 days. Do not can."
+  ]
+ },
+ {
+  "cat": 2,
+  "id": "quick-pepper",
+  "icons": "🫑🥣❄️",
+  "url": "https://extension.umn.edu/food/preparing/cooking-at-home/food-preservation/pickling",
+  "uk": [
+   "Маринований солодкий перець",
+   "250 г солодкого перцю, 100 мл оцту 5%, 100 мл води, 5 г солі, 10 г цукру.",
+   "Видаліть насіння, наріжте смужками.|Розчиніть сіль і цукор у воді з оцтом.|Залийте овочі, охолодіть 2–4 год.",
+   "Зберігати при ≤4 °C до 2 діб. Не закатувати."
+  ],
+  "ru": [
+   "Маринованный сладкий перец",
+   "250 г сладкого перца, 100 мл уксуса 5%, 100 мл воды, 5 г соли, 10 г сахара.",
+   "Удалите семена, нарежьте полосками.|Растворите соль и сахар в воде с уксусом.|Залейте овощи, охладите 2–4 ч.",
+   "Хранить при ≤4 °C до 2 суток. Не закатывать."
+  ],
+  "en": [
+   "Quick pickled sweet peppers",
+   "250 g sweet peppers, 100 mL 5% vinegar, 100 mL water, 5 g salt, 10 g sugar.",
+   "Remove seeds and slice into strips.|Dissolve salt and sugar in vinegar and water.|Cover vegetables and chill 2–4 h.",
+   "Refrigerate at ≤4°C for up to 2 days. Do not can."
+  ]
+ },
+ {
+  "cat": 2,
+  "id": "quick-fennel",
+  "icons": "🌿🥣❄️",
+  "url": "https://extension.umn.edu/food/preparing/cooking-at-home/food-preservation/pickling",
+  "uk": [
+   "Маринований фенхель",
+   "250 г фенхелю, 100 мл оцту 5%, 100 мл води, 5 г солі, 10 г цукру.",
+   "Наріжте цибулину тонкими скибками.|Розчиніть сіль і цукор у воді з оцтом.|Залийте овочі, охолодіть 2–4 год.",
+   "Зберігати при ≤4 °C до 2 діб. Не закатувати."
+  ],
+  "ru": [
+   "Маринованный фенхель",
+   "250 г фенхеля, 100 мл уксуса 5%, 100 мл воды, 5 г соли, 10 г сахара.",
+   "Нарежьте луковицу тонкими ломтиками.|Растворите соль и сахар в воде с уксусом.|Залейте овощи, охладите 2–4 ч.",
+   "Хранить при ≤4 °C до 2 суток. Не закатывать."
+  ],
+  "en": [
+   "Quick pickled fennel",
+   "250 g fennel, 100 mL 5% vinegar, 100 mL water, 5 g salt, 10 g sugar.",
+   "Thinly slice the bulb.|Dissolve salt and sugar in vinegar and water.|Cover vegetables and chill 2–4 h.",
+   "Refrigerate at ≤4°C for up to 2 days. Do not can."
+  ]
+ },
+ {
+  "cat": 2,
+  "id": "quick-daikon",
+  "icons": "🥕🥣❄️",
+  "url": "https://extension.umn.edu/food/preparing/cooking-at-home/food-preservation/pickling",
+  "uk": [
+   "Маринований дайкон",
+   "250 г дайкону, 100 мл оцту 5%, 100 мл води, 5 г солі, 10 г цукру.",
+   "Очистіть і наріжте брусочками.|Розчиніть сіль і цукор у воді з оцтом.|Залийте овочі, охолодіть 2–4 год.",
+   "Зберігати при ≤4 °C до 2 діб. Не закатувати."
+  ],
+  "ru": [
+   "Маринованный дайкон",
+   "250 г дайкона, 100 мл уксуса 5%, 100 мл воды, 5 г соли, 10 г сахара.",
+   "Очистите и нарежьте брусочками.|Растворите соль и сахар в воде с уксусом.|Залейте овощи, охладите 2–4 ч.",
+   "Хранить при ≤4 °C до 2 суток. Не закатывать."
+  ],
+  "en": [
+   "Quick pickled daikon",
+   "250 g daikon, 100 mL 5% vinegar, 100 mL water, 5 g salt, 10 g sugar.",
+   "Peel and cut into sticks.|Dissolve salt and sugar in vinegar and water.|Cover vegetables and chill 2–4 h.",
+   "Refrigerate at ≤4°C for up to 2 days. Do not can."
+  ]
+ },
+ {
+  "cat": 2,
+  "id": "quick-celery",
+  "icons": "🌿🥣❄️",
+  "url": "https://extension.umn.edu/food/preparing/cooking-at-home/food-preservation/pickling",
+  "uk": [
+   "Маринована селера",
+   "250 г стебел селери, 100 мл оцту 5%, 100 мл води, 5 г солі, 10 г цукру.",
+   "Вимийте й наріжте стебла.|Розчиніть сіль і цукор у воді з оцтом.|Залийте овочі, охолодіть 2–4 год.",
+   "Зберігати при ≤4 °C до 2 діб. Не закатувати."
+  ],
+  "ru": [
+   "Маринованный сельдерей",
+   "250 г стеблей сельдерея, 100 мл уксуса 5%, 100 мл воды, 5 г соли, 10 г сахара.",
+   "Вымойте и нарежьте стебли.|Растворите соль и сахар в воде с уксусом.|Залейте овощи, охладите 2–4 ч.",
+   "Хранить при ≤4 °C до 2 суток. Не закатывать."
+  ],
+  "en": [
+   "Quick pickled celery",
+   "250 g celery stalks, 100 mL 5% vinegar, 100 mL water, 5 g salt, 10 g sugar.",
+   "Wash and slice stalks.|Dissolve salt and sugar in vinegar and water.|Cover vegetables and chill 2–4 h.",
+   "Refrigerate at ≤4°C for up to 2 days. Do not can."
+  ]
+ },
+ {
+  "cat": 4,
+  "id": "raspberry-jam-fridge",
+  "icons": "🍓🥣♨️❄️",
+  "url": "https://extension.umn.edu/food/preparing/cooking-at-home/food-preservation/fruit-spreads",
+  "uk": [
+   "Малиновий джем",
+   "500 г малини, 200 г цукру, 15 мл лимонного соку.",
+   "Вимийте й подрібніть плоди.|Змішайте з цукром і соком.|Варіть 15–25 хв, помішуючи.|Швидко охолодіть.",
+   "До 4 °C, до 3 діб або заморозьте. Не для зберігання в коморі."
+  ],
+  "ru": [
+   "Малиновый джем",
+   "500 г малины, 200 г сахара, 15 мл лимонного сока.",
+   "Вымойте и измельчите плоды.|Смешайте с сахаром и соком.|Варите 15–25 мин, помешивая.|Быстро охладите.",
+   "До 4 °C, до 3 суток или заморозить. Не для хранения в кладовой."
+  ],
+  "en": [
+   "Raspberry refrigerator jam",
+   "500 g raspberries, 200 g sugar, 15 mL lemon juice.",
+   "Wash and crush or chop fruit.|Mix with sugar and juice.|Simmer 15–25 min, stirring.|Chill promptly.",
+   "Refrigerate at ≤4°C up to 3 days or freeze. Not shelf-stable."
+  ]
+ },
+ {
+  "cat": 4,
+  "id": "blackberry-jam-fridge",
+  "icons": "🫐🥣♨️❄️",
+  "url": "https://extension.umn.edu/food/preparing/cooking-at-home/food-preservation/fruit-spreads",
+  "uk": [
+   "Ожиновий джем",
+   "500 г ожини, 200 г цукру, 15 мл лимонного соку.",
+   "Вимийте й подрібніть плоди.|Змішайте з цукром і соком.|Варіть 15–25 хв, помішуючи.|Швидко охолодіть.",
+   "До 4 °C, до 3 діб або заморозьте. Не для зберігання в коморі."
+  ],
+  "ru": [
+   "Ежевичный джем",
+   "500 г ежевики, 200 г сахара, 15 мл лимонного сока.",
+   "Вымойте и измельчите плоды.|Смешайте с сахаром и соком.|Варите 15–25 мин, помешивая.|Быстро охладите.",
+   "До 4 °C, до 3 суток или заморозить. Не для хранения в кладовой."
+  ],
+  "en": [
+   "Blackberry refrigerator jam",
+   "500 g blackberries, 200 g sugar, 15 mL lemon juice.",
+   "Wash and crush or chop fruit.|Mix with sugar and juice.|Simmer 15–25 min, stirring.|Chill promptly.",
+   "Refrigerate at ≤4°C up to 3 days or freeze. Not shelf-stable."
+  ]
+ },
+ {
+  "cat": 4,
+  "id": "peach-jam-fridge",
+  "icons": "🍑🥣♨️❄️",
+  "url": "https://extension.umn.edu/food/preparing/cooking-at-home/food-preservation/fruit-spreads",
+  "uk": [
+   "Персиковий джем",
+   "500 г персиків без кісточок, 200 г цукру, 15 мл лимонного соку.",
+   "Вимийте й подрібніть плоди.|Змішайте з цукром і соком.|Варіть 15–25 хв, помішуючи.|Швидко охолодіть.",
+   "До 4 °C, до 3 діб або заморозьте. Не для зберігання в коморі."
+  ],
+  "ru": [
+   "Персиковый джем",
+   "500 г персиков без косточек, 200 г сахара, 15 мл лимонного сока.",
+   "Вымойте и измельчите плоды.|Смешайте с сахаром и соком.|Варите 15–25 мин, помешивая.|Быстро охладите.",
+   "До 4 °C, до 3 суток или заморозить. Не для хранения в кладовой."
+  ],
+  "en": [
+   "Peach refrigerator jam",
+   "500 g pitted peaches, 200 g sugar, 15 mL lemon juice.",
+   "Wash and crush or chop fruit.|Mix with sugar and juice.|Simmer 15–25 min, stirring.|Chill promptly.",
+   "Refrigerate at ≤4°C up to 3 days or freeze. Not shelf-stable."
+  ]
+ },
+ {
+  "cat": 4,
+  "id": "plum-jam-fridge",
+  "icons": "🟣🥣♨️❄️",
+  "url": "https://extension.umn.edu/food/preparing/cooking-at-home/food-preservation/fruit-spreads",
+  "uk": [
+   "Сливовий джем",
+   "500 г слив без кісточок, 200 г цукру, 15 мл лимонного соку.",
+   "Вимийте й подрібніть плоди.|Змішайте з цукром і соком.|Варіть 15–25 хв, помішуючи.|Швидко охолодіть.",
+   "До 4 °C, до 3 діб або заморозьте. Не для зберігання в коморі."
+  ],
+  "ru": [
+   "Сливовый джем",
+   "500 г слив без косточек, 200 г сахара, 15 мл лимонного сока.",
+   "Вымойте и измельчите плоды.|Смешайте с сахаром и соком.|Варите 15–25 мин, помешивая.|Быстро охладите.",
+   "До 4 °C, до 3 суток или заморозить. Не для хранения в кладовой."
+  ],
+  "en": [
+   "Plum refrigerator jam",
+   "500 g pitted plums, 200 g sugar, 15 mL lemon juice.",
+   "Wash and crush or chop fruit.|Mix with sugar and juice.|Simmer 15–25 min, stirring.|Chill promptly.",
+   "Refrigerate at ≤4°C up to 3 days or freeze. Not shelf-stable."
+  ]
+ },
+ {
+  "cat": 4,
+  "id": "pear-jam-fridge",
+  "icons": "🍐🥣♨️❄️",
+  "url": "https://extension.umn.edu/food/preparing/cooking-at-home/food-preservation/fruit-spreads",
+  "uk": [
+   "Грушевий джем",
+   "500 г очищених груш, 200 г цукру, 15 мл лимонного соку.",
+   "Вимийте й подрібніть плоди.|Змішайте з цукром і соком.|Варіть 15–25 хв, помішуючи.|Швидко охолодіть.",
+   "До 4 °C, до 3 діб або заморозьте. Не для зберігання в коморі."
+  ],
+  "ru": [
+   "Грушевый джем",
+   "500 г очищенных груш, 200 г сахара, 15 мл лимонного сока.",
+   "Вымойте и измельчите плоды.|Смешайте с сахаром и соком.|Варите 15–25 мин, помешивая.|Быстро охладите.",
+   "До 4 °C, до 3 суток или заморозить. Не для хранения в кладовой."
+  ],
+  "en": [
+   "Pear refrigerator jam",
+   "500 g cored pears, 200 g sugar, 15 mL lemon juice.",
+   "Wash and crush or chop fruit.|Mix with sugar and juice.|Simmer 15–25 min, stirring.|Chill promptly.",
+   "Refrigerate at ≤4°C up to 3 days or freeze. Not shelf-stable."
+  ]
+ },
+ {
+  "cat": 9,
+  "id": "dried-apple",
+  "icons": "🍎🔪☀️🫙",
+  "url": "https://extension.colostate.edu/resource/drying-fruits/",
+  "uk": [
+   "Сушені яблука",
+   "500 г стиглих яблук; розчин аскорбінової кислоти за інструкцією джерела.",
+   "Видаліть серцевину, наріжте 3–6 мм.|Обробіть розчином проти потемніння, злийте.|Сушіть одним шаром при 60 °C, до відсутності вологих ділянок.|Охолодіть і витримайте 4–10 діб у нещільно заповненій ємності, щодня струшуючи.",
+   "Якщо з’явився конденсат, досушіть. Зберігайте герметично в сухому темному місці; плісняві плоди викиньте."
+  ],
+  "ru": [
+   "Сушёные яблоки",
+   "500 г спелых яблок; раствор аскорбиновой кислоты по инструкции источника.",
+   "Удалите сердцевину, нарежьте 3–6 мм.|Обработайте раствором от потемнения, слейте.|Сушите одним слоем при 60 °C до отсутствия влажных участков.|Охладите и выдержите 4–10 суток в неплотно заполненной ёмкости, ежедневно встряхивая.",
+   "При конденсате досушите. Храните герметично в сухом тёмном месте; заплесневевшие плоды выбросьте."
+  ],
+  "en": [
+   "Dried apples",
+   "500 g ripe apples; ascorbic acid pretreatment per reference.",
+   "Core and slice 3–6 mm thick.|Pretreat against browning and drain.|Dehydrate in one layer at 60°C until no moist pockets remain.|Cool and condition loosely packed for 4–10 days, shaking daily.",
+   "Redry if condensation forms. Seal and store dry and dark; discard moldy fruit."
+  ]
+ },
+ {
+  "cat": 9,
+  "id": "dried-pear",
+  "icons": "🍐🔪☀️🫙",
+  "url": "https://extension.colostate.edu/resource/drying-fruits/",
+  "uk": [
+   "Сушені груші",
+   "500 г стиглих груш; розчин аскорбінової кислоти за інструкцією джерела.",
+   "Видаліть серцевину, наріжте 3–6 мм.|Обробіть розчином проти потемніння, злийте.|Сушіть одним шаром при 60 °C, до відсутності вологих ділянок.|Охолодіть і витримайте 4–10 діб у нещільно заповненій ємності, щодня струшуючи.",
+   "Якщо з’явився конденсат, досушіть. Зберігайте герметично в сухому темному місці; плісняві плоди викиньте."
+  ],
+  "ru": [
+   "Сушёные груши",
+   "500 г спелых груш; раствор аскорбиновой кислоты по инструкции источника.",
+   "Удалите сердцевину, нарежьте 3–6 мм.|Обработайте раствором от потемнения, слейте.|Сушите одним слоем при 60 °C до отсутствия влажных участков.|Охладите и выдержите 4–10 суток в неплотно заполненной ёмкости, ежедневно встряхивая.",
+   "При конденсате досушите. Храните герметично в сухом тёмном месте; заплесневевшие плоды выбросьте."
+  ],
+  "en": [
+   "Dried pears",
+   "500 g ripe pears; ascorbic acid pretreatment per reference.",
+   "Core and slice 3–6 mm thick.|Pretreat against browning and drain.|Dehydrate in one layer at 60°C until no moist pockets remain.|Cool and condition loosely packed for 4–10 days, shaking daily.",
+   "Redry if condensation forms. Seal and store dry and dark; discard moldy fruit."
+  ]
+ },
+ {
+  "cat": 9,
+  "id": "dried-peach",
+  "icons": "🍑🔪☀️🫙",
+  "url": "https://extension.colostate.edu/resource/drying-fruits/",
+  "uk": [
+   "Сушені персики",
+   "500 г стиглих персиків; розчин аскорбінової кислоти за інструкцією джерела.",
+   "Видаліть кісточки, наріжте скибками.|Обробіть розчином проти потемніння, злийте.|Сушіть одним шаром при 60 °C, до відсутності вологих ділянок.|Охолодіть і витримайте 4–10 діб у нещільно заповненій ємності, щодня струшуючи.",
+   "Якщо з’явився конденсат, досушіть. Зберігайте герметично в сухому темному місці; плісняві плоди викиньте."
+  ],
+  "ru": [
+   "Сушёные персики",
+   "500 г спелых персиков; раствор аскорбиновой кислоты по инструкции источника.",
+   "Удалите косточки, нарежьте ломтиками.|Обработайте раствором от потемнения, слейте.|Сушите одним слоем при 60 °C до отсутствия влажных участков.|Охладите и выдержите 4–10 суток в неплотно заполненной ёмкости, ежедневно встряхивая.",
+   "При конденсате досушите. Храните герметично в сухом тёмном месте; заплесневевшие плоды выбросьте."
+  ],
+  "en": [
+   "Dried peaches",
+   "500 g ripe peaches; ascorbic acid pretreatment per reference.",
+   "Pit and slice.|Pretreat against browning and drain.|Dehydrate in one layer at 60°C until no moist pockets remain.|Cool and condition loosely packed for 4–10 days, shaking daily.",
+   "Redry if condensation forms. Seal and store dry and dark; discard moldy fruit."
+  ]
+ },
+ {
+  "cat": 6,
+  "id": "strawberry-wine",
+  "icons": "🍓🥣🫧🍷",
+  "url": "https://www.ndsu.edu/agriculture/extension/publications/garden-or-orchard-table-getting-started-home-winemaking",
+  "uk": [
+   "Полуничне вино",
+   "На 3,785 л: 1,36–2,27 кг полуниці, вода до об’єму, близько 1,02 кг цукру (за SG), 2 ч. л. кислотної суміші, ¼ ч. л. таніну, 1 ч. л. живлення, ½ ч. л. пектинази, 1 таблетка Campden, винні дріжджі.",
+   "Розчавіть ягоди у чистому ферментері, додайте компоненти, крім дріжджів; виміряйте SG за джерелом.|Через 24 год внесіть дріжджі, тримайте при 20–24 °C.|При SG 1,030–1,040 перелийте під гідрозатвор із запасом місця.|Після завершення бродіння зніміть з осаду й освітліть.",
+   "18+. Розливайте тільки після підтвердженого завершення бродіння. Не закривайте активне бродіння герметично."
+  ],
+  "ru": [
+   "Клубничное вино",
+   "На 3,785 л: 1,36–2,27 кг клубники, вода до объёма, около 1,02 кг сахара (по SG), 2 ч. л. кислотной смеси, ¼ ч. л. танина, 1 ч. л. питания, ½ ч. л. пектиназы, 1 таблетка Campden, винные дрожжи.",
+   "Разомните ягоды в чистом ферментере, добавьте компоненты, кроме дрожжей; измерьте SG по источнику.|Через 24 ч внесите дрожжи, держите при 20–24 °C.|При SG 1,030–1,040 перелейте под гидрозатвор с запасом места.|После завершения брожения снимите с осадка и осветлите.",
+   "18+. Разливайте только после подтверждённого окончания брожения. Не закрывайте активное брожение герметично."
+  ],
+  "en": [
+   "Strawberry wine",
+   "Per US gallon: 3–5 lb strawberries, water to volume, about 2¼ lb sugar adjusted by SG, 2 tsp acid blend, ¼ tsp tannin, 1 tsp nutrient, ½ tsp pectic enzyme, 1 Campden tablet, wine yeast.",
+   "Crush fruit in a sanitized fermenter; add non-yeast ingredients and measure SG per reference.|Add yeast after 24 h; hold at 20–24°C.|At SG 1.030–1.040 transfer under airlock with room for foam.|Once fermentation ends, rack and clarify.",
+   "Adults only. Bottle only after fermentation is confirmed complete. Never seal active fermentation without gas release."
+  ]
+ },
+ {
+  "cat": 6,
+  "id": "blackcurrant-wine",
+  "icons": "🫐🥣🫧🍷",
+  "url": "https://www.ndsu.edu/agriculture/extension/publications/garden-or-orchard-table-getting-started-home-winemaking",
+  "uk": [
+   "Вино з чорної смородини",
+   "На 3,785 л: 1,25 кг ягід, вода до об’єму, близько 907 г цукру за SG, 1 ч. л. кислотної суміші, 1–2 ч. л. живлення, 1 ч. л. пектинази, 1 таблетка Campden, винні дріжджі.",
+   "Переберіть і розчавіть ягоди; додайте інгредієнти, крім дріжджів.|Перевірте SG за джерелом, через 24 год внесіть дріжджі.|При SG 1,020–1,030 перелийте під гідрозатвор, тримайте при 18–27 °C.|Дочекайтеся завершення бродіння, зніміть з осаду й освітліть.",
+   "18+. Розливайте тільки після підтвердженого завершення бродіння. Не закривайте активне бродіння герметично."
+  ],
+  "ru": [
+   "Вино из чёрной смородины",
+   "На 3,785 л: 1,25 кг ягод, вода до объёма, около 907 г сахара по SG, 1 ч. л. кислотной смеси, 1–2 ч. л. питания, 1 ч. л. пектиназы, 1 таблетка Campden, винные дрожжи.",
+   "Переберите и разомните ягоды; добавьте ингредиенты, кроме дрожжей.|Проверьте SG по источнику, через 24 ч внесите дрожжи.|При SG 1,020–1,030 перелейте под гидрозатвор, держите при 18–27 °C.|Дождитесь завершения брожения, снимите с осадка и осветлите.",
+   "18+. Разливайте только после подтверждённого окончания брожения. Не закрывайте активное брожение герметично."
+  ],
+  "en": [
+   "Blackcurrant wine",
+   "Per US gallon: 2¾ lb berries, water to volume, about 2 lb sugar adjusted by SG, 1 tsp acid blend, 1–2 tsp nutrient, 1 tsp pectic enzyme, 1 Campden tablet, wine yeast.",
+   "Sort and crush fruit; add non-yeast ingredients.|Check SG per reference and add yeast after 24 h.|At SG 1.020–1.030 transfer under airlock; keep at 18–27°C.|After fermentation is complete, rack and clarify.",
+   "Adults only. Bottle only after fermentation is confirmed complete. Never seal active fermentation without gas release."
+  ]
+ },
+ {
+  "cat": 8,
+  "id": "still-apple-cider",
+  "icons": "🍎🧃🫧🥂",
+  "url": "https://extension.psu.edu/food-safety-and-quality/beer-hard-cider-and-distilled-spirits/production",
+  "uk": [
+   "Сухий яблучний сидр без газування",
+   "4 л пастеризованого яблучного соку без консервантів, сидрові дріжджі за дозуванням виробника.",
+   "Продезінфікуйте ферментер, виміряйте початкову щільність.|Внесіть дріжджі; встановіть гідрозатвор.|Тримайте при температурі, зазначеній виробником дріжджів; контролюйте щільність.|Після стабільної кінцевої щільності зніміть з осаду; не додавайте цукор для газування.",
+   "18+. Розливайте тільки після підтвердженого завершення бродіння. Не закривайте активне бродіння герметично."
+  ],
+  "ru": [
+   "Сухой яблочный сидр без газа",
+   "4 л пастеризованного яблочного сока без консервантов, сидровые дрожжи по дозировке производителя.",
+   "Продезинфицируйте ферментер, измерьте начальную плотность.|Внесите дрожжи; установите гидрозатвор.|Держите при температуре, указанной производителем дрожжей; контролируйте плотность.|После стабильной конечной плотности снимите с осадка; не добавляйте сахар для газации.",
+   "18+. Разливайте только после подтверждённого окончания брожения. Не закрывайте активное брожение герметично."
+  ],
+  "en": [
+   "Still dry apple cider",
+   "4 L pasteurized preservative-free apple juice, cider yeast at manufacturer's dose.",
+   "Sanitize fermenter and measure starting gravity.|Pitch yeast; fit airlock.|Ferment within yeast manufacturer's temperature range; monitor gravity.|Once final gravity is stable and fermentation complete, rack; do not prime for carbonation.",
+   "Adults only. Bottle only after fermentation is confirmed complete. Never seal active fermentation without gas release."
+  ]
+ },
+ {
+  "cat": 0,
+  "id": "canned-applesauce",
+  "icons": "🍎🔪♨️🫙",
+  "url": "https://nchfp.uga.edu/how/can/how-do-i-can-fruits/applesauce/",
+  "uk": [
+   "Яблучне пюре на зиму",
+   "Близько 1,36 кг яблук на 946 мл пюре; вода для розм’якшення за оригіналом; цукор за бажанням.",
+   "Вимийте, очистіть, видаліть серцевину, наріжте.|Розм’якшіть з водою за рецептом джерела, подрібніть.|Доведіть до кипіння, наповніть гарячі банки, залиште 1,3 см.|Обробіть у киплячій воді за висотою.",
+   "473 мл: 15/20/20/25 хв; 946 мл: 20/25/30/35 хв при 0–1000 / 1001–3000 / 3001–6000 / понад 6000 футів. Перевірте герметичність."
+  ],
+  "ru": [
+   "Яблочное пюре на зиму",
+   "Около 1,36 кг яблок на 946 мл пюре; вода для размягчения по оригиналу; сахар по желанию.",
+   "Вымойте, очистите, удалите сердцевину, нарежьте.|Размягчите с водой по рецепту источника, измельчите.|Доведите до кипения, наполните горячие банки, оставьте 1,3 см.|Обработайте в кипящей воде с поправкой на высоту.",
+   "473 мл: 15/20/20/25 мин; 946 мл: 20/25/30/35 мин при 0–1000 / 1001–3000 / 3001–6000 / выше 6000 футов. Проверьте герметичность."
+  ],
+  "en": [
+   "Canned applesauce",
+   "About 3 lb apples per quart; water for softening as specified in reference; optional sugar.",
+   "Wash, peel, core and slice.|Soften with water per reference and purée.|Reheat to boiling; fill hot jars leaving ½ inch headspace.|Process in boiling water for altitude.",
+   "Pints: 15/20/20/25 min; quarts: 20/25/30/35 min at 0–1,000 / 1,001–3,000 / 3,001–6,000 / above 6,000 ft. Check seals."
+  ]
+ },
+ {
+  "cat": 0,
+  "id": "canned-yellow-peaches",
+  "icons": "🍑🔪♨️🫙",
+  "url": "https://nchfp.uga.edu/how/can/canning-fruit-and-fruit-products/peaches-halved-or-sliced/",
+  "uk": [
+   "Персики у власному соку або воді",
+   "Приблизно 1,13 кг жовтом’якушевих персиків на банку 946 мл; вода або яблучний сік. Не використовуйте білі персики.",
+   "Ошпарте 30–60 с, охолодіть, зніміть шкірку; видаліть кісточки.|Наріжте, обробіть проти потемніння за джерелом.|Доведіть плоди до кипіння у воді або соку; гаряче фасування, 1,3 см вільного простору.|Обробіть у киплячій воді.",
+   "473 мл: 20/25/30/35 хв; 946 мл: 25/30/35/40 хв при 0–1000 / 1001–3000 / 3001–6000 / понад 6000 футів. Перевірте герметичність."
+  ],
+  "ru": [
+   "Персики в соке или воде",
+   "Примерно 1,13 кг желтомякотных персиков на банку 946 мл; вода или яблочный сок. Белые персики не использовать.",
+   "Ошпарьте 30–60 с, охладите, снимите кожицу; удалите косточки.|Нарежьте, обработайте от потемнения по источнику.|Доведите плоды до кипения в воде или соке; горячая фасовка, 1,3 см свободного пространства.|Обработайте в кипящей воде.",
+   "473 мл: 20/25/30/35 мин; 946 мл: 25/30/35/40 мин при 0–1000 / 1001–3000 / 3001–6000 / выше 6000 футов. Проверьте герметичность."
+  ],
+  "en": [
+   "Canned yellow peaches in juice or water",
+   "About 2½ lb yellow-fleshed peaches per quart; water or apple juice. Do not use white-fleshed peaches.",
+   "Scald 30–60 sec, chill, peel and pit.|Slice; pretreat against browning per reference.|Bring fruit to a boil in water or juice; hot pack with ½ inch headspace.|Process in boiling water.",
+   "Pints: 20/25/30/35 min; quarts: 25/30/35/40 min at 0–1,000 / 1,001–3,000 / 3,001–6,000 / above 6,000 ft. Check seals."
+  ]
  }
 ];
