@@ -1,4 +1,4 @@
-/* Portuguese translation: 140/200. */
+/* Complete European Portuguese translation: 200 recipes. */
 window.SUNLIGHT_PRESERVES_PT={
  "canned-dill": [
   "Pepinos em conserva com endro",
@@ -839,5 +839,365 @@ window.SUNLIGHT_PRESERVES_PT={
   "250 g de arandos vermelhos, 500 ml de vodca própria para consumo a 40%, 30 g de açúcar.",
   "Lavar fruta, fatiar ou esmagar.|Colocar num frasco limpo com vodca e açúcar.|Refrigerar 7 dias, mexendo periodicamente.|Coar para garrafa limpa.",
   "Apenas adultos. Conservar refrigerado; não guardar prolongadamente. Teor alcoólico final desconhecido."
+ ],
+ "canned-pickled-carrots": [
+  "Cenouras em conserva de vinagre",
+  "2¾ lb de cenouras descascadas; 5½ chávenas dos EUA de vinagre a 5%, 1 chávena de água, 2 chávenas de açúcar, 2 colheres de chá de sal para conservas, 8 colheres de chá de sementes de mostarda, 4 colheres de chá de sementes de aipo.",
+  "Cortar cenouras lavadas em rodelas de ½ polegada.|Ferver vinagre, água, açúcar e sal 3 min; adicionar cenouras e cozer cerca de 10 min em lume brando.|Colocar 2 colheres de chá de sementes de mostarda e 1 de aipo em cada frasco pint quente; deixar 1 polegada acima das cenouras e ½ polegada acima do líquido.|Colocar tampas e processar em água a ferver.",
+  "Pint: 15/20/25 min a altitudes de 0–1000 / 1001–6000 / acima de 6000 pés. Não alterar proporções. Verificar vedação após 12–24 h."
+ ],
+ "canned-bread-butter-cucumber": [
+  "Pepinos agridoces",
+  "6 lb de pepinos para conservas, 8 chávenas dos EUA de cebola fatiada, ½ chávena de sal para conservas, 4 chávenas de vinagre a 5%, 4½ chávenas de açúcar, 2 colheres de sopa de sementes de mostarda, 1½ colheres de sopa de sementes de aipo, 1 colher de sopa de curcuma.",
+  "Lavar, cortar extremidades florais, fatiar a 3/16 de polegada; misturar com cebola e sal.|Cobrir com gelo, refrigerar 3–4 h e escorrer.|Ferver restantes ingredientes 10 min; adicionar legumes, voltar a ferver e encher com líquido deixando ½ polegada de espaço livre.|Colocar tampas e processar em água a ferver.",
+  "Pint ou quart: 10/15/20 min a altitudes de 0–1000 / 1001–6000 / acima de 6000 pés. Não alterar proporções. Verificar vedação após 12–24 h."
+ ],
+ "canned-bread-butter-zucchini": [
+  "Curgetes agridoces",
+  "6 lb de curgetes finas (diâmetro 1–1½ polegadas), 8 chávenas dos EUA de cebola fatiada, ½ chávena de sal para conservas, 4 chávenas de vinagre a 5%, 4½ chávenas de açúcar, 2 colheres de sopa de sementes de mostarda, 1½ colheres de sopa de sementes de aipo, 1 colher de sopa de curcuma.",
+  "Lavar, cortar extremidades florais, fatiar a 3/16 de polegada; misturar com cebola e sal.|Cobrir com gelo, refrigerar 3–4 h e escorrer.|Ferver restantes ingredientes 10 min; adicionar legumes, voltar a ferver e encher com líquido deixando ½ polegada de espaço livre.|Colocar tampas e processar em água a ferver.",
+  "Pint ou quart: 10/15/20 min a altitudes de 0–1000 / 1001–6000 / acima de 6000 pés. Não alterar proporções. Verificar vedação após 12–24 h."
+ ],
+ "canned-pickled-cauliflower": [
+  "Couve-flor em conserva de vinagre",
+  "12 chávenas dos EUA de raminhos de couve-flor (1–2 polegadas), 4 chávenas de vinagre a 5%, 2 chávenas de açúcar, 2 chávenas de cebola fatiada, 1 chávena de pimento vermelho em cubos, 2 colheres de sopa de sementes de mostarda, 1 colher de sopa de sementes de aipo, 1 colher de chá de curcuma, 1 colher de chá de malagueta em flocos; sal para escaldar.",
+  "Lavar, preparar e ferver 3 min em água com 4 colheres de chá de sal para conservas por galão dos EUA; escorrer e arrefecer.|Cozer vinagre, açúcar, cebola, pimento vermelho e especiarias 5 min em lume brando.|Distribuir cebola e pimento pelos frascos; adicionar legumes e marinada deixando ½ polegada de espaço livre.|Colocar tampas e processar em água a ferver.",
+  "Half-pint ou pint: 10/15/20 min a altitudes de 0–1000 / 1001–6000 / acima de 6000 pés. Não alterar proporções. Verificar vedação após 12–24 h."
+ ],
+ "canned-pickled-brussels": [
+  "Couves-de-bruxelas em conserva de vinagre",
+  "12 chávenas dos EUA de couves-de-bruxelas pequenas, 4 chávenas de vinagre a 5%, 2 chávenas de açúcar, 2 chávenas de cebola fatiada, 1 chávena de pimento vermelho em cubos, 2 colheres de sopa de sementes de mostarda, 1 colher de sopa de sementes de aipo, 1 colher de chá de curcuma, 1 colher de chá de malagueta em flocos; sal para escaldar.",
+  "Lavar, preparar e ferver 4 min em água com 4 colheres de chá de sal para conservas por galão dos EUA; escorrer e arrefecer.|Cozer vinagre, açúcar, cebola, pimento vermelho e especiarias 5 min em lume brando.|Distribuir cebola e pimento pelos frascos; adicionar legumes e marinada deixando ½ polegada de espaço livre.|Colocar tampas e processar em água a ferver.",
+  "Half-pint ou pint: 10/15/20 min a altitudes de 0–1000 / 1001–6000 / acima de 6000 pés. Não alterar proporções. Verificar vedação após 12–24 h."
+ ],
+ "canned-pickled-okra": [
+  "Quiabos em vinagre com endro",
+  "7 lb de quiabos pequenos, 6 malaguetas pequenas, 4 colheres de chá de sementes de endro, 8–9 dentes de alho, ⅔ de chávena dos EUA de sal para conservas, 6 chávenas de água, 6 chávenas de vinagre a 5%.",
+  "Lavar e preparar quiabos.|Colocar vagens inteiras e um dente de alho em cada frasco pint deixando ½ polegada de espaço livre.|Ferver restantes ingredientes e encher até ½ polegada do bordo.|Colocar tampas e processar em água a ferver.",
+  "Pint: 10/15/20 min a altitudes de 0–1000 / 1001–6000 / acima de 6000 pés. Não alterar proporções. Verificar vedação após 12–24 h."
+ ],
+ "canned-pickled-bell-peppers": [
+  "Pimentos doces em conserva de vinagre",
+  "7 lb de pimentos doces, 3½ chávenas dos EUA de açúcar, 3 chávenas de vinagre a 5%, 3 chávenas de água, 9 dentes de alho, 4½ colheres de chá de sal para conservas.",
+  "Lavar, retirar sementes e cortar em tiras.|Ferver açúcar, vinagre e água 1 min; adicionar pimentos e voltar a ferver.|Colocar ½ dente de alho e ¼ colher de chá de sal em cada frasco half-pint esterilizado (dobrar para pint); encher com pimentos e marinada deixando ½ polegada de espaço livre.|Colocar tampas e processar em água a ferver.",
+  "Half-pint ou pint: 5/10/15 min a altitudes de 0–1000 / 1001–6000 / acima de 6000 pés. Não alterar proporções. Verificar vedação após 12–24 h."
+ ],
+ "canned-pickled-hot-peppers": [
+  "Malaguetas em conserva de vinagre",
+  "4 lb de malaguetas e 3 lb de pimentos doces; 5 chávenas dos EUA de vinagre a 5%, 1 chávena de água, 4 colheres de chá de sal para conservas, 2 colheres de sopa de açúcar, 2 dentes de alho.",
+  "Usar luvas; lavar, fazer 2–4 incisões nas malaguetas pequenas e cortar as grandes em quartos.|Assar a 400 °F durante 6–8 min até a pele formar bolhas, arrefecer e pelar; achatar as pequenas. Encher frascos deixando ½ polegada de espaço livre.|Cozer restantes ingredientes 10 min, retirar alho e verter marinada quente até ½ polegada do bordo.|Colocar tampas e processar em água a ferver.",
+  "Half-pint ou pint: 10/15/20 min a altitudes de 0–1000 / 1001–6000 / acima de 6000 pés. Não alterar proporções. Verificar vedação após 12–24 h."
+ ],
+ "crock-red-cabbage": [
+  "Couve-roxa fermentada em pote",
+  "500 g de couve-roxa; 2¼ colheres de chá dos EUA de sal para conservas; válvula de fermentação, peso e medidor de pH.",
+  "Lavar e cortar finamente ou ralar ingredientes.|Massajar com sal até libertarem sumo; compactar num recipiente alimentar limpo.|Manter sob salmoura com peso; adicionar salmoura a 2% (20 g de sal por litro de água) se necessário. Instalar válvula de fermentação; manter no escuro a 20–22 °C.|Controlar pH e imersão; geralmente 3–4 semanas, pronto quando cessarem bolhas e pH ≤4,6.",
+  "Adaptação do método geral de salga a seco, não testada separadamente. Refrigerar a ≤4 °C. Não preparar como conserva de despensa. Eliminar lotes com bolor, viscosidade ou cheiro a putrefação."
+ ],
+ "crock-cabbage-carrot": [
+  "Couve e cenouras fermentadas em pote",
+  "450 g de couve, 50 g de cenouras; 2¼ colheres de chá dos EUA de sal para conservas; válvula de fermentação, peso e medidor de pH.",
+  "Lavar e cortar finamente ou ralar ingredientes.|Massajar com sal até libertarem sumo; compactar num recipiente alimentar limpo.|Manter sob salmoura com peso; adicionar salmoura a 2% (20 g de sal por litro de água) se necessário. Instalar válvula de fermentação; manter no escuro a 20–22 °C.|Controlar pH e imersão; geralmente 3–4 semanas, pronto quando cessarem bolhas e pH ≤4,6.",
+  "Adaptação do método geral de salga a seco, não testada separadamente. Refrigerar a ≤4 °C. Não preparar como conserva de despensa. Eliminar lotes com bolor, viscosidade ou cheiro a putrefação."
+ ],
+ "crock-cabbage-apple": [
+  "Couve e maçãs fermentadas em pote",
+  "450 g de couve, 50 g de maçãs sem caroço central; 2¼ colheres de chá dos EUA de sal para conservas; válvula de fermentação, peso e medidor de pH.",
+  "Lavar e cortar finamente ou ralar ingredientes.|Massajar com sal até libertarem sumo; compactar num recipiente alimentar limpo.|Manter sob salmoura com peso; adicionar salmoura a 2% (20 g de sal por litro de água) se necessário. Instalar válvula de fermentação; manter no escuro a 20–22 °C.|Controlar pH e imersão; geralmente 3–4 semanas, pronto quando cessarem bolhas e pH ≤4,6.",
+  "Adaptação do método geral de salga a seco, não testada separadamente. Refrigerar a ≤4 °C. Não preparar como conserva de despensa. Eliminar lotes com bolor, viscosidade ou cheiro a putrefação."
+ ],
+ "crock-cabbage-kohlrabi": [
+  "Couve e couve-rábano fermentadas em pote",
+  "400 g de couve, 100 g de couve-rábano; 2¼ colheres de chá dos EUA de sal para conservas; válvula de fermentação, peso e medidor de pH.",
+  "Lavar e cortar finamente ou ralar ingredientes.|Massajar com sal até libertarem sumo; compactar num recipiente alimentar limpo.|Manter sob salmoura com peso; adicionar salmoura a 2% (20 g de sal por litro de água) se necessário. Instalar válvula de fermentação; manter no escuro a 20–22 °C.|Controlar pH e imersão; geralmente 3–4 semanas, pronto quando cessarem bolhas e pH ≤4,6.",
+  "Adaptação do método geral de salga a seco, não testada separadamente. Refrigerar a ≤4 °C. Não preparar como conserva de despensa. Eliminar lotes com bolor, viscosidade ou cheiro a putrefação."
+ ],
+ "fermented-grated-carrot": [
+  "Cenoura ralada fermentada",
+  "500 g de cenouras; 2¼ colheres de chá dos EUA de sal para conservas; válvula de fermentação, peso e medidor de pH.",
+  "Lavar e cortar finamente ou ralar ingredientes.|Massajar com sal até libertarem sumo; compactar num recipiente alimentar limpo.|Manter sob salmoura com peso; adicionar salmoura a 2% (20 g de sal por litro de água) se necessário. Instalar válvula de fermentação; manter no escuro a 20–22 °C.|Controlar pH e imersão; geralmente 3–4 semanas, pronto quando cessarem bolhas e pH ≤4,6.",
+  "Adaptação do método geral de salga a seco, não testada separadamente. Refrigerar a ≤4 °C. Não preparar como conserva de despensa. Eliminar lotes com bolor, viscosidade ou cheiro a putrefação."
+ ],
+ "fermented-red-white-cabbage": [
+  "Couve branca e roxa fermentadas",
+  "250 g de couve branca e 250 g de couve-roxa; 2¼ colheres de chá dos EUA de sal para conservas; válvula de fermentação, peso e medidor de pH.",
+  "Lavar e cortar finamente ou ralar ingredientes.|Massajar com sal até libertarem sumo; compactar num recipiente alimentar limpo.|Manter sob salmoura com peso; adicionar salmoura a 2% (20 g de sal por litro de água) se necessário. Instalar válvula de fermentação; manter no escuro a 20–22 °C.|Controlar pH e imersão; geralmente 3–4 semanas, pronto quando cessarem bolhas e pH ≤4,6.",
+  "Adaptação do método geral de salga a seco, não testada separadamente. Refrigerar a ≤4 °C. Não preparar como conserva de despensa. Eliminar lotes com bolor, viscosidade ou cheiro a putrefação."
+ ],
+ "fermented-turnip-carrot": [
+  "Nabos e cenouras fermentados",
+  "300 g de nabos, 200 g de cenouras; 2¼ colheres de chá dos EUA de sal para conservas; válvula de fermentação, peso e medidor de pH.",
+  "Lavar e cortar finamente ou ralar ingredientes.|Massajar com sal até libertarem sumo; compactar num recipiente alimentar limpo.|Manter sob salmoura com peso; adicionar salmoura a 2% (20 g de sal por litro de água) se necessário. Instalar válvula de fermentação; manter no escuro a 20–22 °C.|Controlar pH e imersão; geralmente 3–4 semanas, pronto quando cessarem bolhas e pH ≤4,6.",
+  "Adaptação do método geral de salga a seco, não testada separadamente. Refrigerar a ≤4 °C. Não preparar como conserva de despensa. Eliminar lotes com bolor, viscosidade ou cheiro a putrefação."
+ ],
+ "fermented-cabbage-ginger": [
+  "Couve fermentada com gengibre",
+  "495 g de couve, 5 g de gengibre; 2¼ colheres de chá dos EUA de sal para conservas; válvula de fermentação, peso e medidor de pH.",
+  "Lavar e cortar finamente ou ralar ingredientes.|Massajar com sal até libertarem sumo; compactar num recipiente alimentar limpo.|Manter sob salmoura com peso; adicionar salmoura a 2% (20 g de sal por litro de água) se necessário. Instalar válvula de fermentação; manter no escuro a 20–22 °C.|Controlar pH e imersão; geralmente 3–4 semanas, pronto quando cessarem bolhas e pH ≤4,6.",
+  "Adaptação do método geral de salga a seco, não testada separadamente. Refrigerar a ≤4 °C. Não preparar como conserva de despensa. Eliminar lotes com bolor, viscosidade ou cheiro a putrefação."
+ ],
+ "apricot-juice-wine": [
+  "Vinho de sumo de damasco",
+  "4 l de sumo de damasco pasteurizado sem conservantes; levedura vínica e nutriente conforme instruções; açúcar segundo densímetro.",
+  "Higienizar equipamento, verificar acidez e densidade; ajustar conforme fonte, visando SG 1,085–1,090.|Adicionar levedura e nutriente, instalar válvula de fermentação.|Controlar densidade e temperatura própria da levedura; trasfegar conforme fonte.|Após confirmar fim da fermentação, trasfegar e maturar até clarificar.",
+  "Apenas adultos. Adaptação de método geral, receita não testada separadamente. Nunca selar fermentação ativa sem saída de gás."
+ ],
+ "cranberry-juice-wine": [
+  "Vinho de sumo de arando vermelho",
+  "4 l de sumo de arando vermelho pasteurizado sem conservantes; levedura vínica e nutriente conforme instruções; açúcar segundo densímetro.",
+  "Higienizar equipamento, verificar acidez e densidade; ajustar conforme fonte, visando SG 1,085–1,090.|Adicionar levedura e nutriente, instalar válvula de fermentação.|Controlar densidade e temperatura própria da levedura; trasfegar conforme fonte.|Após confirmar fim da fermentação, trasfegar e maturar até clarificar.",
+  "Apenas adultos. Adaptação de método geral, receita não testada separadamente. Nunca selar fermentação ativa sem saída de gás."
+ ],
+ "plain-kombucha": [
+  "Kombucha de chá preto",
+  "1 galão dos EUA de água filtrada, 4–8 saquetas de chá preto, 1 chávena de açúcar, 1–2 chávenas de kombucha madura para iniciar, 1 SCOBY.",
+  "Deixar chá em infusão 10 min, retirar saquetas, dissolver açúcar e arrefecer.|Adicionar SCOBY e líquido inicial num recipiente alimentar limpo.|Cobrir com pano limpo; fermentar a 18–26 °C durante 7–14 dias, controlar acidez.|Transferir para recipientes limpos e refrigerar imediatamente sem gaseificação secundária.",
+  "Pode conter álcool. Eliminar lote inteiro se aparecer bolor. Conservar refrigerado."
+ ],
+ "baechu-kimchi": [
+  "Kimchi de couve chinesa",
+  "6–8 lb de couve chinesa, 1½ chávenas dos EUA de sal grosso não iodado, 1 galão + ½ chávena de água, 2 colheres de sopa de farinha de arroz glutinoso, 1–10 dentes de alho, 3 fatias de gengibre, 1 chávena de malagueta coreana em pó, 1–1½ lb de daikon, 10 cebolinhas; pera asiática e 1 colher de chá de molho de peixe opcionais.",
+  "Cortar couve em pedaços de 2 polegadas, mergulhar em ½ chávena de sal dissolvida num galão de água, escorrer; esfregar com sal restante e deixar 3–6 h.|Lavar 3–4 vezes e escorrer 30 min. Cozer farinha de arroz em ½ chávena de água, arrefecer e adicionar especiarias e legumes em tiras.|Misturar com couve, encher recipiente limpo até dois terços; permitir saída de gás.|Fermentar a cerca de 20 °C por 1–2 dias ou no frigorífico 3–4 dias; verificar pH ≤4,6.",
+  "Refrigerar a ≤4 °C; consumir de preferência em 2 semanas. Eliminar se aparecer bolor. Seguir método completo da fonte."
+ ],
+ "canned-asparagus": [
+  "Espargos em vinagre",
+  "10 lb de espargos, 6 dentes grandes de alho, 4½ chávenas dos EUA de água e outras 4½ de vinagre a 5%, ½ chávena de sal para conservas, 3 colheres de chá de sementes de endro; 6 malaguetas pequenas opcionais.",
+  "Lavar e cortar espargos para caberem nos frascos. Colocar um dente de alho em cada um dos seis frascos pint quentes de boca larga.|Dispor espargos, ferver restantes ingredientes, distribuir malaguetas opcionais e cobrir com marinada quente deixando ½ polegada de espaço livre.|Eliminar bolhas, limpar bordos, colocar tampas e processar em água a ferver.",
+  "Pint: 10/15/20 min a altitudes de 0–1000 / 1001–6000 / acima de 6000 pés. Verificar vedação após 12–24 h; não alterar proporções."
+ ],
+ "canned-dilled-green-beans": [
+  "Feijão-verde em vinagre com endro",
+  "4 lb de feijão-verde em vagens, 8–16 umbelas de endro, ½ chávena dos EUA de sal para conservas, 4 chávenas de vinagre a 5%, 4 chávenas de água; 8 dentes de alho e 1 colher de chá de malagueta em flocos opcionais.",
+  "Lavar, aparar e cortar vagens em pedaços de 4 polegadas.|Colocar 1–2 umbelas de endro e um dente de alho opcional em cada frasco pint esterilizado; dispor vagens verticalmente.|Ferver água, vinagre, sal e malagueta; verter deixando ½ polegada de espaço livre, colocar tampas e processar em água a ferver.",
+  "Pint: 5/10/15 min a altitudes de 0–1000 / 1001–6000 / acima de 6000 pés. Verificar vedação após 12–24 h; não alterar proporções."
+ ],
+ "canned-dilled-yellow-beans": [
+  "Feijão-amarelo em vinagre com endro",
+  "4 lb de feijão-amarelo em vagens, 8–16 umbelas de endro, ½ chávena dos EUA de sal para conservas, 4 chávenas de vinagre a 5%, 4 chávenas de água; 8 dentes de alho e 1 colher de chá de malagueta em flocos opcionais.",
+  "Lavar, aparar e cortar vagens em pedaços de 4 polegadas.|Colocar 1–2 umbelas de endro e um dente de alho opcional em cada frasco pint esterilizado; dispor vagens verticalmente.|Ferver água, vinagre, sal e malagueta; verter deixando ½ polegada de espaço livre, colocar tampas e processar em água a ferver.",
+  "Pint: 5/10/15 min a altitudes de 0–1000 / 1001–6000 / acima de 6000 pés. Verificar vedação após 12–24 h; não alterar proporções."
+ ],
+ "canned-mixed-pickled-vegetables": [
+  "Legumes variados em conserva de vinagre",
+  "4 lb de pepinos, 2 lb de cebolas pequenas, 4 chávenas dos EUA de aipo, 2 chávenas de cada: cenouras, pimentos vermelhos e couve-flor; 5 chávenas de vinagre a 5%, ¼ chávena de mostarda preparada, ½ chávena de sal para conservas, 3½ chávenas de açúcar, 3 colheres de sopa de sementes de aipo, 2 colheres de sopa de sementes de mostarda, ½ colher de chá de cravinhos e outra de curcuma.",
+  "Preparar legumes nas dimensões da fonte, misturar e refrigerar cobertos de gelo 3–4 h.|Ferver vinagre, mostarda, sal, açúcar e especiarias; escorrer legumes, adicionar à marinada e voltar lentamente a ferver.|Separar legumes e reservar líquido. Encher frascos pint esterilizados ou quart limpos com legumes e líquido deixando ½ polegada de espaço livre.|Colocar tampas e processar em água a ferver.",
+  "Pint: 5/10/15 min; quart: 10/15/20 min a altitudes de 0–1000 / 1001–6000 / acima de 6000 pés. Verificar vedação após 12–24 h; não alterar proporções."
+ ],
+ "canned-three-bean-salad": [
+  "Salada de três leguminosas em conserva de vinagre",
+  "1½ chávenas dos EUA de feijão-verde escaldado, 1½ chávenas de feijão vermelho enlatado escorrido, 1 chávena de grão-de-bico enlatado escorrido, ½ chávena de cada: cebola, aipo, pimento verde e vinagre a 5%, ¼ chávena de sumo de limão engarrafado, ¾ chávena de açúcar, ¼ chávena de óleo, ½ colher de chá de sal para conservas, 1¼ chávenas de água.",
+  "Cortar feijão-verde em pedaços de 1–2 polegadas, escaldar 3 min e arrefecer; lavar e escorrer feijão vermelho.|Ferver vinagre, sumo de limão, açúcar e água; retirar do lume e adicionar óleo e sal.|Adicionar legumes e leguminosas, levar a fervura ligeira; marinar no frigorífico 12–14 h e depois ferver.|Encher frascos limpos com legumes e líquido quente deixando ½ polegada de espaço livre; processar em água a ferver.",
+  "Half-pint ou pint: 15/20/25 min a altitudes de 0–1000 / 1001–6000 / acima de 6000 pés. Verificar vedação após 12–24 h; não alterar proporções."
+ ],
+ "crock-cabbage-caraway": [
+  "Couve com alcaravia fermentada em pote",
+  "500 g de couve, 1 colher de chá de alcaravia; 2 colheres de chá dos EUA de sal para conservas, peso, válvula de fermentação e medidor de pH.",
+  "Lavar e cortar finamente ou ralar legumes; adicionar sal e especiarias indicadas.|Massajar até libertarem sumo, compactar em recipiente alimentar limpo.|Manter sob 1–2 polegadas de salmoura com peso; adicionar salmoura a 2% (20 g de sal por litro de água) se necessário.|Instalar válvula de fermentação e manter no escuro a 20–22 °C, controlando pH e imersão. Geralmente 3–4 semanas: terminar só com pH ≤4,6 e após cessarem bolhas.",
+  "Adaptação das recomendações gerais UMN, não testada separadamente. Refrigerar a ≤4 °C; não preparar como conserva de despensa. Eliminar lotes com bolor, viscosidade ou cheiro a putrefação."
+ ],
+ "crock-cabbage-dill": [
+  "Couve com endro fermentada em pote",
+  "500 g de couve, 1 colher de chá de sementes de endro; 2 colheres de chá dos EUA de sal para conservas, peso, válvula de fermentação e medidor de pH.",
+  "Lavar e cortar finamente ou ralar legumes; adicionar sal e especiarias indicadas.|Massajar até libertarem sumo, compactar em recipiente alimentar limpo.|Manter sob 1–2 polegadas de salmoura com peso; adicionar salmoura a 2% (20 g de sal por litro de água) se necessário.|Instalar válvula de fermentação e manter no escuro a 20–22 °C, controlando pH e imersão. Geralmente 3–4 semanas: terminar só com pH ≤4,6 e após cessarem bolhas.",
+  "Adaptação das recomendações gerais UMN, não testada separadamente. Refrigerar a ≤4 °C; não preparar como conserva de despensa. Eliminar lotes com bolor, viscosidade ou cheiro a putrefação."
+ ],
+ "crock-cabbage-juniper": [
+  "Couve com zimbro fermentada em pote",
+  "500 g de couve, 3 bagas de zimbro comestíveis; 2 colheres de chá dos EUA de sal para conservas, peso, válvula de fermentação e medidor de pH.",
+  "Lavar e cortar finamente ou ralar legumes; adicionar sal e especiarias indicadas.|Massajar até libertarem sumo, compactar em recipiente alimentar limpo.|Manter sob 1–2 polegadas de salmoura com peso; adicionar salmoura a 2% (20 g de sal por litro de água) se necessário.|Instalar válvula de fermentação e manter no escuro a 20–22 °C, controlando pH e imersão. Geralmente 3–4 semanas: terminar só com pH ≤4,6 e após cessarem bolhas.",
+  "Adaptação das recomendações gerais UMN, não testada separadamente. Refrigerar a ≤4 °C; não preparar como conserva de despensa. Eliminar lotes com bolor, viscosidade ou cheiro a putrefação."
+ ],
+ "crock-cabbage-mustard": [
+  "Couve com mostarda fermentada em pote",
+  "500 g de couve, 1 colher de chá de sementes de mostarda; 2 colheres de chá dos EUA de sal para conservas, peso, válvula de fermentação e medidor de pH.",
+  "Lavar e cortar finamente ou ralar legumes; adicionar sal e especiarias indicadas.|Massajar até libertarem sumo, compactar em recipiente alimentar limpo.|Manter sob 1–2 polegadas de salmoura com peso; adicionar salmoura a 2% (20 g de sal por litro de água) se necessário.|Instalar válvula de fermentação e manter no escuro a 20–22 °C, controlando pH e imersão. Geralmente 3–4 semanas: terminar só com pH ≤4,6 e após cessarem bolhas.",
+  "Adaptação das recomendações gerais UMN, não testada separadamente. Refrigerar a ≤4 °C; não preparar como conserva de despensa. Eliminar lotes com bolor, viscosidade ou cheiro a putrefação."
+ ],
+ "crock-cabbage-coriander": [
+  "Couve com coentros fermentada em pote",
+  "500 g de couve, 1 colher de chá de sementes de coentros; 2 colheres de chá dos EUA de sal para conservas, peso, válvula de fermentação e medidor de pH.",
+  "Lavar e cortar finamente ou ralar legumes; adicionar sal e especiarias indicadas.|Massajar até libertarem sumo, compactar em recipiente alimentar limpo.|Manter sob 1–2 polegadas de salmoura com peso; adicionar salmoura a 2% (20 g de sal por litro de água) se necessário.|Instalar válvula de fermentação e manter no escuro a 20–22 °C, controlando pH e imersão. Geralmente 3–4 semanas: terminar só com pH ≤4,6 e após cessarem bolhas.",
+  "Adaptação das recomendações gerais UMN, não testada separadamente. Refrigerar a ≤4 °C; não preparar como conserva de despensa. Eliminar lotes com bolor, viscosidade ou cheiro a putrefação."
+ ],
+ "fermented-kohlrabi-carrot": [
+  "Couve-rábano e cenouras fermentadas",
+  "300 g de couve-rábano, 200 g de cenouras; 2 colheres de chá dos EUA de sal para conservas, peso, válvula de fermentação e medidor de pH.",
+  "Lavar e cortar finamente ou ralar legumes; adicionar sal e especiarias indicadas.|Massajar até libertarem sumo, compactar em recipiente alimentar limpo.|Manter sob 1–2 polegadas de salmoura com peso; adicionar salmoura a 2% (20 g de sal por litro de água) se necessário.|Instalar válvula de fermentação e manter no escuro a 20–22 °C, controlando pH e imersão. Geralmente 3–4 semanas: terminar só com pH ≤4,6 e após cessarem bolhas.",
+  "Adaptação das recomendações gerais UMN, não testada separadamente. Refrigerar a ≤4 °C; não preparar como conserva de despensa. Eliminar lotes com bolor, viscosidade ou cheiro a putrefação."
+ ],
+ "fermented-red-cabbage-beet": [
+  "Couve-roxa e beterraba fermentadas",
+  "450 g de couve-roxa, 50 g de beterraba; 2 colheres de chá dos EUA de sal para conservas, peso, válvula de fermentação e medidor de pH.",
+  "Lavar e cortar finamente ou ralar legumes; adicionar sal e especiarias indicadas.|Massajar até libertarem sumo, compactar em recipiente alimentar limpo.|Manter sob 1–2 polegadas de salmoura com peso; adicionar salmoura a 2% (20 g de sal por litro de água) se necessário.|Instalar válvula de fermentação e manter no escuro a 20–22 °C, controlando pH e imersão. Geralmente 3–4 semanas: terminar só com pH ≤4,6 e após cessarem bolhas.",
+  "Adaptação das recomendações gerais UMN, não testada separadamente. Refrigerar a ≤4 °C; não preparar como conserva de despensa. Eliminar lotes com bolor, viscosidade ou cheiro a putrefação."
+ ],
+ "fermented-carrot-ginger": [
+  "Cenouras fermentadas com gengibre",
+  "495 g de cenouras, 5 g de gengibre; 2 colheres de chá dos EUA de sal para conservas, peso, válvula de fermentação e medidor de pH.",
+  "Lavar e cortar finamente ou ralar legumes; adicionar sal e especiarias indicadas.|Massajar até libertarem sumo, compactar em recipiente alimentar limpo.|Manter sob 1–2 polegadas de salmoura com peso; adicionar salmoura a 2% (20 g de sal por litro de água) se necessário.|Instalar válvula de fermentação e manter no escuro a 20–22 °C, controlando pH e imersão. Geralmente 3–4 semanas: terminar só com pH ≤4,6 e após cessarem bolhas.",
+  "Adaptação das recomendações gerais UMN, não testada separadamente. Refrigerar a ≤4 °C; não preparar como conserva de despensa. Eliminar lotes com bolor, viscosidade ou cheiro a putrefação."
+ ],
+ "fermented-cabbage-radish": [
+  "Couve e rabanetes fermentados",
+  "400 g de couve, 100 g de rabanetes; 2 colheres de chá dos EUA de sal para conservas, peso, válvula de fermentação e medidor de pH.",
+  "Lavar e cortar finamente ou ralar legumes; adicionar sal e especiarias indicadas.|Massajar até libertarem sumo, compactar em recipiente alimentar limpo.|Manter sob 1–2 polegadas de salmoura com peso; adicionar salmoura a 2% (20 g de sal por litro de água) se necessário.|Instalar válvula de fermentação e manter no escuro a 20–22 °C, controlando pH e imersão. Geralmente 3–4 semanas: terminar só com pH ≤4,6 e após cessarem bolhas.",
+  "Adaptação das recomendações gerais UMN, não testada separadamente. Refrigerar a ≤4 °C; não preparar como conserva de despensa. Eliminar lotes com bolor, viscosidade ou cheiro a putrefação."
+ ],
+ "redcurrant-juice-wine": [
+  "Vinho de sumo de groselha vermelha",
+  "4 l de sumo de groselha vermelha pasteurizado sem conservantes; levedura vínica e nutriente conforme instruções; açúcar segundo densímetro.",
+  "Higienizar equipamento, verificar acidez e densidade; ajustar conforme fonte, visando SG 1,085–1,090.|Adicionar levedura e nutriente, instalar válvula de fermentação.|Controlar densidade e temperatura própria da levedura; trasfegar conforme fonte.|Após confirmar fim da fermentação, trasfegar e maturar até clarificar.",
+  "Apenas adultos. Adaptação de método geral, não testada separadamente. Engarrafar só após confirmar fim da fermentação; nunca selar fermentação ativa."
+ ],
+ "gooseberry-juice-wine": [
+  "Vinho de sumo de groselha espinhosa",
+  "4 l de sumo de groselha espinhosa pasteurizado sem conservantes; levedura vínica e nutriente conforme instruções; açúcar segundo densímetro.",
+  "Higienizar equipamento, verificar acidez e densidade; ajustar conforme fonte, visando SG 1,085–1,090.|Adicionar levedura e nutriente, instalar válvula de fermentação.|Controlar densidade e temperatura própria da levedura; trasfegar conforme fonte.|Após confirmar fim da fermentação, trasfegar e maturar até clarificar.",
+  "Apenas adultos. Adaptação de método geral, não testada separadamente. Engarrafar só após confirmar fim da fermentação; nunca selar fermentação ativa."
+ ],
+ "pineapple-juice-wine": [
+  "Vinho de sumo de ananás",
+  "4 l de sumo de ananás pasteurizado sem conservantes; levedura vínica e nutriente conforme instruções; açúcar segundo densímetro.",
+  "Higienizar equipamento, verificar acidez e densidade; ajustar conforme fonte, visando SG 1,085–1,090.|Adicionar levedura e nutriente, instalar válvula de fermentação.|Controlar densidade e temperatura própria da levedura; trasfegar conforme fonte.|Após confirmar fim da fermentação, trasfegar e maturar até clarificar.",
+  "Apenas adultos. Adaptação de método geral, não testada separadamente. Engarrafar só após confirmar fim da fermentação; nunca selar fermentação ativa."
+ ],
+ "traditional-still-mead": [
+  "Hidromel tradicional sem gás",
+  "14 lb de mel, 4 galões dos EUA de água, duas saquetas de 5 g de levedura Champagne, ½ colher de chá de nutriente de levedura (ou dose do produto).",
+  "Misturar mel e água, manter a 71 °C durante 20 min; arrefecer à temperatura de inoculação.|Higienizar fermentador, adicionar nutriente e levedura preparada; instalar válvula e controlar densidade.|Trasfegar conforme necessário; após fermentação, clarificar e maturar 3–4 meses.|Engarrafar só após confirmar fim; não adicionar açúcar para gaseificar.",
+  "Apenas adultos. Nunca selar fermentação ativa; teor alcoólico depende das densidades inicial e final."
+ ],
+ "kombucha-ginger-serving": [
+  "Kombucha com gengibre",
+  "250 ml de kombucha pronta e fria, 5 g de gengibre fresco, 1 colher de chá de mel, gelo.",
+  "Lavar ingredientes frescos, cortar ou esmagar.|Misturar com kombucha pronta num copo limpo.|Servir com gelo. Não deixar para fermentação secundária.",
+  "Consumir imediatamente ou refrigerar a ≤4 °C até 2 dias. Pode conter álcool; não selar para gaseificar."
+ ],
+ "kombucha-strawberry-basil": [
+  "Kombucha com morangos e manjericão",
+  "250 ml de kombucha pronta e fria, 50 g de morangos, 3 folhas de manjericão, gelo.",
+  "Lavar ingredientes frescos, cortar ou esmagar.|Misturar com kombucha pronta num copo limpo.|Servir com gelo. Não deixar para fermentação secundária.",
+  "Consumir imediatamente ou refrigerar a ≤4 °C até 2 dias. Pode conter álcool; não selar para gaseificar."
+ ],
+ "green-tomato-relish": [
+  "Relish de tomates verdes",
+  "10 lb de tomates verdes, 1½ lb de pimentos vermelhos e 1½ lb de verdes, 2 lb de cebolas, ½ chávena dos EUA de sal para conservas, 4 chávenas de água, 4 chávenas de açúcar, 4 chávenas de vinagre a 5%, ⅓ chávena de mostarda amarela preparada, 2 colheres de sopa de amido de milho.",
+  "Picar legumes; cobrir com sal dissolvido em água.|Levar a ferver, cozer 5 min e escorrer.|Adicionar restantes ingredientes e ferver suavemente 5 min.|Encher frascos pint esterilizados deixando ½ polegada de espaço livre.|Colocar tampas e processar em água a ferver.",
+  "Pint: 5/10/15 min a altitudes de 0–1000 / 1001–6000 / acima de 6000 pés. Ler receita completa da fonte antes de começar; não alterar proporções. Verificar vedação."
+ ],
+ "cucumber-relish": [
+  "Relish de pepinos",
+  "12 chávenas dos EUA de pepinos picados, 3 chávenas de pimentos vermelhos e 3 de verdes, 1 chávena de cebola, ¾ chávena de sal para conservas, 4 chávenas de gelo, 8 chávenas de água, 2 chávenas de açúcar, 4 colheres de chá de cada: sementes de mostarda, curcuma, pimenta-da-jamaica e cravinhos, 6 chávenas de vinagre branco a 5%.",
+  "Demolhar legumes em água, sal e gelo 4 h; escorrer, cobrir com água gelada fresca 1 h e escorrer novamente.|Ferver vinagre e açúcar com especiarias num saco; verter sobre legumes e refrigerar 24 h.|Voltar a ferver e encher a quente frascos limpos deixando ½ polegada de espaço livre.|Colocar tampas e processar em água a ferver.",
+  "Half-pint/pint: 10/15/20 min a altitudes de 0–1000 / 1001–6000 / acima de 6000 pés. Ler receita completa da fonte antes de começar; não alterar proporções. Verificar vedação."
+ ],
+ "corn-relish": [
+  "Relish de milho em vinagre",
+  "10 chávenas dos EUA de grãos de milho, 2½ chávenas de cada: pimentos vermelhos, verdes e aipo, 1¼ chávenas de cebola, 1¾ chávenas de açúcar, 5 chávenas de vinagre a 5%, 2½ colheres de sopa de sal para conservas, 2½ colheres de chá de sementes de aipo, 2½ colheres de sopa de mostarda seca, 1¼ colheres de chá de curcuma.",
+  "Ferver maçarocas 5 min, arrefecer e separar grãos.|Cozer legumes picados exceto milho com vinagre, açúcar, sal e sementes de aipo 5 min em lume brando.|Misturar mostarda e curcuma com ½ chávena da mistura quente, voltar a juntar com milho e cozer 5 min.|Encher a quente deixando ½ polegada de espaço livre.|Colocar tampas e processar em água a ferver.",
+  "Half-pint/pint: 15/20/25 min a altitudes de 0–1000 / 1001–6000 / acima de 6000 pés. Ler receita completa da fonte antes de começar; não alterar proporções. Verificar vedação."
+ ],
+ "sweet-green-tomatoes": [
+  "Tomates verdes agridoces",
+  "10–11 lb de tomates verdes (16 chávenas dos EUA fatiados), 2 chávenas de cebola fatiada, ¼ chávena de sal para conservas, 3 chávenas de açúcar mascavado, 4 chávenas de vinagre a 5%, 1 colher de sopa de cada: sementes de mostarda, pimenta-da-jamaica, sementes de aipo e cravinhos.",
+  "Fatiar tomates e cebola; salgar 4–6 h e escorrer.|Dissolver açúcar no vinagre, adicionar especiarias num saco e legumes; adicionar apenas água mínima para cobrir se necessário.|Cozer em lume brando 30 min até tomates ficarem translúcidos; retirar especiarias.|Encher com tomates e marinada quentes deixando ½ polegada de espaço livre.|Colocar tampas e processar em água a ferver.",
+  "Pint: 10/15/20; quart: 15/20/25 min a altitudes de 0–1000 / 1001–6000 / acima de 6000 pés. Ler receita completa da fonte antes de começar; não alterar proporções. Verificar vedação."
+ ],
+ "crock-garlic-dill": [
+  "Pepinos fermentados com alho e endro",
+  "Por recipiente de 1 galão dos EUA: 4 lb de pepinos, 8 chávenas de água, ½ chávena de sal para conservas, ¼ chávena de vinagre a 5%, 2 colheres de sopa de sementes de endro, 2 dentes de alho.",
+  "Lavar pepinos, cortar 1/16 de polegada da extremidade floral.|Dispor metade do endro, pepinos e restantes condimentos.|Dissolver sal na água e vinagre; cobrir com salmoura e manter submersos com peso alimentar.|Fermentar a 21–24 °C durante 3–4 semanas, verificando várias vezes por semana.",
+  "Variante com condimentos opcionais da fonte. Não alterar salmoura. Refrigerar pepinos prontos; eliminar os moles, viscosos ou malcheirosos."
+ ],
+ "crock-garlic-hot-dill": [
+  "Pepinos fermentados com alho e malagueta",
+  "Por recipiente de 1 galão dos EUA: 4 lb de pepinos, 8 chávenas de água, ½ chávena de sal para conservas, ¼ chávena de vinagre a 5%, 2 colheres de sopa de sementes de endro, 2 dentes de alho, 2 malaguetas secas.",
+  "Lavar pepinos, cortar 1/16 de polegada da extremidade floral.|Dispor metade do endro, pepinos e restantes condimentos.|Dissolver sal na água e vinagre; cobrir com salmoura e manter submersos com peso alimentar.|Fermentar a 21–24 °C durante 3–4 semanas, verificando várias vezes por semana.",
+  "Variante com condimentos opcionais da fonte. Não alterar salmoura. Refrigerar pepinos prontos; eliminar os moles, viscosos ou malcheirosos."
+ ],
+ "crock-garlic-spiced-dill": [
+  "Pepinos fermentados com alho e especiarias",
+  "Por recipiente de 1 galão dos EUA: 4 lb de pepinos, 8 chávenas de água, ½ chávena de sal para conservas, ¼ chávena de vinagre a 5%, 2 colheres de sopa de sementes de endro, 2 dentes de alho, 2 colheres de chá de especiarias inteiras para conservas.",
+  "Lavar pepinos, cortar 1/16 de polegada da extremidade floral.|Dispor metade do endro, pepinos e restantes condimentos.|Dissolver sal na água e vinagre; cobrir com salmoura e manter submersos com peso alimentar.|Fermentar a 21–24 °C durante 3–4 semanas, verificando várias vezes por semana.",
+  "Variante com condimentos opcionais da fonte. Não alterar salmoura. Refrigerar pepinos prontos; eliminar os moles, viscosos ou malcheirosos."
+ ],
+ "crock-hot-spiced-dill": [
+  "Pepinos fermentados com malagueta e especiarias",
+  "Por recipiente de 1 galão dos EUA: 4 lb de pepinos, 8 chávenas de água, ½ chávena de sal para conservas, ¼ chávena de vinagre a 5%, 2 colheres de sopa de sementes de endro, 2 malaguetas secas, 2 colheres de chá de especiarias inteiras para conservas.",
+  "Lavar pepinos, cortar 1/16 de polegada da extremidade floral.|Dispor metade do endro, pepinos e restantes condimentos.|Dissolver sal na água e vinagre; cobrir com salmoura e manter submersos com peso alimentar.|Fermentar a 21–24 °C durante 3–4 semanas, verificando várias vezes por semana.",
+  "Variante com condimentos opcionais da fonte. Não alterar salmoura. Refrigerar pepinos prontos; eliminar os moles, viscosos ou malcheirosos."
+ ],
+ "crock-full-spice-dill": [
+  "Pepinos fermentados com três condimentos",
+  "Por recipiente de 1 galão dos EUA: 4 lb de pepinos, 8 chávenas de água, ½ chávena de sal para conservas, ¼ chávena de vinagre a 5%, 2 colheres de sopa de sementes de endro, 2 dentes de alho, 2 malaguetas secas, 2 colheres de chá de especiarias inteiras para conservas.",
+  "Lavar pepinos, cortar 1/16 de polegada da extremidade floral.|Dispor metade do endro, pepinos e restantes condimentos.|Dissolver sal na água e vinagre; cobrir com salmoura e manter submersos com peso alimentar.|Fermentar a 21–24 °C durante 3–4 semanas, verificando várias vezes por semana.",
+  "Variante com condimentos opcionais da fonte. Não alterar salmoura. Refrigerar pepinos prontos; eliminar os moles, viscosos ou malcheirosos."
+ ],
+ "fermented-cabbage-fennel": [
+  "Couve e funcho fermentados",
+  "2 kg de couve, 270 g de funcho; 3 colheres de sopa dos EUA de sal para conservas, válvula de fermentação, peso e medidor de pH.",
+  "Lavar e cortar finamente ingredientes.|Massajar com sal até libertarem sumo; compactar em recipiente alimentar limpo.|Manter submersos com peso, adicionar salmoura a 2% se necessário. Instalar válvula e manter a 20–22 °C.|Controlar pH e imersão; geralmente 3–4 semanas. Refrigerar quando cessarem bolhas e pH ≤4,6.",
+  "Adaptação de método geral, não testada separadamente; para formulação validada usar receitas testadas da fonte. Não preparar como conserva de despensa; conservar a ≤4 °C. Eliminar lotes deteriorados."
+ ],
+ "fermented-cabbage-daikon": [
+  "Couve e daikon fermentados",
+  "2 kg de couve, 270 g de daikon; 3 colheres de sopa dos EUA de sal para conservas, válvula de fermentação, peso e medidor de pH.",
+  "Lavar e cortar finamente ingredientes.|Massajar com sal até libertarem sumo; compactar em recipiente alimentar limpo.|Manter submersos com peso, adicionar salmoura a 2% se necessário. Instalar válvula e manter a 20–22 °C.|Controlar pH e imersão; geralmente 3–4 semanas. Refrigerar quando cessarem bolhas e pH ≤4,6.",
+  "Adaptação de método geral, não testada separadamente; para formulação validada usar receitas testadas da fonte. Não preparar como conserva de despensa; conservar a ≤4 °C. Eliminar lotes deteriorados."
+ ],
+ "fermented-carrot-beet": [
+  "Cenoura e beterraba fermentadas",
+  "1,8 kg de cenouras, 470 g de beterraba; 3 colheres de sopa dos EUA de sal para conservas, válvula de fermentação, peso e medidor de pH.",
+  "Lavar e cortar finamente ingredientes.|Massajar com sal até libertarem sumo; compactar em recipiente alimentar limpo.|Manter submersos com peso, adicionar salmoura a 2% se necessário. Instalar válvula e manter a 20–22 °C.|Controlar pH e imersão; geralmente 3–4 semanas. Refrigerar quando cessarem bolhas e pH ≤4,6.",
+  "Adaptação de método geral, não testada separadamente; para formulação validada usar receitas testadas da fonte. Não preparar como conserva de despensa; conservar a ≤4 °C. Eliminar lotes deteriorados."
+ ],
+ "fermented-red-cabbage-apple": [
+  "Couve-roxa e maçãs fermentadas",
+  "2 kg de couve-roxa, 270 g de maçãs sem caroço central; 3 colheres de sopa dos EUA de sal para conservas, válvula de fermentação, peso e medidor de pH.",
+  "Lavar e cortar finamente ingredientes.|Massajar com sal até libertarem sumo; compactar em recipiente alimentar limpo.|Manter submersos com peso, adicionar salmoura a 2% se necessário. Instalar válvula e manter a 20–22 °C.|Controlar pH e imersão; geralmente 3–4 semanas. Refrigerar quando cessarem bolhas e pH ≤4,6.",
+  "Adaptação de método geral, não testada separadamente; para formulação validada usar receitas testadas da fonte. Não preparar como conserva de despensa; conservar a ≤4 °C. Eliminar lotes deteriorados."
+ ],
+ "pomegranate-juice-wine": [
+  "Vinho de sumo de romã",
+  "4 l de sumo de romã pasteurizado sem conservantes; levedura vínica e nutriente conforme instruções; açúcar segundo densímetro.",
+  "Higienizar equipamento; medir densidade e acidez, ajustar conforme fonte.|Adicionar levedura e nutriente; instalar válvula de fermentação.|Controlar densidade e temperatura própria da levedura; trasfegar conforme fonte.|Após confirmar fim da fermentação, trasfegar e maturar até clarificar.",
+  "Apenas adultos. Adaptação de método geral, não testada separadamente. Engarrafar só após confirmar fim da fermentação; nunca selar fermentação ativa."
+ ],
+ "quince-juice-wine": [
+  "Vinho de sumo de marmelo",
+  "4 l de sumo de marmelo pasteurizado sem conservantes; levedura vínica e nutriente conforme instruções; açúcar segundo densímetro.",
+  "Higienizar equipamento; medir densidade e acidez, ajustar conforme fonte.|Adicionar levedura e nutriente; instalar válvula de fermentação.|Controlar densidade e temperatura própria da levedura; trasfegar conforme fonte.|Após confirmar fim da fermentação, trasfegar e maturar até clarificar.",
+  "Apenas adultos. Adaptação de método geral, não testada separadamente. Engarrafar só após confirmar fim da fermentação; nunca selar fermentação ativa."
+ ],
+ "mulberry-juice-wine": [
+  "Vinho de sumo de amora de amoreira",
+  "4 l de sumo de amora de amoreira pasteurizado sem conservantes; levedura vínica e nutriente conforme instruções; açúcar segundo densímetro.",
+  "Higienizar equipamento; medir densidade e acidez, ajustar conforme fonte.|Adicionar levedura e nutriente; instalar válvula de fermentação.|Controlar densidade e temperatura própria da levedura; trasfegar conforme fonte.|Após confirmar fim da fermentação, trasfegar e maturar até clarificar.",
+  "Apenas adultos. Adaptação de método geral, não testada separadamente. Engarrafar só após confirmar fim da fermentação; nunca selar fermentação ativa."
+ ],
+ "milk-kefir": [
+  "Kefir de leite caseiro",
+  "2 chávenas dos EUA de leite pasteurizado (não UHT), 2 colheres de sopa de grãos ativos de kefir de leite.",
+  "Lavar mãos e higienizar equipamento.|Misturar grãos com leite num frasco limpo; cobrir com pano limpo.|Manter no escuro a 18–29 °C durante 18–24 h; verificar pH 4,0–4,5.|Coar para recipiente limpo e refrigerar imediatamente.",
+  "Conservar a ≤4 °C; consumir em 3 dias. Eliminar se acidez pretendida não for atingida em 24 h ou surgir bolor."
+ ],
+ "kvass-mint-serving": [
+  "Kvass de pão com hortelã",
+  "250 ml de kvass de pão pronto, 3 folhas de hortelã, 10 ml de sumo de limão.",
+  "Preparar complementos e lavar ingredientes frescos.|Misturar com bebida pronta e fria.|Servir imediatamente; não deixar para fermentação secundária.",
+  "Receita de serviço, não de preparação da cultura inicial. Não selar para gaseificar; pode conter álcool. Refrigerar a ≤4 °C até 24 h."
+ ],
+ "kefir-berry-serving": [
+  "Kefir com frutos vermelhos",
+  "250 ml de kefir pronto, 50 g de frutos vermelhos lavados.",
+  "Preparar complementos e lavar ingredientes frescos.|Misturar com bebida pronta e fria.|Servir imediatamente; não deixar para fermentação secundária.",
+  "Receita de serviço, não de preparação da cultura inicial. Não selar para gaseificar; pode conter álcool. Refrigerar a ≤4 °C até 24 h."
+ ],
+ "kombucha-lemon-serving": [
+  "Kombucha com limão",
+  "250 ml de kombucha pronta, 10 ml de sumo de limão, 2 folhas de hortelã.",
+  "Preparar complementos e lavar ingredientes frescos.|Misturar com bebida pronta e fria.|Servir imediatamente; não deixar para fermentação secundária.",
+  "Receita de serviço, não de preparação da cultura inicial. Não selar para gaseificar; pode conter álcool. Refrigerar a ≤4 °C até 24 h."
  ]
 };
