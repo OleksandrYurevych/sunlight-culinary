@@ -1,4 +1,4 @@
-/* Slovak translation in progress: 105/200 recipes. Not enabled in language menu. */
+/* Slovak translation in progress: 160/200 recipes. Not enabled in language menu. */
 window.SUNLIGHT_PRESERVES_SK={
  "canned-dill": [
   "Zavárané uhorky s kôprom",
@@ -629,5 +629,335 @@ window.SUNLIGHT_PRESERVES_SK={
   "450 g kapusty, 50 g cvikly; 2 ČL soli na nakladanie. Závažie a ďalší nálev: 3 PL soli na nakladanie na americký quart vody.",
   "Umyte a nakrájajte zeleninu nadrobno; postláčajte so soľou, kým nepustí šťavu.|Pevne utlačte do čistej potravinárskej nádoby do troch štvrtín; použite závažie naplnené nálevom.|Denne kontrolujte ponorenie a podľa potreby dopĺňajte nálev. Nechajte kvasiť pri 20–22 °C asi 2–4 týždne.|Po ustátí bubliniek skontrolujte pH (≤4,6) a chlaďte.",
   "Variant všeobecnej metódy, samostatne neoverený. Pred prípravou použite overený recept. Uchovávajte ponorené pri teplote najviac 4 °C. Nezavárajte. Pri plesni, slize či zápachu vyhoďte celú dávku."
+ ],
+ "fermented-cabbage-cauliflower": [
+  "Kvasená kapusta s karfiolom",
+  "300 g kapusty, 200 g karfiolu; 2 ČL soli na nakladanie. Závažie a ďalší nálev: 3 PL soli na nakladanie na americký quart vody.",
+  "Umyte a nakrájajte zeleninu nadrobno; postláčajte so soľou, kým nepustí šťavu.|Pevne utlačte do čistej potravinárskej nádoby do troch štvrtín; použite závažie naplnené nálevom.|Denne kontrolujte ponorenie a podľa potreby dopĺňajte nálev. Nechajte kvasiť pri 20–22 °C asi 2–4 týždne.|Po ustátí bubliniek skontrolujte pH (≤4,6) a chlaďte.",
+  "Variant všeobecnej metódy, samostatne neoverený. Pred prípravou použite overený recept. Uchovávajte ponorené pri teplote najviac 4 °C. Nezavárajte. Pri plesni, slize či zápachu vyhoďte celú dávku."
+ ],
+ "fermented-cabbage-pepper": [
+  "Kvasená kapusta s paprikou",
+  "400 g kapusty, 100 g sladkej papriky; 2 ČL soli na nakladanie. Závažie a ďalší nálev: 3 PL soli na nakladanie na americký quart vody.",
+  "Umyte a nakrájajte zeleninu nadrobno; postláčajte so soľou, kým nepustí šťavu.|Pevne utlačte do čistej potravinárskej nádoby do troch štvrtín; použite závažie naplnené nálevom.|Denne kontrolujte ponorenie a podľa potreby dopĺňajte nálev. Nechajte kvasiť pri 20–22 °C asi 2–4 týždne.|Po ustátí bubliniek skontrolujte pH (≤4,6) a chlaďte.",
+  "Variant všeobecnej metódy, samostatne neoverený. Pred prípravou použite overený recept. Uchovávajte ponorené pri teplote najviac 4 °C. Nezavárajte. Pri plesni, slize či zápachu vyhoďte celú dávku."
+ ],
+ "fermented-cabbage-celeriac": [
+  "Kvasená kapusta s buľvovým zelerom",
+  "400 g kapusty, 100 g buľvového zeleru; 2 ČL soli na nakladanie. Závažie a ďalší nálev: 3 PL soli na nakladanie na americký quart vody.",
+  "Umyte a nakrájajte zeleninu nadrobno; postláčajte so soľou, kým nepustí šťavu.|Pevne utlačte do čistej potravinárskej nádoby do troch štvrtín; použite závažie naplnené nálevom.|Denne kontrolujte ponorenie a podľa potreby dopĺňajte nálev. Nechajte kvasiť pri 20–22 °C asi 2–4 týždne.|Po ustátí bubliniek skontrolujte pH (≤4,6) a chlaďte.",
+  "Variant všeobecnej metódy, samostatne neoverený. Pred prípravou použite overený recept. Uchovávajte ponorené pri teplote najviac 4 °C. Nezavárajte. Pri plesni, slize či zápachu vyhoďte celú dávku."
+ ],
+ "quick-cucumber-lemon": [
+  "Rýchle citrónové uhorky",
+  "500 g uhoriek, 20 ml citrónovej šťavy, 5 g soli, kôpor",
+  "Umyte a nakrájajte zeleninu na tenké plátky.|Zmiešajte zvyšné suroviny a pridajte k zelenine.|Chlaďte 2–4 hodiny.",
+  "Uchovávajte pri teplote najviac 4 °C najviac 2 dni. Nezavárajte."
+ ],
+ "quick-fennel-orange": [
+  "Fenikel s pomarančom",
+  "250 g fenikla, 100 ml octu (5 %), 100 ml vody, 5 g soli, 10 g cukru, pomarančová kôra",
+  "Umyte a nakrájajte zeleninu na tenké plátky.|Zmiešajte zvyšné suroviny a pridajte k zelenine.|Chlaďte 2–4 hodiny.",
+  "Uchovávajte pri teplote najviac 4 °C najviac 2 dni. Nezavárajte."
+ ],
+ "quick-carrot-cumin": [
+  "Rýchla mrkva s rascou",
+  "250 g mrkvy, 100 ml octu (5 %), 100 ml vody, 5 g soli, 10 g cukru, 1 ČL rasce",
+  "Umyte a nakrájajte zeleninu na tenké plátky.|Zmiešajte zvyšné suroviny a pridajte k zelenine.|Chlaďte 2–4 hodiny.",
+  "Uchovávajte pri teplote najviac 4 °C najviac 2 dni. Nezavárajte."
+ ],
+ "cranberry-jam-fridge": [
+  "Brusnicový džem do chladničky",
+  "500 g kľukvy, 250 g cukru, 30 ml vody.",
+  "Umyte a nakrájajte ovocie alebo stonky.|Pridajte cukor a vodu.|Mierne varte 20–30 min za miešania do zhustnutia.|Rýchlo schlaďte.",
+  "Uchovávajte pri teplote najviac 4 °C najviac 3 dni alebo zmrazte. Nezavárajte."
+ ],
+ "orange-marmalade-fridge": [
+  "Pomarančová marmeláda do chladničky",
+  "500 g ošúpanej pomarančovej dužiny, 250 g cukru, 30 ml vody.",
+  "Umyte a nakrájajte ovocie alebo stonky.|Pridajte cukor a vodu.|Mierne varte 20–30 min za miešania do zhustnutia.|Rýchlo schlaďte.",
+  "Uchovávajte pri teplote najviac 4 °C najviac 3 dni alebo zmrazte. Nezavárajte."
+ ],
+ "rhubarb-jam-fridge": [
+  "Rebarborový džem do chladničky",
+  "500 g stoniek rebarbory bez listov, 250 g cukru, 30 ml vody.",
+  "Umyte a nakrájajte ovocie alebo stonky.|Pridajte cukor a vodu.|Mierne varte 20–30 min za miešania do zhustnutia.|Rýchlo schlaďte.",
+  "Uchovávajte pri teplote najviac 4 °C najviac 3 dni alebo zmrazte. Nezavárajte."
+ ],
+ "pear-infusion": [
+  "Hruškový likér",
+  "250 g hrušiek bez jadrovníkov, 500 ml konzumnej vodky (40 %), 30 g cukru.",
+  "Umyte a nakrájajte ovocie.|Vložte do čistého pohára; pridajte vodku a cukor.|Nechajte 7 dní v chladničke, občas premiešajte.|Preceďte.",
+  "Len pre dospelých. Uchovávajte v chladničke, nie dlhodobo. Konečný obsah alkoholu nie je známy."
+ ],
+ "apple-infusion": [
+  "Jablkový likér",
+  "250 g jabĺk bez jadrovníkov, 500 ml konzumnej vodky (40 %), 30 g cukru.",
+  "Umyte a nakrájajte ovocie.|Vložte do čistého pohára; pridajte vodku a cukor.|Nechajte 7 dní v chladničke, občas premiešajte.|Preceďte.",
+  "Len pre dospelých. Uchovávajte v chladničke, nie dlhodobo. Konečný obsah alkoholu nie je známy."
+ ],
+ "peach-infusion": [
+  "Broskyňový likér",
+  "250 g odkôstkovaných broskýň, 500 ml konzumnej vodky (40 %), 30 g cukru.",
+  "Umyte a nakrájajte ovocie.|Vložte do čistého pohára; pridajte vodku a cukor.|Nechajte 7 dní v chladničke, občas premiešajte.|Preceďte.",
+  "Len pre dospelých. Uchovávajte v chladničke, nie dlhodobo. Konečný obsah alkoholu nie je známy."
+ ],
+ "apple-cranberry-sauce": [
+  "Jablkovo-brusnicová omáčka",
+  "250 g jabĺk, 150 g kľukvy, 60 g cukru, 80 ml vody",
+  "Umyte a nakrájajte ovocie; odstráňte jadrovníky alebo kôstky.|Zmiešajte všetky suroviny a mierne varte 25–30 min.|Rýchlo schlaďte v čistej nádobe.",
+  "Do 2 h schlaďte na teplotu najviac 4 °C; spotrebujte do 2 dní alebo zmrazte. Nezavárajte."
+ ],
+ "apricot-chutney": [
+  "Marhuľové čatní",
+  "400 g odkôstkovaných marhúľ, 60 g cibule, 60 ml octu (5 %), 40 g cukru",
+  "Umyte a nakrájajte ovocie; odstráňte jadrovníky alebo kôstky.|Zmiešajte všetky suroviny a mierne varte 25–30 min.|Rýchlo schlaďte v čistej nádobe.",
+  "Do 2 h schlaďte na teplotu najviac 4 °C; spotrebujte do 2 dní alebo zmrazte. Nezavárajte."
+ ],
+ "peach-chutney": [
+  "Broskyňové čatní",
+  "400 g odkôstkovaných broskýň, 60 g cibule, 60 ml octu (5 %), 40 g cukru, 5 g zázvoru",
+  "Umyte a nakrájajte ovocie; odstráňte jadrovníky alebo kôstky.|Zmiešajte všetky suroviny a mierne varte 25–30 min.|Rýchlo schlaďte v čistej nádobe.",
+  "Do 2 h schlaďte na teplotu najviac 4 °C; spotrebujte do 2 dní alebo zmrazte. Nezavárajte."
+ ],
+ "canned-tomato-juice": [
+  "Zaváraná paradajková šťava",
+  "Zrelé paradajky; na pint pridajte 1 PL balenej citrónovej šťavy alebo ¼ ČL kyseliny citrónovej; na quart 2 PL alebo ½ ČL.",
+  "Umyte, nakrájajte a roztlačte paradajky; priveďte do varu a mierne varte 5 min.|Prepasírujte, odstráňte semená a šupky a šťavu opäť prevarte.|Okyslite každý pohár, naplňte horúcou šťavou s ½ palca voľného priestoru.|Zavárajte vo vriacej vode.",
+  "Pint: 35/40/45/50 min; quart: 40/45/50/55 min v nadmorskej výške 0–1000 / 1001–3000 / 3001–6000 / nad 6000 stôp. Nikdy nevynechávajte okyslenie. Skontrolujte tesnosť."
+ ],
+ "canned-grape-juice": [
+  "Zaváraná hroznová šťava",
+  "Asi 3½ lb zrelého hrozna na quart šťavy; voda na zaliatie, cukor voliteľne.",
+  "Umyte, odstopkujte a roztlačte hrozno, zalejte vriacou vodou; mierne varte 10 min.|Preceďte, chlaďte 24–48 h a zlejte číru šťavu.|Podľa chuti oslaďte, priveďte do varu a plňte horúce sterilné poháre s ¼ palca voľného priestoru.|Zavárajte vo vriacej vode.",
+  "Pint/quart: 5/10/15 min v nadmorskej výške 0–1000 / 1001–6000 / nad 6000 stôp. Skontrolujte tesnosť."
+ ],
+ "canned-pickled-beets": [
+  "Zaváraná nakladaná cvikla",
+  "7 lb cvikly (priemer 2–2½ palca), 4 americké šálky octu (5 %), 2 šálky vody, 2 šálky cukru, 1½ ČL soli na nakladanie, 2 tyčinky škorice, 12 klinčekov, voliteľne 4–6 cibúľ.",
+  "Varte cviklu 25–30 min, vodu z varenia vylejte; schlaďte, ošúpte a nakrájajte na plátky hrubé ¼ palca.|Prevarte ocot, čerstvú vodu, soľ, cukor a korenie vo vrecku.|Pridajte cviklu a nakrájanú cibuľu; mierne varte 5 min a vyberte vrecko.|Naplňte poháre cviklou a nálevom s ½ palca voľného priestoru; zavárajte vo vriacej vode.",
+  "Pint/quart: 30/35/40/45 min v nadmorskej výške 0–1000 / 1001–3000 / 3001–6000 / nad 6000 stôp. Nemeňte pomer octu a vody."
+ ],
+ "canned-rhubarb": [
+  "Zaváraná dusená rebarbora",
+  "½ americkej šálky cukru na quart nakrájaných stoniek rebarbory. Listy vyhoďte.",
+  "Umyte očistené stonky a nakrájajte na kúsky veľké ½–1 palec.|Zmiešajte s cukrom, kým nepustia šťavu.|Pomaly priveďte do varu a ihneď naplňte horúce poháre s ½ palca voľného priestoru.|Uzavrite a zavárajte vo vriacej vode.",
+  "Pint/quart: 15/20/25 min v nadmorskej výške 0–1000 / 1001–6000 / nad 6000 stôp. Skontrolujte tesnosť."
+ ],
+ "canned-whole-grapes": [
+  "Zavárané celé hrozno",
+  "Asi 2 lb pevného nedozretého hrozna na quart; ľahký sirup (5¾ americkej šálky vody a 1½ šálky cukru).",
+  "Odstopkujte a umyte hrozno.|Pripravte horúci sirup.|Blanšírujte hrozno 30 s, sceďte; naplňte hroznom a sirupom s 1 palcom voľného priestoru.|Zavárajte vo vriacej vode.",
+  "Pint/quart: 10/15/15/20 min v nadmorskej výške 0–1000 / 1001–3000 / 3001–6000 / nad 6000 stôp. Len plnenie za horúca. Skontrolujte tesnosť."
+ ],
+ "raspberry-juice-wine": [
+  "Víno z malinovej šťavy",
+  "4 l pasterizovanej malinovej šťavy bez konzervačných látok; vínne kvasinky a živná soľ podľa návodu; cukor podľa hustomeru.",
+  "Dezinfikujte vybavenie; zmerajte hustotu a kyslosť, prípadne upravte cukrom na SG 1,085–1,090; kyslosť upravte podľa zdroja.|Pridajte kvasinky a živnú soľ; nasaďte kvasnú zátku.|Sledujte hustotu a teplotu vhodnú pre kvasinky; stočte pod kvasnú zátku podľa zdroja.|Po potvrdenom konci kvasenia stočte a nechajte dozrievať do vyčírenia.",
+  "Len pre dospelých. Úprava všeobecnej metódy, samostatne neoverený recept. Aktívne kvasenie nikdy hermeticky neuzatvárajte; plňte do fliaš až po potvrdení jeho konca."
+ ],
+ "blueberry-juice-wine": [
+  "Víno z čučoriedkovej šťavy",
+  "4 l pasterizovanej čučoriedkovej šťavy bez konzervačných látok; vínne kvasinky a živná soľ podľa návodu; cukor podľa hustomeru.",
+  "Dezinfikujte vybavenie; zmerajte hustotu a kyslosť, prípadne upravte cukrom na SG 1,085–1,090; kyslosť upravte podľa zdroja.|Pridajte kvasinky a živnú soľ; nasaďte kvasnú zátku.|Sledujte hustotu a teplotu vhodnú pre kvasinky; stočte pod kvasnú zátku podľa zdroja.|Po potvrdenom konci kvasenia stočte a nechajte dozrievať do vyčírenia.",
+  "Len pre dospelých. Úprava všeobecnej metódy, samostatne neoverený recept. Aktívne kvasenie nikdy hermeticky neuzatvárajte; plňte do fliaš až po potvrdení jeho konca."
+ ],
+ "plum-juice-wine": [
+  "Víno zo slivkovej šťavy",
+  "4 l pasterizovanej slivkovej šťavy bez konzervačných látok; vínne kvasinky a živná soľ podľa návodu; cukor podľa hustomeru.",
+  "Dezinfikujte vybavenie; zmerajte hustotu a kyslosť, prípadne upravte cukrom na SG 1,085–1,090; kyslosť upravte podľa zdroja.|Pridajte kvasinky a živnú soľ; nasaďte kvasnú zátku.|Sledujte hustotu a teplotu vhodnú pre kvasinky; stočte pod kvasnú zátku podľa zdroja.|Po potvrdenom konci kvasenia stočte a nechajte dozrievať do vyčírenia.",
+  "Len pre dospelých. Úprava všeobecnej metódy, samostatne neoverený recept. Aktívne kvasenie nikdy hermeticky neuzatvárajte; plňte do fliaš až po potvrdení jeho konca."
+ ],
+ "peach-juice-wine": [
+  "Víno z broskyňovej šťavy",
+  "4 l pasterizovanej broskyňovej šťavy bez konzervačných látok; vínne kvasinky a živná soľ podľa návodu; cukor podľa hustomeru.",
+  "Dezinfikujte vybavenie; zmerajte hustotu a kyslosť, prípadne upravte cukrom na SG 1,085–1,090; kyslosť upravte podľa zdroja.|Pridajte kvasinky a živnú soľ; nasaďte kvasnú zátku.|Sledujte hustotu a teplotu vhodnú pre kvasinky; stočte pod kvasnú zátku podľa zdroja.|Po potvrdenom konci kvasenia stočte a nechajte dozrievať do vyčírenia.",
+  "Len pre dospelých. Úprava všeobecnej metódy, samostatne neoverený recept. Aktívne kvasenie nikdy hermeticky neuzatvárajte; plňte do fliaš až po potvrdení jeho konca."
+ ],
+ "blackberry-juice-wine": [
+  "Víno z černicovej šťavy",
+  "4 l pasterizovanej černicovej šťavy bez konzervačných látok; vínne kvasinky a živná soľ podľa návodu; cukor podľa hustomeru.",
+  "Dezinfikujte vybavenie; zmerajte hustotu a kyslosť, prípadne upravte cukrom na SG 1,085–1,090; kyslosť upravte podľa zdroja.|Pridajte kvasinky a živnú soľ; nasaďte kvasnú zátku.|Sledujte hustotu a teplotu vhodnú pre kvasinky; stočte pod kvasnú zátku podľa zdroja.|Po potvrdenom konci kvasenia stočte a nechajte dozrievať do vyčírenia.",
+  "Len pre dospelých. Úprava všeobecnej metódy, samostatne neoverený recept. Aktívne kvasenie nikdy hermeticky neuzatvárajte; plňte do fliaš až po potvrdení jeho konca."
+ ],
+ "kiwi-jam-fridge": [
+  "Kiwi džem do chladničky",
+  "500 g ošúpaného kiwi, 250 g cukru, 50 ml vody.",
+  "Umyte a nakrájajte pripravené ovocie alebo stonky.|Zmiešajte s cukrom a vodou.|Mierne varte 20–30 min za miešania do zhustnutia.|Rýchlo schlaďte.",
+  "Uchovávajte pri teplote najviac 4 °C najviac 3 dni alebo zmrazte. Nezavárajte."
+ ],
+ "nectarine-jam-fridge": [
+  "Nektárinkový džem do chladničky",
+  "500 g odkôstkovaných nektáriniek, 250 g cukru, 50 ml vody.",
+  "Umyte a nakrájajte pripravené ovocie alebo stonky.|Zmiešajte s cukrom a vodou.|Mierne varte 20–30 min za miešania do zhustnutia.|Rýchlo schlaďte.",
+  "Uchovávajte pri teplote najviac 4 °C najviac 3 dni alebo zmrazte. Nezavárajte."
+ ],
+ "lemon-jam-fridge": [
+  "Citrónový džem do chladničky",
+  "500 g citrónovej dužiny bez semien, 250 g cukru, 50 ml vody.",
+  "Umyte a nakrájajte pripravené ovocie alebo stonky.|Zmiešajte s cukrom a vodou.|Mierne varte 20–30 min za miešania do zhustnutia.|Rýchlo schlaďte.",
+  "Uchovávajte pri teplote najviac 4 °C najviac 3 dni alebo zmrazte. Nezavárajte."
+ ],
+ "strawberry-rhubarb-jam": [
+  "Jahodovo-rebarborový džem do chladničky",
+  "500 g jahôd a stoniek rebarbory (250 g z každého; listy vyhoďte), 250 g cukru, 50 ml vody.",
+  "Umyte a nakrájajte pripravené ovocie alebo stonky.|Zmiešajte s cukrom a vodou.|Mierne varte 20–30 min za miešania do zhustnutia.|Rýchlo schlaďte.",
+  "Uchovávajte pri teplote najviac 4 °C najviac 3 dni alebo zmrazte. Nezavárajte."
+ ],
+ "zucchini-relish": [
+  "Cuketový relish",
+  "300 g cukiet, 80 g cibule, 60 ml octu (5 %), 40 g cukru, 3 g soli",
+  "Umyte, očistite a nakrájajte suroviny nadrobno.|Zmiešajte a mierne varte 25–30 min za miešania.|Preložte do čistej nádoby a rýchlo schlaďte.",
+  "Uchovávajte pri teplote najviac 4 °C najviac 2 dni alebo zmrazte. Nezavárajte."
+ ],
+ "tomato-pepper-sauce": [
+  "Paradajkovo-papriková omáčka",
+  "350 g paradajok, 150 g sladkej papriky, 10 ml oleja, 3 g soli",
+  "Umyte, očistite a nakrájajte suroviny nadrobno.|Zmiešajte a mierne varte 25–30 min za miešania.|Preložte do čistej nádoby a rýchlo schlaďte.",
+  "Uchovávajte pri teplote najviac 4 °C najviac 2 dni alebo zmrazte. Nezavárajte."
+ ],
+ "pineapple-chutney": [
+  "Ananásové čatní",
+  "400 g ošúpaného ananásu, 60 g cibule, 60 ml octu (5 %), 40 g cukru, 5 g zázvoru",
+  "Umyte, očistite a nakrájajte suroviny nadrobno.|Zmiešajte a mierne varte 25–30 min za miešania.|Preložte do čistej nádoby a rýchlo schlaďte.",
+  "Uchovávajte pri teplote najviac 4 °C najviac 2 dni alebo zmrazte. Nezavárajte."
+ ],
+ "strawberry-infusion": [
+  "Jahodový likér",
+  "250 g odstopkovaných jahôd, 500 ml konzumnej vodky (40 %), 30 g cukru.",
+  "Umyte ovocie, nakrájajte alebo roztlačte.|Vložte do čistého pohára s vodkou a cukrom.|Nechajte 7 dní v chladničke, občas premiešajte.|Preceďte do čistej fľaše.",
+  "Len pre dospelých. Uchovávajte v chladničke, nie dlhodobo. Konečný obsah alkoholu nie je známy."
+ ],
+ "quince-infusion": [
+  "Dulový likér",
+  "250 g dúl bez jadrovníkov, 500 ml konzumnej vodky (40 %), 30 g cukru.",
+  "Umyte ovocie, nakrájajte alebo roztlačte.|Vložte do čistého pohára s vodkou a cukrom.|Nechajte 7 dní v chladničke, občas premiešajte.|Preceďte do čistej fľaše.",
+  "Len pre dospelých. Uchovávajte v chladničke, nie dlhodobo. Konečný obsah alkoholu nie je známy."
+ ],
+ "cranberry-infusion": [
+  "Brusnicový likér",
+  "250 g kľukvy, 500 ml konzumnej vodky (40 %), 30 g cukru.",
+  "Umyte ovocie, nakrájajte alebo roztlačte.|Vložte do čistého pohára s vodkou a cukrom.|Nechajte 7 dní v chladničke, občas premiešajte.|Preceďte do čistej fľaše.",
+  "Len pre dospelých. Uchovávajte v chladničke, nie dlhodobo. Konečný obsah alkoholu nie je známy."
+ ],
+ "canned-pickled-carrots": [
+  "Zaváraná nakladaná mrkva",
+  "2¾ lb ošúpanej mrkvy; 5½ americkej šálky octu (5 %), 1 šálka vody, 2 šálky cukru, 2 ČL soli na nakladanie, 8 ČL horčičných semien, 4 ČL zelerových semien.",
+  "Nakrájajte umytú mrkvu na kolieska hrubé ½ palca.|Varte ocot, vodu, cukor a soľ 3 min; pridajte mrkvu a mierne varte asi 10 min.|Do každého horúceho pohára s objemom pint dajte 2 ČL horčičných a 1 ČL zelerových semien; nad mrkvou ponechajte 1 palec a nad tekutinou ½ palca voľného priestoru.|Uzavrite zaváracími viečkami a zavárajte vo vriacej vode.",
+  "Pint: 15/20/25 min v nadmorskej výške 0–1000 / 1001–6000 / nad 6000 stôp. Nemeňte pomery. Po 12–24 h skontrolujte tesnosť."
+ ],
+ "canned-bread-butter-cucumber": [
+  "Sladkokyslé uhorky",
+  "6 lb uhoriek na nakladanie, 8 amerických šálok nakrájanej cibule, ½ šálky soli na nakladanie, 4 šálky octu (5 %), 4½ šálky cukru, 2 PL horčičných semien, 1½ PL zelerových semien, 1 PL kurkumy.",
+  "Umyte, odrežte konce na strane kvetu a nakrájajte na plátky hrubé 3/16 palca; zmiešajte s cibuľou a soľou.|Zakryte ľadom, chlaďte 3–4 h a nechajte odkvapkať.|Varte zvyšné suroviny 10 min; pridajte zeleninu, opäť priveďte do varu a naplňte spolu s tekutinou, ponechajte ½ palca voľného priestoru.|Uzavrite zaváracími viečkami a zavárajte vo vriacej vode.",
+  "Pint alebo quart: 10/15/20 min v nadmorskej výške 0–1000 / 1001–6000 / nad 6000 stôp. Nemeňte pomery. Po 12–24 h skontrolujte tesnosť."
+ ],
+ "canned-bread-butter-zucchini": [
+  "Sladkokyslé cukety",
+  "6 lb štíhlych cukiet (priemer 1–1½ palca), 8 amerických šálok nakrájanej cibule, ½ šálky soli na nakladanie, 4 šálky octu (5 %), 4½ šálky cukru, 2 PL horčičných semien, 1½ PL zelerových semien, 1 PL kurkumy.",
+  "Umyte, odrežte konce na strane kvetu a nakrájajte na plátky hrubé 3/16 palca; zmiešajte s cibuľou a soľou.|Zakryte ľadom, chlaďte 3–4 h a nechajte odkvapkať.|Varte zvyšné suroviny 10 min; pridajte zeleninu, opäť priveďte do varu a naplňte spolu s tekutinou, ponechajte ½ palca voľného priestoru.|Uzavrite zaváracími viečkami a zavárajte vo vriacej vode.",
+  "Pint alebo quart: 10/15/20 min v nadmorskej výške 0–1000 / 1001–6000 / nad 6000 stôp. Nemeňte pomery. Po 12–24 h skontrolujte tesnosť."
+ ],
+ "canned-pickled-cauliflower": [
+  "Zaváraný nakladaný karfiol",
+  "12 amerických šálok ružičiek karfiolu (1–2 palce), 4 šálky octu (5 %), 2 šálky cukru, 2 šálky nakrájanej cibule, 1 šálka červenej papriky na kocky, 2 PL horčičných semien, 1 PL zelerových semien, 1 ČL kurkumy, 1 ČL čili vločiek; soľ na blanšírovanie.",
+  "Umyte, očistite a varte 3 min vo vode so 4 ČL soli na nakladanie na americký galón; sceďte a schlaďte.|Mierne varte ocot, cukor, cibuľu, papriku a korenie 5 min.|Rozdeľte cibuľu a papriku do pohárov; pridajte zeleninu a nálev s ½ palca voľného priestoru.|Uzavrite zaváracími viečkami a zavárajte vo vriacej vode.",
+  "Half-pint alebo pint: 10/15/20 min v nadmorskej výške 0–1000 / 1001–6000 / nad 6000 stôp. Nemeňte pomery. Po 12–24 h skontrolujte tesnosť."
+ ],
+ "canned-pickled-brussels": [
+  "Zaváraný nakladaný ružičkový kel",
+  "12 amerických šálok malých ružičiek kelu, 4 šálky octu (5 %), 2 šálky cukru, 2 šálky nakrájanej cibule, 1 šálka červenej papriky na kocky, 2 PL horčičných semien, 1 PL zelerových semien, 1 ČL kurkumy, 1 ČL čili vločiek; soľ na blanšírovanie.",
+  "Umyte, očistite a varte 4 min vo vode so 4 ČL soli na nakladanie na americký galón; sceďte a schlaďte.|Mierne varte ocot, cukor, cibuľu, papriku a korenie 5 min.|Rozdeľte cibuľu a papriku do pohárov; pridajte zeleninu a nálev s ½ palca voľného priestoru.|Uzavrite zaváracími viečkami a zavárajte vo vriacej vode.",
+  "Half-pint alebo pint: 10/15/20 min v nadmorskej výške 0–1000 / 1001–6000 / nad 6000 stôp. Nemeňte pomery. Po 12–24 h skontrolujte tesnosť."
+ ],
+ "canned-pickled-okra": [
+  "Nakladaná okra s kôprom",
+  "7 lb malých plodov okry, 6 malých čili papričiek, 4 ČL kôprových semien, 8–9 strúčikov cesnaku, ⅔ americkej šálky soli na nakladanie, 6 šálok vody, 6 šálok octu (5 %).",
+  "Umyte a očistite okru.|Do každého pohára s objemom pint vložte celé struky a strúčik cesnaku, ponechajte ½ palca voľného priestoru.|Prevarte ostatné suroviny a naplňte do ½ palca pod okraj.|Uzavrite zaváracími viečkami a zavárajte vo vriacej vode.",
+  "Pint: 10/15/20 min v nadmorskej výške 0–1000 / 1001–6000 / nad 6000 stôp. Nemeňte pomery. Po 12–24 h skontrolujte tesnosť."
+ ],
+ "canned-pickled-bell-peppers": [
+  "Zavárané nakladané sladké papriky",
+  "7 lb sladkých paprík, 3½ americkej šálky cukru, 3 šálky octu (5 %), 3 šálky vody, 9 strúčikov cesnaku, 4½ ČL soli na nakladanie.",
+  "Umyte, odstráňte jadrovníky a nakrájajte na pásiky.|Varte cukor, ocot a vodu 1 min; pridajte papriky a opäť priveďte do varu.|Do každého sterilného pohára half-pint dajte ½ strúčika cesnaku a ¼ ČL soli (pre pint dvojnásobok); naplňte paprikami a nálevom s ½ palca voľného priestoru.|Uzavrite zaváracími viečkami a zavárajte vo vriacej vode.",
+  "Half-pint alebo pint: 5/10/15 min v nadmorskej výške 0–1000 / 1001–6000 / nad 6000 stôp. Nemeňte pomery. Po 12–24 h skontrolujte tesnosť."
+ ],
+ "canned-pickled-hot-peppers": [
+  "Zavárané nakladané čili papričky",
+  "4 lb čili papričiek a 3 lb sladkých paprík; 5 amerických šálok octu (5 %), 1 šálka vody, 4 ČL soli na nakladanie, 2 PL cukru, 2 strúčiky cesnaku.",
+  "Použite rukavice; umyte papriky, malé 2–4-krát narežte a veľké rozštvrťte.|Pečte pri 400 °F 6–8 min, kým sa na šupke nevytvoria pľuzgiere; schlaďte, ošúpte a malé papričky sploštite. Naplňte poháre s ½ palca voľného priestoru.|Mierne varte ostatné suroviny 10 min, vyberte cesnak a dolejte horúci nálev do ½ palca pod okraj.|Uzavrite zaváracími viečkami a zavárajte vo vriacej vode.",
+  "Half-pint alebo pint: 10/15/20 min v nadmorskej výške 0–1000 / 1001–6000 / nad 6000 stôp. Nemeňte pomery. Po 12–24 h skontrolujte tesnosť."
+ ],
+ "crock-red-cabbage": [
+  "Kvasená červená kapusta v nádobe",
+  "500 g červenej kapusty; 2¼ americkej ČL soli na nakladanie; kvasná zátka, závažie a pH meter.",
+  "Umyte a nakrájajte alebo nastrúhajte suroviny nadrobno.|Postláčajte so soľou, kým nepustia šťavu; pevne utlačte do čistej potravinárskej nádoby.|Zaťažte pod hladinou nálevu; prípadne pridajte 2 % nálev (20 g soli na liter vody). Nasaďte kvasnú zátku a uložte v tme pri 20–22 °C.|Sledujte pH a ponorenie; zvyčajne 3–4 týždne, hotové po ustátí bubliniek a pri pH ≤4,6.",
+  "Úprava všeobecnej metódy suchého solenia, samostatne neoverená. Pred prípravou použite overený recept. Chlaďte pri teplote najviac 4 °C. Nezavárajte. Plesnivé, slizké či zapáchajúce dávky vyhoďte."
+ ],
+ "crock-cabbage-carrot": [
+  "Kvasená kapusta s mrkvou v nádobe",
+  "450 g kapusty, 50 g mrkvy; 2¼ americkej ČL soli na nakladanie; kvasná zátka, závažie a pH meter.",
+  "Umyte a nakrájajte alebo nastrúhajte suroviny nadrobno.|Postláčajte so soľou, kým nepustia šťavu; pevne utlačte do čistej potravinárskej nádoby.|Zaťažte pod hladinou nálevu; prípadne pridajte 2 % nálev (20 g soli na liter vody). Nasaďte kvasnú zátku a uložte v tme pri 20–22 °C.|Sledujte pH a ponorenie; zvyčajne 3–4 týždne, hotové po ustátí bubliniek a pri pH ≤4,6.",
+  "Úprava všeobecnej metódy suchého solenia, samostatne neoverená. Pred prípravou použite overený recept. Chlaďte pri teplote najviac 4 °C. Nezavárajte. Plesnivé, slizké či zapáchajúce dávky vyhoďte."
+ ],
+ "crock-cabbage-apple": [
+  "Kvasená kapusta s jablkami v nádobe",
+  "450 g kapusty, 50 g jabĺk bez jadrovníkov; 2¼ americkej ČL soli na nakladanie; kvasná zátka, závažie a pH meter.",
+  "Umyte a nakrájajte alebo nastrúhajte suroviny nadrobno.|Postláčajte so soľou, kým nepustia šťavu; pevne utlačte do čistej potravinárskej nádoby.|Zaťažte pod hladinou nálevu; prípadne pridajte 2 % nálev (20 g soli na liter vody). Nasaďte kvasnú zátku a uložte v tme pri 20–22 °C.|Sledujte pH a ponorenie; zvyčajne 3–4 týždne, hotové po ustátí bubliniek a pri pH ≤4,6.",
+  "Úprava všeobecnej metódy suchého solenia, samostatne neoverená. Pred prípravou použite overený recept. Chlaďte pri teplote najviac 4 °C. Nezavárajte. Plesnivé, slizké či zapáchajúce dávky vyhoďte."
+ ],
+ "crock-cabbage-kohlrabi": [
+  "Kvasená kapusta s kalerábom v nádobe",
+  "400 g kapusty, 100 g kalerábu; 2¼ americkej ČL soli na nakladanie; kvasná zátka, závažie a pH meter.",
+  "Umyte a nakrájajte alebo nastrúhajte suroviny nadrobno.|Postláčajte so soľou, kým nepustia šťavu; pevne utlačte do čistej potravinárskej nádoby.|Zaťažte pod hladinou nálevu; prípadne pridajte 2 % nálev (20 g soli na liter vody). Nasaďte kvasnú zátku a uložte v tme pri 20–22 °C.|Sledujte pH a ponorenie; zvyčajne 3–4 týždne, hotové po ustátí bubliniek a pri pH ≤4,6.",
+  "Úprava všeobecnej metódy suchého solenia, samostatne neoverená. Pred prípravou použite overený recept. Chlaďte pri teplote najviac 4 °C. Nezavárajte. Plesnivé, slizké či zapáchajúce dávky vyhoďte."
+ ],
+ "fermented-grated-carrot": [
+  "Kvasená strúhaná mrkva",
+  "500 g mrkvy; 2¼ americkej ČL soli na nakladanie; kvasná zátka, závažie a pH meter.",
+  "Umyte a nakrájajte alebo nastrúhajte suroviny nadrobno.|Postláčajte so soľou, kým nepustia šťavu; pevne utlačte do čistej potravinárskej nádoby.|Zaťažte pod hladinou nálevu; prípadne pridajte 2 % nálev (20 g soli na liter vody). Nasaďte kvasnú zátku a uložte v tme pri 20–22 °C.|Sledujte pH a ponorenie; zvyčajne 3–4 týždne, hotové po ustátí bubliniek a pri pH ≤4,6.",
+  "Úprava všeobecnej metódy suchého solenia, samostatne neoverená. Pred prípravou použite overený recept. Chlaďte pri teplote najviac 4 °C. Nezavárajte. Plesnivé, slizké či zapáchajúce dávky vyhoďte."
+ ],
+ "fermented-red-white-cabbage": [
+  "Kvasená biela a červená kapusta",
+  "250 g bielej a 250 g červenej kapusty; 2¼ americkej ČL soli na nakladanie; kvasná zátka, závažie a pH meter.",
+  "Umyte a nakrájajte alebo nastrúhajte suroviny nadrobno.|Postláčajte so soľou, kým nepustia šťavu; pevne utlačte do čistej potravinárskej nádoby.|Zaťažte pod hladinou nálevu; prípadne pridajte 2 % nálev (20 g soli na liter vody). Nasaďte kvasnú zátku a uložte v tme pri 20–22 °C.|Sledujte pH a ponorenie; zvyčajne 3–4 týždne, hotové po ustátí bubliniek a pri pH ≤4,6.",
+  "Úprava všeobecnej metódy suchého solenia, samostatne neoverená. Pred prípravou použite overený recept. Chlaďte pri teplote najviac 4 °C. Nezavárajte. Plesnivé, slizké či zapáchajúce dávky vyhoďte."
+ ],
+ "fermented-turnip-carrot": [
+  "Kvasená vodnica s mrkvou",
+  "300 g vodnice, 200 g mrkvy; 2¼ americkej ČL soli na nakladanie; kvasná zátka, závažie a pH meter.",
+  "Umyte a nakrájajte alebo nastrúhajte suroviny nadrobno.|Postláčajte so soľou, kým nepustia šťavu; pevne utlačte do čistej potravinárskej nádoby.|Zaťažte pod hladinou nálevu; prípadne pridajte 2 % nálev (20 g soli na liter vody). Nasaďte kvasnú zátku a uložte v tme pri 20–22 °C.|Sledujte pH a ponorenie; zvyčajne 3–4 týždne, hotové po ustátí bubliniek a pri pH ≤4,6.",
+  "Úprava všeobecnej metódy suchého solenia, samostatne neoverená. Pred prípravou použite overený recept. Chlaďte pri teplote najviac 4 °C. Nezavárajte. Plesnivé, slizké či zapáchajúce dávky vyhoďte."
+ ],
+ "fermented-cabbage-ginger": [
+  "Kvasená kapusta so zázvorom",
+  "495 g kapusty, 5 g zázvoru; 2¼ americkej ČL soli na nakladanie; kvasná zátka, závažie a pH meter.",
+  "Umyte a nakrájajte alebo nastrúhajte suroviny nadrobno.|Postláčajte so soľou, kým nepustia šťavu; pevne utlačte do čistej potravinárskej nádoby.|Zaťažte pod hladinou nálevu; prípadne pridajte 2 % nálev (20 g soli na liter vody). Nasaďte kvasnú zátku a uložte v tme pri 20–22 °C.|Sledujte pH a ponorenie; zvyčajne 3–4 týždne, hotové po ustátí bubliniek a pri pH ≤4,6.",
+  "Úprava všeobecnej metódy suchého solenia, samostatne neoverená. Pred prípravou použite overený recept. Chlaďte pri teplote najviac 4 °C. Nezavárajte. Plesnivé, slizké či zapáchajúce dávky vyhoďte."
+ ],
+ "apricot-juice-wine": [
+  "Víno z marhuľovej šťavy",
+  "4 l pasterizovanej marhuľovej šťavy bez konzervačných látok; vínne kvasinky a živná soľ podľa návodu; cukor podľa hustomeru.",
+  "Dezinfikujte vybavenie, zmerajte kyslosť a hustotu; upravte podľa zdroja na cieľové SG 1,085–1,090.|Pridajte kvasinky a živnú soľ, nasaďte kvasnú zátku.|Sledujte hustotu a teplotu vhodnú pre kvasinky; stočte podľa zdroja.|Po potvrdenom konci kvasenia stočte a nechajte dozrievať do vyčírenia.",
+  "Len pre dospelých. Úprava všeobecnej metódy, samostatne neoverený recept. Aktívne kvasenie nikdy neuzatvárajte bez odvodu plynu."
+ ],
+ "cranberry-juice-wine": [
+  "Víno z brusnicovej šťavy",
+  "4 l pasterizovanej brusnicovej šťavy bez konzervačných látok; vínne kvasinky a živná soľ podľa návodu; cukor podľa hustomeru.",
+  "Dezinfikujte vybavenie, zmerajte kyslosť a hustotu; upravte podľa zdroja na cieľové SG 1,085–1,090.|Pridajte kvasinky a živnú soľ, nasaďte kvasnú zátku.|Sledujte hustotu a teplotu vhodnú pre kvasinky; stočte podľa zdroja.|Po potvrdenom konci kvasenia stočte a nechajte dozrievať do vyčírenia.",
+  "Len pre dospelých. Úprava všeobecnej metódy, samostatne neoverený recept. Aktívne kvasenie nikdy neuzatvárajte bez odvodu plynu."
+ ],
+ "plain-kombucha": [
+  "Kombucha z čierneho čaju",
+  "1 americký galón filtrovanej vody, 4–8 vreciek čierneho čaju, 1 šálka cukru, 1–2 šálky zrelej štartovacej kombuchy, 1 SCOBY.",
+  "Čaj lúhujte 10 min, vyberte vrecká, rozpustite cukor a schlaďte.|Do čistej potravinárskej nádoby pridajte SCOBY a štartovaciu tekutinu.|Zakryte čistou látkou; nechajte kvasiť 7–14 dní pri 18–26 °C, sledujte kyslosť.|Prelejte do čistých nádob a ihneď chlaďte bez sekundárneho sýtenia.",
+  "Môže obsahovať alkohol. Pri výskyte plesne vyhoďte celú dávku. Uchovávajte v chladničke."
+ ],
+ "baechu-kimchi": [
+  "Kimči z pekinskej kapusty",
+  "6–8 lb pekinskej kapusty, 1½ americkej šálky hrubej nejódovanej soli, 1 galón a ½ šálky vody, 2 PL múky z lepkavej ryže, 1–10 strúčikov cesnaku, 3 plátky zázvoru, 1 šálka kórejského čili prášku, 1–1½ lb daikonu, 10 jarných cibuliek; voliteľne ázijská hruška a 1 ČL rybej omáčky.",
+  "Nakrájajte kapustu na 2-palcové kúsky, ponorte do ½ šálky soli rozpustenej v galóne vody, sceďte; votrite zvyšok soli a nechajte 3–6 h odstáť.|Opláchnite 3–4-krát a nechajte 30 min odkvapkať. Ryžovú múku uvarte v ½ šálky vody, schlaďte a pridajte korenie a zeleninu nakrájanú na rezance.|Zmiešajte s kapustou, naplňte čistú nádobu do dvoch tretín; umožnite odvod plynu.|Nechajte kvasiť pri asi 20 °C 1–2 dni alebo v chladničke 3–4 dni; overte pH ≤4,6.",
+  "Uchovávajte pri teplote najviac 4 °C; najlepšie spotrebujte do 2 týždňov. Pri plesni vyhoďte. Dodržte úplný postup v zdroji."
  ]
 };
