@@ -1,4 +1,4 @@
-/* French translation: 140/200. */
+/* Complete French translation: 200 recipes. */
 window.SUNLIGHT_PRESERVES_FR={
  "canned-dill": [
   "Cornichons à l'aneth en conserve",
@@ -839,5 +839,365 @@ window.SUNLIGHT_PRESERVES_FR={
   "250 g de canneberges, 500 ml de vodka alimentaire à 40 %, 30 g de sucre.",
   "Laver les fruits, trancher ou écraser.|Mettre dans un bocal propre avec la vodka et le sucre.|Réfrigérer 7 jours en remuant périodiquement.|Filtrer dans une bouteille propre.",
   "Réservé aux adultes. Conserver au réfrigérateur ; pas de stockage prolongé. Degré alcoolique final inconnu."
+ ],
+ "canned-pickled-carrots": [
+  "Carottes marinées en conserve",
+  "2¾ lb de carottes pelées ; 5½ tasses US de vinaigre à 5 %, 1 tasse d'eau, 2 tasses de sucre, 2 c. à café de sel à conserves, 8 c. à café de graines de moutarde, 4 c. à café de graines de céleri.",
+  "Couper les carottes lavées en rondelles de ½ pouce.|Faire bouillir vinaigre, eau, sucre et sel 3 min ; ajouter les carottes et mijoter environ 10 min.|Mettre 2 c. à café de moutarde et 1 c. à café de graines de céleri dans chaque bocal pint chaud ; laisser 1 pouce au-dessus des carottes et ½ pouce au-dessus du liquide.|Poser les couvercles et traiter à l'eau bouillante.",
+  "Pint : 15/20/25 min aux altitudes de 0–1000 / 1001–6000 / plus de 6000 pieds. Ne pas modifier les proportions. Vérifier les joints après 12–24 h."
+ ],
+ "canned-bread-butter-cucumber": [
+  "Concombres aigres-doux",
+  "6 lb de concombres à marinade, 8 tasses US d'oignons tranchés, ½ tasse de sel à conserves, 4 tasses de vinaigre à 5 %, 4½ tasses de sucre, 2 c. à soupe de graines de moutarde, 1½ c. à soupe de graines de céleri, 1 c. à soupe de curcuma.",
+  "Laver, couper les extrémités florales, trancher à 3/16 pouce ; mélanger aux oignons et au sel.|Couvrir de glace, réfrigérer 3–4 h et égoutter.|Faire bouillir le reste des ingrédients 10 min ; ajouter les légumes, ramener à ébullition, remplir avec le liquide en laissant ½ pouce d'espace libre.|Poser les couvercles et traiter à l'eau bouillante.",
+  "Pint ou quart : 10/15/20 min aux altitudes de 0–1000 / 1001–6000 / plus de 6000 pieds. Ne pas modifier les proportions. Vérifier les joints après 12–24 h."
+ ],
+ "canned-bread-butter-zucchini": [
+  "Courgettes aigres-douces",
+  "6 lb de courgettes fines (diamètre 1–1½ pouce), 8 tasses US d'oignons tranchés, ½ tasse de sel à conserves, 4 tasses de vinaigre à 5 %, 4½ tasses de sucre, 2 c. à soupe de graines de moutarde, 1½ c. à soupe de graines de céleri, 1 c. à soupe de curcuma.",
+  "Laver, couper les extrémités florales, trancher à 3/16 pouce ; mélanger aux oignons et au sel.|Couvrir de glace, réfrigérer 3–4 h et égoutter.|Faire bouillir le reste des ingrédients 10 min ; ajouter les légumes, ramener à ébullition, remplir avec le liquide en laissant ½ pouce d'espace libre.|Poser les couvercles et traiter à l'eau bouillante.",
+  "Pint ou quart : 10/15/20 min aux altitudes de 0–1000 / 1001–6000 / plus de 6000 pieds. Ne pas modifier les proportions. Vérifier les joints après 12–24 h."
+ ],
+ "canned-pickled-cauliflower": [
+  "Chou-fleur mariné en conserve",
+  "12 tasses US de bouquets de chou-fleur (1–2 pouces), 4 tasses de vinaigre à 5 %, 2 tasses de sucre, 2 tasses d'oignons tranchés, 1 tasse de poivron rouge en dés, 2 c. à soupe de graines de moutarde, 1 c. à soupe de graines de céleri, 1 c. à café de curcuma, 1 c. à café de flocons de piment fort ; sel pour blanchir.",
+  "Laver, parer et faire bouillir 3 min dans de l'eau avec 4 c. à café de sel à conserves par gallon US ; égoutter et refroidir.|Mijoter vinaigre, sucre, oignon, poivron rouge et épices 5 min.|Répartir oignon et poivron dans les bocaux ; ajouter légumes et marinade en laissant ½ pouce d'espace libre.|Poser les couvercles et traiter à l'eau bouillante.",
+  "Half-pint ou pint : 10/15/20 min aux altitudes de 0–1000 / 1001–6000 / plus de 6000 pieds. Ne pas modifier les proportions. Vérifier les joints après 12–24 h."
+ ],
+ "canned-pickled-brussels": [
+  "Choux de Bruxelles marinés en conserve",
+  "12 tasses US de petits choux de Bruxelles, 4 tasses de vinaigre à 5 %, 2 tasses de sucre, 2 tasses d'oignons tranchés, 1 tasse de poivron rouge en dés, 2 c. à soupe de graines de moutarde, 1 c. à soupe de graines de céleri, 1 c. à café de curcuma, 1 c. à café de flocons de piment fort ; sel pour blanchir.",
+  "Laver, parer et faire bouillir 4 min dans de l'eau avec 4 c. à café de sel à conserves par gallon US ; égoutter et refroidir.|Mijoter vinaigre, sucre, oignon, poivron rouge et épices 5 min.|Répartir oignon et poivron dans les bocaux ; ajouter légumes et marinade en laissant ½ pouce d'espace libre.|Poser les couvercles et traiter à l'eau bouillante.",
+  "Half-pint ou pint : 10/15/20 min aux altitudes de 0–1000 / 1001–6000 / plus de 6000 pieds. Ne pas modifier les proportions. Vérifier les joints après 12–24 h."
+ ],
+ "canned-pickled-okra": [
+  "Gombos marinés à l'aneth",
+  "7 lb de petits gombos, 6 petits piments forts, 4 c. à café de graines d'aneth, 8–9 gousses d'ail, ⅔ tasse US de sel à conserves, 6 tasses d'eau, 6 tasses de vinaigre à 5 %.",
+  "Laver et parer les gombos.|Mettre les gombos entiers et une gousse d'ail dans chaque bocal pint en laissant ½ pouce d'espace libre.|Faire bouillir le reste des ingrédients et remplir jusqu'à ½ pouce du bord.|Poser les couvercles et traiter à l'eau bouillante.",
+  "Pint : 10/15/20 min aux altitudes de 0–1000 / 1001–6000 / plus de 6000 pieds. Ne pas modifier les proportions. Vérifier les joints après 12–24 h."
+ ],
+ "canned-pickled-bell-peppers": [
+  "Poivrons doux marinés en conserve",
+  "7 lb de poivrons, 3½ tasses US de sucre, 3 tasses de vinaigre à 5 %, 3 tasses d'eau, 9 gousses d'ail, 4½ c. à café de sel à conserves.",
+  "Laver, épépiner et couper en lanières.|Faire bouillir sucre, vinaigre et eau 1 min ; ajouter les poivrons et ramener à ébullition.|Mettre ½ gousse d'ail et ¼ c. à café de sel par bocal half-pint stérile (doubler pour pint) ; remplir de poivrons et marinade avec ½ pouce d'espace libre.|Poser les couvercles et traiter à l'eau bouillante.",
+  "Half-pint ou pint : 5/10/15 min aux altitudes de 0–1000 / 1001–6000 / plus de 6000 pieds. Ne pas modifier les proportions. Vérifier les joints après 12–24 h."
+ ],
+ "canned-pickled-hot-peppers": [
+  "Piments forts marinés en conserve",
+  "4 lb de piments forts et 3 lb de poivrons doux ; 5 tasses US de vinaigre à 5 %, 1 tasse d'eau, 4 c. à café de sel à conserves, 2 c. à soupe de sucre, 2 gousses d'ail.",
+  "Porter des gants ; laver, inciser les petits piments 2–4 fois, couper les gros en quatre.|Faire cloquer la peau à 400 °F pendant 6–8 min, refroidir et peler ; aplatir les petits. Remplir les bocaux avec ½ pouce d'espace libre.|Mijoter le reste des ingrédients 10 min, retirer l'ail et verser la marinade chaude jusqu'à ½ pouce du bord.|Poser les couvercles et traiter à l'eau bouillante.",
+  "Half-pint ou pint : 10/15/20 min aux altitudes de 0–1000 / 1001–6000 / plus de 6000 pieds. Ne pas modifier les proportions. Vérifier les joints après 12–24 h."
+ ],
+ "crock-red-cabbage": [
+  "Chou rouge fermenté en jarre",
+  "500 g de chou rouge ; 2¼ c. à café US de sel à conserves ; barboteur, poids et pH-mètre.",
+  "Laver et émincer ou râper finement les ingrédients.|Malaxer avec le sel jusqu'à apparition du jus ; tasser dans un récipient alimentaire propre.|Maintenir sous la saumure avec un poids ; ajouter une saumure à 2 % (20 g de sel par litre d'eau) si nécessaire. Poser un barboteur ; conserver dans l'obscurité à 20–22 °C.|Surveiller pH et immersion ; généralement 3–4 semaines, prêt lorsque les bulles cessent et que le pH est ≤4,6.",
+  "Adaptation de la méthode générale de salage à sec, non testée séparément. Réfrigérer à ≤4 °C. Ne pas mettre en conserve. Jeter les lots moisis, visqueux ou putrides."
+ ],
+ "crock-cabbage-carrot": [
+  "Chou et carottes fermentés en jarre",
+  "450 g de chou, 50 g de carottes ; 2¼ c. à café US de sel à conserves ; barboteur, poids et pH-mètre.",
+  "Laver et émincer ou râper finement les ingrédients.|Malaxer avec le sel jusqu'à apparition du jus ; tasser dans un récipient alimentaire propre.|Maintenir sous la saumure avec un poids ; ajouter une saumure à 2 % (20 g de sel par litre d'eau) si nécessaire. Poser un barboteur ; conserver dans l'obscurité à 20–22 °C.|Surveiller pH et immersion ; généralement 3–4 semaines, prêt lorsque les bulles cessent et que le pH est ≤4,6.",
+  "Adaptation de la méthode générale de salage à sec, non testée séparément. Réfrigérer à ≤4 °C. Ne pas mettre en conserve. Jeter les lots moisis, visqueux ou putrides."
+ ],
+ "crock-cabbage-apple": [
+  "Chou et pommes fermentés en jarre",
+  "450 g de chou, 50 g de pommes sans trognon ; 2¼ c. à café US de sel à conserves ; barboteur, poids et pH-mètre.",
+  "Laver et émincer ou râper finement les ingrédients.|Malaxer avec le sel jusqu'à apparition du jus ; tasser dans un récipient alimentaire propre.|Maintenir sous la saumure avec un poids ; ajouter une saumure à 2 % (20 g de sel par litre d'eau) si nécessaire. Poser un barboteur ; conserver dans l'obscurité à 20–22 °C.|Surveiller pH et immersion ; généralement 3–4 semaines, prêt lorsque les bulles cessent et que le pH est ≤4,6.",
+  "Adaptation de la méthode générale de salage à sec, non testée séparément. Réfrigérer à ≤4 °C. Ne pas mettre en conserve. Jeter les lots moisis, visqueux ou putrides."
+ ],
+ "crock-cabbage-kohlrabi": [
+  "Chou et chou-rave fermentés en jarre",
+  "400 g de chou, 100 g de chou-rave ; 2¼ c. à café US de sel à conserves ; barboteur, poids et pH-mètre.",
+  "Laver et émincer ou râper finement les ingrédients.|Malaxer avec le sel jusqu'à apparition du jus ; tasser dans un récipient alimentaire propre.|Maintenir sous la saumure avec un poids ; ajouter une saumure à 2 % (20 g de sel par litre d'eau) si nécessaire. Poser un barboteur ; conserver dans l'obscurité à 20–22 °C.|Surveiller pH et immersion ; généralement 3–4 semaines, prêt lorsque les bulles cessent et que le pH est ≤4,6.",
+  "Adaptation de la méthode générale de salage à sec, non testée séparément. Réfrigérer à ≤4 °C. Ne pas mettre en conserve. Jeter les lots moisis, visqueux ou putrides."
+ ],
+ "fermented-grated-carrot": [
+  "Carottes râpées fermentées",
+  "500 g de carottes ; 2¼ c. à café US de sel à conserves ; barboteur, poids et pH-mètre.",
+  "Laver et émincer ou râper finement les ingrédients.|Malaxer avec le sel jusqu'à apparition du jus ; tasser dans un récipient alimentaire propre.|Maintenir sous la saumure avec un poids ; ajouter une saumure à 2 % (20 g de sel par litre d'eau) si nécessaire. Poser un barboteur ; conserver dans l'obscurité à 20–22 °C.|Surveiller pH et immersion ; généralement 3–4 semaines, prêt lorsque les bulles cessent et que le pH est ≤4,6.",
+  "Adaptation de la méthode générale de salage à sec, non testée séparément. Réfrigérer à ≤4 °C. Ne pas mettre en conserve. Jeter les lots moisis, visqueux ou putrides."
+ ],
+ "fermented-red-white-cabbage": [
+  "Choux rouge et blanc fermentés",
+  "250 g de chou blanc et 250 g de chou rouge ; 2¼ c. à café US de sel à conserves ; barboteur, poids et pH-mètre.",
+  "Laver et émincer ou râper finement les ingrédients.|Malaxer avec le sel jusqu'à apparition du jus ; tasser dans un récipient alimentaire propre.|Maintenir sous la saumure avec un poids ; ajouter une saumure à 2 % (20 g de sel par litre d'eau) si nécessaire. Poser un barboteur ; conserver dans l'obscurité à 20–22 °C.|Surveiller pH et immersion ; généralement 3–4 semaines, prêt lorsque les bulles cessent et que le pH est ≤4,6.",
+  "Adaptation de la méthode générale de salage à sec, non testée séparément. Réfrigérer à ≤4 °C. Ne pas mettre en conserve. Jeter les lots moisis, visqueux ou putrides."
+ ],
+ "fermented-turnip-carrot": [
+  "Navets et carottes fermentés",
+  "300 g de navets, 200 g de carottes ; 2¼ c. à café US de sel à conserves ; barboteur, poids et pH-mètre.",
+  "Laver et émincer ou râper finement les ingrédients.|Malaxer avec le sel jusqu'à apparition du jus ; tasser dans un récipient alimentaire propre.|Maintenir sous la saumure avec un poids ; ajouter une saumure à 2 % (20 g de sel par litre d'eau) si nécessaire. Poser un barboteur ; conserver dans l'obscurité à 20–22 °C.|Surveiller pH et immersion ; généralement 3–4 semaines, prêt lorsque les bulles cessent et que le pH est ≤4,6.",
+  "Adaptation de la méthode générale de salage à sec, non testée séparément. Réfrigérer à ≤4 °C. Ne pas mettre en conserve. Jeter les lots moisis, visqueux ou putrides."
+ ],
+ "fermented-cabbage-ginger": [
+  "Chou fermenté au gingembre",
+  "495 g de chou, 5 g de gingembre ; 2¼ c. à café US de sel à conserves ; barboteur, poids et pH-mètre.",
+  "Laver et émincer ou râper finement les ingrédients.|Malaxer avec le sel jusqu'à apparition du jus ; tasser dans un récipient alimentaire propre.|Maintenir sous la saumure avec un poids ; ajouter une saumure à 2 % (20 g de sel par litre d'eau) si nécessaire. Poser un barboteur ; conserver dans l'obscurité à 20–22 °C.|Surveiller pH et immersion ; généralement 3–4 semaines, prêt lorsque les bulles cessent et que le pH est ≤4,6.",
+  "Adaptation de la méthode générale de salage à sec, non testée séparément. Réfrigérer à ≤4 °C. Ne pas mettre en conserve. Jeter les lots moisis, visqueux ou putrides."
+ ],
+ "apricot-juice-wine": [
+  "Vin de jus d'abricots",
+  "4 l de jus d'abricots pasteurisé sans conservateurs ; levure œnologique et nutriment selon instructions ; sucre selon densimètre.",
+  "Désinfecter le matériel, vérifier acidité et densité ; ajuster selon la source, viser SG 1,085–1,090.|Ajouter levure et nutriment, poser le barboteur.|Surveiller densité et température propre à la levure ; soutirer selon la source.|Après confirmation de la fin de fermentation, soutirer et laisser mûrir jusqu'à clarification.",
+  "Réservé aux adultes. Adaptation d'une méthode générale, recette non testée séparément. Ne jamais fermer hermétiquement une fermentation active sans évacuation du gaz."
+ ],
+ "cranberry-juice-wine": [
+  "Vin de jus de canneberges",
+  "4 l de jus de canneberges pasteurisé sans conservateurs ; levure œnologique et nutriment selon instructions ; sucre selon densimètre.",
+  "Désinfecter le matériel, vérifier acidité et densité ; ajuster selon la source, viser SG 1,085–1,090.|Ajouter levure et nutriment, poser le barboteur.|Surveiller densité et température propre à la levure ; soutirer selon la source.|Après confirmation de la fin de fermentation, soutirer et laisser mûrir jusqu'à clarification.",
+  "Réservé aux adultes. Adaptation d'une méthode générale, recette non testée séparément. Ne jamais fermer hermétiquement une fermentation active sans évacuation du gaz."
+ ],
+ "plain-kombucha": [
+  "Kombucha au thé noir",
+  "1 gallon US d'eau filtrée, 4–8 sachets de thé noir, 1 tasse de sucre, 1–2 tasses de kombucha mature de démarrage, 1 SCOBY.",
+  "Infuser le thé 10 min, retirer les sachets, dissoudre le sucre et refroidir.|Ajouter le SCOBY et le liquide de démarrage dans un récipient alimentaire propre.|Couvrir d'un tissu propre ; fermenter à 18–26 °C pendant 7–14 jours, surveiller l'acidité.|Transférer dans des récipients propres et réfrigérer immédiatement sans carbonatation secondaire.",
+  "Peut contenir de l'alcool. Jeter le lot entier si de la moisissure apparaît. Conserver au réfrigérateur."
+ ],
+ "baechu-kimchi": [
+  "Kimchi de chou chinois",
+  "6–8 lb de chou chinois, 1½ tasse US de gros sel non iodé, 1 gallon + ½ tasse d'eau, 2 c. à soupe de farine de riz gluant, 1–10 gousses d'ail, 3 tranches de gingembre, 1 tasse de poudre de piment coréen, 1–1½ lb de daikon, 10 oignons verts ; poire asiatique et 1 c. à café de sauce de poisson facultatives.",
+  "Couper le chou en morceaux de 2 pouces, plonger dans ½ tasse de sel dissoute dans un gallon d'eau, égoutter ; frotter avec le reste du sel et laisser 3–6 h.|Rincer 3–4 fois et égoutter 30 min. Cuire la farine de riz dans ½ tasse d'eau, refroidir puis ajouter les épices et légumes en julienne.|Mélanger au chou, remplir un récipient propre aux deux tiers ; permettre l'évacuation du gaz.|Fermenter vers 20 °C pendant 1–2 jours ou au réfrigérateur 3–4 jours ; vérifier pH ≤4,6.",
+  "Réfrigérer à ≤4 °C ; de préférence consommer sous 2 semaines. Jeter si moisissure. Suivre la méthode complète de la source."
+ ],
+ "canned-asparagus": [
+  "Asperges marinées",
+  "10 lb d'asperges, 6 grosses gousses d'ail, 4½ tasses US chacune d'eau et de vinaigre à 5 %, ½ tasse de sel à conserves, 3 c. à café de graines d'aneth ; 6 petits piments forts facultatifs.",
+  "Laver et tailler les asperges à la taille des bocaux. Mettre une gousse d'ail dans chacun des six bocaux pint chauds à large ouverture.|Disposer les asperges, faire bouillir le reste des ingrédients, répartir les piments facultatifs et couvrir de marinade chaude avec ½ pouce d'espace libre.|Chasser les bulles, essuyer les bords, poser les couvercles et traiter à l'eau bouillante.",
+  "Pint : 10/15/20 min aux altitudes de 0–1000 / 1001–6000 / plus de 6000 pieds. Vérifier les joints après 12–24 h ; ne pas modifier les proportions."
+ ],
+ "canned-dilled-green-beans": [
+  "Haricots verts marinés à l'aneth",
+  "4 lb de haricots verts, 8–16 ombelles d'aneth, ½ tasse US de sel à conserves, 4 tasses de vinaigre à 5 %, 4 tasses d'eau ; 8 gousses d'ail et 1 c. à café de flocons de piment facultatifs.",
+  "Laver, parer et couper les haricots en longueurs de 4 pouces.|Mettre 1–2 ombelles d'aneth et une gousse d'ail facultative dans chaque bocal pint stérile ; disposer les haricots verticalement.|Faire bouillir eau, vinaigre, sel et flocons de piment ; verser avec ½ pouce d'espace libre, poser les couvercles et traiter à l'eau bouillante.",
+  "Pint : 5/10/15 min aux altitudes de 0–1000 / 1001–6000 / plus de 6000 pieds. Vérifier les joints après 12–24 h ; ne pas modifier les proportions."
+ ],
+ "canned-dilled-yellow-beans": [
+  "Haricots jaunes marinés à l'aneth",
+  "4 lb de haricots jaunes, 8–16 ombelles d'aneth, ½ tasse US de sel à conserves, 4 tasses de vinaigre à 5 %, 4 tasses d'eau ; 8 gousses d'ail et 1 c. à café de flocons de piment facultatifs.",
+  "Laver, parer et couper les haricots en longueurs de 4 pouces.|Mettre 1–2 ombelles d'aneth et une gousse d'ail facultative dans chaque bocal pint stérile ; disposer les haricots verticalement.|Faire bouillir eau, vinaigre, sel et flocons de piment ; verser avec ½ pouce d'espace libre, poser les couvercles et traiter à l'eau bouillante.",
+  "Pint : 5/10/15 min aux altitudes de 0–1000 / 1001–6000 / plus de 6000 pieds. Vérifier les joints après 12–24 h ; ne pas modifier les proportions."
+ ],
+ "canned-mixed-pickled-vegetables": [
+  "Assortiment de légumes marinés en conserve",
+  "4 lb de concombres, 2 lb de petits oignons, 4 tasses US de céleri, 2 tasses chacun de carottes, poivrons rouges et chou-fleur ; 5 tasses de vinaigre à 5 %, ¼ tasse de moutarde préparée, ½ tasse de sel à conserves, 3½ tasses de sucre, 3 c. à soupe de graines de céleri, 2 c. à soupe de graines de moutarde, ½ c. à café chacun de clous de girofle et curcuma.",
+  "Préparer les légumes aux dimensions de la source, mélanger et réfrigérer sous glace 3–4 h.|Faire bouillir vinaigre, moutarde, sel, sucre et épices ; égoutter les légumes, ajouter à la marinade et ramener lentement à ébullition.|Séparer les légumes et réserver le liquide. Remplir les bocaux pint stériles ou quart propres de légumes et de liquide avec ½ pouce d'espace libre.|Poser les couvercles et traiter à l'eau bouillante.",
+  "Pint : 5/10/15 min ; quart : 10/15/20 min aux altitudes de 0–1000 / 1001–6000 / plus de 6000 pieds. Vérifier les joints après 12–24 h ; ne pas modifier les proportions."
+ ],
+ "canned-three-bean-salad": [
+  "Salade marinée de trois légumineuses",
+  "1½ tasse US de haricots verts blanchis, 1½ tasse de haricots rouges en conserve égouttés, 1 tasse de pois chiches en conserve égouttés, ½ tasse chacun d'oignon, céleri, poivron vert et vinaigre à 5 %, ¼ tasse de jus de citron en bouteille, ¾ tasse de sucre, ¼ tasse d'huile, ½ c. à café de sel à conserves, 1¼ tasse d'eau.",
+  "Couper les haricots verts en morceaux de 1–2 pouces, blanchir 3 min et refroidir ; rincer et égoutter les haricots rouges.|Faire bouillir vinaigre, jus de citron, sucre et eau ; retirer du feu et ajouter huile et sel.|Ajouter légumes et légumineuses, porter au frémissement ; mariner au réfrigérateur 12–14 h, puis porter à ébullition.|Remplir les bocaux propres de légumes et de liquide chaud avec ½ pouce d'espace libre ; traiter à l'eau bouillante.",
+  "Half-pint ou pint : 15/20/25 min aux altitudes de 0–1000 / 1001–6000 / plus de 6000 pieds. Vérifier les joints après 12–24 h ; ne pas modifier les proportions."
+ ],
+ "crock-cabbage-caraway": [
+  "Chou au carvi fermenté en jarre",
+  "500 g de chou, 1 c. à café de carvi ; 2 c. à café US de sel à conserves, poids, barboteur et pH-mètre.",
+  "Laver et émincer ou râper finement les légumes ; ajouter sel et épices indiquées.|Malaxer jusqu'à apparition du jus, tasser dans un récipient alimentaire propre.|Maintenir sous 1–2 pouces de saumure avec un poids ; ajouter une saumure à 2 % (20 g de sel par litre d'eau) si nécessaire.|Poser le barboteur et conserver dans l'obscurité à 20–22 °C, surveiller pH et immersion. Généralement 3–4 semaines : terminer seulement à pH ≤4,6 et après cessation des bulles.",
+  "Adaptation des recommandations générales UMN, non testée séparément. Réfrigérer à ≤4 °C ; ne pas mettre en conserve. Jeter les lots moisis, visqueux ou putrides."
+ ],
+ "crock-cabbage-dill": [
+  "Chou à l'aneth fermenté en jarre",
+  "500 g de chou, 1 c. à café de graines d'aneth ; 2 c. à café US de sel à conserves, poids, barboteur et pH-mètre.",
+  "Laver et émincer ou râper finement les légumes ; ajouter sel et épices indiquées.|Malaxer jusqu'à apparition du jus, tasser dans un récipient alimentaire propre.|Maintenir sous 1–2 pouces de saumure avec un poids ; ajouter une saumure à 2 % (20 g de sel par litre d'eau) si nécessaire.|Poser le barboteur et conserver dans l'obscurité à 20–22 °C, surveiller pH et immersion. Généralement 3–4 semaines : terminer seulement à pH ≤4,6 et après cessation des bulles.",
+  "Adaptation des recommandations générales UMN, non testée séparément. Réfrigérer à ≤4 °C ; ne pas mettre en conserve. Jeter les lots moisis, visqueux ou putrides."
+ ],
+ "crock-cabbage-juniper": [
+  "Chou au genièvre fermenté en jarre",
+  "500 g de chou, 3 baies de genièvre alimentaires ; 2 c. à café US de sel à conserves, poids, barboteur et pH-mètre.",
+  "Laver et émincer ou râper finement les légumes ; ajouter sel et épices indiquées.|Malaxer jusqu'à apparition du jus, tasser dans un récipient alimentaire propre.|Maintenir sous 1–2 pouces de saumure avec un poids ; ajouter une saumure à 2 % (20 g de sel par litre d'eau) si nécessaire.|Poser le barboteur et conserver dans l'obscurité à 20–22 °C, surveiller pH et immersion. Généralement 3–4 semaines : terminer seulement à pH ≤4,6 et après cessation des bulles.",
+  "Adaptation des recommandations générales UMN, non testée séparément. Réfrigérer à ≤4 °C ; ne pas mettre en conserve. Jeter les lots moisis, visqueux ou putrides."
+ ],
+ "crock-cabbage-mustard": [
+  "Chou à la moutarde fermenté en jarre",
+  "500 g de chou, 1 c. à café de graines de moutarde ; 2 c. à café US de sel à conserves, poids, barboteur et pH-mètre.",
+  "Laver et émincer ou râper finement les légumes ; ajouter sel et épices indiquées.|Malaxer jusqu'à apparition du jus, tasser dans un récipient alimentaire propre.|Maintenir sous 1–2 pouces de saumure avec un poids ; ajouter une saumure à 2 % (20 g de sel par litre d'eau) si nécessaire.|Poser le barboteur et conserver dans l'obscurité à 20–22 °C, surveiller pH et immersion. Généralement 3–4 semaines : terminer seulement à pH ≤4,6 et après cessation des bulles.",
+  "Adaptation des recommandations générales UMN, non testée séparément. Réfrigérer à ≤4 °C ; ne pas mettre en conserve. Jeter les lots moisis, visqueux ou putrides."
+ ],
+ "crock-cabbage-coriander": [
+  "Chou à la coriandre fermenté en jarre",
+  "500 g de chou, 1 c. à café de graines de coriandre ; 2 c. à café US de sel à conserves, poids, barboteur et pH-mètre.",
+  "Laver et émincer ou râper finement les légumes ; ajouter sel et épices indiquées.|Malaxer jusqu'à apparition du jus, tasser dans un récipient alimentaire propre.|Maintenir sous 1–2 pouces de saumure avec un poids ; ajouter une saumure à 2 % (20 g de sel par litre d'eau) si nécessaire.|Poser le barboteur et conserver dans l'obscurité à 20–22 °C, surveiller pH et immersion. Généralement 3–4 semaines : terminer seulement à pH ≤4,6 et après cessation des bulles.",
+  "Adaptation des recommandations générales UMN, non testée séparément. Réfrigérer à ≤4 °C ; ne pas mettre en conserve. Jeter les lots moisis, visqueux ou putrides."
+ ],
+ "fermented-kohlrabi-carrot": [
+  "Chou-rave et carottes fermentés",
+  "300 g de chou-rave, 200 g de carottes ; 2 c. à café US de sel à conserves, poids, barboteur et pH-mètre.",
+  "Laver et émincer ou râper finement les légumes ; ajouter sel et épices indiquées.|Malaxer jusqu'à apparition du jus, tasser dans un récipient alimentaire propre.|Maintenir sous 1–2 pouces de saumure avec un poids ; ajouter une saumure à 2 % (20 g de sel par litre d'eau) si nécessaire.|Poser le barboteur et conserver dans l'obscurité à 20–22 °C, surveiller pH et immersion. Généralement 3–4 semaines : terminer seulement à pH ≤4,6 et après cessation des bulles.",
+  "Adaptation des recommandations générales UMN, non testée séparément. Réfrigérer à ≤4 °C ; ne pas mettre en conserve. Jeter les lots moisis, visqueux ou putrides."
+ ],
+ "fermented-red-cabbage-beet": [
+  "Chou rouge et betteraves fermentés",
+  "450 g de chou rouge, 50 g de betteraves ; 2 c. à café US de sel à conserves, poids, barboteur et pH-mètre.",
+  "Laver et émincer ou râper finement les légumes ; ajouter sel et épices indiquées.|Malaxer jusqu'à apparition du jus, tasser dans un récipient alimentaire propre.|Maintenir sous 1–2 pouces de saumure avec un poids ; ajouter une saumure à 2 % (20 g de sel par litre d'eau) si nécessaire.|Poser le barboteur et conserver dans l'obscurité à 20–22 °C, surveiller pH et immersion. Généralement 3–4 semaines : terminer seulement à pH ≤4,6 et après cessation des bulles.",
+  "Adaptation des recommandations générales UMN, non testée séparément. Réfrigérer à ≤4 °C ; ne pas mettre en conserve. Jeter les lots moisis, visqueux ou putrides."
+ ],
+ "fermented-carrot-ginger": [
+  "Carottes fermentées au gingembre",
+  "495 g de carottes, 5 g de gingembre ; 2 c. à café US de sel à conserves, poids, barboteur et pH-mètre.",
+  "Laver et émincer ou râper finement les légumes ; ajouter sel et épices indiquées.|Malaxer jusqu'à apparition du jus, tasser dans un récipient alimentaire propre.|Maintenir sous 1–2 pouces de saumure avec un poids ; ajouter une saumure à 2 % (20 g de sel par litre d'eau) si nécessaire.|Poser le barboteur et conserver dans l'obscurité à 20–22 °C, surveiller pH et immersion. Généralement 3–4 semaines : terminer seulement à pH ≤4,6 et après cessation des bulles.",
+  "Adaptation des recommandations générales UMN, non testée séparément. Réfrigérer à ≤4 °C ; ne pas mettre en conserve. Jeter les lots moisis, visqueux ou putrides."
+ ],
+ "fermented-cabbage-radish": [
+  "Chou et radis fermentés",
+  "400 g de chou, 100 g de radis ; 2 c. à café US de sel à conserves, poids, barboteur et pH-mètre.",
+  "Laver et émincer ou râper finement les légumes ; ajouter sel et épices indiquées.|Malaxer jusqu'à apparition du jus, tasser dans un récipient alimentaire propre.|Maintenir sous 1–2 pouces de saumure avec un poids ; ajouter une saumure à 2 % (20 g de sel par litre d'eau) si nécessaire.|Poser le barboteur et conserver dans l'obscurité à 20–22 °C, surveiller pH et immersion. Généralement 3–4 semaines : terminer seulement à pH ≤4,6 et après cessation des bulles.",
+  "Adaptation des recommandations générales UMN, non testée séparément. Réfrigérer à ≤4 °C ; ne pas mettre en conserve. Jeter les lots moisis, visqueux ou putrides."
+ ],
+ "redcurrant-juice-wine": [
+  "Vin de jus de groseilles rouges",
+  "4 l de jus de groseilles rouges pasteurisé sans conservateurs ; levure œnologique et nutriment selon instructions ; sucre selon densimètre.",
+  "Désinfecter le matériel, vérifier acidité et densité ; ajuster selon la source, viser SG 1,085–1,090.|Ajouter levure et nutriment, poser le barboteur.|Surveiller densité et température propre à la levure ; soutirer selon la source.|Après confirmation de la fin de fermentation, soutirer et laisser mûrir jusqu'à clarification.",
+  "Réservé aux adultes. Adaptation d'une méthode générale, non testée séparément. Embouteiller uniquement après confirmation de la fin de fermentation ; ne jamais fermer hermétiquement une fermentation active."
+ ],
+ "gooseberry-juice-wine": [
+  "Vin de jus de groseilles à maquereau",
+  "4 l de jus de groseilles à maquereau pasteurisé sans conservateurs ; levure œnologique et nutriment selon instructions ; sucre selon densimètre.",
+  "Désinfecter le matériel, vérifier acidité et densité ; ajuster selon la source, viser SG 1,085–1,090.|Ajouter levure et nutriment, poser le barboteur.|Surveiller densité et température propre à la levure ; soutirer selon la source.|Après confirmation de la fin de fermentation, soutirer et laisser mûrir jusqu'à clarification.",
+  "Réservé aux adultes. Adaptation d'une méthode générale, non testée séparément. Embouteiller uniquement après confirmation de la fin de fermentation ; ne jamais fermer hermétiquement une fermentation active."
+ ],
+ "pineapple-juice-wine": [
+  "Vin de jus d'ananas",
+  "4 l de jus d'ananas pasteurisé sans conservateurs ; levure œnologique et nutriment selon instructions ; sucre selon densimètre.",
+  "Désinfecter le matériel, vérifier acidité et densité ; ajuster selon la source, viser SG 1,085–1,090.|Ajouter levure et nutriment, poser le barboteur.|Surveiller densité et température propre à la levure ; soutirer selon la source.|Après confirmation de la fin de fermentation, soutirer et laisser mûrir jusqu'à clarification.",
+  "Réservé aux adultes. Adaptation d'une méthode générale, non testée séparément. Embouteiller uniquement après confirmation de la fin de fermentation ; ne jamais fermer hermétiquement une fermentation active."
+ ],
+ "traditional-still-mead": [
+  "Hydromel traditionnel non pétillant",
+  "14 lb de miel, 4 gallons US d'eau, deux sachets de 5 g de levure Champagne, ½ c. à café de nutriment de levure (ou dose du produit).",
+  "Mélanger miel et eau, maintenir à 71 °C pendant 20 min ; refroidir à la température d'ensemencement.|Désinfecter le fermenteur, ajouter nutriment et levure préparée ; poser un barboteur et surveiller la densité.|Soutirer selon besoin ; après fermentation, clarifier et laisser mûrir 3–4 mois.|Embouteiller seulement après confirmation de la fin ; ne pas ajouter de sucre pour gazéifier.",
+  "Réservé aux adultes. Ne jamais fermer hermétiquement une fermentation active ; degré alcoolique selon densités initiale et finale."
+ ],
+ "kombucha-ginger-serving": [
+  "Kombucha au gingembre",
+  "250 ml de kombucha prêt et refroidi, 5 g de gingembre frais, 1 c. à café de miel, glace.",
+  "Laver les ingrédients frais, couper ou écraser.|Mélanger au kombucha prêt dans un verre propre.|Servir sur glace. Ne pas laisser en fermentation secondaire.",
+  "Boire immédiatement ou réfrigérer à ≤4 °C jusqu'à 2 jours. Peut contenir de l'alcool ; ne pas fermer hermétiquement pour gazéifier."
+ ],
+ "kombucha-strawberry-basil": [
+  "Kombucha fraises-basilic",
+  "250 ml de kombucha prêt et refroidi, 50 g de fraises, 3 feuilles de basilic, glace.",
+  "Laver les ingrédients frais, couper ou écraser.|Mélanger au kombucha prêt dans un verre propre.|Servir sur glace. Ne pas laisser en fermentation secondaire.",
+  "Boire immédiatement ou réfrigérer à ≤4 °C jusqu'à 2 jours. Peut contenir de l'alcool ; ne pas fermer hermétiquement pour gazéifier."
+ ],
+ "green-tomato-relish": [
+  "Relish de tomates vertes",
+  "10 lb de tomates vertes, 1½ lb chacun de poivrons rouges et verts, 2 lb d'oignons, ½ tasse US de sel à conserves, 4 tasses d'eau, 4 tasses de sucre, 4 tasses de vinaigre à 5 %, ⅓ tasse de moutarde jaune préparée, 2 c. à soupe de fécule de maïs.",
+  "Hacher les légumes ; couvrir de sel dissous dans l'eau.|Porter à ébullition, mijoter 5 min et égoutter.|Ajouter le reste des ingrédients et faire bouillir doucement 5 min.|Remplir les bocaux pint stériles avec ½ pouce d'espace libre.|Poser les couvercles et traiter au bain d'eau bouillante.",
+  "Pint : 5/10/15 min aux altitudes de 0–1000 / 1001–6000 / plus de 6000 pieds. Lire la recette complète de la source avant de commencer ; ne pas modifier les proportions. Vérifier les joints."
+ ],
+ "cucumber-relish": [
+  "Relish de concombres",
+  "12 tasses US de concombres hachés, 3 tasses chacun de poivrons rouges et verts, 1 tasse d'oignon, ¾ tasse de sel à conserves, 4 tasses de glace, 8 tasses d'eau, 2 tasses de sucre, 4 c. à café chacun de graines de moutarde, curcuma, piment de la Jamaïque et clous de girofle, 6 tasses de vinaigre blanc à 5 %.",
+  "Tremper les légumes dans eau, sel et glace 4 h ; égoutter, couvrir d'eau glacée fraîche 1 h et égoutter de nouveau.|Faire bouillir vinaigre et sucre avec les épices en sachet ; verser sur les légumes et réfrigérer 24 h.|Refaire bouillir et remplir les bocaux propres à chaud avec ½ pouce d'espace libre.|Poser les couvercles et traiter au bain d'eau bouillante.",
+  "Half-pint/pint : 10/15/20 min aux altitudes de 0–1000 / 1001–6000 / plus de 6000 pieds. Lire la recette complète de la source avant de commencer ; ne pas modifier les proportions. Vérifier les joints."
+ ],
+ "corn-relish": [
+  "Relish de maïs mariné",
+  "10 tasses US de grains de maïs, 2½ tasses chacun de poivrons rouges, verts et céleri, 1¼ tasse d'oignon, 1¾ tasse de sucre, 5 tasses de vinaigre à 5 %, 2½ c. à soupe de sel à conserves, 2½ c. à café de graines de céleri, 2½ c. à soupe de moutarde sèche, 1¼ c. à café de curcuma.",
+  "Faire bouillir les épis 5 min, refroidir et détacher les grains.|Mijoter les légumes hachés sauf le maïs avec vinaigre, sucre, sel et graines de céleri 5 min.|Mélanger moutarde et curcuma à ½ tasse du mélange chaud, remettre avec le maïs et mijoter 5 min.|Remplir à chaud avec ½ pouce d'espace libre.|Poser les couvercles et traiter au bain d'eau bouillante.",
+  "Half-pint/pint : 15/20/25 min aux altitudes de 0–1000 / 1001–6000 / plus de 6000 pieds. Lire la recette complète de la source avant de commencer ; ne pas modifier les proportions. Vérifier les joints."
+ ],
+ "sweet-green-tomatoes": [
+  "Tomates vertes aigres-douces",
+  "10–11 lb de tomates vertes (16 tasses US tranchées), 2 tasses d'oignon tranché, ¼ tasse de sel à conserves, 3 tasses de sucre brun, 4 tasses de vinaigre à 5 %, 1 c. à soupe chacun de graines de moutarde, piment de la Jamaïque, graines de céleri et clous de girofle.",
+  "Trancher tomates et oignon ; saler 4–6 h et égoutter.|Dissoudre le sucre dans le vinaigre, ajouter les épices en sachet et les légumes ; ajouter seulement un minimum d'eau pour couvrir si nécessaire.|Mijoter 30 min jusqu'à ce que les tomates soient translucides ; retirer les épices.|Remplir de tomates et marinade chaudes avec ½ pouce d'espace libre.|Poser les couvercles et traiter au bain d'eau bouillante.",
+  "Pint : 10/15/20 ; quart : 15/20/25 min aux altitudes de 0–1000 / 1001–6000 / plus de 6000 pieds. Lire la recette complète de la source avant de commencer ; ne pas modifier les proportions. Vérifier les joints."
+ ],
+ "crock-garlic-dill": [
+  "Cornichons fermentés à l'ail et à l'aneth",
+  "Par récipient de 1 gallon US : 4 lb de concombres, 8 tasses d'eau, ½ tasse de sel à conserves, ¼ tasse de vinaigre à 5 %, 2 c. à soupe de graines d'aneth, 2 gousses d'ail.",
+  "Laver les concombres, couper 1/16 pouce à l'extrémité florale.|Disposer la moitié de l'aneth, les concombres et les autres aromates.|Dissoudre le sel dans l'eau et le vinaigre ; couvrir de saumure et maintenir avec un poids alimentaire.|Fermenter à 21–24 °C pendant 3–4 semaines, contrôler plusieurs fois par semaine.",
+  "Variante avec aromates facultatifs de la source. Ne pas modifier la saumure. Réfrigérer les cornichons prêts ; jeter ceux qui sont mous, visqueux ou malodorants."
+ ],
+ "crock-garlic-hot-dill": [
+  "Cornichons fermentés à l'ail et au piment",
+  "Par récipient de 1 gallon US : 4 lb de concombres, 8 tasses d'eau, ½ tasse de sel à conserves, ¼ tasse de vinaigre à 5 %, 2 c. à soupe de graines d'aneth, 2 gousses d'ail, 2 piments forts séchés.",
+  "Laver les concombres, couper 1/16 pouce à l'extrémité florale.|Disposer la moitié de l'aneth, les concombres et les autres aromates.|Dissoudre le sel dans l'eau et le vinaigre ; couvrir de saumure et maintenir avec un poids alimentaire.|Fermenter à 21–24 °C pendant 3–4 semaines, contrôler plusieurs fois par semaine.",
+  "Variante avec aromates facultatifs de la source. Ne pas modifier la saumure. Réfrigérer les cornichons prêts ; jeter ceux qui sont mous, visqueux ou malodorants."
+ ],
+ "crock-garlic-spiced-dill": [
+  "Cornichons fermentés à l'ail et aux épices",
+  "Par récipient de 1 gallon US : 4 lb de concombres, 8 tasses d'eau, ½ tasse de sel à conserves, ¼ tasse de vinaigre à 5 %, 2 c. à soupe de graines d'aneth, 2 gousses d'ail, 2 c. à café d'épices à marinade entières.",
+  "Laver les concombres, couper 1/16 pouce à l'extrémité florale.|Disposer la moitié de l'aneth, les concombres et les autres aromates.|Dissoudre le sel dans l'eau et le vinaigre ; couvrir de saumure et maintenir avec un poids alimentaire.|Fermenter à 21–24 °C pendant 3–4 semaines, contrôler plusieurs fois par semaine.",
+  "Variante avec aromates facultatifs de la source. Ne pas modifier la saumure. Réfrigérer les cornichons prêts ; jeter ceux qui sont mous, visqueux ou malodorants."
+ ],
+ "crock-hot-spiced-dill": [
+  "Cornichons fermentés au piment et aux épices",
+  "Par récipient de 1 gallon US : 4 lb de concombres, 8 tasses d'eau, ½ tasse de sel à conserves, ¼ tasse de vinaigre à 5 %, 2 c. à soupe de graines d'aneth, 2 piments forts séchés, 2 c. à café d'épices à marinade entières.",
+  "Laver les concombres, couper 1/16 pouce à l'extrémité florale.|Disposer la moitié de l'aneth, les concombres et les autres aromates.|Dissoudre le sel dans l'eau et le vinaigre ; couvrir de saumure et maintenir avec un poids alimentaire.|Fermenter à 21–24 °C pendant 3–4 semaines, contrôler plusieurs fois par semaine.",
+  "Variante avec aromates facultatifs de la source. Ne pas modifier la saumure. Réfrigérer les cornichons prêts ; jeter ceux qui sont mous, visqueux ou malodorants."
+ ],
+ "crock-full-spice-dill": [
+  "Cornichons fermentés aux trois aromates",
+  "Par récipient de 1 gallon US : 4 lb de concombres, 8 tasses d'eau, ½ tasse de sel à conserves, ¼ tasse de vinaigre à 5 %, 2 c. à soupe de graines d'aneth, 2 gousses d'ail, 2 piments forts séchés, 2 c. à café d'épices à marinade entières.",
+  "Laver les concombres, couper 1/16 pouce à l'extrémité florale.|Disposer la moitié de l'aneth, les concombres et les autres aromates.|Dissoudre le sel dans l'eau et le vinaigre ; couvrir de saumure et maintenir avec un poids alimentaire.|Fermenter à 21–24 °C pendant 3–4 semaines, contrôler plusieurs fois par semaine.",
+  "Variante avec aromates facultatifs de la source. Ne pas modifier la saumure. Réfrigérer les cornichons prêts ; jeter ceux qui sont mous, visqueux ou malodorants."
+ ],
+ "fermented-cabbage-fennel": [
+  "Chou et fenouil fermentés",
+  "2 kg de chou, 270 g de fenouil ; 3 c. à soupe US de sel à conserves, barboteur, poids et pH-mètre.",
+  "Laver et émincer finement les ingrédients.|Malaxer avec le sel jusqu'à apparition du jus ; tasser dans un récipient alimentaire propre.|Maintenir sous saumure avec un poids, ajouter une saumure à 2 % si nécessaire. Poser le barboteur et maintenir à 20–22 °C.|Surveiller pH et immersion ; généralement 3–4 semaines. Réfrigérer lorsque les bulles cessent et que le pH est ≤4,6.",
+  "Adaptation d'une méthode générale, non testée séparément ; utiliser les recettes testées de la source pour une formulation validée. Ne pas mettre en conserve ; conserver à ≤4 °C. Jeter les lots altérés."
+ ],
+ "fermented-cabbage-daikon": [
+  "Chou et daikon fermentés",
+  "2 kg de chou, 270 g de daikon ; 3 c. à soupe US de sel à conserves, barboteur, poids et pH-mètre.",
+  "Laver et émincer finement les ingrédients.|Malaxer avec le sel jusqu'à apparition du jus ; tasser dans un récipient alimentaire propre.|Maintenir sous saumure avec un poids, ajouter une saumure à 2 % si nécessaire. Poser le barboteur et maintenir à 20–22 °C.|Surveiller pH et immersion ; généralement 3–4 semaines. Réfrigérer lorsque les bulles cessent et que le pH est ≤4,6.",
+  "Adaptation d'une méthode générale, non testée séparément ; utiliser les recettes testées de la source pour une formulation validée. Ne pas mettre en conserve ; conserver à ≤4 °C. Jeter les lots altérés."
+ ],
+ "fermented-carrot-beet": [
+  "Carottes et betteraves fermentées",
+  "1,8 kg de carottes, 470 g de betteraves ; 3 c. à soupe US de sel à conserves, barboteur, poids et pH-mètre.",
+  "Laver et émincer finement les ingrédients.|Malaxer avec le sel jusqu'à apparition du jus ; tasser dans un récipient alimentaire propre.|Maintenir sous saumure avec un poids, ajouter une saumure à 2 % si nécessaire. Poser le barboteur et maintenir à 20–22 °C.|Surveiller pH et immersion ; généralement 3–4 semaines. Réfrigérer lorsque les bulles cessent et que le pH est ≤4,6.",
+  "Adaptation d'une méthode générale, non testée séparément ; utiliser les recettes testées de la source pour une formulation validée. Ne pas mettre en conserve ; conserver à ≤4 °C. Jeter les lots altérés."
+ ],
+ "fermented-red-cabbage-apple": [
+  "Chou rouge et pommes fermentés",
+  "2 kg de chou rouge, 270 g de pommes sans trognon ; 3 c. à soupe US de sel à conserves, barboteur, poids et pH-mètre.",
+  "Laver et émincer finement les ingrédients.|Malaxer avec le sel jusqu'à apparition du jus ; tasser dans un récipient alimentaire propre.|Maintenir sous saumure avec un poids, ajouter une saumure à 2 % si nécessaire. Poser le barboteur et maintenir à 20–22 °C.|Surveiller pH et immersion ; généralement 3–4 semaines. Réfrigérer lorsque les bulles cessent et que le pH est ≤4,6.",
+  "Adaptation d'une méthode générale, non testée séparément ; utiliser les recettes testées de la source pour une formulation validée. Ne pas mettre en conserve ; conserver à ≤4 °C. Jeter les lots altérés."
+ ],
+ "pomegranate-juice-wine": [
+  "Vin de jus de grenade",
+  "4 l de jus de grenade pasteurisé sans conservateurs ; levure œnologique et nutriment selon instructions ; sucre selon densimètre.",
+  "Désinfecter le matériel ; mesurer densité et acidité, ajuster selon la source.|Ajouter levure et nutriment ; poser le barboteur.|Surveiller densité et température propre à la levure ; soutirer selon la source.|Après confirmation de la fin de fermentation, soutirer et laisser mûrir jusqu'à clarification.",
+  "Réservé aux adultes. Adaptation d'une méthode générale, non testée séparément. Embouteiller uniquement après confirmation de la fin de fermentation ; ne jamais fermer hermétiquement une fermentation active."
+ ],
+ "quince-juice-wine": [
+  "Vin de jus de coings",
+  "4 l de jus de coings pasteurisé sans conservateurs ; levure œnologique et nutriment selon instructions ; sucre selon densimètre.",
+  "Désinfecter le matériel ; mesurer densité et acidité, ajuster selon la source.|Ajouter levure et nutriment ; poser le barboteur.|Surveiller densité et température propre à la levure ; soutirer selon la source.|Après confirmation de la fin de fermentation, soutirer et laisser mûrir jusqu'à clarification.",
+  "Réservé aux adultes. Adaptation d'une méthode générale, non testée séparément. Embouteiller uniquement après confirmation de la fin de fermentation ; ne jamais fermer hermétiquement une fermentation active."
+ ],
+ "mulberry-juice-wine": [
+  "Vin de jus de mûres de mûrier",
+  "4 l de jus de mûres de mûrier pasteurisé sans conservateurs ; levure œnologique et nutriment selon instructions ; sucre selon densimètre.",
+  "Désinfecter le matériel ; mesurer densité et acidité, ajuster selon la source.|Ajouter levure et nutriment ; poser le barboteur.|Surveiller densité et température propre à la levure ; soutirer selon la source.|Après confirmation de la fin de fermentation, soutirer et laisser mûrir jusqu'à clarification.",
+  "Réservé aux adultes. Adaptation d'une méthode générale, non testée séparément. Embouteiller uniquement après confirmation de la fin de fermentation ; ne jamais fermer hermétiquement une fermentation active."
+ ],
+ "milk-kefir": [
+  "Kéfir de lait maison",
+  "2 tasses US de lait pasteurisé (non UHT), 2 c. à soupe de grains actifs de kéfir de lait.",
+  "Se laver les mains et désinfecter le matériel.|Mélanger grains et lait dans un bocal propre ; couvrir d'un tissu propre.|Garder dans l'obscurité à 18–29 °C pendant 18–24 h ; vérifier le pH 4,0–4,5.|Filtrer dans un récipient propre et réfrigérer immédiatement.",
+  "Conserver à ≤4 °C ; consommer sous 3 jours. Jeter si l'acidité cible n'est pas atteinte en 24 h ou si de la moisissure apparaît."
+ ],
+ "kvass-mint-serving": [
+  "Kvas de pain à la menthe",
+  "250 ml de kvas de pain prêt, 3 feuilles de menthe, 10 ml de jus de citron.",
+  "Préparer les ajouts et laver les ingrédients frais.|Mélanger avec la boisson prête et refroidie.|Servir immédiatement ; ne pas laisser en fermentation secondaire.",
+  "Recette de service, pas de préparation du ferment. Ne pas fermer hermétiquement pour gazéifier ; peut contenir de l'alcool. Réfrigérer à ≤4 °C jusqu'à 24 h."
+ ],
+ "kefir-berry-serving": [
+  "Kéfir aux baies",
+  "250 ml de kéfir prêt, 50 g de baies lavées.",
+  "Préparer les ajouts et laver les ingrédients frais.|Mélanger avec la boisson prête et refroidie.|Servir immédiatement ; ne pas laisser en fermentation secondaire.",
+  "Recette de service, pas de préparation du ferment. Ne pas fermer hermétiquement pour gazéifier ; peut contenir de l'alcool. Réfrigérer à ≤4 °C jusqu'à 24 h."
+ ],
+ "kombucha-lemon-serving": [
+  "Kombucha au citron",
+  "250 ml de kombucha prêt, 10 ml de jus de citron, 2 feuilles de menthe.",
+  "Préparer les ajouts et laver les ingrédients frais.|Mélanger avec la boisson prête et refroidie.|Servir immédiatement ; ne pas laisser en fermentation secondaire.",
+  "Recette de service, pas de préparation du ferment. Ne pas fermer hermétiquement pour gazéifier ; peut contenir de l'alcool. Réfrigérer à ≤4 °C jusqu'à 24 h."
  ]
 };
