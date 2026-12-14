@@ -1,4 +1,4 @@
-/* Polish translations: 140 of 200 recipes. */
+/* Complete Polish translation: 200 recipes. */
 window.SUNLIGHT_PRESERVES_PL={
  "canned-dill": [
   "Ogórki konserwowe z koprem",
@@ -839,5 +839,365 @@ window.SUNLIGHT_PRESERVES_PL={
   "250 g żurawiny, 500 ml wódki spożywczej 40%, 30 g cukru.",
   "Umyj owoce, pokrój lub rozgnieć.|Włóż do czystego słoika z wódką i cukrem.|Przechowuj w lodówce 7 dni, okresowo mieszając.|Przecedź do czystej butelki.",
   "Tylko dla pełnoletnich. Przechowuj w lodówce; nie do długotrwałego przechowywania. Końcowa zawartość alkoholu nieznana."
+ ],
+ "canned-pickled-carrots": [
+  "Marynowana marchew na zimę",
+  "2¾ funta obranej marchwi; 5½ szklanki amerykańskiej octu 5%, 1 szklanka wody, 2 szklanki cukru, 2 łyżeczki soli do przetworów, 8 łyżeczek gorczycy, 4 łyżeczki nasion selera.",
+  "Pokrój umytą marchew w krążki ½ cala.|Gotuj ocet, wodę, cukier i sól 3 min; dodaj marchew i gotuj około 10 min.|Do każdego gorącego słoika pint włóż 2 łyżeczki gorczycy i 1 łyżeczkę nasion selera; marchew ułóż do 1 cala od brzegu, zalewę do ½ cala.|Załóż pokrywki do przetworów i pasteryzuj we wrzątku.",
+  "Pint: 15/20/25 min na wysokości 0–1000 / 1001–6000 / powyżej 6000 stóp. Nie zmieniaj proporcji. Sprawdź szczelność po 12–24 godz."
+ ],
+ "canned-bread-butter-cucumber": [
+  "Ogórki słodko-kwaśne",
+  "6 funtów ogórków do przetworów, 8 szklanek amerykańskich pokrojonej cebuli, ½ szklanki soli do przetworów, 4 szklanki octu 5%, 4½ szklanki cukru, 2 łyżki gorczycy, 1½ łyżki nasion selera, 1 łyżka kurkumy.",
+  "Umyj, odetnij końcówki od strony kwiatu, pokrój w plastry 3/16 cala; wymieszaj z cebulą i solą.|Przykryj lodem, schładzaj 3–4 godz., odcedź.|Gotuj pozostałe składniki 10 min; dodaj warzywa, ponownie zagotuj i napełnij słoiki wraz z zalewą, pozostawiając ½ cala wolnej przestrzeni.|Załóż pokrywki do przetworów i pasteryzuj we wrzątku.",
+  "Pint lub quart: 10/15/20 min na wysokości 0–1000 / 1001–6000 / powyżej 6000 stóp. Nie zmieniaj proporcji. Sprawdź szczelność po 12–24 godz."
+ ],
+ "canned-bread-butter-zucchini": [
+  "Cukinia słodko-kwaśna",
+  "6 funtów smukłej cukinii (średnica 1–1½ cala), 8 szklanek amerykańskich pokrojonej cebuli, ½ szklanki soli do przetworów, 4 szklanki octu 5%, 4½ szklanki cukru, 2 łyżki gorczycy, 1½ łyżki nasion selera, 1 łyżka kurkumy.",
+  "Umyj, odetnij końcówki od strony kwiatu, pokrój w plastry 3/16 cala; wymieszaj z cebulą i solą.|Przykryj lodem, schładzaj 3–4 godz., odcedź.|Gotuj pozostałe składniki 10 min; dodaj warzywa, ponownie zagotuj i napełnij słoiki wraz z zalewą, pozostawiając ½ cala wolnej przestrzeni.|Załóż pokrywki do przetworów i pasteryzuj we wrzątku.",
+  "Pint lub quart: 10/15/20 min na wysokości 0–1000 / 1001–6000 / powyżej 6000 stóp. Nie zmieniaj proporcji. Sprawdź szczelność po 12–24 godz."
+ ],
+ "canned-pickled-cauliflower": [
+  "Marynowany kalafior na zimę",
+  "12 szklanek amerykańskich różyczek kalafiora (1–2 cale), 4 szklanki octu 5%, 2 szklanki cukru, 2 szklanki pokrojonej cebuli, 1 szklanka czerwonej papryki w kostce, 2 łyżki gorczycy, 1 łyżka nasion selera, 1 łyżeczka kurkumy, 1 łyżeczka płatków ostrej papryki; sól do blanszowania.",
+  "Umyj, oczyść i gotuj 3 min w wodzie z 4 łyżeczkami soli do przetworów na galon amerykański; odcedź i ostudź.|Gotuj ocet, cukier, cebulę, czerwoną paprykę i przyprawy 5 min.|Rozdziel cebulę i paprykę do słoików; dodaj warzywa i zalewę, pozostaw ½ cala wolnej przestrzeni.|Załóż pokrywki do przetworów i pasteryzuj we wrzątku.",
+  "Half-pint lub pint: 10/15/20 min na wysokości 0–1000 / 1001–6000 / powyżej 6000 stóp. Nie zmieniaj proporcji. Sprawdź szczelność po 12–24 godz."
+ ],
+ "canned-pickled-brussels": [
+  "Marynowana brukselka na zimę",
+  "12 szklanek amerykańskich małych brukselek, 4 szklanki octu 5%, 2 szklanki cukru, 2 szklanki pokrojonej cebuli, 1 szklanka czerwonej papryki w kostce, 2 łyżki gorczycy, 1 łyżka nasion selera, 1 łyżeczka kurkumy, 1 łyżeczka płatków ostrej papryki; sól do blanszowania.",
+  "Umyj, oczyść i gotuj 4 min w wodzie z 4 łyżeczkami soli do przetworów na galon amerykański; odcedź i ostudź.|Gotuj ocet, cukier, cebulę, czerwoną paprykę i przyprawy 5 min.|Rozdziel cebulę i paprykę do słoików; dodaj warzywa i zalewę, pozostaw ½ cala wolnej przestrzeni.|Załóż pokrywki do przetworów i pasteryzuj we wrzątku.",
+  "Half-pint lub pint: 10/15/20 min na wysokości 0–1000 / 1001–6000 / powyżej 6000 stóp. Nie zmieniaj proporcji. Sprawdź szczelność po 12–24 godz."
+ ],
+ "canned-pickled-okra": [
+  "Marynowana okra z koprem",
+  "7 funtów małej okry, 6 małych ostrych papryczek, 4 łyżeczki nasion kopru, 8–9 ząbków czosnku, ⅔ szklanki amerykańskiej soli do przetworów, 6 szklanek wody, 6 szklanek octu 5%.",
+  "Umyj i oczyść okrę.|Ułóż całe strąki i ząbek czosnku w każdym słoiku pint, pozostaw ½ cala wolnej przestrzeni.|Zagotuj pozostałe składniki i zalej do ½ cala od brzegu.|Załóż pokrywki do przetworów i pasteryzuj we wrzątku.",
+  "Pint: 10/15/20 min na wysokości 0–1000 / 1001–6000 / powyżej 6000 stóp. Nie zmieniaj proporcji. Sprawdź szczelność po 12–24 godz."
+ ],
+ "canned-pickled-bell-peppers": [
+  "Marynowana słodka papryka na zimę",
+  "7 funtów słodkiej papryki, 3½ szklanki amerykańskiej cukru, 3 szklanki octu 5%, 3 szklanki wody, 9 ząbków czosnku, 4½ łyżeczki soli do przetworów.",
+  "Umyj paprykę, usuń gniazda nasienne i pokrój w paski.|Gotuj cukier, ocet i wodę 1 min; dodaj paprykę i ponownie zagotuj.|Do każdego sterylnego słoika half-pint włóż ½ ząbka czosnku i ¼ łyżeczki soli (podwójnie dla pint); dodaj paprykę i zalewę, pozostaw ½ cala wolnej przestrzeni.|Załóż pokrywki do przetworów i pasteryzuj we wrzątku.",
+  "Half-pint lub pint: 5/10/15 min na wysokości 0–1000 / 1001–6000 / powyżej 6000 stóp. Nie zmieniaj proporcji. Sprawdź szczelność po 12–24 godz."
+ ],
+ "canned-pickled-hot-peppers": [
+  "Marynowana ostra papryka na zimę",
+  "4 funty ostrej papryki i 3 funty słodkiej papryki; 5 szklanek amerykańskich octu 5%, 1 szklanka wody, 4 łyżeczki soli do przetworów, 2 łyżki cukru, 2 ząbki czosnku.",
+  "Załóż rękawiczki, umyj papryki; małe natnij 2–4 razy, duże pokrój na ćwiartki.|Opiekaj w 400°F przez 6–8 min do pojawienia się pęcherzy na skórce; ostudź i obierz, małe spłaszcz. Ułóż w słoikach, pozostaw ½ cala wolnej przestrzeni.|Gotuj pozostałe składniki 10 min, usuń czosnek, wlej gorącą zalewę do ½ cala od brzegu.|Załóż pokrywki do przetworów i pasteryzuj we wrzątku.",
+  "Half-pint lub pint: 10/15/20 min na wysokości 0–1000 / 1001–6000 / powyżej 6000 stóp. Nie zmieniaj proporcji. Sprawdź szczelność po 12–24 godz."
+ ],
+ "crock-red-cabbage": [
+  "Czerwona kapusta kiszona w kamionce",
+  "500 g czerwonej kapusty; 2¼ łyżeczki amerykańskiej soli do przetworów; rurka fermentacyjna, obciążnik i pH-metr.",
+  "Umyj i drobno poszatkuj lub zetrzyj składniki.|Ugniataj z solą, aż puszczą sok; ubij w czystym naczyniu spożywczym.|Obciąż pod solanką; w razie potrzeby dodaj solankę 2% (20 g soli na litr wody). Załóż rurkę fermentacyjną; trzymaj w ciemności w 20–22°C.|Kontroluj pH i zanurzenie; zwykle 3–4 tygodnie, gotowe po ustaniu pęcherzyków i osiągnięciu pH ≤4,6.",
+  "Adaptacja ogólnej metody solenia na sucho, niebadana oddzielnie. Przechowuj w lodówce w ≤4°C. Nie konserwuj w słoikach. Wyrzuć partie spleśniałe, śliskie lub o gnilnym zapachu."
+ ],
+ "crock-cabbage-carrot": [
+  "Kapusta z marchwią kiszona w kamionce",
+  "450 g kapusty, 50 g marchwi; 2¼ łyżeczki amerykańskiej soli do przetworów; rurka fermentacyjna, obciążnik i pH-metr.",
+  "Umyj i drobno poszatkuj lub zetrzyj składniki.|Ugniataj z solą, aż puszczą sok; ubij w czystym naczyniu spożywczym.|Obciąż pod solanką; w razie potrzeby dodaj solankę 2% (20 g soli na litr wody). Załóż rurkę fermentacyjną; trzymaj w ciemności w 20–22°C.|Kontroluj pH i zanurzenie; zwykle 3–4 tygodnie, gotowe po ustaniu pęcherzyków i osiągnięciu pH ≤4,6.",
+  "Adaptacja ogólnej metody solenia na sucho, niebadana oddzielnie. Przechowuj w lodówce w ≤4°C. Nie konserwuj w słoikach. Wyrzuć partie spleśniałe, śliskie lub o gnilnym zapachu."
+ ],
+ "crock-cabbage-apple": [
+  "Kapusta z jabłkami kiszona w kamionce",
+  "450 g kapusty, 50 g jabłek bez gniazd nasiennych; 2¼ łyżeczki amerykańskiej soli do przetworów; rurka fermentacyjna, obciążnik i pH-metr.",
+  "Umyj i drobno poszatkuj lub zetrzyj składniki.|Ugniataj z solą, aż puszczą sok; ubij w czystym naczyniu spożywczym.|Obciąż pod solanką; w razie potrzeby dodaj solankę 2% (20 g soli na litr wody). Załóż rurkę fermentacyjną; trzymaj w ciemności w 20–22°C.|Kontroluj pH i zanurzenie; zwykle 3–4 tygodnie, gotowe po ustaniu pęcherzyków i osiągnięciu pH ≤4,6.",
+  "Adaptacja ogólnej metody solenia na sucho, niebadana oddzielnie. Przechowuj w lodówce w ≤4°C. Nie konserwuj w słoikach. Wyrzuć partie spleśniałe, śliskie lub o gnilnym zapachu."
+ ],
+ "crock-cabbage-kohlrabi": [
+  "Kapusta z kalarepą kiszona w kamionce",
+  "400 g kapusty, 100 g kalarepy; 2¼ łyżeczki amerykańskiej soli do przetworów; rurka fermentacyjna, obciążnik i pH-metr.",
+  "Umyj i drobno poszatkuj lub zetrzyj składniki.|Ugniataj z solą, aż puszczą sok; ubij w czystym naczyniu spożywczym.|Obciąż pod solanką; w razie potrzeby dodaj solankę 2% (20 g soli na litr wody). Załóż rurkę fermentacyjną; trzymaj w ciemności w 20–22°C.|Kontroluj pH i zanurzenie; zwykle 3–4 tygodnie, gotowe po ustaniu pęcherzyków i osiągnięciu pH ≤4,6.",
+  "Adaptacja ogólnej metody solenia na sucho, niebadana oddzielnie. Przechowuj w lodówce w ≤4°C. Nie konserwuj w słoikach. Wyrzuć partie spleśniałe, śliskie lub o gnilnym zapachu."
+ ],
+ "fermented-grated-carrot": [
+  "Kiszona tarta marchew",
+  "500 g marchwi; 2¼ łyżeczki amerykańskiej soli do przetworów; rurka fermentacyjna, obciążnik i pH-metr.",
+  "Umyj i drobno poszatkuj lub zetrzyj składniki.|Ugniataj z solą, aż puszczą sok; ubij w czystym naczyniu spożywczym.|Obciąż pod solanką; w razie potrzeby dodaj solankę 2% (20 g soli na litr wody). Załóż rurkę fermentacyjną; trzymaj w ciemności w 20–22°C.|Kontroluj pH i zanurzenie; zwykle 3–4 tygodnie, gotowe po ustaniu pęcherzyków i osiągnięciu pH ≤4,6.",
+  "Adaptacja ogólnej metody solenia na sucho, niebadana oddzielnie. Przechowuj w lodówce w ≤4°C. Nie konserwuj w słoikach. Wyrzuć partie spleśniałe, śliskie lub o gnilnym zapachu."
+ ],
+ "fermented-red-white-cabbage": [
+  "Kiszona kapusta biała i czerwona",
+  "250 g białej i 250 g czerwonej kapusty; 2¼ łyżeczki amerykańskiej soli do przetworów; rurka fermentacyjna, obciążnik i pH-metr.",
+  "Umyj i drobno poszatkuj lub zetrzyj składniki.|Ugniataj z solą, aż puszczą sok; ubij w czystym naczyniu spożywczym.|Obciąż pod solanką; w razie potrzeby dodaj solankę 2% (20 g soli na litr wody). Załóż rurkę fermentacyjną; trzymaj w ciemności w 20–22°C.|Kontroluj pH i zanurzenie; zwykle 3–4 tygodnie, gotowe po ustaniu pęcherzyków i osiągnięciu pH ≤4,6.",
+  "Adaptacja ogólnej metody solenia na sucho, niebadana oddzielnie. Przechowuj w lodówce w ≤4°C. Nie konserwuj w słoikach. Wyrzuć partie spleśniałe, śliskie lub o gnilnym zapachu."
+ ],
+ "fermented-turnip-carrot": [
+  "Kiszona rzepa z marchwią",
+  "300 g rzepy, 200 g marchwi; 2¼ łyżeczki amerykańskiej soli do przetworów; rurka fermentacyjna, obciążnik i pH-metr.",
+  "Umyj i drobno poszatkuj lub zetrzyj składniki.|Ugniataj z solą, aż puszczą sok; ubij w czystym naczyniu spożywczym.|Obciąż pod solanką; w razie potrzeby dodaj solankę 2% (20 g soli na litr wody). Załóż rurkę fermentacyjną; trzymaj w ciemności w 20–22°C.|Kontroluj pH i zanurzenie; zwykle 3–4 tygodnie, gotowe po ustaniu pęcherzyków i osiągnięciu pH ≤4,6.",
+  "Adaptacja ogólnej metody solenia na sucho, niebadana oddzielnie. Przechowuj w lodówce w ≤4°C. Nie konserwuj w słoikach. Wyrzuć partie spleśniałe, śliskie lub o gnilnym zapachu."
+ ],
+ "fermented-cabbage-ginger": [
+  "Kiszona kapusta z imbirem",
+  "495 g kapusty, 5 g imbiru; 2¼ łyżeczki amerykańskiej soli do przetworów; rurka fermentacyjna, obciążnik i pH-metr.",
+  "Umyj i drobno poszatkuj lub zetrzyj składniki.|Ugniataj z solą, aż puszczą sok; ubij w czystym naczyniu spożywczym.|Obciąż pod solanką; w razie potrzeby dodaj solankę 2% (20 g soli na litr wody). Załóż rurkę fermentacyjną; trzymaj w ciemności w 20–22°C.|Kontroluj pH i zanurzenie; zwykle 3–4 tygodnie, gotowe po ustaniu pęcherzyków i osiągnięciu pH ≤4,6.",
+  "Adaptacja ogólnej metody solenia na sucho, niebadana oddzielnie. Przechowuj w lodówce w ≤4°C. Nie konserwuj w słoikach. Wyrzuć partie spleśniałe, śliskie lub o gnilnym zapachu."
+ ],
+ "apricot-juice-wine": [
+  "Wino z soku morelowego",
+  "4 l pasteryzowanego soku morelowego bez konserwantów; drożdże winiarskie i pożywka według instrukcji; cukier według wskazań areometru.",
+  "Zdezynfekuj sprzęt, sprawdź kwasowość i gęstość; skoryguj według źródła, celując w SG 1,085–1,090.|Dodaj drożdże i pożywkę, załóż rurkę fermentacyjną.|Kontroluj gęstość i temperaturę odpowiednią dla drożdży; przelej według źródła.|Po potwierdzeniu zakończenia fermentacji zlej znad osadu i pozostaw do sklarowania.",
+  "Tylko dla pełnoletnich. Adaptacja ogólnej metody, nie odrębna sprawdzona receptura. Nigdy nie zamykaj szczelnie aktywnej fermentacji bez odprowadzenia gazu."
+ ],
+ "cranberry-juice-wine": [
+  "Wino z soku żurawinowego",
+  "4 l pasteryzowanego soku żurawinowego bez konserwantów; drożdże winiarskie i pożywka według instrukcji; cukier według wskazań areometru.",
+  "Zdezynfekuj sprzęt, sprawdź kwasowość i gęstość; skoryguj według źródła, celując w SG 1,085–1,090.|Dodaj drożdże i pożywkę, załóż rurkę fermentacyjną.|Kontroluj gęstość i temperaturę odpowiednią dla drożdży; przelej według źródła.|Po potwierdzeniu zakończenia fermentacji zlej znad osadu i pozostaw do sklarowania.",
+  "Tylko dla pełnoletnich. Adaptacja ogólnej metody, nie odrębna sprawdzona receptura. Nigdy nie zamykaj szczelnie aktywnej fermentacji bez odprowadzenia gazu."
+ ],
+ "plain-kombucha": [
+  "Kombucha z czarnej herbaty",
+  "1 galon amerykański filtrowanej wody, 4–8 torebek czarnej herbaty, 1 szklanka cukru, 1–2 szklanki dojrzałej kombuchy starterowej, 1 SCOBY.",
+  "Parz herbatę 10 min, usuń torebki, rozpuść cukier i ostudź.|Dodaj SCOBY i płyn starterowy w czystym naczyniu spożywczym.|Przykryj czystą tkaniną; fermentuj w 18–26°C przez 7–14 dni, kontroluj kwasowość.|Przelej do czystych pojemników i natychmiast schłodź bez wtórnego nagazowania.",
+  "Może zawierać alkohol. Wyrzuć całą partię, jeśli pojawi się pleśń. Przechowuj w lodówce."
+ ],
+ "baechu-kimchi": [
+  "Kimchi z kapusty pekińskiej",
+  "6–8 funtów kapusty pekińskiej, 1½ szklanki amerykańskiej grubej soli niejodowanej, 1 galon + ½ szklanki wody, 2 łyżki mąki z ryżu kleistego, 1–10 ząbków czosnku, 3 plastry imbiru, 1 szklanka koreańskiej papryki w proszku, 1–1½ funta daikonu, 10 dymek; opcjonalnie gruszka azjatycka i 1 łyżeczka sosu rybnego.",
+  "Pokrój kapustę na kawałki 2 cale, zanurz w roztworze ½ szklanki soli w galonie wody, odcedź; wetrzyj pozostałą sól i odstaw 3–6 godz.|Opłucz 3–4 razy i odcedzaj 30 min. Ugotuj mąkę ryżową w ½ szklanki wody, ostudź i dodaj przyprawy oraz warzywa pokrojone w słupki.|Wymieszaj z kapustą, napełnij czysty pojemnik do ⅔ objętości; umożliw ujście gazu.|Fermentuj w około 20°C przez 1–2 dni lub w lodówce przez 3–4 dni; sprawdź pH ≤4,6.",
+  "Przechowuj w lodówce w ≤4°C; najlepsze w ciągu 2 tygodni. Wyrzuć w razie pleśni. Stosuj pełną metodę źródłową."
+ ],
+ "canned-asparagus": [
+  "Marynowane szparagi",
+  "10 funtów szparagów, 6 dużych ząbków czosnku, po 4½ szklanki amerykańskiej wody i octu 5%, ½ szklanki soli do przetworów, 3 łyżeczki nasion kopru; opcjonalnie 6 małych ostrych papryczek.",
+  "Umyj szparagi i przytnij do rozmiaru słoików. Do każdego z sześciu gorących słoików pint z szerokim otworem włóż ząbek czosnku.|Ułóż szparagi, zagotuj pozostałe składniki, rozdziel opcjonalne papryczki i zalej gorącą zalewą, pozostawiając ½ cala wolnej przestrzeni.|Usuń pęcherzyki, wytrzyj brzegi, załóż pokrywki i pasteryzuj we wrzątku.",
+  "Pint: 10/15/20 min na wysokości 0–1000 / 1001–6000 / powyżej 6000 stóp. Sprawdź szczelność po 12–24 godz.; nie zmieniaj proporcji."
+ ],
+ "canned-dilled-green-beans": [
+  "Zielona fasolka szparagowa z koprem",
+  "4 funty zielonej fasolki szparagowej, 8–16 baldachów kopru, ½ szklanki amerykańskiej soli do przetworów, 4 szklanki octu 5%, 4 szklanki wody; opcjonalnie 8 ząbków czosnku i 1 łyżeczka płatków ostrej papryki.",
+  "Umyj, odetnij końcówki i pokrój strąki na odcinki 4 cale.|Do każdego sterylnego słoika pint włóż 1–2 baldachy kopru i opcjonalnie ząbek czosnku; ułóż fasolkę pionowo.|Zagotuj wodę, ocet, sól i płatki papryki; zalej do ½ cala od brzegu, załóż pokrywki i pasteryzuj we wrzątku.",
+  "Pint: 5/10/15 min na wysokości 0–1000 / 1001–6000 / powyżej 6000 stóp. Sprawdź szczelność po 12–24 godz.; nie zmieniaj proporcji."
+ ],
+ "canned-dilled-yellow-beans": [
+  "Żółta fasolka szparagowa z koprem",
+  "4 funty żółtej fasolki szparagowej, 8–16 baldachów kopru, ½ szklanki amerykańskiej soli do przetworów, 4 szklanki octu 5%, 4 szklanki wody; opcjonalnie 8 ząbków czosnku i 1 łyżeczka płatków ostrej papryki.",
+  "Umyj, odetnij końcówki i pokrój strąki na odcinki 4 cale.|Do każdego sterylnego słoika pint włóż 1–2 baldachy kopru i opcjonalnie ząbek czosnku; ułóż fasolkę pionowo.|Zagotuj wodę, ocet, sól i płatki papryki; zalej do ½ cala od brzegu, załóż pokrywki i pasteryzuj we wrzątku.",
+  "Pint: 5/10/15 min na wysokości 0–1000 / 1001–6000 / powyżej 6000 stóp. Sprawdź szczelność po 12–24 godz.; nie zmieniaj proporcji."
+ ],
+ "canned-mixed-pickled-vegetables": [
+  "Marynowane warzywa mieszane na zimę",
+  "4 funty ogórków, 2 funty małej cebuli, 4 szklanki amerykańskie selera naciowego, po 2 szklanki marchwi, czerwonej papryki i kalafiora; 5 szklanek octu 5%, ¼ szklanki gotowej musztardy, ½ szklanki soli do przetworów, 3½ szklanki cukru, 3 łyżki nasion selera, 2 łyżki gorczycy, po ½ łyżeczki goździków i kurkumy.",
+  "Przygotuj warzywa zgodnie z wymiarami w źródle, połącz i schładzaj pod lodem 3–4 godz.|Zagotuj ocet, musztardę, sól, cukier i przyprawy; odcedź warzywa, dodaj do zalewy i powoli ponownie zagotuj.|Oddziel warzywa, zachowując zalewę. Napełnij sterylne słoiki pint lub czyste quart warzywami i płynem, pozostawiając ½ cala wolnej przestrzeni.|Załóż pokrywki i pasteryzuj we wrzątku.",
+  "Pint: 5/10/15 min; quart: 10/15/20 min na wysokości 0–1000 / 1001–6000 / powyżej 6000 stóp. Sprawdź szczelność po 12–24 godz.; nie zmieniaj proporcji."
+ ],
+ "canned-three-bean-salad": [
+  "Marynowana sałatka z trzech roślin strączkowych",
+  "1½ szklanki amerykańskiej blanszowanej fasolki szparagowej, 1½ szklanki odsączonej czerwonej fasoli z puszki, 1 szklanka odsączonej ciecierzycy z puszki, po ½ szklanki cebuli, selera, zielonej papryki i octu 5%, ¼ szklanki butelkowanego soku z cytryny, ¾ szklanki cukru, ¼ szklanki oleju, ½ łyżeczki soli do przetworów, 1¼ szklanki wody.",
+  "Pokrój fasolkę na odcinki 1–2 cale, blanszuj 3 min i ostudź; opłucz i odcedź czerwoną fasolę.|Zagotuj ocet, sok z cytryny, cukier i wodę; zdejmij z ognia, dodaj olej i sól.|Dodaj warzywa i strączki, doprowadź do lekkiego wrzenia; marynuj w lodówce 12–14 godz., następnie zagotuj.|Napełnij czyste słoiki warzywami i gorącym płynem, pozostaw ½ cala wolnej przestrzeni; pasteryzuj we wrzątku.",
+  "Half-pint lub pint: 15/20/25 min na wysokości 0–1000 / 1001–6000 / powyżej 6000 stóp. Sprawdź szczelność po 12–24 godz.; nie zmieniaj proporcji."
+ ],
+ "crock-cabbage-caraway": [
+  "Kapusta z kminkiem kiszona w kamionce",
+  "500 g kapusty, 1 łyżeczka kminku; 2 łyżeczki amerykańskie soli do przetworów, obciążnik, rurka fermentacyjna i pH-metr.",
+  "Umyj i drobno poszatkuj lub zetrzyj warzywa; dodaj sól i wymienione przyprawy.|Ugniataj do pojawienia się soku, ubij w czystym naczyniu spożywczym.|Obciąż pod warstwą solanki o grubości 1–2 cali; w razie potrzeby dodaj solankę 2% (20 g soli na litr wody).|Załóż rurkę fermentacyjną i trzymaj w ciemności w 20–22°C, kontrolując pH i zanurzenie. Zwykle 3–4 tygodnie: zakończ tylko przy pH ≤4,6 i ustaniu pęcherzyków.",
+  "Adaptacja ogólnych zaleceń UMN, niebadana oddzielnie. Przechowuj w lodówce w ≤4°C; nie konserwuj w słoikach. Wyrzuć partie spleśniałe, śliskie lub o gnilnym zapachu."
+ ],
+ "crock-cabbage-dill": [
+  "Kapusta z koprem kiszona w kamionce",
+  "500 g kapusty, 1 łyżeczka nasion kopru; 2 łyżeczki amerykańskie soli do przetworów, obciążnik, rurka fermentacyjna i pH-metr.",
+  "Umyj i drobno poszatkuj lub zetrzyj warzywa; dodaj sól i wymienione przyprawy.|Ugniataj do pojawienia się soku, ubij w czystym naczyniu spożywczym.|Obciąż pod warstwą solanki o grubości 1–2 cali; w razie potrzeby dodaj solankę 2% (20 g soli na litr wody).|Załóż rurkę fermentacyjną i trzymaj w ciemności w 20–22°C, kontrolując pH i zanurzenie. Zwykle 3–4 tygodnie: zakończ tylko przy pH ≤4,6 i ustaniu pęcherzyków.",
+  "Adaptacja ogólnych zaleceń UMN, niebadana oddzielnie. Przechowuj w lodówce w ≤4°C; nie konserwuj w słoikach. Wyrzuć partie spleśniałe, śliskie lub o gnilnym zapachu."
+ ],
+ "crock-cabbage-juniper": [
+  "Kapusta z jałowcem kiszona w kamionce",
+  "500 g kapusty, 3 jadalne jagody jałowca; 2 łyżeczki amerykańskie soli do przetworów, obciążnik, rurka fermentacyjna i pH-metr.",
+  "Umyj i drobno poszatkuj lub zetrzyj warzywa; dodaj sól i wymienione przyprawy.|Ugniataj do pojawienia się soku, ubij w czystym naczyniu spożywczym.|Obciąż pod warstwą solanki o grubości 1–2 cali; w razie potrzeby dodaj solankę 2% (20 g soli na litr wody).|Załóż rurkę fermentacyjną i trzymaj w ciemności w 20–22°C, kontrolując pH i zanurzenie. Zwykle 3–4 tygodnie: zakończ tylko przy pH ≤4,6 i ustaniu pęcherzyków.",
+  "Adaptacja ogólnych zaleceń UMN, niebadana oddzielnie. Przechowuj w lodówce w ≤4°C; nie konserwuj w słoikach. Wyrzuć partie spleśniałe, śliskie lub o gnilnym zapachu."
+ ],
+ "crock-cabbage-mustard": [
+  "Kapusta z gorczycą kiszona w kamionce",
+  "500 g kapusty, 1 łyżeczka gorczycy; 2 łyżeczki amerykańskie soli do przetworów, obciążnik, rurka fermentacyjna i pH-metr.",
+  "Umyj i drobno poszatkuj lub zetrzyj warzywa; dodaj sól i wymienione przyprawy.|Ugniataj do pojawienia się soku, ubij w czystym naczyniu spożywczym.|Obciąż pod warstwą solanki o grubości 1–2 cali; w razie potrzeby dodaj solankę 2% (20 g soli na litr wody).|Załóż rurkę fermentacyjną i trzymaj w ciemności w 20–22°C, kontrolując pH i zanurzenie. Zwykle 3–4 tygodnie: zakończ tylko przy pH ≤4,6 i ustaniu pęcherzyków.",
+  "Adaptacja ogólnych zaleceń UMN, niebadana oddzielnie. Przechowuj w lodówce w ≤4°C; nie konserwuj w słoikach. Wyrzuć partie spleśniałe, śliskie lub o gnilnym zapachu."
+ ],
+ "crock-cabbage-coriander": [
+  "Kapusta z kolendrą kiszona w kamionce",
+  "500 g kapusty, 1 łyżeczka nasion kolendry; 2 łyżeczki amerykańskie soli do przetworów, obciążnik, rurka fermentacyjna i pH-metr.",
+  "Umyj i drobno poszatkuj lub zetrzyj warzywa; dodaj sól i wymienione przyprawy.|Ugniataj do pojawienia się soku, ubij w czystym naczyniu spożywczym.|Obciąż pod warstwą solanki o grubości 1–2 cali; w razie potrzeby dodaj solankę 2% (20 g soli na litr wody).|Załóż rurkę fermentacyjną i trzymaj w ciemności w 20–22°C, kontrolując pH i zanurzenie. Zwykle 3–4 tygodnie: zakończ tylko przy pH ≤4,6 i ustaniu pęcherzyków.",
+  "Adaptacja ogólnych zaleceń UMN, niebadana oddzielnie. Przechowuj w lodówce w ≤4°C; nie konserwuj w słoikach. Wyrzuć partie spleśniałe, śliskie lub o gnilnym zapachu."
+ ],
+ "fermented-kohlrabi-carrot": [
+  "Kiszona kalarepa z marchwią",
+  "300 g kalarepy, 200 g marchwi; 2 łyżeczki amerykańskie soli do przetworów, obciążnik, rurka fermentacyjna i pH-metr.",
+  "Umyj i drobno poszatkuj lub zetrzyj warzywa; dodaj sól i wymienione przyprawy.|Ugniataj do pojawienia się soku, ubij w czystym naczyniu spożywczym.|Obciąż pod warstwą solanki o grubości 1–2 cali; w razie potrzeby dodaj solankę 2% (20 g soli na litr wody).|Załóż rurkę fermentacyjną i trzymaj w ciemności w 20–22°C, kontrolując pH i zanurzenie. Zwykle 3–4 tygodnie: zakończ tylko przy pH ≤4,6 i ustaniu pęcherzyków.",
+  "Adaptacja ogólnych zaleceń UMN, niebadana oddzielnie. Przechowuj w lodówce w ≤4°C; nie konserwuj w słoikach. Wyrzuć partie spleśniałe, śliskie lub o gnilnym zapachu."
+ ],
+ "fermented-red-cabbage-beet": [
+  "Kiszona czerwona kapusta z burakiem",
+  "450 g czerwonej kapusty, 50 g buraka; 2 łyżeczki amerykańskie soli do przetworów, obciążnik, rurka fermentacyjna i pH-metr.",
+  "Umyj i drobno poszatkuj lub zetrzyj warzywa; dodaj sól i wymienione przyprawy.|Ugniataj do pojawienia się soku, ubij w czystym naczyniu spożywczym.|Obciąż pod warstwą solanki o grubości 1–2 cali; w razie potrzeby dodaj solankę 2% (20 g soli na litr wody).|Załóż rurkę fermentacyjną i trzymaj w ciemności w 20–22°C, kontrolując pH i zanurzenie. Zwykle 3–4 tygodnie: zakończ tylko przy pH ≤4,6 i ustaniu pęcherzyków.",
+  "Adaptacja ogólnych zaleceń UMN, niebadana oddzielnie. Przechowuj w lodówce w ≤4°C; nie konserwuj w słoikach. Wyrzuć partie spleśniałe, śliskie lub o gnilnym zapachu."
+ ],
+ "fermented-carrot-ginger": [
+  "Kiszona marchew z imbirem",
+  "495 g marchwi, 5 g imbiru; 2 łyżeczki amerykańskie soli do przetworów, obciążnik, rurka fermentacyjna i pH-metr.",
+  "Umyj i drobno poszatkuj lub zetrzyj warzywa; dodaj sól i wymienione przyprawy.|Ugniataj do pojawienia się soku, ubij w czystym naczyniu spożywczym.|Obciąż pod warstwą solanki o grubości 1–2 cali; w razie potrzeby dodaj solankę 2% (20 g soli na litr wody).|Załóż rurkę fermentacyjną i trzymaj w ciemności w 20–22°C, kontrolując pH i zanurzenie. Zwykle 3–4 tygodnie: zakończ tylko przy pH ≤4,6 i ustaniu pęcherzyków.",
+  "Adaptacja ogólnych zaleceń UMN, niebadana oddzielnie. Przechowuj w lodówce w ≤4°C; nie konserwuj w słoikach. Wyrzuć partie spleśniałe, śliskie lub o gnilnym zapachu."
+ ],
+ "fermented-cabbage-radish": [
+  "Kiszona kapusta z rzodkiewką",
+  "400 g kapusty, 100 g rzodkiewek; 2 łyżeczki amerykańskie soli do przetworów, obciążnik, rurka fermentacyjna i pH-metr.",
+  "Umyj i drobno poszatkuj lub zetrzyj warzywa; dodaj sól i wymienione przyprawy.|Ugniataj do pojawienia się soku, ubij w czystym naczyniu spożywczym.|Obciąż pod warstwą solanki o grubości 1–2 cali; w razie potrzeby dodaj solankę 2% (20 g soli na litr wody).|Załóż rurkę fermentacyjną i trzymaj w ciemności w 20–22°C, kontrolując pH i zanurzenie. Zwykle 3–4 tygodnie: zakończ tylko przy pH ≤4,6 i ustaniu pęcherzyków.",
+  "Adaptacja ogólnych zaleceń UMN, niebadana oddzielnie. Przechowuj w lodówce w ≤4°C; nie konserwuj w słoikach. Wyrzuć partie spleśniałe, śliskie lub o gnilnym zapachu."
+ ],
+ "redcurrant-juice-wine": [
+  "Wino z soku czerwonej porzeczki",
+  "4 l pasteryzowanego soku z czerwonej porzeczki bez konserwantów; drożdże winiarskie i pożywka według instrukcji; cukier według wskazań areometru.",
+  "Zdezynfekuj sprzęt, sprawdź kwasowość i gęstość; skoryguj według źródła, celując w SG 1,085–1,090.|Dodaj drożdże i pożywkę, załóż rurkę fermentacyjną.|Kontroluj gęstość i temperaturę odpowiednią dla drożdży; przelej według źródła.|Po potwierdzeniu zakończenia fermentacji zlej znad osadu i pozostaw do sklarowania.",
+  "Tylko dla pełnoletnich. Adaptacja ogólnej metody, niebadana oddzielnie. Butelkuj tylko po potwierdzeniu zakończenia fermentacji; nigdy nie zamykaj szczelnie aktywnej fermentacji."
+ ],
+ "gooseberry-juice-wine": [
+  "Wino z soku agrestowego",
+  "4 l pasteryzowanego soku agrestowego bez konserwantów; drożdże winiarskie i pożywka według instrukcji; cukier według wskazań areometru.",
+  "Zdezynfekuj sprzęt, sprawdź kwasowość i gęstość; skoryguj według źródła, celując w SG 1,085–1,090.|Dodaj drożdże i pożywkę, załóż rurkę fermentacyjną.|Kontroluj gęstość i temperaturę odpowiednią dla drożdży; przelej według źródła.|Po potwierdzeniu zakończenia fermentacji zlej znad osadu i pozostaw do sklarowania.",
+  "Tylko dla pełnoletnich. Adaptacja ogólnej metody, niebadana oddzielnie. Butelkuj tylko po potwierdzeniu zakończenia fermentacji; nigdy nie zamykaj szczelnie aktywnej fermentacji."
+ ],
+ "pineapple-juice-wine": [
+  "Wino z soku ananasowego",
+  "4 l pasteryzowanego soku ananasowego bez konserwantów; drożdże winiarskie i pożywka według instrukcji; cukier według wskazań areometru.",
+  "Zdezynfekuj sprzęt, sprawdź kwasowość i gęstość; skoryguj według źródła, celując w SG 1,085–1,090.|Dodaj drożdże i pożywkę, załóż rurkę fermentacyjną.|Kontroluj gęstość i temperaturę odpowiednią dla drożdży; przelej według źródła.|Po potwierdzeniu zakończenia fermentacji zlej znad osadu i pozostaw do sklarowania.",
+  "Tylko dla pełnoletnich. Adaptacja ogólnej metody, niebadana oddzielnie. Butelkuj tylko po potwierdzeniu zakończenia fermentacji; nigdy nie zamykaj szczelnie aktywnej fermentacji."
+ ],
+ "traditional-still-mead": [
+  "Tradycyjny miód pitny niegazowany",
+  "14 funtów miodu, 4 galony amerykańskie wody, dwa opakowania po 5 g drożdży Champagne, ½ łyżeczki pożywki (lub dawka według produktu).",
+  "Wymieszaj miód z wodą, utrzymuj 71°C przez 20 min; ostudź do temperatury dodania drożdży.|Zdezynfekuj fermentor, dodaj pożywkę i przygotowane drożdże; załóż rurkę fermentacyjną i kontroluj gęstość.|Zlewaj znad osadu w razie potrzeby; po fermentacji sklaruj i pozostaw do dojrzewania 3–4 miesiące.|Butelkuj tylko po potwierdzeniu zakończenia fermentacji; nie dodawaj cukru do nagazowania.",
+  "Tylko dla pełnoletnich. Nie zamykaj szczelnie aktywnej fermentacji; zawartość alkoholu zależy od gęstości początkowej i końcowej."
+ ],
+ "kombucha-ginger-serving": [
+  "Kombucha z imbirem",
+  "250 ml gotowej schłodzonej kombuchy, 5 g świeżego imbiru, 1 łyżeczka miodu, lód.",
+  "Umyj świeże składniki, pokrój lub rozgnieć.|Wymieszaj z gotową kombuchą w czystej szklance.|Podawaj z lodem. Nie pozostawiaj do wtórnej fermentacji.",
+  "Wypij od razu lub przechowuj w lodówce w ≤4°C do 2 dni. Może zawierać alkohol; nie zamykaj szczelnie w celu nagazowania."
+ ],
+ "kombucha-strawberry-basil": [
+  "Kombucha z truskawkami i bazylią",
+  "250 ml gotowej schłodzonej kombuchy, 50 g truskawek, 3 liście bazylii, lód.",
+  "Umyj świeże składniki, pokrój lub rozgnieć.|Wymieszaj z gotową kombuchą w czystej szklance.|Podawaj z lodem. Nie pozostawiaj do wtórnej fermentacji.",
+  "Wypij od razu lub przechowuj w lodówce w ≤4°C do 2 dni. Może zawierać alkohol; nie zamykaj szczelnie w celu nagazowania."
+ ],
+ "green-tomato-relish": [
+  "Relish z zielonych pomidorów",
+  "10 funtów zielonych pomidorów, po 1½ funta czerwonej i zielonej słodkiej papryki, 2 funty cebuli, ½ szklanki amerykańskiej soli do przetworów, 4 szklanki wody, 4 szklanki cukru, 4 szklanki octu 5%, ⅓ szklanki gotowej żółtej musztardy, 2 łyżki skrobi kukurydzianej.",
+  "Posiekaj warzywa; zalej solą rozpuszczoną w wodzie.|Zagotuj, gotuj 5 min i odcedź.|Dodaj pozostałe składniki i gotuj łagodnie 5 min.|Napełnij sterylne słoiki pint, pozostaw ½ cala wolnej przestrzeni.|Załóż pokrywki i pasteryzuj we wrzątku.",
+  "Pint: 5/10/15 min na wysokości 0–1000 / 1001–6000 / powyżej 6000 stóp. Przed rozpoczęciem przeczytaj pełną recepturę źródłową; nie zmieniaj proporcji. Sprawdź szczelność."
+ ],
+ "cucumber-relish": [
+  "Relish ogórkowy",
+  "12 szklanek amerykańskich posiekanych ogórków, po 3 szklanki czerwonej i zielonej słodkiej papryki, 1 szklanka cebuli, ¾ szklanki soli do przetworów, 4 szklanki lodu, 8 szklanek wody, 2 szklanki cukru, po 4 łyżeczki gorczycy, kurkumy, ziela angielskiego i goździków, 6 szklanek białego octu 5%.",
+  "Mocz warzywa w wodzie z solą i lodem 4 godz.; odcedź, zalej świeżą lodowatą wodą na godzinę i ponownie odcedź.|Zagotuj ocet i cukier z przyprawami w woreczku; zalej warzywa i schładzaj w lodówce 24 godz.|Ponownie zagotuj i napełnij czyste słoiki na gorąco, pozostawiając ½ cala wolnej przestrzeni.|Załóż pokrywki i pasteryzuj we wrzątku.",
+  "Half-pint/pint: 10/15/20 min na wysokości 0–1000 / 1001–6000 / powyżej 6000 stóp. Przed rozpoczęciem przeczytaj pełną recepturę źródłową; nie zmieniaj proporcji. Sprawdź szczelność."
+ ],
+ "corn-relish": [
+  "Marynowany relish kukurydziany",
+  "10 szklanek amerykańskich ziaren kukurydzy, po 2½ szklanki czerwonej i zielonej papryki oraz selera, 1¼ szklanki cebuli, 1¾ szklanki cukru, 5 szklanek octu 5%, 2½ łyżki soli do przetworów, 2½ łyżeczki nasion selera, 2½ łyżki suchej musztardy, 1¼ łyżeczki kurkumy.",
+  "Gotuj kolby kukurydzy 5 min, ostudź i odetnij ziarna.|Gotuj posiekane warzywa oprócz kukurydzy z octem, cukrem, solą i nasionami selera 5 min.|Rozmieszaj musztardę i kurkumę w ½ szklanki gorącej mieszanki, dodaj z kukurydzą i gotuj 5 min.|Napełnij słoiki na gorąco, pozostawiając ½ cala wolnej przestrzeni.|Załóż pokrywki i pasteryzuj we wrzątku.",
+  "Half-pint/pint: 15/20/25 min na wysokości 0–1000 / 1001–6000 / powyżej 6000 stóp. Przed rozpoczęciem przeczytaj pełną recepturę źródłową; nie zmieniaj proporcji. Sprawdź szczelność."
+ ],
+ "sweet-green-tomatoes": [
+  "Słodko-kwaśne zielone pomidory",
+  "10–11 funtów zielonych pomidorów (16 szklanek amerykańskich pokrojonych), 2 szklanki pokrojonej cebuli, ¼ szklanki soli do przetworów, 3 szklanki brązowego cukru, 4 szklanki octu 5%, po 1 łyżce gorczycy, ziela angielskiego, nasion selera i goździków.",
+  "Pokrój pomidory i cebulę; posól na 4–6 godz. i odcedź.|Rozpuść cukier w occie, dodaj przyprawy w woreczku i warzywa; w razie potrzeby dodaj tylko minimum wody do przykrycia.|Gotuj 30 min do przezroczystości pomidorów; usuń przyprawy.|Napełnij słoiki gorącymi pomidorami i zalewą, pozostawiając ½ cala wolnej przestrzeni.|Załóż pokrywki i pasteryzuj we wrzątku.",
+  "Pint: 10/15/20; quart: 15/20/25 min na wysokości 0–1000 / 1001–6000 / powyżej 6000 stóp. Przed rozpoczęciem przeczytaj pełną recepturę źródłową; nie zmieniaj proporcji. Sprawdź szczelność."
+ ],
+ "crock-garlic-dill": [
+  "Ogórki kiszone z czosnkiem i koprem",
+  "Na naczynie o objętości galona amerykańskiego: 4 funty ogórków, 8 szklanek wody, ½ szklanki soli do przetworów, ¼ szklanki octu 5%, 2 łyżki nasion kopru, 2 ząbki czosnku.",
+  "Umyj ogórki, odetnij 1/16 cala od strony kwiatu.|Ułóż połowę kopru, ogórki i pozostałe przyprawy.|Rozpuść sól w wodzie i occie; zalej solanką i obciąż obciążnikiem spożywczym.|Fermentuj w 21–24°C przez 3–4 tygodnie, kontrolując kilka razy w tygodniu.",
+  "Wariant z opcjonalnymi przyprawami ze źródła. Nie zmieniaj solanki. Gotowe ogórki przechowuj w lodówce; wyrzuć miękkie, śliskie lub nieprzyjemnie pachnące."
+ ],
+ "crock-garlic-hot-dill": [
+  "Ogórki kiszone z czosnkiem i chili",
+  "Na naczynie o objętości galona amerykańskiego: 4 funty ogórków, 8 szklanek wody, ½ szklanki soli do przetworów, ¼ szklanki octu 5%, 2 łyżki nasion kopru, 2 ząbki czosnku, 2 suszone ostre papryczki.",
+  "Umyj ogórki, odetnij 1/16 cala od strony kwiatu.|Ułóż połowę kopru, ogórki i pozostałe przyprawy.|Rozpuść sól w wodzie i occie; zalej solanką i obciąż obciążnikiem spożywczym.|Fermentuj w 21–24°C przez 3–4 tygodnie, kontrolując kilka razy w tygodniu.",
+  "Wariant z opcjonalnymi przyprawami ze źródła. Nie zmieniaj solanki. Gotowe ogórki przechowuj w lodówce; wyrzuć miękkie, śliskie lub nieprzyjemnie pachnące."
+ ],
+ "crock-garlic-spiced-dill": [
+  "Ogórki kiszone z czosnkiem i przyprawami",
+  "Na naczynie o objętości galona amerykańskiego: 4 funty ogórków, 8 szklanek wody, ½ szklanki soli do przetworów, ¼ szklanki octu 5%, 2 łyżki nasion kopru, 2 ząbki czosnku, 2 łyżeczki całych przypraw do marynat.",
+  "Umyj ogórki, odetnij 1/16 cala od strony kwiatu.|Ułóż połowę kopru, ogórki i pozostałe przyprawy.|Rozpuść sól w wodzie i occie; zalej solanką i obciąż obciążnikiem spożywczym.|Fermentuj w 21–24°C przez 3–4 tygodnie, kontrolując kilka razy w tygodniu.",
+  "Wariant z opcjonalnymi przyprawami ze źródła. Nie zmieniaj solanki. Gotowe ogórki przechowuj w lodówce; wyrzuć miękkie, śliskie lub nieprzyjemnie pachnące."
+ ],
+ "crock-hot-spiced-dill": [
+  "Ogórki kiszone z chili i przyprawami",
+  "Na naczynie o objętości galona amerykańskiego: 4 funty ogórków, 8 szklanek wody, ½ szklanki soli do przetworów, ¼ szklanki octu 5%, 2 łyżki nasion kopru, 2 suszone ostre papryczki, 2 łyżeczki całych przypraw do marynat.",
+  "Umyj ogórki, odetnij 1/16 cala od strony kwiatu.|Ułóż połowę kopru, ogórki i pozostałe przyprawy.|Rozpuść sól w wodzie i occie; zalej solanką i obciąż obciążnikiem spożywczym.|Fermentuj w 21–24°C przez 3–4 tygodnie, kontrolując kilka razy w tygodniu.",
+  "Wariant z opcjonalnymi przyprawami ze źródła. Nie zmieniaj solanki. Gotowe ogórki przechowuj w lodówce; wyrzuć miękkie, śliskie lub nieprzyjemnie pachnące."
+ ],
+ "crock-full-spice-dill": [
+  "Ogórki kiszone z trzema dodatkami",
+  "Na naczynie o objętości galona amerykańskiego: 4 funty ogórków, 8 szklanek wody, ½ szklanki soli do przetworów, ¼ szklanki octu 5%, 2 łyżki nasion kopru, 2 ząbki czosnku, 2 suszone ostre papryczki, 2 łyżeczki całych przypraw do marynat.",
+  "Umyj ogórki, odetnij 1/16 cala od strony kwiatu.|Ułóż połowę kopru, ogórki i pozostałe przyprawy.|Rozpuść sól w wodzie i occie; zalej solanką i obciąż obciążnikiem spożywczym.|Fermentuj w 21–24°C przez 3–4 tygodnie, kontrolując kilka razy w tygodniu.",
+  "Wariant z opcjonalnymi przyprawami ze źródła. Nie zmieniaj solanki. Gotowe ogórki przechowuj w lodówce; wyrzuć miękkie, śliskie lub nieprzyjemnie pachnące."
+ ],
+ "fermented-cabbage-fennel": [
+  "Kiszona kapusta z fenkułem",
+  "2 kg kapusty, 270 g fenkułu; 3 łyżki amerykańskie soli do przetworów, rurka fermentacyjna, obciążnik i pH-metr.",
+  "Umyj i drobno poszatkuj składniki.|Ugniataj z solą, aż puszczą sok; ubij w czystym naczyniu spożywczym.|Obciąż pod solanką, w razie potrzeby dodaj solankę 2%. Załóż rurkę fermentacyjną i trzymaj w 20–22°C.|Kontroluj pH i zanurzenie; zwykle 3–4 tygodnie. Schłodź po ustaniu pęcherzyków i osiągnięciu pH ≤4,6.",
+  "Adaptacja ogólnej metody, niebadana oddzielnie; aby uzyskać zweryfikowaną recepturę, użyj sprawdzonych przepisów źródłowych. Nie konserwuj w słoikach; przechowuj w ≤4°C. Wyrzuć zepsute partie."
+ ],
+ "fermented-cabbage-daikon": [
+  "Kiszona kapusta z daikonem",
+  "2 kg kapusty, 270 g daikonu; 3 łyżki amerykańskie soli do przetworów, rurka fermentacyjna, obciążnik i pH-metr.",
+  "Umyj i drobno poszatkuj składniki.|Ugniataj z solą, aż puszczą sok; ubij w czystym naczyniu spożywczym.|Obciąż pod solanką, w razie potrzeby dodaj solankę 2%. Załóż rurkę fermentacyjną i trzymaj w 20–22°C.|Kontroluj pH i zanurzenie; zwykle 3–4 tygodnie. Schłodź po ustaniu pęcherzyków i osiągnięciu pH ≤4,6.",
+  "Adaptacja ogólnej metody, niebadana oddzielnie; aby uzyskać zweryfikowaną recepturę, użyj sprawdzonych przepisów źródłowych. Nie konserwuj w słoikach; przechowuj w ≤4°C. Wyrzuć zepsute partie."
+ ],
+ "fermented-carrot-beet": [
+  "Kiszona marchew z burakiem",
+  "1,8 kg marchwi, 470 g buraka; 3 łyżki amerykańskie soli do przetworów, rurka fermentacyjna, obciążnik i pH-metr.",
+  "Umyj i drobno poszatkuj składniki.|Ugniataj z solą, aż puszczą sok; ubij w czystym naczyniu spożywczym.|Obciąż pod solanką, w razie potrzeby dodaj solankę 2%. Załóż rurkę fermentacyjną i trzymaj w 20–22°C.|Kontroluj pH i zanurzenie; zwykle 3–4 tygodnie. Schłodź po ustaniu pęcherzyków i osiągnięciu pH ≤4,6.",
+  "Adaptacja ogólnej metody, niebadana oddzielnie; aby uzyskać zweryfikowaną recepturę, użyj sprawdzonych przepisów źródłowych. Nie konserwuj w słoikach; przechowuj w ≤4°C. Wyrzuć zepsute partie."
+ ],
+ "fermented-red-cabbage-apple": [
+  "Kiszona czerwona kapusta z jabłkiem",
+  "2 kg czerwonej kapusty, 270 g jabłek bez gniazd nasiennych; 3 łyżki amerykańskie soli do przetworów, rurka fermentacyjna, obciążnik i pH-metr.",
+  "Umyj i drobno poszatkuj składniki.|Ugniataj z solą, aż puszczą sok; ubij w czystym naczyniu spożywczym.|Obciąż pod solanką, w razie potrzeby dodaj solankę 2%. Załóż rurkę fermentacyjną i trzymaj w 20–22°C.|Kontroluj pH i zanurzenie; zwykle 3–4 tygodnie. Schłodź po ustaniu pęcherzyków i osiągnięciu pH ≤4,6.",
+  "Adaptacja ogólnej metody, niebadana oddzielnie; aby uzyskać zweryfikowaną recepturę, użyj sprawdzonych przepisów źródłowych. Nie konserwuj w słoikach; przechowuj w ≤4°C. Wyrzuć zepsute partie."
+ ],
+ "pomegranate-juice-wine": [
+  "Wino z soku granatowego",
+  "4 l pasteryzowanego soku z granatów bez konserwantów; drożdże winiarskie i pożywka według instrukcji; cukier według wskazań areometru.",
+  "Zdezynfekuj sprzęt; zmierz gęstość i kwasowość, skoryguj według źródła.|Dodaj drożdże i pożywkę; załóż rurkę fermentacyjną.|Kontroluj gęstość i temperaturę odpowiednią dla drożdży; przelej według źródła.|Po potwierdzeniu zakończenia fermentacji zlej znad osadu i pozostaw do sklarowania.",
+  "Tylko dla pełnoletnich. Adaptacja ogólnej metody, niebadana oddzielnie. Butelkuj tylko po potwierdzeniu zakończenia fermentacji; nigdy nie zamykaj szczelnie aktywnej fermentacji."
+ ],
+ "quince-juice-wine": [
+  "Wino z soku pigwowego",
+  "4 l pasteryzowanego soku pigwowego bez konserwantów; drożdże winiarskie i pożywka według instrukcji; cukier według wskazań areometru.",
+  "Zdezynfekuj sprzęt; zmierz gęstość i kwasowość, skoryguj według źródła.|Dodaj drożdże i pożywkę; załóż rurkę fermentacyjną.|Kontroluj gęstość i temperaturę odpowiednią dla drożdży; przelej według źródła.|Po potwierdzeniu zakończenia fermentacji zlej znad osadu i pozostaw do sklarowania.",
+  "Tylko dla pełnoletnich. Adaptacja ogólnej metody, niebadana oddzielnie. Butelkuj tylko po potwierdzeniu zakończenia fermentacji; nigdy nie zamykaj szczelnie aktywnej fermentacji."
+ ],
+ "mulberry-juice-wine": [
+  "Wino z soku morwowego",
+  "4 l pasteryzowanego soku morwowego bez konserwantów; drożdże winiarskie i pożywka według instrukcji; cukier według wskazań areometru.",
+  "Zdezynfekuj sprzęt; zmierz gęstość i kwasowość, skoryguj według źródła.|Dodaj drożdże i pożywkę; załóż rurkę fermentacyjną.|Kontroluj gęstość i temperaturę odpowiednią dla drożdży; przelej według źródła.|Po potwierdzeniu zakończenia fermentacji zlej znad osadu i pozostaw do sklarowania.",
+  "Tylko dla pełnoletnich. Adaptacja ogólnej metody, niebadana oddzielnie. Butelkuj tylko po potwierdzeniu zakończenia fermentacji; nigdy nie zamykaj szczelnie aktywnej fermentacji."
+ ],
+ "milk-kefir": [
+  "Domowy kefir mleczny",
+  "2 szklanki amerykańskie mleka pasteryzowanego (nie UHT), 2 łyżki aktywnych ziaren kefirowych.",
+  "Umyj ręce i zdezynfekuj sprzęt.|Wymieszaj ziarna z mlekiem w czystym słoiku; przykryj czystą tkaniną.|Trzymaj w ciemności w 18–29°C przez 18–24 godz.; sprawdź pH 4,0–4,5.|Przecedź do czystego pojemnika i natychmiast schłodź.",
+  "Przechowuj w ≤4°C; zużyj w ciągu 3 dni. Wyrzuć, jeśli w ciągu 24 godz. nie osiągnięto wymaganej kwasowości lub pojawiła się pleśń."
+ ],
+ "kvass-mint-serving": [
+  "Kwas chlebowy z miętą",
+  "250 ml gotowego kwasu chlebowego, 3 liście mięty, 10 ml soku z cytryny.",
+  "Przygotuj dodatki i umyj świeże składniki.|Wymieszaj z gotowym schłodzonym napojem.|Podawaj od razu; nie pozostawiaj do wtórnej fermentacji.",
+  "Przepis na podanie, nie przygotowanie zakwasu. Nie zamykaj szczelnie w celu nagazowania; może zawierać alkohol. Przechowuj w lodówce w ≤4°C do 24 godz."
+ ],
+ "kefir-berry-serving": [
+  "Kefir z owocami jagodowymi",
+  "250 ml gotowego kefiru, 50 g umytych owoców jagodowych.",
+  "Przygotuj dodatki i umyj świeże składniki.|Wymieszaj z gotowym schłodzonym napojem.|Podawaj od razu; nie pozostawiaj do wtórnej fermentacji.",
+  "Przepis na podanie, nie przygotowanie zakwasu. Nie zamykaj szczelnie w celu nagazowania; może zawierać alkohol. Przechowuj w lodówce w ≤4°C do 24 godz."
+ ],
+ "kombucha-lemon-serving": [
+  "Kombucha z cytryną",
+  "250 ml gotowej kombuchy, 10 ml soku z cytryny, 2 liście mięty.",
+  "Przygotuj dodatki i umyj świeże składniki.|Wymieszaj z gotowym schłodzonym napojem.|Podawaj od razu; nie pozostawiaj do wtórnej fermentacji.",
+  "Przepis na podanie, nie przygotowanie zakwasu. Nie zamykaj szczelnie w celu nagazowania; może zawierać alkohol. Przechowuj w lodówce w ≤4°C do 24 godz."
  ]
 };
