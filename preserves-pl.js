@@ -1,4 +1,4 @@
-/* Polish translations: 88 of 200 recipes. */
+/* Polish translations: 140 of 200 recipes. */
 window.SUNLIGHT_PRESERVES_PL={
  "canned-dill": [
   "Ogórki konserwowe z koprem",
@@ -527,5 +527,317 @@ window.SUNLIGHT_PRESERVES_PL={
   "500 g miąższu mango, 200 g cukru, 15 ml soku z cytryny.",
   "Pokrój miąższ mango w kostkę.|Dodaj cukier i sok z cytryny.|Gotuj 15–25 min na małym ogniu do zgęstnienia, mieszając.|Szybko schłodź.",
   "Przechowuj w lodówce w temperaturze ≤4°C do 3 dni lub zamroź w porcjach. Nie konserwuj w słoikach."
+ ],
+ "pineapple-jam-fridge": [
+  "Dżem ananasowy do lodówki",
+  "500 g obranego ananasa, 200 g cukru, 15 ml soku z cytryny.",
+  "Usuń twardy rdzeń i rozgnieć miąższ.|Dodaj cukier i sok z cytryny.|Gotuj na małym ogniu 15–25 min do zgęstnienia, mieszając.|Szybko schłodź.",
+  "Przechowuj w lodówce w temperaturze ≤4°C do 3 dni lub zamroź w porcjach. Nie konserwuj w słoikach."
+ ],
+ "carrot-apple-chutney": [
+  "Chutney marchewkowo-jabłkowe",
+  "250 g marchwi, 250 g jabłek, 60 ml octu 5%, 40 g cukru, 5 g imbiru.",
+  "Obierz marchew i jabłka; usuń gniazda nasienne.|Zetrzyj i połącz z pozostałymi składnikami.|Duś 30 min do miękkości.",
+  "Schłodź do ≤4°C w ciągu 2 godz.; zużyj w ciągu 2 dni lub zamroź. Nie konserwuj w słoikach."
+ ],
+ "onion-relish": [
+  "Relish cebulowy",
+  "300 g cebuli, 60 ml octu 5%, 40 g cukru, 3 g soli.",
+  "Pokrój cebulę w cienkie plasterki.|Połącz z octem, cukrem i solą.|Duś 20–30 min, mieszając.",
+  "Schłodź do ≤4°C w ciągu 2 godz.; zużyj w ciągu 2 dni lub zamroź. Nie konserwuj w słoikach."
+ ],
+ "beet-relish": [
+  "Relish buraczany",
+  "300 g buraków, 50 g cebuli, 50 ml octu 5%, 20 g cukru, 3 g soli.",
+  "Ugotuj buraki do miękkości; obierz.|Zetrzyj buraki i posiekaj cebulę.|Połącz i duś 10 min.",
+  "Schłodź do ≤4°C w ciągu 2 godz.; zużyj w ciągu 2 dni lub zamroź. Nie konserwuj w słoikach."
+ ],
+ "pear-chutney": [
+  "Chutney gruszkowe",
+  "400 g gruszek, 80 g cebuli, 60 ml octu 5%, 40 g cukru, 5 g imbiru.",
+  "Obierz gruszki i usuń gniazda nasienne.|Pokrój gruszki i cebulę, połącz wszystkie składniki.|Duś 25–35 min do zgęstnienia.",
+  "Schłodź do ≤4°C w ciągu 2 godz.; zużyj w ciągu 2 dni lub zamroź. Nie konserwuj w słoikach."
+ ],
+ "pumpkin-spread": [
+  "Pasta dyniowa",
+  "400 g dyni, 80 g marchwi, 60 g cebuli, 15 ml oleju, 3 g soli.",
+  "Obierz i pokrój warzywa.|Duś z olejem i niewielką ilością wody 25–35 min do miękkości.|Dodaj sól i zmiksuj.",
+  "Schłodź do ≤4°C w ciągu 2 godz.; zużyj w ciągu 2 dni lub zamroź. Nie konserwuj w słoikach."
+ ],
+ "quick-kohlrabi": [
+  "Szybko marynowana kalarepa",
+  "250 g kalarepy, 100 ml octu 5%, 100 ml wody, 5 g soli, 10 g cukru.",
+  "Obierz i pokrój w cienkie słupki.|Rozpuść sól i cukier w occie i wodzie.|Zalej i wstaw do lodówki na 2–4 godz.",
+  "Przechowuj w temperaturze ≤4°C do 2 dni. Nie konserwuj w słoikach."
+ ],
+ "quick-red-cabbage": [
+  "Szybko marynowana czerwona kapusta",
+  "250 g czerwonej kapusty, 100 ml octu 5%, 100 ml wody, 5 g soli, 10 g cukru.",
+  "Drobno poszatkuj.|Rozpuść sól i cukier w occie i wodzie.|Zalej i wstaw do lodówki na 2–4 godz.",
+  "Przechowuj w temperaturze ≤4°C do 2 dni. Nie konserwuj w słoikach."
+ ],
+ "quick-cucumber-sesame": [
+  "Szybkie ogórki z sezamem",
+  "250 g ogórków, 5 g sezamu, 100 ml octu 5%, 100 ml wody, 5 g soli, 10 g cukru.",
+  "Umyj i pokrój ogórki, dodaj sezam.|Rozpuść sól i cukier w occie i wodzie.|Zalej i wstaw do lodówki na 2–4 godz.",
+  "Przechowuj w temperaturze ≤4°C do 2 dni. Nie konserwuj w słoikach."
+ ],
+ "quick-broccoli": [
+  "Szybko marynowane brokuły",
+  "250 g brokułów, 100 ml octu 5%, 100 ml wody, 5 g soli, 10 g cukru.",
+  "Podziel na różyczki, blanszuj 2 min i ostudź.|Rozpuść sól i cukier w occie i wodzie.|Zalej i wstaw do lodówki na 2–4 godz.",
+  "Przechowuj w temperaturze ≤4°C do 2 dni. Nie konserwuj w słoikach."
+ ],
+ "apricot-infusion": [
+  "Nalewka morelowa",
+  "250 g moreli bez pestek, 500 ml wódki spożywczej 40%, 30 g cukru.",
+  "Umyj, usuń pestki i pokrój owoce.|Włóż do czystego słoika, dodaj wódkę i cukier.|Przechowuj w lodówce 7 dni, okresowo mieszając.|Przecedź do czystej butelki.",
+  "Tylko dla pełnoletnich. Przechowuj w lodówce; nie do długotrwałego przechowywania. Końcowa zawartość alkoholu nieznana."
+ ],
+ "plum-infusion": [
+  "Nalewka śliwkowa",
+  "250 g śliwek bez pestek, 500 ml wódki spożywczej 40%, 30 g cukru.",
+  "Umyj, usuń pestki i pokrój owoce.|Włóż do czystego słoika, dodaj wódkę i cukier.|Przechowuj w lodówce 7 dni, okresowo mieszając.|Przecedź do czystej butelki.",
+  "Tylko dla pełnoletnich. Przechowuj w lodówce; nie do długotrwałego przechowywania. Końcowa zawartość alkoholu nieznana."
+ ],
+ "canned-apricots": [
+  "Morele na zimę",
+  "1–1,15 kg dojrzałych moreli na kwartę gotowego produktu; woda lub sok jabłkowy.",
+  "Umyj, przekrój na pół i usuń pestki.|Zagotuj owoce w wodzie lub soku.|Napełnij słoiki gorącymi owocami i płynem, pozostaw ½ cala wolnej przestrzeni; usuń pęcherzyki i załóż pokrywki.|Pasteryzuj we wrzątku według tabeli.",
+  "Pint: 20/25/30/35 min; quart: 25/30/35/40 min na wysokości 0–1000 / 1001–3000 / 3001–6000 / powyżej 6000 stóp. Sprawdź szczelność po 12–24 godz."
+ ],
+ "canned-nectarines": [
+  "Nektarynki na zimę",
+  "1–1,15 kg dojrzałych nektarynek na kwartę gotowego produktu; woda lub sok jabłkowy.",
+  "Umyj, przekrój na pół i usuń pestki.|Zagotuj owoce w wodzie lub soku.|Napełnij słoiki gorącymi owocami i płynem, pozostaw ½ cala wolnej przestrzeni; usuń pęcherzyki i załóż pokrywki.|Pasteryzuj we wrzątku według tabeli.",
+  "Pint: 20/25/30/35 min; quart: 25/30/35/40 min na wysokości 0–1000 / 1001–3000 / 3001–6000 / powyżej 6000 stóp. Sprawdź szczelność po 12–24 godz."
+ ],
+ "crock-cabbage-turnip": [
+  "Kapusta z rzepą kiszona w kamionce",
+  "350 g kapusty, 150 g rzepy; 2 łyżeczki soli do przetworów. Obciążnik i dodatkowa solanka: 3 łyżki soli na kwartę amerykańską wody.",
+  "Umyj i drobno pokrój warzywa; ugniataj z solą, aż puszczą sok.|Ubij w czystym naczyniu spożywczym do ¾ objętości; zastosuj obciążnik wypełniony solanką.|Codziennie sprawdzaj zanurzenie, w razie potrzeby uzupełniaj solankę. Fermentuj w 20–22°C około 2–4 tygodni.|Po ustaniu wydzielania pęcherzyków sprawdź pH (≤4,6) i wstaw do lodówki.",
+  "Wariant ogólnej metody kiszenia mieszanych warzyw, niebadany odrębnie. Przechowuj pod solanką w ≤4°C. Nie konserwuj w słoikach. Wyrzuć całą partię, jeśli pojawi się pleśń, śluz lub nieprzyjemny zapach."
+ ],
+ "crock-cabbage-parsnip": [
+  "Kapusta z pasternakiem kiszona w kamionce",
+  "400 g kapusty, 100 g pasternaku; 2 łyżeczki soli do przetworów. Obciążnik i dodatkowa solanka: 3 łyżki soli na kwartę amerykańską wody.",
+  "Umyj i drobno pokrój warzywa; ugniataj z solą, aż puszczą sok.|Ubij w czystym naczyniu spożywczym do ¾ objętości; zastosuj obciążnik wypełniony solanką.|Codziennie sprawdzaj zanurzenie, w razie potrzeby uzupełniaj solankę. Fermentuj w 20–22°C około 2–4 tygodni.|Po ustaniu wydzielania pęcherzyków sprawdź pH (≤4,6) i wstaw do lodówki.",
+  "Wariant ogólnej metody kiszenia mieszanych warzyw, niebadany odrębnie. Przechowuj pod solanką w ≤4°C. Nie konserwuj w słoikach. Wyrzuć całą partię, jeśli pojawi się pleśń, śluz lub nieprzyjemny zapach."
+ ],
+ "crock-cabbage-beet": [
+  "Kapusta z burakiem kiszona w kamionce",
+  "450 g kapusty, 50 g buraka; 2 łyżeczki soli do przetworów. Obciążnik i dodatkowa solanka: 3 łyżki soli na kwartę amerykańską wody.",
+  "Umyj i drobno pokrój warzywa; ugniataj z solą, aż puszczą sok.|Ubij w czystym naczyniu spożywczym do ¾ objętości; zastosuj obciążnik wypełniony solanką.|Codziennie sprawdzaj zanurzenie, w razie potrzeby uzupełniaj solankę. Fermentuj w 20–22°C około 2–4 tygodni.|Po ustaniu wydzielania pęcherzyków sprawdź pH (≤4,6) i wstaw do lodówki.",
+  "Wariant ogólnej metody kiszenia mieszanych warzyw, niebadany odrębnie. Przechowuj pod solanką w ≤4°C. Nie konserwuj w słoikach. Wyrzuć całą partię, jeśli pojawi się pleśń, śluz lub nieprzyjemny zapach."
+ ],
+ "fermented-cabbage-cauliflower": [
+  "Kiszona kapusta z kalafiorem",
+  "300 g kapusty, 200 g kalafiora; 2 łyżeczki soli do przetworów. Obciążnik i dodatkowa solanka: 3 łyżki soli na kwartę amerykańską wody.",
+  "Umyj i drobno pokrój warzywa; ugniataj z solą, aż puszczą sok.|Ubij w czystym naczyniu spożywczym do ¾ objętości; zastosuj obciążnik wypełniony solanką.|Codziennie sprawdzaj zanurzenie, w razie potrzeby uzupełniaj solankę. Fermentuj w 20–22°C około 2–4 tygodni.|Po ustaniu wydzielania pęcherzyków sprawdź pH (≤4,6) i wstaw do lodówki.",
+  "Wariant ogólnej metody kiszenia mieszanych warzyw, niebadany odrębnie. Przechowuj pod solanką w ≤4°C. Nie konserwuj w słoikach. Wyrzuć całą partię, jeśli pojawi się pleśń, śluz lub nieprzyjemny zapach."
+ ],
+ "fermented-cabbage-pepper": [
+  "Kiszona kapusta ze słodką papryką",
+  "400 g kapusty, 100 g słodkiej papryki; 2 łyżeczki soli do przetworów. Obciążnik i dodatkowa solanka: 3 łyżki soli na kwartę amerykańską wody.",
+  "Umyj i drobno pokrój warzywa; ugniataj z solą, aż puszczą sok.|Ubij w czystym naczyniu spożywczym do ¾ objętości; zastosuj obciążnik wypełniony solanką.|Codziennie sprawdzaj zanurzenie, w razie potrzeby uzupełniaj solankę. Fermentuj w 20–22°C około 2–4 tygodni.|Po ustaniu wydzielania pęcherzyków sprawdź pH (≤4,6) i wstaw do lodówki.",
+  "Wariant ogólnej metody kiszenia mieszanych warzyw, niebadany odrębnie. Przechowuj pod solanką w ≤4°C. Nie konserwuj w słoikach. Wyrzuć całą partię, jeśli pojawi się pleśń, śluz lub nieprzyjemny zapach."
+ ],
+ "fermented-cabbage-celeriac": [
+  "Kiszona kapusta z selerem korzeniowym",
+  "400 g kapusty, 100 g selera korzeniowego; 2 łyżeczki soli do przetworów. Obciążnik i dodatkowa solanka: 3 łyżki soli na kwartę amerykańską wody.",
+  "Umyj i drobno pokrój warzywa; ugniataj z solą, aż puszczą sok.|Ubij w czystym naczyniu spożywczym do ¾ objętości; zastosuj obciążnik wypełniony solanką.|Codziennie sprawdzaj zanurzenie, w razie potrzeby uzupełniaj solankę. Fermentuj w 20–22°C około 2–4 tygodni.|Po ustaniu wydzielania pęcherzyków sprawdź pH (≤4,6) i wstaw do lodówki.",
+  "Wariant ogólnej metody kiszenia mieszanych warzyw, niebadany odrębnie. Przechowuj pod solanką w ≤4°C. Nie konserwuj w słoikach. Wyrzuć całą partię, jeśli pojawi się pleśń, śluz lub nieprzyjemny zapach."
+ ],
+ "quick-cucumber-lemon": [
+  "Szybkie ogórki z cytryną",
+  "500 g ogórków, 20 ml soku z cytryny, 5 g soli, koper",
+  "Umyj i cienko pokrój warzywa.|Połącz pozostałe składniki i dodaj do warzyw.|Wstaw do lodówki na 2–4 godz.",
+  "Przechowuj w temperaturze ≤4°C do 2 dni. Nie konserwuj w słoikach."
+ ],
+ "quick-fennel-orange": [
+  "Fenkuł z pomarańczą",
+  "250 g fenkułu, 100 ml octu 5%, 100 ml wody, 5 g soli, 10 g cukru, skórka pomarańczowa",
+  "Umyj i cienko pokrój warzywa.|Połącz pozostałe składniki i dodaj do warzyw.|Wstaw do lodówki na 2–4 godz.",
+  "Przechowuj w temperaturze ≤4°C do 2 dni. Nie konserwuj w słoikach."
+ ],
+ "quick-carrot-cumin": [
+  "Szybka marchew z kminkiem",
+  "250 g marchwi, 100 ml octu 5%, 100 ml wody, 5 g soli, 10 g cukru, 1 łyżeczka kminku",
+  "Umyj i cienko pokrój warzywa.|Połącz pozostałe składniki i dodaj do warzyw.|Wstaw do lodówki na 2–4 godz.",
+  "Przechowuj w temperaturze ≤4°C do 2 dni. Nie konserwuj w słoikach."
+ ],
+ "cranberry-jam-fridge": [
+  "Dżem żurawinowy do lodówki",
+  "500 g żurawiny, 250 g cukru, 30 ml wody.",
+  "Umyj i pokrój owoce lub łodygi.|Dodaj cukier i wodę.|Gotuj 20–30 min, mieszając, do zgęstnienia.|Szybko schłodź.",
+  "Przechowuj w lodówce w temperaturze ≤4°C do 3 dni lub zamroź. Nie konserwuj w słoikach."
+ ],
+ "orange-marmalade-fridge": [
+  "Marmolada pomarańczowa do lodówki",
+  "500 g obranego miąższu pomarańczy, 250 g cukru, 30 ml wody.",
+  "Umyj i pokrój owoce lub łodygi.|Dodaj cukier i wodę.|Gotuj 20–30 min, mieszając, do zgęstnienia.|Szybko schłodź.",
+  "Przechowuj w lodówce w temperaturze ≤4°C do 3 dni lub zamroź. Nie konserwuj w słoikach."
+ ],
+ "rhubarb-jam-fridge": [
+  "Dżem rabarbarowy do lodówki",
+  "500 g łodyg rabarbaru bez liści, 250 g cukru, 30 ml wody.",
+  "Umyj i pokrój owoce lub łodygi.|Dodaj cukier i wodę.|Gotuj 20–30 min, mieszając, do zgęstnienia.|Szybko schłodź.",
+  "Przechowuj w lodówce w temperaturze ≤4°C do 3 dni lub zamroź. Nie konserwuj w słoikach."
+ ],
+ "pear-infusion": [
+  "Nalewka gruszkowa",
+  "250 g gruszek bez gniazd nasiennych, 500 ml wódki spożywczej 40%, 30 g cukru.",
+  "Umyj i pokrój owoce.|Włóż do czystego słoika, dodaj wódkę i cukier.|Przechowuj w lodówce 7 dni, okresowo mieszając.|Przecedź.",
+  "Tylko dla pełnoletnich. Przechowuj w lodówce; nie do długotrwałego przechowywania. Końcowa zawartość alkoholu nieznana."
+ ],
+ "apple-infusion": [
+  "Nalewka jabłkowa",
+  "250 g jabłek bez gniazd nasiennych, 500 ml wódki spożywczej 40%, 30 g cukru.",
+  "Umyj i pokrój owoce.|Włóż do czystego słoika, dodaj wódkę i cukier.|Przechowuj w lodówce 7 dni, okresowo mieszając.|Przecedź.",
+  "Tylko dla pełnoletnich. Przechowuj w lodówce; nie do długotrwałego przechowywania. Końcowa zawartość alkoholu nieznana."
+ ],
+ "peach-infusion": [
+  "Nalewka brzoskwiniowa",
+  "250 g brzoskwiń bez pestek, 500 ml wódki spożywczej 40%, 30 g cukru.",
+  "Umyj i pokrój owoce.|Włóż do czystego słoika, dodaj wódkę i cukier.|Przechowuj w lodówce 7 dni, okresowo mieszając.|Przecedź.",
+  "Tylko dla pełnoletnich. Przechowuj w lodówce; nie do długotrwałego przechowywania. Końcowa zawartość alkoholu nieznana."
+ ],
+ "apple-cranberry-sauce": [
+  "Sos jabłkowo-żurawinowy",
+  "250 g jabłek, 150 g żurawiny, 60 g cukru, 80 ml wody",
+  "Umyj i pokrój owoce, usuń gniazda nasienne lub pestki.|Połącz wszystkie składniki i duś 25–30 min.|Szybko schłodź w czystym pojemniku.",
+  "Schłodź do ≤4°C w ciągu 2 godz.; zużyj w ciągu 2 dni lub zamroź. Nie konserwuj w słoikach."
+ ],
+ "apricot-chutney": [
+  "Chutney morelowe",
+  "400 g moreli bez pestek, 60 g cebuli, 60 ml octu 5%, 40 g cukru",
+  "Umyj i pokrój owoce, usuń gniazda nasienne lub pestki.|Połącz wszystkie składniki i duś 25–30 min.|Szybko schłodź w czystym pojemniku.",
+  "Schłodź do ≤4°C w ciągu 2 godz.; zużyj w ciągu 2 dni lub zamroź. Nie konserwuj w słoikach."
+ ],
+ "peach-chutney": [
+  "Chutney brzoskwiniowe",
+  "400 g brzoskwiń bez pestek, 60 g cebuli, 60 ml octu 5%, 40 g cukru, 5 g imbiru",
+  "Umyj i pokrój owoce, usuń gniazda nasienne lub pestki.|Połącz wszystkie składniki i duś 25–30 min.|Szybko schłodź w czystym pojemniku.",
+  "Schłodź do ≤4°C w ciągu 2 godz.; zużyj w ciągu 2 dni lub zamroź. Nie konserwuj w słoikach."
+ ],
+ "canned-tomato-juice": [
+  "Sok pomidorowy na zimę",
+  "Dojrzałe pomidory; na pint dodaj 1 łyżkę butelkowanego soku z cytryny lub ¼ łyżeczki kwasu cytrynowego; na quart 2 łyżki lub ½ łyżeczki.",
+  "Umyj, pokrój i rozgnieć pomidory; zagotuj i gotuj 5 min.|Przetrzyj przez sito, usuwając nasiona i skórki, ponownie zagotuj sok.|Zakwasz każdy słoik, napełnij gorącym sokiem, pozostaw ½ cala wolnej przestrzeni.|Pasteryzuj we wrzątku.",
+  "Pint: 35/40/45/50 min; quart: 40/45/50/55 min na wysokości 0–1000 / 1001–3000 / 3001–6000 / powyżej 6000 stóp. Nigdy nie pomijaj zakwaszania. Sprawdź szczelność."
+ ],
+ "canned-grape-juice": [
+  "Sok winogronowy na zimę",
+  "Około 3½ funta dojrzałych winogron na kwartę soku; woda do przykrycia i opcjonalnie cukier.",
+  "Umyj, oddziel od szypułek, rozgnieć, zalej wrzątkiem i gotuj 10 min.|Przecedź, schładzaj w lodówce 24–48 godz. i zlej klarowny sok.|Opcjonalnie dosłódź, zagotuj i napełnij gorące sterylne słoiki, pozostawiając ¼ cala wolnej przestrzeni.|Pasteryzuj we wrzątku.",
+  "Pint/quart: 5/10/15 min na wysokości 0–1000 / 1001–6000 / powyżej 6000 stóp. Sprawdź szczelność."
+ ],
+ "canned-pickled-beets": [
+  "Marynowane buraki na zimę",
+  "7 funtów buraków (średnica 2–2½ cala), 4 szklanki amerykańskie octu 5%, 2 szklanki wody, 2 szklanki cukru, 1½ łyżeczki soli do przetworów, 2 laski cynamonu, 12 goździków, opcjonalnie 4–6 cebul.",
+  "Gotuj buraki 25–30 min, odlej wodę; ostudź, obierz i pokrój na plastry ¼ cala.|Zagotuj ocet, świeżą wodę, sól, cukier i przyprawy w woreczku.|Dodaj buraki i pokrojoną cebulę; gotuj 5 min i usuń woreczek.|Napełnij słoiki burakami i zalewą, pozostaw ½ cala wolnej przestrzeni; pasteryzuj we wrzątku.",
+  "Pint/quart: 30/35/40/45 min na wysokości 0–1000 / 1001–3000 / 3001–6000 / powyżej 6000 stóp. Nie zmieniaj proporcji octu i wody."
+ ],
+ "canned-rhubarb": [
+  "Rabarbar na zimę",
+  "½ szklanki amerykańskiej cukru na kwartę pokrojonych łodyg rabarbaru. Wyrzuć liście.",
+  "Umyj oczyszczone łodygi i pokrój na kawałki ½–1 cala.|Wymieszaj z cukrem, aż pojawi się sok.|Powoli zagotuj i natychmiast napełnij gorące słoiki, pozostawiając ½ cala wolnej przestrzeni.|Załóż pokrywki i pasteryzuj we wrzątku.",
+  "Pint/quart: 15/20/25 min na wysokości 0–1000 / 1001–6000 / powyżej 6000 stóp. Sprawdź szczelność."
+ ],
+ "canned-whole-grapes": [
+  "Całe winogrona na zimę",
+  "Około 2 funtów jędrnych, niedojrzałych winogron na kwartę; lekki syrop (5¾ szklanki amerykańskiej wody i 1½ szklanki cukru).",
+  "Oddziel owoce od szypułek i umyj.|Przygotuj gorący syrop.|Blanszuj winogrona 30 sek., odcedź; napełnij słoiki owocami i syropem, pozostaw 1 cal wolnej przestrzeni.|Pasteryzuj we wrzątku.",
+  "Pint/quart: 10/15/15/20 min na wysokości 0–1000 / 1001–3000 / 3001–6000 / powyżej 6000 stóp. Tylko napełnianie na gorąco. Sprawdź szczelność."
+ ],
+ "raspberry-juice-wine": [
+  "Wino z soku malinowego",
+  "4 l pasteryzowanego soku malinowego bez konserwantów; drożdże winiarskie i pożywka według instrukcji; cukier według wskazań areometru.",
+  "Zdezynfekuj sprzęt; sprawdź gęstość i kwasowość, w razie potrzeby dodaj cukier do SG 1,085–1,090; kwasowość skoryguj według źródła.|Dodaj drożdże i pożywkę; załóż rurkę fermentacyjną.|Kontroluj gęstość i temperaturę odpowiednią dla drożdży; przelej pod rurkę zgodnie ze źródłem.|Po potwierdzeniu zakończenia fermentacji zlej znad osadu i pozostaw do sklarowania.",
+  "Tylko dla pełnoletnich. Adaptacja ogólnej metody, nie odrębna sprawdzona receptura. Nigdy nie zamykaj szczelnie aktywnej fermentacji; butelkuj dopiero po potwierdzeniu jej zakończenia."
+ ],
+ "blueberry-juice-wine": [
+  "Wino z soku jagodowego",
+  "4 l pasteryzowanego soku jagodowego bez konserwantów; drożdże winiarskie i pożywka według instrukcji; cukier według wskazań areometru.",
+  "Zdezynfekuj sprzęt; sprawdź gęstość i kwasowość, w razie potrzeby dodaj cukier do SG 1,085–1,090; kwasowość skoryguj według źródła.|Dodaj drożdże i pożywkę; załóż rurkę fermentacyjną.|Kontroluj gęstość i temperaturę odpowiednią dla drożdży; przelej pod rurkę zgodnie ze źródłem.|Po potwierdzeniu zakończenia fermentacji zlej znad osadu i pozostaw do sklarowania.",
+  "Tylko dla pełnoletnich. Adaptacja ogólnej metody, nie odrębna sprawdzona receptura. Nigdy nie zamykaj szczelnie aktywnej fermentacji; butelkuj dopiero po potwierdzeniu jej zakończenia."
+ ],
+ "plum-juice-wine": [
+  "Wino z soku śliwkowego",
+  "4 l pasteryzowanego soku śliwkowego bez konserwantów; drożdże winiarskie i pożywka według instrukcji; cukier według wskazań areometru.",
+  "Zdezynfekuj sprzęt; sprawdź gęstość i kwasowość, w razie potrzeby dodaj cukier do SG 1,085–1,090; kwasowość skoryguj według źródła.|Dodaj drożdże i pożywkę; załóż rurkę fermentacyjną.|Kontroluj gęstość i temperaturę odpowiednią dla drożdży; przelej pod rurkę zgodnie ze źródłem.|Po potwierdzeniu zakończenia fermentacji zlej znad osadu i pozostaw do sklarowania.",
+  "Tylko dla pełnoletnich. Adaptacja ogólnej metody, nie odrębna sprawdzona receptura. Nigdy nie zamykaj szczelnie aktywnej fermentacji; butelkuj dopiero po potwierdzeniu jej zakończenia."
+ ],
+ "peach-juice-wine": [
+  "Wino z soku brzoskwiniowego",
+  "4 l pasteryzowanego soku brzoskwiniowego bez konserwantów; drożdże winiarskie i pożywka według instrukcji; cukier według wskazań areometru.",
+  "Zdezynfekuj sprzęt; sprawdź gęstość i kwasowość, w razie potrzeby dodaj cukier do SG 1,085–1,090; kwasowość skoryguj według źródła.|Dodaj drożdże i pożywkę; załóż rurkę fermentacyjną.|Kontroluj gęstość i temperaturę odpowiednią dla drożdży; przelej pod rurkę zgodnie ze źródłem.|Po potwierdzeniu zakończenia fermentacji zlej znad osadu i pozostaw do sklarowania.",
+  "Tylko dla pełnoletnich. Adaptacja ogólnej metody, nie odrębna sprawdzona receptura. Nigdy nie zamykaj szczelnie aktywnej fermentacji; butelkuj dopiero po potwierdzeniu jej zakończenia."
+ ],
+ "blackberry-juice-wine": [
+  "Wino z soku jeżynowego",
+  "4 l pasteryzowanego soku jeżynowego bez konserwantów; drożdże winiarskie i pożywka według instrukcji; cukier według wskazań areometru.",
+  "Zdezynfekuj sprzęt; sprawdź gęstość i kwasowość, w razie potrzeby dodaj cukier do SG 1,085–1,090; kwasowość skoryguj według źródła.|Dodaj drożdże i pożywkę; załóż rurkę fermentacyjną.|Kontroluj gęstość i temperaturę odpowiednią dla drożdży; przelej pod rurkę zgodnie ze źródłem.|Po potwierdzeniu zakończenia fermentacji zlej znad osadu i pozostaw do sklarowania.",
+  "Tylko dla pełnoletnich. Adaptacja ogólnej metody, nie odrębna sprawdzona receptura. Nigdy nie zamykaj szczelnie aktywnej fermentacji; butelkuj dopiero po potwierdzeniu jej zakończenia."
+ ],
+ "kiwi-jam-fridge": [
+  "Dżem z kiwi do lodówki",
+  "500 g obranego kiwi, 250 g cukru, 50 ml wody.",
+  "Umyj i pokrój przygotowane owoce lub łodygi.|Połącz z cukrem i wodą.|Gotuj 20–30 min, mieszając, do zgęstnienia.|Szybko schłodź.",
+  "Przechowuj w lodówce w temperaturze ≤4°C do 3 dni lub zamroź. Nie konserwuj w słoikach."
+ ],
+ "nectarine-jam-fridge": [
+  "Dżem nektarynkowy do lodówki",
+  "500 g nektarynek bez pestek, 250 g cukru, 50 ml wody.",
+  "Umyj i pokrój przygotowane owoce lub łodygi.|Połącz z cukrem i wodą.|Gotuj 20–30 min, mieszając, do zgęstnienia.|Szybko schłodź.",
+  "Przechowuj w lodówce w temperaturze ≤4°C do 3 dni lub zamroź. Nie konserwuj w słoikach."
+ ],
+ "lemon-jam-fridge": [
+  "Dżem cytrynowy do lodówki",
+  "500 g miąższu cytryn bez pestek, 250 g cukru, 50 ml wody.",
+  "Umyj i pokrój przygotowane owoce lub łodygi.|Połącz z cukrem i wodą.|Gotuj 20–30 min, mieszając, do zgęstnienia.|Szybko schłodź.",
+  "Przechowuj w lodówce w temperaturze ≤4°C do 3 dni lub zamroź. Nie konserwuj w słoikach."
+ ],
+ "strawberry-rhubarb-jam": [
+  "Dżem truskawkowo-rabarbarowy do lodówki",
+  "500 g truskawek i łodyg rabarbaru (po 250 g; wyrzuć liście), 250 g cukru, 50 ml wody.",
+  "Umyj i pokrój przygotowane owoce lub łodygi.|Połącz z cukrem i wodą.|Gotuj 20–30 min, mieszając, do zgęstnienia.|Szybko schłodź.",
+  "Przechowuj w lodówce w temperaturze ≤4°C do 3 dni lub zamroź. Nie konserwuj w słoikach."
+ ],
+ "zucchini-relish": [
+  "Relish z cukinii",
+  "300 g cukinii, 80 g cebuli, 60 ml octu 5%, 40 g cukru, 3 g soli",
+  "Umyj, oczyść i drobno pokrój składniki.|Połącz i duś 25–30 min, mieszając.|Przełóż do czystego pojemnika i szybko schłodź.",
+  "Przechowuj w lodówce w ≤4°C do 2 dni lub zamroź. Nie konserwuj w słoikach."
+ ],
+ "tomato-pepper-sauce": [
+  "Sos pomidorowo-paprykowy",
+  "350 g pomidorów, 150 g słodkiej papryki, 10 ml oleju, 3 g soli",
+  "Umyj, oczyść i drobno pokrój składniki.|Połącz i duś 25–30 min, mieszając.|Przełóż do czystego pojemnika i szybko schłodź.",
+  "Przechowuj w lodówce w ≤4°C do 2 dni lub zamroź. Nie konserwuj w słoikach."
+ ],
+ "pineapple-chutney": [
+  "Chutney ananasowe",
+  "400 g obranego ananasa, 60 g cebuli, 60 ml octu 5%, 40 g cukru, 5 g imbiru",
+  "Umyj, oczyść i drobno pokrój składniki.|Połącz i duś 25–30 min, mieszając.|Przełóż do czystego pojemnika i szybko schłodź.",
+  "Przechowuj w lodówce w ≤4°C do 2 dni lub zamroź. Nie konserwuj w słoikach."
+ ],
+ "strawberry-infusion": [
+  "Nalewka truskawkowa",
+  "250 g truskawek bez szypułek, 500 ml wódki spożywczej 40%, 30 g cukru.",
+  "Umyj owoce, pokrój lub rozgnieć.|Włóż do czystego słoika z wódką i cukrem.|Przechowuj w lodówce 7 dni, okresowo mieszając.|Przecedź do czystej butelki.",
+  "Tylko dla pełnoletnich. Przechowuj w lodówce; nie do długotrwałego przechowywania. Końcowa zawartość alkoholu nieznana."
+ ],
+ "quince-infusion": [
+  "Nalewka pigwowa",
+  "250 g pigwy bez gniazd nasiennych, 500 ml wódki spożywczej 40%, 30 g cukru.",
+  "Umyj owoce, pokrój lub rozgnieć.|Włóż do czystego słoika z wódką i cukrem.|Przechowuj w lodówce 7 dni, okresowo mieszając.|Przecedź do czystej butelki.",
+  "Tylko dla pełnoletnich. Przechowuj w lodówce; nie do długotrwałego przechowywania. Końcowa zawartość alkoholu nieznana."
+ ],
+ "cranberry-infusion": [
+  "Nalewka żurawinowa",
+  "250 g żurawiny, 500 ml wódki spożywczej 40%, 30 g cukru.",
+  "Umyj owoce, pokrój lub rozgnieć.|Włóż do czystego słoika z wódką i cukrem.|Przechowuj w lodówce 7 dni, okresowo mieszając.|Przecedź do czystej butelki.",
+  "Tylko dla pełnoletnich. Przechowuj w lodówce; nie do długotrwałego przechowywania. Końcowa zawartość alkoholu nieznana."
  ]
 };
