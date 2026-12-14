@@ -7,18 +7,33 @@ const $=id=>document.getElementById(id),lang=$('lang'),png=$('downloadImage'),pd
 if(!lang||!png||!pdf||!status)return;
 const tr=k=>labels[k].split('|')[Math.max(0,locales.indexOf(lang.value))];
 let busy=false;
-function sync(){png.textContent='🖼️ '+tr('png');pdf.textContent='📄 '+tr('pdf');png.disabled=pdf.disabled=busy;}
+const quick=$('quickResult');
+function sync(){
+ png.textContent='🖼️ '+tr('png');pdf.textContent='📄 '+tr('pdf');png.disabled=pdf.disabled=busy;
+ for(const [id,source,icon] of [['quickCopy','copyMenu','📋 '],['quickPrint','printMenu','🖨️ '],['quickPng','downloadImage',''],['quickPdf','downloadPdf','']]){
+  const el=$(id);if(el){el.textContent=icon+$(source).textContent;el.disabled=busy;}
+ }
+}
 lang.addEventListener('change',sync);sync();
 const W=900,H=1273,M=50,BOTTOM=1195;
 const canvas=(w,h)=>{const c=document.createElement('canvas');c.width=w;c.height=h;return c};
 const clean=x=>(x?.textContent||'').trim();
-function snapshot(){
+function snapshot(kind='menu'){
+ if(kind==='dish')return snapshotDish();
  const root=$('plan');if(!root||$('summary').hidden||!root.children.length)throw Error('No menu');
  const stats=[...$('summary').querySelectorAll('.stat')].map(e=>[clean(e.querySelector('small')),clean(e.querySelector('strong'))].join(': '));
  const notes=[...$('summary').querySelectorAll(':scope > small')].map(clean).filter(Boolean);
  const days=[...root.children].map(day=>({heading:clean(day.querySelector('h2')),meta:[clean(day.querySelector(':scope > p')),clean(day.querySelector(':scope > small'))].filter(Boolean),meals:[...day.querySelectorAll('.day-grid > article')].map(card=>({heading:clean(card.querySelector('h3')),name:clean(card.querySelector('h4')),meta:[clean(card.querySelector('.macros')),clean(card.querySelector(':scope > small'))].filter(Boolean),items:[...card.querySelectorAll('ul li')].map(clean),recipeTitle:clean(card.querySelector('details summary')),recipe:clean(card.querySelector('details p')),image:card.querySelector('img')?.currentSrc||card.querySelector('img')?.src||''}))}));
  const shopping=[...$('shopping').querySelectorAll('label')].map(clean);
  return {lang:lang.value,title:clean(document.querySelector('main h1'))||'Meal planner',stats,notes,days,shopping,shoppingTitle:clean($('shoppingPanel').querySelector('h2')),shoppingNote:clean($('shoppingPanel').querySelector('p small'))};
+}
+function snapshotDish(){
+ if(!quick||quick.hidden||!quick.querySelector('h3'))throw Error('No dish');
+ const mode=$('quickHigh').getAttribute('aria-pressed')==='true'?'quickHigh':'quickLow';
+ const title=clean($(mode).querySelector('span'))||clean(document.querySelector('main h1'));
+ const image=quick.querySelector('img');
+ const meal={heading:clean(quick.querySelector('.quick-energy')),name:clean(quick.querySelector('h3')),meta:[...quick.querySelectorAll(':scope > .macros')].map(clean),items:[...quick.querySelectorAll(':scope > ul li')].map(clean),recipeTitle:clean(quick.querySelector(':scope > h4')),recipe:clean(quick.querySelector(':scope > h4 + p')),image:image?.currentSrc||image?.src||''};
+ return {kind:'dish',lang:lang.value,title,stats:[],notes:[...quick.querySelectorAll(':scope > small')].map(clean).filter(Boolean),days:[{heading:'',meta:[],meals:[meal]}],shopping:[],shoppingTitle:'',shoppingNote:''};
 }
 function drawQR(ctx,x,y){ctx.fillStyle='#fff';ctx.fillRect(x,y,135,135);ctx.fillStyle='#1b1b1b';qr.forEach((r,j)=>{for(let i=0;i<r.length;i++)if(r[i]==='1')ctx.fillRect(x+i*3,y+j*3,3,3)});}
 function wrap(ctx,value,width){const out=[];for(const paragraph of String(value).split('\n')){let line='';let words=paragraph.match(/\S+\s*/gu)||[''];for(let w of words){if(ctx.measureText(line+w).width<=width){line+=w;continue}if(line.trim())out.push(line.trim());line='';if(ctx.measureText(w).width<=width){line=w;continue}for(const char of Array.from(w)){if(line&&ctx.measureText(line+char).width>width){out.push(line.trim());line=''}line+=char}}if(line.trim()||!out.length)out.push(line.trim())}return out}
@@ -35,15 +50,16 @@ async function render(data){
  function loadImage(src){return new Promise(resolve=>{if(!src){resolve(null);return}let done=false;const img=new Image();const finish=v=>{if(done)return;done=true;clearTimeout(timer);resolve(v)};const timer=setTimeout(()=>finish(null),2500);img.onload=()=>finish(img);img.onerror=()=>finish(null);img.src=src;})}
  page();
  // Load only the generated menu's own same-origin illustrations.
- const images=await Promise.all(data.days.flatMap(d=>d.meals).map(m=>{try{const u=new URL(m.image,location.href);return u.origin===location.origin&&m.image?loadImage(u.href):Promise.resolve(null)}catch{return Promise.resolve(null)}}));
+ const images=await Promise.all(data.days.flatMap(d=>d.meals).map(m=>{try{const u=new URL(m.image,location.href);return m.image&&(u.origin===location.origin||/^data:image\/(?:svg\+xml|png|jpeg|webp)[;,]/i.test(m.image))?loadImage(u.href):Promise.resolve(null)}catch{return Promise.resolve(null)}}));
  let idx=0;
  data.stats.forEach(s=>block(s,{size:24,bold:true,color:'#79541b',gap:5}));
- data.notes.forEach(s=>block(s,{size:16,color:'#685d4c',gap:4}));rule();
+ if(data.kind!=='dish'){data.notes.forEach(s=>block(s,{size:16,color:'#685d4c',gap:4}));rule();}
  for(const day of data.days){ensure(145);block(day.heading,{size:29,bold:true,color:'#78501b',shade:true});day.meta.forEach(s=>block(s,{size:19,gap:3}));
-  for(const meal of day.meals){const img=images[idx++];ensure(img?320:155);block(meal.heading,{size:23,bold:true,color:'#805a24'});block(meal.name,{size:24,bold:true});if(img){ensure(196);const iw=250,ih=180;const ratio=Math.min(iw/img.width,ih/img.height);const dw=img.width*ratio,dh=img.height*ratio;ctx.drawImage(img,rtl?W-M-dw:M,y,dw,dh);y+=dh+10}
+  for(const meal of day.meals){const img=images[idx++];ensure(img?320:155);block(meal.heading,{size:23,bold:true,color:'#805a24'});block(meal.name,{size:24,bold:true});if(img){ensure(196);const iw=data.kind==='dish'?440:250,ih=data.kind==='dish'?240:180;const ratio=Math.min(iw/img.width,ih/img.height);const dw=img.width*ratio,dh=img.height*ratio;ctx.drawImage(img,rtl?W-M-dw:M,y,dw,dh);y+=dh+10}
    meal.meta.forEach(s=>block(s,{size:18,gap:3}));meal.items.forEach(s=>block('• '+s,{size:19,indent:12,gap:2}));if(meal.recipe){block(meal.recipeTitle,{size:18,bold:true,gap:2});block(meal.recipe,{size:19,gap:6})}rule();
   }
  }
+ if(data.kind==='dish')data.notes.forEach(s=>block(s,{size:16,color:'#685d4c',gap:4}));
  if(data.shopping.length){ensure(120);block(data.shoppingTitle,{size:29,bold:true,color:'#78501b',shade:true});data.shopping.forEach(s=>block('• '+s,{size:19,indent:12,gap:2}));block(data.shoppingNote,{size:16,color:'#685d4c'});}
  pages.forEach((p,i)=>{const g=p.getContext('2d');g.fillStyle='#d9bf91';g.fillRect(M,1210,W-2*M,1);g.font='14px system-ui,Arial,sans-serif';g.direction='ltr';g.textAlign='left';g.textBaseline='top';g.fillStyle='#66543b';g.fillText(url,M,1223);g.textAlign='right';g.fillText((i+1)+' / '+pages.length,W-M,1241);});
  return pages;
@@ -56,6 +72,54 @@ async function pdfBlob(pages){
  for(let i=0;i<pages.length;i++){const p=pages[i],id=3+3*i;const jpg=new Uint8Array(await (await toBlob(p,'image/jpeg',.9)).arrayBuffer());const stream='q\n595.28 0 0 841.89 0 0 cm\n/Im0 Do\nQ\n';obj(id,'<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /XObject << /Im0 '+(id+1)+' 0 R >> >> /Contents '+(id+2)+' 0 R >>');offsets[id+1]=length;add((id+1)+' 0 obj\n<< /Type /XObject /Subtype /Image /Width '+p.width+' /Height '+p.height+' /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length '+jpg.length+' >>\nstream\n');add(jpg);add('\nendstream\nendobj\n');obj(id+2,'<< /Length '+enc.encode(stream).length+' >>\nstream\n'+stream+'endstream');}
  const start=length;add('xref\n0 '+offsets.length+'\n0000000000 65535 f \n');for(let i=1;i<offsets.length;i++)add(String(offsets[i]).padStart(10,'0')+' 00000 n \n');add('trailer\n<< /Size '+offsets.length+' /Root 1 0 R >>\nstartxref\n'+start+'\n%%EOF\n');return new Blob(parts,{type:'application/pdf'});
 }
-async function download(type){if(busy)return;busy=true;sync();status.textContent=tr('busy');let pages=[];try{const data=snapshot();pages=await render(data);const blob=type==='png'?await pngBlob(pages):await pdfBlob(pages);const href=URL.createObjectURL(blob),a=document.createElement('a');a.href=href;a.download='Sunlight-Culinary-menu-'+new Date().toISOString().slice(0,10)+'.'+type;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(href),60000);status.textContent=tr('ready')}catch(e){console.error('Sunlight menu export:',e);status.textContent=tr('error')}finally{pages.forEach(p=>{p.width=1;p.height=1});busy=false;sync()}}
+function brandStrip(host){
+ if(!host||host.querySelector('.sunlight-share-brand'))return;
+ const wrap=document.createElement('div');wrap.className='sunlight-share-brand';
+ const words=document.createElement('div'),strong=document.createElement('strong'),link=document.createElement('a');
+ strong.textContent='☀ Sunlight Culinary';link.href=url;link.textContent=url;link.target='_blank';link.rel='noopener';words.append(strong,link);
+ const qrCanvas=canvas(135,135);drawQR(qrCanvas.getContext('2d'),0,0);qrCanvas.setAttribute('role','img');qrCanvas.setAttribute('aria-label','Sunlight Culinary QR');
+ wrap.append(words,qrCanvas);host.append(wrap);
+}
+function mountQuick(){
+ if(!quick||quick.hidden||!quick.querySelector('h3'))return;
+ if(!quick.querySelector('#quickCopy')){
+  const actions=document.createElement('div');actions.className='menu-actions quick-share-actions';
+  for(const id of ['quickCopy','quickPrint','quickPng','quickPdf']){const b=document.createElement('button');b.type='button';b.id=id;actions.append(b)}
+  const state=document.createElement('span');state.id='quickShareStatus';state.setAttribute('role','status');actions.append(state);quick.append(actions);
+  $('quickCopy').addEventListener('click',()=>copy('dish'));
+  $('quickPrint').addEventListener('click',()=>download('print','dish'));
+  $('quickPng').addEventListener('click',()=>download('png','dish'));
+  $('quickPdf').addEventListener('click',()=>download('pdf','dish'));
+ }
+ brandStrip(quick);sync();
+}
+const summary=$('summary');brandStrip(summary);
+if(quick){new MutationObserver(mountQuick).observe(quick,{childList:true,attributes:true,attributeFilter:['hidden']});mountQuick();}
+function report(kind,key){const el=kind==='dish'?$('quickShareStatus'):status;if(el)el.textContent=tr(key)}
+function copiedText(data){
+ const lines=['☀ Sunlight Culinary',data.title,...data.stats,...data.notes];
+ for(const day of data.days){lines.push('',day.heading,...day.meta);for(const meal of day.meals)lines.push('',meal.name,meal.heading,...meal.meta,...meal.items,meal.recipeTitle,meal.recipe)}
+ if(data.shopping.length)lines.push('',data.shoppingTitle,...data.shopping,data.shoppingNote);
+ lines.push('',url);return lines.filter(v=>v!==undefined&&v!==null).join('\n');
+}
+async function copy(kind){try{const value=copiedText(snapshot(kind));if(navigator.clipboard?.writeText){await navigator.clipboard.writeText(value)}else{const t=document.createElement('textarea');t.value=value;t.style.position='fixed';t.style.opacity='0';document.body.append(t);t.select();const ok=document.execCommand('copy');t.remove();if(!ok)throw Error('Copy unavailable')}report(kind,'ready')}catch(e){console.error(e);report(kind,'error')}}
+async function printPages(pages){
+ const previous=$('sunlight-print-export');previous?.remove();
+ const root=document.createElement('div');root.id='sunlight-print-export';
+ const imgs=pages.map(p=>{const img=document.createElement('img');img.src=p.toDataURL('image/png');img.alt='Sunlight Culinary';root.append(img);return img});
+ document.body.append(root);
+ try{await Promise.all(imgs.map(img=>img.decode?img.decode():Promise.resolve()));document.body.classList.add('sunlight-printing');const cleanup=()=>{document.body.classList.remove('sunlight-printing');root.remove()};window.addEventListener('afterprint',cleanup,{once:true});window.print();}catch(e){root.remove();document.body.classList.remove('sunlight-printing');throw e}
+}
+async function download(type,kind='menu'){
+ if(busy)return;busy=true;sync();report(kind,'busy');let pages=[];
+ try{
+  const data=snapshot(kind);pages=await render(data);
+  if(type==='print'){await printPages(pages);report(kind,'ready');return}
+  const blob=type==='png'?await pngBlob(pages):await pdfBlob(pages),href=URL.createObjectURL(blob),a=document.createElement('a');
+  a.href=href;a.download='Sunlight-Culinary-'+kind+'-'+new Date().toISOString().slice(0,10)+'.'+type;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(href),60000);report(kind,'ready')
+ }catch(e){console.error('Sunlight export:',e);report(kind,'error')}finally{pages.forEach(p=>{p.width=1;p.height=1});busy=false;sync()}
+}
 png.addEventListener('click',()=>download('png'));pdf.addEventListener('click',()=>download('pdf'));
+$('copyMenu').addEventListener('click',e=>{e.preventDefault();e.stopImmediatePropagation();copy('menu')},true);
+$('printMenu').addEventListener('click',e=>{e.preventDefault();e.stopImmediatePropagation();download('print')},true);
 })();
