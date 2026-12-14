@@ -1,4 +1,4 @@
-/* German translation: 140/200. */
+/* Complete German translation: 200 recipes. */
 window.SUNLIGHT_PRESERVES_DE={
  "canned-dill": [
   "Eingekochte Dillgurken",
@@ -839,5 +839,365 @@ window.SUNLIGHT_PRESERVES_DE={
   "250 g Cranberrys, 500 ml Trinkwodka (40 %), 30 g Zucker.",
   "Früchte waschen, schneiden oder zerdrücken.|Mit Wodka und Zucker in ein sauberes Glas geben.|7 Tage kühlen, regelmäßig umrühren.|In eine saubere Flasche abseihen.",
   "Nur für Erwachsene. Gekühlt lagern, nicht zur Langzeitlagerung; endgültiger Alkoholgehalt unbekannt."
+ ],
+ "canned-pickled-carrots": [
+  "Eingekochte eingelegte Möhren",
+  "2¾ lb geschälte Möhren; 5½ US-Cups Essig (5 %), 1 Cup Wasser, 2 Cups Zucker, 2 TL Einlegesalz, 8 TL Senfsamen, 4 TL Selleriesamen.",
+  "Gewaschene Möhren in ½ Zoll dicke Scheiben schneiden.|Essig, Wasser, Zucker und Salz 3 Min. kochen; Möhren zugeben und etwa 10 Min. köcheln.|Je 2 TL Senfsamen und 1 TL Selleriesamen in heiße Pint-Gläser geben; Möhren bis 1 Zoll und Flüssigkeit bis ½ Zoll unter den Rand füllen.|Einkochdeckel aufsetzen und im kochenden Wasserbad einkochen.",
+  "Pint: 15/20/25 Min. bei 0–1000 / 1001–6000 / über 6000 ft Höhe. Mengenverhältnisse nicht ändern. Verschlüsse nach 12–24 Stunden prüfen."
+ ],
+ "canned-bread-butter-cucumber": [
+  "Süßsaure Gurken",
+  "6 lb Einlegegurken, 8 US-Cups geschnittene Zwiebeln, ½ Cup Einlegesalz, 4 Cups Essig (5 %), 4½ Cups Zucker, 2 EL Senfsamen, 1½ EL Selleriesamen, 1 EL Kurkuma.",
+  "Waschen, Blütenenden abschneiden, in 3/16 Zoll dicke Scheiben schneiden; mit Zwiebeln und Salz mischen.|Mit Eis bedecken, 3–4 Stunden kühlen, abtropfen lassen.|Übrige Zutaten 10 Min. kochen; Gemüse zugeben, erneut aufkochen und mit Sud einfüllen, ½ Zoll Kopfraum lassen.|Einkochdeckel aufsetzen und im kochenden Wasserbad einkochen.",
+  "Pint oder Quart: 10/15/20 Min. bei 0–1000 / 1001–6000 / über 6000 ft Höhe. Mengenverhältnisse nicht ändern. Verschlüsse nach 12–24 Stunden prüfen."
+ ],
+ "canned-bread-butter-zucchini": [
+  "Süßsaure Zucchini",
+  "6 lb schlanke Zucchini (1–1½ Zoll Durchmesser), 8 US-Cups geschnittene Zwiebeln, ½ Cup Einlegesalz, 4 Cups Essig (5 %), 4½ Cups Zucker, 2 EL Senfsamen, 1½ EL Selleriesamen, 1 EL Kurkuma.",
+  "Waschen, Blütenenden abschneiden, in 3/16 Zoll dicke Scheiben schneiden; mit Zwiebeln und Salz mischen.|Mit Eis bedecken, 3–4 Stunden kühlen, abtropfen lassen.|Übrige Zutaten 10 Min. kochen; Gemüse zugeben, erneut aufkochen und mit Sud einfüllen, ½ Zoll Kopfraum lassen.|Einkochdeckel aufsetzen und im kochenden Wasserbad einkochen.",
+  "Pint oder Quart: 10/15/20 Min. bei 0–1000 / 1001–6000 / über 6000 ft Höhe. Mengenverhältnisse nicht ändern. Verschlüsse nach 12–24 Stunden prüfen."
+ ],
+ "canned-pickled-cauliflower": [
+  "Eingekochter eingelegter Blumenkohl",
+  "12 US-Cups Blumenkohlröschen (1–2 Zoll), 4 Cups Essig (5 %), 2 Cups Zucker, 2 Cups geschnittene Zwiebeln, 1 Cup gewürfelte rote Paprika, 2 EL Senfsamen, 1 EL Selleriesamen, 1 TL Kurkuma, 1 TL Chiliflocken; Salz zum Blanchieren.",
+  "Waschen, putzen und 3 Min. in Wasser mit 4 TL Einlegesalz pro US-Gallone kochen; abtropfen und abkühlen lassen.|Essig, Zucker, Zwiebeln, rote Paprika und Gewürze 5 Min. köcheln.|Zwiebeln und Paprika auf Gläser verteilen; Gemüse und Sud zugeben, ½ Zoll Kopfraum lassen.|Einkochdeckel aufsetzen und im kochenden Wasserbad einkochen.",
+  "Half-Pint oder Pint: 10/15/20 Min. bei 0–1000 / 1001–6000 / über 6000 ft Höhe. Mengenverhältnisse nicht ändern. Verschlüsse nach 12–24 Stunden prüfen."
+ ],
+ "canned-pickled-brussels": [
+  "Eingekochter eingelegter Rosenkohl",
+  "12 US-Cups kleine Rosenkohlröschen, 4 Cups Essig (5 %), 2 Cups Zucker, 2 Cups geschnittene Zwiebeln, 1 Cup gewürfelte rote Paprika, 2 EL Senfsamen, 1 EL Selleriesamen, 1 TL Kurkuma, 1 TL Chiliflocken; Salz zum Blanchieren.",
+  "Waschen, putzen und 4 Min. in Wasser mit 4 TL Einlegesalz pro US-Gallone kochen; abtropfen und abkühlen lassen.|Essig, Zucker, Zwiebeln, rote Paprika und Gewürze 5 Min. köcheln.|Zwiebeln und Paprika auf Gläser verteilen; Gemüse und Sud zugeben, ½ Zoll Kopfraum lassen.|Einkochdeckel aufsetzen und im kochenden Wasserbad einkochen.",
+  "Half-Pint oder Pint: 10/15/20 Min. bei 0–1000 / 1001–6000 / über 6000 ft Höhe. Mengenverhältnisse nicht ändern. Verschlüsse nach 12–24 Stunden prüfen."
+ ],
+ "canned-pickled-okra": [
+  "Eingelegte Okraschoten mit Dill",
+  "7 lb kleine Okraschoten, 6 kleine Chilischoten, 4 TL Dillsamen, 8–9 Knoblauchzehen, ⅔ US-Cup Einlegesalz, 6 Cups Wasser, 6 Cups Essig (5 %).",
+  "Okraschoten waschen und putzen.|Ganze Schoten und je 1 Knoblauchzehe in Pint-Gläser füllen, ½ Zoll Kopfraum lassen.|Übrige Zutaten aufkochen und bis ½ Zoll unter den Rand einfüllen.|Einkochdeckel aufsetzen und im kochenden Wasserbad einkochen.",
+  "Pint: 10/15/20 Min. bei 0–1000 / 1001–6000 / über 6000 ft Höhe. Mengenverhältnisse nicht ändern. Verschlüsse nach 12–24 Stunden prüfen."
+ ],
+ "canned-pickled-bell-peppers": [
+  "Eingekochte eingelegte Gemüsepaprika",
+  "7 lb Gemüsepaprika, 3½ US-Cups Zucker, 3 Cups Essig (5 %), 3 Cups Wasser, 9 Knoblauchzehen, 4½ TL Einlegesalz.",
+  "Waschen, entkernen und in Streifen schneiden.|Zucker, Essig und Wasser 1 Min. kochen; Paprika zugeben und erneut aufkochen.|Je ½ Knoblauchzehe und ¼ TL Salz in sterile Half-Pint-Gläser geben (doppelte Menge für Pint); Paprika und Sud einfüllen, ½ Zoll Kopfraum lassen.|Einkochdeckel aufsetzen und im kochenden Wasserbad einkochen.",
+  "Half-Pint oder Pint: 5/10/15 Min. bei 0–1000 / 1001–6000 / über 6000 ft Höhe. Mengenverhältnisse nicht ändern. Verschlüsse nach 12–24 Stunden prüfen."
+ ],
+ "canned-pickled-hot-peppers": [
+  "Eingekochte eingelegte Chilischoten",
+  "4 lb Chilischoten und 3 lb Gemüsepaprika; 5 US-Cups Essig (5 %), 1 Cup Wasser, 4 TL Einlegesalz, 2 EL Zucker, 2 Knoblauchzehen.",
+  "Handschuhe tragen; Paprika waschen, kleine Schoten 2–4 Mal einschneiden, große vierteln.|Bei 400 °F 6–8 Min. rösten, bis die Haut Blasen wirft, abkühlen und häuten; kleine Schoten flach drücken. Gläser mit ½ Zoll Kopfraum füllen.|Übrige Zutaten 10 Min. köcheln, Knoblauch entfernen und heißen Sud bis ½ Zoll unter den Rand einfüllen.|Einkochdeckel aufsetzen und im kochenden Wasserbad einkochen.",
+  "Half-Pint oder Pint: 10/15/20 Min. bei 0–1000 / 1001–6000 / über 6000 ft Höhe. Mengenverhältnisse nicht ändern. Verschlüsse nach 12–24 Stunden prüfen."
+ ],
+ "crock-red-cabbage": [
+  "Rotkohl im Gärtopf",
+  "500 g Rotkohl; 2¼ US-TL Einlegesalz; Gäraufsatz, Gewicht und pH-Messgerät.",
+  "Zutaten waschen und fein hobeln oder raspeln.|Mit Salz kneten, bis Saft austritt; fest in ein sauberes lebensmittelechtes Gefäß füllen.|Unter Lake beschweren, bei Bedarf 2%ige Lake (20 g Salz pro Liter Wasser) ergänzen. Gäraufsatz anbringen; dunkel bei 20–22 °C lagern.|pH und Bedeckung kontrollieren; meist 3–4 Wochen, fertig bei Ende der Blasenbildung und pH ≤4,6.",
+  "Anpassung der allgemeinen Trockensalzmethode, nicht separat geprüft. Bei ≤4 °C kühlen. Nicht einkochen. Schimmelige, schleimige oder faulig riechende Ansätze entsorgen."
+ ],
+ "crock-cabbage-carrot": [
+  "Kohl mit Möhren im Gärtopf",
+  "450 g Kohl, 50 g Möhren; 2¼ US-TL Einlegesalz; Gäraufsatz, Gewicht und pH-Messgerät.",
+  "Zutaten waschen und fein hobeln oder raspeln.|Mit Salz kneten, bis Saft austritt; fest in ein sauberes lebensmittelechtes Gefäß füllen.|Unter Lake beschweren, bei Bedarf 2%ige Lake (20 g Salz pro Liter Wasser) ergänzen. Gäraufsatz anbringen; dunkel bei 20–22 °C lagern.|pH und Bedeckung kontrollieren; meist 3–4 Wochen, fertig bei Ende der Blasenbildung und pH ≤4,6.",
+  "Anpassung der allgemeinen Trockensalzmethode, nicht separat geprüft. Bei ≤4 °C kühlen. Nicht einkochen. Schimmelige, schleimige oder faulig riechende Ansätze entsorgen."
+ ],
+ "crock-cabbage-apple": [
+  "Kohl mit Äpfeln im Gärtopf",
+  "450 g Kohl, 50 g entkernte Äpfel; 2¼ US-TL Einlegesalz; Gäraufsatz, Gewicht und pH-Messgerät.",
+  "Zutaten waschen und fein hobeln oder raspeln.|Mit Salz kneten, bis Saft austritt; fest in ein sauberes lebensmittelechtes Gefäß füllen.|Unter Lake beschweren, bei Bedarf 2%ige Lake (20 g Salz pro Liter Wasser) ergänzen. Gäraufsatz anbringen; dunkel bei 20–22 °C lagern.|pH und Bedeckung kontrollieren; meist 3–4 Wochen, fertig bei Ende der Blasenbildung und pH ≤4,6.",
+  "Anpassung der allgemeinen Trockensalzmethode, nicht separat geprüft. Bei ≤4 °C kühlen. Nicht einkochen. Schimmelige, schleimige oder faulig riechende Ansätze entsorgen."
+ ],
+ "crock-cabbage-kohlrabi": [
+  "Kohl mit Kohlrabi im Gärtopf",
+  "400 g Kohl, 100 g Kohlrabi; 2¼ US-TL Einlegesalz; Gäraufsatz, Gewicht und pH-Messgerät.",
+  "Zutaten waschen und fein hobeln oder raspeln.|Mit Salz kneten, bis Saft austritt; fest in ein sauberes lebensmittelechtes Gefäß füllen.|Unter Lake beschweren, bei Bedarf 2%ige Lake (20 g Salz pro Liter Wasser) ergänzen. Gäraufsatz anbringen; dunkel bei 20–22 °C lagern.|pH und Bedeckung kontrollieren; meist 3–4 Wochen, fertig bei Ende der Blasenbildung und pH ≤4,6.",
+  "Anpassung der allgemeinen Trockensalzmethode, nicht separat geprüft. Bei ≤4 °C kühlen. Nicht einkochen. Schimmelige, schleimige oder faulig riechende Ansätze entsorgen."
+ ],
+ "fermented-grated-carrot": [
+  "Fermentierte geraspelte Möhren",
+  "500 g Möhren; 2¼ US-TL Einlegesalz; Gäraufsatz, Gewicht und pH-Messgerät.",
+  "Zutaten waschen und fein hobeln oder raspeln.|Mit Salz kneten, bis Saft austritt; fest in ein sauberes lebensmittelechtes Gefäß füllen.|Unter Lake beschweren, bei Bedarf 2%ige Lake (20 g Salz pro Liter Wasser) ergänzen. Gäraufsatz anbringen; dunkel bei 20–22 °C lagern.|pH und Bedeckung kontrollieren; meist 3–4 Wochen, fertig bei Ende der Blasenbildung und pH ≤4,6.",
+  "Anpassung der allgemeinen Trockensalzmethode, nicht separat geprüft. Bei ≤4 °C kühlen. Nicht einkochen. Schimmelige, schleimige oder faulig riechende Ansätze entsorgen."
+ ],
+ "fermented-red-white-cabbage": [
+  "Fermentierter Weiß- und Rotkohl",
+  "250 g Weißkohl und 250 g Rotkohl; 2¼ US-TL Einlegesalz; Gäraufsatz, Gewicht und pH-Messgerät.",
+  "Zutaten waschen und fein hobeln oder raspeln.|Mit Salz kneten, bis Saft austritt; fest in ein sauberes lebensmittelechtes Gefäß füllen.|Unter Lake beschweren, bei Bedarf 2%ige Lake (20 g Salz pro Liter Wasser) ergänzen. Gäraufsatz anbringen; dunkel bei 20–22 °C lagern.|pH und Bedeckung kontrollieren; meist 3–4 Wochen, fertig bei Ende der Blasenbildung und pH ≤4,6.",
+  "Anpassung der allgemeinen Trockensalzmethode, nicht separat geprüft. Bei ≤4 °C kühlen. Nicht einkochen. Schimmelige, schleimige oder faulig riechende Ansätze entsorgen."
+ ],
+ "fermented-turnip-carrot": [
+  "Fermentierte Speiserüben mit Möhren",
+  "300 g Speiserüben, 200 g Möhren; 2¼ US-TL Einlegesalz; Gäraufsatz, Gewicht und pH-Messgerät.",
+  "Zutaten waschen und fein hobeln oder raspeln.|Mit Salz kneten, bis Saft austritt; fest in ein sauberes lebensmittelechtes Gefäß füllen.|Unter Lake beschweren, bei Bedarf 2%ige Lake (20 g Salz pro Liter Wasser) ergänzen. Gäraufsatz anbringen; dunkel bei 20–22 °C lagern.|pH und Bedeckung kontrollieren; meist 3–4 Wochen, fertig bei Ende der Blasenbildung und pH ≤4,6.",
+  "Anpassung der allgemeinen Trockensalzmethode, nicht separat geprüft. Bei ≤4 °C kühlen. Nicht einkochen. Schimmelige, schleimige oder faulig riechende Ansätze entsorgen."
+ ],
+ "fermented-cabbage-ginger": [
+  "Fermentierter Kohl mit Ingwer",
+  "495 g Kohl, 5 g Ingwer; 2¼ US-TL Einlegesalz; Gäraufsatz, Gewicht und pH-Messgerät.",
+  "Zutaten waschen und fein hobeln oder raspeln.|Mit Salz kneten, bis Saft austritt; fest in ein sauberes lebensmittelechtes Gefäß füllen.|Unter Lake beschweren, bei Bedarf 2%ige Lake (20 g Salz pro Liter Wasser) ergänzen. Gäraufsatz anbringen; dunkel bei 20–22 °C lagern.|pH und Bedeckung kontrollieren; meist 3–4 Wochen, fertig bei Ende der Blasenbildung und pH ≤4,6.",
+  "Anpassung der allgemeinen Trockensalzmethode, nicht separat geprüft. Bei ≤4 °C kühlen. Nicht einkochen. Schimmelige, schleimige oder faulig riechende Ansätze entsorgen."
+ ],
+ "apricot-juice-wine": [
+  "Wein aus Aprikosensaft",
+  "4 l pasteurisierter Aprikosensaft ohne Konservierungsstoffe; Weinhefe und Hefenährstoff nach Anleitung; Zucker nach Aräometer.",
+  "Geräte desinfizieren, Säure und Dichte prüfen; laut Quelle einstellen, Ziel-SG 1,085–1,090.|Hefe und Nährstoff zugeben, Gäraufsatz anbringen.|Dichte und hefespezifische Temperatur überwachen; laut Quelle abziehen.|Nach bestätigtem Gärende abziehen und bis zur Klärung reifen lassen.",
+  "Nur für Erwachsene. Anpassung der allgemeinen Methode, keine separat geprüfte Rezeptur. Aktive Gärung nie ohne Gasabführung luftdicht verschließen."
+ ],
+ "cranberry-juice-wine": [
+  "Wein aus Cranberrysaft",
+  "4 l pasteurisierter Cranberrysaft ohne Konservierungsstoffe; Weinhefe und Hefenährstoff nach Anleitung; Zucker nach Aräometer.",
+  "Geräte desinfizieren, Säure und Dichte prüfen; laut Quelle einstellen, Ziel-SG 1,085–1,090.|Hefe und Nährstoff zugeben, Gäraufsatz anbringen.|Dichte und hefespezifische Temperatur überwachen; laut Quelle abziehen.|Nach bestätigtem Gärende abziehen und bis zur Klärung reifen lassen.",
+  "Nur für Erwachsene. Anpassung der allgemeinen Methode, keine separat geprüfte Rezeptur. Aktive Gärung nie ohne Gasabführung luftdicht verschließen."
+ ],
+ "plain-kombucha": [
+  "Kombucha aus Schwarztee",
+  "1 US-Gallone gefiltertes Wasser, 4–8 Schwarzteebeutel, 1 Cup Zucker, 1–2 Cups reifer Starter-Kombucha, 1 SCOBY.",
+  "Tee 10 Min. ziehen lassen, Beutel entfernen, Zucker auflösen und abkühlen.|SCOBY und Starterflüssigkeit in ein sauberes lebensmittelechtes Gefäß geben.|Mit sauberem Tuch abdecken; bei 18–26 °C 7–14 Tage fermentieren, Säure überwachen.|In saubere Gefäße füllen und sofort kühlen, ohne sekundäre Karbonisierung.",
+  "Kann Alkohol enthalten. Bei Schimmel gesamten Ansatz entsorgen. Gekühlt lagern."
+ ],
+ "baechu-kimchi": [
+  "Kimchi aus Chinakohl",
+  "6–8 lb Chinakohl, 1½ US-Cups grobes unjodiertes Salz, 1 Gallone + ½ Cup Wasser, 2 EL Klebreismehl, 1–10 Knoblauchzehen, 3 Ingwerscheiben, 1 Cup koreanisches Chilipulver, 1–1½ lb Daikon, 10 Frühlingszwiebeln; optional asiatische Birne und 1 TL Fischsoße.",
+  "Kohl in 2 Zoll große Stücke schneiden, in ½ Cup Salz gelöst in 1 Gallone Wasser tauchen, abtropfen; restliches Salz einreiben und 3–6 Stunden ruhen lassen.|3–4 Mal abspülen und 30 Min. abtropfen lassen. Reismehl in ½ Cup Wasser kochen, abkühlen, Gewürze und in Streifen geschnittenes Gemüse zugeben.|Mit Kohl mischen, sauberes Gefäß zu zwei Dritteln füllen; Gas entweichen lassen.|Bei ca. 20 °C 1–2 Tage oder im Kühlschrank 3–4 Tage fermentieren; pH ≤4,6 prüfen.",
+  "Bei ≤4 °C kühlen; beste Qualität innerhalb von 2 Wochen. Bei Schimmel entsorgen. Vollständige Quellmethode befolgen."
+ ],
+ "canned-asparagus": [
+  "Eingelegter Spargel",
+  "10 lb Spargel, 6 große Knoblauchzehen, je 4½ US-Cups Wasser und Essig (5 %), ½ Cup Einkochsalz, 3 TL Dillsamen; optional 6 kleine Chilischoten.",
+  "Spargel waschen und auf Glaslänge kürzen. Je 1 Knoblauchzehe in sechs heiße Weithals-Pint-Gläser geben.|Stangen einfüllen, übrige Zutaten aufkochen, optionale Chilischoten verteilen und mit heißem Sud bedecken, ½ Zoll Kopfraum lassen.|Luftblasen entfernen, Ränder abwischen, Deckel aufsetzen und im kochenden Wasserbad einkochen.",
+  "Pint: 10/15/20 Min. bei 0–1000 / 1001–6000 / über 6000 ft Höhe. Verschlüsse nach 12–24 Stunden prüfen; Mengenverhältnisse nicht ändern."
+ ],
+ "canned-dilled-green-beans": [
+  "Eingelegte grüne Bohnen mit Dill",
+  "4 lb grüne Buschbohnen, 8–16 Dilldolden, ½ US-Cup Einlegesalz, 4 Cups Essig (5 %), 4 Cups Wasser; optional 8 Knoblauchzehen und 1 TL Chiliflocken.",
+  "Waschen, Enden abschneiden und auf 4 Zoll kürzen.|Je 1–2 Dilldolden und optional 1 Knoblauchzehe in sterile Pint-Gläser geben; Bohnen aufrecht einfüllen.|Wasser, Essig, Salz und Chiliflocken aufkochen; Sud mit ½ Zoll Kopfraum einfüllen, Deckel aufsetzen und im kochenden Wasserbad einkochen.",
+  "Pint: 5/10/15 Min. bei 0–1000 / 1001–6000 / über 6000 ft Höhe. Verschlüsse nach 12–24 Stunden prüfen; Mengenverhältnisse nicht ändern."
+ ],
+ "canned-dilled-yellow-beans": [
+  "Eingelegte gelbe Wachsbohnen mit Dill",
+  "4 lb gelbe Buschbohnen, 8–16 Dilldolden, ½ US-Cup Einlegesalz, 4 Cups Essig (5 %), 4 Cups Wasser; optional 8 Knoblauchzehen und 1 TL Chiliflocken.",
+  "Waschen, Enden abschneiden und auf 4 Zoll kürzen.|Je 1–2 Dilldolden und optional 1 Knoblauchzehe in sterile Pint-Gläser geben; Bohnen aufrecht einfüllen.|Wasser, Essig, Salz und Chiliflocken aufkochen; Sud mit ½ Zoll Kopfraum einfüllen, Deckel aufsetzen und im kochenden Wasserbad einkochen.",
+  "Pint: 5/10/15 Min. bei 0–1000 / 1001–6000 / über 6000 ft Höhe. Verschlüsse nach 12–24 Stunden prüfen; Mengenverhältnisse nicht ändern."
+ ],
+ "canned-mixed-pickled-vegetables": [
+  "Eingekochtes gemischtes Essiggemüse",
+  "4 lb Gurken, 2 lb kleine Zwiebeln, 4 US-Cups Stangensellerie, je 2 Cups Möhren, rote Paprika und Blumenkohl; 5 Cups Essig (5 %), ¼ Cup fertiger Senf, ½ Cup Einlegesalz, 3½ Cups Zucker, 3 EL Selleriesamen, 2 EL Senfsamen, je ½ TL Nelken und Kurkuma.",
+  "Gemüse in den Größen laut Quelle vorbereiten, mischen und mit Eis bedeckt 3–4 Stunden kühlen.|Essig, Senf, Salz, Zucker und Gewürze aufkochen; Gemüse abtropfen, zum Sud geben und langsam erneut aufkochen.|Gemüse abseihen, Sud auffangen. Sterile Pint- oder saubere Quart-Gläser mit Gemüse und Flüssigkeit füllen, ½ Zoll Kopfraum lassen.|Deckel aufsetzen und im kochenden Wasserbad einkochen.",
+  "Pint: 5/10/15 Min.; Quart: 10/15/20 Min. bei 0–1000 / 1001–6000 / über 6000 ft Höhe. Verschlüsse nach 12–24 Stunden prüfen; Mengenverhältnisse nicht ändern."
+ ],
+ "canned-three-bean-salad": [
+  "Eingelegter Drei-Bohnen-Salat",
+  "1½ US-Cups blanchierte Buschbohnen, 1½ Cups abgetropfte Kidneybohnen aus der Dose, 1 Cup abgetropfte Kichererbsen aus der Dose, je ½ Cup Zwiebeln, Sellerie, grüne Paprika und Essig (5 %), ¼ Cup abgefüllter Zitronensaft, ¾ Cup Zucker, ¼ Cup Öl, ½ TL Einlegesalz, 1¼ Cups Wasser.",
+  "Buschbohnen in 1–2 Zoll lange Stücke schneiden, 3 Min. blanchieren und abkühlen; Kidneybohnen abspülen und abtropfen lassen.|Essig, Zitronensaft, Zucker und Wasser aufkochen; vom Herd nehmen, Öl und Salz einrühren.|Gemüse und Hülsenfrüchte zugeben, zum Köcheln bringen; 12–14 Stunden im Kühlschrank marinieren, dann aufkochen.|Saubere Gläser mit Gemüse und heißer Flüssigkeit füllen, ½ Zoll Kopfraum lassen; im kochenden Wasserbad einkochen.",
+  "Half-Pint oder Pint: 15/20/25 Min. bei 0–1000 / 1001–6000 / über 6000 ft Höhe. Verschlüsse nach 12–24 Stunden prüfen; Mengenverhältnisse nicht ändern."
+ ],
+ "crock-cabbage-caraway": [
+  "Kohl mit Kümmel im Gärtopf",
+  "500 g Kohl, 1 TL Kümmel; 2 US-TL Einlegesalz, Gewicht, Gäraufsatz und pH-Messgerät.",
+  "Gemüse waschen und fein hobeln oder raspeln; Salz und angegebene Gewürze zugeben.|Kneten, bis Saft austritt, fest in sauberes lebensmittelechtes Gefäß füllen.|Unter 1–2 Zoll Lake beschweren; bei Bedarf 2%ige Lake (20 g Salz pro Liter Wasser) ergänzen.|Gäraufsatz anbringen und dunkel bei 20–22 °C lagern, pH und Bedeckung prüfen. Meist 3–4 Wochen: erst bei pH ≤4,6 und Ende der Blasenbildung abschließen.",
+  "Anpassung allgemeiner UMN-Empfehlungen, nicht separat geprüft. Bei ≤4 °C kühlen; nicht einkochen. Schimmelige, schleimige oder faulig riechende Ansätze entsorgen."
+ ],
+ "crock-cabbage-dill": [
+  "Kohl mit Dill im Gärtopf",
+  "500 g Kohl, 1 TL Dillsamen; 2 US-TL Einlegesalz, Gewicht, Gäraufsatz und pH-Messgerät.",
+  "Gemüse waschen und fein hobeln oder raspeln; Salz und angegebene Gewürze zugeben.|Kneten, bis Saft austritt, fest in sauberes lebensmittelechtes Gefäß füllen.|Unter 1–2 Zoll Lake beschweren; bei Bedarf 2%ige Lake (20 g Salz pro Liter Wasser) ergänzen.|Gäraufsatz anbringen und dunkel bei 20–22 °C lagern, pH und Bedeckung prüfen. Meist 3–4 Wochen: erst bei pH ≤4,6 und Ende der Blasenbildung abschließen.",
+  "Anpassung allgemeiner UMN-Empfehlungen, nicht separat geprüft. Bei ≤4 °C kühlen; nicht einkochen. Schimmelige, schleimige oder faulig riechende Ansätze entsorgen."
+ ],
+ "crock-cabbage-juniper": [
+  "Kohl mit Wacholder im Gärtopf",
+  "500 g Kohl, 3 essbare Wacholderbeeren; 2 US-TL Einlegesalz, Gewicht, Gäraufsatz und pH-Messgerät.",
+  "Gemüse waschen und fein hobeln oder raspeln; Salz und angegebene Gewürze zugeben.|Kneten, bis Saft austritt, fest in sauberes lebensmittelechtes Gefäß füllen.|Unter 1–2 Zoll Lake beschweren; bei Bedarf 2%ige Lake (20 g Salz pro Liter Wasser) ergänzen.|Gäraufsatz anbringen und dunkel bei 20–22 °C lagern, pH und Bedeckung prüfen. Meist 3–4 Wochen: erst bei pH ≤4,6 und Ende der Blasenbildung abschließen.",
+  "Anpassung allgemeiner UMN-Empfehlungen, nicht separat geprüft. Bei ≤4 °C kühlen; nicht einkochen. Schimmelige, schleimige oder faulig riechende Ansätze entsorgen."
+ ],
+ "crock-cabbage-mustard": [
+  "Kohl mit Senf im Gärtopf",
+  "500 g Kohl, 1 TL Senfsamen; 2 US-TL Einlegesalz, Gewicht, Gäraufsatz und pH-Messgerät.",
+  "Gemüse waschen und fein hobeln oder raspeln; Salz und angegebene Gewürze zugeben.|Kneten, bis Saft austritt, fest in sauberes lebensmittelechtes Gefäß füllen.|Unter 1–2 Zoll Lake beschweren; bei Bedarf 2%ige Lake (20 g Salz pro Liter Wasser) ergänzen.|Gäraufsatz anbringen und dunkel bei 20–22 °C lagern, pH und Bedeckung prüfen. Meist 3–4 Wochen: erst bei pH ≤4,6 und Ende der Blasenbildung abschließen.",
+  "Anpassung allgemeiner UMN-Empfehlungen, nicht separat geprüft. Bei ≤4 °C kühlen; nicht einkochen. Schimmelige, schleimige oder faulig riechende Ansätze entsorgen."
+ ],
+ "crock-cabbage-coriander": [
+  "Kohl mit Koriander im Gärtopf",
+  "500 g Kohl, 1 TL Koriandersamen; 2 US-TL Einlegesalz, Gewicht, Gäraufsatz und pH-Messgerät.",
+  "Gemüse waschen und fein hobeln oder raspeln; Salz und angegebene Gewürze zugeben.|Kneten, bis Saft austritt, fest in sauberes lebensmittelechtes Gefäß füllen.|Unter 1–2 Zoll Lake beschweren; bei Bedarf 2%ige Lake (20 g Salz pro Liter Wasser) ergänzen.|Gäraufsatz anbringen und dunkel bei 20–22 °C lagern, pH und Bedeckung prüfen. Meist 3–4 Wochen: erst bei pH ≤4,6 und Ende der Blasenbildung abschließen.",
+  "Anpassung allgemeiner UMN-Empfehlungen, nicht separat geprüft. Bei ≤4 °C kühlen; nicht einkochen. Schimmelige, schleimige oder faulig riechende Ansätze entsorgen."
+ ],
+ "fermented-kohlrabi-carrot": [
+  "Fermentierter Kohlrabi mit Möhren",
+  "300 g Kohlrabi, 200 g Möhren; 2 US-TL Einlegesalz, Gewicht, Gäraufsatz und pH-Messgerät.",
+  "Gemüse waschen und fein hobeln oder raspeln; Salz und angegebene Gewürze zugeben.|Kneten, bis Saft austritt, fest in sauberes lebensmittelechtes Gefäß füllen.|Unter 1–2 Zoll Lake beschweren; bei Bedarf 2%ige Lake (20 g Salz pro Liter Wasser) ergänzen.|Gäraufsatz anbringen und dunkel bei 20–22 °C lagern, pH und Bedeckung prüfen. Meist 3–4 Wochen: erst bei pH ≤4,6 und Ende der Blasenbildung abschließen.",
+  "Anpassung allgemeiner UMN-Empfehlungen, nicht separat geprüft. Bei ≤4 °C kühlen; nicht einkochen. Schimmelige, schleimige oder faulig riechende Ansätze entsorgen."
+ ],
+ "fermented-red-cabbage-beet": [
+  "Fermentierter Rotkohl mit Roter Bete",
+  "450 g Rotkohl, 50 g Rote Bete; 2 US-TL Einlegesalz, Gewicht, Gäraufsatz und pH-Messgerät.",
+  "Gemüse waschen und fein hobeln oder raspeln; Salz und angegebene Gewürze zugeben.|Kneten, bis Saft austritt, fest in sauberes lebensmittelechtes Gefäß füllen.|Unter 1–2 Zoll Lake beschweren; bei Bedarf 2%ige Lake (20 g Salz pro Liter Wasser) ergänzen.|Gäraufsatz anbringen und dunkel bei 20–22 °C lagern, pH und Bedeckung prüfen. Meist 3–4 Wochen: erst bei pH ≤4,6 und Ende der Blasenbildung abschließen.",
+  "Anpassung allgemeiner UMN-Empfehlungen, nicht separat geprüft. Bei ≤4 °C kühlen; nicht einkochen. Schimmelige, schleimige oder faulig riechende Ansätze entsorgen."
+ ],
+ "fermented-carrot-ginger": [
+  "Fermentierte Möhren mit Ingwer",
+  "495 g Möhren, 5 g Ingwer; 2 US-TL Einlegesalz, Gewicht, Gäraufsatz und pH-Messgerät.",
+  "Gemüse waschen und fein hobeln oder raspeln; Salz und angegebene Gewürze zugeben.|Kneten, bis Saft austritt, fest in sauberes lebensmittelechtes Gefäß füllen.|Unter 1–2 Zoll Lake beschweren; bei Bedarf 2%ige Lake (20 g Salz pro Liter Wasser) ergänzen.|Gäraufsatz anbringen und dunkel bei 20–22 °C lagern, pH und Bedeckung prüfen. Meist 3–4 Wochen: erst bei pH ≤4,6 und Ende der Blasenbildung abschließen.",
+  "Anpassung allgemeiner UMN-Empfehlungen, nicht separat geprüft. Bei ≤4 °C kühlen; nicht einkochen. Schimmelige, schleimige oder faulig riechende Ansätze entsorgen."
+ ],
+ "fermented-cabbage-radish": [
+  "Fermentierter Kohl mit Radieschen",
+  "400 g Kohl, 100 g Radieschen; 2 US-TL Einlegesalz, Gewicht, Gäraufsatz und pH-Messgerät.",
+  "Gemüse waschen und fein hobeln oder raspeln; Salz und angegebene Gewürze zugeben.|Kneten, bis Saft austritt, fest in sauberes lebensmittelechtes Gefäß füllen.|Unter 1–2 Zoll Lake beschweren; bei Bedarf 2%ige Lake (20 g Salz pro Liter Wasser) ergänzen.|Gäraufsatz anbringen und dunkel bei 20–22 °C lagern, pH und Bedeckung prüfen. Meist 3–4 Wochen: erst bei pH ≤4,6 und Ende der Blasenbildung abschließen.",
+  "Anpassung allgemeiner UMN-Empfehlungen, nicht separat geprüft. Bei ≤4 °C kühlen; nicht einkochen. Schimmelige, schleimige oder faulig riechende Ansätze entsorgen."
+ ],
+ "redcurrant-juice-wine": [
+  "Wein aus rotem Johannisbeersaft",
+  "4 l pasteurisierter roter Johannisbeersaft ohne Konservierungsstoffe; Weinhefe und Hefenährstoff nach Anleitung; Zucker nach Aräometer.",
+  "Geräte desinfizieren, Säure und Dichte prüfen; laut Quelle einstellen, Ziel-SG 1,085–1,090.|Hefe und Nährstoff zugeben, Gäraufsatz anbringen.|Dichte und hefespezifische Temperatur überwachen; laut Quelle abziehen.|Nach bestätigtem Gärende abziehen und bis zur Klärung reifen lassen.",
+  "Nur für Erwachsene. Anpassung der allgemeinen Methode, nicht separat geprüft. Erst nach bestätigtem Gärende abfüllen; aktive Gärung nie luftdicht verschließen."
+ ],
+ "gooseberry-juice-wine": [
+  "Wein aus Stachelbeersaft",
+  "4 l pasteurisierter Stachelbeersaft ohne Konservierungsstoffe; Weinhefe und Hefenährstoff nach Anleitung; Zucker nach Aräometer.",
+  "Geräte desinfizieren, Säure und Dichte prüfen; laut Quelle einstellen, Ziel-SG 1,085–1,090.|Hefe und Nährstoff zugeben, Gäraufsatz anbringen.|Dichte und hefespezifische Temperatur überwachen; laut Quelle abziehen.|Nach bestätigtem Gärende abziehen und bis zur Klärung reifen lassen.",
+  "Nur für Erwachsene. Anpassung der allgemeinen Methode, nicht separat geprüft. Erst nach bestätigtem Gärende abfüllen; aktive Gärung nie luftdicht verschließen."
+ ],
+ "pineapple-juice-wine": [
+  "Wein aus Ananassaft",
+  "4 l pasteurisierter Ananassaft ohne Konservierungsstoffe; Weinhefe und Hefenährstoff nach Anleitung; Zucker nach Aräometer.",
+  "Geräte desinfizieren, Säure und Dichte prüfen; laut Quelle einstellen, Ziel-SG 1,085–1,090.|Hefe und Nährstoff zugeben, Gäraufsatz anbringen.|Dichte und hefespezifische Temperatur überwachen; laut Quelle abziehen.|Nach bestätigtem Gärende abziehen und bis zur Klärung reifen lassen.",
+  "Nur für Erwachsene. Anpassung der allgemeinen Methode, nicht separat geprüft. Erst nach bestätigtem Gärende abfüllen; aktive Gärung nie luftdicht verschließen."
+ ],
+ "traditional-still-mead": [
+  "Traditioneller stiller Met",
+  "14 lb Honig, 4 US-Gallonen Wasser, zwei 5-g-Päckchen Champagnerhefe, ½ TL Hefenährstoff (oder Dosierung des Produkts).",
+  "Honig und Wasser mischen, 20 Min. bei 71 °C halten; auf Temperatur zur Hefezugabe abkühlen.|Gärgefäß desinfizieren, Nährstoff und vorbereitete Hefe zugeben; Gäraufsatz anbringen und Dichte überwachen.|Bei Bedarf abziehen; nach Gärende klären und 3–4 Monate reifen lassen.|Erst nach bestätigtem Gärende abfüllen; keinen Zucker zur Karbonisierung zugeben.",
+  "Nur für Erwachsene. Aktive Gärung nie luftdicht verschließen; Alkoholgehalt abhängig von Anfangs- und Enddichte."
+ ],
+ "kombucha-ginger-serving": [
+  "Kombucha mit Ingwer",
+  "250 ml fertiger gekühlter Kombucha, 5 g frischer Ingwer, 1 TL Honig, Eis.",
+  "Frische Zutaten waschen, schneiden oder zerdrücken.|Mit fertigem Kombucha in einem sauberen Glas mischen.|Auf Eis servieren. Nicht zur zweiten Gärung stehen lassen.",
+  "Sofort trinken oder bei ≤4 °C bis zu 2 Tage kühlen. Kann Alkohol enthalten; nicht zur Karbonisierung luftdicht verschließen."
+ ],
+ "kombucha-strawberry-basil": [
+  "Kombucha mit Erdbeeren und Basilikum",
+  "250 ml fertiger gekühlter Kombucha, 50 g Erdbeeren, 3 Basilikumblätter, Eis.",
+  "Frische Zutaten waschen, schneiden oder zerdrücken.|Mit fertigem Kombucha in einem sauberen Glas mischen.|Auf Eis servieren. Nicht zur zweiten Gärung stehen lassen.",
+  "Sofort trinken oder bei ≤4 °C bis zu 2 Tage kühlen. Kann Alkohol enthalten; nicht zur Karbonisierung luftdicht verschließen."
+ ],
+ "green-tomato-relish": [
+  "Relish aus grünen Tomaten",
+  "10 lb grüne Tomaten, je 1½ lb rote und grüne Gemüsepaprika, 2 lb Zwiebeln, ½ US-Cup Einlegesalz, 4 Cups Wasser, 4 Cups Zucker, 4 Cups Essig (5 %), ⅓ Cup fertiger gelber Senf, 2 EL Maisstärke.",
+  "Gemüse hacken; mit in Wasser gelöstem Salz bedecken.|Aufkochen, 5 Min. köcheln und abtropfen lassen.|Übrige Zutaten zugeben und 5 Min. sanft kochen.|Sterile Pint-Gläser füllen, ½ Zoll Kopfraum lassen.|Deckel aufsetzen und im kochenden Wasserbad einkochen.",
+  "Pint: 5/10/15 Min. bei 0–1000 / 1001–6000 / über 6000 ft Höhe. Vor Beginn das vollständige Quellrezept lesen; Mengenverhältnisse nicht ändern. Verschlüsse prüfen."
+ ],
+ "cucumber-relish": [
+  "Gurkenrelish",
+  "12 US-Cups gehackte Gurken, je 3 Cups rote und grüne Gemüsepaprika, 1 Cup Zwiebeln, ¾ Cup Einlegesalz, 4 Cups Eis, 8 Cups Wasser, 2 Cups Zucker, je 4 TL Senfsamen, Kurkuma, Piment und Nelken, 6 Cups weißer Essig (5 %).",
+  "Gemüse 4 Stunden in Wasser, Salz und Eis einweichen; abtropfen, 1 Stunde mit frischem Eiswasser bedecken und erneut abtropfen.|Essig und Zucker mit Gewürzen im Säckchen aufkochen; über Gemüse gießen und 24 Stunden kühlen.|Erneut aufkochen und heiß in saubere Gläser füllen, ½ Zoll Kopfraum lassen.|Deckel aufsetzen und im kochenden Wasserbad einkochen.",
+  "Half-Pint/Pint: 10/15/20 Min. bei 0–1000 / 1001–6000 / über 6000 ft Höhe. Vor Beginn das vollständige Quellrezept lesen; Mengenverhältnisse nicht ändern. Verschlüsse prüfen."
+ ],
+ "corn-relish": [
+  "Eingelegtes Maisrelish",
+  "10 US-Cups Maiskörner, je 2½ Cups rote und grüne Paprika und Sellerie, 1¼ Cups Zwiebeln, 1¾ Cups Zucker, 5 Cups Essig (5 %), 2½ EL Einlegesalz, 2½ TL Selleriesamen, 2½ EL Senfpulver, 1¼ TL Kurkuma.",
+  "Maiskolben 5 Min. kochen, abkühlen und Körner abschneiden.|Gehacktes Gemüse außer Mais mit Essig, Zucker, Salz und Selleriesamen 5 Min. köcheln.|Senfpulver und Kurkuma in ½ Cup heißer Mischung verrühren, mit Mais zurückgeben und 5 Min. köcheln.|Heiß einfüllen, ½ Zoll Kopfraum lassen.|Deckel aufsetzen und im kochenden Wasserbad einkochen.",
+  "Half-Pint/Pint: 15/20/25 Min. bei 0–1000 / 1001–6000 / über 6000 ft Höhe. Vor Beginn das vollständige Quellrezept lesen; Mengenverhältnisse nicht ändern. Verschlüsse prüfen."
+ ],
+ "sweet-green-tomatoes": [
+  "Süßsauer eingelegte grüne Tomaten",
+  "10–11 lb grüne Tomaten (16 US-Cups geschnitten), 2 Cups geschnittene Zwiebeln, ¼ Cup Einlegesalz, 3 Cups brauner Zucker, 4 Cups Essig (5 %), je 1 EL Senfsamen, Piment, Selleriesamen und Nelken.",
+  "Tomaten und Zwiebeln schneiden; 4–6 Stunden salzen und abtropfen lassen.|Zucker in Essig lösen, Gewürzsäckchen und Gemüse zugeben; nur bei Bedarf möglichst wenig Wasser zum Bedecken ergänzen.|30 Min. köcheln, bis Tomaten glasig sind; Gewürze entfernen.|Heiße Tomaten und Sud mit ½ Zoll Kopfraum einfüllen.|Deckel aufsetzen und im kochenden Wasserbad einkochen.",
+  "Pint: 10/15/20; Quart: 15/20/25 Min. bei 0–1000 / 1001–6000 / über 6000 ft Höhe. Vor Beginn das vollständige Quellrezept lesen; Mengenverhältnisse nicht ändern. Verschlüsse prüfen."
+ ],
+ "crock-garlic-dill": [
+  "Gärtopfgurken mit Knoblauch und Dill",
+  "Pro Gefäß von 1 US-Gallone: 4 lb Gurken, 8 Cups Wasser, ½ Cup Einlegesalz, ¼ Cup Essig (5 %), 2 EL Dillsamen, 2 Knoblauchzehen.",
+  "Gurken waschen, 1/16 Zoll am Blütenende abschneiden.|Hälfte des Dills, Gurken und übrige Gewürze schichten.|Salz in Wasser und Essig lösen; mit Lake bedecken und lebensmittelecht beschweren.|Bei 21–24 °C 3–4 Wochen fermentieren, mehrmals wöchentlich prüfen.",
+  "Variante mit optionalen Gewürzen der Quelle. Lake unverändert lassen. Fertige Gurken kühlen; weiche, schleimige oder übel riechende entsorgen."
+ ],
+ "crock-garlic-hot-dill": [
+  "Gärtopfgurken mit Knoblauch und Chili",
+  "Pro Gefäß von 1 US-Gallone: 4 lb Gurken, 8 Cups Wasser, ½ Cup Einlegesalz, ¼ Cup Essig (5 %), 2 EL Dillsamen, 2 Knoblauchzehen, 2 getrocknete Chilischoten.",
+  "Gurken waschen, 1/16 Zoll am Blütenende abschneiden.|Hälfte des Dills, Gurken und übrige Gewürze schichten.|Salz in Wasser und Essig lösen; mit Lake bedecken und lebensmittelecht beschweren.|Bei 21–24 °C 3–4 Wochen fermentieren, mehrmals wöchentlich prüfen.",
+  "Variante mit optionalen Gewürzen der Quelle. Lake unverändert lassen. Fertige Gurken kühlen; weiche, schleimige oder übel riechende entsorgen."
+ ],
+ "crock-garlic-spiced-dill": [
+  "Gärtopfgurken mit Knoblauch und Gewürzen",
+  "Pro Gefäß von 1 US-Gallone: 4 lb Gurken, 8 Cups Wasser, ½ Cup Einlegesalz, ¼ Cup Essig (5 %), 2 EL Dillsamen, 2 Knoblauchzehen, 2 TL ganze Einlegegewürze.",
+  "Gurken waschen, 1/16 Zoll am Blütenende abschneiden.|Hälfte des Dills, Gurken und übrige Gewürze schichten.|Salz in Wasser und Essig lösen; mit Lake bedecken und lebensmittelecht beschweren.|Bei 21–24 °C 3–4 Wochen fermentieren, mehrmals wöchentlich prüfen.",
+  "Variante mit optionalen Gewürzen der Quelle. Lake unverändert lassen. Fertige Gurken kühlen; weiche, schleimige oder übel riechende entsorgen."
+ ],
+ "crock-hot-spiced-dill": [
+  "Gärtopfgurken mit Chili und Gewürzen",
+  "Pro Gefäß von 1 US-Gallone: 4 lb Gurken, 8 Cups Wasser, ½ Cup Einlegesalz, ¼ Cup Essig (5 %), 2 EL Dillsamen, 2 getrocknete Chilischoten, 2 TL ganze Einlegegewürze.",
+  "Gurken waschen, 1/16 Zoll am Blütenende abschneiden.|Hälfte des Dills, Gurken und übrige Gewürze schichten.|Salz in Wasser und Essig lösen; mit Lake bedecken und lebensmittelecht beschweren.|Bei 21–24 °C 3–4 Wochen fermentieren, mehrmals wöchentlich prüfen.",
+  "Variante mit optionalen Gewürzen der Quelle. Lake unverändert lassen. Fertige Gurken kühlen; weiche, schleimige oder übel riechende entsorgen."
+ ],
+ "crock-full-spice-dill": [
+  "Gärtopfgurken mit drei Gewürzzutaten",
+  "Pro Gefäß von 1 US-Gallone: 4 lb Gurken, 8 Cups Wasser, ½ Cup Einlegesalz, ¼ Cup Essig (5 %), 2 EL Dillsamen, 2 Knoblauchzehen, 2 getrocknete Chilischoten, 2 TL ganze Einlegegewürze.",
+  "Gurken waschen, 1/16 Zoll am Blütenende abschneiden.|Hälfte des Dills, Gurken und übrige Gewürze schichten.|Salz in Wasser und Essig lösen; mit Lake bedecken und lebensmittelecht beschweren.|Bei 21–24 °C 3–4 Wochen fermentieren, mehrmals wöchentlich prüfen.",
+  "Variante mit optionalen Gewürzen der Quelle. Lake unverändert lassen. Fertige Gurken kühlen; weiche, schleimige oder übel riechende entsorgen."
+ ],
+ "fermented-cabbage-fennel": [
+  "Fermentierter Kohl mit Fenchel",
+  "2 kg Kohl, 270 g Fenchel; 3 US-EL Einlegesalz, Gäraufsatz, Gewicht und pH-Messgerät.",
+  "Zutaten waschen und fein hobeln.|Mit Salz kneten, bis Saft austritt; fest in sauberes lebensmittelechtes Gefäß füllen.|Unter Lake beschweren, bei Bedarf 2%ige Lake ergänzen. Gäraufsatz anbringen und bei 20–22 °C lagern.|pH und Bedeckung überwachen; meist 3–4 Wochen. Bei Ende der Blasenbildung und pH ≤4,6 kühlen.",
+  "Anpassung der allgemeinen Methode, nicht separat geprüft; für validierte Rezepturen die geprüften Rezepte der Quelle verwenden. Nicht einkochen; bei ≤4 °C lagern. Verdorbene Ansätze entsorgen."
+ ],
+ "fermented-cabbage-daikon": [
+  "Fermentierter Kohl mit Daikon",
+  "2 kg Kohl, 270 g Daikon; 3 US-EL Einlegesalz, Gäraufsatz, Gewicht und pH-Messgerät.",
+  "Zutaten waschen und fein hobeln.|Mit Salz kneten, bis Saft austritt; fest in sauberes lebensmittelechtes Gefäß füllen.|Unter Lake beschweren, bei Bedarf 2%ige Lake ergänzen. Gäraufsatz anbringen und bei 20–22 °C lagern.|pH und Bedeckung überwachen; meist 3–4 Wochen. Bei Ende der Blasenbildung und pH ≤4,6 kühlen.",
+  "Anpassung der allgemeinen Methode, nicht separat geprüft; für validierte Rezepturen die geprüften Rezepte der Quelle verwenden. Nicht einkochen; bei ≤4 °C lagern. Verdorbene Ansätze entsorgen."
+ ],
+ "fermented-carrot-beet": [
+  "Fermentierte Möhren mit Roter Bete",
+  "1,8 kg Möhren, 470 g Rote Bete; 3 US-EL Einlegesalz, Gäraufsatz, Gewicht und pH-Messgerät.",
+  "Zutaten waschen und fein hobeln.|Mit Salz kneten, bis Saft austritt; fest in sauberes lebensmittelechtes Gefäß füllen.|Unter Lake beschweren, bei Bedarf 2%ige Lake ergänzen. Gäraufsatz anbringen und bei 20–22 °C lagern.|pH und Bedeckung überwachen; meist 3–4 Wochen. Bei Ende der Blasenbildung und pH ≤4,6 kühlen.",
+  "Anpassung der allgemeinen Methode, nicht separat geprüft; für validierte Rezepturen die geprüften Rezepte der Quelle verwenden. Nicht einkochen; bei ≤4 °C lagern. Verdorbene Ansätze entsorgen."
+ ],
+ "fermented-red-cabbage-apple": [
+  "Fermentierter Rotkohl mit Apfel",
+  "2 kg Rotkohl, 270 g entkernte Äpfel; 3 US-EL Einlegesalz, Gäraufsatz, Gewicht und pH-Messgerät.",
+  "Zutaten waschen und fein hobeln.|Mit Salz kneten, bis Saft austritt; fest in sauberes lebensmittelechtes Gefäß füllen.|Unter Lake beschweren, bei Bedarf 2%ige Lake ergänzen. Gäraufsatz anbringen und bei 20–22 °C lagern.|pH und Bedeckung überwachen; meist 3–4 Wochen. Bei Ende der Blasenbildung und pH ≤4,6 kühlen.",
+  "Anpassung der allgemeinen Methode, nicht separat geprüft; für validierte Rezepturen die geprüften Rezepte der Quelle verwenden. Nicht einkochen; bei ≤4 °C lagern. Verdorbene Ansätze entsorgen."
+ ],
+ "pomegranate-juice-wine": [
+  "Wein aus Granatapfelsaft",
+  "4 l pasteurisierter Granatapfelsaft ohne Konservierungsstoffe; Weinhefe und Hefenährstoff nach Anleitung; Zucker nach Aräometer.",
+  "Geräte desinfizieren; Dichte und Säure messen und laut Quelle einstellen.|Hefe und Nährstoff zugeben; Gäraufsatz anbringen.|Dichte und hefespezifische Temperatur überwachen; laut Quelle abziehen.|Nach bestätigtem Gärende abziehen und bis zur Klärung reifen lassen.",
+  "Nur für Erwachsene. Anpassung der allgemeinen Methode, nicht separat geprüft. Erst nach bestätigtem Gärende abfüllen; aktive Gärung nie luftdicht verschließen."
+ ],
+ "quince-juice-wine": [
+  "Wein aus Quittensaft",
+  "4 l pasteurisierter Quittensaft ohne Konservierungsstoffe; Weinhefe und Hefenährstoff nach Anleitung; Zucker nach Aräometer.",
+  "Geräte desinfizieren; Dichte und Säure messen und laut Quelle einstellen.|Hefe und Nährstoff zugeben; Gäraufsatz anbringen.|Dichte und hefespezifische Temperatur überwachen; laut Quelle abziehen.|Nach bestätigtem Gärende abziehen und bis zur Klärung reifen lassen.",
+  "Nur für Erwachsene. Anpassung der allgemeinen Methode, nicht separat geprüft. Erst nach bestätigtem Gärende abfüllen; aktive Gärung nie luftdicht verschließen."
+ ],
+ "mulberry-juice-wine": [
+  "Wein aus Maulbeersaft",
+  "4 l pasteurisierter Maulbeersaft ohne Konservierungsstoffe; Weinhefe und Hefenährstoff nach Anleitung; Zucker nach Aräometer.",
+  "Geräte desinfizieren; Dichte und Säure messen und laut Quelle einstellen.|Hefe und Nährstoff zugeben; Gäraufsatz anbringen.|Dichte und hefespezifische Temperatur überwachen; laut Quelle abziehen.|Nach bestätigtem Gärende abziehen und bis zur Klärung reifen lassen.",
+  "Nur für Erwachsene. Anpassung der allgemeinen Methode, nicht separat geprüft. Erst nach bestätigtem Gärende abfüllen; aktive Gärung nie luftdicht verschließen."
+ ],
+ "milk-kefir": [
+  "Hausgemachter Milchkefir",
+  "2 US-Cups pasteurisierte Milch (keine H-Milch), 2 EL aktive Milchkefirknollen.",
+  "Hände waschen und Geräte desinfizieren.|Kefirknollen mit Milch in einem sauberen Glas mischen; mit sauberem Tuch bedecken.|Dunkel bei 18–29 °C 18–24 Stunden halten; pH 4,0–4,5 prüfen.|In ein sauberes Gefäß abseihen und sofort kühlen.",
+  "Bei ≤4 °C lagern; innerhalb von 3 Tagen verbrauchen. Entsorgen, wenn der Ziel-pH in 24 Stunden nicht erreicht wird oder Schimmel auftritt."
+ ],
+ "kvass-mint-serving": [
+  "Brotkwas mit Minze",
+  "250 ml fertiger Brotkwas, 3 Minzblätter, 10 ml Zitronensaft.",
+  "Zugaben vorbereiten und frische Zutaten waschen.|Mit dem fertigen gekühlten Getränk mischen.|Sofort servieren; nicht zur zweiten Gärung stehen lassen.",
+  "Servierrezept, keine Starterherstellung. Nicht zur Karbonisierung luftdicht verschließen; kann Alkohol enthalten. Bei ≤4 °C bis zu 24 Stunden kühlen."
+ ],
+ "kefir-berry-serving": [
+  "Kefir mit Beeren",
+  "250 ml fertiger Kefir, 50 g gewaschene Beeren.",
+  "Zugaben vorbereiten und frische Zutaten waschen.|Mit dem fertigen gekühlten Getränk mischen.|Sofort servieren; nicht zur zweiten Gärung stehen lassen.",
+  "Servierrezept, keine Starterherstellung. Nicht zur Karbonisierung luftdicht verschließen; kann Alkohol enthalten. Bei ≤4 °C bis zu 24 Stunden kühlen."
+ ],
+ "kombucha-lemon-serving": [
+  "Kombucha mit Zitrone",
+  "250 ml fertiger Kombucha, 10 ml Zitronensaft, 2 Minzblätter.",
+  "Zugaben vorbereiten und frische Zutaten waschen.|Mit dem fertigen gekühlten Getränk mischen.|Sofort servieren; nicht zur zweiten Gärung stehen lassen.",
+  "Servierrezept, keine Starterherstellung. Nicht zur Karbonisierung luftdicht verschließen; kann Alkohol enthalten. Bei ≤4 °C bis zu 24 Stunden kühlen."
  ]
 };
