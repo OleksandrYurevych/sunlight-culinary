@@ -1,4 +1,4 @@
-/* Slovenian translation in progress: 100/200 recipes. Not enabled in language menu. */
+/* Complete Slovenian translation: 200 recipes. */
 window.SUNLIGHT_PRESERVES_SL={
  "canned-dill": [
   "Vložene kumare s koprom",
@@ -599,5 +599,605 @@ window.SUNLIGHT_PRESERVES_SL={
   "250 g sliv brez koščic, 500 ml vodke za uživanje (40 %), 30 g sladkorja.",
   "Operite, odstranite koščice in narežite sadje.|Dajte v čist kozarec, dodajte vodko in sladkor.|Pustite 7 dni v hladilniku, občasno premešajte.|Precedite v čisto steklenico.",
   "Samo za odrasle. Hranite v hladilniku, ne dolgotrajno. Končna vsebnost alkohola ni znana."
+ ],
+ "canned-apricots": [
+  "Vkuhane marelice",
+  "1–1,15 kg zrelih marelic na quart končnega izdelka; voda ali jabolčni sok.",
+  "Operite, razpolovite in odstranite koščice sadja.|Sadje zavrite v vodi ali soku.|Napolnite z vročim sadjem in tekočino, pustite ½ palca praznega prostora; odstranite mehurčke in zaprite s pokrovčki.|Vkuhavajte v vreli vodi po tabeli.",
+  "Pint: 20/25/30/35 min; quart: 25/30/35/40 min na nadmorski višini 0–1000 / 1001–3000 / 3001–6000 / nad 6000 čevljev. Po 12–24 h preverite tesnjenje."
+ ],
+ "canned-nectarines": [
+  "Vkuhane nektarine",
+  "1–1,15 kg zrelih nektarin na quart končnega izdelka; voda ali jabolčni sok.",
+  "Operite, razpolovite in odstranite koščice sadja.|Sadje zavrite v vodi ali soku.|Napolnite z vročim sadjem in tekočino, pustite ½ palca praznega prostora; odstranite mehurčke in zaprite s pokrovčki.|Vkuhavajte v vreli vodi po tabeli.",
+  "Pint: 20/25/30/35 min; quart: 25/30/35/40 min na nadmorski višini 0–1000 / 1001–3000 / 3001–6000 / nad 6000 čevljev. Po 12–24 h preverite tesnjenje."
+ ],
+ "crock-cabbage-turnip": [
+  "Kislo zelje z repo v posodi",
+  "350 g zelja, 150 g repe; 2 čajni žlički soli za vlaganje. Utež in dodatna slanica: 3 jedilne žlice soli za vlaganje na ameriški quart vode.",
+  "Operite in drobno narežite zelenjavo; gnetite s soljo, dokler ne spusti soka.|Trdno potlačite v čisto posodo za živila do treh četrtin; uporabite utež, napolnjeno s slanico.|Vsak dan preverite potopljenost in po potrebi dolijte slanico. Fermentirajte pri 20–22 °C približno 2–4 tedne.|Ko mehurčki prenehajo, preverite pH (≤4,6) in ohladite.",
+  "Različica splošne metode, ni samostojno preverjena. Pred pripravo uporabite preverjen recept. Hranite potopljeno pri temperaturi največ 4 °C. Ne vkuhavajte. Ob plesni, sluzi ali neprijetnem vonju zavrzite celotno serijo."
+ ],
+ "crock-cabbage-parsnip": [
+  "Kislo zelje s pastinakom v posodi",
+  "400 g zelja, 100 g pastinaka; 2 čajni žlički soli za vlaganje. Utež in dodatna slanica: 3 jedilne žlice soli za vlaganje na ameriški quart vode.",
+  "Operite in drobno narežite zelenjavo; gnetite s soljo, dokler ne spusti soka.|Trdno potlačite v čisto posodo za živila do treh četrtin; uporabite utež, napolnjeno s slanico.|Vsak dan preverite potopljenost in po potrebi dolijte slanico. Fermentirajte pri 20–22 °C približno 2–4 tedne.|Ko mehurčki prenehajo, preverite pH (≤4,6) in ohladite.",
+  "Različica splošne metode, ni samostojno preverjena. Pred pripravo uporabite preverjen recept. Hranite potopljeno pri temperaturi največ 4 °C. Ne vkuhavajte. Ob plesni, sluzi ali neprijetnem vonju zavrzite celotno serijo."
+ ],
+ "crock-cabbage-beet": [
+  "Kislo zelje s peso v posodi",
+  "450 g zelja, 50 g rdeče pese; 2 čajni žlički soli za vlaganje. Utež in dodatna slanica: 3 jedilne žlice soli za vlaganje na ameriški quart vode.",
+  "Operite in drobno narežite zelenjavo; gnetite s soljo, dokler ne spusti soka.|Trdno potlačite v čisto posodo za živila do treh četrtin; uporabite utež, napolnjeno s slanico.|Vsak dan preverite potopljenost in po potrebi dolijte slanico. Fermentirajte pri 20–22 °C približno 2–4 tedne.|Ko mehurčki prenehajo, preverite pH (≤4,6) in ohladite.",
+  "Različica splošne metode, ni samostojno preverjena. Pred pripravo uporabite preverjen recept. Hranite potopljeno pri temperaturi največ 4 °C. Ne vkuhavajte. Ob plesni, sluzi ali neprijetnem vonju zavrzite celotno serijo."
+ ],
+ "fermented-cabbage-cauliflower": [
+  "Fermentirano zelje s cvetačo",
+  "300 g zelja, 200 g cvetače; 2 čajni žlički soli za vlaganje. Utež in dodatna slanica: 3 jedilne žlice soli za vlaganje na ameriški quart vode.",
+  "Operite in drobno narežite zelenjavo; gnetite s soljo, dokler ne spusti soka.|Trdno potlačite v čisto posodo za živila do treh četrtin; uporabite utež, napolnjeno s slanico.|Vsak dan preverite potopljenost in po potrebi dolijte slanico. Fermentirajte pri 20–22 °C približno 2–4 tedne.|Ko mehurčki prenehajo, preverite pH (≤4,6) in ohladite.",
+  "Različica splošne metode, ni samostojno preverjena. Pred pripravo uporabite preverjen recept. Hranite potopljeno pri temperaturi največ 4 °C. Ne vkuhavajte. Ob plesni, sluzi ali neprijetnem vonju zavrzite celotno serijo."
+ ],
+ "fermented-cabbage-pepper": [
+  "Fermentirano zelje s papriko",
+  "400 g zelja, 100 g sladke paprike; 2 čajni žlički soli za vlaganje. Utež in dodatna slanica: 3 jedilne žlice soli za vlaganje na ameriški quart vode.",
+  "Operite in drobno narežite zelenjavo; gnetite s soljo, dokler ne spusti soka.|Trdno potlačite v čisto posodo za živila do treh četrtin; uporabite utež, napolnjeno s slanico.|Vsak dan preverite potopljenost in po potrebi dolijte slanico. Fermentirajte pri 20–22 °C približno 2–4 tedne.|Ko mehurčki prenehajo, preverite pH (≤4,6) in ohladite.",
+  "Različica splošne metode, ni samostojno preverjena. Pred pripravo uporabite preverjen recept. Hranite potopljeno pri temperaturi največ 4 °C. Ne vkuhavajte. Ob plesni, sluzi ali neprijetnem vonju zavrzite celotno serijo."
+ ],
+ "fermented-cabbage-celeriac": [
+  "Fermentirano zelje z gomoljno zeleno",
+  "400 g zelja, 100 g gomoljne zelene; 2 čajni žlički soli za vlaganje. Utež in dodatna slanica: 3 jedilne žlice soli za vlaganje na ameriški quart vode.",
+  "Operite in drobno narežite zelenjavo; gnetite s soljo, dokler ne spusti soka.|Trdno potlačite v čisto posodo za živila do treh četrtin; uporabite utež, napolnjeno s slanico.|Vsak dan preverite potopljenost in po potrebi dolijte slanico. Fermentirajte pri 20–22 °C približno 2–4 tedne.|Ko mehurčki prenehajo, preverite pH (≤4,6) in ohladite.",
+  "Različica splošne metode, ni samostojno preverjena. Pred pripravo uporabite preverjen recept. Hranite potopljeno pri temperaturi največ 4 °C. Ne vkuhavajte. Ob plesni, sluzi ali neprijetnem vonju zavrzite celotno serijo."
+ ],
+ "quick-cucumber-lemon": [
+  "Hitre kumare z limono",
+  "500 g kumar, 20 ml limoninega soka, 5 g soli, koper",
+  "Operite in narežite zelenjavo na tanke rezine.|Zmešajte preostale sestavine in dodajte zelenjavi.|Hladite 2–4 ure.",
+  "Hranite pri temperaturi največ 4 °C največ 2 dni. Ne vkuhavajte."
+ ],
+ "quick-fennel-orange": [
+  "Koromač s pomarančo",
+  "250 g koromača, 100 ml kisa (5 %), 100 ml vode, 5 g soli, 10 g sladkorja, pomarančna lupinica",
+  "Operite in narežite zelenjavo na tanke rezine.|Zmešajte preostale sestavine in dodajte zelenjavi.|Hladite 2–4 ure.",
+  "Hranite pri temperaturi največ 4 °C največ 2 dni. Ne vkuhavajte."
+ ],
+ "quick-carrot-cumin": [
+  "Hitro korenje s kumino",
+  "250 g korenja, 100 ml kisa (5 %), 100 ml vode, 5 g soli, 10 g sladkorja, 1 čajna žlička kumine",
+  "Operite in narežite zelenjavo na tanke rezine.|Zmešajte preostale sestavine in dodajte zelenjavi.|Hladite 2–4 ure.",
+  "Hranite pri temperaturi največ 4 °C največ 2 dni. Ne vkuhavajte."
+ ],
+ "cranberry-jam-fridge": [
+  "Brusnična marmelada za hladilnik",
+  "500 g brusnic, 250 g sladkorja, 30 ml vode.",
+  "Operite in narežite sadje ali stebla.|Dodajte sladkor in vodo.|Ob mešanju kuhajte na šibkem ognju 20–30 min do zgostitve.|Hitro ohladite.",
+  "Hranite pri temperaturi največ 4 °C največ 3 dni ali zamrznite. Ne vkuhavajte."
+ ],
+ "orange-marmalade-fridge": [
+  "Pomarančna marmelada za hladilnik",
+  "500 g olupljenega pomarančnega mesa, 250 g sladkorja, 30 ml vode.",
+  "Operite in narežite sadje ali stebla.|Dodajte sladkor in vodo.|Ob mešanju kuhajte na šibkem ognju 20–30 min do zgostitve.|Hitro ohladite.",
+  "Hranite pri temperaturi največ 4 °C največ 3 dni ali zamrznite. Ne vkuhavajte."
+ ],
+ "rhubarb-jam-fridge": [
+  "Rabarbarina marmelada za hladilnik",
+  "500 g stebel rabarbare brez listov, 250 g sladkorja, 30 ml vode.",
+  "Operite in narežite sadje ali stebla.|Dodajte sladkor in vodo.|Ob mešanju kuhajte na šibkem ognju 20–30 min do zgostitve.|Hitro ohladite.",
+  "Hranite pri temperaturi največ 4 °C največ 3 dni ali zamrznite. Ne vkuhavajte."
+ ],
+ "pear-infusion": [
+  "Hruškov liker",
+  "250 g hrušk brez peščišč, 500 ml vodke za uživanje (40 %), 30 g sladkorja.",
+  "Operite in narežite sadje.|Dajte v čist kozarec; dodajte vodko in sladkor.|Pustite 7 dni v hladilniku, občasno premešajte.|Precedite.",
+  "Samo za odrasle. Hranite v hladilniku, ne dolgotrajno. Končna vsebnost alkohola ni znana."
+ ],
+ "apple-infusion": [
+  "Jabolčni liker",
+  "250 g jabolk brez peščišč, 500 ml vodke za uživanje (40 %), 30 g sladkorja.",
+  "Operite in narežite sadje.|Dajte v čist kozarec; dodajte vodko in sladkor.|Pustite 7 dni v hladilniku, občasno premešajte.|Precedite.",
+  "Samo za odrasle. Hranite v hladilniku, ne dolgotrajno. Končna vsebnost alkohola ni znana."
+ ],
+ "peach-infusion": [
+  "Breskov liker",
+  "250 g breskev brez koščic, 500 ml vodke za uživanje (40 %), 30 g sladkorja.",
+  "Operite in narežite sadje.|Dajte v čist kozarec; dodajte vodko in sladkor.|Pustite 7 dni v hladilniku, občasno premešajte.|Precedite.",
+  "Samo za odrasle. Hranite v hladilniku, ne dolgotrajno. Končna vsebnost alkohola ni znana."
+ ],
+ "apple-cranberry-sauce": [
+  "Jabolčno-brusnična omaka",
+  "250 g jabolk, 150 g brusnic, 60 g sladkorja, 80 ml vode",
+  "Operite in narežite sadje; odstranite peščišča ali koščice.|Zmešajte vse sestavine in kuhajte na šibkem ognju 25–30 min.|Hitro ohladite v čisti posodi.",
+  "V 2 h ohladite na največ 4 °C; porabite v 2 dneh ali zamrznite. Ne vkuhavajte."
+ ],
+ "apricot-chutney": [
+  "Marelični čatni",
+  "400 g marelic brez koščic, 60 g čebule, 60 ml kisa (5 %), 40 g sladkorja",
+  "Operite in narežite sadje; odstranite peščišča ali koščice.|Zmešajte vse sestavine in kuhajte na šibkem ognju 25–30 min.|Hitro ohladite v čisti posodi.",
+  "V 2 h ohladite na največ 4 °C; porabite v 2 dneh ali zamrznite. Ne vkuhavajte."
+ ],
+ "peach-chutney": [
+  "Breskov čatni",
+  "400 g breskev brez koščic, 60 g čebule, 60 ml kisa (5 %), 40 g sladkorja, 5 g ingverja",
+  "Operite in narežite sadje; odstranite peščišča ali koščice.|Zmešajte vse sestavine in kuhajte na šibkem ognju 25–30 min.|Hitro ohladite v čisti posodi.",
+  "V 2 h ohladite na največ 4 °C; porabite v 2 dneh ali zamrznite. Ne vkuhavajte."
+ ],
+ "canned-tomato-juice": [
+  "Vkuhani paradižnikov sok",
+  "Zreli paradižniki; na pint dodajte 1 jedilno žlico ustekleničenega limoninega soka ali ¼ čajne žličke citronske kisline; na quart 2 jedilni žlici ali ½ čajne žličke.",
+  "Operite, narežite in pretlačite paradižnike; zavrite in kuhajte na šibkem ognju 5 min.|Pretlačite skozi sito, odstranite semena in lupine ter sok ponovno zavrite.|Vsak kozarec zakisajte, napolnite z vročim sokom in pustite ½ palca praznega prostora.|Vkuhavajte v vreli vodi.",
+  "Pint: 35/40/45/50 min; quart: 40/45/50/55 min na nadmorski višini 0–1000 / 1001–3000 / 3001–6000 / nad 6000 čevljev. Nikoli ne izpustite zakisanja. Preverite tesnjenje."
+ ],
+ "canned-grape-juice": [
+  "Vkuhani grozdni sok",
+  "Približno 3½ lb zrelega grozdja na quart soka; voda za prelivanje, sladkor po želji.",
+  "Operite grozdje, odstranite peclje in pretlačite, prelijte z vrelo vodo; kuhajte na šibkem ognju 10 min.|Precedite, hladite 24–48 h in odlijte bistri sok.|Sladkajte po okusu, zavrite in napolnite vroče sterilne kozarce, pustite ¼ palca praznega prostora.|Vkuhavajte v vreli vodi.",
+  "Pint/quart: 5/10/15 min na nadmorski višini 0–1000 / 1001–6000 / nad 6000 čevljev. Preverite tesnjenje."
+ ],
+ "canned-pickled-beets": [
+  "Vkuhana vložena rdeča pesa",
+  "7 lb rdeče pese (premer 2–2½ palca), 4 ameriške skodelice kisa (5 %), 2 skodelici vode, 2 skodelici sladkorja, 1½ čajne žličke soli za vlaganje, 2 cimetovi palčki, 12 klinčkov, po želji 4–6 čebul.",
+  "Peso kuhajte 25–30 min, vodo od kuhanja zavrzite; ohladite, olupite in narežite na rezine debeline ¼ palca.|Zavrite kis, svežo vodo, sol, sladkor in začimbe v vrečki.|Dodajte peso in narezano čebulo; kuhajte na šibkem ognju 5 min in odstranite vrečko.|Kozarce napolnite s peso in slanico, pustite ½ palca praznega prostora; vkuhavajte v vreli vodi.",
+  "Pint/quart: 30/35/40/45 min na nadmorski višini 0–1000 / 1001–3000 / 3001–6000 / nad 6000 čevljev. Ne spreminjajte razmerja kisa in vode."
+ ],
+ "canned-rhubarb": [
+  "Vkuhana dušena rabarbara",
+  "½ ameriške skodelice sladkorja na quart narezanih stebel rabarbare. Liste zavrzite.",
+  "Očiščena stebla operite in narežite na kose velikosti ½–1 palec.|Zmešajte s sladkorjem, dokler ne spustijo soka.|Počasi zavrite in takoj napolnite vroče kozarce, pustite ½ palca praznega prostora.|Zaprite in vkuhavajte v vreli vodi.",
+  "Pint/quart: 15/20/25 min na nadmorski višini 0–1000 / 1001–6000 / nad 6000 čevljev. Preverite tesnjenje."
+ ],
+ "canned-whole-grapes": [
+  "Vkuhano celo grozdje",
+  "Približno 2 lb čvrstega nezrelega grozdja na quart; lahek sirup (5¾ ameriške skodelice vode in 1½ skodelice sladkorja).",
+  "Odstranite peclje in operite grozdje.|Pripravite vroč sirup.|Grozdje blanširajte 30 s in odcedite; napolnite z grozdjem in sirupom, pustite 1 palec praznega prostora.|Vkuhavajte v vreli vodi.",
+  "Pint/quart: 10/15/15/20 min na nadmorski višini 0–1000 / 1001–3000 / 3001–6000 / nad 6000 čevljev. Samo vroče polnjenje. Preverite tesnjenje."
+ ],
+ "raspberry-juice-wine": [
+  "Vino iz malinovega soka",
+  "4 l pasteriziranega malinovega soka brez konzervansov; vinske kvasovke in hranilo po navodilih; sladkor po hidrometru.",
+  "Razkužite opremo; izmerite gostoto in kislost, po potrebi s sladkorjem prilagodite na SG 1,085–1,090; kislost prilagodite po viru.|Dodajte kvasovke in hranilo; namestite vrelno veho.|Spremljajte gostoto in temperaturo, primerno za kvasovke; pretočite v posodo z vrelno veho po viru.|Po potrjenem koncu fermentacije pretočite in pustite zoreti do zbistritve.",
+  "Samo za odrasle. Prilagoditev splošne metode, ni samostojno preverjen recept. Aktivne fermentacije nikoli ne zaprite nepredušno; stekleničite šele po potrjenem koncu."
+ ],
+ "blueberry-juice-wine": [
+  "Vino iz borovničevega soka",
+  "4 l pasteriziranega borovničevega soka brez konzervansov; vinske kvasovke in hranilo po navodilih; sladkor po hidrometru.",
+  "Razkužite opremo; izmerite gostoto in kislost, po potrebi s sladkorjem prilagodite na SG 1,085–1,090; kislost prilagodite po viru.|Dodajte kvasovke in hranilo; namestite vrelno veho.|Spremljajte gostoto in temperaturo, primerno za kvasovke; pretočite v posodo z vrelno veho po viru.|Po potrjenem koncu fermentacije pretočite in pustite zoreti do zbistritve.",
+  "Samo za odrasle. Prilagoditev splošne metode, ni samostojno preverjen recept. Aktivne fermentacije nikoli ne zaprite nepredušno; stekleničite šele po potrjenem koncu."
+ ],
+ "plum-juice-wine": [
+  "Vino iz slivovega soka",
+  "4 l pasteriziranega slivovega soka brez konzervansov; vinske kvasovke in hranilo po navodilih; sladkor po hidrometru.",
+  "Razkužite opremo; izmerite gostoto in kislost, po potrebi s sladkorjem prilagodite na SG 1,085–1,090; kislost prilagodite po viru.|Dodajte kvasovke in hranilo; namestite vrelno veho.|Spremljajte gostoto in temperaturo, primerno za kvasovke; pretočite v posodo z vrelno veho po viru.|Po potrjenem koncu fermentacije pretočite in pustite zoreti do zbistritve.",
+  "Samo za odrasle. Prilagoditev splošne metode, ni samostojno preverjen recept. Aktivne fermentacije nikoli ne zaprite nepredušno; stekleničite šele po potrjenem koncu."
+ ],
+ "peach-juice-wine": [
+  "Vino iz breskovega soka",
+  "4 l pasteriziranega breskovega soka brez konzervansov; vinske kvasovke in hranilo po navodilih; sladkor po hidrometru.",
+  "Razkužite opremo; izmerite gostoto in kislost, po potrebi s sladkorjem prilagodite na SG 1,085–1,090; kislost prilagodite po viru.|Dodajte kvasovke in hranilo; namestite vrelno veho.|Spremljajte gostoto in temperaturo, primerno za kvasovke; pretočite v posodo z vrelno veho po viru.|Po potrjenem koncu fermentacije pretočite in pustite zoreti do zbistritve.",
+  "Samo za odrasle. Prilagoditev splošne metode, ni samostojno preverjen recept. Aktivne fermentacije nikoli ne zaprite nepredušno; stekleničite šele po potrjenem koncu."
+ ],
+ "blackberry-juice-wine": [
+  "Vino iz robidovega soka",
+  "4 l pasteriziranega robidovega soka brez konzervansov; vinske kvasovke in hranilo po navodilih; sladkor po hidrometru.",
+  "Razkužite opremo; izmerite gostoto in kislost, po potrebi s sladkorjem prilagodite na SG 1,085–1,090; kislost prilagodite po viru.|Dodajte kvasovke in hranilo; namestite vrelno veho.|Spremljajte gostoto in temperaturo, primerno za kvasovke; pretočite v posodo z vrelno veho po viru.|Po potrjenem koncu fermentacije pretočite in pustite zoreti do zbistritve.",
+  "Samo za odrasle. Prilagoditev splošne metode, ni samostojno preverjen recept. Aktivne fermentacije nikoli ne zaprite nepredušno; stekleničite šele po potrjenem koncu."
+ ],
+ "kiwi-jam-fridge": [
+  "Kivijeva marmelada za hladilnik",
+  "500 g olupljenega kivija, 250 g sladkorja, 50 ml vode.",
+  "Operite in narežite pripravljeno sadje ali stebla.|Zmešajte s sladkorjem in vodo.|Ob mešanju kuhajte na šibkem ognju 20–30 min do zgostitve.|Hitro ohladite.",
+  "Hranite pri temperaturi največ 4 °C največ 3 dni ali zamrznite. Ne vkuhavajte."
+ ],
+ "nectarine-jam-fridge": [
+  "Nektarinina marmelada za hladilnik",
+  "500 g nektarin brez koščic, 250 g sladkorja, 50 ml vode.",
+  "Operite in narežite pripravljeno sadje ali stebla.|Zmešajte s sladkorjem in vodo.|Ob mešanju kuhajte na šibkem ognju 20–30 min do zgostitve.|Hitro ohladite.",
+  "Hranite pri temperaturi največ 4 °C največ 3 dni ali zamrznite. Ne vkuhavajte."
+ ],
+ "lemon-jam-fridge": [
+  "Limonina marmelada za hladilnik",
+  "500 g limoninega mesa brez semen, 250 g sladkorja, 50 ml vode.",
+  "Operite in narežite pripravljeno sadje ali stebla.|Zmešajte s sladkorjem in vodo.|Ob mešanju kuhajte na šibkem ognju 20–30 min do zgostitve.|Hitro ohladite.",
+  "Hranite pri temperaturi največ 4 °C največ 3 dni ali zamrznite. Ne vkuhavajte."
+ ],
+ "strawberry-rhubarb-jam": [
+  "Jagodno-rabarbarina marmelada za hladilnik",
+  "500 g jagod in stebel rabarbare (250 g vsakega; liste zavrzite), 250 g sladkorja, 50 ml vode.",
+  "Operite in narežite pripravljeno sadje ali stebla.|Zmešajte s sladkorjem in vodo.|Ob mešanju kuhajte na šibkem ognju 20–30 min do zgostitve.|Hitro ohladite.",
+  "Hranite pri temperaturi največ 4 °C največ 3 dni ali zamrznite. Ne vkuhavajte."
+ ],
+ "zucchini-relish": [
+  "Relish iz bučk",
+  "300 g bučk, 80 g čebule, 60 ml kisa (5 %), 40 g sladkorja, 3 g soli",
+  "Operite, očistite in drobno narežite sestavine.|Zmešajte in ob mešanju kuhajte na šibkem ognju 25–30 min.|Preložite v čisto posodo in hitro ohladite.",
+  "Hranite pri temperaturi največ 4 °C največ 2 dni ali zamrznite. Ne vkuhavajte."
+ ],
+ "tomato-pepper-sauce": [
+  "Paradižnikova omaka s papriko",
+  "350 g paradižnika, 150 g sladke paprike, 10 ml olja, 3 g soli",
+  "Operite, očistite in drobno narežite sestavine.|Zmešajte in ob mešanju kuhajte na šibkem ognju 25–30 min.|Preložite v čisto posodo in hitro ohladite.",
+  "Hranite pri temperaturi največ 4 °C največ 2 dni ali zamrznite. Ne vkuhavajte."
+ ],
+ "pineapple-chutney": [
+  "Ananasov čatni",
+  "400 g olupljenega ananasa, 60 g čebule, 60 ml kisa (5 %), 40 g sladkorja, 5 g ingverja",
+  "Operite, očistite in drobno narežite sestavine.|Zmešajte in ob mešanju kuhajte na šibkem ognju 25–30 min.|Preložite v čisto posodo in hitro ohladite.",
+  "Hranite pri temperaturi največ 4 °C največ 2 dni ali zamrznite. Ne vkuhavajte."
+ ],
+ "strawberry-infusion": [
+  "Jagodni liker",
+  "250 g jagod brez pecljev, 500 ml vodke za uživanje (40 %), 30 g sladkorja.",
+  "Operite sadje, narežite ali pretlačite.|Dajte v čist kozarec z vodko in sladkorjem.|Pustite 7 dni v hladilniku, občasno premešajte.|Precedite v čisto steklenico.",
+  "Samo za odrasle. Hranite v hladilniku, ne dolgotrajno. Končna vsebnost alkohola ni znana."
+ ],
+ "quince-infusion": [
+  "Kutinov liker",
+  "250 g kutin brez peščišč, 500 ml vodke za uživanje (40 %), 30 g sladkorja.",
+  "Operite sadje, narežite ali pretlačite.|Dajte v čist kozarec z vodko in sladkorjem.|Pustite 7 dni v hladilniku, občasno premešajte.|Precedite v čisto steklenico.",
+  "Samo za odrasle. Hranite v hladilniku, ne dolgotrajno. Končna vsebnost alkohola ni znana."
+ ],
+ "cranberry-infusion": [
+  "Brusnični liker",
+  "250 g brusnic, 500 ml vodke za uživanje (40 %), 30 g sladkorja.",
+  "Operite sadje, narežite ali pretlačite.|Dajte v čist kozarec z vodko in sladkorjem.|Pustite 7 dni v hladilniku, občasno premešajte.|Precedite v čisto steklenico.",
+  "Samo za odrasle. Hranite v hladilniku, ne dolgotrajno. Končna vsebnost alkohola ni znana."
+ ],
+ "canned-pickled-carrots": [
+  "Vkuhano vloženo korenje",
+  "2¾ lb olupljenega korenja; 5½ ameriške skodelice kisa (5 %), 1 skodelica vode, 2 skodelici sladkorja, 2 čajni žlički soli za vlaganje, 8 čajnih žličk gorčičnih semen, 4 čajne žličke semen zelene.",
+  "Oprano korenje narežite na kolobarje debeline ½ palca.|Kis, vodo, sladkor in sol kuhajte 3 min; dodajte korenje in na šibkem ognju kuhajte približno 10 min.|V vsak vroč kozarec pint dajte 2 čajni žlički gorčičnih semen in 1 čajno žličko semen zelene; nad korenjem pustite 1 palec in nad tekočino ½ palca praznega prostora.|Zaprite s pokrovčki za vlaganje in vkuhavajte v vreli vodi.",
+  "Pint: 15/20/25 min na nadmorski višini 0–1000 / 1001–6000 / nad 6000 čevljev. Ne spreminjajte razmerij. Po 12–24 h preverite tesnjenje."
+ ],
+ "canned-bread-butter-cucumber": [
+  "Sladko-kisle kumare",
+  "6 lb kumar za vlaganje, 8 ameriških skodelic narezane čebule, ½ skodelice soli za vlaganje, 4 skodelice kisa (5 %), 4½ skodelice sladkorja, 2 jedilni žlici gorčičnih semen, 1½ jedilne žlice semen zelene, 1 jedilna žlica kurkume.",
+  "Operite, odrežite konce na strani cveta in narežite na rezine debeline 3/16 palca; zmešajte s čebulo in soljo.|Pokrijte z ledom, hladite 3–4 h in odcedite.|Preostale sestavine kuhajte 10 min; dodajte zelenjavo, znova zavrite in napolnite skupaj s tekočino, pustite ½ palca praznega prostora.|Zaprite s pokrovčki za vlaganje in vkuhavajte v vreli vodi.",
+  "Pint ali quart: 10/15/20 min na nadmorski višini 0–1000 / 1001–6000 / nad 6000 čevljev. Ne spreminjajte razmerij. Po 12–24 h preverite tesnjenje."
+ ],
+ "canned-bread-butter-zucchini": [
+  "Sladko-kisle bučke",
+  "6 lb vitkih bučk (premer 1–1½ palca), 8 ameriških skodelic narezane čebule, ½ skodelice soli za vlaganje, 4 skodelice kisa (5 %), 4½ skodelice sladkorja, 2 jedilni žlici gorčičnih semen, 1½ jedilne žlice semen zelene, 1 jedilna žlica kurkume.",
+  "Operite, odrežite konce na strani cveta in narežite na rezine debeline 3/16 palca; zmešajte s čebulo in soljo.|Pokrijte z ledom, hladite 3–4 h in odcedite.|Preostale sestavine kuhajte 10 min; dodajte zelenjavo, znova zavrite in napolnite skupaj s tekočino, pustite ½ palca praznega prostora.|Zaprite s pokrovčki za vlaganje in vkuhavajte v vreli vodi.",
+  "Pint ali quart: 10/15/20 min na nadmorski višini 0–1000 / 1001–6000 / nad 6000 čevljev. Ne spreminjajte razmerij. Po 12–24 h preverite tesnjenje."
+ ],
+ "canned-pickled-cauliflower": [
+  "Vkuhana vložena cvetača",
+  "12 ameriških skodelic cvetkov cvetače (1–2 palca), 4 skodelice kisa (5 %), 2 skodelici sladkorja, 2 skodelici narezane čebule, 1 skodelica rdeče paprike na kocke, 2 jedilni žlici gorčičnih semen, 1 jedilna žlica semen zelene, 1 čajna žlička kurkume, 1 čajna žlička čilijevih kosmičev; sol za blanširanje.",
+  "Operite, očistite in kuhajte 3 min v vodi s 4 čajnimi žličkami soli za vlaganje na ameriški galon; odcedite in ohladite.|Kis, sladkor, čebulo, papriko in začimbe kuhajte na šibkem ognju 5 min.|Čebulo in papriko razdelite v kozarce; dodajte zelenjavo in slanico, pustite ½ palca praznega prostora.|Zaprite s pokrovčki za vlaganje in vkuhavajte v vreli vodi.",
+  "Half-pint ali pint: 10/15/20 min na nadmorski višini 0–1000 / 1001–6000 / nad 6000 čevljev. Ne spreminjajte razmerij. Po 12–24 h preverite tesnjenje."
+ ],
+ "canned-pickled-brussels": [
+  "Vkuhani vloženi brstični ohrovt",
+  "12 ameriških skodelic majhnih glavic brstičnega ohrovta, 4 skodelice kisa (5 %), 2 skodelici sladkorja, 2 skodelici narezane čebule, 1 skodelica rdeče paprike na kocke, 2 jedilni žlici gorčičnih semen, 1 jedilna žlica semen zelene, 1 čajna žlička kurkume, 1 čajna žlička čilijevih kosmičev; sol za blanširanje.",
+  "Operite, očistite in kuhajte 4 min v vodi s 4 čajnimi žličkami soli za vlaganje na ameriški galon; odcedite in ohladite.|Kis, sladkor, čebulo, papriko in začimbe kuhajte na šibkem ognju 5 min.|Čebulo in papriko razdelite v kozarce; dodajte zelenjavo in slanico, pustite ½ palca praznega prostora.|Zaprite s pokrovčki za vlaganje in vkuhavajte v vreli vodi.",
+  "Half-pint ali pint: 10/15/20 min na nadmorski višini 0–1000 / 1001–6000 / nad 6000 čevljev. Ne spreminjajte razmerij. Po 12–24 h preverite tesnjenje."
+ ],
+ "canned-pickled-okra": [
+  "Vložena okra s koprom",
+  "7 lb majhnih strokov okre, 6 majhnih čilijev, 4 čajne žličke semen kopra, 8–9 strokov česna, ⅔ ameriške skodelice soli za vlaganje, 6 skodelic vode, 6 skodelic kisa (5 %).",
+  "Operite in očistite okro.|V vsak kozarec pint dajte cele stroke in strok česna, pustite ½ palca praznega prostora.|Preostale sestavine zavrite in napolnite do ½ palca pod robom.|Zaprite s pokrovčki za vlaganje in vkuhavajte v vreli vodi.",
+  "Pint: 10/15/20 min na nadmorski višini 0–1000 / 1001–6000 / nad 6000 čevljev. Ne spreminjajte razmerij. Po 12–24 h preverite tesnjenje."
+ ],
+ "canned-pickled-bell-peppers": [
+  "Vkuhane vložene sladke paprike",
+  "7 lb sladkih paprik, 3½ ameriške skodelice sladkorja, 3 skodelice kisa (5 %), 3 skodelice vode, 9 strokov česna, 4½ čajne žličke soli za vlaganje.",
+  "Operite, odstranite semena in narežite na trakove.|Sladkor, kis in vodo kuhajte 1 min; dodajte paprike in ponovno zavrite.|V vsak sterilen kozarec half-pint dajte ½ stroka česna in ¼ čajne žličke soli (za pint dvojno); napolnite s papriko in slanico, pustite ½ palca praznega prostora.|Zaprite s pokrovčki za vlaganje in vkuhavajte v vreli vodi.",
+  "Half-pint ali pint: 5/10/15 min na nadmorski višini 0–1000 / 1001–6000 / nad 6000 čevljev. Ne spreminjajte razmerij. Po 12–24 h preverite tesnjenje."
+ ],
+ "canned-pickled-hot-peppers": [
+  "Vkuhani vloženi čiliji",
+  "4 lb čilijev in 3 lb sladkih paprik; 5 ameriških skodelic kisa (5 %), 1 skodelica vode, 4 čajne žličke soli za vlaganje, 2 jedilni žlici sladkorja, 2 stroka česna.",
+  "Uporabite rokavice; operite paprike, majhne zarežite 2–4-krat in velike razrežite na četrtine.|Pecite pri 400 °F 6–8 min, dokler se na lupini ne pojavijo mehurji; ohladite, olupite in sploščite majhne paprike. Napolnite kozarce, pustite ½ palca praznega prostora.|Preostale sestavine kuhajte na šibkem ognju 10 min, odstranite česen in dolijte vročo slanico do ½ palca pod robom.|Zaprite s pokrovčki za vlaganje in vkuhavajte v vreli vodi.",
+  "Half-pint ali pint: 10/15/20 min na nadmorski višini 0–1000 / 1001–6000 / nad 6000 čevljev. Ne spreminjajte razmerij. Po 12–24 h preverite tesnjenje."
+ ],
+ "crock-red-cabbage": [
+  "Fermentirano rdeče zelje v posodi",
+  "500 g rdečega zelja; 2¼ ameriški čajni žlički soli za vlaganje; vrelna veha, utež in pH-meter.",
+  "Operite in drobno narežite ali naribajte sestavine.|Gnetite s soljo, dokler ne spustijo soka; trdno potlačite v čisto posodo za živila.|Obtežite pod gladino slanice; po potrebi dodajte 2 % slanico (20 g soli na liter vode). Namestite vrelno veho in hranite v temi pri 20–22 °C.|Spremljajte pH in potopljenost; običajno 3–4 tedne, pripravljeno po prenehanju mehurčkov in pri pH ≤4,6.",
+  "Prilagoditev splošne metode suhega soljenja, ni samostojno preverjena. Pred pripravo uporabite preverjen recept. Hladite pri temperaturi največ 4 °C. Ne vkuhavajte. Plesnive, sluzaste ali neprijetno dišeče serije zavrzite."
+ ],
+ "crock-cabbage-carrot": [
+  "Fermentirano zelje s korenjem v posodi",
+  "450 g zelja, 50 g korenja; 2¼ ameriški čajni žlički soli za vlaganje; vrelna veha, utež in pH-meter.",
+  "Operite in drobno narežite ali naribajte sestavine.|Gnetite s soljo, dokler ne spustijo soka; trdno potlačite v čisto posodo za živila.|Obtežite pod gladino slanice; po potrebi dodajte 2 % slanico (20 g soli na liter vode). Namestite vrelno veho in hranite v temi pri 20–22 °C.|Spremljajte pH in potopljenost; običajno 3–4 tedne, pripravljeno po prenehanju mehurčkov in pri pH ≤4,6.",
+  "Prilagoditev splošne metode suhega soljenja, ni samostojno preverjena. Pred pripravo uporabite preverjen recept. Hladite pri temperaturi največ 4 °C. Ne vkuhavajte. Plesnive, sluzaste ali neprijetno dišeče serije zavrzite."
+ ],
+ "crock-cabbage-apple": [
+  "Fermentirano zelje z jabolki v posodi",
+  "450 g zelja, 50 g jabolk brez peščišč; 2¼ ameriški čajni žlički soli za vlaganje; vrelna veha, utež in pH-meter.",
+  "Operite in drobno narežite ali naribajte sestavine.|Gnetite s soljo, dokler ne spustijo soka; trdno potlačite v čisto posodo za živila.|Obtežite pod gladino slanice; po potrebi dodajte 2 % slanico (20 g soli na liter vode). Namestite vrelno veho in hranite v temi pri 20–22 °C.|Spremljajte pH in potopljenost; običajno 3–4 tedne, pripravljeno po prenehanju mehurčkov in pri pH ≤4,6.",
+  "Prilagoditev splošne metode suhega soljenja, ni samostojno preverjena. Pred pripravo uporabite preverjen recept. Hladite pri temperaturi največ 4 °C. Ne vkuhavajte. Plesnive, sluzaste ali neprijetno dišeče serije zavrzite."
+ ],
+ "crock-cabbage-kohlrabi": [
+  "Fermentirano zelje s kolerabico v posodi",
+  "400 g zelja, 100 g kolerabice; 2¼ ameriški čajni žlički soli za vlaganje; vrelna veha, utež in pH-meter.",
+  "Operite in drobno narežite ali naribajte sestavine.|Gnetite s soljo, dokler ne spustijo soka; trdno potlačite v čisto posodo za živila.|Obtežite pod gladino slanice; po potrebi dodajte 2 % slanico (20 g soli na liter vode). Namestite vrelno veho in hranite v temi pri 20–22 °C.|Spremljajte pH in potopljenost; običajno 3–4 tedne, pripravljeno po prenehanju mehurčkov in pri pH ≤4,6.",
+  "Prilagoditev splošne metode suhega soljenja, ni samostojno preverjena. Pred pripravo uporabite preverjen recept. Hladite pri temperaturi največ 4 °C. Ne vkuhavajte. Plesnive, sluzaste ali neprijetno dišeče serije zavrzite."
+ ],
+ "fermented-grated-carrot": [
+  "Fermentirano naribano korenje",
+  "500 g korenja; 2¼ ameriški čajni žlički soli za vlaganje; vrelna veha, utež in pH-meter.",
+  "Operite in drobno narežite ali naribajte sestavine.|Gnetite s soljo, dokler ne spustijo soka; trdno potlačite v čisto posodo za živila.|Obtežite pod gladino slanice; po potrebi dodajte 2 % slanico (20 g soli na liter vode). Namestite vrelno veho in hranite v temi pri 20–22 °C.|Spremljajte pH in potopljenost; običajno 3–4 tedne, pripravljeno po prenehanju mehurčkov in pri pH ≤4,6.",
+  "Prilagoditev splošne metode suhega soljenja, ni samostojno preverjena. Pred pripravo uporabite preverjen recept. Hladite pri temperaturi največ 4 °C. Ne vkuhavajte. Plesnive, sluzaste ali neprijetno dišeče serije zavrzite."
+ ],
+ "fermented-red-white-cabbage": [
+  "Fermentirano belo in rdeče zelje",
+  "250 g belega in 250 g rdečega zelja; 2¼ ameriški čajni žlički soli za vlaganje; vrelna veha, utež in pH-meter.",
+  "Operite in drobno narežite ali naribajte sestavine.|Gnetite s soljo, dokler ne spustijo soka; trdno potlačite v čisto posodo za živila.|Obtežite pod gladino slanice; po potrebi dodajte 2 % slanico (20 g soli na liter vode). Namestite vrelno veho in hranite v temi pri 20–22 °C.|Spremljajte pH in potopljenost; običajno 3–4 tedne, pripravljeno po prenehanju mehurčkov in pri pH ≤4,6.",
+  "Prilagoditev splošne metode suhega soljenja, ni samostojno preverjena. Pred pripravo uporabite preverjen recept. Hladite pri temperaturi največ 4 °C. Ne vkuhavajte. Plesnive, sluzaste ali neprijetno dišeče serije zavrzite."
+ ],
+ "fermented-turnip-carrot": [
+  "Fermentirana repa s korenjem",
+  "300 g repe, 200 g korenja; 2¼ ameriški čajni žlički soli za vlaganje; vrelna veha, utež in pH-meter.",
+  "Operite in drobno narežite ali naribajte sestavine.|Gnetite s soljo, dokler ne spustijo soka; trdno potlačite v čisto posodo za živila.|Obtežite pod gladino slanice; po potrebi dodajte 2 % slanico (20 g soli na liter vode). Namestite vrelno veho in hranite v temi pri 20–22 °C.|Spremljajte pH in potopljenost; običajno 3–4 tedne, pripravljeno po prenehanju mehurčkov in pri pH ≤4,6.",
+  "Prilagoditev splošne metode suhega soljenja, ni samostojno preverjena. Pred pripravo uporabite preverjen recept. Hladite pri temperaturi največ 4 °C. Ne vkuhavajte. Plesnive, sluzaste ali neprijetno dišeče serije zavrzite."
+ ],
+ "fermented-cabbage-ginger": [
+  "Fermentirano zelje z ingverjem",
+  "495 g zelja, 5 g ingverja; 2¼ ameriški čajni žlički soli za vlaganje; vrelna veha, utež in pH-meter.",
+  "Operite in drobno narežite ali naribajte sestavine.|Gnetite s soljo, dokler ne spustijo soka; trdno potlačite v čisto posodo za živila.|Obtežite pod gladino slanice; po potrebi dodajte 2 % slanico (20 g soli na liter vode). Namestite vrelno veho in hranite v temi pri 20–22 °C.|Spremljajte pH in potopljenost; običajno 3–4 tedne, pripravljeno po prenehanju mehurčkov in pri pH ≤4,6.",
+  "Prilagoditev splošne metode suhega soljenja, ni samostojno preverjena. Pred pripravo uporabite preverjen recept. Hladite pri temperaturi največ 4 °C. Ne vkuhavajte. Plesnive, sluzaste ali neprijetno dišeče serije zavrzite."
+ ],
+ "apricot-juice-wine": [
+  "Vino iz mareličnega soka",
+  "4 l pasteriziranega mareličnega soka brez konzervansov; vinske kvasovke in hranilo po navodilih; sladkor po hidrometru.",
+  "Razkužite opremo, izmerite kislost in gostoto; prilagodite po viru na ciljni SG 1,085–1,090.|Dodajte kvasovke in hranilo ter namestite vrelno veho.|Spremljajte gostoto in temperaturo, primerno za kvasovke; pretočite po viru.|Po potrjenem koncu fermentacije pretočite in pustite zoreti do zbistritve.",
+  "Samo za odrasle. Prilagoditev splošne metode, ni samostojno preverjen recept. Aktivne fermentacije nikoli ne zaprite brez odvoda plina."
+ ],
+ "cranberry-juice-wine": [
+  "Vino iz brusničnega soka",
+  "4 l pasteriziranega brusničnega soka brez konzervansov; vinske kvasovke in hranilo po navodilih; sladkor po hidrometru.",
+  "Razkužite opremo, izmerite kislost in gostoto; prilagodite po viru na ciljni SG 1,085–1,090.|Dodajte kvasovke in hranilo ter namestite vrelno veho.|Spremljajte gostoto in temperaturo, primerno za kvasovke; pretočite po viru.|Po potrjenem koncu fermentacije pretočite in pustite zoreti do zbistritve.",
+  "Samo za odrasle. Prilagoditev splošne metode, ni samostojno preverjen recept. Aktivne fermentacije nikoli ne zaprite brez odvoda plina."
+ ],
+ "plain-kombucha": [
+  "Kombuča iz črnega čaja",
+  "1 ameriški galon filtrirane vode, 4–8 vrečk črnega čaja, 1 skodelica sladkorja, 1–2 skodelici zrele začetne kombuče, 1 SCOBY.",
+  "Čaj namakajte 10 min, odstranite vrečke, raztopite sladkor in ohladite.|V čisto posodo za živila dodajte SCOBY in začetno tekočino.|Pokrijte s čisto krpo; fermentirajte 7–14 dni pri 18–26 °C, spremljajte kislost.|Prelijte v čiste posode in takoj ohladite brez sekundarne karbonizacije.",
+  "Lahko vsebuje alkohol. Ob plesni zavrzite celotno serijo. Hranite v hladilniku."
+ ],
+ "baechu-kimchi": [
+  "Kimči iz kitajskega zelja",
+  "6–8 lb kitajskega zelja, 1½ ameriške skodelice grobe nejodirane soli, 1 galon in ½ skodelice vode, 2 jedilni žlici moke iz lepljivega riža, 1–10 strokov česna, 3 rezine ingverja, 1 skodelica korejskega čilija v prahu, 1–1½ lb daikona, 10 mladih čebul; po želji azijska hruška in 1 čajna žlička ribje omake.",
+  "Zelje narežite na 2-palčne kose, potopite v ½ skodelice soli, raztopljene v galonu vode, in odcedite; vtrite preostalo sol in pustite stati 3–6 h.|Sperite 3–4-krat in odcejajte 30 min. Riževo moko skuhajte v ½ skodelice vode, ohladite in dodajte začimbe ter zelenjavo, narezano na trakove.|Zmešajte z zeljem, napolnite čisto posodo do dveh tretjin; omogočite odvod plina.|Fermentirajte pri približno 20 °C 1–2 dni ali v hladilniku 3–4 dni; preverite pH ≤4,6.",
+  "Hranite pri temperaturi največ 4 °C; najbolje porabiti v 2 tednih. Ob plesni zavrzite. Upoštevajte celoten postopek v viru."
+ ],
+ "canned-asparagus": [
+  "Vloženi šparglji",
+  "10 lb špargljev, 6 velikih strokov česna, po 4½ ameriške skodelice vode in kisa (5 %), ½ skodelice soli za vlaganje, 3 čajne žličke semen kopra; po želji 6 majhnih čilijev.",
+  "Operite in skrajšajte poganjke, da se prilegajo kozarcem. V vsakega od šestih vročih kozarcev pint s širokim grlom dajte strok česna.|Napolnite s šparglji, zavrite preostale sestavine, razdelite čilije po želji in prelijte z vročo slanico, pustite ½ palca praznega prostora.|Odstranite mehurčke, obrišite robove, zaprite s pokrovčki in vkuhavajte v vreli vodi.",
+  "Pint: 10/15/20 min na nadmorski višini 0–1000 / 1001–6000 / nad 6000 čevljev. Po 12–24 h preverite tesnjenje; ne spreminjajte razmerij."
+ ],
+ "canned-dilled-green-beans": [
+  "Vloženi zeleni stročji fižol s koprom",
+  "4 lb zelenih fižolovih strokov, 8–16 socvetij kopra, ½ ameriške skodelice soli za vlaganje, 4 skodelice kisa (5 %), 4 skodelice vode; po želji 8 strokov česna in 1 čajna žlička čilijevih kosmičev.",
+  "Operite, očistite in narežite stroke na dolžino 4 palce.|V vsak sterilen kozarec pint dajte 1–2 socvetji kopra in po želji strok česna; stroke postavite navpično.|Zavrite vodo, kis, sol in čili; prelijte, pustite ½ palca praznega prostora, zaprite in vkuhavajte v vreli vodi.",
+  "Pint: 5/10/15 min na nadmorski višini 0–1000 / 1001–6000 / nad 6000 čevljev. Po 12–24 h preverite tesnjenje; ne spreminjajte razmerij."
+ ],
+ "canned-dilled-yellow-beans": [
+  "Vloženi rumeni stročji fižol s koprom",
+  "4 lb rumenih fižolovih strokov, 8–16 socvetij kopra, ½ ameriške skodelice soli za vlaganje, 4 skodelice kisa (5 %), 4 skodelice vode; po želji 8 strokov česna in 1 čajna žlička čilijevih kosmičev.",
+  "Operite, očistite in narežite stroke na dolžino 4 palce.|V vsak sterilen kozarec pint dajte 1–2 socvetji kopra in po želji strok česna; stroke postavite navpično.|Zavrite vodo, kis, sol in čili; prelijte, pustite ½ palca praznega prostora, zaprite in vkuhavajte v vreli vodi.",
+  "Pint: 5/10/15 min na nadmorski višini 0–1000 / 1001–6000 / nad 6000 čevljev. Po 12–24 h preverite tesnjenje; ne spreminjajte razmerij."
+ ],
+ "canned-mixed-pickled-vegetables": [
+  "Vkuhana mešana vložena zelenjava",
+  "4 lb kumar, 2 lb majhnih čebul, 4 ameriške skodelice stebelne zelene, po 2 skodelici korenja, rdeče paprike in cvetače; 5 skodelic kisa (5 %), ¼ skodelice pripravljene gorčice, ½ skodelice soli za vlaganje, 3½ skodelice sladkorja, 3 jedilne žlice semen zelene, 2 jedilni žlici gorčičnih semen, po ½ čajne žličke klinčkov in kurkume.",
+  "Zelenjavo pripravite v velikosti po viru, zmešajte in hladite pod ledom 3–4 h.|Zavrite kis, gorčico, sol, sladkor in začimbe; odcedite zelenjavo, dodajte v slanico in počasi ponovno zavrite.|Ločite zelenjavo in shranite slanico. Sterilne kozarce pint ali čiste quart napolnite z zelenjavo in tekočino, pustite ½ palca praznega prostora.|Zaprite s pokrovčki in vkuhavajte v vreli vodi.",
+  "Pint: 5/10/15 min; quart: 10/15/20 min na nadmorski višini 0–1000 / 1001–6000 / nad 6000 čevljev. Po 12–24 h preverite tesnjenje; ne spreminjajte razmerij."
+ ],
+ "canned-three-bean-salad": [
+  "Vložena solata iz treh vrst stročnic",
+  "1½ ameriške skodelice blanširanih fižolovih strokov, 1½ skodelice odcejenega konzerviranega rdečega fižola, 1 skodelica odcejene konzervirane čičerike, po ½ skodelice čebule, zelene, zelene paprike in kisa (5 %), ¼ skodelice ustekleničenega limoninega soka, ¾ skodelice sladkorja, ¼ skodelice olja, ½ čajne žličke soli za vlaganje, 1¼ skodelice vode.",
+  "Stroke narežite na kose 1–2 palca, blanširajte 3 min in ohladite; rdeči fižol sperite in odcedite.|Zavrite kis, limonin sok, sladkor in vodo; odstavite in vmešajte olje ter sol.|Dodajte zelenjavo in stročnice, zavrite na šibkem ognju; marinirajte v hladilniku 12–14 h in ponovno zavrite.|Čiste kozarce napolnite z zelenjavo in vročo tekočino, pustite ½ palca praznega prostora; vkuhavajte v vreli vodi.",
+  "Half-pint ali pint: 15/20/25 min na nadmorski višini 0–1000 / 1001–6000 / nad 6000 čevljev. Po 12–24 h preverite tesnjenje; ne spreminjajte razmerij."
+ ],
+ "crock-cabbage-caraway": [
+  "Fermentirano zelje s kumino v posodi",
+  "500 g zelja, 1 čajna žlička kumine; 2 ameriški čajni žlički soli za vlaganje; vrelna veha, utež in pH-meter.",
+  "Operite in drobno narežite ali naribajte zelenjavo; dodajte sol in navedene začimbe.|Gnetite, da spusti sok, trdno potlačite v čisto posodo za živila.|Obtežite 1–2 palca pod gladino slanice; po potrebi dolijte 2 % slanico (20 g soli na liter vode).|Namestite vrelno veho in hranite v temi pri 20–22 °C, spremljajte pH in potopljenost. Običajno 3–4 tedne: zaključite šele pri pH ≤4,6 in po prenehanju mehurčkov.",
+  "Prilagoditev splošnih priporočil UMN, ni samostojno preverjena. Pred pripravo uporabite preverjen recept. Hladite pri temperaturi največ 4 °C; ne vkuhavajte. Plesnive, sluzaste ali neprijetno dišeče serije zavrzite."
+ ],
+ "crock-cabbage-dill": [
+  "Fermentirano zelje s koprom v posodi",
+  "500 g zelja, 1 čajna žlička semen kopra; 2 ameriški čajni žlički soli za vlaganje; vrelna veha, utež in pH-meter.",
+  "Operite in drobno narežite ali naribajte zelenjavo; dodajte sol in navedene začimbe.|Gnetite, da spusti sok, trdno potlačite v čisto posodo za živila.|Obtežite 1–2 palca pod gladino slanice; po potrebi dolijte 2 % slanico (20 g soli na liter vode).|Namestite vrelno veho in hranite v temi pri 20–22 °C, spremljajte pH in potopljenost. Običajno 3–4 tedne: zaključite šele pri pH ≤4,6 in po prenehanju mehurčkov.",
+  "Prilagoditev splošnih priporočil UMN, ni samostojno preverjena. Pred pripravo uporabite preverjen recept. Hladite pri temperaturi največ 4 °C; ne vkuhavajte. Plesnive, sluzaste ali neprijetno dišeče serije zavrzite."
+ ],
+ "crock-cabbage-juniper": [
+  "Fermentirano zelje z brinom v posodi",
+  "500 g zelja, 3 užitne brinove jagode; 2 ameriški čajni žlički soli za vlaganje; vrelna veha, utež in pH-meter.",
+  "Operite in drobno narežite ali naribajte zelenjavo; dodajte sol in navedene začimbe.|Gnetite, da spusti sok, trdno potlačite v čisto posodo za živila.|Obtežite 1–2 palca pod gladino slanice; po potrebi dolijte 2 % slanico (20 g soli na liter vode).|Namestite vrelno veho in hranite v temi pri 20–22 °C, spremljajte pH in potopljenost. Običajno 3–4 tedne: zaključite šele pri pH ≤4,6 in po prenehanju mehurčkov.",
+  "Prilagoditev splošnih priporočil UMN, ni samostojno preverjena. Pred pripravo uporabite preverjen recept. Hladite pri temperaturi največ 4 °C; ne vkuhavajte. Plesnive, sluzaste ali neprijetno dišeče serije zavrzite."
+ ],
+ "crock-cabbage-mustard": [
+  "Fermentirano zelje z gorčičnimi semeni v posodi",
+  "500 g zelja, 1 čajna žlička gorčičnih semen; 2 ameriški čajni žlički soli za vlaganje; vrelna veha, utež in pH-meter.",
+  "Operite in drobno narežite ali naribajte zelenjavo; dodajte sol in navedene začimbe.|Gnetite, da spusti sok, trdno potlačite v čisto posodo za živila.|Obtežite 1–2 palca pod gladino slanice; po potrebi dolijte 2 % slanico (20 g soli na liter vode).|Namestite vrelno veho in hranite v temi pri 20–22 °C, spremljajte pH in potopljenost. Običajno 3–4 tedne: zaključite šele pri pH ≤4,6 in po prenehanju mehurčkov.",
+  "Prilagoditev splošnih priporočil UMN, ni samostojno preverjena. Pred pripravo uporabite preverjen recept. Hladite pri temperaturi največ 4 °C; ne vkuhavajte. Plesnive, sluzaste ali neprijetno dišeče serije zavrzite."
+ ],
+ "crock-cabbage-coriander": [
+  "Fermentirano zelje s koriandrom v posodi",
+  "500 g zelja, 1 čajna žlička semen koriandra; 2 ameriški čajni žlički soli za vlaganje; vrelna veha, utež in pH-meter.",
+  "Operite in drobno narežite ali naribajte zelenjavo; dodajte sol in navedene začimbe.|Gnetite, da spusti sok, trdno potlačite v čisto posodo za živila.|Obtežite 1–2 palca pod gladino slanice; po potrebi dolijte 2 % slanico (20 g soli na liter vode).|Namestite vrelno veho in hranite v temi pri 20–22 °C, spremljajte pH in potopljenost. Običajno 3–4 tedne: zaključite šele pri pH ≤4,6 in po prenehanju mehurčkov.",
+  "Prilagoditev splošnih priporočil UMN, ni samostojno preverjena. Pred pripravo uporabite preverjen recept. Hladite pri temperaturi največ 4 °C; ne vkuhavajte. Plesnive, sluzaste ali neprijetno dišeče serije zavrzite."
+ ],
+ "fermented-kohlrabi-carrot": [
+  "Fermentirana kolerabica s korenjem",
+  "300 g kolerabice, 200 g korenja; 2 ameriški čajni žlički soli za vlaganje; vrelna veha, utež in pH-meter.",
+  "Operite in drobno narežite ali naribajte zelenjavo; dodajte sol in navedene začimbe.|Gnetite, da spusti sok, trdno potlačite v čisto posodo za živila.|Obtežite 1–2 palca pod gladino slanice; po potrebi dolijte 2 % slanico (20 g soli na liter vode).|Namestite vrelno veho in hranite v temi pri 20–22 °C, spremljajte pH in potopljenost. Običajno 3–4 tedne: zaključite šele pri pH ≤4,6 in po prenehanju mehurčkov.",
+  "Prilagoditev splošnih priporočil UMN, ni samostojno preverjena. Pred pripravo uporabite preverjen recept. Hladite pri temperaturi največ 4 °C; ne vkuhavajte. Plesnive, sluzaste ali neprijetno dišeče serije zavrzite."
+ ],
+ "fermented-red-cabbage-beet": [
+  "Fermentirano rdeče zelje s peso",
+  "450 g rdečega zelja, 50 g rdeče pese; 2 ameriški čajni žlički soli za vlaganje; vrelna veha, utež in pH-meter.",
+  "Operite in drobno narežite ali naribajte zelenjavo; dodajte sol in navedene začimbe.|Gnetite, da spusti sok, trdno potlačite v čisto posodo za živila.|Obtežite 1–2 palca pod gladino slanice; po potrebi dolijte 2 % slanico (20 g soli na liter vode).|Namestite vrelno veho in hranite v temi pri 20–22 °C, spremljajte pH in potopljenost. Običajno 3–4 tedne: zaključite šele pri pH ≤4,6 in po prenehanju mehurčkov.",
+  "Prilagoditev splošnih priporočil UMN, ni samostojno preverjena. Pred pripravo uporabite preverjen recept. Hladite pri temperaturi največ 4 °C; ne vkuhavajte. Plesnive, sluzaste ali neprijetno dišeče serije zavrzite."
+ ],
+ "fermented-carrot-ginger": [
+  "Fermentirano korenje z ingverjem",
+  "495 g korenja, 5 g ingverja; 2 ameriški čajni žlički soli za vlaganje; vrelna veha, utež in pH-meter.",
+  "Operite in drobno narežite ali naribajte zelenjavo; dodajte sol in navedene začimbe.|Gnetite, da spusti sok, trdno potlačite v čisto posodo za živila.|Obtežite 1–2 palca pod gladino slanice; po potrebi dolijte 2 % slanico (20 g soli na liter vode).|Namestite vrelno veho in hranite v temi pri 20–22 °C, spremljajte pH in potopljenost. Običajno 3–4 tedne: zaključite šele pri pH ≤4,6 in po prenehanju mehurčkov.",
+  "Prilagoditev splošnih priporočil UMN, ni samostojno preverjena. Pred pripravo uporabite preverjen recept. Hladite pri temperaturi največ 4 °C; ne vkuhavajte. Plesnive, sluzaste ali neprijetno dišeče serije zavrzite."
+ ],
+ "fermented-cabbage-radish": [
+  "Fermentirano zelje z redkvicami",
+  "400 g zelja, 100 g redkvic; 2 ameriški čajni žlički soli za vlaganje; vrelna veha, utež in pH-meter.",
+  "Operite in drobno narežite ali naribajte zelenjavo; dodajte sol in navedene začimbe.|Gnetite, da spusti sok, trdno potlačite v čisto posodo za živila.|Obtežite 1–2 palca pod gladino slanice; po potrebi dolijte 2 % slanico (20 g soli na liter vode).|Namestite vrelno veho in hranite v temi pri 20–22 °C, spremljajte pH in potopljenost. Običajno 3–4 tedne: zaključite šele pri pH ≤4,6 in po prenehanju mehurčkov.",
+  "Prilagoditev splošnih priporočil UMN, ni samostojno preverjena. Pred pripravo uporabite preverjen recept. Hladite pri temperaturi največ 4 °C; ne vkuhavajte. Plesnive, sluzaste ali neprijetno dišeče serije zavrzite."
+ ],
+ "redcurrant-juice-wine": [
+  "Vino iz rdečega ribeza",
+  "4 l pasteriziranega soka rdečega ribeza brez konzervansov; vinske kvasovke in hranilo po navodilih; sladkor po hidrometru.",
+  "Razkužite opremo, izmerite kislost in gostoto; prilagodite po viru na ciljni SG 1,085–1,090.|Dodajte kvasovke in hranilo ter namestite vrelno veho.|Spremljajte gostoto in temperaturo, primerno za kvasovke; pretočite po viru.|Po potrjenem koncu fermentacije pretočite in pustite zoreti do zbistritve.",
+  "Samo za odrasle. Prilagoditev splošne metode, ni samostojno preverjena. Stekleničite šele po potrjenem koncu fermentacije; aktivne fermentacije nikoli ne zaprite nepredušno."
+ ],
+ "gooseberry-juice-wine": [
+  "Vino iz kosmulj",
+  "4 l pasteriziranega soka kosmulj brez konzervansov; vinske kvasovke in hranilo po navodilih; sladkor po hidrometru.",
+  "Razkužite opremo, izmerite kislost in gostoto; prilagodite po viru na ciljni SG 1,085–1,090.|Dodajte kvasovke in hranilo ter namestite vrelno veho.|Spremljajte gostoto in temperaturo, primerno za kvasovke; pretočite po viru.|Po potrjenem koncu fermentacije pretočite in pustite zoreti do zbistritve.",
+  "Samo za odrasle. Prilagoditev splošne metode, ni samostojno preverjena. Stekleničite šele po potrjenem koncu fermentacije; aktivne fermentacije nikoli ne zaprite nepredušno."
+ ],
+ "pineapple-juice-wine": [
+  "Vino iz ananasovega soka",
+  "4 l pasteriziranega ananasovega soka brez konzervansov; vinske kvasovke in hranilo po navodilih; sladkor po hidrometru.",
+  "Razkužite opremo, izmerite kislost in gostoto; prilagodite po viru na ciljni SG 1,085–1,090.|Dodajte kvasovke in hranilo ter namestite vrelno veho.|Spremljajte gostoto in temperaturo, primerno za kvasovke; pretočite po viru.|Po potrjenem koncu fermentacije pretočite in pustite zoreti do zbistritve.",
+  "Samo za odrasle. Prilagoditev splošne metode, ni samostojno preverjena. Stekleničite šele po potrjenem koncu fermentacije; aktivne fermentacije nikoli ne zaprite nepredušno."
+ ],
+ "traditional-still-mead": [
+  "Tradicionalna negazirana medica",
+  "14 lb medu, 4 ameriški galoni vode, dve vrečki šampanjskih kvasovk po 5 g, ½ čajne žličke hranila (ali odmerek po izdelku).",
+  "Zmešajte med in vodo, vzdržujte pri 71 °C 20 min; ohladite na temperaturo za dodajanje kvasovk.|Razkužite fermentacijsko posodo, dodajte hranilo in pripravljene kvasovke; namestite vrelno veho in spremljajte gostoto.|Po potrebi pretočite; po fermentaciji pustite, da se zbistri in zori 3–4 mesece.|Stekleničite šele po potrjenem koncu; ne dodajajte sladkorja za karbonizacijo.",
+  "Samo za odrasle. Aktivne fermentacije nikoli ne zaprite nepredušno; vsebnost alkohola je odvisna od začetne in končne gostote."
+ ],
+ "kombucha-ginger-serving": [
+  "Kombuča z ingverjem",
+  "250 ml pripravljene ohlajene kombuče, 5 g svežega ingverja, 1 čajna žlička medu, led.",
+  "Operite sveže sestavine, narežite ali pretlačite.|Zmešajte s pripravljeno kombučo v čistem kozarcu.|Postrezite z ledom. Ne pustite ponovno fermentirati.",
+  "Popijte takoj ali hladite pri temperaturi največ 4 °C največ 2 dni. Lahko vsebuje alkohol; ne zapirajte za karbonizacijo."
+ ],
+ "kombucha-strawberry-basil": [
+  "Kombuča z jagodami in baziliko",
+  "250 ml pripravljene ohlajene kombuče, 50 g jagod, 3 listi bazilike, led.",
+  "Operite sveže sestavine, narežite ali pretlačite.|Zmešajte s pripravljeno kombučo v čistem kozarcu.|Postrezite z ledom. Ne pustite ponovno fermentirati.",
+  "Popijte takoj ali hladite pri temperaturi največ 4 °C največ 2 dni. Lahko vsebuje alkohol; ne zapirajte za karbonizacijo."
+ ],
+ "green-tomato-relish": [
+  "Relish iz zelenih paradižnikov",
+  "10 lb zelenih paradižnikov, po 1½ lb rdeče in zelene paprike, 2 lb čebule, ½ ameriške skodelice soli za vlaganje, 4 skodelice vode, 4 skodelice sladkorja, 4 skodelice kisa (5 %), ⅓ skodelice pripravljene rumene gorčice, 2 jedilni žlici koruznega škroba.",
+  "Narežite zelenjavo; prelijte s soljo, raztopljeno v vodi.|Zavrite, kuhajte na šibkem ognju 5 min in odcedite.|Dodajte preostale sestavine in počasi kuhajte 5 min.|Napolnite sterilne kozarce pint, pustite ½ palca praznega prostora.|Zaprite s pokrovčki in vkuhavajte v vreli vodi.",
+  "Pint: 5/10/15 min na nadmorski višini 0–1000 / 1001–6000 / nad 6000 čevljev. Pred pripravo preberite celoten recept v viru; ne spreminjajte razmerij. Preverite tesnjenje."
+ ],
+ "cucumber-relish": [
+  "Kumarični relish",
+  "12 ameriških skodelic sesekljanih kumar, po 3 skodelice rdeče in zelene paprike, 1 skodelica čebule, ¾ skodelice soli za vlaganje, 4 skodelice ledu, 8 skodelic vode, 2 skodelici sladkorja, po 4 čajne žličke gorčičnih semen, kurkume, pimenta in klinčkov, 6 skodelic belega kisa (5 %).",
+  "Zelenjavo namočite v vodi s soljo in ledom za 4 h; odcedite, prelijte s svežo ledeno vodo za 1 h in ponovno odcedite.|Zavrite kis in sladkor z začimbami v vrečki; prelijte zelenjavo in hladite 24 h.|Ponovno zavrite in vroče napolnite čiste kozarce, pustite ½ palca praznega prostora.|Zaprite s pokrovčki in vkuhavajte v vreli vodi.",
+  "Half-pint/pint: 10/15/20 min na nadmorski višini 0–1000 / 1001–6000 / nad 6000 čevljev. Pred pripravo preberite celoten recept v viru; ne spreminjajte razmerij. Preverite tesnjenje."
+ ],
+ "corn-relish": [
+  "Vloženi koruzni relish",
+  "10 ameriških skodelic koruznih zrn, po 2½ skodelice rdeče in zelene paprike ter zelene, 1¼ skodelice čebule, 1¾ skodelice sladkorja, 5 skodelic kisa (5 %), 2½ jedilne žlice soli za vlaganje, 2½ čajne žličke semen zelene, 2½ jedilne žlice mlete gorčice, 1¼ čajne žličke kurkume.",
+  "Koruzne storže kuhajte 5 min, ohladite in odrežite zrna.|Narezano zelenjavo brez koruze kuhajte s kisom, sladkorjem, soljo in semeni zelene na šibkem ognju 5 min.|Gorčico in kurkumo zmešajte v ½ skodelice vroče mešanice, vrnite skupaj s koruzo in kuhajte na šibkem ognju 5 min.|Napolnite vroče, pustite ½ palca praznega prostora.|Zaprite s pokrovčki in vkuhavajte v vreli vodi.",
+  "Half-pint/pint: 15/20/25 min na nadmorski višini 0–1000 / 1001–6000 / nad 6000 čevljev. Pred pripravo preberite celoten recept v viru; ne spreminjajte razmerij. Preverite tesnjenje."
+ ],
+ "sweet-green-tomatoes": [
+  "Sladko-kisli zeleni paradižniki",
+  "10–11 lb zelenih paradižnikov (16 ameriških skodelic narezanih), 2 skodelici narezane čebule, ¼ skodelice soli za vlaganje, 3 skodelice rjavega sladkorja, 4 skodelice kisa (5 %), po 1 jedilna žlica gorčičnih semen, pimenta, semen zelene in klinčkov.",
+  "Narežite paradižnike in čebulo; posolite za 4–6 h in odcedite.|Sladkor raztopite v kisu, dodajte vrečko z začimbami in zelenjavo; po potrebi dodajte le najmanjšo količino vode za prekritje.|Kuhajte na šibkem ognju 30 min, dokler paradižniki ne postanejo prosojni; odstranite začimbe.|Napolnite z vročimi paradižniki in slanico, pustite ½ palca praznega prostora.|Zaprite s pokrovčki in vkuhavajte v vreli vodi.",
+  "Pint: 10/15/20; quart: 15/20/25 min na nadmorski višini 0–1000 / 1001–6000 / nad 6000 čevljev. Pred pripravo preberite celoten recept v viru; ne spreminjajte razmerij. Preverite tesnjenje."
+ ],
+ "crock-garlic-dill": [
+  "Fermentirane kumare s česnom in koprom",
+  "Za posodo prostornine 1 ameriški galon: 4 lb kumar, 8 skodelic vode, ½ skodelice soli za vlaganje, ¼ skodelice kisa (5 %), 2 jedilni žlici semen kopra, 2 stroka česna.",
+  "Operite kumare, odrežite 1/16 palca na koncih pri cvetu.|Po plasteh naložite polovico kopra, kumare in preostale začimbe.|Sol raztopite v vodi in kisu; prelijte s slanico in obtežite z utežjo za živila.|Fermentirajte 3–4 tedne pri 21–24 °C, preverjajte večkrat na teden.",
+  "Različica z začimbami po želji v skladu z virom. Ne spreminjajte slanice. Pripravljene kumare hladite; mehke, sluzaste ali neprijetno dišeče zavrzite."
+ ],
+ "crock-garlic-hot-dill": [
+  "Fermentirane kumare s česnom in čilijem",
+  "Za posodo prostornine 1 ameriški galon: 4 lb kumar, 8 skodelic vode, ½ skodelice soli za vlaganje, ¼ skodelice kisa (5 %), 2 jedilni žlici semen kopra, 2 stroka česna, 2 sušena čilija.",
+  "Operite kumare, odrežite 1/16 palca na koncih pri cvetu.|Po plasteh naložite polovico kopra, kumare in preostale začimbe.|Sol raztopite v vodi in kisu; prelijte s slanico in obtežite z utežjo za živila.|Fermentirajte 3–4 tedne pri 21–24 °C, preverjajte večkrat na teden.",
+  "Različica z začimbami po želji v skladu z virom. Ne spreminjajte slanice. Pripravljene kumare hladite; mehke, sluzaste ali neprijetno dišeče zavrzite."
+ ],
+ "crock-garlic-spiced-dill": [
+  "Fermentirane kumare s česnom in začimbami",
+  "Za posodo prostornine 1 ameriški galon: 4 lb kumar, 8 skodelic vode, ½ skodelice soli za vlaganje, ¼ skodelice kisa (5 %), 2 jedilni žlici semen kopra, 2 stroka česna, 2 čajni žlički celih začimb za vlaganje.",
+  "Operite kumare, odrežite 1/16 palca na koncih pri cvetu.|Po plasteh naložite polovico kopra, kumare in preostale začimbe.|Sol raztopite v vodi in kisu; prelijte s slanico in obtežite z utežjo za živila.|Fermentirajte 3–4 tedne pri 21–24 °C, preverjajte večkrat na teden.",
+  "Različica z začimbami po želji v skladu z virom. Ne spreminjajte slanice. Pripravljene kumare hladite; mehke, sluzaste ali neprijetno dišeče zavrzite."
+ ],
+ "crock-hot-spiced-dill": [
+  "Fermentirane kumare s čilijem in začimbami",
+  "Za posodo prostornine 1 ameriški galon: 4 lb kumar, 8 skodelic vode, ½ skodelice soli za vlaganje, ¼ skodelice kisa (5 %), 2 jedilni žlici semen kopra, 2 sušena čilija, 2 čajni žlički celih začimb za vlaganje.",
+  "Operite kumare, odrežite 1/16 palca na koncih pri cvetu.|Po plasteh naložite polovico kopra, kumare in preostale začimbe.|Sol raztopite v vodi in kisu; prelijte s slanico in obtežite z utežjo za živila.|Fermentirajte 3–4 tedne pri 21–24 °C, preverjajte večkrat na teden.",
+  "Različica z začimbami po želji v skladu z virom. Ne spreminjajte slanice. Pripravljene kumare hladite; mehke, sluzaste ali neprijetno dišeče zavrzite."
+ ],
+ "crock-full-spice-dill": [
+  "Fermentirane kumare s tremi dodatki",
+  "Za posodo prostornine 1 ameriški galon: 4 lb kumar, 8 skodelic vode, ½ skodelice soli za vlaganje, ¼ skodelice kisa (5 %), 2 jedilni žlici semen kopra, 2 stroka česna, 2 sušena čilija, 2 čajni žlički celih začimb za vlaganje.",
+  "Operite kumare, odrežite 1/16 palca na koncih pri cvetu.|Po plasteh naložite polovico kopra, kumare in preostale začimbe.|Sol raztopite v vodi in kisu; prelijte s slanico in obtežite z utežjo za živila.|Fermentirajte 3–4 tedne pri 21–24 °C, preverjajte večkrat na teden.",
+  "Različica z začimbami po želji v skladu z virom. Ne spreminjajte slanice. Pripravljene kumare hladite; mehke, sluzaste ali neprijetno dišeče zavrzite."
+ ],
+ "fermented-cabbage-fennel": [
+  "Fermentirano zelje s koromačem",
+  "2 kg zelja, 270 g koromača; 3 ameriške jedilne žlice soli za vlaganje, vrelna veha, utež in pH-meter.",
+  "Operite in drobno narežite sestavine.|Gnetite s soljo, da spustijo sok; trdno potlačite v čisto posodo za živila.|Obtežite pod gladino slanice, po potrebi dodajte 2 % slanico. Namestite vrelno veho in vzdržujte 20–22 °C.|Spremljajte pH in potopljenost; običajno 3–4 tedne. Ohladite po prenehanju mehurčkov in pri pH ≤4,6.",
+  "Prilagoditev splošne metode, ni samostojno preverjena; uporabite preverjene recepte iz vira. Ne vkuhavajte; hranite pri temperaturi največ 4 °C. Pokvarjene serije zavrzite."
+ ],
+ "fermented-cabbage-daikon": [
+  "Fermentirano zelje z daikonom",
+  "2 kg zelja, 270 g daikona; 3 ameriške jedilne žlice soli za vlaganje, vrelna veha, utež in pH-meter.",
+  "Operite in drobno narežite sestavine.|Gnetite s soljo, da spustijo sok; trdno potlačite v čisto posodo za živila.|Obtežite pod gladino slanice, po potrebi dodajte 2 % slanico. Namestite vrelno veho in vzdržujte 20–22 °C.|Spremljajte pH in potopljenost; običajno 3–4 tedne. Ohladite po prenehanju mehurčkov in pri pH ≤4,6.",
+  "Prilagoditev splošne metode, ni samostojno preverjena; uporabite preverjene recepte iz vira. Ne vkuhavajte; hranite pri temperaturi največ 4 °C. Pokvarjene serije zavrzite."
+ ],
+ "fermented-carrot-beet": [
+  "Fermentirano korenje s peso",
+  "1,8 kg korenja, 470 g rdeče pese; 3 ameriške jedilne žlice soli za vlaganje, vrelna veha, utež in pH-meter.",
+  "Operite in drobno narežite sestavine.|Gnetite s soljo, da spustijo sok; trdno potlačite v čisto posodo za živila.|Obtežite pod gladino slanice, po potrebi dodajte 2 % slanico. Namestite vrelno veho in vzdržujte 20–22 °C.|Spremljajte pH in potopljenost; običajno 3–4 tedne. Ohladite po prenehanju mehurčkov in pri pH ≤4,6.",
+  "Prilagoditev splošne metode, ni samostojno preverjena; uporabite preverjene recepte iz vira. Ne vkuhavajte; hranite pri temperaturi največ 4 °C. Pokvarjene serije zavrzite."
+ ],
+ "fermented-red-cabbage-apple": [
+  "Fermentirano rdeče zelje z jabolki",
+  "2 kg rdečega zelja, 270 g jabolk brez peščišč; 3 ameriške jedilne žlice soli za vlaganje, vrelna veha, utež in pH-meter.",
+  "Operite in drobno narežite sestavine.|Gnetite s soljo, da spustijo sok; trdno potlačite v čisto posodo za živila.|Obtežite pod gladino slanice, po potrebi dodajte 2 % slanico. Namestite vrelno veho in vzdržujte 20–22 °C.|Spremljajte pH in potopljenost; običajno 3–4 tedne. Ohladite po prenehanju mehurčkov in pri pH ≤4,6.",
+  "Prilagoditev splošne metode, ni samostojno preverjena; uporabite preverjene recepte iz vira. Ne vkuhavajte; hranite pri temperaturi največ 4 °C. Pokvarjene serije zavrzite."
+ ],
+ "pomegranate-juice-wine": [
+  "Vino iz granatnega jabolka",
+  "4 l pasteriziranega soka granatnega jabolka brez konzervansov; vinske kvasovke in hranilo po navodilih; sladkor po hidrometru.",
+  "Razkužite opremo; izmerite gostoto in kislost ter prilagodite po viru.|Dodajte kvasovke in hranilo; namestite vrelno veho.|Spremljajte gostoto in temperaturo, primerno za kvasovke; pretočite po viru.|Po potrjenem koncu fermentacije pretočite in pustite zoreti do zbistritve.",
+  "Samo za odrasle. Prilagoditev splošne metode, ni samostojno preverjena. Stekleničite šele po potrjenem koncu fermentacije; aktivne fermentacije nikoli ne zaprite nepredušno."
+ ],
+ "quince-juice-wine": [
+  "Vino iz kutin",
+  "4 l pasteriziranega kutinovega soka brez konzervansov; vinske kvasovke in hranilo po navodilih; sladkor po hidrometru.",
+  "Razkužite opremo; izmerite gostoto in kislost ter prilagodite po viru.|Dodajte kvasovke in hranilo; namestite vrelno veho.|Spremljajte gostoto in temperaturo, primerno za kvasovke; pretočite po viru.|Po potrjenem koncu fermentacije pretočite in pustite zoreti do zbistritve.",
+  "Samo za odrasle. Prilagoditev splošne metode, ni samostojno preverjena. Stekleničite šele po potrjenem koncu fermentacije; aktivne fermentacije nikoli ne zaprite nepredušno."
+ ],
+ "mulberry-juice-wine": [
+  "Vino iz murv",
+  "4 l pasteriziranega murvinega soka brez konzervansov; vinske kvasovke in hranilo po navodilih; sladkor po hidrometru.",
+  "Razkužite opremo; izmerite gostoto in kislost ter prilagodite po viru.|Dodajte kvasovke in hranilo; namestite vrelno veho.|Spremljajte gostoto in temperaturo, primerno za kvasovke; pretočite po viru.|Po potrjenem koncu fermentacije pretočite in pustite zoreti do zbistritve.",
+  "Samo za odrasle. Prilagoditev splošne metode, ni samostojno preverjena. Stekleničite šele po potrjenem koncu fermentacije; aktivne fermentacije nikoli ne zaprite nepredušno."
+ ],
+ "milk-kefir": [
+  "Domači mlečni kefir",
+  "2 ameriški skodelici pasteriziranega mleka (ne UHT), 2 jedilni žlici aktivnih mlečnih kefirnih zrn.",
+  "Umijte si roke in razkužite opremo.|Zrna zmešajte z mlekom v čistem kozarcu; pokrijte s čisto krpo.|Hranite v temi pri 18–29 °C 18–24 h; preverite pH 4,0–4,5.|Precedite v čisto posodo in takoj ohladite.",
+  "Hranite pri temperaturi največ 4 °C; porabite v 3 dneh. Zavrzite, če v 24 h ni dosežena ciljna kislost ali se pojavi plesen."
+ ],
+ "kvass-mint-serving": [
+  "Krušni kvas z meto",
+  "250 ml pripravljenega krušnega kvasa, 3 listi mete, 10 ml limoninega soka.",
+  "Pripravite dodatke in operite sveže sestavine.|Zmešajte s pripravljeno ohlajeno pijačo.|Postrezite takoj; ne pustite ponovno fermentirati.",
+  "Recept za postrežbo, ne za pripravo začetne kulture. Ne zapirajte za karbonizacijo; lahko vsebuje alkohol. Hladite pri temperaturi največ 4 °C največ 24 h."
+ ],
+ "kefir-berry-serving": [
+  "Kefirjev napitek z jagodičevjem",
+  "250 ml pripravljenega kefirja, 50 g opranega jagodičevja.",
+  "Pripravite dodatke in operite sveže sestavine.|Zmešajte s pripravljeno ohlajeno pijačo.|Postrezite takoj; ne pustite ponovno fermentirati.",
+  "Recept za postrežbo, ne za pripravo začetne kulture. Ne zapirajte za karbonizacijo; lahko vsebuje alkohol. Hladite pri temperaturi največ 4 °C največ 24 h."
+ ],
+ "kombucha-lemon-serving": [
+  "Limonina kombuča",
+  "250 ml pripravljene kombuče, 10 ml limoninega soka, 2 lista mete.",
+  "Pripravite dodatke in operite sveže sestavine.|Zmešajte s pripravljeno ohlajeno pijačo.|Postrezite takoj; ne pustite ponovno fermentirati.",
+  "Recept za postrežbo, ne za pripravo začetne kulture. Ne zapirajte za karbonizacijo; lahko vsebuje alkohol. Hladite pri temperaturi največ 4 °C največ 24 h."
  ]
 };
