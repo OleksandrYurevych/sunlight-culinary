@@ -4319,5 +4319,485 @@ window.SUNLIGHT_PRESERVE_RECIPES=[
    "Wash fresh ingredients, chop or muddle.|Mix with finished kombucha in a clean glass.|Serve over ice. Do not leave for secondary fermentation.",
    "Drink immediately or refrigerate at ≤4°C up to 2 days. May contain alcohol; do not seal for carbonation."
   ]
+ },
+ {
+  "cat": 0,
+  "id": "green-tomato-relish",
+  "icons": "🍅🥣♨️🫙",
+  "url": "https://nchfp.uga.edu/how/pickle/relishes-salads/pickled-green-tomato-relish/",
+  "uk": [
+   "Реліш із зелених томатів",
+   "4,54 кг зелених томатів, по 680 г червоного та зеленого солодкого перцю, 907 г цибулі, ½ чашки солі, 4 чашки води, 4 чашки цукру, 4 чашки оцту 5%, ⅓ чашки готової жовтої гірчиці, 2 ст. л. кукурудзяного крохмалю.",
+   "Подрібніть овочі; залийте розчином солі та води.|Доведіть до кипіння, варіть 5 хв, відцідіть.|Додайте решту продуктів, кип’ятіть ще 5 хв.|Наповніть стерильні банки 473 мл із зазором 1,3 см.|Встановіть кришки та обробіть у киплячій воді.",
+   "473 мл: 5/10/15 хв за висот 0–305 / 306–1829 / понад 1829 м. Перед приготуванням відкрийте повний рецепт джерела; не змінюйте пропорції. Перевірте герметичність."
+  ],
+  "ru": [
+   "Релиш из зелёных помидоров",
+   "4,54 кг зелёных помидоров, по 680 г красного и зелёного сладкого перца, 907 г лука, ½ чашки соли, 4 чашки воды, 4 чашки сахара, 4 чашки уксуса 5%, ⅓ чашки готовой жёлтой горчицы, 2 ст. л. кукурузного крахмала.",
+   "Измельчите овощи; залейте раствором соли и воды.|Доведите до кипения, варите 5 мин, отцедите.|Добавьте остальные продукты, кипятите ещё 5 мин.|Наполните стерильные банки 473 мл с зазором 1,3 см.|Установите крышки и обработайте в кипящей воде.",
+   "473 мл: 5/10/15 мин при высотах 0–305 / 306–1829 / выше 1829 м. Перед приготовлением откройте полный рецепт источника; не меняйте пропорции. Проверьте герметичность."
+  ],
+  "en": [
+   "Green tomato relish",
+   "10 lb green tomatoes, 1½ lb each red and green bell peppers, 2 lb onions, ½ US cup pickling salt, 4 cups water, 4 cups sugar, 4 cups 5% vinegar, ⅓ cup prepared yellow mustard, 2 tbsp cornstarch.",
+   "Chop produce; cover with salt dissolved in water.|Bring to boil, simmer 5 min and drain.|Add remaining ingredients and boil gently 5 min.|Fill sterile pint jars, leaving ½ inch headspace.|Apply lids and process in a boiling-water canner.",
+   "Pints: 5/10/15 min at 0–1,000 / 1,001–6,000 / above 6,000 ft. Read the full source recipe before starting; do not alter proportions. Check seals."
+  ]
+ },
+ {
+  "cat": 0,
+  "id": "cucumber-relish",
+  "icons": "🥒🥣♨️🫙",
+  "url": "https://nchfp.uga.edu/how/pickle/relishes-salads/pickle-relish",
+  "uk": [
+   "Огірковий реліш",
+   "12 чашок нарізаних огірків, по 3 чашки червоного й зеленого перцю, 1 чашка цибулі, ¾ чашки солі, 4 чашки льоду, 8 чашок води, 2 чашки цукру, по 4 ч. л. гірчиці, куркуми, запашного перцю та гвоздики, 6 чашок білого оцту 5%.",
+   "Замочіть овочі з водою, сіллю та льодом на 4 год; злийте, залийте свіжою крижаною водою ще на годину, злийте.|Закип’ятіть оцет, цукор та прянощі в мішечку; залийте овочі й охолодіть на 24 год.|Доведіть суміш до кипіння, фасуйте в чисті гарячі банки із зазором 1,3 см.|Встановіть кришки та обробіть у киплячій воді.",
+   "237/473 мл: 10/15/20 хв за висот 0–305 / 306–1829 / понад 1829 м. Перед приготуванням відкрийте повний рецепт джерела; не змінюйте пропорції. Перевірте герметичність."
+  ],
+  "ru": [
+   "Огуречный релиш",
+   "12 чашек нарезанных огурцов, по 3 чашки красного и зелёного перца, 1 чашка лука, ¾ чашки соли, 4 чашки льда, 8 чашек воды, 2 чашки сахара, по 4 ч. л. горчицы, куркумы, душистого перца и гвоздики, 6 чашек белого уксуса 5%.",
+   "Замочите овощи с водой, солью и льдом на 4 ч; слейте, залейте свежей ледяной водой ещё на час, слейте.|Вскипятите уксус, сахар и специи в мешочке; залейте овощи и охладите на 24 ч.|Доведите смесь до кипения, разложите в чистые горячие банки с зазором 1,3 см.|Установите крышки и обработайте в кипящей воде.",
+   "237/473 мл: 10/15/20 мин при высотах 0–305 / 306–1829 / выше 1829 м. Перед приготовлением откройте полный рецепт источника; не меняйте пропорции. Проверьте герметичность."
+  ],
+  "en": [
+   "Cucumber pickle relish",
+   "12 US cups chopped cucumbers, 3 cups each red and green sweet peppers, 1 cup onions, ¾ cup pickling salt, 4 cups ice, 8 cups water, 2 cups sugar, 4 tsp each mustard seed, turmeric, allspice and cloves, 6 cups 5% white vinegar.",
+   "Soak vegetables with water, salt and ice 4 h; drain, cover in fresh ice water 1 h, drain again.|Boil vinegar and sugar with bagged spices; pour over vegetables and refrigerate 24 h.|Reboil and hot-pack in clean jars with ½ inch headspace.|Apply lids and process in a boiling-water canner.",
+   "Half-pints/pints: 10/15/20 min at 0–1,000 / 1,001–6,000 / above 6,000 ft. Read the full source recipe before starting; do not alter proportions. Check seals."
+  ]
+ },
+ {
+  "cat": 0,
+  "id": "corn-relish",
+  "icons": "🌽🥣♨️🫙",
+  "url": "https://nchfp.uga.edu/how/pickle/relishes/pickled-corn-relish/",
+  "uk": [
+   "Кукурудзяний реліш",
+   "10 чашок кукурудзи, по 2½ чашки червоного та зеленого перцю й селери, 1¼ чашки цибулі, 1¾ чашки цукру, 5 чашок оцту 5%, 2½ ст. л. солі, 2½ ч. л. насіння селери, 2½ ст. л. сухої гірчиці, 1¼ ч. л. куркуми.",
+   "Відваріть качани 5 хв, охолодіть, зріжте зерна.|Змішайте нарізані овочі (крім кукурудзи), оцет, цукор, сіль і насіння селери; кип’ятіть 5 хв.|Розмішайте гірчицю й куркуму в ½ чашки гарячої суміші, поверніть у каструлю разом з кукурудзою; варіть 5 хв.|Фасуйте гарячим із зазором 1,3 см.|Встановіть кришки та обробіть у киплячій воді.",
+   "237/473 мл: 15/20/25 хв за висот 0–305 / 306–1829 / понад 1829 м. Перед приготуванням відкрийте повний рецепт джерела; не змінюйте пропорції. Перевірте герметичність."
+  ],
+  "ru": [
+   "Кукурузный релиш",
+   "10 чашек кукурузы, по 2½ чашки красного и зелёного перца и сельдерея, 1¼ чашки лука, 1¾ чашки сахара, 5 чашек уксуса 5%, 2½ ст. л. соли, 2½ ч. л. семян сельдерея, 2½ ст. л. сухой горчицы, 1¼ ч. л. куркумы.",
+   "Отварите початки 5 мин, охладите, срежьте зёрна.|Смешайте нарезанные овощи (кроме кукурузы), уксус, сахар, соль и семена сельдерея; кипятите 5 мин.|Размешайте горчицу и куркуму в ½ чашки горячей смеси, верните в кастрюлю вместе с кукурузой; варите 5 мин.|Разложите горячим с зазором 1,3 см.|Установите крышки и обработайте в кипящей воде.",
+   "237/473 мл: 15/20/25 мин при высотах 0–305 / 306–1829 / выше 1829 м. Перед приготовлением откройте полный рецепт источника; не меняйте пропорции. Проверьте герметичность."
+  ],
+  "en": [
+   "Pickled corn relish",
+   "10 US cups corn kernels, 2½ cups each red and green peppers and celery, 1¼ cups onion, 1¾ cups sugar, 5 cups 5% vinegar, 2½ tbsp pickling salt, 2½ tsp celery seed, 2½ tbsp dry mustard, 1¼ tsp turmeric.",
+   "Boil corn ears 5 min, cool and cut off kernels.|Simmer chopped vegetables except corn with vinegar, sugar, salt and celery seed 5 min.|Blend mustard and turmeric in ½ cup hot mixture, return with corn and simmer 5 min.|Hot-pack leaving ½ inch headspace.|Apply lids and process in a boiling-water canner.",
+   "Half-pints/pints: 15/20/25 min at 0–1,000 / 1,001–6,000 / above 6,000 ft. Read the full source recipe before starting; do not alter proportions. Check seals."
+  ]
+ },
+ {
+  "cat": 0,
+  "id": "sweet-green-tomatoes",
+  "icons": "🍅🥣♨️🫙",
+  "url": "https://nchfp.uga.edu/how/can/pickled-and-fermented/pickled-sweet-green-tomatoes/",
+  "uk": [
+   "Солодко-кислі зелені томати",
+   "4,54–4,99 кг зелених томатів (16 чашок скибок), 2 чашки цибулі, ¼ чашки солі, 3 чашки коричневого цукру, 4 чашки оцту 5%, по 1 ст. л. насіння гірчиці, запашного перцю, насіння селери та гвоздики.",
+   "Наріжте томати й цибулю, посоліть на 4–6 год, злийте рідину.|Розчиніть цукор в оцті, додайте мішечок прянощів і овочі; за потреби мінімум води для покриття.|Кип’ятіть 30 хв до прозорості томатів, вийміть прянощі.|Наповніть банки гарячими томатами та маринадом із зазором 1,3 см.|Встановіть кришки та обробіть у киплячій воді.",
+   "473 мл: 10/15/20; 946 мл: 15/20/25 хв за висот 0–305 / 306–1829 / понад 1829 м. Перед приготуванням відкрийте повний рецепт джерела; не змінюйте пропорції. Перевірте герметичність."
+  ],
+  "ru": [
+   "Кисло-сладкие зелёные помидоры",
+   "4,54–4,99 кг зелёных помидоров (16 чашек ломтиков), 2 чашки лука, ¼ чашки соли, 3 чашки коричневого сахара, 4 чашки уксуса 5%, по 1 ст. л. семян горчицы, душистого перца, семян сельдерея и гвоздики.",
+   "Нарежьте помидоры и лук, посолите на 4–6 ч, слейте жидкость.|Растворите сахар в уксусе, добавьте мешочек специй и овощи; при необходимости минимум воды для покрытия.|Кипятите 30 мин до прозрачности томатов, выньте специи.|Наполните банки горячими томатами и маринадом с зазором 1,3 см.|Установите крышки и обработайте в кипящей воде.",
+   "473 мл: 10/15/20; 946 мл: 15/20/25 мин при высотах 0–305 / 306–1829 / выше 1829 м. Перед приготовлением откройте полный рецепт источника; не меняйте пропорции. Проверьте герметичность."
+  ],
+  "en": [
+   "Sweet pickled green tomatoes",
+   "10–11 lb green tomatoes (16 US cups sliced), 2 cups sliced onion, ¼ cup pickling salt, 3 cups brown sugar, 4 cups 5% vinegar, 1 tbsp each mustard seed, allspice, celery seed and cloves.",
+   "Slice tomatoes and onion; salt 4–6 h and drain.|Dissolve sugar in vinegar, add bagged spices and produce; add minimum water to cover only if needed.|Simmer 30 min until tomatoes are translucent; remove spices.|Pack hot tomatoes and brine with ½ inch headspace.|Apply lids and process in a boiling-water canner.",
+   "Pints: 10/15/20; quarts: 15/20/25 min at 0–1,000 / 1,001–6,000 / above 6,000 ft. Read the full source recipe before starting; do not alter proportions. Check seals."
+  ]
+ },
+ {
+  "cat": 1,
+  "id": "crock-garlic-dill",
+  "icons": "🥒🧂🛢️⏳",
+  "url": "https://nchfp.uga.edu/how/ferment/dill-pickles",
+  "uk": [
+   "Бочкові огірки з часником",
+   "На 3,785 л ємності: 1,814 кг огірків, 8 чашок води, ½ чашки солі для солінь, ¼ чашки оцту 5%, 2 ст. л. насіння кропу, 2 зубчики часнику.",
+   "Вимийте огірки, зріжте 1,6 мм з квіткового кінця.|Покладіть половину кропу, огірки та решту прянощів.|Розчиніть сіль у воді й оцті, залийте, притисніть харчовим гнітом.|Ферментуйте при 21–24 °C 3–4 тижні, перевіряйте кілька разів на тиждень.",
+   "Варіант дозволених у джерелі прянощів. Не змінюйте розсіл. Готові огірки охолодіть; м’які, слизькі або з поганим запахом викиньте."
+  ],
+  "ru": [
+   "Бочковые огурцы с чесноком",
+   "На 3,785 л ёмкости: 1,814 кг огурцов, 8 чашек воды, ½ чашки соли для солений, ¼ чашки уксуса 5%, 2 ст. л. семян укропа, 2 зубчика чеснока.",
+   "Вымойте огурцы, срежьте 1,6 мм с цветочного конца.|Уложите половину укропа, огурцы и остальные пряности.|Растворите соль в воде и уксусе, залейте, прижмите пищевым гнётом.|Ферментируйте при 21–24 °C 3–4 недели, проверяйте несколько раз в неделю.",
+   "Вариант разрешённых источником пряностей. Не меняйте рассол. Готовые огурцы охладите; мягкие, слизистые или с плохим запахом выбросьте."
+  ],
+  "en": [
+   "Garlic dill crock pickles",
+   "Per US gallon vessel: 4 lb cucumbers, 8 cups water, ½ cup pickling salt, ¼ cup 5% vinegar, 2 tbsp dill seed, 2 garlic cloves.",
+   "Wash cucumbers, trim 1/16 inch from blossom ends.|Layer half the dill, cucumbers and remaining seasonings.|Dissolve salt in water and vinegar; cover with brine and food-safe weight.|Ferment at 21–24°C for 3–4 weeks, checking several times weekly.",
+   "Variation using optional seasonings from source. Keep brine unchanged. Refrigerate finished pickles; discard soft, slimy or foul-smelling ones."
+  ]
+ },
+ {
+  "cat": 1,
+  "id": "crock-garlic-hot-dill",
+  "icons": "🥒🧂🛢️⏳",
+  "url": "https://nchfp.uga.edu/how/ferment/dill-pickles",
+  "uk": [
+   "Бочкові огірки з часником і чилі",
+   "На 3,785 л ємності: 1,814 кг огірків, 8 чашок води, ½ чашки солі для солінь, ¼ чашки оцту 5%, 2 ст. л. насіння кропу, 2 зубчики часнику, 2 сушені гострі перці.",
+   "Вимийте огірки, зріжте 1,6 мм з квіткового кінця.|Покладіть половину кропу, огірки та решту прянощів.|Розчиніть сіль у воді й оцті, залийте, притисніть харчовим гнітом.|Ферментуйте при 21–24 °C 3–4 тижні, перевіряйте кілька разів на тиждень.",
+   "Варіант дозволених у джерелі прянощів. Не змінюйте розсіл. Готові огірки охолодіть; м’які, слизькі або з поганим запахом викиньте."
+  ],
+  "ru": [
+   "Бочковые огурцы с чесноком и чили",
+   "На 3,785 л ёмкости: 1,814 кг огурцов, 8 чашек воды, ½ чашки соли для солений, ¼ чашки уксуса 5%, 2 ст. л. семян укропа, 2 зубчика чеснока, 2 сушёных острых перца.",
+   "Вымойте огурцы, срежьте 1,6 мм с цветочного конца.|Уложите половину укропа, огурцы и остальные пряности.|Растворите соль в воде и уксусе, залейте, прижмите пищевым гнётом.|Ферментируйте при 21–24 °C 3–4 недели, проверяйте несколько раз в неделю.",
+   "Вариант разрешённых источником пряностей. Не меняйте рассол. Готовые огурцы охладите; мягкие, слизистые или с плохим запахом выбросьте."
+  ],
+  "en": [
+   "Garlic chili crock pickles",
+   "Per US gallon vessel: 4 lb cucumbers, 8 cups water, ½ cup pickling salt, ¼ cup 5% vinegar, 2 tbsp dill seed, 2 garlic cloves, 2 dried hot peppers.",
+   "Wash cucumbers, trim 1/16 inch from blossom ends.|Layer half the dill, cucumbers and remaining seasonings.|Dissolve salt in water and vinegar; cover with brine and food-safe weight.|Ferment at 21–24°C for 3–4 weeks, checking several times weekly.",
+   "Variation using optional seasonings from source. Keep brine unchanged. Refrigerate finished pickles; discard soft, slimy or foul-smelling ones."
+  ]
+ },
+ {
+  "cat": 1,
+  "id": "crock-garlic-spiced-dill",
+  "icons": "🥒🧂🛢️⏳",
+  "url": "https://nchfp.uga.edu/how/ferment/dill-pickles",
+  "uk": [
+   "Бочкові огірки з часником і прянощами",
+   "На 3,785 л ємності: 1,814 кг огірків, 8 чашок води, ½ чашки солі для солінь, ¼ чашки оцту 5%, 2 ст. л. насіння кропу, 2 зубчики часнику, 2 ч. л. суміші прянощів для солінь.",
+   "Вимийте огірки, зріжте 1,6 мм з квіткового кінця.|Покладіть половину кропу, огірки та решту прянощів.|Розчиніть сіль у воді й оцті, залийте, притисніть харчовим гнітом.|Ферментуйте при 21–24 °C 3–4 тижні, перевіряйте кілька разів на тиждень.",
+   "Варіант дозволених у джерелі прянощів. Не змінюйте розсіл. Готові огірки охолодіть; м’які, слизькі або з поганим запахом викиньте."
+  ],
+  "ru": [
+   "Бочковые огурцы с чесноком и пряностями",
+   "На 3,785 л ёмкости: 1,814 кг огурцов, 8 чашек воды, ½ чашки соли для солений, ¼ чашки уксуса 5%, 2 ст. л. семян укропа, 2 зубчика чеснока, 2 ч. л. смеси пряностей для солений.",
+   "Вымойте огурцы, срежьте 1,6 мм с цветочного конца.|Уложите половину укропа, огурцы и остальные пряности.|Растворите соль в воде и уксусе, залейте, прижмите пищевым гнётом.|Ферментируйте при 21–24 °C 3–4 недели, проверяйте несколько раз в неделю.",
+   "Вариант разрешённых источником пряностей. Не меняйте рассол. Готовые огурцы охладите; мягкие, слизистые или с плохим запахом выбросьте."
+  ],
+  "en": [
+   "Garlic spiced crock pickles",
+   "Per US gallon vessel: 4 lb cucumbers, 8 cups water, ½ cup pickling salt, ¼ cup 5% vinegar, 2 tbsp dill seed, 2 garlic cloves, 2 tsp whole pickling spices.",
+   "Wash cucumbers, trim 1/16 inch from blossom ends.|Layer half the dill, cucumbers and remaining seasonings.|Dissolve salt in water and vinegar; cover with brine and food-safe weight.|Ferment at 21–24°C for 3–4 weeks, checking several times weekly.",
+   "Variation using optional seasonings from source. Keep brine unchanged. Refrigerate finished pickles; discard soft, slimy or foul-smelling ones."
+  ]
+ },
+ {
+  "cat": 1,
+  "id": "crock-hot-spiced-dill",
+  "icons": "🥒🧂🛢️⏳",
+  "url": "https://nchfp.uga.edu/how/ferment/dill-pickles",
+  "uk": [
+   "Бочкові огірки з чилі та прянощами",
+   "На 3,785 л ємності: 1,814 кг огірків, 8 чашок води, ½ чашки солі для солінь, ¼ чашки оцту 5%, 2 ст. л. насіння кропу, 2 сушені гострі перці, 2 ч. л. суміші прянощів для солінь.",
+   "Вимийте огірки, зріжте 1,6 мм з квіткового кінця.|Покладіть половину кропу, огірки та решту прянощів.|Розчиніть сіль у воді й оцті, залийте, притисніть харчовим гнітом.|Ферментуйте при 21–24 °C 3–4 тижні, перевіряйте кілька разів на тиждень.",
+   "Варіант дозволених у джерелі прянощів. Не змінюйте розсіл. Готові огірки охолодіть; м’які, слизькі або з поганим запахом викиньте."
+  ],
+  "ru": [
+   "Бочковые огурцы с чили и пряностями",
+   "На 3,785 л ёмкости: 1,814 кг огурцов, 8 чашек воды, ½ чашки соли для солений, ¼ чашки уксуса 5%, 2 ст. л. семян укропа, 2 сушёных острых перца, 2 ч. л. смеси пряностей для солений.",
+   "Вымойте огурцы, срежьте 1,6 мм с цветочного конца.|Уложите половину укропа, огурцы и остальные пряности.|Растворите соль в воде и уксусе, залейте, прижмите пищевым гнётом.|Ферментируйте при 21–24 °C 3–4 недели, проверяйте несколько раз в неделю.",
+   "Вариант разрешённых источником пряностей. Не меняйте рассол. Готовые огурцы охладите; мягкие, слизистые или с плохим запахом выбросьте."
+  ],
+  "en": [
+   "Chili spiced crock pickles",
+   "Per US gallon vessel: 4 lb cucumbers, 8 cups water, ½ cup pickling salt, ¼ cup 5% vinegar, 2 tbsp dill seed, 2 dried hot peppers, 2 tsp whole pickling spices.",
+   "Wash cucumbers, trim 1/16 inch from blossom ends.|Layer half the dill, cucumbers and remaining seasonings.|Dissolve salt in water and vinegar; cover with brine and food-safe weight.|Ferment at 21–24°C for 3–4 weeks, checking several times weekly.",
+   "Variation using optional seasonings from source. Keep brine unchanged. Refrigerate finished pickles; discard soft, slimy or foul-smelling ones."
+  ]
+ },
+ {
+  "cat": 1,
+  "id": "crock-full-spice-dill",
+  "icons": "🥒🧂🛢️⏳",
+  "url": "https://nchfp.uga.edu/how/ferment/dill-pickles",
+  "uk": [
+   "Бочкові огірки з трьома пряними добавками",
+   "На 3,785 л ємності: 1,814 кг огірків, 8 чашок води, ½ чашки солі для солінь, ¼ чашки оцту 5%, 2 ст. л. насіння кропу, 2 зубчики часнику, 2 сушені гострі перці, 2 ч. л. суміші прянощів для солінь.",
+   "Вимийте огірки, зріжте 1,6 мм з квіткового кінця.|Покладіть половину кропу, огірки та решту прянощів.|Розчиніть сіль у воді й оцті, залийте, притисніть харчовим гнітом.|Ферментуйте при 21–24 °C 3–4 тижні, перевіряйте кілька разів на тиждень.",
+   "Варіант дозволених у джерелі прянощів. Не змінюйте розсіл. Готові огірки охолодіть; м’які, слизькі або з поганим запахом викиньте."
+  ],
+  "ru": [
+   "Бочковые огурцы с тремя пряными добавками",
+   "На 3,785 л ёмкости: 1,814 кг огурцов, 8 чашек воды, ½ чашки соли для солений, ¼ чашки уксуса 5%, 2 ст. л. семян укропа, 2 зубчика чеснока, 2 сушёных острых перца, 2 ч. л. смеси пряностей для солений.",
+   "Вымойте огурцы, срежьте 1,6 мм с цветочного конца.|Уложите половину укропа, огурцы и остальные пряности.|Растворите соль в воде и уксусе, залейте, прижмите пищевым гнётом.|Ферментируйте при 21–24 °C 3–4 недели, проверяйте несколько раз в неделю.",
+   "Вариант разрешённых источником пряностей. Не меняйте рассол. Готовые огурцы охладите; мягкие, слизистые или с плохим запахом выбросьте."
+  ],
+  "en": [
+   "Fully spiced crock pickles",
+   "Per US gallon vessel: 4 lb cucumbers, 8 cups water, ½ cup pickling salt, ¼ cup 5% vinegar, 2 tbsp dill seed, 2 garlic cloves, 2 dried hot peppers, 2 tsp whole pickling spices.",
+   "Wash cucumbers, trim 1/16 inch from blossom ends.|Layer half the dill, cucumbers and remaining seasonings.|Dissolve salt in water and vinegar; cover with brine and food-safe weight.|Ferment at 21–24°C for 3–4 weeks, checking several times weekly.",
+   "Variation using optional seasonings from source. Keep brine unchanged. Refrigerate finished pickles; discard soft, slimy or foul-smelling ones."
+  ]
+ },
+ {
+  "cat": 3,
+  "id": "fermented-cabbage-fennel",
+  "icons": "🥬🧂🫙⏳",
+  "url": "https://extension.umn.edu/food/preparing/cooking-at-home/food-preservation/fermentation",
+  "uk": [
+   "Квашена капуста з фенхелем",
+   "2 кг капусти, 270 г фенхелю; 3 американські ст. л. солі для солінь, гідрозатвор, гніт, pH-метр.",
+   "Вимийте й тонко нашаткуйте продукти.|Перемішайте із сіллю до виділення соку, щільно укладіть у чисту харчову ємність.|Притисніть під розсолом; за потреби долийте 2% розсіл. Встановіть гідрозатвор, тримайте при 20–22 °C.|Контролюйте pH та занурення; зазвичай 3–4 тижні. Після припинення бульбашок і pH ≤4,6 охолодіть.",
+   "Адаптація загальної методики, не окремо випробувана рецептура; для гарантованої рецептури використовуйте перевірені джерелом рецепти. Не консервувати; тримайте при ≤4 °C. При ознаках псування викиньте."
+  ],
+  "ru": [
+   "Квашеная капуста с фенхелем",
+   "2 кг капусты, 270 г фенхеля; 3 американские ст. л. соли для солений, гидрозатвор, гнёт, pH-метр.",
+   "Вымойте и тонко нашинкуйте продукты.|Перемешайте с солью до выделения сока, плотно уложите в чистую пищевую ёмкость.|Прижмите под рассолом; при необходимости долейте 2% рассол. Установите гидрозатвор, держите при 20–22 °C.|Контролируйте pH и погружение; обычно 3–4 недели. После прекращения пузырьков и pH ≤4,6 охладите.",
+   "Адаптация общей методики, не отдельно испытанная рецептура; для проверенного варианта используйте рецепты источника. Не консервировать; держите при ≤4 °C. При признаках порчи выбросьте."
+  ],
+  "en": [
+   "Fermented cabbage and fennel",
+   "2 kg cabbage, 270 g fennel; 3 US tbsp pickling salt, airlock, weight and pH meter.",
+   "Wash and finely shred produce.|Massage with salt until juice appears; pack tightly into clean food-grade vessel.|Weigh down under brine, add 2% brine if needed. Fit airlock and hold at 20–22°C.|Monitor pH and submersion; typically 3–4 weeks. Chill when bubbling stops and pH ≤4.6.",
+   "General method adaptation, not separately tested; use source's tested recipes for a validated formulation. Do not can; keep at ≤4°C. Discard spoiled batches."
+  ]
+ },
+ {
+  "cat": 3,
+  "id": "fermented-cabbage-daikon",
+  "icons": "🥬🧂🫙⏳",
+  "url": "https://extension.umn.edu/food/preparing/cooking-at-home/food-preservation/fermentation",
+  "uk": [
+   "Квашена капуста з дайконом",
+   "2 кг капусти, 270 г дайкону; 3 американські ст. л. солі для солінь, гідрозатвор, гніт, pH-метр.",
+   "Вимийте й тонко нашаткуйте продукти.|Перемішайте із сіллю до виділення соку, щільно укладіть у чисту харчову ємність.|Притисніть під розсолом; за потреби долийте 2% розсіл. Встановіть гідрозатвор, тримайте при 20–22 °C.|Контролюйте pH та занурення; зазвичай 3–4 тижні. Після припинення бульбашок і pH ≤4,6 охолодіть.",
+   "Адаптація загальної методики, не окремо випробувана рецептура; для гарантованої рецептури використовуйте перевірені джерелом рецепти. Не консервувати; тримайте при ≤4 °C. При ознаках псування викиньте."
+  ],
+  "ru": [
+   "Квашеная капуста с дайконом",
+   "2 кг капусты, 270 г дайкона; 3 американские ст. л. соли для солений, гидрозатвор, гнёт, pH-метр.",
+   "Вымойте и тонко нашинкуйте продукты.|Перемешайте с солью до выделения сока, плотно уложите в чистую пищевую ёмкость.|Прижмите под рассолом; при необходимости долейте 2% рассол. Установите гидрозатвор, держите при 20–22 °C.|Контролируйте pH и погружение; обычно 3–4 недели. После прекращения пузырьков и pH ≤4,6 охладите.",
+   "Адаптация общей методики, не отдельно испытанная рецептура; для проверенного варианта используйте рецепты источника. Не консервировать; держите при ≤4 °C. При признаках порчи выбросьте."
+  ],
+  "en": [
+   "Fermented cabbage and daikon",
+   "2 kg cabbage, 270 g daikon; 3 US tbsp pickling salt, airlock, weight and pH meter.",
+   "Wash and finely shred produce.|Massage with salt until juice appears; pack tightly into clean food-grade vessel.|Weigh down under brine, add 2% brine if needed. Fit airlock and hold at 20–22°C.|Monitor pH and submersion; typically 3–4 weeks. Chill when bubbling stops and pH ≤4.6.",
+   "General method adaptation, not separately tested; use source's tested recipes for a validated formulation. Do not can; keep at ≤4°C. Discard spoiled batches."
+  ]
+ },
+ {
+  "cat": 3,
+  "id": "fermented-carrot-beet",
+  "icons": "🥬🧂🫙⏳",
+  "url": "https://extension.umn.edu/food/preparing/cooking-at-home/food-preservation/fermentation",
+  "uk": [
+   "Квашена морква з буряком",
+   "1,8 кг моркви, 470 г буряка; 3 американські ст. л. солі для солінь, гідрозатвор, гніт, pH-метр.",
+   "Вимийте й тонко нашаткуйте продукти.|Перемішайте із сіллю до виділення соку, щільно укладіть у чисту харчову ємність.|Притисніть під розсолом; за потреби долийте 2% розсіл. Встановіть гідрозатвор, тримайте при 20–22 °C.|Контролюйте pH та занурення; зазвичай 3–4 тижні. Після припинення бульбашок і pH ≤4,6 охолодіть.",
+   "Адаптація загальної методики, не окремо випробувана рецептура; для гарантованої рецептури використовуйте перевірені джерелом рецепти. Не консервувати; тримайте при ≤4 °C. При ознаках псування викиньте."
+  ],
+  "ru": [
+   "Квашеная морковь со свёклой",
+   "1,8 кг моркови, 470 г свёклы; 3 американские ст. л. соли для солений, гидрозатвор, гнёт, pH-метр.",
+   "Вымойте и тонко нашинкуйте продукты.|Перемешайте с солью до выделения сока, плотно уложите в чистую пищевую ёмкость.|Прижмите под рассолом; при необходимости долейте 2% рассол. Установите гидрозатвор, держите при 20–22 °C.|Контролируйте pH и погружение; обычно 3–4 недели. После прекращения пузырьков и pH ≤4,6 охладите.",
+   "Адаптация общей методики, не отдельно испытанная рецептура; для проверенного варианта используйте рецепты источника. Не консервировать; держите при ≤4 °C. При признаках порчи выбросьте."
+  ],
+  "en": [
+   "Fermented carrot and beet",
+   "1.8 kg carrots, 470 g beet; 3 US tbsp pickling salt, airlock, weight and pH meter.",
+   "Wash and finely shred produce.|Massage with salt until juice appears; pack tightly into clean food-grade vessel.|Weigh down under brine, add 2% brine if needed. Fit airlock and hold at 20–22°C.|Monitor pH and submersion; typically 3–4 weeks. Chill when bubbling stops and pH ≤4.6.",
+   "General method adaptation, not separately tested; use source's tested recipes for a validated formulation. Do not can; keep at ≤4°C. Discard spoiled batches."
+  ]
+ },
+ {
+  "cat": 3,
+  "id": "fermented-red-cabbage-apple",
+  "icons": "🥬🧂🫙⏳",
+  "url": "https://extension.umn.edu/food/preparing/cooking-at-home/food-preservation/fermentation",
+  "uk": [
+   "Квашена червона капуста з яблуком",
+   "2 кг червоної капусти, 270 г яблук без серцевини; 3 американські ст. л. солі для солінь, гідрозатвор, гніт, pH-метр.",
+   "Вимийте й тонко нашаткуйте продукти.|Перемішайте із сіллю до виділення соку, щільно укладіть у чисту харчову ємність.|Притисніть під розсолом; за потреби долийте 2% розсіл. Встановіть гідрозатвор, тримайте при 20–22 °C.|Контролюйте pH та занурення; зазвичай 3–4 тижні. Після припинення бульбашок і pH ≤4,6 охолодіть.",
+   "Адаптація загальної методики, не окремо випробувана рецептура; для гарантованої рецептури використовуйте перевірені джерелом рецепти. Не консервувати; тримайте при ≤4 °C. При ознаках псування викиньте."
+  ],
+  "ru": [
+   "Квашеная красная капуста с яблоком",
+   "2 кг красной капусты, 270 г яблок без сердцевины; 3 американские ст. л. соли для солений, гидрозатвор, гнёт, pH-метр.",
+   "Вымойте и тонко нашинкуйте продукты.|Перемешайте с солью до выделения сока, плотно уложите в чистую пищевую ёмкость.|Прижмите под рассолом; при необходимости долейте 2% рассол. Установите гидрозатвор, держите при 20–22 °C.|Контролируйте pH и погружение; обычно 3–4 недели. После прекращения пузырьков и pH ≤4,6 охладите.",
+   "Адаптация общей методики, не отдельно испытанная рецептура; для проверенного варианта используйте рецепты источника. Не консервировать; держите при ≤4 °C. При признаках порчи выбросьте."
+  ],
+  "en": [
+   "Fermented red cabbage and apple",
+   "2 kg red cabbage, 270 g cored apples; 3 US tbsp pickling salt, airlock, weight and pH meter.",
+   "Wash and finely shred produce.|Massage with salt until juice appears; pack tightly into clean food-grade vessel.|Weigh down under brine, add 2% brine if needed. Fit airlock and hold at 20–22°C.|Monitor pH and submersion; typically 3–4 weeks. Chill when bubbling stops and pH ≤4.6.",
+   "General method adaptation, not separately tested; use source's tested recipes for a validated formulation. Do not can; keep at ≤4°C. Discard spoiled batches."
+  ]
+ },
+ {
+  "cat": 6,
+  "id": "pomegranate-juice-wine",
+  "icons": "🔴🧃🫧🍷",
+  "url": "https://www.ndsu.edu/agriculture/extension/publications/garden-or-orchard-table-getting-started-home-winemaking",
+  "uk": [
+   "Гранатове вино із соку",
+   "4 л пастеризованого гранатового соку без консервантів; винні дріжджі та живлення за інструкцією; цукор за ареометром.",
+   "Продезінфікуйте обладнання; виміряйте щільність і кислотність, скоригуйте за методикою джерела.|Внесіть дріжджі та живлення, встановіть гідрозатвор.|Контролюйте температуру за інструкцією дріжджів і щільність; перелийте за методикою джерела.|Після підтвердженого завершення бродіння зніміть з осаду, витримайте до прозорості.",
+   "18+. Адаптація загальної технології, не окремо випробувана рецептура. Не герметизуйте активне бродіння; розлив лише після підтвердження завершення."
+  ],
+  "ru": [
+   "Гранатовое вино из сока",
+   "4 л пастеризованного гранатового сока без консервантов; винные дрожжи и питание по инструкции; сахар по ареометру.",
+   "Продезинфицируйте оборудование; измерьте плотность и кислотность, скорректируйте по методике источника.|Внесите дрожжи и питание, установите гидрозатвор.|Контролируйте температуру по инструкции дрожжей и плотность; перелейте по методике источника.|После подтверждённого окончания брожения снимите с осадка, выдержите до прозрачности.",
+   "18+. Адаптация общей технологии, не отдельно испытанная рецептура. Не герметизируйте активное брожение; розлив только после подтверждения окончания."
+  ],
+  "en": [
+   "Pomegranate juice wine",
+   "4 L pasteurized preservative-free pomegranate juice; wine yeast and nutrient as directed; sugar adjusted by hydrometer.",
+   "Sanitize equipment; measure gravity and acidity and adjust per reference.|Add yeast and nutrient; fit airlock.|Monitor gravity and yeast-specific temperature; rack per reference.|After confirmed fermentation completion, rack and age until clear.",
+   "Adults only. General-method adaptation, not separately tested. Never seal active fermentation; bottle only after confirmed completion."
+  ]
+ },
+ {
+  "cat": 6,
+  "id": "quince-juice-wine",
+  "icons": "🍐🧃🫧🍷",
+  "url": "https://www.ndsu.edu/agriculture/extension/publications/garden-or-orchard-table-getting-started-home-winemaking",
+  "uk": [
+   "Айвове вино із соку",
+   "4 л пастеризованого айвового соку без консервантів; винні дріжджі та живлення за інструкцією; цукор за ареометром.",
+   "Продезінфікуйте обладнання; виміряйте щільність і кислотність, скоригуйте за методикою джерела.|Внесіть дріжджі та живлення, встановіть гідрозатвор.|Контролюйте температуру за інструкцією дріжджів і щільність; перелийте за методикою джерела.|Після підтвердженого завершення бродіння зніміть з осаду, витримайте до прозорості.",
+   "18+. Адаптація загальної технології, не окремо випробувана рецептура. Не герметизуйте активне бродіння; розлив лише після підтвердження завершення."
+  ],
+  "ru": [
+   "Айвовое вино из сока",
+   "4 л пастеризованного айвового сока без консервантов; винные дрожжи и питание по инструкции; сахар по ареометру.",
+   "Продезинфицируйте оборудование; измерьте плотность и кислотность, скорректируйте по методике источника.|Внесите дрожжи и питание, установите гидрозатвор.|Контролируйте температуру по инструкции дрожжей и плотность; перелейте по методике источника.|После подтверждённого окончания брожения снимите с осадка, выдержите до прозрачности.",
+   "18+. Адаптация общей технологии, не отдельно испытанная рецептура. Не герметизируйте активное брожение; розлив только после подтверждения окончания."
+  ],
+  "en": [
+   "Quince juice wine",
+   "4 L pasteurized preservative-free quince juice; wine yeast and nutrient as directed; sugar adjusted by hydrometer.",
+   "Sanitize equipment; measure gravity and acidity and adjust per reference.|Add yeast and nutrient; fit airlock.|Monitor gravity and yeast-specific temperature; rack per reference.|After confirmed fermentation completion, rack and age until clear.",
+   "Adults only. General-method adaptation, not separately tested. Never seal active fermentation; bottle only after confirmed completion."
+  ]
+ },
+ {
+  "cat": 6,
+  "id": "mulberry-juice-wine",
+  "icons": "🫐🧃🫧🍷",
+  "url": "https://www.ndsu.edu/agriculture/extension/publications/garden-or-orchard-table-getting-started-home-winemaking",
+  "uk": [
+   "Шовковичне вино із соку",
+   "4 л пастеризованого шовковичного соку без консервантів; винні дріжджі та живлення за інструкцією; цукор за ареометром.",
+   "Продезінфікуйте обладнання; виміряйте щільність і кислотність, скоригуйте за методикою джерела.|Внесіть дріжджі та живлення, встановіть гідрозатвор.|Контролюйте температуру за інструкцією дріжджів і щільність; перелийте за методикою джерела.|Після підтвердженого завершення бродіння зніміть з осаду, витримайте до прозорості.",
+   "18+. Адаптація загальної технології, не окремо випробувана рецептура. Не герметизуйте активне бродіння; розлив лише після підтвердження завершення."
+  ],
+  "ru": [
+   "Шелковичное вино из сока",
+   "4 л пастеризованного шелковичного сока без консервантов; винные дрожжи и питание по инструкции; сахар по ареометру.",
+   "Продезинфицируйте оборудование; измерьте плотность и кислотность, скорректируйте по методике источника.|Внесите дрожжи и питание, установите гидрозатвор.|Контролируйте температуру по инструкции дрожжей и плотность; перелейте по методике источника.|После подтверждённого окончания брожения снимите с осадка, выдержите до прозрачности.",
+   "18+. Адаптация общей технологии, не отдельно испытанная рецептура. Не герметизируйте активное брожение; розлив только после подтверждения окончания."
+  ],
+  "en": [
+   "Mulberry juice wine",
+   "4 L pasteurized preservative-free mulberry juice; wine yeast and nutrient as directed; sugar adjusted by hydrometer.",
+   "Sanitize equipment; measure gravity and acidity and adjust per reference.|Add yeast and nutrient; fit airlock.|Monitor gravity and yeast-specific temperature; rack per reference.|After confirmed fermentation completion, rack and age until clear.",
+   "Adults only. General-method adaptation, not separately tested. Never seal active fermentation; bottle only after confirmed completion."
+  ]
+ },
+ {
+  "cat": 8,
+  "id": "milk-kefir",
+  "icons": "🥛🫙⏳❄️",
+  "url": "https://extension.colostate.edu/resource/understanding-and-making-kefir/",
+  "uk": [
+   "Домашній молочний кефір",
+   "473 мл пастеризованого молока (не UHT), 2 ст. л. активних молочних кефірних зерен.",
+   "Вимийте руки й продезінфікуйте посуд.|Змішайте молоко й зерна в чистій банці, накрийте чистою тканиною.|Тримайте в темряві при 18–29 °C 18–24 год; перевірте pH 4,0–4,5.|Процідіть у чисту ємність і відразу охолодіть.",
+   "Тримайте при ≤4 °C; використайте за 3 доби. Якщо кислотність не досягнута за 24 год або є пліснява, викиньте."
+  ],
+  "ru": [
+   "Домашний молочный кефир",
+   "473 мл пастеризованного молока (не UHT), 2 ст. л. активных молочных кефирных зёрен.",
+   "Вымойте руки и продезинфицируйте посуду.|Смешайте молоко и зёрна в чистой банке, накройте чистой тканью.|Держите в темноте при 18–29 °C 18–24 ч; проверьте pH 4,0–4,5.|Процедите в чистую ёмкость и сразу охладите.",
+   "Храните при ≤4 °C; используйте за 3 суток. Если кислотность не достигнута за 24 ч или есть плесень, выбросьте."
+  ],
+  "en": [
+   "Homemade milk kefir",
+   "2 US cups pasteurized milk (not UHT), 2 tbsp active milk kefir grains.",
+   "Wash hands and sanitize equipment.|Mix grains and milk in a clean jar; cover with clean cloth.|Keep dark at 18–29°C for 18–24 h; check pH 4.0–4.5.|Strain into a clean container and chill immediately.",
+   "Keep at ≤4°C; use within 3 days. Discard if target acidity is not reached in 24 h or mold appears."
+  ]
+ },
+ {
+  "cat": 8,
+  "id": "kvass-mint-serving",
+  "icons": "🍞🥣🧊",
+  "url": "",
+  "uk": [
+   "Хлібний квас із м’ятою",
+   "250 мл готового хлібного квасу, 3 листочки м’яти, 10 мл лимонного соку.",
+   "Підготуйте додатки, вимийте свіжі продукти.|Змішайте з готовим охолодженим напоєм.|Подавайте відразу; не залишайте на вторинне бродіння.",
+   "Рецепт подачі, не приготування закваски. Не герметизувати для газування; напій може містити алкоголь. Зберігати при ≤4 °C до 24 год."
+  ],
+  "ru": [
+   "Хлебный квас с мятой",
+   "250 мл готового хлебного кваса, 3 листочка мяты, 10 мл лимонного сока.",
+   "Подготовьте добавки, вымойте свежие продукты.|Смешайте с готовым охлаждённым напитком.|Подавайте сразу; не оставляйте на вторичное брожение.",
+   "Рецепт подачи, не приготовления закваски. Не герметизировать для газации; напиток может содержать алкоголь. Хранить при ≤4 °C до 24 ч."
+  ],
+  "en": [
+   "Mint bread kvass",
+   "250 mL ready-made bread kvass, 3 mint leaves, 10 mL lemon juice.",
+   "Prepare additions and wash fresh ingredients.|Mix with the finished chilled drink.|Serve immediately; do not leave for secondary fermentation.",
+   "Serving recipe, not starter preparation. Do not seal for carbonation; may contain alcohol. Refrigerate at ≤4°C up to 24 h."
+  ]
+ },
+ {
+  "cat": 8,
+  "id": "kefir-berry-serving",
+  "icons": "🥛🥣🧊",
+  "url": "",
+  "uk": [
+   "Кефір із ягодами",
+   "250 мл готового кефіру, 50 г вимитих ягід.",
+   "Підготуйте додатки, вимийте свіжі продукти.|Змішайте з готовим охолодженим напоєм.|Подавайте відразу; не залишайте на вторинне бродіння.",
+   "Рецепт подачі, не приготування закваски. Не герметизувати для газування; напій може містити алкоголь. Зберігати при ≤4 °C до 24 год."
+  ],
+  "ru": [
+   "Кефир с ягодами",
+   "250 мл готового кефира, 50 г вымытых ягод.",
+   "Подготовьте добавки, вымойте свежие продукты.|Смешайте с готовым охлаждённым напитком.|Подавайте сразу; не оставляйте на вторичное брожение.",
+   "Рецепт подачи, не приготовления закваски. Не герметизировать для газации; напиток может содержать алкоголь. Хранить при ≤4 °C до 24 ч."
+  ],
+  "en": [
+   "Berry kefir drink",
+   "250 mL finished kefir, 50 g washed berries.",
+   "Prepare additions and wash fresh ingredients.|Mix with the finished chilled drink.|Serve immediately; do not leave for secondary fermentation.",
+   "Serving recipe, not starter preparation. Do not seal for carbonation; may contain alcohol. Refrigerate at ≤4°C up to 24 h."
+  ]
+ },
+ {
+  "cat": 8,
+  "id": "kombucha-lemon-serving",
+  "icons": "🍋🥣🧊",
+  "url": "",
+  "uk": [
+   "Комбуча з лимоном",
+   "250 мл готової комбучі, 10 мл лимонного соку, 2 листочки м’яти.",
+   "Підготуйте додатки, вимийте свіжі продукти.|Змішайте з готовим охолодженим напоєм.|Подавайте відразу; не залишайте на вторинне бродіння.",
+   "Рецепт подачі, не приготування закваски. Не герметизувати для газування; напій може містити алкоголь. Зберігати при ≤4 °C до 24 год."
+  ],
+  "ru": [
+   "Комбуча с лимоном",
+   "250 мл готовой комбучи, 10 мл лимонного сока, 2 листочка мяты.",
+   "Подготовьте добавки, вымойте свежие продукты.|Смешайте с готовым охлаждённым напитком.|Подавайте сразу; не оставляйте на вторичное брожение.",
+   "Рецепт подачи, не приготовления закваски. Не герметизировать для газации; напиток может содержать алкоголь. Хранить при ≤4 °C до 24 ч."
+  ],
+  "en": [
+   "Lemon kombucha",
+   "250 mL finished kombucha, 10 mL lemon juice, 2 mint leaves.",
+   "Prepare additions and wash fresh ingredients.|Mix with the finished chilled drink.|Serve immediately; do not leave for secondary fermentation.",
+   "Serving recipe, not starter preparation. Do not seal for carbonation; may contain alcohol. Refrigerate at ≤4°C up to 24 h."
+  ]
  }
 ];
