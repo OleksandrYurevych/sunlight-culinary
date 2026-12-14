@@ -1,4 +1,4 @@
-/* Romanian translation: 140/200. */
+/* Complete Romanian translation: 200 recipes. */
 window.SUNLIGHT_PRESERVES_RO={
  "canned-dill": [
   "Castraveți conservați cu mărar",
@@ -839,5 +839,365 @@ window.SUNLIGHT_PRESERVES_RO={
   "250 g merișoare, 500 ml vodcă alimentară 40%, 30 g zahăr.",
   "Spălați fructele, feliați sau zdrobiți.|Puneți într-un borcan curat cu vodcă și zahăr.|Țineți la frigider 7 zile, amestecând periodic.|Strecurați într-o sticlă curată.",
   "Doar pentru adulți. Păstrați la frigider; nu pentru depozitare îndelungată. Concentrația finală de alcool necunoscută."
+ ],
+ "canned-pickled-carrots": [
+  "Morcovi marinați pentru iarnă",
+  "2¾ lb morcovi curățați; 5½ căni SUA oțet 5%, 1 cană apă, 2 căni zahăr, 2 lingurițe sare pentru murături, 8 lingurițe semințe de muștar, 4 lingurițe semințe de țelină.",
+  "Feliați morcovii spălați în rondele de ½ inch.|Fierbeți oțetul, apa, zahărul și sarea 3 min; adăugați morcovii și fierbeți la foc mic aproximativ 10 min.|Puneți 2 lingurițe semințe de muștar și 1 linguriță semințe de țelină în fiecare borcan pint fierbinte; lăsați 1 inch deasupra morcovilor și ½ inch deasupra lichidului.|Puneți capacele pentru conserve și procesați în apă clocotită.",
+  "Pint: 15/20/25 min la altitudini de 0–1000 / 1001–6000 / peste 6000 ft. Nu modificați proporțiile. Verificați etanșeitatea după 12–24 ore."
+ ],
+ "canned-bread-butter-cucumber": [
+  "Castraveți dulci-acrișori",
+  "6 lb castraveți pentru murături, 8 căni SUA ceapă feliată, ½ cană sare pentru murături, 4 căni oțet 5%, 4½ căni zahăr, 2 linguri semințe de muștar, 1½ linguri semințe de țelină, 1 lingură turmeric.",
+  "Spălați, tăiați capetele florale, feliați la 3/16 inch; amestecați cu ceapa și sarea.|Acoperiți cu gheață, țineți la frigider 3–4 ore și scurgeți.|Fierbeți ingredientele rămase 10 min; adăugați legumele, aduceți din nou la fierbere, umpleți cu lichid, lăsând ½ inch spațiu liber.|Puneți capacele pentru conserve și procesați în apă clocotită.",
+  "Pint sau quart: 10/15/20 min la altitudini de 0–1000 / 1001–6000 / peste 6000 ft. Nu modificați proporțiile. Verificați etanșeitatea după 12–24 ore."
+ ],
+ "canned-bread-butter-zucchini": [
+  "Dovlecei dulci-acrișori",
+  "6 lb dovlecei subțiri (diametru 1–1½ inch), 8 căni SUA ceapă feliată, ½ cană sare pentru murături, 4 căni oțet 5%, 4½ căni zahăr, 2 linguri semințe de muștar, 1½ linguri semințe de țelină, 1 lingură turmeric.",
+  "Spălați, tăiați capetele florale, feliați la 3/16 inch; amestecați cu ceapa și sarea.|Acoperiți cu gheață, țineți la frigider 3–4 ore și scurgeți.|Fierbeți ingredientele rămase 10 min; adăugați legumele, aduceți din nou la fierbere, umpleți cu lichid, lăsând ½ inch spațiu liber.|Puneți capacele pentru conserve și procesați în apă clocotită.",
+  "Pint sau quart: 10/15/20 min la altitudini de 0–1000 / 1001–6000 / peste 6000 ft. Nu modificați proporțiile. Verificați etanșeitatea după 12–24 ore."
+ ],
+ "canned-pickled-cauliflower": [
+  "Conopidă marinată pentru iarnă",
+  "12 căni SUA buchețele de conopidă (1–2 inch), 4 căni oțet 5%, 2 căni zahăr, 2 căni ceapă feliată, 1 cană ardei roșu cubulețe, 2 linguri semințe de muștar, 1 lingură semințe de țelină, 1 linguriță turmeric, 1 linguriță fulgi de ardei iute; sare pentru opărire.",
+  "Spălați, curățați și fierbeți 3 min în apă cu 4 lingurițe sare pentru murături la un galon SUA; scurgeți și răciți.|Fierbeți la foc mic oțetul, zahărul, ceapa, ardeiul roșu și condimentele 5 min.|Distribuiți ceapa și ardeiul în borcane; adăugați legumele și marinada, lăsând ½ inch spațiu liber.|Puneți capacele pentru conserve și procesați în apă clocotită.",
+  "Half-pint sau pint: 10/15/20 min la altitudini de 0–1000 / 1001–6000 / peste 6000 ft. Nu modificați proporțiile. Verificați etanșeitatea după 12–24 ore."
+ ],
+ "canned-pickled-brussels": [
+  "Varză de Bruxelles marinată pentru iarnă",
+  "12 căni SUA verze de Bruxelles mici, 4 căni oțet 5%, 2 căni zahăr, 2 căni ceapă feliată, 1 cană ardei roșu cubulețe, 2 linguri semințe de muștar, 1 lingură semințe de țelină, 1 linguriță turmeric, 1 linguriță fulgi de ardei iute; sare pentru opărire.",
+  "Spălați, curățați și fierbeți 4 min în apă cu 4 lingurițe sare pentru murături la un galon SUA; scurgeți și răciți.|Fierbeți la foc mic oțetul, zahărul, ceapa, ardeiul roșu și condimentele 5 min.|Distribuiți ceapa și ardeiul în borcane; adăugați legumele și marinada, lăsând ½ inch spațiu liber.|Puneți capacele pentru conserve și procesați în apă clocotită.",
+  "Half-pint sau pint: 10/15/20 min la altitudini de 0–1000 / 1001–6000 / peste 6000 ft. Nu modificați proporțiile. Verificați etanșeitatea după 12–24 ore."
+ ],
+ "canned-pickled-okra": [
+  "Bame marinate cu mărar",
+  "7 lb bame mici, 6 ardei iuți mici, 4 lingurițe semințe de mărar, 8–9 căței de usturoi, ⅔ cană SUA sare pentru murături, 6 căni apă, 6 căni oțet 5%.",
+  "Spălați și curățați bamele.|Puneți păstăile întregi și un cățel de usturoi în fiecare borcan pint, lăsând ½ inch spațiu liber.|Fierbeți ingredientele rămase și umpleți borcanele până la ½ inch de margine.|Puneți capacele pentru conserve și procesați în apă clocotită.",
+  "Pint: 10/15/20 min la altitudini de 0–1000 / 1001–6000 / peste 6000 ft. Nu modificați proporțiile. Verificați etanșeitatea după 12–24 ore."
+ ],
+ "canned-pickled-bell-peppers": [
+  "Ardei dulci marinați pentru iarnă",
+  "7 lb ardei dulci, 3½ căni SUA zahăr, 3 căni oțet 5%, 3 căni apă, 9 căței de usturoi, 4½ lingurițe sare pentru murături.",
+  "Spălați, îndepărtați cotoarele și tăiați ardeii în fâșii.|Fierbeți zahărul, oțetul și apa 1 min; adăugați ardeii și aduceți din nou la fierbere.|Puneți ½ cățel de usturoi și ¼ linguriță sare în fiecare borcan half-pint steril (dublu pentru pint); umpleți cu ardei și marinadă, lăsând ½ inch spațiu liber.|Puneți capacele pentru conserve și procesați în apă clocotită.",
+  "Half-pint sau pint: 5/10/15 min la altitudini de 0–1000 / 1001–6000 / peste 6000 ft. Nu modificați proporțiile. Verificați etanșeitatea după 12–24 ore."
+ ],
+ "canned-pickled-hot-peppers": [
+  "Ardei iuți marinați pentru iarnă",
+  "4 lb ardei iuți și 3 lb ardei dulci; 5 căni SUA oțet 5%, 1 cană apă, 4 lingurițe sare pentru murături, 2 linguri zahăr, 2 căței de usturoi.",
+  "Purtați mănuși; spălați ardeii, crestați-i pe cei mici de 2–4 ori, iar pe cei mari tăiați-i în sferturi.|Coaceți la 400°F timp de 6–8 min până se umflă coaja, răciți și curățați; aplatizați ardeii mici. Umpleți borcanele, lăsând ½ inch spațiu liber.|Fierbeți ingredientele rămase 10 min, scoateți usturoiul și turnați marinada fierbinte până la ½ inch de margine.|Puneți capacele pentru conserve și procesați în apă clocotită.",
+  "Half-pint sau pint: 10/15/20 min la altitudini de 0–1000 / 1001–6000 / peste 6000 ft. Nu modificați proporțiile. Verificați etanșeitatea după 12–24 ore."
+ ],
+ "crock-red-cabbage": [
+  "Varză roșie la butoi",
+  "500 g varză roșie; 2¼ lingurițe SUA sare pentru murături; supapă de fermentare, greutate și pH-metru.",
+  "Spălați și tocați fin sau radeți ingredientele.|Frământați cu sare până apare sucul; presați în vas alimentar curat.|Mențineți sub saramură cu o greutate, adăugați saramură 2% (20 g sare la un litru de apă) dacă este necesar. Montați supapa de fermentare; păstrați la întuneric la 20–22°C.|Monitorizați pH-ul și scufundarea; de obicei 3–4 săptămâni, gata când nu mai apar bule și pH ≤4,6.",
+  "Adaptarea metodei generale de sărare uscată, netestată separat. Păstrați la frigider la ≤4°C. Nu conservați la borcan. Aruncați loturile mucegăite, vâscoase sau cu miros de putrefacție."
+ ],
+ "crock-cabbage-carrot": [
+  "Varză cu morcovi la butoi",
+  "450 g varză, 50 g morcovi; 2¼ lingurițe SUA sare pentru murături; supapă de fermentare, greutate și pH-metru.",
+  "Spălați și tocați fin sau radeți ingredientele.|Frământați cu sare până apare sucul; presați în vas alimentar curat.|Mențineți sub saramură cu o greutate, adăugați saramură 2% (20 g sare la un litru de apă) dacă este necesar. Montați supapa de fermentare; păstrați la întuneric la 20–22°C.|Monitorizați pH-ul și scufundarea; de obicei 3–4 săptămâni, gata când nu mai apar bule și pH ≤4,6.",
+  "Adaptarea metodei generale de sărare uscată, netestată separat. Păstrați la frigider la ≤4°C. Nu conservați la borcan. Aruncați loturile mucegăite, vâscoase sau cu miros de putrefacție."
+ ],
+ "crock-cabbage-apple": [
+  "Varză cu mere la butoi",
+  "450 g varză, 50 g mere fără cotor; 2¼ lingurițe SUA sare pentru murături; supapă de fermentare, greutate și pH-metru.",
+  "Spălați și tocați fin sau radeți ingredientele.|Frământați cu sare până apare sucul; presați în vas alimentar curat.|Mențineți sub saramură cu o greutate, adăugați saramură 2% (20 g sare la un litru de apă) dacă este necesar. Montați supapa de fermentare; păstrați la întuneric la 20–22°C.|Monitorizați pH-ul și scufundarea; de obicei 3–4 săptămâni, gata când nu mai apar bule și pH ≤4,6.",
+  "Adaptarea metodei generale de sărare uscată, netestată separat. Păstrați la frigider la ≤4°C. Nu conservați la borcan. Aruncați loturile mucegăite, vâscoase sau cu miros de putrefacție."
+ ],
+ "crock-cabbage-kohlrabi": [
+  "Varză cu gulie la butoi",
+  "400 g varză, 100 g gulie; 2¼ lingurițe SUA sare pentru murături; supapă de fermentare, greutate și pH-metru.",
+  "Spălați și tocați fin sau radeți ingredientele.|Frământați cu sare până apare sucul; presați în vas alimentar curat.|Mențineți sub saramură cu o greutate, adăugați saramură 2% (20 g sare la un litru de apă) dacă este necesar. Montați supapa de fermentare; păstrați la întuneric la 20–22°C.|Monitorizați pH-ul și scufundarea; de obicei 3–4 săptămâni, gata când nu mai apar bule și pH ≤4,6.",
+  "Adaptarea metodei generale de sărare uscată, netestată separat. Păstrați la frigider la ≤4°C. Nu conservați la borcan. Aruncați loturile mucegăite, vâscoase sau cu miros de putrefacție."
+ ],
+ "fermented-grated-carrot": [
+  "Morcov ras fermentat",
+  "500 g morcovi; 2¼ lingurițe SUA sare pentru murături; supapă de fermentare, greutate și pH-metru.",
+  "Spălați și tocați fin sau radeți ingredientele.|Frământați cu sare până apare sucul; presați în vas alimentar curat.|Mențineți sub saramură cu o greutate, adăugați saramură 2% (20 g sare la un litru de apă) dacă este necesar. Montați supapa de fermentare; păstrați la întuneric la 20–22°C.|Monitorizați pH-ul și scufundarea; de obicei 3–4 săptămâni, gata când nu mai apar bule și pH ≤4,6.",
+  "Adaptarea metodei generale de sărare uscată, netestată separat. Păstrați la frigider la ≤4°C. Nu conservați la borcan. Aruncați loturile mucegăite, vâscoase sau cu miros de putrefacție."
+ ],
+ "fermented-red-white-cabbage": [
+  "Varză albă și roșie fermentată",
+  "250 g varză albă și 250 g varză roșie; 2¼ lingurițe SUA sare pentru murături; supapă de fermentare, greutate și pH-metru.",
+  "Spălați și tocați fin sau radeți ingredientele.|Frământați cu sare până apare sucul; presați în vas alimentar curat.|Mențineți sub saramură cu o greutate, adăugați saramură 2% (20 g sare la un litru de apă) dacă este necesar. Montați supapa de fermentare; păstrați la întuneric la 20–22°C.|Monitorizați pH-ul și scufundarea; de obicei 3–4 săptămâni, gata când nu mai apar bule și pH ≤4,6.",
+  "Adaptarea metodei generale de sărare uscată, netestată separat. Păstrați la frigider la ≤4°C. Nu conservați la borcan. Aruncați loturile mucegăite, vâscoase sau cu miros de putrefacție."
+ ],
+ "fermented-turnip-carrot": [
+  "Napi și morcovi fermentați",
+  "300 g napi, 200 g morcovi; 2¼ lingurițe SUA sare pentru murături; supapă de fermentare, greutate și pH-metru.",
+  "Spălați și tocați fin sau radeți ingredientele.|Frământați cu sare până apare sucul; presați în vas alimentar curat.|Mențineți sub saramură cu o greutate, adăugați saramură 2% (20 g sare la un litru de apă) dacă este necesar. Montați supapa de fermentare; păstrați la întuneric la 20–22°C.|Monitorizați pH-ul și scufundarea; de obicei 3–4 săptămâni, gata când nu mai apar bule și pH ≤4,6.",
+  "Adaptarea metodei generale de sărare uscată, netestată separat. Păstrați la frigider la ≤4°C. Nu conservați la borcan. Aruncați loturile mucegăite, vâscoase sau cu miros de putrefacție."
+ ],
+ "fermented-cabbage-ginger": [
+  "Varză fermentată cu ghimbir",
+  "495 g varză, 5 g ghimbir; 2¼ lingurițe SUA sare pentru murături; supapă de fermentare, greutate și pH-metru.",
+  "Spălați și tocați fin sau radeți ingredientele.|Frământați cu sare până apare sucul; presați în vas alimentar curat.|Mențineți sub saramură cu o greutate, adăugați saramură 2% (20 g sare la un litru de apă) dacă este necesar. Montați supapa de fermentare; păstrați la întuneric la 20–22°C.|Monitorizați pH-ul și scufundarea; de obicei 3–4 săptămâni, gata când nu mai apar bule și pH ≤4,6.",
+  "Adaptarea metodei generale de sărare uscată, netestată separat. Păstrați la frigider la ≤4°C. Nu conservați la borcan. Aruncați loturile mucegăite, vâscoase sau cu miros de putrefacție."
+ ],
+ "apricot-juice-wine": [
+  "Vin din suc de caise",
+  "4 l suc de caise pasteurizat fără conservanți; drojdie de vin și nutrient conform instrucțiunilor; zahăr după densimetru.",
+  "Igienizați echipamentul, verificați aciditatea și densitatea; ajustați conform sursei, urmărind SG 1,085–1,090.|Adăugați drojdia și nutrientul, montați supapa de fermentare.|Monitorizați densitatea și temperatura specifică drojdiei; transferați conform sursei.|După confirmarea finalizării fermentației, trageți de pe sediment și maturați până la limpezire.",
+  "Doar pentru adulți. Adaptare a metodei generale, nu o rețetă testată separat. Nu închideți ermetic fermentația activă fără evacuarea gazului."
+ ],
+ "cranberry-juice-wine": [
+  "Vin din suc de merișoare",
+  "4 l suc de merișoare pasteurizat fără conservanți; drojdie de vin și nutrient conform instrucțiunilor; zahăr după densimetru.",
+  "Igienizați echipamentul, verificați aciditatea și densitatea; ajustați conform sursei, urmărind SG 1,085–1,090.|Adăugați drojdia și nutrientul, montați supapa de fermentare.|Monitorizați densitatea și temperatura specifică drojdiei; transferați conform sursei.|După confirmarea finalizării fermentației, trageți de pe sediment și maturați până la limpezire.",
+  "Doar pentru adulți. Adaptare a metodei generale, nu o rețetă testată separat. Nu închideți ermetic fermentația activă fără evacuarea gazului."
+ ],
+ "plain-kombucha": [
+  "Kombucha din ceai negru",
+  "1 galon SUA apă filtrată, 4–8 plicuri ceai negru, 1 cană zahăr, 1–2 căni kombucha matură pentru pornire, 1 SCOBY.",
+  "Infuzați ceaiul 10 min, scoateți plicurile, dizolvați zahărul și răciți.|Adăugați SCOBY și lichidul de pornire într-un vas alimentar curat.|Acoperiți cu o țesătură curată; fermentați la 18–26°C timp de 7–14 zile, monitorizați aciditatea.|Transferați în recipiente curate și răciți imediat, fără carbonatare secundară.",
+  "Poate conține alcool. Aruncați întregul lot dacă apare mucegai. Păstrați la frigider."
+ ],
+ "baechu-kimchi": [
+  "Kimchi din varză chinezească",
+  "6–8 lb varză chinezească, 1½ căni SUA sare grunjoasă neiodată, 1 galon + ½ cană apă, 2 linguri făină de orez glutinos, 1–10 căței de usturoi, 3 felii ghimbir, 1 cană ardei coreean pudră, 1–1½ lb daikon, 10 fire ceapă verde; opțional pară asiatică și 1 linguriță sos de pește.",
+  "Tăiați varza în bucăți de 2 inch, scufundați în ½ cană sare dizolvată într-un galon apă, scurgeți; frecați cu sarea rămasă și lăsați 3–6 ore.|Clătiți de 3–4 ori și scurgeți 30 min. Fierbeți făina de orez în ½ cană apă, răciți și adăugați condimentele și legumele tăiate fâșii.|Amestecați cu varza, umpleți vasul curat până la două treimi; permiteți evacuarea gazului.|Fermentați la aproximativ 20°C 1–2 zile sau la frigider 3–4 zile; verificați pH ≤4,6.",
+  "Păstrați la frigider la ≤4°C; de preferat consumați în 2 săptămâni. Aruncați dacă apare mucegai. Urmați metoda completă din sursă."
+ ],
+ "canned-asparagus": [
+  "Sparanghel marinat",
+  "10 lb sparanghel, 6 căței mari de usturoi, câte 4½ căni SUA apă și oțet 5%, ½ cană sare pentru conserve, 3 lingurițe semințe de mărar; opțional 6 ardei iuți mici.",
+  "Spălați și scurtați tijele pentru a încăpea în borcane. Puneți un cățel de usturoi în fiecare dintre cele șase borcane pint fierbinți cu gură largă.|Așezați tijele, fierbeți ingredientele rămase, distribuiți ardeii opționali și acoperiți cu marinadă fierbinte, lăsând ½ inch spațiu liber.|Eliminați bulele, ștergeți marginile, puneți capacele și procesați în apă clocotită.",
+  "Pint: 10/15/20 min la altitudini de 0–1000 / 1001–6000 / peste 6000 ft. Verificați etanșeitatea după 12–24 ore; nu modificați proporțiile."
+ ],
+ "canned-dilled-green-beans": [
+  "Fasole verde marinată cu mărar",
+  "4 lb fasole verde păstăi, 8–16 inflorescențe de mărar, ½ cană SUA sare pentru murături, 4 căni oțet 5%, 4 căni apă; opțional 8 căței de usturoi și 1 linguriță fulgi de ardei iute.",
+  "Spălați, tăiați capetele și scurtați păstăile la 4 inch.|Puneți 1–2 inflorescențe de mărar și opțional un cățel de usturoi în fiecare borcan pint steril; așezați păstăile vertical.|Fierbeți apa, oțetul, sarea și fulgii de ardei; turnați marinada lăsând ½ inch spațiu liber, puneți capacele și procesați în apă clocotită.",
+  "Pint: 5/10/15 min la altitudini de 0–1000 / 1001–6000 / peste 6000 ft. Verificați etanșeitatea după 12–24 ore; nu modificați proporțiile."
+ ],
+ "canned-dilled-yellow-beans": [
+  "Fasole galbenă marinată cu mărar",
+  "4 lb fasole galbenă păstăi, 8–16 inflorescențe de mărar, ½ cană SUA sare pentru murături, 4 căni oțet 5%, 4 căni apă; opțional 8 căței de usturoi și 1 linguriță fulgi de ardei iute.",
+  "Spălați, tăiați capetele și scurtați păstăile la 4 inch.|Puneți 1–2 inflorescențe de mărar și opțional un cățel de usturoi în fiecare borcan pint steril; așezați păstăile vertical.|Fierbeți apa, oțetul, sarea și fulgii de ardei; turnați marinada lăsând ½ inch spațiu liber, puneți capacele și procesați în apă clocotită.",
+  "Pint: 5/10/15 min la altitudini de 0–1000 / 1001–6000 / peste 6000 ft. Verificați etanșeitatea după 12–24 ore; nu modificați proporțiile."
+ ],
+ "canned-mixed-pickled-vegetables": [
+  "Asortiment de legume marinate pentru iarnă",
+  "4 lb castraveți, 2 lb cepe mici, 4 căni SUA țelină apio, câte 2 căni morcovi, ardei roșii și conopidă; 5 căni oțet 5%, ¼ cană muștar preparat, ½ cană sare pentru murături, 3½ căni zahăr, 3 linguri semințe de țelină, 2 linguri semințe de muștar, câte ½ linguriță cuișoare și turmeric.",
+  "Pregătiți legumele la dimensiunile din sursă, combinați și răciți acoperite cu gheață 3–4 ore.|Fierbeți oțetul, muștarul, sarea, zahărul și condimentele; scurgeți legumele, adăugați în marinadă și aduceți lent la fierbere.|Separați legumele și păstrați marinada. Umpleți borcane pint sterile sau quart curate cu legume și lichid, lăsând ½ inch spațiu liber.|Puneți capacele și procesați în apă clocotită.",
+  "Pint: 5/10/15 min; quart: 10/15/20 min la altitudini de 0–1000 / 1001–6000 / peste 6000 ft. Verificați etanșeitatea după 12–24 ore; nu modificați proporțiile."
+ ],
+ "canned-three-bean-salad": [
+  "Salată marinată din trei leguminoase",
+  "1½ căni SUA fasole păstăi opărită, 1½ căni fasole roșie conservată și scursă, 1 cană năut conservat și scurs, câte ½ cană ceapă, țelină, ardei verde și oțet 5%, ¼ cană suc de lămâie îmbuteliat, ¾ cană zahăr, ¼ cană ulei, ½ linguriță sare pentru murături, 1¼ căni apă.",
+  "Tăiați păstăile în bucăți de 1–2 inch, opăriți 3 min și răciți; clătiți și scurgeți fasolea roșie.|Fierbeți oțetul, sucul de lămâie, zahărul și apa; luați de pe foc și adăugați uleiul și sarea.|Adăugați legumele și leguminoasele, aduceți la fierbere ușoară; marinați la frigider 12–14 ore, apoi fierbeți din nou.|Umpleți borcanele curate cu legume și lichid fierbinte, lăsând ½ inch spațiu liber; procesați în apă clocotită.",
+  "Half-pint sau pint: 15/20/25 min la altitudini de 0–1000 / 1001–6000 / peste 6000 ft. Verificați etanșeitatea după 12–24 ore; nu modificați proporțiile."
+ ],
+ "crock-cabbage-caraway": [
+  "Varză cu chimen la butoi",
+  "500 g varză, 1 linguriță chimen; 2 lingurițe SUA sare pentru murături, greutate, supapă de fermentare și pH-metru.",
+  "Spălați și tocați fin sau radeți legumele; adăugați sarea și condimentele indicate.|Frământați până apare sucul, presați într-un vas alimentar curat.|Mențineți sub 1–2 inch de saramură cu o greutate; adăugați saramură 2% (20 g sare la un litru de apă) dacă este necesar.|Montați supapa și păstrați la întuneric la 20–22°C, verificând pH-ul și scufundarea. De obicei 3–4 săptămâni: finalizați doar la pH ≤4,6 și după încetarea bulelor.",
+  "Adaptarea recomandărilor generale UMN, netestată separat. Păstrați la frigider la ≤4°C; nu conservați la borcan. Aruncați loturile mucegăite, vâscoase sau cu miros de putrefacție."
+ ],
+ "crock-cabbage-dill": [
+  "Varză cu mărar la butoi",
+  "500 g varză, 1 linguriță semințe de mărar; 2 lingurițe SUA sare pentru murături, greutate, supapă de fermentare și pH-metru.",
+  "Spălați și tocați fin sau radeți legumele; adăugați sarea și condimentele indicate.|Frământați până apare sucul, presați într-un vas alimentar curat.|Mențineți sub 1–2 inch de saramură cu o greutate; adăugați saramură 2% (20 g sare la un litru de apă) dacă este necesar.|Montați supapa și păstrați la întuneric la 20–22°C, verificând pH-ul și scufundarea. De obicei 3–4 săptămâni: finalizați doar la pH ≤4,6 și după încetarea bulelor.",
+  "Adaptarea recomandărilor generale UMN, netestată separat. Păstrați la frigider la ≤4°C; nu conservați la borcan. Aruncați loturile mucegăite, vâscoase sau cu miros de putrefacție."
+ ],
+ "crock-cabbage-juniper": [
+  "Varză cu ienupăr la butoi",
+  "500 g varză, 3 boabe de ienupăr alimentar; 2 lingurițe SUA sare pentru murături, greutate, supapă de fermentare și pH-metru.",
+  "Spălați și tocați fin sau radeți legumele; adăugați sarea și condimentele indicate.|Frământați până apare sucul, presați într-un vas alimentar curat.|Mențineți sub 1–2 inch de saramură cu o greutate; adăugați saramură 2% (20 g sare la un litru de apă) dacă este necesar.|Montați supapa și păstrați la întuneric la 20–22°C, verificând pH-ul și scufundarea. De obicei 3–4 săptămâni: finalizați doar la pH ≤4,6 și după încetarea bulelor.",
+  "Adaptarea recomandărilor generale UMN, netestată separat. Păstrați la frigider la ≤4°C; nu conservați la borcan. Aruncați loturile mucegăite, vâscoase sau cu miros de putrefacție."
+ ],
+ "crock-cabbage-mustard": [
+  "Varză cu muștar la butoi",
+  "500 g varză, 1 linguriță semințe de muștar; 2 lingurițe SUA sare pentru murături, greutate, supapă de fermentare și pH-metru.",
+  "Spălați și tocați fin sau radeți legumele; adăugați sarea și condimentele indicate.|Frământați până apare sucul, presați într-un vas alimentar curat.|Mențineți sub 1–2 inch de saramură cu o greutate; adăugați saramură 2% (20 g sare la un litru de apă) dacă este necesar.|Montați supapa și păstrați la întuneric la 20–22°C, verificând pH-ul și scufundarea. De obicei 3–4 săptămâni: finalizați doar la pH ≤4,6 și după încetarea bulelor.",
+  "Adaptarea recomandărilor generale UMN, netestată separat. Păstrați la frigider la ≤4°C; nu conservați la borcan. Aruncați loturile mucegăite, vâscoase sau cu miros de putrefacție."
+ ],
+ "crock-cabbage-coriander": [
+  "Varză cu coriandru la butoi",
+  "500 g varză, 1 linguriță semințe de coriandru; 2 lingurițe SUA sare pentru murături, greutate, supapă de fermentare și pH-metru.",
+  "Spălați și tocați fin sau radeți legumele; adăugați sarea și condimentele indicate.|Frământați până apare sucul, presați într-un vas alimentar curat.|Mențineți sub 1–2 inch de saramură cu o greutate; adăugați saramură 2% (20 g sare la un litru de apă) dacă este necesar.|Montați supapa și păstrați la întuneric la 20–22°C, verificând pH-ul și scufundarea. De obicei 3–4 săptămâni: finalizați doar la pH ≤4,6 și după încetarea bulelor.",
+  "Adaptarea recomandărilor generale UMN, netestată separat. Păstrați la frigider la ≤4°C; nu conservați la borcan. Aruncați loturile mucegăite, vâscoase sau cu miros de putrefacție."
+ ],
+ "fermented-kohlrabi-carrot": [
+  "Gulie și morcovi fermentați",
+  "300 g gulie, 200 g morcovi; 2 lingurițe SUA sare pentru murături, greutate, supapă de fermentare și pH-metru.",
+  "Spălați și tocați fin sau radeți legumele; adăugați sarea și condimentele indicate.|Frământați până apare sucul, presați într-un vas alimentar curat.|Mențineți sub 1–2 inch de saramură cu o greutate; adăugați saramură 2% (20 g sare la un litru de apă) dacă este necesar.|Montați supapa și păstrați la întuneric la 20–22°C, verificând pH-ul și scufundarea. De obicei 3–4 săptămâni: finalizați doar la pH ≤4,6 și după încetarea bulelor.",
+  "Adaptarea recomandărilor generale UMN, netestată separat. Păstrați la frigider la ≤4°C; nu conservați la borcan. Aruncați loturile mucegăite, vâscoase sau cu miros de putrefacție."
+ ],
+ "fermented-red-cabbage-beet": [
+  "Varză roșie fermentată cu sfeclă",
+  "450 g varză roșie, 50 g sfeclă; 2 lingurițe SUA sare pentru murături, greutate, supapă de fermentare și pH-metru.",
+  "Spălați și tocați fin sau radeți legumele; adăugați sarea și condimentele indicate.|Frământați până apare sucul, presați într-un vas alimentar curat.|Mențineți sub 1–2 inch de saramură cu o greutate; adăugați saramură 2% (20 g sare la un litru de apă) dacă este necesar.|Montați supapa și păstrați la întuneric la 20–22°C, verificând pH-ul și scufundarea. De obicei 3–4 săptămâni: finalizați doar la pH ≤4,6 și după încetarea bulelor.",
+  "Adaptarea recomandărilor generale UMN, netestată separat. Păstrați la frigider la ≤4°C; nu conservați la borcan. Aruncați loturile mucegăite, vâscoase sau cu miros de putrefacție."
+ ],
+ "fermented-carrot-ginger": [
+  "Morcovi fermentați cu ghimbir",
+  "495 g morcovi, 5 g ghimbir; 2 lingurițe SUA sare pentru murături, greutate, supapă de fermentare și pH-metru.",
+  "Spălați și tocați fin sau radeți legumele; adăugați sarea și condimentele indicate.|Frământați până apare sucul, presați într-un vas alimentar curat.|Mențineți sub 1–2 inch de saramură cu o greutate; adăugați saramură 2% (20 g sare la un litru de apă) dacă este necesar.|Montați supapa și păstrați la întuneric la 20–22°C, verificând pH-ul și scufundarea. De obicei 3–4 săptămâni: finalizați doar la pH ≤4,6 și după încetarea bulelor.",
+  "Adaptarea recomandărilor generale UMN, netestată separat. Păstrați la frigider la ≤4°C; nu conservați la borcan. Aruncați loturile mucegăite, vâscoase sau cu miros de putrefacție."
+ ],
+ "fermented-cabbage-radish": [
+  "Varză fermentată cu ridichi",
+  "400 g varză, 100 g ridichi; 2 lingurițe SUA sare pentru murături, greutate, supapă de fermentare și pH-metru.",
+  "Spălați și tocați fin sau radeți legumele; adăugați sarea și condimentele indicate.|Frământați până apare sucul, presați într-un vas alimentar curat.|Mențineți sub 1–2 inch de saramură cu o greutate; adăugați saramură 2% (20 g sare la un litru de apă) dacă este necesar.|Montați supapa și păstrați la întuneric la 20–22°C, verificând pH-ul și scufundarea. De obicei 3–4 săptămâni: finalizați doar la pH ≤4,6 și după încetarea bulelor.",
+  "Adaptarea recomandărilor generale UMN, netestată separat. Păstrați la frigider la ≤4°C; nu conservați la borcan. Aruncați loturile mucegăite, vâscoase sau cu miros de putrefacție."
+ ],
+ "redcurrant-juice-wine": [
+  "Vin din suc de coacăze roșii",
+  "4 l suc de coacăze roșii pasteurizat fără conservanți; drojdie de vin și nutrient conform instrucțiunilor; zahăr după densimetru.",
+  "Igienizați echipamentul, verificați aciditatea și densitatea; ajustați conform sursei, urmărind SG 1,085–1,090.|Adăugați drojdia și nutrientul, montați supapa de fermentare.|Monitorizați densitatea și temperatura specifică drojdiei; transferați conform sursei.|După confirmarea finalizării fermentației, trageți de pe sediment și maturați până la limpezire.",
+  "Doar pentru adulți. Adaptarea metodei generale, netestată separat. Îmbuteliați doar după confirmarea finalizării fermentației; nu închideți ermetic fermentația activă."
+ ],
+ "gooseberry-juice-wine": [
+  "Vin din suc de agrișe",
+  "4 l suc de agrișe pasteurizat fără conservanți; drojdie de vin și nutrient conform instrucțiunilor; zahăr după densimetru.",
+  "Igienizați echipamentul, verificați aciditatea și densitatea; ajustați conform sursei, urmărind SG 1,085–1,090.|Adăugați drojdia și nutrientul, montați supapa de fermentare.|Monitorizați densitatea și temperatura specifică drojdiei; transferați conform sursei.|După confirmarea finalizării fermentației, trageți de pe sediment și maturați până la limpezire.",
+  "Doar pentru adulți. Adaptarea metodei generale, netestată separat. Îmbuteliați doar după confirmarea finalizării fermentației; nu închideți ermetic fermentația activă."
+ ],
+ "pineapple-juice-wine": [
+  "Vin din suc de ananas",
+  "4 l suc de ananas pasteurizat fără conservanți; drojdie de vin și nutrient conform instrucțiunilor; zahăr după densimetru.",
+  "Igienizați echipamentul, verificați aciditatea și densitatea; ajustați conform sursei, urmărind SG 1,085–1,090.|Adăugați drojdia și nutrientul, montați supapa de fermentare.|Monitorizați densitatea și temperatura specifică drojdiei; transferați conform sursei.|După confirmarea finalizării fermentației, trageți de pe sediment și maturați până la limpezire.",
+  "Doar pentru adulți. Adaptarea metodei generale, netestată separat. Îmbuteliați doar după confirmarea finalizării fermentației; nu închideți ermetic fermentația activă."
+ ],
+ "traditional-still-mead": [
+  "Hidromel tradițional necarbogazos",
+  "14 lb miere, 4 galoane SUA apă, două plicuri de 5 g drojdie Champagne, ½ linguriță nutrient pentru drojdie (sau doza produsului).",
+  "Amestecați mierea și apa, mențineți la 71°C timp de 20 min; răciți la temperatura de adăugare a drojdiei.|Igienizați fermentatorul, adăugați nutrientul și drojdia pregătită; montați supapa și monitorizați densitatea.|Trageți de pe sediment după nevoie; după fermentare limpeziți și maturați 3–4 luni.|Îmbuteliați doar după confirmarea finalizării; nu adăugați zahăr pentru carbonatare.",
+  "Doar pentru adulți. Nu închideți ermetic fermentația activă; alcoolul depinde de densitatea inițială și finală."
+ ],
+ "kombucha-ginger-serving": [
+  "Kombucha cu ghimbir",
+  "250 ml kombucha gata preparată și răcită, 5 g ghimbir proaspăt, 1 linguriță miere, gheață.",
+  "Spălați ingredientele proaspete, tocați sau zdrobiți.|Amestecați cu kombucha gata preparată într-un pahar curat.|Serviți cu gheață. Nu lăsați pentru fermentare secundară.",
+  "Consumați imediat sau păstrați la frigider la ≤4°C maximum 2 zile. Poate conține alcool; nu închideți ermetic pentru carbonatare."
+ ],
+ "kombucha-strawberry-basil": [
+  "Kombucha cu căpșuni și busuioc",
+  "250 ml kombucha gata preparată și răcită, 50 g căpșuni, 3 frunze de busuioc, gheață.",
+  "Spălați ingredientele proaspete, tocați sau zdrobiți.|Amestecați cu kombucha gata preparată într-un pahar curat.|Serviți cu gheață. Nu lăsați pentru fermentare secundară.",
+  "Consumați imediat sau păstrați la frigider la ≤4°C maximum 2 zile. Poate conține alcool; nu închideți ermetic pentru carbonatare."
+ ],
+ "green-tomato-relish": [
+  "Relish de gogonele",
+  "10 lb gogonele, câte 1½ lb ardei dulci roșii și verzi, 2 lb ceapă, ½ cană SUA sare pentru murături, 4 căni apă, 4 căni zahăr, 4 căni oțet 5%, ⅓ cană muștar galben preparat, 2 linguri amidon de porumb.",
+  "Tocați legumele; acoperiți cu sare dizolvată în apă.|Aduceți la fierbere, fierbeți 5 min și scurgeți.|Adăugați ingredientele rămase și fierbeți ușor 5 min.|Umpleți borcanele pint sterile, lăsând ½ inch spațiu liber.|Puneți capacele și procesați în baie de apă clocotită.",
+  "Pint: 5/10/15 min la altitudini de 0–1000 / 1001–6000 / peste 6000 ft. Citiți rețeta completă din sursă înainte de preparare; nu modificați proporțiile. Verificați etanșeitatea."
+ ],
+ "cucumber-relish": [
+  "Relish de castraveți",
+  "12 căni SUA castraveți tocați, câte 3 căni ardei dulci roșii și verzi, 1 cană ceapă, ¾ cană sare pentru murături, 4 căni gheață, 8 căni apă, 2 căni zahăr, câte 4 lingurițe semințe de muștar, turmeric, ienibahar și cuișoare, 6 căni oțet alb 5%.",
+  "Înmuiați legumele cu apă, sare și gheață 4 ore; scurgeți, acoperiți cu apă proaspătă cu gheață încă o oră și scurgeți din nou.|Fierbeți oțetul și zahărul cu condimentele într-un săculeț; turnați peste legume și țineți la frigider 24 ore.|Fierbeți din nou și umpleți borcanele curate la cald, lăsând ½ inch spațiu liber.|Puneți capacele și procesați în baie de apă clocotită.",
+  "Half-pint/pint: 10/15/20 min la altitudini de 0–1000 / 1001–6000 / peste 6000 ft. Citiți rețeta completă din sursă înainte de preparare; nu modificați proporțiile. Verificați etanșeitatea."
+ ],
+ "corn-relish": [
+  "Relish marinat de porumb",
+  "10 căni SUA boabe de porumb, câte 2½ căni ardei roșii, ardei verzi și țelină, 1¼ căni ceapă, 1¾ căni zahăr, 5 căni oțet 5%, 2½ linguri sare pentru murături, 2½ lingurițe semințe de țelină, 2½ linguri muștar uscat, 1¼ lingurițe turmeric.",
+  "Fierbeți știuleții 5 min, răciți și desprindeți boabele.|Fierbeți legumele tocate, cu excepția porumbului, cu oțetul, zahărul, sarea și semințele de țelină 5 min.|Amestecați muștarul și turmericul în ½ cană de amestec fierbinte, adăugați înapoi cu porumbul și fierbeți 5 min.|Umpleți la cald, lăsând ½ inch spațiu liber.|Puneți capacele și procesați în baie de apă clocotită.",
+  "Half-pint/pint: 15/20/25 min la altitudini de 0–1000 / 1001–6000 / peste 6000 ft. Citiți rețeta completă din sursă înainte de preparare; nu modificați proporțiile. Verificați etanșeitatea."
+ ],
+ "sweet-green-tomatoes": [
+  "Gogonele dulci-acrișoare",
+  "10–11 lb gogonele (16 căni SUA feliate), 2 căni ceapă feliată, ¼ cană sare pentru murături, 3 căni zahăr brun, 4 căni oțet 5%, câte 1 lingură semințe de muștar, ienibahar, semințe de țelină și cuișoare.",
+  "Feliați roșiile și ceapa; sărați 4–6 ore și scurgeți.|Dizolvați zahărul în oțet, adăugați condimentele în săculeț și legumele; adăugați doar cantitatea minimă de apă pentru acoperire dacă este necesar.|Fierbeți 30 min până roșiile devin translucide; scoateți condimentele.|Umpleți cu roșii și marinadă fierbinți, lăsând ½ inch spațiu liber.|Puneți capacele și procesați în baie de apă clocotită.",
+  "Pint: 10/15/20; quart: 15/20/25 min la altitudini de 0–1000 / 1001–6000 / peste 6000 ft. Citiți rețeta completă din sursă înainte de preparare; nu modificați proporțiile. Verificați etanșeitatea."
+ ],
+ "crock-garlic-dill": [
+  "Castraveți murați cu usturoi și mărar",
+  "Pentru un vas de 1 galon SUA: 4 lb castraveți, 8 căni apă, ½ cană sare pentru murături, ¼ cană oțet 5%, 2 linguri semințe de mărar, 2 căței de usturoi.",
+  "Spălați castraveții, tăiați 1/16 inch de la capătul floral.|Așezați jumătate din mărar, castraveții și restul condimentelor.|Dizolvați sarea în apă și oțet; acoperiți cu saramură și greutate alimentară.|Fermentați la 21–24°C timp de 3–4 săptămâni, verificând de câteva ori pe săptămână.",
+  "Variantă cu condimente opționale din sursă. Nu modificați saramura. Păstrați murăturile gata preparate la frigider; aruncați exemplarele moi, vâscoase sau urât mirositoare."
+ ],
+ "crock-garlic-hot-dill": [
+  "Castraveți murați cu usturoi și ardei iute",
+  "Pentru un vas de 1 galon SUA: 4 lb castraveți, 8 căni apă, ½ cană sare pentru murături, ¼ cană oțet 5%, 2 linguri semințe de mărar, 2 căței de usturoi, 2 ardei iuți uscați.",
+  "Spălați castraveții, tăiați 1/16 inch de la capătul floral.|Așezați jumătate din mărar, castraveții și restul condimentelor.|Dizolvați sarea în apă și oțet; acoperiți cu saramură și greutate alimentară.|Fermentați la 21–24°C timp de 3–4 săptămâni, verificând de câteva ori pe săptămână.",
+  "Variantă cu condimente opționale din sursă. Nu modificați saramura. Păstrați murăturile gata preparate la frigider; aruncați exemplarele moi, vâscoase sau urât mirositoare."
+ ],
+ "crock-garlic-spiced-dill": [
+  "Castraveți murați cu usturoi și condimente",
+  "Pentru un vas de 1 galon SUA: 4 lb castraveți, 8 căni apă, ½ cană sare pentru murături, ¼ cană oțet 5%, 2 linguri semințe de mărar, 2 căței de usturoi, 2 lingurițe condimente întregi pentru murături.",
+  "Spălați castraveții, tăiați 1/16 inch de la capătul floral.|Așezați jumătate din mărar, castraveții și restul condimentelor.|Dizolvați sarea în apă și oțet; acoperiți cu saramură și greutate alimentară.|Fermentați la 21–24°C timp de 3–4 săptămâni, verificând de câteva ori pe săptămână.",
+  "Variantă cu condimente opționale din sursă. Nu modificați saramura. Păstrați murăturile gata preparate la frigider; aruncați exemplarele moi, vâscoase sau urât mirositoare."
+ ],
+ "crock-hot-spiced-dill": [
+  "Castraveți murați cu ardei iute și condimente",
+  "Pentru un vas de 1 galon SUA: 4 lb castraveți, 8 căni apă, ½ cană sare pentru murături, ¼ cană oțet 5%, 2 linguri semințe de mărar, 2 ardei iuți uscați, 2 lingurițe condimente întregi pentru murături.",
+  "Spălați castraveții, tăiați 1/16 inch de la capătul floral.|Așezați jumătate din mărar, castraveții și restul condimentelor.|Dizolvați sarea în apă și oțet; acoperiți cu saramură și greutate alimentară.|Fermentați la 21–24°C timp de 3–4 săptămâni, verificând de câteva ori pe săptămână.",
+  "Variantă cu condimente opționale din sursă. Nu modificați saramura. Păstrați murăturile gata preparate la frigider; aruncați exemplarele moi, vâscoase sau urât mirositoare."
+ ],
+ "crock-full-spice-dill": [
+  "Castraveți murați cu trei adaosuri aromate",
+  "Pentru un vas de 1 galon SUA: 4 lb castraveți, 8 căni apă, ½ cană sare pentru murături, ¼ cană oțet 5%, 2 linguri semințe de mărar, 2 căței de usturoi, 2 ardei iuți uscați, 2 lingurițe condimente întregi pentru murături.",
+  "Spălați castraveții, tăiați 1/16 inch de la capătul floral.|Așezați jumătate din mărar, castraveții și restul condimentelor.|Dizolvați sarea în apă și oțet; acoperiți cu saramură și greutate alimentară.|Fermentați la 21–24°C timp de 3–4 săptămâni, verificând de câteva ori pe săptămână.",
+  "Variantă cu condimente opționale din sursă. Nu modificați saramura. Păstrați murăturile gata preparate la frigider; aruncați exemplarele moi, vâscoase sau urât mirositoare."
+ ],
+ "fermented-cabbage-fennel": [
+  "Varză fermentată cu fenicul",
+  "2 kg varză, 270 g fenicul; 3 linguri SUA sare pentru murături, supapă de fermentare, greutate și pH-metru.",
+  "Spălați și tocați fin ingredientele.|Frământați cu sare până apare sucul; presați în vas alimentar curat.|Mențineți sub saramură cu o greutate, adăugați saramură 2% dacă este necesar. Montați supapa și mențineți la 20–22°C.|Monitorizați pH-ul și scufundarea; de obicei 3–4 săptămâni. Răciți când nu mai apar bule și pH ≤4,6.",
+  "Adaptare a metodei generale, netestată separat; pentru o formulă validată folosiți rețetele testate din sursă. Nu conservați la borcan; păstrați la ≤4°C. Aruncați loturile alterate."
+ ],
+ "fermented-cabbage-daikon": [
+  "Varză fermentată cu daikon",
+  "2 kg varză, 270 g daikon; 3 linguri SUA sare pentru murături, supapă de fermentare, greutate și pH-metru.",
+  "Spălați și tocați fin ingredientele.|Frământați cu sare până apare sucul; presați în vas alimentar curat.|Mențineți sub saramură cu o greutate, adăugați saramură 2% dacă este necesar. Montați supapa și mențineți la 20–22°C.|Monitorizați pH-ul și scufundarea; de obicei 3–4 săptămâni. Răciți când nu mai apar bule și pH ≤4,6.",
+  "Adaptare a metodei generale, netestată separat; pentru o formulă validată folosiți rețetele testate din sursă. Nu conservați la borcan; păstrați la ≤4°C. Aruncați loturile alterate."
+ ],
+ "fermented-carrot-beet": [
+  "Morcovi fermentați cu sfeclă",
+  "1,8 kg morcovi, 470 g sfeclă; 3 linguri SUA sare pentru murături, supapă de fermentare, greutate și pH-metru.",
+  "Spălați și tocați fin ingredientele.|Frământați cu sare până apare sucul; presați în vas alimentar curat.|Mențineți sub saramură cu o greutate, adăugați saramură 2% dacă este necesar. Montați supapa și mențineți la 20–22°C.|Monitorizați pH-ul și scufundarea; de obicei 3–4 săptămâni. Răciți când nu mai apar bule și pH ≤4,6.",
+  "Adaptare a metodei generale, netestată separat; pentru o formulă validată folosiți rețetele testate din sursă. Nu conservați la borcan; păstrați la ≤4°C. Aruncați loturile alterate."
+ ],
+ "fermented-red-cabbage-apple": [
+  "Varză roșie fermentată cu mere",
+  "2 kg varză roșie, 270 g mere fără cotor; 3 linguri SUA sare pentru murături, supapă de fermentare, greutate și pH-metru.",
+  "Spălați și tocați fin ingredientele.|Frământați cu sare până apare sucul; presați în vas alimentar curat.|Mențineți sub saramură cu o greutate, adăugați saramură 2% dacă este necesar. Montați supapa și mențineți la 20–22°C.|Monitorizați pH-ul și scufundarea; de obicei 3–4 săptămâni. Răciți când nu mai apar bule și pH ≤4,6.",
+  "Adaptare a metodei generale, netestată separat; pentru o formulă validată folosiți rețetele testate din sursă. Nu conservați la borcan; păstrați la ≤4°C. Aruncați loturile alterate."
+ ],
+ "pomegranate-juice-wine": [
+  "Vin din suc de rodii",
+  "4 l suc de rodii pasteurizat fără conservanți; drojdie de vin și nutrient conform instrucțiunilor; zahăr după densimetru.",
+  "Igienizați echipamentul; măsurați densitatea și aciditatea și ajustați conform sursei.|Adăugați drojdia și nutrientul; montați supapa de fermentare.|Monitorizați densitatea și temperatura specifică drojdiei; transferați conform sursei.|După confirmarea finalizării fermentației, trageți de pe sediment și maturați până la limpezire.",
+  "Doar pentru adulți. Adaptarea metodei generale, netestată separat. Îmbuteliați doar după confirmarea finalizării fermentației; nu închideți ermetic fermentația activă."
+ ],
+ "quince-juice-wine": [
+  "Vin din suc de gutui",
+  "4 l suc de gutui pasteurizat fără conservanți; drojdie de vin și nutrient conform instrucțiunilor; zahăr după densimetru.",
+  "Igienizați echipamentul; măsurați densitatea și aciditatea și ajustați conform sursei.|Adăugați drojdia și nutrientul; montați supapa de fermentare.|Monitorizați densitatea și temperatura specifică drojdiei; transferați conform sursei.|După confirmarea finalizării fermentației, trageți de pe sediment și maturați până la limpezire.",
+  "Doar pentru adulți. Adaptarea metodei generale, netestată separat. Îmbuteliați doar după confirmarea finalizării fermentației; nu închideți ermetic fermentația activă."
+ ],
+ "mulberry-juice-wine": [
+  "Vin din suc de dude",
+  "4 l suc de dude pasteurizat fără conservanți; drojdie de vin și nutrient conform instrucțiunilor; zahăr după densimetru.",
+  "Igienizați echipamentul; măsurați densitatea și aciditatea și ajustați conform sursei.|Adăugați drojdia și nutrientul; montați supapa de fermentare.|Monitorizați densitatea și temperatura specifică drojdiei; transferați conform sursei.|După confirmarea finalizării fermentației, trageți de pe sediment și maturați până la limpezire.",
+  "Doar pentru adulți. Adaptarea metodei generale, netestată separat. Îmbuteliați doar după confirmarea finalizării fermentației; nu închideți ermetic fermentația activă."
+ ],
+ "milk-kefir": [
+  "Chefir de lapte de casă",
+  "2 căni SUA lapte pasteurizat (nu UHT), 2 linguri granule active de chefir de lapte.",
+  "Spălați mâinile și igienizați echipamentul.|Amestecați granulele cu laptele într-un borcan curat; acoperiți cu o țesătură curată.|Păstrați la întuneric la 18–29°C timp de 18–24 ore; verificați pH 4,0–4,5.|Strecurați într-un recipient curat și răciți imediat.",
+  "Păstrați la ≤4°C; consumați în 3 zile. Aruncați dacă aciditatea țintă nu este atinsă în 24 ore sau apare mucegai."
+ ],
+ "kvass-mint-serving": [
+  "Cvas de pâine cu mentă",
+  "250 ml cvas de pâine gata preparat, 3 frunze de mentă, 10 ml suc de lămâie.",
+  "Pregătiți adaosurile și spălați ingredientele proaspete.|Amestecați cu băutura gata preparată și răcită.|Serviți imediat; nu lăsați pentru fermentare secundară.",
+  "Rețetă de servire, nu de preparare a culturii starter. Nu închideți ermetic pentru carbonatare; poate conține alcool. Păstrați la frigider la ≤4°C maximum 24 ore."
+ ],
+ "kefir-berry-serving": [
+  "Chefir cu fructe de pădure",
+  "250 ml chefir gata preparat, 50 g fructe de pădure spălate.",
+  "Pregătiți adaosurile și spălați ingredientele proaspete.|Amestecați cu băutura gata preparată și răcită.|Serviți imediat; nu lăsați pentru fermentare secundară.",
+  "Rețetă de servire, nu de preparare a culturii starter. Nu închideți ermetic pentru carbonatare; poate conține alcool. Păstrați la frigider la ≤4°C maximum 24 ore."
+ ],
+ "kombucha-lemon-serving": [
+  "Kombucha cu lămâie",
+  "250 ml kombucha gata preparată, 10 ml suc de lămâie, 2 frunze de mentă.",
+  "Pregătiți adaosurile și spălați ingredientele proaspete.|Amestecați cu băutura gata preparată și răcită.|Serviți imediat; nu lăsați pentru fermentare secundară.",
+  "Rețetă de servire, nu de preparare a culturii starter. Nu închideți ermetic pentru carbonatare; poate conține alcool. Păstrați la frigider la ≤4°C maximum 24 ore."
  ]
 };
