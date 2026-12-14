@@ -1,0 +1,28 @@
+(()=>{'use strict';
+const palettes={"sun":["☀️","Sun Classic","#160c09","#241a15","#1d1511","#38281e","#ad895a","#ebc987","#fff1db","#decbb6","#eac27f","#22170b","#322417"],"emerald":["💚","Emerald","#081b15","#142b21","#10241c","#214334","#69a98a","#a7e3bd","#ecfff3","#c5dfce","#a7e3bd","#10241c","#183c2b"],"ruby":["❤️","Ruby","#210d12","#321820","#281219","#522731","#c77f8b","#ffb8c1","#fff0f2","#ecc5cc","#f0a1aa","#2c1118","#491f29"],"sapphire":["💙","Sapphire","#0c1627","#172941","#122138","#2b4566","#759fd4","#b1d1ff","#edf5ff","#c3d5ef","#a7caff","#142338","#203b60"],"amethyst":["💜","Amethyst","#1b1027","#2b1c39","#23162f","#49315e","#b08cd7","#dfc0ff","#faf0ff","#e2cdef","#cfa8fa","#281735","#3a2552"],"ocean":["🩵","Ocean","#082124","#123034","#0c282c","#245259","#68b8c0","#a2e9ea","#ebffff","#c0e3e4","#a0e2e4","#102e31","#1b4449"],"rose":["🩷","Rose","#27131c","#39202b","#301923","#5d3546","#cf91a8","#ffcbda","#fff0f5","#edcbd8","#f4b9cc","#351923","#4d2638"],"onyx":["🖤","Onyx","#101012","#202023","#18181b","#333337","#bba267","#f2d89c","#f8f2e8","#dcd0b7","#f1d08c","#202023","#29292d"]},locales='en ru uk pl ro de fr es it pt nl cs sk hu bg sr hr el tr sv da nb fi et lv lt ka hy az ar he fa zh ja ko hi id vi th kk'.split(' ');
+const words={"style":"Style|Стиль|Стиль|Styl|Stil|Stil|Style|Estilo|Stile|Estilo|Stijl|Styl|Štýl|Stílus|Стил|Стил|Stil|Στυλ|Stil|Stil|Stil|Stil|Tyyli|Stiil|Stils|Stilius|სტილი|Ոճ|Üslub|النمط|סגנון|سبک|风格|スタイル|스타일|शैली|Gaya|Phong cách|สไตล์|Стиль","free":"All styles are free|Все стили бесплатные|Усі стилі безкоштовні|Wszystkie style są bezpłatne|Toate stilurile sunt gratuite|Alle Stile sind kostenlos|Tous les styles sont gratuits|Todos los estilos son gratis|Tutti gli stili sono gratuiti|Todos os estilos são gratuitos|Alle stijlen zijn gratis|Všechny styly jsou zdarma|Všetky štýly sú zdarma|Minden stílus ingyenes|Всички стилове са безплатни|Сви стилови су бесплатни|Svi stilovi su besplatni|Όλα τα στυλ είναι δωρεάν|Tüm stiller ücretsiz|Alla stilar är gratis|Alle stilarter er gratis|Alle stiler er gratis|Kaikki tyylit ovat ilmaisia|Kõik stiilid on tasuta|Visi stili ir bez maksas|Visi stiliai nemokami|ყველა სტილი უფასოა|Բոլոր ոճերն անվճար են|Bütün üslublar pulsuzdur|جميع الأنماط مجانية|כל הסגנונות בחינם|همه سبک‌ها رایگان هستند|所有风格均免费|すべてのスタイルは無料です|모든 스타일은 무료입니다|सभी शैलियाँ निःशुल्क हैं|Semua gaya gratis|Tất cả phong cách đều miễn phí|ทุกสไตล์ฟรี|Барлық стильдер тегін","telegram":"Culinary section|Кулинарный раздел|Кулінарний розділ|Dział kulinarny|Secțiunea culinară|Kulinarik-Bereich|Rubrique culinaire|Sección de cocina|Sezione culinaria|Secção de culinária|Culinair gedeelte|Kulinářská sekce|Kulinárska sekcia|Kulináris részleg|Кулинарен раздел|Кулинарски одељак|Kulinarski odjeljak|Ενότητα μαγειρικής|Yemek bölümü|Matlagningsavdelning|Madlavningssektion|Matlagingsseksjon|Ruokaosio|Kokandusjaotis|Kulinārijas sadaļa|Kulinarijos skiltis|კულინარიული განყოფილება|Խոհարարական բաժին|Kulinariya bölməsi|قسم الطبخ|מדור קולינריה|بخش آشپزی|烹饪专区|料理コーナー|요리 섹션|पाक-कला अनुभाग|Bagian kuliner|Chuyên mục ẩm thực|หมวดอาหาร|Аспаздық бөлім"};
+const root=document.documentElement,storage='sunlight.culinary.mealTheme',by=id=>document.getElementById(id);
+function read(){try{return localStorage.getItem(storage)}catch{return null}}
+function valid(k){return Object.prototype.hasOwnProperty.call(palettes,k)?k:'sun'}
+let selected=valid(read());root.dataset.mealTheme=selected;
+window.SunlightMealTheme={get:()=>{const p=palettes[selected];return {bg:p[2],surface:p[3],surface2:p[4],control:p[5],border:p[6],accent:p[7],text:p[8],muted:p[9],primary:p[10],ink:p[11],hero:p[12]}}};
+function init(){
+ const toggle=by('mealThemeToggle'),panel=by('mealThemePanel'),choices=by('mealThemeChoices'),lang=by('lang');
+ if(!toggle||!panel||!choices||!lang)return;
+ const tr=k=>words[k].split('|')[Math.max(0,locales.indexOf(lang.value))];
+ const buttons=[];
+ for(const [key,p] of Object.entries(palettes)){
+  const b=document.createElement('button');b.type='button';b.className='meal-theme-choice';
+  b.style.setProperty('--swatch-bg',p[3]);b.style.setProperty('--swatch-border',p[6]);b.style.setProperty('--swatch-text',p[7]);
+  const name=document.createElement('span');name.textContent=p[0]+' '+p[1];const tick=document.createElement('span');tick.className='meal-theme-tick';tick.textContent='✓';tick.setAttribute('aria-hidden','true');b.append(name,tick);buttons.push([key,b]);choices.append(b);
+  b.addEventListener('click',()=>{selected=key;root.dataset.mealTheme=key;try{localStorage.setItem(storage,key)}catch{}sync();show(false);toggle.focus()});
+ }
+ function sync(){by('mealThemeLabel').textContent=tr('style');by('mealThemeFree').textContent=tr('free');by('mealTelegramLabel').textContent='Telegram · '+tr('telegram');toggle.title=tr('style')+': '+palettes[selected][1];toggle.setAttribute('aria-label',toggle.title);buttons.forEach(([k,b])=>b.setAttribute('aria-pressed',String(k===selected)))}
+ function show(open){panel.hidden=!open;toggle.setAttribute('aria-expanded',String(open))}
+ toggle.addEventListener('click',()=>show(panel.hidden));lang.addEventListener('change',sync);
+ document.addEventListener('click',e=>{if(!panel.hidden&&!panel.contains(e.target)&&!toggle.contains(e.target))show(false)});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!panel.hidden){show(false);toggle.focus()}});
+ sync();show(false);
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
+})();
