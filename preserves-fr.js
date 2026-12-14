@@ -1,4 +1,4 @@
-/* French translation in progress: 44/200. */
+/* French translation: 88/200. */
 window.SUNLIGHT_PRESERVES_FR={
  "canned-dill": [
   "Cornichons à l'aneth en conserve",
@@ -263,5 +263,269 @@ window.SUNLIGHT_PRESERVES_FR={
   "Environ 2½ lb de pêches à chair jaune par quart ; eau ou jus de pommes. Ne pas utiliser de pêches à chair blanche.",
   "Ébouillanter 30–60 s, refroidir, peler et dénoyauter.|Trancher et prétraiter contre le brunissement selon la source.|Porter les fruits à ébullition dans l'eau ou le jus ; remplir à chaud avec ½ pouce d'espace libre.|Traiter à l'eau bouillante.",
   "Pint : 20/25/30/35 min ; quart : 25/30/35/40 min aux altitudes de 0–1000 / 1001–3000 / 3001–6000 / plus de 6000 pieds. Vérifier les joints."
+ ],
+ "canned-plums": [
+  "Prunes en conserve",
+  "2 lb de prunes par quart ; eau pour couvrir.",
+  "Laver ; couper en deux et dénoyauter les prunes à noyau libre.|Faire bouillir dans l'eau 2 min, couvrir et laisser reposer 20–30 min.|Mettre les fruits et le liquide chauds dans les bocaux chauds ; laisser ½ pouce d'espace libre, chasser les bulles, essuyer les bords et poser les couvercles.|Traiter à l'eau bouillante selon le tableau.",
+  "Remplissage à chaud : pint 20/25/30/35 min ; quart 25/30/35/40 min aux altitudes de 0–1000 / 1001–3000 / 3001–6000 / plus de 6000 pieds. Chronométrer dès la reprise de l'ébullition. Vérifier les joints après 12–24 h."
+ ],
+ "canned-cherries": [
+  "Cerises en conserve",
+  "2½ lb de cerises par quart ; ½ tasse d'eau par quart de fruits égouttés ; acide ascorbique selon la source.",
+  "Laver, équeuter, dénoyauter et prétraiter contre le brunissement.|Ajouter l'eau et porter à ébullition.|Mettre les fruits et le liquide chauds dans les bocaux chauds ; laisser ½ pouce d'espace libre, chasser les bulles, essuyer les bords et poser les couvercles.|Traiter à l'eau bouillante selon le tableau.",
+  "Remplissage à chaud : pint 15/20/20/25 min ; quart 20/25/30/35 min aux altitudes de 0–1000 / 1001–3000 / 3001–6000 / plus de 6000 pieds. Chronométrer dès la reprise de l'ébullition. Vérifier les joints après 12–24 h."
+ ],
+ "canned-pears": [
+  "Poires européennes en conserve",
+  "2½ lb de poires européennes par quart ; eau ou jus de pommes, acide ascorbique selon la source. Pas de poires asiatiques.",
+  "Peler, couper en deux, retirer le cœur et prétraiter contre le brunissement.|Faire bouillir les fruits dans le liquide 5 min.|Mettre les fruits et le liquide chauds dans les bocaux chauds ; laisser ½ pouce d'espace libre, chasser les bulles, essuyer les bords et poser les couvercles.|Traiter à l'eau bouillante selon le tableau.",
+  "Remplissage à chaud : pint 20/25/30/35 min ; quart 25/30/35/40 min aux altitudes de 0–1000 / 1001–3000 / 3001–6000 / plus de 6000 pieds. Chronométrer dès la reprise de l'ébullition. Vérifier les joints après 12–24 h."
+ ],
+ "canned-plum-preserves": [
+  "Confiture de prunes en conserve",
+  "5 tasses US de prunes acidulées dénoyautées (environ 2½ lb), 4 tasses de sucre, 1 tasse d'eau.",
+  "Stériliser les bocaux.|Mélanger les ingrédients et chauffer jusqu'à dissolution du sucre.|Faire bouillir environ 15 min en remuant, presque jusqu'à gélification.|Remplir les bocaux chauds en laissant ¼ pouce d'espace libre, essuyer les bords, poser les couvercles et traiter à l'eau bouillante.",
+  "Half-pint ou pint : 5/10/15 min aux altitudes de 0–1000 / 1001–6000 / plus de 6000 pieds. Ne pas réduire le sucre. Réfrigérer après ouverture."
+ ],
+ "roasted-pepper-sauce": [
+  "Sauce aux poivrons grillés",
+  "400 g de poivrons, 15 ml de jus de citron, 15 ml d'huile, 3 g de sel.",
+  "Rôtir les poivrons à 220 °C jusqu'à tendreté (25–35 min).|Peler et épépiner.|Mixer avec le reste des ingrédients.",
+  "Réfrigérer rapidement à ≤4 °C dans les 2 h ; utiliser sous 2 jours ou congeler. Ne pas mettre en conserve."
+ ],
+ "cranberry-sauce": [
+  "Sauce aux canneberges",
+  "300 g de canneberges, 100 ml d'eau, 80 g de sucre, 2 g de zeste d'orange.",
+  "Rincer les baies.|Porter l'eau et le sucre à ébullition, ajouter les baies.|Mijoter 10–15 min, ajouter le zeste.",
+  "Réfrigérer rapidement à ≤4 °C dans les 2 h ; utiliser sous 2 jours ou congeler. Ne pas mettre en conserve."
+ ],
+ "mango-chutney": [
+  "Chutney de mangue",
+  "400 g de mangue, 60 g d'oignon, 60 ml de vinaigre à 5 %, 40 g de sucre, 5 g de gingembre.",
+  "Peler et hacher la mangue et l'oignon.|Mélanger tous les ingrédients.|Mijoter 25 min jusqu'à épaississement.",
+  "Réfrigérer rapidement à ≤4 °C dans les 2 h ; utiliser sous 2 jours ou congeler. Ne pas mettre en conserve."
+ ],
+ "homemade-ketchup": [
+  "Ketchup réfrigéré",
+  "600 g de tomates, 60 g d'oignon, 30 ml de vinaigre à 5 %, 15 g de sucre, 4 g de sel.",
+  "Hacher les tomates et l'oignon.|Mijoter 25 min ; mixer.|Ajouter le reste des ingrédients et mijoter jusqu'à épaississement.",
+  "Réfrigérer rapidement à ≤4 °C dans les 2 h ; utiliser sous 2 jours ou congeler. Ne pas mettre en conserve."
+ ],
+ "eggplant-spread": [
+  "Tartinade d'aubergine rôtie",
+  "500 g d'aubergine, 100 g de tomates, 50 g d'oignon, 15 ml d'huile, 3 g de sel.",
+  "Rôtir l'aubergine à 200 °C jusqu'à tendreté.|Peler et hacher la chair.|Mijoter 15 min avec le reste des ingrédients.",
+  "Réfrigérer rapidement à ≤4 °C dans les 2 h ; utiliser sous 2 jours ou congeler. Ne pas mettre en conserve."
+ ],
+ "orange-infusion": [
+  "Liqueur d'orange",
+  "zeste de 2 oranges lavées, sans partie blanche ; 500 ml de vodka alimentaire à 40 %, 20 g de sucre.",
+  "Placer les ingrédients préparés dans un bocal propre.|Ajouter la vodka et le sucre, remuer.|Réfrigérer 3 jours ; filtrer.",
+  "Réservé aux adultes. Conserver au frais, pas de stockage prolongé ; degré alcoolique final non établi."
+ ],
+ "lemon-infusion": [
+  "Liqueur de citron",
+  "zeste de 2 citrons lavés, sans partie blanche ; 500 ml de vodka alimentaire à 40 %, 20 g de sucre.",
+  "Placer les ingrédients préparés dans un bocal propre.|Ajouter la vodka et le sucre, remuer.|Réfrigérer 3 jours ; filtrer.",
+  "Réservé aux adultes. Conserver au frais, pas de stockage prolongé ; degré alcoolique final non établi."
+ ],
+ "ginger-infusion": [
+  "Liqueur de gingembre",
+  "30 g de gingembre pelé ; 500 ml de vodka alimentaire à 40 %, 20 g de sucre.",
+  "Placer les ingrédients préparés dans un bocal propre.|Ajouter la vodka et le sucre, remuer.|Réfrigérer 3 jours ; filtrer.",
+  "Réservé aux adultes. Conserver au frais, pas de stockage prolongé ; degré alcoolique final non établi."
+ ],
+ "cinnamon-infusion": [
+  "Liqueur de cannelle",
+  "1 bâton de cannelle ; 500 ml de vodka alimentaire à 40 %, 20 g de sucre.",
+  "Placer les ingrédients préparés dans un bocal propre.|Ajouter la vodka et le sucre, remuer.|Réfrigérer 2 jours ; filtrer.",
+  "Réservé aux adultes. Conserver au frais, pas de stockage prolongé ; degré alcoolique final non établi."
+ ],
+ "vanilla-infusion": [
+  "Liqueur de vanille",
+  "1 gousse de vanille fendue ; 500 ml de vodka alimentaire à 40 %, 20 g de sucre.",
+  "Placer les ingrédients préparés dans un bocal propre.|Ajouter la vodka et le sucre, remuer.|Réfrigérer 7 jours ; filtrer.",
+  "Réservé aux adultes. Conserver au frais, pas de stockage prolongé ; degré alcoolique final non établi."
+ ],
+ "quick-zucchini": [
+  "Courgettes marinées express",
+  "250 g de jeunes courgettes, 100 ml de vinaigre à 5 %, 100 ml d'eau, 5 g de sel, 10 g de sucre.",
+  "Couper en fines rondelles.|Dissoudre le sel et le sucre dans le vinaigre et l'eau.|Recouvrir et réfrigérer 4 h.",
+  "Réfrigérer à ≤4 °C jusqu'à 2 jours. Ne pas mettre en conserve."
+ ],
+ "quick-cauliflower": [
+  "Chou-fleur mariné express",
+  "250 g de chou-fleur, 100 ml de vinaigre à 5 %, 100 ml d'eau, 5 g de sel, 10 g de sucre.",
+  "Séparer en petits bouquets.|Dissoudre le sel et le sucre dans le vinaigre et l'eau.|Recouvrir et réfrigérer 4 h.",
+  "Réfrigérer à ≤4 °C jusqu'à 2 jours. Ne pas mettre en conserve."
+ ],
+ "quick-turnip": [
+  "Navets marinés express",
+  "250 g de navets, 100 ml de vinaigre à 5 %, 100 ml d'eau, 5 g de sel, 10 g de sucre.",
+  "Peler et couper en bâtonnets.|Dissoudre le sel et le sucre dans le vinaigre et l'eau.|Recouvrir et réfrigérer 4 h.",
+  "Réfrigérer à ≤4 °C jusqu'à 2 jours. Ne pas mettre en conserve."
+ ],
+ "still-pear-cider": [
+  "Poiré non pétillant",
+  "4 l de jus de poires pasteurisé sans conservateurs ; levure à cidre selon le fabricant.",
+  "Désinfecter le matériel et mesurer la densité initiale.|Ajouter la levure et poser le barboteur.|Surveiller la densité et la température selon les instructions de la levure.|Après confirmation de la fin de fermentation, soutirer ; ne pas ajouter de sucre de refermentation.",
+  "Réservé aux adultes. Ne jamais fermer hermétiquement une fermentation active sans évacuation du gaz. Degré alcoolique selon les densités initiale et finale."
+ ],
+ "canned-apple-slices": [
+  "Tranches de pommes en conserve",
+  "5 lb de pommes tranchées, 1 pint US d'eau ; acide ascorbique selon la source.",
+  "Peler, retirer le cœur, trancher et prétraiter contre le brunissement.|Égoutter, ajouter l'eau et faire bouillir 5 min.|Remplir les bocaux chauds de pommes et liquide chauds avec ½ pouce d'espace libre.|Poser les couvercles et traiter à l'eau bouillante.",
+  "Pint ou quart : 20/25/30/35 min aux altitudes de 0–1000 / 1001–3000 / 3001–6000 / plus de 6000 pieds. Vérifier les joints après 12–24 h."
+ ],
+ "canned-blueberries": [
+  "Myrtilles en conserve",
+  "Environ 1¾ lb de myrtilles par quart ; eau ou jus de fruits.",
+  "Laver et équeuter les baies ; couper les extrémités des groseilles à maquereau le cas échéant.|Ajouter ½ tasse de liquide dans chaque bocal propre.|Blanchir les baies 30 secondes et égoutter ; remplir les bocaux et compléter de jus chaud avec ½ pouce d'espace libre.|Poser les couvercles et traiter à l'eau bouillante.",
+  "Remplissage à chaud, pint ou quart : 15/20/20/25 min aux altitudes de 0–1000 / 1001–3000 / 3001–6000 / plus de 6000 pieds. Vérifier les joints."
+ ],
+ "canned-currants": [
+  "Groseilles en conserve",
+  "Environ 1¾ lb de groseilles par quart ; eau ou jus de fruits.",
+  "Laver et équeuter les baies ; couper les extrémités des groseilles à maquereau le cas échéant.|Ajouter ½ tasse de liquide dans chaque bocal propre.|Blanchir les baies 30 secondes et égoutter ; remplir les bocaux et compléter de jus chaud avec ½ pouce d'espace libre.|Poser les couvercles et traiter à l'eau bouillante.",
+  "Remplissage à chaud, pint ou quart : 15/20/20/25 min aux altitudes de 0–1000 / 1001–3000 / 3001–6000 / plus de 6000 pieds. Vérifier les joints."
+ ],
+ "canned-gooseberries": [
+  "Groseilles à maquereau en conserve",
+  "Environ 1¾ lb de groseilles à maquereau par quart ; eau ou jus de fruits.",
+  "Laver et équeuter les baies ; couper les extrémités des groseilles à maquereau le cas échéant.|Ajouter ½ tasse de liquide dans chaque bocal propre.|Blanchir les baies 30 secondes et égoutter ; remplir les bocaux et compléter de jus chaud avec ½ pouce d'espace libre.|Poser les couvercles et traiter à l'eau bouillante.",
+  "Remplissage à chaud, pint ou quart : 15/20/20/25 min aux altitudes de 0–1000 / 1001–3000 / 3001–6000 / plus de 6000 pieds. Vérifier les joints."
+ ],
+ "barrel-hot-dill": [
+  "Cornichons fermentés piquants à l'aneth",
+  "Par récipient de 1 gallon US : 4 lb de concombres, 8 tasses d'eau, ½ tasse de sel à conserves, ¼ tasse de vinaigre à 5 %, 2 c. à soupe de graines d'aneth, 2 piments forts séchés.",
+  "Laver et couper les extrémités florales.|Disposer concombres et condiments dans un récipient alimentaire.|Dissoudre le sel dans le vinaigre et l'eau ; recouvrir et maintenir immergé avec un poids.|Fermenter 3–4 semaines à 21–24 °C ; contrôler plusieurs fois par semaine.",
+  "Réfrigérer après fermentation complète. Ne pas modifier les proportions. Jeter les lots visqueux, mous ou malodorants."
+ ],
+ "barrel-spiced-dill": [
+  "Cornichons fermentés aux épices et à l'aneth",
+  "Par récipient de 1 gallon US : 4 lb de concombres, 8 tasses d'eau, ½ tasse de sel à conserves, ¼ tasse de vinaigre à 5 %, 2 c. à soupe de graines d'aneth, 2 c. à café d'épices à marinade entières.",
+  "Laver et couper les extrémités florales.|Disposer concombres et condiments dans un récipient alimentaire.|Dissoudre le sel dans le vinaigre et l'eau ; recouvrir et maintenir immergé avec un poids.|Fermenter 3–4 semaines à 21–24 °C ; contrôler plusieurs fois par semaine.",
+  "Réfrigérer après fermentation complète. Ne pas modifier les proportions. Jeter les lots visqueux, mous ou malodorants."
+ ],
+ "fermented-carrot-sticks": [
+  "Bâtonnets de carottes fermentés",
+  "500 g de carottes, 1 quart US d'eau, 2 c. à soupe de sel à conserves non iodé ; récipient alimentaire, barboteur, pH-mètre.",
+  "Rincer les légumes. Couper en bâtonnets.|Dissoudre le sel ; maintenir les légumes sous 1–2 pouces de saumure avec un poids.|Fermenter dans l'obscurité à 20–22 °C avec barboteur environ 3–4 semaines.|Surveiller le pH ; terminer seulement quand les bulles cessent et que le pH est ≤4,6.",
+  "Méthode générale UMN, formulation non testée séparément en laboratoire. Ne pas mettre en conserve. Réfrigérer le produit fini à ≤4 °C ; jeter en cas d'altération."
+ ],
+ "fermented-sweet-peppers": [
+  "Poivrons doux fermentés",
+  "500 g de poivrons doux, 1 quart US d'eau, 2 c. à soupe de sel à conserves non iodé ; récipient alimentaire, barboteur, pH-mètre.",
+  "Rincer les légumes. Épépiner et couper en gros morceaux.|Dissoudre le sel ; maintenir les légumes sous 1–2 pouces de saumure avec un poids.|Fermenter dans l'obscurité à 20–22 °C avec barboteur environ 3–4 semaines.|Surveiller le pH ; terminer seulement quand les bulles cessent et que le pH est ≤4,6.",
+  "Méthode générale UMN, formulation non testée séparément en laboratoire. Ne pas mettre en conserve. Réfrigérer le produit fini à ≤4 °C ; jeter en cas d'altération."
+ ],
+ "fermented-hot-peppers": [
+  "Piments forts fermentés",
+  "500 g de piments forts, 1 quart US d'eau, 2 c. à soupe de sel à conserves non iodé ; récipient alimentaire, barboteur, pH-mètre.",
+  "Rincer les légumes. Porter des gants ; équeuter et fendre les piments.|Dissoudre le sel ; maintenir les légumes sous 1–2 pouces de saumure avec un poids.|Fermenter dans l'obscurité à 20–22 °C avec barboteur environ 3–4 semaines.|Surveiller le pH ; terminer seulement quand les bulles cessent et que le pH est ≤4,6.",
+  "Méthode générale UMN, formulation non testée séparément en laboratoire. Ne pas mettre en conserve. Réfrigérer le produit fini à ≤4 °C ; jeter en cas d'altération."
+ ],
+ "white-grape-juice-wine": [
+  "Vin de jus de raisin blanc",
+  "4 l de jus de raisin blanc pasteurisé sans conservateurs ; levure œnologique et nutriment selon les instructions ; sucre selon densimètre.",
+  "Désinfecter le matériel. Vérifier la densité initiale ; ajuster au sucre si besoin à SG 1,085–1,090.|Ajouter levure et nutriment selon les instructions et poser un barboteur.|Maintenir à 18–24 °C et surveiller SG ; vers 1,020–1,030 soutirer sous barboteur.|Après confirmation de la fin de fermentation, soutirer et laisser mûrir jusqu'à clarification.",
+  "Réservé aux adultes. Méthode générale, recette non validée séparément. Embouteiller après confirmation de la fin de fermentation ; degré alcoolique final selon la densité."
+ ],
+ "pear-juice-wine": [
+  "Vin de jus de poires",
+  "4 l de jus de poires pasteurisé sans conservateurs ; levure œnologique et nutriment selon les instructions ; sucre selon densimètre.",
+  "Désinfecter le matériel. Vérifier la densité initiale ; ajuster au sucre si besoin à SG 1,085–1,090.|Ajouter levure et nutriment selon les instructions et poser un barboteur.|Maintenir à 18–24 °C et surveiller SG ; vers 1,020–1,030 soutirer sous barboteur.|Après confirmation de la fin de fermentation, soutirer et laisser mûrir jusqu'à clarification.",
+  "Réservé aux adultes. Méthode générale, recette non validée séparément. Embouteiller après confirmation de la fin de fermentation ; degré alcoolique final selon la densité."
+ ],
+ "lime-infusion": [
+  "Liqueur de citron vert",
+  "zeste de 2 citrons verts lavés, sans partie blanche, 500 ml de vodka alimentaire à 40 %, 30 g de sucre.",
+  "Placer les ingrédients dans un bocal propre.|Ajouter la vodka et le sucre.|Réfrigérer 3 jours en remuant périodiquement.|Filtrer dans une bouteille propre.",
+  "Réservé aux adultes. Conserver au frais ; pas de stockage prolongé. Degré alcoolique final inconnu."
+ ],
+ "coffee-infusion": [
+  "Liqueur de café",
+  "30 g de grains de café torréfiés, 500 ml de vodka alimentaire à 40 %, 30 g de sucre.",
+  "Placer les ingrédients dans un bocal propre.|Ajouter la vodka et le sucre.|Réfrigérer 3 jours en remuant périodiquement.|Filtrer dans une bouteille propre.",
+  "Réservé aux adultes. Conserver au frais ; pas de stockage prolongé. Degré alcoolique final inconnu."
+ ],
+ "blueberry-infusion": [
+  "Liqueur de myrtilles",
+  "250 g de myrtilles rincées, 500 ml de vodka alimentaire à 40 %, 30 g de sucre.",
+  "Placer les ingrédients dans un bocal propre.|Ajouter la vodka et le sucre.|Réfrigérer 7 jours en remuant périodiquement.|Filtrer dans une bouteille propre.",
+  "Réservé aux adultes. Conserver au frais ; pas de stockage prolongé. Degré alcoolique final inconnu."
+ ],
+ "blackberry-infusion": [
+  "Liqueur de mûres",
+  "250 g de mûres rincées, 500 ml de vodka alimentaire à 40 %, 30 g de sucre.",
+  "Placer les ingrédients dans un bocal propre.|Ajouter la vodka et le sucre.|Réfrigérer 7 jours en remuant périodiquement.|Filtrer dans une bouteille propre.",
+  "Réservé aux adultes. Conserver au frais ; pas de stockage prolongé. Degré alcoolique final inconnu."
+ ],
+ "apple-jam-fridge": [
+  "Confiture de pommes réfrigérée",
+  "500 g de pommes pelées, 200 g de sucre, 15 ml de jus de citron.",
+  "Laver et écraser ou couper les fruits.|Mélanger au sucre et au jus.|Mijoter 15–25 min en remuant.|Refroidir rapidement.",
+  "Réfrigérer à ≤4 °C jusqu'à 3 jours ou congeler en portions. Ne pas mettre en conserve."
+ ],
+ "cherry-jam-fridge": [
+  "Confiture de cerises réfrigérée",
+  "500 g de cerises dénoyautées, 200 g de sucre, 15 ml de jus de citron.",
+  "Laver et écraser ou couper les fruits.|Mélanger au sucre et au jus.|Mijoter 15–25 min en remuant.|Refroidir rapidement.",
+  "Réfrigérer à ≤4 °C jusqu'à 3 jours ou congeler en portions. Ne pas mettre en conserve."
+ ],
+ "currant-jam-fridge": [
+  "Confiture de groseilles réfrigérée",
+  "500 g de groseilles, 200 g de sucre, 15 ml de jus de citron.",
+  "Laver et écraser ou couper les fruits.|Mélanger au sucre et au jus.|Mijoter 15–25 min en remuant.|Refroidir rapidement.",
+  "Réfrigérer à ≤4 °C jusqu'à 3 jours ou congeler en portions. Ne pas mettre en conserve."
+ ],
+ "dried-parsley": [
+  "Persil séché",
+  "100 g de persil frais.",
+  "Rincer et secouer l'eau ; retirer les parties abîmées.|Étaler en une couche dans un déshydrateur à 35–46 °C.|Sécher jusqu'à ce que les feuilles s'émiettent, environ 1–4 h ; contrôler régulièrement.|Refroidir et fermer hermétiquement.",
+  "Conserver au sec et dans l'obscurité ; jeter en cas d'humidité ou de moisissure."
+ ],
+ "dried-thyme": [
+  "Thym séché",
+  "100 g de thym frais.",
+  "Rincer et secouer l'eau ; retirer les parties abîmées.|Étaler en une couche dans un déshydrateur à 35–46 °C.|Sécher jusqu'à ce que les feuilles s'émiettent, environ 1–4 h ; contrôler régulièrement.|Refroidir et fermer hermétiquement.",
+  "Conserver au sec et dans l'obscurité ; jeter en cas d'humidité ou de moisissure."
+ ],
+ "dried-rosemary": [
+  "Romarin séché",
+  "100 g de romarin frais.",
+  "Rincer et secouer l'eau ; retirer les parties abîmées.|Étaler en une couche dans un déshydrateur à 35–46 °C.|Sécher jusqu'à ce que les feuilles s'émiettent, environ 1–4 h ; contrôler régulièrement.|Refroidir et fermer hermétiquement.",
+  "Conserver au sec et dans l'obscurité ; jeter en cas d'humidité ou de moisissure."
+ ],
+ "dried-oregano": [
+  "Origan séché",
+  "100 g d'origan frais.",
+  "Rincer et secouer l'eau ; retirer les parties abîmées.|Étaler en une couche dans un déshydrateur à 35–46 °C.|Sécher jusqu'à ce que les feuilles s'émiettent, environ 1–4 h ; contrôler régulièrement.|Refroidir et fermer hermétiquement.",
+  "Conserver au sec et dans l'obscurité ; jeter en cas d'humidité ou de moisissure."
+ ],
+ "quince-jam-fridge": [
+  "Confiture de coings réfrigérée",
+  "500 g de coings sans cœur, 200 g de sucre, 15 ml de jus de citron, 100 ml d'eau.",
+  "Peler, couper en dés et mijoter avec 100 ml d'eau jusqu'à tendreté.|Ajouter le sucre et le jus de citron.|Mijoter 15–25 min en remuant jusqu'à épaississement.|Refroidir rapidement.",
+  "Réfrigérer à ≤4 °C jusqu'à 3 jours ou congeler en portions. Ne pas mettre en conserve."
+ ],
+ "gooseberry-jam-fridge": [
+  "Confiture de groseilles à maquereau réfrigérée",
+  "500 g de groseilles à maquereau, 200 g de sucre, 15 ml de jus de citron.",
+  "Laver, parer et écraser les baies.|Ajouter le sucre et le jus de citron.|Mijoter 15–25 min en remuant jusqu'à épaississement.|Refroidir rapidement.",
+  "Réfrigérer à ≤4 °C jusqu'à 3 jours ou congeler en portions. Ne pas mettre en conserve."
+ ],
+ "fig-jam-fridge": [
+  "Confiture de figues réfrigérée",
+  "500 g de figues, 200 g de sucre, 15 ml de jus de citron.",
+  "Laver les figues, retirer les queues et couper.|Ajouter le sucre et le jus de citron.|Mijoter 15–25 min en remuant jusqu'à épaississement.|Refroidir rapidement.",
+  "Réfrigérer à ≤4 °C jusqu'à 3 jours ou congeler en portions. Ne pas mettre en conserve."
+ ],
+ "mango-jam-fridge": [
+  "Confiture de mangue réfrigérée",
+  "500 g de chair de mangue, 200 g de sucre, 15 ml de jus de citron.",
+  "Couper la chair de mangue en dés.|Ajouter le sucre et le jus de citron.|Mijoter 15–25 min en remuant jusqu'à épaississement.|Refroidir rapidement.",
+  "Réfrigérer à ≤4 °C jusqu'à 3 jours ou congeler en portions. Ne pas mettre en conserve."
  ]
 };
