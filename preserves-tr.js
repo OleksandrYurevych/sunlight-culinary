@@ -1,4 +1,4 @@
-/* Turkish translation in progress: 100/200 recipes. Not enabled in language menu. */
+/* Complete Turkish translation: 200 recipes. */
 window.SUNLIGHT_PRESERVES_TR={
  "canned-dill": [
   "Dereotlu konserve salatalık turşusu",
@@ -599,5 +599,605 @@ window.SUNLIGHT_PRESERVES_TR={
   "250 g çekirdeksiz erik, 500 ml içilebilir votka (%40), 30 g şeker.",
   "Meyveleri yıkayın, çekirdeklerini çıkarıp doğrayın.|Temiz kavanoza koyup votka ve şekeri ekleyin.|Ara sıra karıştırarak 7 gün buzdolabında bekletin.|Temiz şişeye süzün.",
   "Yalnızca yetişkinler için. Buzdolabında saklayın, uzun süre saklamayın. Son alkol oranı bilinmemektedir."
+ ],
+ "canned-apricots": [
+  "Kayısı konservesi",
+  "Hazır ürünün quartı başına 1–1,15 kg olgun kayısı; su veya elma suyu.",
+  "Meyveleri yıkayın, ikiye bölün ve çekirdeklerini çıkarın.|Meyveleri su veya meyve suyunda kaynatın.|Sıcak meyve ve sıvıyla doldurup ½ inç boşluk bırakın; kabarcıkları çıkarın ve kapakları kapatın.|Tabloya göre kaynar su banyosunda işlem uygulayın.",
+  "Pint: 20/25/30/35 dakika; quart: 25/30/35/40 dakika 0–1000 / 1001–3000 / 3001–6000 / 6000 fit üzeri rakımlarda. 12–24 saat sonra sızdırmazlığı kontrol edin."
+ ],
+ "canned-nectarines": [
+  "Nektarin konservesi",
+  "Hazır ürünün quartı başına 1–1,15 kg olgun nektarin; su veya elma suyu.",
+  "Meyveleri yıkayın, ikiye bölün ve çekirdeklerini çıkarın.|Meyveleri su veya meyve suyunda kaynatın.|Sıcak meyve ve sıvıyla doldurup ½ inç boşluk bırakın; kabarcıkları çıkarın ve kapakları kapatın.|Tabloya göre kaynar su banyosunda işlem uygulayın.",
+  "Pint: 20/25/30/35 dakika; quart: 25/30/35/40 dakika 0–1000 / 1001–3000 / 3001–6000 / 6000 fit üzeri rakımlarda. 12–24 saat sonra sızdırmazlığı kontrol edin."
+ ],
+ "crock-cabbage-turnip": [
+  "Kapta şalgamlı lahana turşusu",
+  "350 g lahana, 150 g şalgam; 2 çay kaşığı turşuluk tuz. Ağırlık ve ek salamura: ABD quart su başına 3 yemek kaşığı turşuluk tuz.",
+  "Sebzeleri yıkayıp ince doğrayın; suyunu bırakana kadar tuzla ovun.|Temiz, gıdaya uygun kaba dörtte üçüne kadar sıkıca bastırın; salamura dolu ağırlık kullanın.|Her gün sıvının altında kaldığını kontrol edin ve gerekirse salamura ekleyin. 20–22 °C'de yaklaşık 2–4 hafta fermente edin.|Kabarcıklar durduğunda pH'ı kontrol edin (≤4,6) ve buzdolabına alın.",
+  "Genel yöntemin bir çeşidi, bağımsız olarak doğrulanmamıştır. Hazırlamadan önce doğrulanmış tarif kullanın. En fazla 4 °C'de salamuranın altında saklayın. Konserve yapmayın. Küf, sümüksü yapı veya kötü koku varsa tüm partiyi atın."
+ ],
+ "crock-cabbage-parsnip": [
+  "Kapta yaban havuçlu lahana turşusu",
+  "400 g lahana, 100 g yaban havucu; 2 çay kaşığı turşuluk tuz. Ağırlık ve ek salamura: ABD quart su başına 3 yemek kaşığı turşuluk tuz.",
+  "Sebzeleri yıkayıp ince doğrayın; suyunu bırakana kadar tuzla ovun.|Temiz, gıdaya uygun kaba dörtte üçüne kadar sıkıca bastırın; salamura dolu ağırlık kullanın.|Her gün sıvının altında kaldığını kontrol edin ve gerekirse salamura ekleyin. 20–22 °C'de yaklaşık 2–4 hafta fermente edin.|Kabarcıklar durduğunda pH'ı kontrol edin (≤4,6) ve buzdolabına alın.",
+  "Genel yöntemin bir çeşidi, bağımsız olarak doğrulanmamıştır. Hazırlamadan önce doğrulanmış tarif kullanın. En fazla 4 °C'de salamuranın altında saklayın. Konserve yapmayın. Küf, sümüksü yapı veya kötü koku varsa tüm partiyi atın."
+ ],
+ "crock-cabbage-beet": [
+  "Kapta pancarlı lahana turşusu",
+  "450 g lahana, 50 g pancar; 2 çay kaşığı turşuluk tuz. Ağırlık ve ek salamura: ABD quart su başına 3 yemek kaşığı turşuluk tuz.",
+  "Sebzeleri yıkayıp ince doğrayın; suyunu bırakana kadar tuzla ovun.|Temiz, gıdaya uygun kaba dörtte üçüne kadar sıkıca bastırın; salamura dolu ağırlık kullanın.|Her gün sıvının altında kaldığını kontrol edin ve gerekirse salamura ekleyin. 20–22 °C'de yaklaşık 2–4 hafta fermente edin.|Kabarcıklar durduğunda pH'ı kontrol edin (≤4,6) ve buzdolabına alın.",
+  "Genel yöntemin bir çeşidi, bağımsız olarak doğrulanmamıştır. Hazırlamadan önce doğrulanmış tarif kullanın. En fazla 4 °C'de salamuranın altında saklayın. Konserve yapmayın. Küf, sümüksü yapı veya kötü koku varsa tüm partiyi atın."
+ ],
+ "fermented-cabbage-cauliflower": [
+  "Karnabaharlı fermente lahana",
+  "300 g lahana, 200 g karnabahar; 2 çay kaşığı turşuluk tuz. Ağırlık ve ek salamura: ABD quart su başına 3 yemek kaşığı turşuluk tuz.",
+  "Sebzeleri yıkayıp ince doğrayın; suyunu bırakana kadar tuzla ovun.|Temiz, gıdaya uygun kaba dörtte üçüne kadar sıkıca bastırın; salamura dolu ağırlık kullanın.|Her gün sıvının altında kaldığını kontrol edin ve gerekirse salamura ekleyin. 20–22 °C'de yaklaşık 2–4 hafta fermente edin.|Kabarcıklar durduğunda pH'ı kontrol edin (≤4,6) ve buzdolabına alın.",
+  "Genel yöntemin bir çeşidi, bağımsız olarak doğrulanmamıştır. Hazırlamadan önce doğrulanmış tarif kullanın. En fazla 4 °C'de salamuranın altında saklayın. Konserve yapmayın. Küf, sümüksü yapı veya kötü koku varsa tüm partiyi atın."
+ ],
+ "fermented-cabbage-pepper": [
+  "Biberli fermente lahana",
+  "400 g lahana, 100 g tatlı biber; 2 çay kaşığı turşuluk tuz. Ağırlık ve ek salamura: ABD quart su başına 3 yemek kaşığı turşuluk tuz.",
+  "Sebzeleri yıkayıp ince doğrayın; suyunu bırakana kadar tuzla ovun.|Temiz, gıdaya uygun kaba dörtte üçüne kadar sıkıca bastırın; salamura dolu ağırlık kullanın.|Her gün sıvının altında kaldığını kontrol edin ve gerekirse salamura ekleyin. 20–22 °C'de yaklaşık 2–4 hafta fermente edin.|Kabarcıklar durduğunda pH'ı kontrol edin (≤4,6) ve buzdolabına alın.",
+  "Genel yöntemin bir çeşidi, bağımsız olarak doğrulanmamıştır. Hazırlamadan önce doğrulanmış tarif kullanın. En fazla 4 °C'de salamuranın altında saklayın. Konserve yapmayın. Küf, sümüksü yapı veya kötü koku varsa tüm partiyi atın."
+ ],
+ "fermented-cabbage-celeriac": [
+  "Kök kerevizli fermente lahana",
+  "400 g lahana, 100 g kök kereviz; 2 çay kaşığı turşuluk tuz. Ağırlık ve ek salamura: ABD quart su başına 3 yemek kaşığı turşuluk tuz.",
+  "Sebzeleri yıkayıp ince doğrayın; suyunu bırakana kadar tuzla ovun.|Temiz, gıdaya uygun kaba dörtte üçüne kadar sıkıca bastırın; salamura dolu ağırlık kullanın.|Her gün sıvının altında kaldığını kontrol edin ve gerekirse salamura ekleyin. 20–22 °C'de yaklaşık 2–4 hafta fermente edin.|Kabarcıklar durduğunda pH'ı kontrol edin (≤4,6) ve buzdolabına alın.",
+  "Genel yöntemin bir çeşidi, bağımsız olarak doğrulanmamıştır. Hazırlamadan önce doğrulanmış tarif kullanın. En fazla 4 °C'de salamuranın altında saklayın. Konserve yapmayın. Küf, sümüksü yapı veya kötü koku varsa tüm partiyi atın."
+ ],
+ "quick-cucumber-lemon": [
+  "Limonlu hızlı salatalık",
+  "500 g salatalık, 20 ml limon suyu, 5 g tuz, dereotu",
+  "Sebzeleri yıkayıp ince dilimleyin.|Diğer malzemeleri karıştırıp sebzelere ekleyin.|2–4 saat soğutun.",
+  "En fazla 4 °C'de saklayın, en çok 2 gün. Konserve yapmayın."
+ ],
+ "quick-fennel-orange": [
+  "Portakallı rezene",
+  "250 g rezene, 100 ml sirke (%5), 100 ml su, 5 g tuz, 10 g şeker, portakal kabuğu",
+  "Sebzeleri yıkayıp ince dilimleyin.|Diğer malzemeleri karıştırıp sebzelere ekleyin.|2–4 saat soğutun.",
+  "En fazla 4 °C'de saklayın, en çok 2 gün. Konserve yapmayın."
+ ],
+ "quick-carrot-cumin": [
+  "Karaman kimyonlu hızlı havuç",
+  "250 g havuç, 100 ml sirke (%5), 100 ml su, 5 g tuz, 10 g şeker, 1 çay kaşığı Karaman kimyonu",
+  "Sebzeleri yıkayıp ince dilimleyin.|Diğer malzemeleri karıştırıp sebzelere ekleyin.|2–4 saat soğutun.",
+  "En fazla 4 °C'de saklayın, en çok 2 gün. Konserve yapmayın."
+ ],
+ "cranberry-jam-fridge": [
+  "Buzdolabı için turna yemişi reçeli",
+  "500 g turna yemişi, 250 g şeker, 30 ml su.",
+  "Meyve veya sapları yıkayıp doğrayın.|Şeker ve suyu ekleyin.|Karıştırarak 20–30 dakika koyulaşana kadar kısık ateşte pişirin.|Hızla soğutun.",
+  "En fazla 4 °C'de saklayın, en çok 3 gün veya dondurun. Konserve yapmayın."
+ ],
+ "orange-marmalade-fridge": [
+  "Buzdolabı için portakal marmeladı",
+  "500 g soyulmuş portakal eti, 250 g şeker, 30 ml su.",
+  "Meyve veya sapları yıkayıp doğrayın.|Şeker ve suyu ekleyin.|Karıştırarak 20–30 dakika koyulaşana kadar kısık ateşte pişirin.|Hızla soğutun.",
+  "En fazla 4 °C'de saklayın, en çok 3 gün veya dondurun. Konserve yapmayın."
+ ],
+ "rhubarb-jam-fridge": [
+  "Buzdolabı için ravent reçeli",
+  "500 g yapraksız ravent sapı, 250 g şeker, 30 ml su.",
+  "Meyve veya sapları yıkayıp doğrayın.|Şeker ve suyu ekleyin.|Karıştırarak 20–30 dakika koyulaşana kadar kısık ateşte pişirin.|Hızla soğutun.",
+  "En fazla 4 °C'de saklayın, en çok 3 gün veya dondurun. Konserve yapmayın."
+ ],
+ "pear-infusion": [
+  "Armut likörü",
+  "250 g çekirdek evi çıkarılmış armut, 500 ml içilebilir votka (%40), 30 g şeker.",
+  "Meyveleri yıkayıp doğrayın.|Temiz kavanoza koyup votka ve şekeri ekleyin.|Ara sıra karıştırarak 7 gün buzdolabında bekletin.|Süzün.",
+  "Yalnızca yetişkinler için. Buzdolabında saklayın, uzun süre saklamayın. Son alkol oranı bilinmemektedir."
+ ],
+ "apple-infusion": [
+  "Elma likörü",
+  "250 g çekirdek evi çıkarılmış elma, 500 ml içilebilir votka (%40), 30 g şeker.",
+  "Meyveleri yıkayıp doğrayın.|Temiz kavanoza koyup votka ve şekeri ekleyin.|Ara sıra karıştırarak 7 gün buzdolabında bekletin.|Süzün.",
+  "Yalnızca yetişkinler için. Buzdolabında saklayın, uzun süre saklamayın. Son alkol oranı bilinmemektedir."
+ ],
+ "peach-infusion": [
+  "Şeftali likörü",
+  "250 g çekirdeksiz şeftali, 500 ml içilebilir votka (%40), 30 g şeker.",
+  "Meyveleri yıkayıp doğrayın.|Temiz kavanoza koyup votka ve şekeri ekleyin.|Ara sıra karıştırarak 7 gün buzdolabında bekletin.|Süzün.",
+  "Yalnızca yetişkinler için. Buzdolabında saklayın, uzun süre saklamayın. Son alkol oranı bilinmemektedir."
+ ],
+ "apple-cranberry-sauce": [
+  "Elma ve turna yemişi sosu",
+  "250 g elma, 150 g turna yemişi, 60 g şeker, 80 ml su",
+  "Meyveleri yıkayıp doğrayın; çekirdek evlerini veya çekirdeklerini çıkarın.|Tüm malzemeleri karıştırıp 25–30 dakika kısık ateşte pişirin.|Temiz kapta hızla soğutun.",
+  "2 saat içinde en fazla 4 °C'ye soğutun; 2 gün içinde tüketin veya dondurun. Konserve yapmayın."
+ ],
+ "apricot-chutney": [
+  "Kayısılı chutney",
+  "400 g çekirdeksiz kayısı, 60 g soğan, 60 ml sirke (%5), 40 g şeker",
+  "Meyveleri yıkayıp doğrayın; çekirdek evlerini veya çekirdeklerini çıkarın.|Tüm malzemeleri karıştırıp 25–30 dakika kısık ateşte pişirin.|Temiz kapta hızla soğutun.",
+  "2 saat içinde en fazla 4 °C'ye soğutun; 2 gün içinde tüketin veya dondurun. Konserve yapmayın."
+ ],
+ "peach-chutney": [
+  "Şeftalili chutney",
+  "400 g çekirdeksiz şeftali, 60 g soğan, 60 ml sirke (%5), 40 g şeker, 5 g zencefil",
+  "Meyveleri yıkayıp doğrayın; çekirdek evlerini veya çekirdeklerini çıkarın.|Tüm malzemeleri karıştırıp 25–30 dakika kısık ateşte pişirin.|Temiz kapta hızla soğutun.",
+  "2 saat içinde en fazla 4 °C'ye soğutun; 2 gün içinde tüketin veya dondurun. Konserve yapmayın."
+ ],
+ "canned-tomato-juice": [
+  "Konserve domates suyu",
+  "Olgun domates; pint başına 1 yemek kaşığı şişelenmiş limon suyu veya ¼ çay kaşığı sitrik asit; quart başına 2 yemek kaşığı veya ½ çay kaşığı.",
+  "Domatesleri yıkayıp doğrayın ve ezin; kaynatıp 5 dakika kısık ateşte pişirin.|Süzgeçten geçirip çekirdek ve kabukları ayırın, suyu tekrar kaynatın.|Her kavanoza gerekli asidi ekleyin; sıcak domates suyunu ½ inç boşluk bırakarak doldurun.|Kaynar su banyosunda işlem uygulayın.",
+  "Pint: 35/40/45/50 dakika; quart: 40/45/50/55 dakika 0–1000 / 1001–3000 / 3001–6000 / 6000 fit üzeri rakımlarda. Asit eklemeyi asla atlamayın. Sızdırmazlığı kontrol edin."
+ ],
+ "canned-grape-juice": [
+  "Konserve üzüm suyu",
+  "Quart meyve suyu başına yaklaşık 3½ lb olgun üzüm; üzerini örtmek için su, isteğe bağlı şeker.",
+  "Üzümleri yıkayın, saplarını ayırıp ezin ve kaynar suyla örtün; 10 dakika kısık ateşte pişirin.|Süzün, 24–48 saat soğutun ve berrak suyu tortudan ayırın.|İsteğe göre tatlandırıp kaynatın; sıcak steril kavanozlara ¼ inç boşluk bırakarak doldurun.|Kaynar su banyosunda işlem uygulayın.",
+  "Pint/quart: 5/10/15 dakika 0–1000 / 1001–6000 / 6000 fit üzeri rakımlarda. Sızdırmazlığı kontrol edin."
+ ],
+ "canned-pickled-beets": [
+  "Konserve pancar turşusu",
+  "7 lb pancar (çapı 2–2½ inç), 4 ABD fincanı sirke (%5), 2 fincan su, 2 fincan şeker, 1½ çay kaşığı turşuluk tuz, 2 çubuk tarçın, 12 karanfil, isteğe bağlı 4–6 soğan.",
+  "Pancarları 25–30 dakika haşlayıp haşlama suyunu dökün; soğutun, soyun ve ¼ inç kalınlığında dilimleyin.|Sirke, taze su, tuz, şeker ve torbadaki baharatları kaynatın.|Pancar ve doğranmış soğanı ekleyip 5 dakika kısık ateşte pişirin, torbayı çıkarın.|Kavanozları pancar ve salamurayla ½ inç boşluk bırakarak doldurun; kaynar su banyosunda işlem uygulayın.",
+  "Pint/quart: 30/35/40/45 dakika 0–1000 / 1001–3000 / 3001–6000 / 6000 fit üzeri rakımlarda. Sirke ve su oranını değiştirmeyin."
+ ],
+ "canned-rhubarb": [
+  "Pişmiş ravent konservesi",
+  "Quart doğranmış ravent sapı başına ½ ABD fincanı şeker. Yaprakları atın.",
+  "Temizlenmiş sapları yıkayın ve ½–1 inçlik parçalara doğrayın.|Suyunu bırakana kadar şekerle karıştırın.|Yavaşça kaynatın ve hemen sıcak kavanozlara ½ inç boşlukla doldurun.|Kapatıp kaynar su banyosunda işlem uygulayın.",
+  "Pint/quart: 15/20/25 dakika 0–1000 / 1001–6000 / 6000 fit üzeri rakımlarda. Sızdırmazlığı kontrol edin."
+ ],
+ "canned-whole-grapes": [
+  "Bütün üzüm konservesi",
+  "Quart başına yaklaşık 2 lb sert, olgunlaşmamış üzüm; hafif şurup (5¾ ABD fincanı su ve 1½ fincan şeker).",
+  "Üzümlerin saplarını ayırıp yıkayın.|Sıcak şurup hazırlayın.|Üzümleri 30 saniye haşlayıp süzün; üzüm ve şurupla 1 inç boşluk bırakarak doldurun.|Kaynar su banyosunda işlem uygulayın.",
+  "Pint/quart: 10/15/15/20 dakika 0–1000 / 1001–3000 / 3001–6000 / 6000 fit üzeri rakımlarda. Yalnızca sıcak dolum. Sızdırmazlığı kontrol edin."
+ ],
+ "raspberry-juice-wine": [
+  "Ahududu suyundan şarap",
+  "4 l pastörize, koruyucusuz ahududu suyu; talimata göre şarap mayası ve maya besini; hidrometreye göre şeker.",
+  "Ekipmanı dezenfekte edin; yoğunluk ve asitliği ölçün, gerekirse şekerle SG 1,085–1,090 değerine ayarlayın; asitliği kaynağa göre düzenleyin.|Maya ve maya besini ekleyip hava kilidini takın.|Yoğunluğu ve mayaya uygun sıcaklığı izleyin; kaynağa göre hava kilitli kaba aktarın.|Fermantasyonun bittiği doğrulanınca tortudan ayırıp berraklaşana kadar olgunlaştırın.",
+  "Yalnızca yetişkinler için. Genel yöntemin uyarlaması, bağımsız doğrulanmış tarif değildir. Aktif fermantasyonu asla hava geçirmez kapatmayın; yalnızca bittiği doğrulanınca şişeleyin."
+ ],
+ "blueberry-juice-wine": [
+  "Yaban mersini suyundan şarap",
+  "4 l pastörize, koruyucusuz yaban mersini suyu; talimata göre şarap mayası ve maya besini; hidrometreye göre şeker.",
+  "Ekipmanı dezenfekte edin; yoğunluk ve asitliği ölçün, gerekirse şekerle SG 1,085–1,090 değerine ayarlayın; asitliği kaynağa göre düzenleyin.|Maya ve maya besini ekleyip hava kilidini takın.|Yoğunluğu ve mayaya uygun sıcaklığı izleyin; kaynağa göre hava kilitli kaba aktarın.|Fermantasyonun bittiği doğrulanınca tortudan ayırıp berraklaşana kadar olgunlaştırın.",
+  "Yalnızca yetişkinler için. Genel yöntemin uyarlaması, bağımsız doğrulanmış tarif değildir. Aktif fermantasyonu asla hava geçirmez kapatmayın; yalnızca bittiği doğrulanınca şişeleyin."
+ ],
+ "plum-juice-wine": [
+  "Erik suyundan şarap",
+  "4 l pastörize, koruyucusuz erik suyu; talimata göre şarap mayası ve maya besini; hidrometreye göre şeker.",
+  "Ekipmanı dezenfekte edin; yoğunluk ve asitliği ölçün, gerekirse şekerle SG 1,085–1,090 değerine ayarlayın; asitliği kaynağa göre düzenleyin.|Maya ve maya besini ekleyip hava kilidini takın.|Yoğunluğu ve mayaya uygun sıcaklığı izleyin; kaynağa göre hava kilitli kaba aktarın.|Fermantasyonun bittiği doğrulanınca tortudan ayırıp berraklaşana kadar olgunlaştırın.",
+  "Yalnızca yetişkinler için. Genel yöntemin uyarlaması, bağımsız doğrulanmış tarif değildir. Aktif fermantasyonu asla hava geçirmez kapatmayın; yalnızca bittiği doğrulanınca şişeleyin."
+ ],
+ "peach-juice-wine": [
+  "Şeftali suyundan şarap",
+  "4 l pastörize, koruyucusuz şeftali suyu; talimata göre şarap mayası ve maya besini; hidrometreye göre şeker.",
+  "Ekipmanı dezenfekte edin; yoğunluk ve asitliği ölçün, gerekirse şekerle SG 1,085–1,090 değerine ayarlayın; asitliği kaynağa göre düzenleyin.|Maya ve maya besini ekleyip hava kilidini takın.|Yoğunluğu ve mayaya uygun sıcaklığı izleyin; kaynağa göre hava kilitli kaba aktarın.|Fermantasyonun bittiği doğrulanınca tortudan ayırıp berraklaşana kadar olgunlaştırın.",
+  "Yalnızca yetişkinler için. Genel yöntemin uyarlaması, bağımsız doğrulanmış tarif değildir. Aktif fermantasyonu asla hava geçirmez kapatmayın; yalnızca bittiği doğrulanınca şişeleyin."
+ ],
+ "blackberry-juice-wine": [
+  "Böğürtlen suyundan şarap",
+  "4 l pastörize, koruyucusuz böğürtlen suyu; talimata göre şarap mayası ve maya besini; hidrometreye göre şeker.",
+  "Ekipmanı dezenfekte edin; yoğunluk ve asitliği ölçün, gerekirse şekerle SG 1,085–1,090 değerine ayarlayın; asitliği kaynağa göre düzenleyin.|Maya ve maya besini ekleyip hava kilidini takın.|Yoğunluğu ve mayaya uygun sıcaklığı izleyin; kaynağa göre hava kilitli kaba aktarın.|Fermantasyonun bittiği doğrulanınca tortudan ayırıp berraklaşana kadar olgunlaştırın.",
+  "Yalnızca yetişkinler için. Genel yöntemin uyarlaması, bağımsız doğrulanmış tarif değildir. Aktif fermantasyonu asla hava geçirmez kapatmayın; yalnızca bittiği doğrulanınca şişeleyin."
+ ],
+ "kiwi-jam-fridge": [
+  "Buzdolabı için kivi reçeli",
+  "500 g soyulmuş kivi, 250 g şeker, 50 ml su.",
+  "Hazırlanan meyve veya sapları yıkayıp doğrayın.|Şeker ve suyla karıştırın.|Karıştırarak 20–30 dakika koyulaşana kadar kısık ateşte pişirin.|Hızla soğutun.",
+  "En fazla 4 °C'de saklayın, en çok 3 gün veya dondurun. Konserve yapmayın."
+ ],
+ "nectarine-jam-fridge": [
+  "Buzdolabı için nektarin reçeli",
+  "500 g çekirdeksiz nektarin, 250 g şeker, 50 ml su.",
+  "Hazırlanan meyve veya sapları yıkayıp doğrayın.|Şeker ve suyla karıştırın.|Karıştırarak 20–30 dakika koyulaşana kadar kısık ateşte pişirin.|Hızla soğutun.",
+  "En fazla 4 °C'de saklayın, en çok 3 gün veya dondurun. Konserve yapmayın."
+ ],
+ "lemon-jam-fridge": [
+  "Buzdolabı için limon reçeli",
+  "500 g çekirdeksiz limon eti, 250 g şeker, 50 ml su.",
+  "Hazırlanan meyve veya sapları yıkayıp doğrayın.|Şeker ve suyla karıştırın.|Karıştırarak 20–30 dakika koyulaşana kadar kısık ateşte pişirin.|Hızla soğutun.",
+  "En fazla 4 °C'de saklayın, en çok 3 gün veya dondurun. Konserve yapmayın."
+ ],
+ "strawberry-rhubarb-jam": [
+  "Buzdolabı için çilekli ravent reçeli",
+  "500 g çilek ve ravent sapı (her birinden 250 g; yaprakları atın), 250 g şeker, 50 ml su.",
+  "Hazırlanan meyve veya sapları yıkayıp doğrayın.|Şeker ve suyla karıştırın.|Karıştırarak 20–30 dakika koyulaşana kadar kısık ateşte pişirin.|Hızla soğutun.",
+  "En fazla 4 °C'de saklayın, en çok 3 gün veya dondurun. Konserve yapmayın."
+ ],
+ "zucchini-relish": [
+  "Kabak relish sosu",
+  "300 g kabak, 80 g soğan, 60 ml sirke (%5), 40 g şeker, 3 g tuz",
+  "Malzemeleri yıkayın, temizleyip ince doğrayın.|Karıştırıp 25–30 dakika kısık ateşte karıştırarak pişirin.|Temiz kaba alıp hızla soğutun.",
+  "En fazla 4 °C'de saklayın, en çok 2 gün veya dondurun. Konserve yapmayın."
+ ],
+ "tomato-pepper-sauce": [
+  "Domatesli biber sosu",
+  "350 g domates, 150 g tatlı biber, 10 ml yağ, 3 g tuz",
+  "Malzemeleri yıkayın, temizleyip ince doğrayın.|Karıştırıp 25–30 dakika kısık ateşte karıştırarak pişirin.|Temiz kaba alıp hızla soğutun.",
+  "En fazla 4 °C'de saklayın, en çok 2 gün veya dondurun. Konserve yapmayın."
+ ],
+ "pineapple-chutney": [
+  "Ananaslı chutney",
+  "400 g soyulmuş ananas, 60 g soğan, 60 ml sirke (%5), 40 g şeker, 5 g zencefil",
+  "Malzemeleri yıkayın, temizleyip ince doğrayın.|Karıştırıp 25–30 dakika kısık ateşte karıştırarak pişirin.|Temiz kaba alıp hızla soğutun.",
+  "En fazla 4 °C'de saklayın, en çok 2 gün veya dondurun. Konserve yapmayın."
+ ],
+ "strawberry-infusion": [
+  "Çilek likörü",
+  "250 g sapları alınmış çilek, 500 ml içilebilir votka (%40), 30 g şeker.",
+  "Meyveleri yıkayıp doğrayın veya ezin.|Temiz kavanoza votka ve şekerle birlikte koyun.|Ara sıra karıştırarak 7 gün buzdolabında bekletin.|Temiz şişeye süzün.",
+  "Yalnızca yetişkinler için. Buzdolabında saklayın, uzun süre saklamayın. Son alkol oranı bilinmemektedir."
+ ],
+ "quince-infusion": [
+  "Ayva likörü",
+  "250 g çekirdek evi çıkarılmış ayva, 500 ml içilebilir votka (%40), 30 g şeker.",
+  "Meyveleri yıkayıp doğrayın veya ezin.|Temiz kavanoza votka ve şekerle birlikte koyun.|Ara sıra karıştırarak 7 gün buzdolabında bekletin.|Temiz şişeye süzün.",
+  "Yalnızca yetişkinler için. Buzdolabında saklayın, uzun süre saklamayın. Son alkol oranı bilinmemektedir."
+ ],
+ "cranberry-infusion": [
+  "Turna yemişi likörü",
+  "250 g turna yemişi, 500 ml içilebilir votka (%40), 30 g şeker.",
+  "Meyveleri yıkayıp doğrayın veya ezin.|Temiz kavanoza votka ve şekerle birlikte koyun.|Ara sıra karıştırarak 7 gün buzdolabında bekletin.|Temiz şişeye süzün.",
+  "Yalnızca yetişkinler için. Buzdolabında saklayın, uzun süre saklamayın. Son alkol oranı bilinmemektedir."
+ ],
+ "canned-pickled-carrots": [
+  "Konserve havuç turşusu",
+  "2¾ lb soyulmuş havuç; 5½ ABD fincanı sirke (%5), 1 fincan su, 2 fincan şeker, 2 çay kaşığı turşuluk tuz, 8 çay kaşığı hardal tohumu, 4 çay kaşığı kereviz tohumu.",
+  "Yıkanmış havuçları ½ inç kalınlığında halkalar halinde doğrayın.|Sirke, su, şeker ve tuzu 3 dakika kaynatın; havucu ekleyip yaklaşık 10 dakika kısık ateşte pişirin.|Her sıcak pint kavanoza 2 çay kaşığı hardal tohumu ve 1 çay kaşığı kereviz tohumu koyun; havucun üstünde 1 inç, sıvının üstünde ½ inç boşluk bırakın.|Konserve kapaklarıyla kapatıp kaynar su banyosunda işlem uygulayın.",
+  "Pint: 15/20/25 dakika 0–1000 / 1001–6000 / 6000 fit üzeri rakımlarda. Oranları değiştirmeyin. 12–24 saat sonra sızdırmazlığı kontrol edin."
+ ],
+ "canned-bread-butter-cucumber": [
+  "Tatlı ekşi salatalık turşusu",
+  "6 lb turşuluk salatalık, 8 ABD fincanı doğranmış soğan, ½ fincan turşuluk tuz, 4 fincan sirke (%5), 4½ fincan şeker, 2 yemek kaşığı hardal tohumu, 1½ yemek kaşığı kereviz tohumu, 1 yemek kaşığı zerdeçal.",
+  "Yıkayın, çiçek tarafındaki uçları kesin ve 3/16 inç kalınlığında dilimleyin; soğan ve tuzla karıştırın.|Buzla örtüp 3–4 saat soğutun ve süzün.|Diğer malzemeleri 10 dakika kaynatın; sebzeleri ekleyip yeniden kaynatın ve sıvıyla birlikte ½ inç boşlukla doldurun.|Konserve kapaklarıyla kapatıp kaynar su banyosunda işlem uygulayın.",
+  "Pint veya quart: 10/15/20 dakika 0–1000 / 1001–6000 / 6000 fit üzeri rakımlarda. Oranları değiştirmeyin. 12–24 saat sonra sızdırmazlığı kontrol edin."
+ ],
+ "canned-bread-butter-zucchini": [
+  "Tatlı ekşi kabak turşusu",
+  "6 lb ince kabak (çapı 1–1½ inç), 8 ABD fincanı doğranmış soğan, ½ fincan turşuluk tuz, 4 fincan sirke (%5), 4½ fincan şeker, 2 yemek kaşığı hardal tohumu, 1½ yemek kaşığı kereviz tohumu, 1 yemek kaşığı zerdeçal.",
+  "Yıkayın, çiçek tarafındaki uçları kesin ve 3/16 inç kalınlığında dilimleyin; soğan ve tuzla karıştırın.|Buzla örtüp 3–4 saat soğutun ve süzün.|Diğer malzemeleri 10 dakika kaynatın; sebzeleri ekleyip yeniden kaynatın ve sıvıyla birlikte ½ inç boşlukla doldurun.|Konserve kapaklarıyla kapatıp kaynar su banyosunda işlem uygulayın.",
+  "Pint veya quart: 10/15/20 dakika 0–1000 / 1001–6000 / 6000 fit üzeri rakımlarda. Oranları değiştirmeyin. 12–24 saat sonra sızdırmazlığı kontrol edin."
+ ],
+ "canned-pickled-cauliflower": [
+  "Konserve karnabahar turşusu",
+  "12 ABD fincanı karnabahar çiçeği (1–2 inç), 4 fincan sirke (%5), 2 fincan şeker, 2 fincan doğranmış soğan, 1 fincan küp doğranmış kırmızı biber, 2 yemek kaşığı hardal tohumu, 1 yemek kaşığı kereviz tohumu, 1 çay kaşığı zerdeçal, 1 çay kaşığı pul biber; haşlamak için tuz.",
+  "Yıkayıp temizleyin ve 3 dakika, ABD galonu başına 4 çay kaşığı turşuluk tuz içeren suda haşlayın; süzüp soğutun.|Sirke, şeker, soğan, biber ve baharatları 5 dakika kısık ateşte kaynatın.|Soğan ve biberi kavanozlara dağıtın; sebze ve salamurayı ekleyip ½ inç boşluk bırakın.|Konserve kapaklarıyla kapatıp kaynar su banyosunda işlem uygulayın.",
+  "Half-pint veya pint: 10/15/20 dakika 0–1000 / 1001–6000 / 6000 fit üzeri rakımlarda. Oranları değiştirmeyin. 12–24 saat sonra sızdırmazlığı kontrol edin."
+ ],
+ "canned-pickled-brussels": [
+  "Konserve Brüksel lahanası turşusu",
+  "12 ABD fincanı küçük Brüksel lahanası, 4 fincan sirke (%5), 2 fincan şeker, 2 fincan doğranmış soğan, 1 fincan küp doğranmış kırmızı biber, 2 yemek kaşığı hardal tohumu, 1 yemek kaşığı kereviz tohumu, 1 çay kaşığı zerdeçal, 1 çay kaşığı pul biber; haşlamak için tuz.",
+  "Yıkayıp temizleyin ve 4 dakika, ABD galonu başına 4 çay kaşığı turşuluk tuz içeren suda haşlayın; süzüp soğutun.|Sirke, şeker, soğan, biber ve baharatları 5 dakika kısık ateşte kaynatın.|Soğan ve biberi kavanozlara dağıtın; sebze ve salamurayı ekleyip ½ inç boşluk bırakın.|Konserve kapaklarıyla kapatıp kaynar su banyosunda işlem uygulayın.",
+  "Half-pint veya pint: 10/15/20 dakika 0–1000 / 1001–6000 / 6000 fit üzeri rakımlarda. Oranları değiştirmeyin. 12–24 saat sonra sızdırmazlığı kontrol edin."
+ ],
+ "canned-pickled-okra": [
+  "Dereotlu bamya turşusu",
+  "7 lb küçük bamya, 6 küçük acı biber, 4 çay kaşığı dereotu tohumu, 8–9 diş sarımsak, ⅔ ABD fincanı turşuluk tuz, 6 fincan su, 6 fincan sirke (%5).",
+  "Bamyaları yıkayıp temizleyin.|Her pint kavanoza bütün bamyaları ve bir diş sarımsağı koyup ½ inç boşluk bırakın.|Diğer malzemeleri kaynatıp kavanoz ağzının ½ inç altına kadar doldurun.|Konserve kapaklarıyla kapatıp kaynar su banyosunda işlem uygulayın.",
+  "Pint: 10/15/20 dakika 0–1000 / 1001–6000 / 6000 fit üzeri rakımlarda. Oranları değiştirmeyin. 12–24 saat sonra sızdırmazlığı kontrol edin."
+ ],
+ "canned-pickled-bell-peppers": [
+  "Konserve tatlı biber turşusu",
+  "7 lb tatlı biber, 3½ ABD fincanı şeker, 3 fincan sirke (%5), 3 fincan su, 9 diş sarımsak, 4½ çay kaşığı turşuluk tuz.",
+  "Yıkayın, çekirdeklerini çıkarıp şeritler halinde doğrayın.|Şeker, sirke ve suyu 1 dakika kaynatın; biberleri ekleyip tekrar kaynatın.|Her steril half-pint kavanoza ½ diş sarımsak ve ¼ çay kaşığı tuz koyun (pint için iki katı); biber ve salamurayla ½ inç boşluk bırakarak doldurun.|Konserve kapaklarıyla kapatıp kaynar su banyosunda işlem uygulayın.",
+  "Half-pint veya pint: 5/10/15 dakika 0–1000 / 1001–6000 / 6000 fit üzeri rakımlarda. Oranları değiştirmeyin. 12–24 saat sonra sızdırmazlığı kontrol edin."
+ ],
+ "canned-pickled-hot-peppers": [
+  "Konserve acı biber turşusu",
+  "4 lb acı biber ve 3 lb tatlı biber; 5 ABD fincanı sirke (%5), 1 fincan su, 4 çay kaşığı turşuluk tuz, 2 yemek kaşığı şeker, 2 diş sarımsak.",
+  "Eldiven kullanın; biberleri yıkayın, küçükleri 2–4 yerinden çizin, büyükleri dörde bölün.|400 °F'de 6–8 dakika kabuk kabarana dek fırınlayın; soğutun, soyun ve küçük biberleri yassılaştırın. Kavanozları ½ inç boşlukla doldurun.|Diğer malzemeleri 10 dakika kısık ateşte kaynatın, sarımsağı çıkarın ve sıcak salamurayı ağzın ½ inç altına kadar doldurun.|Konserve kapaklarıyla kapatıp kaynar su banyosunda işlem uygulayın.",
+  "Half-pint veya pint: 10/15/20 dakika 0–1000 / 1001–6000 / 6000 fit üzeri rakımlarda. Oranları değiştirmeyin. 12–24 saat sonra sızdırmazlığı kontrol edin."
+ ],
+ "crock-red-cabbage": [
+  "Kapta fermente kırmızı lahana",
+  "500 g kırmızı lahana; 2¼ ABD çay kaşığı turşuluk tuz; hava kilidi, ağırlık ve pH metre.",
+  "Malzemeleri yıkayıp ince doğrayın veya rendeleyin.|Suyu çıkana kadar tuzla ovun; temiz, gıdaya uygun kaba sıkıca bastırın.|Salamuranın altında ağırlıkla tutun; gerekirse %2 salamura (litre su başına 20 g tuz) ekleyin. Hava kilidini takıp karanlıkta 20–22 °C'de tutun.|pH'ı ve sıvının altında kalmasını izleyin; genellikle 3–4 hafta sürer, kabarcıklar durduğunda ve pH ≤4,6 olduğunda hazırdır.",
+  "Genel kuru tuzlama yönteminin uyarlaması, bağımsız doğrulanmamıştır. Hazırlamadan önce doğrulanmış tarif kullanın. En fazla 4 °C'de soğutun. Konserve yapmayın. Küflü, sümüksü veya kötü kokulu partileri atın."
+ ],
+ "crock-cabbage-carrot": [
+  "Kapta havuçlu fermente lahana",
+  "450 g lahana, 50 g havuç; 2¼ ABD çay kaşığı turşuluk tuz; hava kilidi, ağırlık ve pH metre.",
+  "Malzemeleri yıkayıp ince doğrayın veya rendeleyin.|Suyu çıkana kadar tuzla ovun; temiz, gıdaya uygun kaba sıkıca bastırın.|Salamuranın altında ağırlıkla tutun; gerekirse %2 salamura (litre su başına 20 g tuz) ekleyin. Hava kilidini takıp karanlıkta 20–22 °C'de tutun.|pH'ı ve sıvının altında kalmasını izleyin; genellikle 3–4 hafta sürer, kabarcıklar durduğunda ve pH ≤4,6 olduğunda hazırdır.",
+  "Genel kuru tuzlama yönteminin uyarlaması, bağımsız doğrulanmamıştır. Hazırlamadan önce doğrulanmış tarif kullanın. En fazla 4 °C'de soğutun. Konserve yapmayın. Küflü, sümüksü veya kötü kokulu partileri atın."
+ ],
+ "crock-cabbage-apple": [
+  "Kapta elmalı fermente lahana",
+  "450 g lahana, 50 g çekirdek evi çıkarılmış elma; 2¼ ABD çay kaşığı turşuluk tuz; hava kilidi, ağırlık ve pH metre.",
+  "Malzemeleri yıkayıp ince doğrayın veya rendeleyin.|Suyu çıkana kadar tuzla ovun; temiz, gıdaya uygun kaba sıkıca bastırın.|Salamuranın altında ağırlıkla tutun; gerekirse %2 salamura (litre su başına 20 g tuz) ekleyin. Hava kilidini takıp karanlıkta 20–22 °C'de tutun.|pH'ı ve sıvının altında kalmasını izleyin; genellikle 3–4 hafta sürer, kabarcıklar durduğunda ve pH ≤4,6 olduğunda hazırdır.",
+  "Genel kuru tuzlama yönteminin uyarlaması, bağımsız doğrulanmamıştır. Hazırlamadan önce doğrulanmış tarif kullanın. En fazla 4 °C'de soğutun. Konserve yapmayın. Küflü, sümüksü veya kötü kokulu partileri atın."
+ ],
+ "crock-cabbage-kohlrabi": [
+  "Kapta alabaşlı fermente lahana",
+  "400 g lahana, 100 g alabaş; 2¼ ABD çay kaşığı turşuluk tuz; hava kilidi, ağırlık ve pH metre.",
+  "Malzemeleri yıkayıp ince doğrayın veya rendeleyin.|Suyu çıkana kadar tuzla ovun; temiz, gıdaya uygun kaba sıkıca bastırın.|Salamuranın altında ağırlıkla tutun; gerekirse %2 salamura (litre su başına 20 g tuz) ekleyin. Hava kilidini takıp karanlıkta 20–22 °C'de tutun.|pH'ı ve sıvının altında kalmasını izleyin; genellikle 3–4 hafta sürer, kabarcıklar durduğunda ve pH ≤4,6 olduğunda hazırdır.",
+  "Genel kuru tuzlama yönteminin uyarlaması, bağımsız doğrulanmamıştır. Hazırlamadan önce doğrulanmış tarif kullanın. En fazla 4 °C'de soğutun. Konserve yapmayın. Küflü, sümüksü veya kötü kokulu partileri atın."
+ ],
+ "fermented-grated-carrot": [
+  "Fermente rendelenmiş havuç",
+  "500 g havuç; 2¼ ABD çay kaşığı turşuluk tuz; hava kilidi, ağırlık ve pH metre.",
+  "Malzemeleri yıkayıp ince doğrayın veya rendeleyin.|Suyu çıkana kadar tuzla ovun; temiz, gıdaya uygun kaba sıkıca bastırın.|Salamuranın altında ağırlıkla tutun; gerekirse %2 salamura (litre su başına 20 g tuz) ekleyin. Hava kilidini takıp karanlıkta 20–22 °C'de tutun.|pH'ı ve sıvının altında kalmasını izleyin; genellikle 3–4 hafta sürer, kabarcıklar durduğunda ve pH ≤4,6 olduğunda hazırdır.",
+  "Genel kuru tuzlama yönteminin uyarlaması, bağımsız doğrulanmamıştır. Hazırlamadan önce doğrulanmış tarif kullanın. En fazla 4 °C'de soğutun. Konserve yapmayın. Küflü, sümüksü veya kötü kokulu partileri atın."
+ ],
+ "fermented-red-white-cabbage": [
+  "Fermente beyaz ve kırmızı lahana",
+  "250 g beyaz ve 250 g kırmızı lahana; 2¼ ABD çay kaşığı turşuluk tuz; hava kilidi, ağırlık ve pH metre.",
+  "Malzemeleri yıkayıp ince doğrayın veya rendeleyin.|Suyu çıkana kadar tuzla ovun; temiz, gıdaya uygun kaba sıkıca bastırın.|Salamuranın altında ağırlıkla tutun; gerekirse %2 salamura (litre su başına 20 g tuz) ekleyin. Hava kilidini takıp karanlıkta 20–22 °C'de tutun.|pH'ı ve sıvının altında kalmasını izleyin; genellikle 3–4 hafta sürer, kabarcıklar durduğunda ve pH ≤4,6 olduğunda hazırdır.",
+  "Genel kuru tuzlama yönteminin uyarlaması, bağımsız doğrulanmamıştır. Hazırlamadan önce doğrulanmış tarif kullanın. En fazla 4 °C'de soğutun. Konserve yapmayın. Küflü, sümüksü veya kötü kokulu partileri atın."
+ ],
+ "fermented-turnip-carrot": [
+  "Havuçlu fermente şalgam",
+  "300 g şalgam, 200 g havuç; 2¼ ABD çay kaşığı turşuluk tuz; hava kilidi, ağırlık ve pH metre.",
+  "Malzemeleri yıkayıp ince doğrayın veya rendeleyin.|Suyu çıkana kadar tuzla ovun; temiz, gıdaya uygun kaba sıkıca bastırın.|Salamuranın altında ağırlıkla tutun; gerekirse %2 salamura (litre su başına 20 g tuz) ekleyin. Hava kilidini takıp karanlıkta 20–22 °C'de tutun.|pH'ı ve sıvının altında kalmasını izleyin; genellikle 3–4 hafta sürer, kabarcıklar durduğunda ve pH ≤4,6 olduğunda hazırdır.",
+  "Genel kuru tuzlama yönteminin uyarlaması, bağımsız doğrulanmamıştır. Hazırlamadan önce doğrulanmış tarif kullanın. En fazla 4 °C'de soğutun. Konserve yapmayın. Küflü, sümüksü veya kötü kokulu partileri atın."
+ ],
+ "fermented-cabbage-ginger": [
+  "Zencefilli fermente lahana",
+  "495 g lahana, 5 g zencefil; 2¼ ABD çay kaşığı turşuluk tuz; hava kilidi, ağırlık ve pH metre.",
+  "Malzemeleri yıkayıp ince doğrayın veya rendeleyin.|Suyu çıkana kadar tuzla ovun; temiz, gıdaya uygun kaba sıkıca bastırın.|Salamuranın altında ağırlıkla tutun; gerekirse %2 salamura (litre su başına 20 g tuz) ekleyin. Hava kilidini takıp karanlıkta 20–22 °C'de tutun.|pH'ı ve sıvının altında kalmasını izleyin; genellikle 3–4 hafta sürer, kabarcıklar durduğunda ve pH ≤4,6 olduğunda hazırdır.",
+  "Genel kuru tuzlama yönteminin uyarlaması, bağımsız doğrulanmamıştır. Hazırlamadan önce doğrulanmış tarif kullanın. En fazla 4 °C'de soğutun. Konserve yapmayın. Küflü, sümüksü veya kötü kokulu partileri atın."
+ ],
+ "apricot-juice-wine": [
+  "Kayısı suyundan şarap",
+  "4 l pastörize, koruyucusuz kayısı suyu; talimata göre şarap mayası ve maya besini; hidrometreye göre şeker.",
+  "Ekipmanı dezenfekte edin, asitlik ve yoğunluğu ölçün; kaynağa göre hedef SG 1,085–1,090 değerine ayarlayın.|Maya ve maya besinini ekleyip hava kilidini takın.|Yoğunluğu ve mayaya uygun sıcaklığı izleyin; kaynağa göre tortudan ayırın.|Fermantasyonun bittiği doğrulanınca tortudan ayırıp berraklaşana kadar olgunlaştırın.",
+  "Yalnızca yetişkinler için. Genel yöntemin uyarlaması, bağımsız doğrulanmış tarif değildir. Aktif fermantasyonu gaz çıkışı olmadan asla kapatmayın."
+ ],
+ "cranberry-juice-wine": [
+  "Turna yemişi suyundan şarap",
+  "4 l pastörize, koruyucusuz turna yemişi suyu; talimata göre şarap mayası ve maya besini; hidrometreye göre şeker.",
+  "Ekipmanı dezenfekte edin, asitlik ve yoğunluğu ölçün; kaynağa göre hedef SG 1,085–1,090 değerine ayarlayın.|Maya ve maya besinini ekleyip hava kilidini takın.|Yoğunluğu ve mayaya uygun sıcaklığı izleyin; kaynağa göre tortudan ayırın.|Fermantasyonun bittiği doğrulanınca tortudan ayırıp berraklaşana kadar olgunlaştırın.",
+  "Yalnızca yetişkinler için. Genel yöntemin uyarlaması, bağımsız doğrulanmış tarif değildir. Aktif fermantasyonu gaz çıkışı olmadan asla kapatmayın."
+ ],
+ "plain-kombucha": [
+  "Siyah çay kombuçası",
+  "1 ABD galonu filtrelenmiş su, 4–8 poşet siyah çay, 1 fincan şeker, 1–2 fincan olgun başlangıç kombuçası, 1 SCOBY.",
+  "Çayı 10 dakika demleyin, poşetleri çıkarın, şekeri çözün ve soğutun.|Temiz, gıdaya uygun kaba SCOBY ve başlangıç sıvısını ekleyin.|Temiz bezle örtün; 7–14 gün boyunca 18–26 °C'de fermente edin, asitliği izleyin.|Temiz kaplara aktarıp ikinci gazlandırma yapmadan hemen buzdolabına alın.",
+  "Alkol içerebilir. Küf görülürse tüm partiyi atın. Buzdolabında saklayın."
+ ],
+ "baechu-kimchi": [
+  "Çin lahanası kimçisi",
+  "6–8 lb Çin lahanası, 1½ ABD fincanı iri iyotsuz tuz, 1 galon ve ½ fincan su, 2 yemek kaşığı yapışkan pirinç unu, 1–10 diş sarımsak, 3 dilim zencefil, 1 fincan Kore acı biber tozu, 1–1½ lb daikon, 10 taze soğan; isteğe bağlı Asya armudu ve 1 çay kaşığı balık sosu.",
+  "Lahanayı 2 inçlik parçalara doğrayın, bir galon suda çözülmüş ½ fincan tuza batırıp süzün; kalan tuzu ovun ve 3–6 saat bekletin.|3–4 kez durulayıp 30 dakika süzün. Pirinç ununu ½ fincan suda pişirin, soğutup baharatları ve şerit doğranmış sebzeleri ekleyin.|Lahanayla karıştırın, temiz kabı üçte iki oranında doldurun; gaz çıkışına izin verin.|Yaklaşık 20 °C'de 1–2 gün veya buzdolabında 3–4 gün fermente edin; pH ≤4,6 olduğunu doğrulayın.",
+  "En fazla 4 °C'de saklayın; tercihen 2 hafta içinde tüketin. Küf varsa atın. Kaynaktaki tam yöntemi izleyin."
+ ],
+ "canned-asparagus": [
+  "Kuşkonmaz turşusu",
+  "10 lb kuşkonmaz, 6 büyük diş sarımsak, her birinden 4½ ABD fincanı su ve sirke (%5), ½ fincan turşuluk tuz, 3 çay kaşığı dereotu tohumu; isteğe bağlı 6 küçük acı biber.",
+  "Kuşkonmazları yıkayın ve kavanoza sığacak şekilde kısaltın. Altı sıcak, geniş ağızlı pint kavanozun her birine bir diş sarımsak koyun.|Kuşkonmazla doldurun, diğer malzemeleri kaynatın, isteğe bağlı acı biberleri dağıtın ve sıcak salamurayı ½ inç boşluk bırakarak dökün.|Kabarcıkları çıkarın, ağızları silin, kapakları kapatıp kaynar su banyosunda işlem uygulayın.",
+  "Pint: 10/15/20 dakika 0–1000 / 1001–6000 / 6000 fit üzeri rakımlarda. 12–24 saat sonra sızdırmazlığı kontrol edin; oranları değiştirmeyin."
+ ],
+ "canned-dilled-green-beans": [
+  "Dereotlu yeşil fasulye turşusu",
+  "4 lb yeşil taze fasulye, 8–16 dereotu çiçek salkımı, ½ ABD fincanı turşuluk tuz, 4 fincan sirke (%5), 4 fincan su; isteğe bağlı 8 diş sarımsak ve 1 çay kaşığı pul biber.",
+  "Fasulyeleri yıkayıp temizleyin ve 4 inç uzunluğunda kesin.|Her steril pint kavanoza 1–2 dereotu çiçek salkımı ve isteğe bağlı bir diş sarımsak koyun; fasulyeleri dik yerleştirin.|Su, sirke, tuz ve acı biberi kaynatın; ½ inç boşluk bırakarak dökün, kapatıp kaynar su banyosunda işlem uygulayın.",
+  "Pint: 5/10/15 dakika 0–1000 / 1001–6000 / 6000 fit üzeri rakımlarda. 12–24 saat sonra sızdırmazlığı kontrol edin; oranları değiştirmeyin."
+ ],
+ "canned-dilled-yellow-beans": [
+  "Dereotlu sarı fasulye turşusu",
+  "4 lb sarı taze fasulye, 8–16 dereotu çiçek salkımı, ½ ABD fincanı turşuluk tuz, 4 fincan sirke (%5), 4 fincan su; isteğe bağlı 8 diş sarımsak ve 1 çay kaşığı pul biber.",
+  "Fasulyeleri yıkayıp temizleyin ve 4 inç uzunluğunda kesin.|Her steril pint kavanoza 1–2 dereotu çiçek salkımı ve isteğe bağlı bir diş sarımsak koyun; fasulyeleri dik yerleştirin.|Su, sirke, tuz ve acı biberi kaynatın; ½ inç boşluk bırakarak dökün, kapatıp kaynar su banyosunda işlem uygulayın.",
+  "Pint: 5/10/15 dakika 0–1000 / 1001–6000 / 6000 fit üzeri rakımlarda. 12–24 saat sonra sızdırmazlığı kontrol edin; oranları değiştirmeyin."
+ ],
+ "canned-mixed-pickled-vegetables": [
+  "Konserve karışık sebze turşusu",
+  "4 lb salatalık, 2 lb küçük soğan, 4 ABD fincanı kereviz sapı, havuç, kırmızı biber ve karnabaharın her birinden 2 fincan; 5 fincan sirke (%5), ¼ fincan hazır hardal, ½ fincan turşuluk tuz, 3½ fincan şeker, 3 yemek kaşığı kereviz tohumu, 2 yemek kaşığı hardal tohumu, karanfil ve zerdeçalın her birinden ½ çay kaşığı.",
+  "Sebzeleri kaynakta belirtilen boyutlarda hazırlayın, karıştırın ve buz altında 3–4 saat soğutun.|Sirke, hardal, tuz, şeker ve baharatları kaynatın; sebzeleri süzüp salamuraya ekleyin ve yavaşça tekrar kaynatın.|Sebzeleri ayırıp salamurayı saklayın. Steril pint veya temiz quart kavanozları sebze ve sıvıyla ½ inç boşluk bırakarak doldurun.|Kapakları kapatıp kaynar su banyosunda işlem uygulayın.",
+  "Pint: 5/10/15 dakika; quart: 10/15/20 dakika 0–1000 / 1001–6000 / 6000 fit üzeri rakımlarda. 12–24 saat sonra sızdırmazlığı kontrol edin; oranları değiştirmeyin."
+ ],
+ "canned-three-bean-salad": [
+  "Üç bakliyatlı marine salata",
+  "1½ ABD fincanı haşlanmış taze fasulye, 1½ fincan süzülmüş konserve kırmızı fasulye, 1 fincan süzülmüş konserve nohut, soğan, kereviz, yeşil biber ve sirkeden (%5) her birinden ½ fincan, ¼ fincan şişelenmiş limon suyu, ¾ fincan şeker, ¼ fincan yağ, ½ çay kaşığı turşuluk tuz, 1¼ fincan su.",
+  "Fasulyeleri 1–2 inçlik parçalara kesin, 3 dakika haşlayıp soğutun; kırmızı fasulyeyi durulayıp süzün.|Sirke, limon suyu, şeker ve suyu kaynatın; ocaktan alıp yağ ve tuzu karıştırın.|Sebze ve bakliyatı ekleyip hafifçe kaynatın; buzdolabında 12–14 saat marine edin ve yeniden kaynatın.|Temiz kavanozları sebze ve sıcak sıvıyla ½ inç boşluk bırakarak doldurun; kaynar su banyosunda işlem uygulayın.",
+  "Half-pint veya pint: 15/20/25 dakika 0–1000 / 1001–6000 / 6000 fit üzeri rakımlarda. 12–24 saat sonra sızdırmazlığı kontrol edin; oranları değiştirmeyin."
+ ],
+ "crock-cabbage-caraway": [
+  "Kapta Karaman kimyonlu fermente lahana",
+  "500 g lahana, 1 çay kaşığı Karaman kimyonu; 2 ABD çay kaşığı turşuluk tuz, ağırlık, hava kilidi ve pH metre.",
+  "Sebzeleri yıkayıp ince doğrayın veya rendeleyin; tuz ve belirtilen baharatları ekleyin.|Suyunu bırakana kadar ovun, temiz gıda kabına sıkıca bastırın.|Ağırlıkla salamura seviyesinin 1–2 inç altında tutun; gerekirse %2 salamura (litre su başına 20 g tuz) ekleyin.|Hava kilidini takıp karanlıkta 20–22 °C'de tutun, pH'ı ve sıvının altında kalmasını izleyin. Genellikle 3–4 hafta: yalnızca pH ≤4,6 olduğunda ve kabarcıklar durduğunda bitirin.",
+  "UMN genel önerilerinin uyarlaması, bağımsız doğrulanmamıştır. Hazırlamadan önce doğrulanmış tarif kullanın. En fazla 4 °C'de soğutun; konserve yapmayın. Küflü, sümüksü veya kötü kokulu partileri atın."
+ ],
+ "crock-cabbage-dill": [
+  "Kapta dereotlu fermente lahana",
+  "500 g lahana, 1 çay kaşığı dereotu tohumu; 2 ABD çay kaşığı turşuluk tuz, ağırlık, hava kilidi ve pH metre.",
+  "Sebzeleri yıkayıp ince doğrayın veya rendeleyin; tuz ve belirtilen baharatları ekleyin.|Suyunu bırakana kadar ovun, temiz gıda kabına sıkıca bastırın.|Ağırlıkla salamura seviyesinin 1–2 inç altında tutun; gerekirse %2 salamura (litre su başına 20 g tuz) ekleyin.|Hava kilidini takıp karanlıkta 20–22 °C'de tutun, pH'ı ve sıvının altında kalmasını izleyin. Genellikle 3–4 hafta: yalnızca pH ≤4,6 olduğunda ve kabarcıklar durduğunda bitirin.",
+  "UMN genel önerilerinin uyarlaması, bağımsız doğrulanmamıştır. Hazırlamadan önce doğrulanmış tarif kullanın. En fazla 4 °C'de soğutun; konserve yapmayın. Küflü, sümüksü veya kötü kokulu partileri atın."
+ ],
+ "crock-cabbage-juniper": [
+  "Kapta ardıçlı fermente lahana",
+  "500 g lahana, 3 yenilebilir ardıç meyvesi; 2 ABD çay kaşığı turşuluk tuz, ağırlık, hava kilidi ve pH metre.",
+  "Sebzeleri yıkayıp ince doğrayın veya rendeleyin; tuz ve belirtilen baharatları ekleyin.|Suyunu bırakana kadar ovun, temiz gıda kabına sıkıca bastırın.|Ağırlıkla salamura seviyesinin 1–2 inç altında tutun; gerekirse %2 salamura (litre su başına 20 g tuz) ekleyin.|Hava kilidini takıp karanlıkta 20–22 °C'de tutun, pH'ı ve sıvının altında kalmasını izleyin. Genellikle 3–4 hafta: yalnızca pH ≤4,6 olduğunda ve kabarcıklar durduğunda bitirin.",
+  "UMN genel önerilerinin uyarlaması, bağımsız doğrulanmamıştır. Hazırlamadan önce doğrulanmış tarif kullanın. En fazla 4 °C'de soğutun; konserve yapmayın. Küflü, sümüksü veya kötü kokulu partileri atın."
+ ],
+ "crock-cabbage-mustard": [
+  "Kapta hardal tohumlu fermente lahana",
+  "500 g lahana, 1 çay kaşığı hardal tohumu; 2 ABD çay kaşığı turşuluk tuz, ağırlık, hava kilidi ve pH metre.",
+  "Sebzeleri yıkayıp ince doğrayın veya rendeleyin; tuz ve belirtilen baharatları ekleyin.|Suyunu bırakana kadar ovun, temiz gıda kabına sıkıca bastırın.|Ağırlıkla salamura seviyesinin 1–2 inç altında tutun; gerekirse %2 salamura (litre su başına 20 g tuz) ekleyin.|Hava kilidini takıp karanlıkta 20–22 °C'de tutun, pH'ı ve sıvının altında kalmasını izleyin. Genellikle 3–4 hafta: yalnızca pH ≤4,6 olduğunda ve kabarcıklar durduğunda bitirin.",
+  "UMN genel önerilerinin uyarlaması, bağımsız doğrulanmamıştır. Hazırlamadan önce doğrulanmış tarif kullanın. En fazla 4 °C'de soğutun; konserve yapmayın. Küflü, sümüksü veya kötü kokulu partileri atın."
+ ],
+ "crock-cabbage-coriander": [
+  "Kapta kişnişli fermente lahana",
+  "500 g lahana, 1 çay kaşığı kişniş tohumu; 2 ABD çay kaşığı turşuluk tuz, ağırlık, hava kilidi ve pH metre.",
+  "Sebzeleri yıkayıp ince doğrayın veya rendeleyin; tuz ve belirtilen baharatları ekleyin.|Suyunu bırakana kadar ovun, temiz gıda kabına sıkıca bastırın.|Ağırlıkla salamura seviyesinin 1–2 inç altında tutun; gerekirse %2 salamura (litre su başına 20 g tuz) ekleyin.|Hava kilidini takıp karanlıkta 20–22 °C'de tutun, pH'ı ve sıvının altında kalmasını izleyin. Genellikle 3–4 hafta: yalnızca pH ≤4,6 olduğunda ve kabarcıklar durduğunda bitirin.",
+  "UMN genel önerilerinin uyarlaması, bağımsız doğrulanmamıştır. Hazırlamadan önce doğrulanmış tarif kullanın. En fazla 4 °C'de soğutun; konserve yapmayın. Küflü, sümüksü veya kötü kokulu partileri atın."
+ ],
+ "fermented-kohlrabi-carrot": [
+  "Havuçlu fermente alabaş",
+  "300 g alabaş, 200 g havuç; 2 ABD çay kaşığı turşuluk tuz, ağırlık, hava kilidi ve pH metre.",
+  "Sebzeleri yıkayıp ince doğrayın veya rendeleyin; tuz ve belirtilen baharatları ekleyin.|Suyunu bırakana kadar ovun, temiz gıda kabına sıkıca bastırın.|Ağırlıkla salamura seviyesinin 1–2 inç altında tutun; gerekirse %2 salamura (litre su başına 20 g tuz) ekleyin.|Hava kilidini takıp karanlıkta 20–22 °C'de tutun, pH'ı ve sıvının altında kalmasını izleyin. Genellikle 3–4 hafta: yalnızca pH ≤4,6 olduğunda ve kabarcıklar durduğunda bitirin.",
+  "UMN genel önerilerinin uyarlaması, bağımsız doğrulanmamıştır. Hazırlamadan önce doğrulanmış tarif kullanın. En fazla 4 °C'de soğutun; konserve yapmayın. Küflü, sümüksü veya kötü kokulu partileri atın."
+ ],
+ "fermented-red-cabbage-beet": [
+  "Pancarlı fermente kırmızı lahana",
+  "450 g kırmızı lahana, 50 g pancar; 2 ABD çay kaşığı turşuluk tuz, ağırlık, hava kilidi ve pH metre.",
+  "Sebzeleri yıkayıp ince doğrayın veya rendeleyin; tuz ve belirtilen baharatları ekleyin.|Suyunu bırakana kadar ovun, temiz gıda kabına sıkıca bastırın.|Ağırlıkla salamura seviyesinin 1–2 inç altında tutun; gerekirse %2 salamura (litre su başına 20 g tuz) ekleyin.|Hava kilidini takıp karanlıkta 20–22 °C'de tutun, pH'ı ve sıvının altında kalmasını izleyin. Genellikle 3–4 hafta: yalnızca pH ≤4,6 olduğunda ve kabarcıklar durduğunda bitirin.",
+  "UMN genel önerilerinin uyarlaması, bağımsız doğrulanmamıştır. Hazırlamadan önce doğrulanmış tarif kullanın. En fazla 4 °C'de soğutun; konserve yapmayın. Küflü, sümüksü veya kötü kokulu partileri atın."
+ ],
+ "fermented-carrot-ginger": [
+  "Zencefilli fermente havuç",
+  "495 g havuç, 5 g zencefil; 2 ABD çay kaşığı turşuluk tuz, ağırlık, hava kilidi ve pH metre.",
+  "Sebzeleri yıkayıp ince doğrayın veya rendeleyin; tuz ve belirtilen baharatları ekleyin.|Suyunu bırakana kadar ovun, temiz gıda kabına sıkıca bastırın.|Ağırlıkla salamura seviyesinin 1–2 inç altında tutun; gerekirse %2 salamura (litre su başına 20 g tuz) ekleyin.|Hava kilidini takıp karanlıkta 20–22 °C'de tutun, pH'ı ve sıvının altında kalmasını izleyin. Genellikle 3–4 hafta: yalnızca pH ≤4,6 olduğunda ve kabarcıklar durduğunda bitirin.",
+  "UMN genel önerilerinin uyarlaması, bağımsız doğrulanmamıştır. Hazırlamadan önce doğrulanmış tarif kullanın. En fazla 4 °C'de soğutun; konserve yapmayın. Küflü, sümüksü veya kötü kokulu partileri atın."
+ ],
+ "fermented-cabbage-radish": [
+  "Turplu fermente lahana",
+  "400 g lahana, 100 g turp; 2 ABD çay kaşığı turşuluk tuz, ağırlık, hava kilidi ve pH metre.",
+  "Sebzeleri yıkayıp ince doğrayın veya rendeleyin; tuz ve belirtilen baharatları ekleyin.|Suyunu bırakana kadar ovun, temiz gıda kabına sıkıca bastırın.|Ağırlıkla salamura seviyesinin 1–2 inç altında tutun; gerekirse %2 salamura (litre su başına 20 g tuz) ekleyin.|Hava kilidini takıp karanlıkta 20–22 °C'de tutun, pH'ı ve sıvının altında kalmasını izleyin. Genellikle 3–4 hafta: yalnızca pH ≤4,6 olduğunda ve kabarcıklar durduğunda bitirin.",
+  "UMN genel önerilerinin uyarlaması, bağımsız doğrulanmamıştır. Hazırlamadan önce doğrulanmış tarif kullanın. En fazla 4 °C'de soğutun; konserve yapmayın. Küflü, sümüksü veya kötü kokulu partileri atın."
+ ],
+ "redcurrant-juice-wine": [
+  "Kırmızı frenk üzümü suyundan şarap",
+  "4 l pastörize, koruyucusuz kırmızı frenk üzümü suyu; talimata göre şarap mayası ve maya besini; hidrometreye göre şeker.",
+  "Ekipmanı dezenfekte edin, asitlik ve yoğunluğu ölçün; kaynağa göre hedef SG 1,085–1,090 değerine ayarlayın.|Maya ve maya besinini ekleyip hava kilidini takın.|Yoğunluğu ve mayaya uygun sıcaklığı izleyin; kaynağa göre tortudan ayırın.|Fermantasyonun bittiği doğrulanınca tortudan ayırıp berraklaşana kadar olgunlaştırın.",
+  "Yalnızca yetişkinler için. Genel yöntemin uyarlaması, bağımsız doğrulanmamıştır. Yalnızca fermantasyonun bittiği doğrulanınca şişeleyin; aktif fermantasyonu asla hava geçirmez kapatmayın."
+ ],
+ "gooseberry-juice-wine": [
+  "Bektaşi üzümü suyundan şarap",
+  "4 l pastörize, koruyucusuz bektaşi üzümü suyu; talimata göre şarap mayası ve maya besini; hidrometreye göre şeker.",
+  "Ekipmanı dezenfekte edin, asitlik ve yoğunluğu ölçün; kaynağa göre hedef SG 1,085–1,090 değerine ayarlayın.|Maya ve maya besinini ekleyip hava kilidini takın.|Yoğunluğu ve mayaya uygun sıcaklığı izleyin; kaynağa göre tortudan ayırın.|Fermantasyonun bittiği doğrulanınca tortudan ayırıp berraklaşana kadar olgunlaştırın.",
+  "Yalnızca yetişkinler için. Genel yöntemin uyarlaması, bağımsız doğrulanmamıştır. Yalnızca fermantasyonun bittiği doğrulanınca şişeleyin; aktif fermantasyonu asla hava geçirmez kapatmayın."
+ ],
+ "pineapple-juice-wine": [
+  "Ananas suyundan şarap",
+  "4 l pastörize, koruyucusuz ananas suyu; talimata göre şarap mayası ve maya besini; hidrometreye göre şeker.",
+  "Ekipmanı dezenfekte edin, asitlik ve yoğunluğu ölçün; kaynağa göre hedef SG 1,085–1,090 değerine ayarlayın.|Maya ve maya besinini ekleyip hava kilidini takın.|Yoğunluğu ve mayaya uygun sıcaklığı izleyin; kaynağa göre tortudan ayırın.|Fermantasyonun bittiği doğrulanınca tortudan ayırıp berraklaşana kadar olgunlaştırın.",
+  "Yalnızca yetişkinler için. Genel yöntemin uyarlaması, bağımsız doğrulanmamıştır. Yalnızca fermantasyonun bittiği doğrulanınca şişeleyin; aktif fermantasyonu asla hava geçirmez kapatmayın."
+ ],
+ "traditional-still-mead": [
+  "Geleneksel gazsız bal şarabı",
+  "14 lb bal, 4 ABD galonu su, her biri 5 g olan iki paket şampanya mayası, ½ çay kaşığı maya besini (veya ürün talimatındaki doz).",
+  "Bal ve suyu karıştırın, 71 °C'de 20 dakika tutun; maya eklemeye uygun sıcaklığa soğutun.|Fermantasyon kabını dezenfekte edin, maya besinini ve hazırlanmış mayayı ekleyin; hava kilidini takıp yoğunluğu izleyin.|Gerektikçe tortudan ayırın; fermantasyon sonrası 3–4 ay berraklaşmaya ve olgunlaşmaya bırakın.|Bitişi doğruladıktan sonra şişeleyin; gazlandırmak için şeker eklemeyin.",
+  "Yalnızca yetişkinler için. Aktif fermantasyonu asla hava geçirmez kapatmayın; alkol oranı başlangıç ve son yoğunluğa bağlıdır."
+ ],
+ "kombucha-ginger-serving": [
+  "Zencefilli kombu çayı",
+  "250 ml hazır soğutulmuş kombu çayı, 5 g taze zencefil, 1 çay kaşığı bal, buz.",
+  "Taze malzemeleri yıkayın, doğrayın veya ezin.|Temiz bardakta hazır kombu çayıyla karıştırın.|Buzla servis edin. İkinci fermantasyona bırakmayın.",
+  "Hemen için veya en fazla 4 °C'de en çok 2 gün saklayın. Alkol içerebilir; gazlandırmak için kapatmayın."
+ ],
+ "kombucha-strawberry-basil": [
+  "Çilek ve fesleğenli kombu çayı",
+  "250 ml hazır soğutulmuş kombu çayı, 50 g çilek, 3 fesleğen yaprağı, buz.",
+  "Taze malzemeleri yıkayın, doğrayın veya ezin.|Temiz bardakta hazır kombu çayıyla karıştırın.|Buzla servis edin. İkinci fermantasyona bırakmayın.",
+  "Hemen için veya en fazla 4 °C'de en çok 2 gün saklayın. Alkol içerebilir; gazlandırmak için kapatmayın."
+ ],
+ "green-tomato-relish": [
+  "Yeşil domates relish sosu",
+  "10 lb yeşil domates, kırmızı ve yeşil biberden 1½ lb ayrı ayrı, 2 lb soğan, ½ ABD fincanı turşuluk tuz, 4 fincan su, 4 fincan şeker, 4 fincan sirke (%5), ⅓ fincan hazır sarı hardal, 2 yemek kaşığı mısır nişastası.",
+  "Sebzeleri doğrayın; suda çözülmüş tuzu üzerine dökün.|Kaynatın, 5 dakika kısık ateşte pişirip süzün.|Diğer malzemeleri ekleyip 5 dakika yavaşça kaynatın.|Steril pint kavanozları ½ inç boşluk bırakarak doldurun.|Kapakları kapatıp kaynar su banyosunda işlem uygulayın.",
+  "Pint: 5/10/15 dakika 0–1000 / 1001–6000 / 6000 fit üzeri rakımlarda. Hazırlamadan önce kaynaktaki tam tarifi okuyun; oranları değiştirmeyin. Sızdırmazlığı kontrol edin."
+ ],
+ "cucumber-relish": [
+  "Salatalık relish sosu",
+  "12 ABD fincanı doğranmış salatalık, kırmızı ve yeşil biberden 3 fincan ayrı ayrı, 1 fincan soğan, ¾ fincan turşuluk tuz, 4 fincan buz, 8 fincan su, 2 fincan şeker, hardal tohumu, zerdeçal, yenibahar ve karanfilin her birinden 4 çay kaşığı, 6 fincan beyaz sirke (%5).",
+  "Sebzeleri tuzlu buzlu suda 4 saat bekletin; süzün, taze buzlu suda 1 saat bekletip tekrar süzün.|Sirke ve şekeri torbadaki baharatlarla kaynatın; sebzelerin üzerine döküp 24 saat soğutun.|Yeniden kaynatıp temiz kavanozları sıcak halde ½ inç boşluk bırakarak doldurun.|Kapakları kapatıp kaynar su banyosunda işlem uygulayın.",
+  "Half-pint/pint: 10/15/20 dakika 0–1000 / 1001–6000 / 6000 fit üzeri rakımlarda. Hazırlamadan önce kaynaktaki tam tarifi okuyun; oranları değiştirmeyin. Sızdırmazlığı kontrol edin."
+ ],
+ "corn-relish": [
+  "Mısır relish turşusu",
+  "10 ABD fincanı mısır tanesi, kırmızı biber, yeşil biber ve kerevizin her birinden 2½ fincan, 1¼ fincan soğan, 1¾ fincan şeker, 5 fincan sirke (%5), 2½ yemek kaşığı turşuluk tuz, 2½ çay kaşığı kereviz tohumu, 2½ yemek kaşığı öğütülmüş hardal, 1¼ çay kaşığı zerdeçal.",
+  "Mısır koçanlarını 5 dakika haşlayıp soğutun ve tanelerini ayırın.|Mısır hariç doğranmış sebzeleri sirke, şeker, tuz ve kereviz tohumuyla 5 dakika kısık ateşte pişirin.|Hardal ve zerdeçalı ½ fincan sıcak karışımda karıştırın, mısırla birlikte geri ekleyip 5 dakika kısık ateşte pişirin.|Sıcak doldurup ½ inç boşluk bırakın.|Kapakları kapatıp kaynar su banyosunda işlem uygulayın.",
+  "Half-pint/pint: 15/20/25 dakika 0–1000 / 1001–6000 / 6000 fit üzeri rakımlarda. Hazırlamadan önce kaynaktaki tam tarifi okuyun; oranları değiştirmeyin. Sızdırmazlığı kontrol edin."
+ ],
+ "sweet-green-tomatoes": [
+  "Tatlı ekşi yeşil domates",
+  "10–11 lb yeşil domates (16 ABD fincanı doğranmış), 2 fincan doğranmış soğan, ¼ fincan turşuluk tuz, 3 fincan esmer şeker, 4 fincan sirke (%5), hardal tohumu, yenibahar, kereviz tohumu ve karanfilin her birinden 1 yemek kaşığı.",
+  "Domates ve soğanı doğrayın; tuzlayıp 4–6 saat bekletin ve süzün.|Şekeri sirkede çözün, baharat torbası ve sebzeleri ekleyin; gerekirse yalnızca üzerini örtecek en az miktarda su ekleyin.|Domatesler yarı saydam olana kadar 30 dakika kısık ateşte pişirin; baharatları çıkarın.|Sıcak domates ve salamurayla ½ inç boşluk bırakarak doldurun.|Kapakları kapatıp kaynar su banyosunda işlem uygulayın.",
+  "Pint: 10/15/20; quart: 15/20/25 dakika 0–1000 / 1001–6000 / 6000 fit üzeri rakımlarda. Hazırlamadan önce kaynaktaki tam tarifi okuyun; oranları değiştirmeyin. Sızdırmazlığı kontrol edin."
+ ],
+ "crock-garlic-dill": [
+  "Sarımsaklı dereotlu fermente salatalık",
+  "1 ABD galonluk kap için: 4 lb salatalık, 8 fincan su, ½ fincan turşuluk tuz, ¼ fincan sirke (%5), 2 yemek kaşığı dereotu tohumu, 2 diş sarımsak.",
+  "Salatalıkları yıkayın, çiçek tarafındaki uçlardan 1/16 inç kesin.|Dereotunun yarısını, salatalıkları ve kalan baharatları kat kat dizin.|Tuzu su ve sirkede çözün; salamurayı dökün ve gıdaya uygun ağırlıkla bastırın.|3–4 hafta boyunca 21–24 °C'de fermente edin, haftada birkaç kez kontrol edin.",
+  "Kaynağa göre isteğe bağlı baharatlı çeşittir. Salamurayı değiştirmeyin. Hazır salatalıkları soğutun; yumuşak, sümüksü veya kötü kokulu olanları atın."
+ ],
+ "crock-garlic-hot-dill": [
+  "Sarımsaklı acı biberli fermente salatalık",
+  "1 ABD galonluk kap için: 4 lb salatalık, 8 fincan su, ½ fincan turşuluk tuz, ¼ fincan sirke (%5), 2 yemek kaşığı dereotu tohumu, 2 diş sarımsak, 2 kurutulmuş acı biber.",
+  "Salatalıkları yıkayın, çiçek tarafındaki uçlardan 1/16 inç kesin.|Dereotunun yarısını, salatalıkları ve kalan baharatları kat kat dizin.|Tuzu su ve sirkede çözün; salamurayı dökün ve gıdaya uygun ağırlıkla bastırın.|3–4 hafta boyunca 21–24 °C'de fermente edin, haftada birkaç kez kontrol edin.",
+  "Kaynağa göre isteğe bağlı baharatlı çeşittir. Salamurayı değiştirmeyin. Hazır salatalıkları soğutun; yumuşak, sümüksü veya kötü kokulu olanları atın."
+ ],
+ "crock-garlic-spiced-dill": [
+  "Sarımsaklı baharatlı fermente salatalık",
+  "1 ABD galonluk kap için: 4 lb salatalık, 8 fincan su, ½ fincan turşuluk tuz, ¼ fincan sirke (%5), 2 yemek kaşığı dereotu tohumu, 2 diş sarımsak, 2 çay kaşığı bütün turşu baharatı.",
+  "Salatalıkları yıkayın, çiçek tarafındaki uçlardan 1/16 inç kesin.|Dereotunun yarısını, salatalıkları ve kalan baharatları kat kat dizin.|Tuzu su ve sirkede çözün; salamurayı dökün ve gıdaya uygun ağırlıkla bastırın.|3–4 hafta boyunca 21–24 °C'de fermente edin, haftada birkaç kez kontrol edin.",
+  "Kaynağa göre isteğe bağlı baharatlı çeşittir. Salamurayı değiştirmeyin. Hazır salatalıkları soğutun; yumuşak, sümüksü veya kötü kokulu olanları atın."
+ ],
+ "crock-hot-spiced-dill": [
+  "Acı biberli baharatlı fermente salatalık",
+  "1 ABD galonluk kap için: 4 lb salatalık, 8 fincan su, ½ fincan turşuluk tuz, ¼ fincan sirke (%5), 2 yemek kaşığı dereotu tohumu, 2 kurutulmuş acı biber, 2 çay kaşığı bütün turşu baharatı.",
+  "Salatalıkları yıkayın, çiçek tarafındaki uçlardan 1/16 inç kesin.|Dereotunun yarısını, salatalıkları ve kalan baharatları kat kat dizin.|Tuzu su ve sirkede çözün; salamurayı dökün ve gıdaya uygun ağırlıkla bastırın.|3–4 hafta boyunca 21–24 °C'de fermente edin, haftada birkaç kez kontrol edin.",
+  "Kaynağa göre isteğe bağlı baharatlı çeşittir. Salamurayı değiştirmeyin. Hazır salatalıkları soğutun; yumuşak, sümüksü veya kötü kokulu olanları atın."
+ ],
+ "crock-full-spice-dill": [
+  "Üç ilaveli fermente salatalık",
+  "1 ABD galonluk kap için: 4 lb salatalık, 8 fincan su, ½ fincan turşuluk tuz, ¼ fincan sirke (%5), 2 yemek kaşığı dereotu tohumu, 2 diş sarımsak, 2 kurutulmuş acı biber, 2 çay kaşığı bütün turşu baharatı.",
+  "Salatalıkları yıkayın, çiçek tarafındaki uçlardan 1/16 inç kesin.|Dereotunun yarısını, salatalıkları ve kalan baharatları kat kat dizin.|Tuzu su ve sirkede çözün; salamurayı dökün ve gıdaya uygun ağırlıkla bastırın.|3–4 hafta boyunca 21–24 °C'de fermente edin, haftada birkaç kez kontrol edin.",
+  "Kaynağa göre isteğe bağlı baharatlı çeşittir. Salamurayı değiştirmeyin. Hazır salatalıkları soğutun; yumuşak, sümüksü veya kötü kokulu olanları atın."
+ ],
+ "fermented-cabbage-fennel": [
+  "Rezeneli fermente lahana",
+  "2 kg lahana, 270 g rezene; 3 ABD yemek kaşığı turşuluk tuz, hava kilidi, ağırlık ve pH metre.",
+  "Malzemeleri yıkayıp ince doğrayın.|Suyunu bırakana kadar tuzla ovun; temiz gıda kabına sıkıca bastırın.|Salamuranın altında ağırlıkla tutun, gerekirse %2 salamura ekleyin. Hava kilidini takıp 20–22 °C'de tutun.|pH'ı ve sıvının altında kalmasını izleyin; genellikle 3–4 hafta. Kabarcıklar durduğunda ve pH ≤4,6 olduğunda soğutun.",
+  "Genel yöntemin uyarlaması, bağımsız doğrulanmamıştır; kaynaktaki doğrulanmış tarifleri kullanın. Konserve yapmayın; en fazla 4 °C'de saklayın. Bozulmuş partileri atın."
+ ],
+ "fermented-cabbage-daikon": [
+  "Daikonlu fermente lahana",
+  "2 kg lahana, 270 g daikon; 3 ABD yemek kaşığı turşuluk tuz, hava kilidi, ağırlık ve pH metre.",
+  "Malzemeleri yıkayıp ince doğrayın.|Suyunu bırakana kadar tuzla ovun; temiz gıda kabına sıkıca bastırın.|Salamuranın altında ağırlıkla tutun, gerekirse %2 salamura ekleyin. Hava kilidini takıp 20–22 °C'de tutun.|pH'ı ve sıvının altında kalmasını izleyin; genellikle 3–4 hafta. Kabarcıklar durduğunda ve pH ≤4,6 olduğunda soğutun.",
+  "Genel yöntemin uyarlaması, bağımsız doğrulanmamıştır; kaynaktaki doğrulanmış tarifleri kullanın. Konserve yapmayın; en fazla 4 °C'de saklayın. Bozulmuş partileri atın."
+ ],
+ "fermented-carrot-beet": [
+  "Pancarlı fermente havuç",
+  "1,8 kg havuç, 470 g pancar; 3 ABD yemek kaşığı turşuluk tuz, hava kilidi, ağırlık ve pH metre.",
+  "Malzemeleri yıkayıp ince doğrayın.|Suyunu bırakana kadar tuzla ovun; temiz gıda kabına sıkıca bastırın.|Salamuranın altında ağırlıkla tutun, gerekirse %2 salamura ekleyin. Hava kilidini takıp 20–22 °C'de tutun.|pH'ı ve sıvının altında kalmasını izleyin; genellikle 3–4 hafta. Kabarcıklar durduğunda ve pH ≤4,6 olduğunda soğutun.",
+  "Genel yöntemin uyarlaması, bağımsız doğrulanmamıştır; kaynaktaki doğrulanmış tarifleri kullanın. Konserve yapmayın; en fazla 4 °C'de saklayın. Bozulmuş partileri atın."
+ ],
+ "fermented-red-cabbage-apple": [
+  "Elmalı fermente kırmızı lahana",
+  "2 kg kırmızı lahana, 270 g çekirdek evi çıkarılmış elma; 3 ABD yemek kaşığı turşuluk tuz, hava kilidi, ağırlık ve pH metre.",
+  "Malzemeleri yıkayıp ince doğrayın.|Suyunu bırakana kadar tuzla ovun; temiz gıda kabına sıkıca bastırın.|Salamuranın altında ağırlıkla tutun, gerekirse %2 salamura ekleyin. Hava kilidini takıp 20–22 °C'de tutun.|pH'ı ve sıvının altında kalmasını izleyin; genellikle 3–4 hafta. Kabarcıklar durduğunda ve pH ≤4,6 olduğunda soğutun.",
+  "Genel yöntemin uyarlaması, bağımsız doğrulanmamıştır; kaynaktaki doğrulanmış tarifleri kullanın. Konserve yapmayın; en fazla 4 °C'de saklayın. Bozulmuş partileri atın."
+ ],
+ "pomegranate-juice-wine": [
+  "Nar suyundan şarap",
+  "4 l pastörize, koruyucusuz nar suyu; talimata göre şarap mayası ve maya besini; hidrometreye göre şeker.",
+  "Ekipmanı dezenfekte edin; yoğunluk ve asitliği ölçüp kaynağa göre ayarlayın.|Maya ve maya besinini ekleyip hava kilidini takın.|Yoğunluğu ve mayaya uygun sıcaklığı izleyin; kaynağa göre tortudan ayırın.|Fermantasyonun bittiği doğrulanınca tortudan ayırıp berraklaşana kadar olgunlaştırın.",
+  "Yalnızca yetişkinler için. Genel yöntemin uyarlaması, bağımsız doğrulanmamıştır. Yalnızca fermantasyonun bittiği doğrulanınca şişeleyin; aktif fermantasyonu asla hava geçirmez kapatmayın."
+ ],
+ "quince-juice-wine": [
+  "Ayva suyundan şarap",
+  "4 l pastörize, koruyucusuz ayva suyu; talimata göre şarap mayası ve maya besini; hidrometreye göre şeker.",
+  "Ekipmanı dezenfekte edin; yoğunluk ve asitliği ölçüp kaynağa göre ayarlayın.|Maya ve maya besinini ekleyip hava kilidini takın.|Yoğunluğu ve mayaya uygun sıcaklığı izleyin; kaynağa göre tortudan ayırın.|Fermantasyonun bittiği doğrulanınca tortudan ayırıp berraklaşana kadar olgunlaştırın.",
+  "Yalnızca yetişkinler için. Genel yöntemin uyarlaması, bağımsız doğrulanmamıştır. Yalnızca fermantasyonun bittiği doğrulanınca şişeleyin; aktif fermantasyonu asla hava geçirmez kapatmayın."
+ ],
+ "mulberry-juice-wine": [
+  "Dut suyundan şarap",
+  "4 l pastörize, koruyucusuz dut suyu; talimata göre şarap mayası ve maya besini; hidrometreye göre şeker.",
+  "Ekipmanı dezenfekte edin; yoğunluk ve asitliği ölçüp kaynağa göre ayarlayın.|Maya ve maya besinini ekleyip hava kilidini takın.|Yoğunluğu ve mayaya uygun sıcaklığı izleyin; kaynağa göre tortudan ayırın.|Fermantasyonun bittiği doğrulanınca tortudan ayırıp berraklaşana kadar olgunlaştırın.",
+  "Yalnızca yetişkinler için. Genel yöntemin uyarlaması, bağımsız doğrulanmamıştır. Yalnızca fermantasyonun bittiği doğrulanınca şişeleyin; aktif fermantasyonu asla hava geçirmez kapatmayın."
+ ],
+ "milk-kefir": [
+  "Ev yapımı süt kefiri",
+  "2 ABD fincanı pastörize süt (UHT değil), 2 yemek kaşığı aktif süt kefiri tanesi.",
+  "Ellerinizi yıkayın ve ekipmanı dezenfekte edin.|Kefir tanelerini temiz kavanozda sütle karıştırıp temiz bezle örtün.|Karanlıkta 18–29 °C'de 18–24 saat tutun; pH 4,0–4,5 değerini kontrol edin.|Temiz kaba süzüp hemen soğutun.",
+  "En fazla 4 °C'de saklayın; 3 gün içinde tüketin. 24 saat içinde hedef asitliğe ulaşılmazsa veya küf oluşursa atın."
+ ],
+ "kvass-mint-serving": [
+  "Naneli ekmek kvası",
+  "250 ml hazır ekmek kvası, 3 nane yaprağı, 10 ml limon suyu.",
+  "Ek malzemeleri hazırlayın ve taze malzemeleri yıkayın.|Hazır soğutulmuş içecekle karıştırın.|Hemen servis edin; ikinci fermantasyona bırakmayın.",
+  "Başlangıç kültürü hazırlamak için değil, servis tarifidir. Gazlandırmak için kapatmayın; alkol içerebilir. En fazla 4 °C'de en çok 24 saat soğutun."
+ ],
+ "kefir-berry-serving": [
+  "Orman meyveli kefir içeceği",
+  "250 ml hazır kefir, 50 g yıkanmış orman meyvesi.",
+  "Ek malzemeleri hazırlayın ve taze malzemeleri yıkayın.|Hazır soğutulmuş içecekle karıştırın.|Hemen servis edin; ikinci fermantasyona bırakmayın.",
+  "Başlangıç kültürü hazırlamak için değil, servis tarifidir. Gazlandırmak için kapatmayın; alkol içerebilir. En fazla 4 °C'de en çok 24 saat soğutun."
+ ],
+ "kombucha-lemon-serving": [
+  "Limonlu kombu çayı",
+  "250 ml hazır kombu çayı, 10 ml limon suyu, 2 nane yaprağı.",
+  "Ek malzemeleri hazırlayın ve taze malzemeleri yıkayın.|Hazır soğutulmuş içecekle karıştırın.|Hemen servis edin; ikinci fermantasyona bırakmayın.",
+  "Başlangıç kültürü hazırlamak için değil, servis tarifidir. Gazlandırmak için kapatmayın; alkol içerebilir. En fazla 4 °C'de en çok 24 saat soğutun."
  ]
 };
