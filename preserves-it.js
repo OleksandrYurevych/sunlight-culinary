@@ -1,4 +1,4 @@
-/* Italian translation: 140/200. */
+/* Complete Italian translation: 200 recipes. */
 window.SUNLIGHT_PRESERVES_IT={
  "canned-dill": [
   "Cetrioli all'aneto in conserva",
@@ -839,5 +839,365 @@ window.SUNLIGHT_PRESERVES_IT={
   "250 g di mirtilli rossi americani, 500 ml di vodka alimentare al 40%, 30 g di zucchero.",
   "Lavare la frutta, affettare o schiacciare.|Mettere in un vaso pulito con vodka e zucchero.|Refrigerare 7 giorni, mescolando periodicamente.|Filtrare in una bottiglia pulita.",
   "Solo per adulti. Conservare in frigorifero; non a lungo. Grado alcolico finale sconosciuto."
+ ],
+ "canned-pickled-carrots": [
+  "Carote sottaceto in conserva",
+  "2¾ lb di carote pelate; 5½ tazze USA di aceto al 5%, 1 tazza d'acqua, 2 tazze di zucchero, 2 cucchiaini di sale per conserve, 8 cucchiaini di semi di senape, 4 cucchiaini di semi di sedano.",
+  "Tagliare le carote lavate a rondelle da ½ pollice.|Bollire aceto, acqua, zucchero e sale 3 min; aggiungere le carote e cuocere a fuoco lento circa 10 min.|Mettere 2 cucchiaini di semi di senape e 1 di semi di sedano in ogni vasetto pint caldo; lasciare 1 pollice sopra le carote e ½ pollice sopra il liquido.|Applicare i coperchi e trattare in acqua bollente.",
+  "Pint: 15/20/25 min a quote di 0–1000 / 1001–6000 / oltre 6000 piedi. Non modificare le proporzioni. Verificare la tenuta dopo 12–24 ore."
+ ],
+ "canned-bread-butter-cucumber": [
+  "Cetrioli agrodolci",
+  "6 lb di cetrioli per sottaceti, 8 tazze USA di cipolla affettata, ½ tazza di sale per conserve, 4 tazze di aceto al 5%, 4½ tazze di zucchero, 2 cucchiai di semi di senape, 1½ cucchiai di semi di sedano, 1 cucchiaio di curcuma.",
+  "Lavare, tagliare le estremità del fiore, affettare a 3/16 di pollice; mescolare con cipolla e sale.|Coprire con ghiaccio, refrigerare 3–4 ore e scolare.|Bollire gli altri ingredienti 10 min; aggiungere le verdure, riportare a ebollizione e riempire con il liquido lasciando ½ pollice di spazio libero.|Applicare i coperchi e trattare in acqua bollente.",
+  "Pint o quart: 10/15/20 min a quote di 0–1000 / 1001–6000 / oltre 6000 piedi. Non modificare le proporzioni. Verificare la tenuta dopo 12–24 ore."
+ ],
+ "canned-bread-butter-zucchini": [
+  "Zucchine agrodolci",
+  "6 lb di zucchine sottili (diametro 1–1½ pollici), 8 tazze USA di cipolla affettata, ½ tazza di sale per conserve, 4 tazze di aceto al 5%, 4½ tazze di zucchero, 2 cucchiai di semi di senape, 1½ cucchiai di semi di sedano, 1 cucchiaio di curcuma.",
+  "Lavare, tagliare le estremità del fiore, affettare a 3/16 di pollice; mescolare con cipolla e sale.|Coprire con ghiaccio, refrigerare 3–4 ore e scolare.|Bollire gli altri ingredienti 10 min; aggiungere le verdure, riportare a ebollizione e riempire con il liquido lasciando ½ pollice di spazio libero.|Applicare i coperchi e trattare in acqua bollente.",
+  "Pint o quart: 10/15/20 min a quote di 0–1000 / 1001–6000 / oltre 6000 piedi. Non modificare le proporzioni. Verificare la tenuta dopo 12–24 ore."
+ ],
+ "canned-pickled-cauliflower": [
+  "Cavolfiore sottaceto in conserva",
+  "12 tazze USA di cimette di cavolfiore (1–2 pollici), 4 tazze di aceto al 5%, 2 tazze di zucchero, 2 tazze di cipolla affettata, 1 tazza di peperone rosso a dadini, 2 cucchiai di semi di senape, 1 cucchiaio di semi di sedano, 1 cucchiaino di curcuma, 1 cucchiaino di peperoncino in fiocchi; sale per sbollentare.",
+  "Lavare, mondare e bollire 3 min in acqua con 4 cucchiaini di sale per conserve per gallone USA; scolare e raffreddare.|Cuocere a fuoco lento aceto, zucchero, cipolla, peperone rosso e spezie 5 min.|Distribuire cipolla e peperone nei vasetti; aggiungere verdure e marinata lasciando ½ pollice di spazio libero.|Applicare i coperchi e trattare in acqua bollente.",
+  "Half-pint o pint: 10/15/20 min a quote di 0–1000 / 1001–6000 / oltre 6000 piedi. Non modificare le proporzioni. Verificare la tenuta dopo 12–24 ore."
+ ],
+ "canned-pickled-brussels": [
+  "Cavolini di Bruxelles sottaceto in conserva",
+  "12 tazze USA di cavolini di Bruxelles piccoli, 4 tazze di aceto al 5%, 2 tazze di zucchero, 2 tazze di cipolla affettata, 1 tazza di peperone rosso a dadini, 2 cucchiai di semi di senape, 1 cucchiaio di semi di sedano, 1 cucchiaino di curcuma, 1 cucchiaino di peperoncino in fiocchi; sale per sbollentare.",
+  "Lavare, mondare e bollire 4 min in acqua con 4 cucchiaini di sale per conserve per gallone USA; scolare e raffreddare.|Cuocere a fuoco lento aceto, zucchero, cipolla, peperone rosso e spezie 5 min.|Distribuire cipolla e peperone nei vasetti; aggiungere verdure e marinata lasciando ½ pollice di spazio libero.|Applicare i coperchi e trattare in acqua bollente.",
+  "Half-pint o pint: 10/15/20 min a quote di 0–1000 / 1001–6000 / oltre 6000 piedi. Non modificare le proporzioni. Verificare la tenuta dopo 12–24 ore."
+ ],
+ "canned-pickled-okra": [
+  "Gombo sottaceto all'aneto",
+  "7 lb di gombo piccolo, 6 peperoncini piccoli, 4 cucchiaini di semi di aneto, 8–9 spicchi d'aglio, ⅔ tazza USA di sale per conserve, 6 tazze d'acqua, 6 tazze di aceto al 5%.",
+  "Lavare e mondare il gombo.|Mettere i baccelli interi e uno spicchio d'aglio in ogni vasetto pint, lasciando ½ pollice di spazio libero.|Bollire gli altri ingredienti e riempire fino a ½ pollice dal bordo.|Applicare i coperchi e trattare in acqua bollente.",
+  "Pint: 10/15/20 min a quote di 0–1000 / 1001–6000 / oltre 6000 piedi. Non modificare le proporzioni. Verificare la tenuta dopo 12–24 ore."
+ ],
+ "canned-pickled-bell-peppers": [
+  "Peperoni dolci sottaceto in conserva",
+  "7 lb di peperoni dolci, 3½ tazze USA di zucchero, 3 tazze di aceto al 5%, 3 tazze d'acqua, 9 spicchi d'aglio, 4½ cucchiaini di sale per conserve.",
+  "Lavare, togliere i semi e tagliare a strisce.|Bollire zucchero, aceto e acqua 1 min; aggiungere i peperoni e riportare a ebollizione.|Mettere ½ spicchio d'aglio e ¼ cucchiaino di sale in ogni vasetto half-pint sterilizzato (il doppio per pint); riempire con peperoni e marinata lasciando ½ pollice di spazio libero.|Applicare i coperchi e trattare in acqua bollente.",
+  "Half-pint o pint: 5/10/15 min a quote di 0–1000 / 1001–6000 / oltre 6000 piedi. Non modificare le proporzioni. Verificare la tenuta dopo 12–24 ore."
+ ],
+ "canned-pickled-hot-peppers": [
+  "Peperoncini sottaceto in conserva",
+  "4 lb di peperoncini e 3 lb di peperoni dolci; 5 tazze USA di aceto al 5%, 1 tazza d'acqua, 4 cucchiaini di sale per conserve, 2 cucchiai di zucchero, 2 spicchi d'aglio.",
+  "Indossare guanti; lavare, incidere i peperoncini piccoli 2–4 volte e tagliare i grandi in quarti.|Arrostire a 400 °F per 6–8 min finché la buccia forma bolle, raffreddare e pelare; appiattire i piccoli. Riempire i vasetti lasciando ½ pollice di spazio libero.|Cuocere a fuoco lento gli altri ingredienti 10 min, togliere l'aglio e versare la marinata calda fino a ½ pollice dal bordo.|Applicare i coperchi e trattare in acqua bollente.",
+  "Half-pint o pint: 10/15/20 min a quote di 0–1000 / 1001–6000 / oltre 6000 piedi. Non modificare le proporzioni. Verificare la tenuta dopo 12–24 ore."
+ ],
+ "crock-red-cabbage": [
+  "Cavolo rosso fermentato in orcio",
+  "500 g di cavolo rosso; 2¼ cucchiaini USA di sale per conserve; gorgogliatore, peso e pH-metro.",
+  "Lavare e affettare finemente o grattugiare gli ingredienti.|Massaggiare con sale fino alla fuoriuscita del succo; pressare in un recipiente alimentare pulito.|Tenere immersi nella salamoia con un peso; aggiungere salamoia al 2% (20 g di sale per litro d'acqua) se necessario. Montare il gorgogliatore; tenere al buio a 20–22 °C.|Controllare pH e immersione; in genere 3–4 settimane, pronto quando cessano le bolle e pH ≤4,6.",
+  "Adattamento del metodo generale di salatura a secco, non testato separatamente. Refrigerare a ≤4 °C. Non preparare come conserva da dispensa. Gettare le partite ammuffite, viscide o con odore di putrefazione."
+ ],
+ "crock-cabbage-carrot": [
+  "Cavolo e carote fermentati in orcio",
+  "450 g di cavolo, 50 g di carote; 2¼ cucchiaini USA di sale per conserve; gorgogliatore, peso e pH-metro.",
+  "Lavare e affettare finemente o grattugiare gli ingredienti.|Massaggiare con sale fino alla fuoriuscita del succo; pressare in un recipiente alimentare pulito.|Tenere immersi nella salamoia con un peso; aggiungere salamoia al 2% (20 g di sale per litro d'acqua) se necessario. Montare il gorgogliatore; tenere al buio a 20–22 °C.|Controllare pH e immersione; in genere 3–4 settimane, pronto quando cessano le bolle e pH ≤4,6.",
+  "Adattamento del metodo generale di salatura a secco, non testato separatamente. Refrigerare a ≤4 °C. Non preparare come conserva da dispensa. Gettare le partite ammuffite, viscide o con odore di putrefazione."
+ ],
+ "crock-cabbage-apple": [
+  "Cavolo e mele fermentati in orcio",
+  "450 g di cavolo, 50 g di mele senza torsolo; 2¼ cucchiaini USA di sale per conserve; gorgogliatore, peso e pH-metro.",
+  "Lavare e affettare finemente o grattugiare gli ingredienti.|Massaggiare con sale fino alla fuoriuscita del succo; pressare in un recipiente alimentare pulito.|Tenere immersi nella salamoia con un peso; aggiungere salamoia al 2% (20 g di sale per litro d'acqua) se necessario. Montare il gorgogliatore; tenere al buio a 20–22 °C.|Controllare pH e immersione; in genere 3–4 settimane, pronto quando cessano le bolle e pH ≤4,6.",
+  "Adattamento del metodo generale di salatura a secco, non testato separatamente. Refrigerare a ≤4 °C. Non preparare come conserva da dispensa. Gettare le partite ammuffite, viscide o con odore di putrefazione."
+ ],
+ "crock-cabbage-kohlrabi": [
+  "Cavolo e cavolo rapa fermentati in orcio",
+  "400 g di cavolo, 100 g di cavolo rapa; 2¼ cucchiaini USA di sale per conserve; gorgogliatore, peso e pH-metro.",
+  "Lavare e affettare finemente o grattugiare gli ingredienti.|Massaggiare con sale fino alla fuoriuscita del succo; pressare in un recipiente alimentare pulito.|Tenere immersi nella salamoia con un peso; aggiungere salamoia al 2% (20 g di sale per litro d'acqua) se necessario. Montare il gorgogliatore; tenere al buio a 20–22 °C.|Controllare pH e immersione; in genere 3–4 settimane, pronto quando cessano le bolle e pH ≤4,6.",
+  "Adattamento del metodo generale di salatura a secco, non testato separatamente. Refrigerare a ≤4 °C. Non preparare come conserva da dispensa. Gettare le partite ammuffite, viscide o con odore di putrefazione."
+ ],
+ "fermented-grated-carrot": [
+  "Carote grattugiate fermentate",
+  "500 g di carote; 2¼ cucchiaini USA di sale per conserve; gorgogliatore, peso e pH-metro.",
+  "Lavare e affettare finemente o grattugiare gli ingredienti.|Massaggiare con sale fino alla fuoriuscita del succo; pressare in un recipiente alimentare pulito.|Tenere immersi nella salamoia con un peso; aggiungere salamoia al 2% (20 g di sale per litro d'acqua) se necessario. Montare il gorgogliatore; tenere al buio a 20–22 °C.|Controllare pH e immersione; in genere 3–4 settimane, pronto quando cessano le bolle e pH ≤4,6.",
+  "Adattamento del metodo generale di salatura a secco, non testato separatamente. Refrigerare a ≤4 °C. Non preparare come conserva da dispensa. Gettare le partite ammuffite, viscide o con odore di putrefazione."
+ ],
+ "fermented-red-white-cabbage": [
+  "Cavolo bianco e rosso fermentati",
+  "250 g di cavolo bianco e 250 g di cavolo rosso; 2¼ cucchiaini USA di sale per conserve; gorgogliatore, peso e pH-metro.",
+  "Lavare e affettare finemente o grattugiare gli ingredienti.|Massaggiare con sale fino alla fuoriuscita del succo; pressare in un recipiente alimentare pulito.|Tenere immersi nella salamoia con un peso; aggiungere salamoia al 2% (20 g di sale per litro d'acqua) se necessario. Montare il gorgogliatore; tenere al buio a 20–22 °C.|Controllare pH e immersione; in genere 3–4 settimane, pronto quando cessano le bolle e pH ≤4,6.",
+  "Adattamento del metodo generale di salatura a secco, non testato separatamente. Refrigerare a ≤4 °C. Non preparare come conserva da dispensa. Gettare le partite ammuffite, viscide o con odore di putrefazione."
+ ],
+ "fermented-turnip-carrot": [
+  "Rape e carote fermentate",
+  "300 g di rape, 200 g di carote; 2¼ cucchiaini USA di sale per conserve; gorgogliatore, peso e pH-metro.",
+  "Lavare e affettare finemente o grattugiare gli ingredienti.|Massaggiare con sale fino alla fuoriuscita del succo; pressare in un recipiente alimentare pulito.|Tenere immersi nella salamoia con un peso; aggiungere salamoia al 2% (20 g di sale per litro d'acqua) se necessario. Montare il gorgogliatore; tenere al buio a 20–22 °C.|Controllare pH e immersione; in genere 3–4 settimane, pronto quando cessano le bolle e pH ≤4,6.",
+  "Adattamento del metodo generale di salatura a secco, non testato separatamente. Refrigerare a ≤4 °C. Non preparare come conserva da dispensa. Gettare le partite ammuffite, viscide o con odore di putrefazione."
+ ],
+ "fermented-cabbage-ginger": [
+  "Cavolo fermentato allo zenzero",
+  "495 g di cavolo, 5 g di zenzero; 2¼ cucchiaini USA di sale per conserve; gorgogliatore, peso e pH-metro.",
+  "Lavare e affettare finemente o grattugiare gli ingredienti.|Massaggiare con sale fino alla fuoriuscita del succo; pressare in un recipiente alimentare pulito.|Tenere immersi nella salamoia con un peso; aggiungere salamoia al 2% (20 g di sale per litro d'acqua) se necessario. Montare il gorgogliatore; tenere al buio a 20–22 °C.|Controllare pH e immersione; in genere 3–4 settimane, pronto quando cessano le bolle e pH ≤4,6.",
+  "Adattamento del metodo generale di salatura a secco, non testato separatamente. Refrigerare a ≤4 °C. Non preparare come conserva da dispensa. Gettare le partite ammuffite, viscide o con odore di putrefazione."
+ ],
+ "apricot-juice-wine": [
+  "Vino da succo di albicocche",
+  "4 l di succo di albicocche pastorizzato senza conservanti; lievito enologico e nutriente secondo istruzioni; zucchero secondo densimetro.",
+  "Sanificare l'attrezzatura, controllare acidità e densità; regolare secondo la fonte, mirando a SG 1,085–1,090.|Aggiungere lievito e nutriente, montare il gorgogliatore.|Controllare densità e temperatura specifica del lievito; travasare secondo la fonte.|Dopo aver confermato la fine della fermentazione, travasare e maturare fino a chiarificazione.",
+  "Solo per adulti. Adattamento di un metodo generale, ricetta non testata separatamente. Non sigillare mai la fermentazione attiva senza sfogo del gas."
+ ],
+ "cranberry-juice-wine": [
+  "Vino da succo di mirtilli rossi americani",
+  "4 l di succo di mirtilli rossi americani pastorizzato senza conservanti; lievito enologico e nutriente secondo istruzioni; zucchero secondo densimetro.",
+  "Sanificare l'attrezzatura, controllare acidità e densità; regolare secondo la fonte, mirando a SG 1,085–1,090.|Aggiungere lievito e nutriente, montare il gorgogliatore.|Controllare densità e temperatura specifica del lievito; travasare secondo la fonte.|Dopo aver confermato la fine della fermentazione, travasare e maturare fino a chiarificazione.",
+  "Solo per adulti. Adattamento di un metodo generale, ricetta non testata separatamente. Non sigillare mai la fermentazione attiva senza sfogo del gas."
+ ],
+ "plain-kombucha": [
+  "Kombucha di tè nero",
+  "1 gallone USA d'acqua filtrata, 4–8 bustine di tè nero, 1 tazza di zucchero, 1–2 tazze di kombucha maturo come starter, 1 SCOBY.",
+  "Lasciare il tè in infusione 10 min, togliere le bustine, sciogliere lo zucchero e raffreddare.|Aggiungere SCOBY e liquido starter in un recipiente alimentare pulito.|Coprire con un panno pulito; fermentare a 18–26 °C per 7–14 giorni, controllare l'acidità.|Trasferire in recipienti puliti e refrigerare subito senza carbonazione secondaria.",
+  "Può contenere alcol. Gettare l'intera partita se compare muffa. Conservare in frigorifero."
+ ],
+ "baechu-kimchi": [
+  "Kimchi di cavolo cinese",
+  "6–8 lb di cavolo cinese, 1½ tazze USA di sale grosso non iodato, 1 gallone + ½ tazza d'acqua, 2 cucchiai di farina di riso glutinoso, 1–10 spicchi d'aglio, 3 fette di zenzero, 1 tazza di peperoncino coreano in polvere, 1–1½ lb di daikon, 10 cipollotti; pera asiatica e 1 cucchiaino di salsa di pesce facoltativi.",
+  "Tagliare il cavolo in pezzi da 2 pollici, immergere in ½ tazza di sale sciolta in un gallone d'acqua, scolare; strofinare con il sale rimanente e lasciare 3–6 ore.|Sciacquare 3–4 volte e scolare 30 min. Cuocere la farina di riso in ½ tazza d'acqua, raffreddare e aggiungere spezie e verdure a julienne.|Mescolare con il cavolo, riempire un recipiente pulito fino a due terzi; consentire lo sfogo del gas.|Fermentare a circa 20 °C per 1–2 giorni o in frigorifero 3–4 giorni; verificare pH ≤4,6.",
+  "Refrigerare a ≤4 °C; preferibilmente consumare entro 2 settimane. Gettare se compare muffa. Seguire il metodo completo della fonte."
+ ],
+ "canned-asparagus": [
+  "Asparagi sottaceto",
+  "10 lb di asparagi, 6 spicchi d'aglio grandi, 4½ tazze USA d'acqua e altrettante di aceto al 5%, ½ tazza di sale per conserve, 3 cucchiaini di semi di aneto; 6 peperoncini piccoli facoltativi.",
+  "Lavare e accorciare gli asparagi per farli entrare nei vasetti. Mettere uno spicchio d'aglio in ciascuno dei sei vasetti pint caldi a bocca larga.|Disporre gli asparagi, bollire gli altri ingredienti, distribuire i peperoncini facoltativi e coprire con marinata calda lasciando ½ pollice di spazio libero.|Eliminare le bolle, pulire i bordi, applicare i coperchi e trattare in acqua bollente.",
+  "Pint: 10/15/20 min a quote di 0–1000 / 1001–6000 / oltre 6000 piedi. Verificare la tenuta dopo 12–24 ore; non modificare le proporzioni."
+ ],
+ "canned-dilled-green-beans": [
+  "Fagiolini verdi sottaceto all'aneto",
+  "4 lb di fagiolini verdi, 8–16 infiorescenze di aneto, ½ tazza USA di sale per conserve, 4 tazze di aceto al 5%, 4 tazze d'acqua; 8 spicchi d'aglio e 1 cucchiaino di peperoncino in fiocchi facoltativi.",
+  "Lavare, mondare e tagliare i fagiolini in pezzi da 4 pollici.|Mettere 1–2 infiorescenze di aneto e uno spicchio d'aglio facoltativo in ogni vasetto pint sterile; disporre i fagiolini verticalmente.|Bollire acqua, aceto, sale e peperoncino; versare lasciando ½ pollice di spazio libero, applicare i coperchi e trattare in acqua bollente.",
+  "Pint: 5/10/15 min a quote di 0–1000 / 1001–6000 / oltre 6000 piedi. Verificare la tenuta dopo 12–24 ore; non modificare le proporzioni."
+ ],
+ "canned-dilled-yellow-beans": [
+  "Fagiolini gialli sottaceto all'aneto",
+  "4 lb di fagiolini gialli, 8–16 infiorescenze di aneto, ½ tazza USA di sale per conserve, 4 tazze di aceto al 5%, 4 tazze d'acqua; 8 spicchi d'aglio e 1 cucchiaino di peperoncino in fiocchi facoltativi.",
+  "Lavare, mondare e tagliare i fagiolini in pezzi da 4 pollici.|Mettere 1–2 infiorescenze di aneto e uno spicchio d'aglio facoltativo in ogni vasetto pint sterile; disporre i fagiolini verticalmente.|Bollire acqua, aceto, sale e peperoncino; versare lasciando ½ pollice di spazio libero, applicare i coperchi e trattare in acqua bollente.",
+  "Pint: 5/10/15 min a quote di 0–1000 / 1001–6000 / oltre 6000 piedi. Verificare la tenuta dopo 12–24 ore; non modificare le proporzioni."
+ ],
+ "canned-mixed-pickled-vegetables": [
+  "Verdure miste sottaceto in conserva",
+  "4 lb di cetrioli, 2 lb di cipolline, 4 tazze USA di sedano, 2 tazze ciascuna di carote, peperoni rossi e cavolfiore; 5 tazze di aceto al 5%, ¼ tazza di senape pronta, ½ tazza di sale per conserve, 3½ tazze di zucchero, 3 cucchiai di semi di sedano, 2 cucchiai di semi di senape, ½ cucchiaino ciascuno di chiodi di garofano e curcuma.",
+  "Preparare le verdure secondo le dimensioni della fonte, mescolare e refrigerare coperte di ghiaccio 3–4 ore.|Bollire aceto, senape, sale, zucchero e spezie; scolare le verdure, aggiungerle alla marinata e riportare lentamente a ebollizione.|Separare le verdure e conservare il liquido. Riempire vasetti pint sterili o quart puliti con verdure e liquido lasciando ½ pollice di spazio libero.|Applicare i coperchi e trattare in acqua bollente.",
+  "Pint: 5/10/15 min; quart: 10/15/20 min a quote di 0–1000 / 1001–6000 / oltre 6000 piedi. Verificare la tenuta dopo 12–24 ore; non modificare le proporzioni."
+ ],
+ "canned-three-bean-salad": [
+  "Insalata marinata di tre legumi",
+  "1½ tazze USA di fagiolini sbollentati, 1½ tazze di fagioli rossi in scatola scolati, 1 tazza di ceci in scatola scolati, ½ tazza ciascuno di cipolla, sedano, peperone verde e aceto al 5%, ¼ tazza di succo di limone imbottigliato, ¾ tazza di zucchero, ¼ tazza di olio, ½ cucchiaino di sale per conserve, 1¼ tazze d'acqua.",
+  "Tagliare i fagiolini in pezzi da 1–2 pollici, sbollentare 3 min e raffreddare; sciacquare e scolare i fagioli rossi.|Bollire aceto, succo di limone, zucchero e acqua; togliere dal fuoco e aggiungere olio e sale.|Aggiungere verdure e legumi, portare a leggero bollore; marinare in frigorifero 12–14 ore, poi bollire.|Riempire vasetti puliti con verdure e liquido caldo lasciando ½ pollice di spazio libero; trattare in acqua bollente.",
+  "Half-pint o pint: 15/20/25 min a quote di 0–1000 / 1001–6000 / oltre 6000 piedi. Verificare la tenuta dopo 12–24 ore; non modificare le proporzioni."
+ ],
+ "crock-cabbage-caraway": [
+  "Cavolo al carvi fermentato in orcio",
+  "500 g di cavolo, 1 cucchiaino di carvi; 2 cucchiaini USA di sale per conserve, peso, gorgogliatore e pH-metro.",
+  "Lavare e affettare finemente o grattugiare le verdure; aggiungere sale e spezie indicate.|Massaggiare fino alla fuoriuscita del succo, pressare in un recipiente alimentare pulito.|Tenere sotto 1–2 pollici di salamoia con un peso; aggiungere salamoia al 2% (20 g di sale per litro d'acqua) se necessario.|Montare il gorgogliatore e tenere al buio a 20–22 °C, controllando pH e immersione. In genere 3–4 settimane: terminare solo a pH ≤4,6 e quando cessano le bolle.",
+  "Adattamento delle raccomandazioni generali UMN, non testato separatamente. Refrigerare a ≤4 °C; non preparare come conserva da dispensa. Gettare le partite ammuffite, viscide o con odore di putrefazione."
+ ],
+ "crock-cabbage-dill": [
+  "Cavolo all'aneto fermentato in orcio",
+  "500 g di cavolo, 1 cucchiaino di semi di aneto; 2 cucchiaini USA di sale per conserve, peso, gorgogliatore e pH-metro.",
+  "Lavare e affettare finemente o grattugiare le verdure; aggiungere sale e spezie indicate.|Massaggiare fino alla fuoriuscita del succo, pressare in un recipiente alimentare pulito.|Tenere sotto 1–2 pollici di salamoia con un peso; aggiungere salamoia al 2% (20 g di sale per litro d'acqua) se necessario.|Montare il gorgogliatore e tenere al buio a 20–22 °C, controllando pH e immersione. In genere 3–4 settimane: terminare solo a pH ≤4,6 e quando cessano le bolle.",
+  "Adattamento delle raccomandazioni generali UMN, non testato separatamente. Refrigerare a ≤4 °C; non preparare come conserva da dispensa. Gettare le partite ammuffite, viscide o con odore di putrefazione."
+ ],
+ "crock-cabbage-juniper": [
+  "Cavolo al ginepro fermentato in orcio",
+  "500 g di cavolo, 3 bacche di ginepro alimentari; 2 cucchiaini USA di sale per conserve, peso, gorgogliatore e pH-metro.",
+  "Lavare e affettare finemente o grattugiare le verdure; aggiungere sale e spezie indicate.|Massaggiare fino alla fuoriuscita del succo, pressare in un recipiente alimentare pulito.|Tenere sotto 1–2 pollici di salamoia con un peso; aggiungere salamoia al 2% (20 g di sale per litro d'acqua) se necessario.|Montare il gorgogliatore e tenere al buio a 20–22 °C, controllando pH e immersione. In genere 3–4 settimane: terminare solo a pH ≤4,6 e quando cessano le bolle.",
+  "Adattamento delle raccomandazioni generali UMN, non testato separatamente. Refrigerare a ≤4 °C; non preparare come conserva da dispensa. Gettare le partite ammuffite, viscide o con odore di putrefazione."
+ ],
+ "crock-cabbage-mustard": [
+  "Cavolo alla senape fermentato in orcio",
+  "500 g di cavolo, 1 cucchiaino di semi di senape; 2 cucchiaini USA di sale per conserve, peso, gorgogliatore e pH-metro.",
+  "Lavare e affettare finemente o grattugiare le verdure; aggiungere sale e spezie indicate.|Massaggiare fino alla fuoriuscita del succo, pressare in un recipiente alimentare pulito.|Tenere sotto 1–2 pollici di salamoia con un peso; aggiungere salamoia al 2% (20 g di sale per litro d'acqua) se necessario.|Montare il gorgogliatore e tenere al buio a 20–22 °C, controllando pH e immersione. In genere 3–4 settimane: terminare solo a pH ≤4,6 e quando cessano le bolle.",
+  "Adattamento delle raccomandazioni generali UMN, non testato separatamente. Refrigerare a ≤4 °C; non preparare come conserva da dispensa. Gettare le partite ammuffite, viscide o con odore di putrefazione."
+ ],
+ "crock-cabbage-coriander": [
+  "Cavolo al coriandolo fermentato in orcio",
+  "500 g di cavolo, 1 cucchiaino di semi di coriandolo; 2 cucchiaini USA di sale per conserve, peso, gorgogliatore e pH-metro.",
+  "Lavare e affettare finemente o grattugiare le verdure; aggiungere sale e spezie indicate.|Massaggiare fino alla fuoriuscita del succo, pressare in un recipiente alimentare pulito.|Tenere sotto 1–2 pollici di salamoia con un peso; aggiungere salamoia al 2% (20 g di sale per litro d'acqua) se necessario.|Montare il gorgogliatore e tenere al buio a 20–22 °C, controllando pH e immersione. In genere 3–4 settimane: terminare solo a pH ≤4,6 e quando cessano le bolle.",
+  "Adattamento delle raccomandazioni generali UMN, non testato separatamente. Refrigerare a ≤4 °C; non preparare come conserva da dispensa. Gettare le partite ammuffite, viscide o con odore di putrefazione."
+ ],
+ "fermented-kohlrabi-carrot": [
+  "Cavolo rapa e carote fermentati",
+  "300 g di cavolo rapa, 200 g di carote; 2 cucchiaini USA di sale per conserve, peso, gorgogliatore e pH-metro.",
+  "Lavare e affettare finemente o grattugiare le verdure; aggiungere sale e spezie indicate.|Massaggiare fino alla fuoriuscita del succo, pressare in un recipiente alimentare pulito.|Tenere sotto 1–2 pollici di salamoia con un peso; aggiungere salamoia al 2% (20 g di sale per litro d'acqua) se necessario.|Montare il gorgogliatore e tenere al buio a 20–22 °C, controllando pH e immersione. In genere 3–4 settimane: terminare solo a pH ≤4,6 e quando cessano le bolle.",
+  "Adattamento delle raccomandazioni generali UMN, non testato separatamente. Refrigerare a ≤4 °C; non preparare come conserva da dispensa. Gettare le partite ammuffite, viscide o con odore di putrefazione."
+ ],
+ "fermented-red-cabbage-beet": [
+  "Cavolo rosso e barbabietola fermentati",
+  "450 g di cavolo rosso, 50 g di barbabietola; 2 cucchiaini USA di sale per conserve, peso, gorgogliatore e pH-metro.",
+  "Lavare e affettare finemente o grattugiare le verdure; aggiungere sale e spezie indicate.|Massaggiare fino alla fuoriuscita del succo, pressare in un recipiente alimentare pulito.|Tenere sotto 1–2 pollici di salamoia con un peso; aggiungere salamoia al 2% (20 g di sale per litro d'acqua) se necessario.|Montare il gorgogliatore e tenere al buio a 20–22 °C, controllando pH e immersione. In genere 3–4 settimane: terminare solo a pH ≤4,6 e quando cessano le bolle.",
+  "Adattamento delle raccomandazioni generali UMN, non testato separatamente. Refrigerare a ≤4 °C; non preparare come conserva da dispensa. Gettare le partite ammuffite, viscide o con odore di putrefazione."
+ ],
+ "fermented-carrot-ginger": [
+  "Carote fermentate allo zenzero",
+  "495 g di carote, 5 g di zenzero; 2 cucchiaini USA di sale per conserve, peso, gorgogliatore e pH-metro.",
+  "Lavare e affettare finemente o grattugiare le verdure; aggiungere sale e spezie indicate.|Massaggiare fino alla fuoriuscita del succo, pressare in un recipiente alimentare pulito.|Tenere sotto 1–2 pollici di salamoia con un peso; aggiungere salamoia al 2% (20 g di sale per litro d'acqua) se necessario.|Montare il gorgogliatore e tenere al buio a 20–22 °C, controllando pH e immersione. In genere 3–4 settimane: terminare solo a pH ≤4,6 e quando cessano le bolle.",
+  "Adattamento delle raccomandazioni generali UMN, non testato separatamente. Refrigerare a ≤4 °C; non preparare come conserva da dispensa. Gettare le partite ammuffite, viscide o con odore di putrefazione."
+ ],
+ "fermented-cabbage-radish": [
+  "Cavolo e ravanelli fermentati",
+  "400 g di cavolo, 100 g di ravanelli; 2 cucchiaini USA di sale per conserve, peso, gorgogliatore e pH-metro.",
+  "Lavare e affettare finemente o grattugiare le verdure; aggiungere sale e spezie indicate.|Massaggiare fino alla fuoriuscita del succo, pressare in un recipiente alimentare pulito.|Tenere sotto 1–2 pollici di salamoia con un peso; aggiungere salamoia al 2% (20 g di sale per litro d'acqua) se necessario.|Montare il gorgogliatore e tenere al buio a 20–22 °C, controllando pH e immersione. In genere 3–4 settimane: terminare solo a pH ≤4,6 e quando cessano le bolle.",
+  "Adattamento delle raccomandazioni generali UMN, non testato separatamente. Refrigerare a ≤4 °C; non preparare come conserva da dispensa. Gettare le partite ammuffite, viscide o con odore di putrefazione."
+ ],
+ "redcurrant-juice-wine": [
+  "Vino da succo di ribes rosso",
+  "4 l di succo di ribes rosso pastorizzato senza conservanti; lievito enologico e nutriente secondo istruzioni; zucchero secondo densimetro.",
+  "Sanificare l'attrezzatura, controllare acidità e densità; regolare secondo la fonte, mirando a SG 1,085–1,090.|Aggiungere lievito e nutriente, montare il gorgogliatore.|Controllare densità e temperatura specifica del lievito; travasare secondo la fonte.|Dopo aver confermato la fine della fermentazione, travasare e maturare fino a chiarificazione.",
+  "Solo per adulti. Adattamento di un metodo generale, non testato separatamente. Imbottigliare solo dopo aver confermato la fine della fermentazione; non sigillare mai la fermentazione attiva."
+ ],
+ "gooseberry-juice-wine": [
+  "Vino da succo di uva spina",
+  "4 l di succo di uva spina pastorizzato senza conservanti; lievito enologico e nutriente secondo istruzioni; zucchero secondo densimetro.",
+  "Sanificare l'attrezzatura, controllare acidità e densità; regolare secondo la fonte, mirando a SG 1,085–1,090.|Aggiungere lievito e nutriente, montare il gorgogliatore.|Controllare densità e temperatura specifica del lievito; travasare secondo la fonte.|Dopo aver confermato la fine della fermentazione, travasare e maturare fino a chiarificazione.",
+  "Solo per adulti. Adattamento di un metodo generale, non testato separatamente. Imbottigliare solo dopo aver confermato la fine della fermentazione; non sigillare mai la fermentazione attiva."
+ ],
+ "pineapple-juice-wine": [
+  "Vino da succo di ananas",
+  "4 l di succo di ananas pastorizzato senza conservanti; lievito enologico e nutriente secondo istruzioni; zucchero secondo densimetro.",
+  "Sanificare l'attrezzatura, controllare acidità e densità; regolare secondo la fonte, mirando a SG 1,085–1,090.|Aggiungere lievito e nutriente, montare il gorgogliatore.|Controllare densità e temperatura specifica del lievito; travasare secondo la fonte.|Dopo aver confermato la fine della fermentazione, travasare e maturare fino a chiarificazione.",
+  "Solo per adulti. Adattamento di un metodo generale, non testato separatamente. Imbottigliare solo dopo aver confermato la fine della fermentazione; non sigillare mai la fermentazione attiva."
+ ],
+ "traditional-still-mead": [
+  "Idromele tradizionale non frizzante",
+  "14 lb di miele, 4 galloni USA d'acqua, due bustine da 5 g di lievito Champagne, ½ cucchiaino di nutriente per lievito (o dose del prodotto).",
+  "Mescolare miele e acqua, mantenere a 71 °C per 20 min; raffreddare alla temperatura di inoculo.|Sanificare il fermentatore, aggiungere nutriente e lievito preparato; montare il gorgogliatore e controllare la densità.|Travasare secondo necessità; dopo la fermentazione chiarificare e maturare 3–4 mesi.|Imbottigliare solo dopo la conferma della fine della fermentazione; non aggiungere zucchero per carbonare.",
+  "Solo per adulti. Non sigillare mai la fermentazione attiva; grado alcolico secondo densità iniziale e finale."
+ ],
+ "kombucha-ginger-serving": [
+  "Kombucha allo zenzero",
+  "250 ml di kombucha pronto e freddo, 5 g di zenzero fresco, 1 cucchiaino di miele, ghiaccio.",
+  "Lavare gli ingredienti freschi, tagliare o schiacciare.|Mescolare con il kombucha pronto in un bicchiere pulito.|Servire con ghiaccio. Non lasciare per fermentazione secondaria.",
+  "Consumare subito o refrigerare a ≤4 °C fino a 2 giorni. Può contenere alcol; non sigillare per carbonare."
+ ],
+ "kombucha-strawberry-basil": [
+  "Kombucha con fragole e basilico",
+  "250 ml di kombucha pronto e freddo, 50 g di fragole, 3 foglie di basilico, ghiaccio.",
+  "Lavare gli ingredienti freschi, tagliare o schiacciare.|Mescolare con il kombucha pronto in un bicchiere pulito.|Servire con ghiaccio. Non lasciare per fermentazione secondaria.",
+  "Consumare subito o refrigerare a ≤4 °C fino a 2 giorni. Può contenere alcol; non sigillare per carbonare."
+ ],
+ "green-tomato-relish": [
+  "Relish di pomodori verdi",
+  "10 lb di pomodori verdi, 1½ lb ciascuno di peperoni rossi e verdi, 2 lb di cipolle, ½ tazza USA di sale per conserve, 4 tazze d'acqua, 4 tazze di zucchero, 4 tazze di aceto al 5%, ⅓ tazza di senape gialla pronta, 2 cucchiai di amido di mais.",
+  "Tritare le verdure; coprire con sale sciolto in acqua.|Portare a ebollizione, cuocere 5 min e scolare.|Aggiungere gli altri ingredienti e bollire dolcemente 5 min.|Riempire vasetti pint sterili lasciando ½ pollice di spazio libero.|Applicare i coperchi e trattare in acqua bollente.",
+  "Pint: 5/10/15 min a quote di 0–1000 / 1001–6000 / oltre 6000 piedi. Leggere la ricetta completa della fonte prima di iniziare; non modificare le proporzioni. Verificare la tenuta."
+ ],
+ "cucumber-relish": [
+  "Relish di cetrioli",
+  "12 tazze USA di cetrioli tritati, 3 tazze ciascuna di peperoni rossi e verdi, 1 tazza di cipolla, ¾ tazza di sale per conserve, 4 tazze di ghiaccio, 8 tazze d'acqua, 2 tazze di zucchero, 4 cucchiaini ciascuno di semi di senape, curcuma, pimento e chiodi di garofano, 6 tazze di aceto bianco al 5%.",
+  "Lasciare le verdure in acqua, sale e ghiaccio 4 ore; scolare, coprire con acqua ghiacciata fresca per un'ora e scolare ancora.|Bollire aceto e zucchero con spezie in sacchetto; versare sulle verdure e refrigerare 24 ore.|Riportare a ebollizione e riempire a caldo vasetti puliti lasciando ½ pollice di spazio libero.|Applicare i coperchi e trattare in acqua bollente.",
+  "Half-pint/pint: 10/15/20 min a quote di 0–1000 / 1001–6000 / oltre 6000 piedi. Leggere la ricetta completa della fonte prima di iniziare; non modificare le proporzioni. Verificare la tenuta."
+ ],
+ "corn-relish": [
+  "Relish di mais sottaceto",
+  "10 tazze USA di chicchi di mais, 2½ tazze ciascuno di peperoni rossi, verdi e sedano, 1¼ tazze di cipolla, 1¾ tazze di zucchero, 5 tazze di aceto al 5%, 2½ cucchiai di sale per conserve, 2½ cucchiaini di semi di sedano, 2½ cucchiai di senape in polvere, 1¼ cucchiaini di curcuma.",
+  "Bollire le pannocchie 5 min, raffreddare e separare i chicchi.|Cuocere a fuoco lento le verdure tritate eccetto il mais con aceto, zucchero, sale e semi di sedano 5 min.|Mescolare senape e curcuma con ½ tazza di composto caldo, rimettere con il mais e cuocere 5 min.|Riempire a caldo lasciando ½ pollice di spazio libero.|Applicare i coperchi e trattare in acqua bollente.",
+  "Half-pint/pint: 15/20/25 min a quote di 0–1000 / 1001–6000 / oltre 6000 piedi. Leggere la ricetta completa della fonte prima di iniziare; non modificare le proporzioni. Verificare la tenuta."
+ ],
+ "sweet-green-tomatoes": [
+  "Pomodori verdi agrodolci",
+  "10–11 lb di pomodori verdi (16 tazze USA affettati), 2 tazze di cipolla affettata, ¼ tazza di sale per conserve, 3 tazze di zucchero di canna, 4 tazze di aceto al 5%, 1 cucchiaio ciascuno di semi di senape, pimento, semi di sedano e chiodi di garofano.",
+  "Affettare pomodori e cipolla; salare 4–6 ore e scolare.|Sciogliere lo zucchero nell'aceto, aggiungere le spezie in sacchetto e le verdure; aggiungere solo il minimo d'acqua per coprire se necessario.|Cuocere a fuoco lento 30 min fino a rendere i pomodori traslucidi; togliere le spezie.|Riempire con pomodori e marinata caldi lasciando ½ pollice di spazio libero.|Applicare i coperchi e trattare in acqua bollente.",
+  "Pint: 10/15/20; quart: 15/20/25 min a quote di 0–1000 / 1001–6000 / oltre 6000 piedi. Leggere la ricetta completa della fonte prima di iniziare; non modificare le proporzioni. Verificare la tenuta."
+ ],
+ "crock-garlic-dill": [
+  "Cetrioli fermentati all'aglio e aneto",
+  "Per recipiente da 1 gallone USA: 4 lb di cetrioli, 8 tazze d'acqua, ½ tazza di sale per conserve, ¼ tazza di aceto al 5%, 2 cucchiai di semi di aneto, 2 spicchi d'aglio.",
+  "Lavare i cetrioli, tagliare 1/16 di pollice dall'estremità del fiore.|Disporre metà dell'aneto, i cetrioli e gli altri aromi.|Sciogliere sale in acqua e aceto; coprire con salamoia e mantenere immersi con un peso alimentare.|Fermentare a 21–24 °C per 3–4 settimane, controllando più volte alla settimana.",
+  "Variante con aromi facoltativi della fonte. Non modificare la salamoia. Refrigerare i cetrioli pronti; gettare quelli molli, viscidi o maleodoranti."
+ ],
+ "crock-garlic-hot-dill": [
+  "Cetrioli fermentati all'aglio e peperoncino",
+  "Per recipiente da 1 gallone USA: 4 lb di cetrioli, 8 tazze d'acqua, ½ tazza di sale per conserve, ¼ tazza di aceto al 5%, 2 cucchiai di semi di aneto, 2 spicchi d'aglio, 2 peperoncini secchi.",
+  "Lavare i cetrioli, tagliare 1/16 di pollice dall'estremità del fiore.|Disporre metà dell'aneto, i cetrioli e gli altri aromi.|Sciogliere sale in acqua e aceto; coprire con salamoia e mantenere immersi con un peso alimentare.|Fermentare a 21–24 °C per 3–4 settimane, controllando più volte alla settimana.",
+  "Variante con aromi facoltativi della fonte. Non modificare la salamoia. Refrigerare i cetrioli pronti; gettare quelli molli, viscidi o maleodoranti."
+ ],
+ "crock-garlic-spiced-dill": [
+  "Cetrioli fermentati all'aglio e spezie",
+  "Per recipiente da 1 gallone USA: 4 lb di cetrioli, 8 tazze d'acqua, ½ tazza di sale per conserve, ¼ tazza di aceto al 5%, 2 cucchiai di semi di aneto, 2 spicchi d'aglio, 2 cucchiaini di spezie intere per sottaceti.",
+  "Lavare i cetrioli, tagliare 1/16 di pollice dall'estremità del fiore.|Disporre metà dell'aneto, i cetrioli e gli altri aromi.|Sciogliere sale in acqua e aceto; coprire con salamoia e mantenere immersi con un peso alimentare.|Fermentare a 21–24 °C per 3–4 settimane, controllando più volte alla settimana.",
+  "Variante con aromi facoltativi della fonte. Non modificare la salamoia. Refrigerare i cetrioli pronti; gettare quelli molli, viscidi o maleodoranti."
+ ],
+ "crock-hot-spiced-dill": [
+  "Cetrioli fermentati al peperoncino e spezie",
+  "Per recipiente da 1 gallone USA: 4 lb di cetrioli, 8 tazze d'acqua, ½ tazza di sale per conserve, ¼ tazza di aceto al 5%, 2 cucchiai di semi di aneto, 2 peperoncini secchi, 2 cucchiaini di spezie intere per sottaceti.",
+  "Lavare i cetrioli, tagliare 1/16 di pollice dall'estremità del fiore.|Disporre metà dell'aneto, i cetrioli e gli altri aromi.|Sciogliere sale in acqua e aceto; coprire con salamoia e mantenere immersi con un peso alimentare.|Fermentare a 21–24 °C per 3–4 settimane, controllando più volte alla settimana.",
+  "Variante con aromi facoltativi della fonte. Non modificare la salamoia. Refrigerare i cetrioli pronti; gettare quelli molli, viscidi o maleodoranti."
+ ],
+ "crock-full-spice-dill": [
+  "Cetrioli fermentati con tre aromi",
+  "Per recipiente da 1 gallone USA: 4 lb di cetrioli, 8 tazze d'acqua, ½ tazza di sale per conserve, ¼ tazza di aceto al 5%, 2 cucchiai di semi di aneto, 2 spicchi d'aglio, 2 peperoncini secchi, 2 cucchiaini di spezie intere per sottaceti.",
+  "Lavare i cetrioli, tagliare 1/16 di pollice dall'estremità del fiore.|Disporre metà dell'aneto, i cetrioli e gli altri aromi.|Sciogliere sale in acqua e aceto; coprire con salamoia e mantenere immersi con un peso alimentare.|Fermentare a 21–24 °C per 3–4 settimane, controllando più volte alla settimana.",
+  "Variante con aromi facoltativi della fonte. Non modificare la salamoia. Refrigerare i cetrioli pronti; gettare quelli molli, viscidi o maleodoranti."
+ ],
+ "fermented-cabbage-fennel": [
+  "Cavolo e finocchio fermentati",
+  "2 kg di cavolo, 270 g di finocchio; 3 cucchiai USA di sale per conserve, gorgogliatore, peso e pH-metro.",
+  "Lavare e affettare finemente gli ingredienti.|Massaggiare con sale fino alla fuoriuscita del succo; pressare in recipiente alimentare pulito.|Tenere immersi con un peso, aggiungere salamoia al 2% se necessario. Montare il gorgogliatore e mantenere a 20–22 °C.|Controllare pH e immersione; in genere 3–4 settimane. Refrigerare quando cessano le bolle e pH ≤4,6.",
+  "Adattamento di un metodo generale, non testato separatamente; per una formulazione validata usare le ricette testate della fonte. Non preparare come conserva da dispensa; conservare a ≤4 °C. Gettare le partite deteriorate."
+ ],
+ "fermented-cabbage-daikon": [
+  "Cavolo e daikon fermentati",
+  "2 kg di cavolo, 270 g di daikon; 3 cucchiai USA di sale per conserve, gorgogliatore, peso e pH-metro.",
+  "Lavare e affettare finemente gli ingredienti.|Massaggiare con sale fino alla fuoriuscita del succo; pressare in recipiente alimentare pulito.|Tenere immersi con un peso, aggiungere salamoia al 2% se necessario. Montare il gorgogliatore e mantenere a 20–22 °C.|Controllare pH e immersione; in genere 3–4 settimane. Refrigerare quando cessano le bolle e pH ≤4,6.",
+  "Adattamento di un metodo generale, non testato separatamente; per una formulazione validata usare le ricette testate della fonte. Non preparare come conserva da dispensa; conservare a ≤4 °C. Gettare le partite deteriorate."
+ ],
+ "fermented-carrot-beet": [
+  "Carote e barbabietole fermentate",
+  "1,8 kg di carote, 470 g di barbabietola; 3 cucchiai USA di sale per conserve, gorgogliatore, peso e pH-metro.",
+  "Lavare e affettare finemente gli ingredienti.|Massaggiare con sale fino alla fuoriuscita del succo; pressare in recipiente alimentare pulito.|Tenere immersi con un peso, aggiungere salamoia al 2% se necessario. Montare il gorgogliatore e mantenere a 20–22 °C.|Controllare pH e immersione; in genere 3–4 settimane. Refrigerare quando cessano le bolle e pH ≤4,6.",
+  "Adattamento di un metodo generale, non testato separatamente; per una formulazione validata usare le ricette testate della fonte. Non preparare come conserva da dispensa; conservare a ≤4 °C. Gettare le partite deteriorate."
+ ],
+ "fermented-red-cabbage-apple": [
+  "Cavolo rosso e mele fermentati",
+  "2 kg di cavolo rosso, 270 g di mele senza torsolo; 3 cucchiai USA di sale per conserve, gorgogliatore, peso e pH-metro.",
+  "Lavare e affettare finemente gli ingredienti.|Massaggiare con sale fino alla fuoriuscita del succo; pressare in recipiente alimentare pulito.|Tenere immersi con un peso, aggiungere salamoia al 2% se necessario. Montare il gorgogliatore e mantenere a 20–22 °C.|Controllare pH e immersione; in genere 3–4 settimane. Refrigerare quando cessano le bolle e pH ≤4,6.",
+  "Adattamento di un metodo generale, non testato separatamente; per una formulazione validata usare le ricette testate della fonte. Non preparare come conserva da dispensa; conservare a ≤4 °C. Gettare le partite deteriorate."
+ ],
+ "pomegranate-juice-wine": [
+  "Vino da succo di melagrana",
+  "4 l di succo di melagrana pastorizzato senza conservanti; lievito enologico e nutriente secondo istruzioni; zucchero secondo densimetro.",
+  "Sanificare l'attrezzatura; misurare densità e acidità, regolare secondo la fonte.|Aggiungere lievito e nutriente; montare il gorgogliatore.|Controllare densità e temperatura specifica del lievito; travasare secondo la fonte.|Dopo aver confermato la fine della fermentazione, travasare e maturare fino a chiarificazione.",
+  "Solo per adulti. Adattamento di un metodo generale, non testato separatamente. Imbottigliare solo dopo aver confermato la fine della fermentazione; non sigillare mai la fermentazione attiva."
+ ],
+ "quince-juice-wine": [
+  "Vino da succo di mele cotogne",
+  "4 l di succo di mele cotogne pastorizzato senza conservanti; lievito enologico e nutriente secondo istruzioni; zucchero secondo densimetro.",
+  "Sanificare l'attrezzatura; misurare densità e acidità, regolare secondo la fonte.|Aggiungere lievito e nutriente; montare il gorgogliatore.|Controllare densità e temperatura specifica del lievito; travasare secondo la fonte.|Dopo aver confermato la fine della fermentazione, travasare e maturare fino a chiarificazione.",
+  "Solo per adulti. Adattamento di un metodo generale, non testato separatamente. Imbottigliare solo dopo aver confermato la fine della fermentazione; non sigillare mai la fermentazione attiva."
+ ],
+ "mulberry-juice-wine": [
+  "Vino da succo di more di gelso",
+  "4 l di succo di more di gelso pastorizzato senza conservanti; lievito enologico e nutriente secondo istruzioni; zucchero secondo densimetro.",
+  "Sanificare l'attrezzatura; misurare densità e acidità, regolare secondo la fonte.|Aggiungere lievito e nutriente; montare il gorgogliatore.|Controllare densità e temperatura specifica del lievito; travasare secondo la fonte.|Dopo aver confermato la fine della fermentazione, travasare e maturare fino a chiarificazione.",
+  "Solo per adulti. Adattamento di un metodo generale, non testato separatamente. Imbottigliare solo dopo aver confermato la fine della fermentazione; non sigillare mai la fermentazione attiva."
+ ],
+ "milk-kefir": [
+  "Kefir di latte fatto in casa",
+  "2 tazze USA di latte pastorizzato (non UHT), 2 cucchiai di granuli attivi di kefir di latte.",
+  "Lavarsi le mani e sanificare l'attrezzatura.|Mescolare granuli e latte in un vaso pulito; coprire con un panno pulito.|Tenere al buio a 18–29 °C per 18–24 ore; verificare pH 4,0–4,5.|Filtrare in un recipiente pulito e refrigerare subito.",
+  "Conservare a ≤4 °C; consumare entro 3 giorni. Gettare se l'acidità obiettivo non viene raggiunta entro 24 ore o compare muffa."
+ ],
+ "kvass-mint-serving": [
+  "Kvas di pane alla menta",
+  "250 ml di kvas di pane pronto, 3 foglie di menta, 10 ml di succo di limone.",
+  "Preparare le aggiunte e lavare gli ingredienti freschi.|Mescolare con la bevanda pronta e fredda.|Servire subito; non lasciare per fermentazione secondaria.",
+  "Ricetta di servizio, non di preparazione della coltura starter. Non sigillare per carbonare; può contenere alcol. Refrigerare a ≤4 °C fino a 24 ore."
+ ],
+ "kefir-berry-serving": [
+  "Kefir ai frutti di bosco",
+  "250 ml di kefir pronto, 50 g di frutti di bosco lavati.",
+  "Preparare le aggiunte e lavare gli ingredienti freschi.|Mescolare con la bevanda pronta e fredda.|Servire subito; non lasciare per fermentazione secondaria.",
+  "Ricetta di servizio, non di preparazione della coltura starter. Non sigillare per carbonare; può contenere alcol. Refrigerare a ≤4 °C fino a 24 ore."
+ ],
+ "kombucha-lemon-serving": [
+  "Kombucha al limone",
+  "250 ml di kombucha pronto, 10 ml di succo di limone, 2 foglie di menta.",
+  "Preparare le aggiunte e lavare gli ingredienti freschi.|Mescolare con la bevanda pronta e fredda.|Servire subito; non lasciare per fermentazione secondaria.",
+  "Ricetta di servizio, non di preparazione della coltura starter. Non sigillare per carbonare; può contenere alcol. Refrigerare a ≤4 °C fino a 24 ore."
  ]
 };
