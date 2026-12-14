@@ -1,4 +1,4 @@
-/* Portuguese translation: 44/200. */
+/* Portuguese translation: 88/200. */
 window.SUNLIGHT_PRESERVES_PT={
  "canned-dill": [
   "Pepinos em conserva com endro",
@@ -263,5 +263,269 @@ window.SUNLIGHT_PRESERVES_PT={
   "Cerca de 2½ lb de pêssegos de polpa amarela por quart; água ou sumo de maçã. Não usar pêssegos de polpa branca.",
   "Escaldar 30–60 s, arrefecer, descascar e descaroçar.|Fatiar; tratar contra escurecimento conforme fonte.|Levar fruta a ferver em água ou sumo; encher a quente deixando ½ polegada de espaço livre.|Processar em água a ferver.",
   "Pint: 20/25/30/35 min; quart: 25/30/35/40 min a altitudes de 0–1000 / 1001–3000 / 3001–6000 / acima de 6000 pés. Verificar vedação."
+ ],
+ "canned-plums": [
+  "Ameixas em conserva",
+  "2 lb de ameixas por quart; água para cobrir.",
+  "Lavar; cortar ao meio e descaroçar as ameixas de caroço solto.|Ferver em água 2 min, tapar e deixar repousar 20–30 min.|Colocar fruta e líquido quentes em frascos quentes; deixar ½ polegada de espaço livre, eliminar bolhas, limpar bordos e colocar tampas.|Processar em água a ferver conforme a tabela.",
+  "Enchimento a quente: pint 20/25/30/35 min; quart 25/30/35/40 min a altitudes de 0–1000 / 1001–3000 / 3001–6000 / acima de 6000 pés. Contar desde o regresso à fervura. Verificar vedação após 12–24 h."
+ ],
+ "canned-cherries": [
+  "Cerejas em conserva",
+  "2½ lb de cerejas por quart; ½ chávena de água por quart de fruta escorrida; ácido ascórbico conforme fonte.",
+  "Lavar, retirar pés e caroços, tratar contra escurecimento.|Adicionar água e levar a ferver.|Colocar fruta e líquido quentes em frascos quentes; deixar ½ polegada de espaço livre, eliminar bolhas, limpar bordos e colocar tampas.|Processar em água a ferver conforme a tabela.",
+  "Enchimento a quente: pint 15/20/20/25 min; quart 20/25/30/35 min a altitudes de 0–1000 / 1001–3000 / 3001–6000 / acima de 6000 pés. Contar desde o regresso à fervura. Verificar vedação após 12–24 h."
+ ],
+ "canned-pears": [
+  "Peras europeias em conserva",
+  "2½ lb de peras europeias por quart; água ou sumo de maçã, ácido ascórbico conforme fonte. Não usar peras asiáticas.",
+  "Descascar, cortar ao meio, retirar caroço central e tratar contra escurecimento.|Ferver a fruta no líquido 5 min.|Colocar fruta e líquido quentes em frascos quentes; deixar ½ polegada de espaço livre, eliminar bolhas, limpar bordos e colocar tampas.|Processar em água a ferver conforme a tabela.",
+  "Enchimento a quente: pint 20/25/30/35 min; quart 25/30/35/40 min a altitudes de 0–1000 / 1001–3000 / 3001–6000 / acima de 6000 pés. Contar desde o regresso à fervura. Verificar vedação após 12–24 h."
+ ],
+ "canned-plum-preserves": [
+  "Compota de ameixa em conserva",
+  "5 chávenas dos EUA de ameixas ácidas descaroçadas (cerca de 2½ lb), 4 chávenas de açúcar, 1 chávena de água.",
+  "Esterilizar frascos.|Misturar ingredientes e aquecer até dissolver o açúcar.|Ferver cerca de 15 min, mexendo, até quase gelificar.|Encher frascos quentes com ¼ de polegada de espaço livre, limpar bordos, colocar tampas e processar em água a ferver.",
+  "Half-pint ou pint: 5/10/15 min a 0–1000 / 1001–6000 / acima de 6000 pés. Não reduzir açúcar. Refrigerar após abrir."
+ ],
+ "roasted-pepper-sauce": [
+  "Molho de pimentos assados",
+  "400 g de pimentos, 15 ml de sumo de limão, 15 ml de óleo, 3 g de sal.",
+  "Assar pimentos a 220 °C até ficarem macios (25–35 min).|Retirar pele e sementes.|Triturar com os restantes ingredientes.",
+  "Refrigerar rapidamente a ≤4 °C dentro de 2 h; consumir em 2 dias ou congelar. Não preparar como conserva de despensa."
+ ],
+ "cranberry-sauce": [
+  "Molho de arandos vermelhos",
+  "300 g de arandos vermelhos, 100 ml de água, 80 g de açúcar, 2 g de raspa de laranja.",
+  "Lavar os frutos.|Ferver água e açúcar, adicionar frutos.|Cozer em lume brando 10–15 min, adicionar raspa.",
+  "Refrigerar rapidamente a ≤4 °C dentro de 2 h; consumir em 2 dias ou congelar. Não preparar como conserva de despensa."
+ ],
+ "mango-chutney": [
+  "Chutney de manga",
+  "400 g de manga, 60 g de cebola, 60 ml de vinagre a 5%, 40 g de açúcar, 5 g de gengibre.",
+  "Descascar e picar manga e cebola.|Misturar todos os ingredientes.|Cozer em lume brando 25 min até engrossar.",
+  "Refrigerar rapidamente a ≤4 °C dentro de 2 h; consumir em 2 dias ou congelar. Não preparar como conserva de despensa."
+ ],
+ "homemade-ketchup": [
+  "Ketchup refrigerado",
+  "600 g de tomates, 60 g de cebola, 30 ml de vinagre a 5%, 15 g de açúcar, 4 g de sal.",
+  "Picar tomates e cebola.|Cozer em lume brando 25 min; triturar.|Adicionar restantes ingredientes e cozer até engrossar.",
+  "Refrigerar rapidamente a ≤4 °C dentro de 2 h; consumir em 2 dias ou congelar. Não preparar como conserva de despensa."
+ ],
+ "eggplant-spread": [
+  "Pasta de beringela assada",
+  "500 g de beringela, 100 g de tomates, 50 g de cebola, 15 ml de óleo, 3 g de sal.",
+  "Assar a beringela a 200 °C até ficar macia.|Descascar e picar a polpa.|Cozer em lume brando com restantes ingredientes 15 min.",
+  "Refrigerar rapidamente a ≤4 °C dentro de 2 h; consumir em 2 dias ou congelar. Não preparar como conserva de despensa."
+ ],
+ "orange-infusion": [
+  "Licor de laranja",
+  "casca de 2 laranjas lavadas, sem parte branca; 500 ml de vodca própria para consumo a 40%, 20 g de açúcar.",
+  "Colocar ingredientes preparados num frasco limpo.|Adicionar vodca e açúcar, mexer.|Refrigerar 3 dias; coar.",
+  "Apenas adultos. Conservar refrigerado, não por períodos prolongados; teor alcoólico final não determinado."
+ ],
+ "lemon-infusion": [
+  "Licor de limão",
+  "casca de 2 limões lavados, sem parte branca; 500 ml de vodca própria para consumo a 40%, 20 g de açúcar.",
+  "Colocar ingredientes preparados num frasco limpo.|Adicionar vodca e açúcar, mexer.|Refrigerar 3 dias; coar.",
+  "Apenas adultos. Conservar refrigerado, não por períodos prolongados; teor alcoólico final não determinado."
+ ],
+ "ginger-infusion": [
+  "Licor de gengibre",
+  "30 g de gengibre descascado; 500 ml de vodca própria para consumo a 40%, 20 g de açúcar.",
+  "Colocar ingredientes preparados num frasco limpo.|Adicionar vodca e açúcar, mexer.|Refrigerar 3 dias; coar.",
+  "Apenas adultos. Conservar refrigerado, não por períodos prolongados; teor alcoólico final não determinado."
+ ],
+ "cinnamon-infusion": [
+  "Licor de canela",
+  "1 pau de canela; 500 ml de vodca própria para consumo a 40%, 20 g de açúcar.",
+  "Colocar ingredientes preparados num frasco limpo.|Adicionar vodca e açúcar, mexer.|Refrigerar 2 dias; coar.",
+  "Apenas adultos. Conservar refrigerado, não por períodos prolongados; teor alcoólico final não determinado."
+ ],
+ "vanilla-infusion": [
+  "Licor de baunilha",
+  "1 vagem de baunilha aberta; 500 ml de vodca própria para consumo a 40%, 20 g de açúcar.",
+  "Colocar ingredientes preparados num frasco limpo.|Adicionar vodca e açúcar, mexer.|Refrigerar 7 dias; coar.",
+  "Apenas adultos. Conservar refrigerado, não por períodos prolongados; teor alcoólico final não determinado."
+ ],
+ "quick-zucchini": [
+  "Curgete marinada rápida",
+  "250 g de curgetes jovens, 100 ml de vinagre a 5%, 100 ml de água, 5 g de sal, 10 g de açúcar.",
+  "Cortar em rodelas finas.|Dissolver sal e açúcar no vinagre e água.|Cobrir e refrigerar 4 h.",
+  "Conservar a ≤4 °C até 2 dias. Não preparar como conserva de despensa."
+ ],
+ "quick-cauliflower": [
+  "Couve-flor marinada rápida",
+  "250 g de couve-flor, 100 ml de vinagre a 5%, 100 ml de água, 5 g de sal, 10 g de açúcar.",
+  "Separar em pequenos raminhos.|Dissolver sal e açúcar no vinagre e água.|Cobrir e refrigerar 4 h.",
+  "Conservar a ≤4 °C até 2 dias. Não preparar como conserva de despensa."
+ ],
+ "quick-turnip": [
+  "Nabos marinados rápidos",
+  "250 g de nabos, 100 ml de vinagre a 5%, 100 ml de água, 5 g de sal, 10 g de açúcar.",
+  "Descascar e cortar em palitos.|Dissolver sal e açúcar no vinagre e água.|Cobrir e refrigerar 4 h.",
+  "Conservar a ≤4 °C até 2 dias. Não preparar como conserva de despensa."
+ ],
+ "still-pear-cider": [
+  "Sidra de pera sem gás",
+  "4 l de sumo de pera pasteurizado sem conservantes; levedura de sidra conforme fabricante.",
+  "Higienizar equipamento e medir densidade inicial.|Adicionar levedura e instalar válvula de fermentação.|Controlar densidade e temperatura conforme instruções da levedura.|Após confirmar fim da fermentação, trasfegar; não adicionar açúcar para gaseificar.",
+  "Apenas adultos. Nunca selar fermentação ativa sem saída de gás. Teor alcoólico depende das densidades inicial e final."
+ ],
+ "canned-apple-slices": [
+  "Maçãs fatiadas em conserva",
+  "5 lb de maçãs fatiadas, 1 pint dos EUA de água; ácido ascórbico conforme fonte.",
+  "Descascar, retirar caroços centrais, fatiar e tratar contra escurecimento.|Escorrer, adicionar água e ferver 5 min.|Colocar maçãs e líquido quentes em frascos quentes com ½ polegada de espaço livre.|Colocar tampas e processar em água a ferver.",
+  "Pint ou quart: 20/25/30/35 min a 0–1000 / 1001–3000 / 3001–6000 / acima de 6000 pés. Verificar vedação após 12–24 h."
+ ],
+ "canned-blueberries": [
+  "Mirtilos em conserva",
+  "Cerca de 1¾ lb de mirtilos por quart; água ou sumo de fruta.",
+  "Lavar e retirar pés; nas groselhas espinhosas cortar também extremidades.|Adicionar ½ chávena de líquido a cada frasco limpo.|Escaldar frutos 30 segundos e escorrer; encher frascos e completar com sumo quente deixando ½ polegada de espaço livre.|Colocar tampas e processar em água a ferver.",
+  "Enchimento a quente, pint ou quart: 15/20/20/25 min a 0–1000 / 1001–3000 / 3001–6000 / acima de 6000 pés. Verificar vedação."
+ ],
+ "canned-currants": [
+  "Groselhas em conserva",
+  "Cerca de 1¾ lb de groselhas por quart; água ou sumo de fruta.",
+  "Lavar e retirar pés; nas groselhas espinhosas cortar também extremidades.|Adicionar ½ chávena de líquido a cada frasco limpo.|Escaldar frutos 30 segundos e escorrer; encher frascos e completar com sumo quente deixando ½ polegada de espaço livre.|Colocar tampas e processar em água a ferver.",
+  "Enchimento a quente, pint ou quart: 15/20/20/25 min a 0–1000 / 1001–3000 / 3001–6000 / acima de 6000 pés. Verificar vedação."
+ ],
+ "canned-gooseberries": [
+  "Groselhas espinhosas em conserva",
+  "Cerca de 1¾ lb de groselhas espinhosas por quart; água ou sumo de fruta.",
+  "Lavar e retirar pés; nas groselhas espinhosas cortar também extremidades.|Adicionar ½ chávena de líquido a cada frasco limpo.|Escaldar frutos 30 segundos e escorrer; encher frascos e completar com sumo quente deixando ½ polegada de espaço livre.|Colocar tampas e processar em água a ferver.",
+  "Enchimento a quente, pint ou quart: 15/20/20/25 min a 0–1000 / 1001–3000 / 3001–6000 / acima de 6000 pés. Verificar vedação."
+ ],
+ "barrel-hot-dill": [
+  "Pepinos fermentados picantes com endro",
+  "Por recipiente de 1 galão dos EUA: 4 lb de pepinos, 8 chávenas de água, ½ chávena de sal para conservas, ¼ chávena de vinagre a 5%, 2 colheres de sopa de sementes de endro, 2 malaguetas secas.",
+  "Lavar e cortar extremidades florais.|Dispor pepinos e condimentos num recipiente alimentar.|Dissolver sal no vinagre e água; cobrir e manter submersos com peso.|Fermentar 3–4 semanas a 21–24 °C; verificar várias vezes por semana.",
+  "Refrigerar após fermentação completa. Não alterar proporções. Eliminar lotes viscosos, moles ou malcheirosos."
+ ],
+ "barrel-spiced-dill": [
+  "Pepinos fermentados com endro e especiarias",
+  "Por recipiente de 1 galão dos EUA: 4 lb de pepinos, 8 chávenas de água, ½ chávena de sal para conservas, ¼ chávena de vinagre a 5%, 2 colheres de sopa de sementes de endro, 2 colheres de chá de especiarias inteiras para conservas.",
+  "Lavar e cortar extremidades florais.|Dispor pepinos e condimentos num recipiente alimentar.|Dissolver sal no vinagre e água; cobrir e manter submersos com peso.|Fermentar 3–4 semanas a 21–24 °C; verificar várias vezes por semana.",
+  "Refrigerar após fermentação completa. Não alterar proporções. Eliminar lotes viscosos, moles ou malcheirosos."
+ ],
+ "fermented-carrot-sticks": [
+  "Palitos de cenoura fermentados",
+  "500 g de cenouras, 1 quart dos EUA de água, 2 colheres de sopa de sal não iodado para conservas; recipiente alimentar, válvula de fermentação, medidor de pH.",
+  "Lavar os legumes. Cortar em palitos.|Dissolver sal; manter legumes sob 1–2 polegadas de salmoura com peso.|Fermentar no escuro a 20–22 °C com válvula durante cerca de 3–4 semanas.|Controlar pH; terminar apenas quando cessarem bolhas e pH ≤4,6.",
+  "Método geral UMN, não testado separadamente em laboratório. Não preparar como conserva de despensa. Refrigerar a ≤4 °C; eliminar se houver sinais de deterioração."
+ ],
+ "fermented-sweet-peppers": [
+  "Pimentos doces fermentados",
+  "500 g de pimentos doces, 1 quart dos EUA de água, 2 colheres de sopa de sal não iodado para conservas; recipiente alimentar, válvula de fermentação, medidor de pH.",
+  "Lavar os legumes. Retirar sementes e cortar em pedaços grandes.|Dissolver sal; manter legumes sob 1–2 polegadas de salmoura com peso.|Fermentar no escuro a 20–22 °C com válvula durante cerca de 3–4 semanas.|Controlar pH; terminar apenas quando cessarem bolhas e pH ≤4,6.",
+  "Método geral UMN, não testado separadamente em laboratório. Não preparar como conserva de despensa. Refrigerar a ≤4 °C; eliminar se houver sinais de deterioração."
+ ],
+ "fermented-hot-peppers": [
+  "Malaguetas fermentadas",
+  "500 g de malaguetas, 1 quart dos EUA de água, 2 colheres de sopa de sal não iodado para conservas; recipiente alimentar, válvula de fermentação, medidor de pH.",
+  "Lavar os legumes. Usar luvas; retirar pés e abrir as malaguetas.|Dissolver sal; manter legumes sob 1–2 polegadas de salmoura com peso.|Fermentar no escuro a 20–22 °C com válvula durante cerca de 3–4 semanas.|Controlar pH; terminar apenas quando cessarem bolhas e pH ≤4,6.",
+  "Método geral UMN, não testado separadamente em laboratório. Não preparar como conserva de despensa. Refrigerar a ≤4 °C; eliminar se houver sinais de deterioração."
+ ],
+ "white-grape-juice-wine": [
+  "Vinho de sumo de uva branca",
+  "4 l de sumo de uva branca pasteurizado sem conservantes; levedura vínica e nutriente conforme instruções; açúcar segundo densímetro.",
+  "Higienizar equipamento. Verificar densidade inicial; ajustar açúcar se necessário até SG 1,085–1,090.|Adicionar levedura e nutriente conforme instruções e instalar válvula de fermentação.|Manter a 18–24 °C e controlar SG; a cerca de 1,020–1,030 trasfegar sob válvula.|Após confirmar fim da fermentação, trasfegar e maturar até clarificar.",
+  "Apenas adultos. Método geral, receita não validada separadamente. Engarrafar só após confirmar fim da fermentação; teor alcoólico final depende da densidade."
+ ],
+ "pear-juice-wine": [
+  "Vinho de sumo de pera",
+  "4 l de sumo de pera pasteurizado sem conservantes; levedura vínica e nutriente conforme instruções; açúcar segundo densímetro.",
+  "Higienizar equipamento. Verificar densidade inicial; ajustar açúcar se necessário até SG 1,085–1,090.|Adicionar levedura e nutriente conforme instruções e instalar válvula de fermentação.|Manter a 18–24 °C e controlar SG; a cerca de 1,020–1,030 trasfegar sob válvula.|Após confirmar fim da fermentação, trasfegar e maturar até clarificar.",
+  "Apenas adultos. Método geral, receita não validada separadamente. Engarrafar só após confirmar fim da fermentação; teor alcoólico final depende da densidade."
+ ],
+ "lime-infusion": [
+  "Licor de lima",
+  "casca de 2 limas lavadas, sem parte branca, 500 ml de vodca própria para consumo a 40%, 30 g de açúcar.",
+  "Colocar ingredientes num frasco limpo.|Adicionar vodca e açúcar.|Refrigerar 3 dias, mexendo periodicamente.|Coar para uma garrafa limpa.",
+  "Apenas adultos. Conservar refrigerado; não guardar prolongadamente. Teor alcoólico final desconhecido."
+ ],
+ "coffee-infusion": [
+  "Licor de café",
+  "30 g de grãos de café torrados, 500 ml de vodca própria para consumo a 40%, 30 g de açúcar.",
+  "Colocar ingredientes num frasco limpo.|Adicionar vodca e açúcar.|Refrigerar 3 dias, mexendo periodicamente.|Coar para uma garrafa limpa.",
+  "Apenas adultos. Conservar refrigerado; não guardar prolongadamente. Teor alcoólico final desconhecido."
+ ],
+ "blueberry-infusion": [
+  "Licor de mirtilo",
+  "250 g de mirtilos lavados, 500 ml de vodca própria para consumo a 40%, 30 g de açúcar.",
+  "Colocar ingredientes num frasco limpo.|Adicionar vodca e açúcar.|Refrigerar 7 dias, mexendo periodicamente.|Coar para uma garrafa limpa.",
+  "Apenas adultos. Conservar refrigerado; não guardar prolongadamente. Teor alcoólico final desconhecido."
+ ],
+ "blackberry-infusion": [
+  "Licor de amora",
+  "250 g de amoras lavadas, 500 ml de vodca própria para consumo a 40%, 30 g de açúcar.",
+  "Colocar ingredientes num frasco limpo.|Adicionar vodca e açúcar.|Refrigerar 7 dias, mexendo periodicamente.|Coar para uma garrafa limpa.",
+  "Apenas adultos. Conservar refrigerado; não guardar prolongadamente. Teor alcoólico final desconhecido."
+ ],
+ "apple-jam-fridge": [
+  "Compota de maçã refrigerada",
+  "500 g de maçãs descascadas, 200 g de açúcar, 15 ml de sumo de limão.",
+  "Lavar e esmagar ou picar a fruta.|Misturar com açúcar e sumo.|Cozer em lume brando 15–25 min, mexendo.|Arrefecer rapidamente.",
+  "Refrigerar a ≤4 °C até 3 dias ou congelar em porções. Não preparar como conserva de despensa."
+ ],
+ "cherry-jam-fridge": [
+  "Compota de cereja refrigerada",
+  "500 g de cerejas descaroçadas, 200 g de açúcar, 15 ml de sumo de limão.",
+  "Lavar e esmagar ou picar a fruta.|Misturar com açúcar e sumo.|Cozer em lume brando 15–25 min, mexendo.|Arrefecer rapidamente.",
+  "Refrigerar a ≤4 °C até 3 dias ou congelar em porções. Não preparar como conserva de despensa."
+ ],
+ "currant-jam-fridge": [
+  "Compota de groselha refrigerada",
+  "500 g de groselhas, 200 g de açúcar, 15 ml de sumo de limão.",
+  "Lavar e esmagar ou picar a fruta.|Misturar com açúcar e sumo.|Cozer em lume brando 15–25 min, mexendo.|Arrefecer rapidamente.",
+  "Refrigerar a ≤4 °C até 3 dias ou congelar em porções. Não preparar como conserva de despensa."
+ ],
+ "dried-parsley": [
+  "Salsa seca",
+  "100 g de salsa fresca.",
+  "Lavar e sacudir a água; retirar partes danificadas.|Dispor numa só camada no desidratador a 35–46 °C.|Secar até as folhas se esfarelarem, cerca de 1–4 h; verificar regularmente.|Arrefecer e fechar hermeticamente.",
+  "Guardar em local seco e escuro; eliminar se surgir humidade ou bolor."
+ ],
+ "dried-thyme": [
+  "Tomilho seco",
+  "100 g de tomilho fresco.",
+  "Lavar e sacudir a água; retirar partes danificadas.|Dispor numa só camada no desidratador a 35–46 °C.|Secar até as folhas se esfarelarem, cerca de 1–4 h; verificar regularmente.|Arrefecer e fechar hermeticamente.",
+  "Guardar em local seco e escuro; eliminar se surgir humidade ou bolor."
+ ],
+ "dried-rosemary": [
+  "Alecrim seco",
+  "100 g de alecrim fresco.",
+  "Lavar e sacudir a água; retirar partes danificadas.|Dispor numa só camada no desidratador a 35–46 °C.|Secar até as folhas se esfarelarem, cerca de 1–4 h; verificar regularmente.|Arrefecer e fechar hermeticamente.",
+  "Guardar em local seco e escuro; eliminar se surgir humidade ou bolor."
+ ],
+ "dried-oregano": [
+  "Orégãos secos",
+  "100 g de orégãos frescos.",
+  "Lavar e sacudir a água; retirar partes danificadas.|Dispor numa só camada no desidratador a 35–46 °C.|Secar até as folhas se esfarelarem, cerca de 1–4 h; verificar regularmente.|Arrefecer e fechar hermeticamente.",
+  "Guardar em local seco e escuro; eliminar se surgir humidade ou bolor."
+ ],
+ "quince-jam-fridge": [
+  "Compota de marmelo refrigerada",
+  "500 g de marmelos sem caroço central, 200 g de açúcar, 15 ml de sumo de limão, 100 ml de água.",
+  "Descascar, cortar em cubos e cozer com 100 ml de água até amolecer.|Adicionar açúcar e sumo de limão.|Cozer em lume brando 15–25 min até engrossar, mexendo.|Arrefecer rapidamente.",
+  "Refrigerar a ≤4 °C até 3 dias ou congelar em porções. Não preparar como conserva de despensa."
+ ],
+ "gooseberry-jam-fridge": [
+  "Compota de groselha espinhosa refrigerada",
+  "500 g de groselhas espinhosas, 200 g de açúcar, 15 ml de sumo de limão.",
+  "Lavar, retirar extremidades e esmagar frutos.|Adicionar açúcar e sumo de limão.|Cozer em lume brando 15–25 min até engrossar, mexendo.|Arrefecer rapidamente.",
+  "Refrigerar a ≤4 °C até 3 dias ou congelar em porções. Não preparar como conserva de despensa."
+ ],
+ "fig-jam-fridge": [
+  "Compota de figo refrigerada",
+  "500 g de figos, 200 g de açúcar, 15 ml de sumo de limão.",
+  "Lavar figos, retirar pés e picar.|Adicionar açúcar e sumo de limão.|Cozer em lume brando 15–25 min até engrossar, mexendo.|Arrefecer rapidamente.",
+  "Refrigerar a ≤4 °C até 3 dias ou congelar em porções. Não preparar como conserva de despensa."
+ ],
+ "mango-jam-fridge": [
+  "Compota de manga refrigerada",
+  "500 g de polpa de manga, 200 g de açúcar, 15 ml de sumo de limão.",
+  "Cortar a polpa de manga em cubos.|Adicionar açúcar e sumo de limão.|Cozer em lume brando 15–25 min até engrossar, mexendo.|Arrefecer rapidamente.",
+  "Refrigerar a ≤4 °C até 3 dias ou congelar em porções. Não preparar como conserva de despensa."
  ]
 };
