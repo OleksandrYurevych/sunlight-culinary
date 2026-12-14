@@ -1,4 +1,4 @@
-/* Dutch translation: 88/200. */
+/* Dutch translation: 140/200. */
 window.SUNLIGHT_PRESERVES_NL={
  "canned-dill": [
   "Ingelegde komkommers met dille",
@@ -527,5 +527,317 @@ window.SUNLIGHT_PRESERVES_NL={
   "500 g mangovruchtvlees, 200 g suiker, 15 ml citroensap.",
   "Snijd het vruchtvlees in blokjes.|Voeg suiker en citroensap toe.|Laat 15–25 min al roerend zacht koken tot dik.|Koel snel.",
   "Bewaar bij ≤4 °C maximaal 3 dagen of vries in porties in. Niet inmaken voor opslag bij kamertemperatuur."
+ ],
+ "pineapple-jam-fridge": [
+  "Ananasjam voor de koelkast",
+  "500 g geschilde ananas, 200 g suiker, 15 ml citroensap.",
+  "Verwijder de harde kern en plet het vruchtvlees.|Voeg suiker en citroensap toe.|Laat al roerend 15–25 min zacht koken tot dik.|Koel snel.",
+  "Bewaar bij ≤4 °C maximaal 3 dagen of vries in porties in. Niet inmaken voor opslag bij kamertemperatuur."
+ ],
+ "carrot-apple-chutney": [
+  "Wortel-appelchutney",
+  "250 g wortels, 250 g appels, 60 ml azijn (5%), 40 g suiker, 5 g gember.",
+  "Schil wortels en appels; verwijder klokhuizen.|Rasp en meng met overige ingrediënten.|Laat 30 min zacht koken tot gaar.",
+  "Koel binnen 2 uur tot ≤4 °C; gebruik binnen 2 dagen of vries in. Niet inmaken voor opslag bij kamertemperatuur."
+ ],
+ "onion-relish": [
+  "Uienrelish",
+  "300 g ui, 60 ml azijn (5%), 40 g suiker, 3 g zout.",
+  "Snijd ui in dunne plakjes.|Meng met azijn, suiker en zout.|Laat 20–30 min zacht koken en roer.",
+  "Koel binnen 2 uur tot ≤4 °C; gebruik binnen 2 dagen of vries in. Niet inmaken voor opslag bij kamertemperatuur."
+ ],
+ "beet-relish": [
+  "Bietenrelish",
+  "300 g rode biet, 50 g ui, 50 ml azijn (5%), 20 g suiker, 3 g zout.",
+  "Kook bieten gaar; schil.|Rasp bieten en snipper ui.|Meng en laat 10 min zacht koken.",
+  "Koel binnen 2 uur tot ≤4 °C; gebruik binnen 2 dagen of vries in. Niet inmaken voor opslag bij kamertemperatuur."
+ ],
+ "pear-chutney": [
+  "Perenchutney",
+  "400 g peren, 80 g ui, 60 ml azijn (5%), 40 g suiker, 5 g gember.",
+  "Schil peren en verwijder klokhuizen.|Snijd peren en ui; meng ingrediënten.|Laat 25–35 min zacht koken tot dik.",
+  "Koel binnen 2 uur tot ≤4 °C; gebruik binnen 2 dagen of vries in. Niet inmaken voor opslag bij kamertemperatuur."
+ ],
+ "pumpkin-spread": [
+  "Pompoenspread",
+  "400 g pompoen, 80 g wortels, 60 g ui, 15 ml olie, 3 g zout.",
+  "Schil en snijd groenten.|Laat met olie en wat water 25–35 min zacht koken tot gaar.|Voeg zout toe en pureer.",
+  "Koel binnen 2 uur tot ≤4 °C; gebruik binnen 2 dagen of vries in. Niet inmaken voor opslag bij kamertemperatuur."
+ ],
+ "quick-kohlrabi": [
+  "Snelle ingelegde koolrabi",
+  "250 g koolrabi, 100 ml azijn (5%), 100 ml water, 5 g zout, 10 g suiker.",
+  "Schil en snijd in dunne staafjes.|Los zout en suiker op in azijn en water.|Bedek met marinade en koel 2–4 uur.",
+  "Bewaar bij ≤4 °C maximaal 2 dagen. Niet inmaken voor opslag bij kamertemperatuur."
+ ],
+ "quick-red-cabbage": [
+  "Snelle ingelegde rode kool",
+  "250 g rode kool, 100 ml azijn (5%), 100 ml water, 5 g zout, 10 g suiker.",
+  "Snijd fijn.|Los zout en suiker op in azijn en water.|Bedek met marinade en koel 2–4 uur.",
+  "Bewaar bij ≤4 °C maximaal 2 dagen. Niet inmaken voor opslag bij kamertemperatuur."
+ ],
+ "quick-cucumber-sesame": [
+  "Snelle komkommer met sesam",
+  "250 g komkommer, 5 g sesamzaad, 100 ml azijn (5%), 100 ml water, 5 g zout, 10 g suiker.",
+  "Was en snijd komkommer; voeg sesam toe.|Los zout en suiker op in azijn en water.|Bedek met marinade en koel 2–4 uur.",
+  "Bewaar bij ≤4 °C maximaal 2 dagen. Niet inmaken voor opslag bij kamertemperatuur."
+ ],
+ "quick-broccoli": [
+  "Snelle ingelegde broccoli",
+  "250 g broccoli, 100 ml azijn (5%), 100 ml water, 5 g zout, 10 g suiker.",
+  "Verdeel in roosjes, blancheer 2 min en koel.|Los zout en suiker op in azijn en water.|Bedek met marinade en koel 2–4 uur.",
+  "Bewaar bij ≤4 °C maximaal 2 dagen. Niet inmaken voor opslag bij kamertemperatuur."
+ ],
+ "apricot-infusion": [
+  "Abrikozenlikeur",
+  "250 g ontpitte abrikozen, 500 ml drinkbare wodka (40%), 30 g suiker.",
+  "Was, ontpit en snijd fruit.|Doe in schone pot; voeg wodka en suiker toe.|Koel 7 dagen; roer regelmatig.|Zeef in schone fles.",
+  "Alleen voor volwassenen. Bewaar gekoeld, niet langdurig. Uiteindelijk alcoholpercentage onbekend."
+ ],
+ "plum-infusion": [
+  "Pruimenlikeur",
+  "250 g ontpitte pruimen, 500 ml drinkbare wodka (40%), 30 g suiker.",
+  "Was, ontpit en snijd fruit.|Doe in schone pot; voeg wodka en suiker toe.|Koel 7 dagen; roer regelmatig.|Zeef in schone fles.",
+  "Alleen voor volwassenen. Bewaar gekoeld, niet langdurig. Uiteindelijk alcoholpercentage onbekend."
+ ],
+ "canned-apricots": [
+  "Abrikozen in weckpotten",
+  "1–1,15 kg rijpe abrikozen per quart eindproduct; water of appelsap.",
+  "Was, halveer en ontpit.|Breng fruit in water of sap aan de kook.|Vul heet met fruit en vloeistof, laat ½ inch vrije ruimte; verwijder luchtbellen en sluit.|Verwerk in kokend water volgens tabel.",
+  "Pint: 20/25/30/35 min; quart: 25/30/35/40 min op 0–1000 / 1001–3000 / 3001–6000 / boven 6000 voet. Controleer sluitingen na 12–24 uur."
+ ],
+ "canned-nectarines": [
+  "Nectarines in weckpotten",
+  "1–1,15 kg rijpe nectarines per quart eindproduct; water of appelsap.",
+  "Was, halveer en ontpit.|Breng fruit in water of sap aan de kook.|Vul heet met fruit en vloeistof, laat ½ inch vrije ruimte; verwijder luchtbellen en sluit.|Verwerk in kokend water volgens tabel.",
+  "Pint: 20/25/30/35 min; quart: 25/30/35/40 min op 0–1000 / 1001–3000 / 3001–6000 / boven 6000 voet. Controleer sluitingen na 12–24 uur."
+ ],
+ "crock-cabbage-turnip": [
+  "Kool en raap gefermenteerd in pot",
+  "350 g kool, 150 g raap; 2 tl inmaakzout. Gewicht en extra pekel: 3 el zout per Amerikaanse quart water.",
+  "Was en snijd groenten fijn; kneed met zout tot sap vrijkomt.|Druk aan in schoon voedselveilig vat tot driekwart; gebruik met pekel gevuld gewicht.|Controleer dagelijks of alles onderstaat en vul pekel aan indien nodig. Fermenteer circa 2–4 weken bij 20–22 °C.|Meet pH (≤4,6) wanneer bellen stoppen en koel.",
+  "Variant van algemene methode, niet afzonderlijk getest. Gebruik een gevalideerd recept voor fermentatie. Houd onder pekel bij ≤4 °C. Niet inmaken voor opslag bij kamertemperatuur. Gooi hele partij weg bij schimmel, slijm of stank."
+ ],
+ "crock-cabbage-parsnip": [
+  "Kool en pastinaak gefermenteerd in pot",
+  "400 g kool, 100 g pastinaak; 2 tl inmaakzout. Gewicht en extra pekel: 3 el zout per Amerikaanse quart water.",
+  "Was en snijd groenten fijn; kneed met zout tot sap vrijkomt.|Druk aan in schoon voedselveilig vat tot driekwart; gebruik met pekel gevuld gewicht.|Controleer dagelijks of alles onderstaat en vul pekel aan indien nodig. Fermenteer circa 2–4 weken bij 20–22 °C.|Meet pH (≤4,6) wanneer bellen stoppen en koel.",
+  "Variant van algemene methode, niet afzonderlijk getest. Gebruik een gevalideerd recept voor fermentatie. Houd onder pekel bij ≤4 °C. Niet inmaken voor opslag bij kamertemperatuur. Gooi hele partij weg bij schimmel, slijm of stank."
+ ],
+ "crock-cabbage-beet": [
+  "Kool en biet gefermenteerd in pot",
+  "450 g kool, 50 g biet; 2 tl inmaakzout. Gewicht en extra pekel: 3 el zout per Amerikaanse quart water.",
+  "Was en snijd groenten fijn; kneed met zout tot sap vrijkomt.|Druk aan in schoon voedselveilig vat tot driekwart; gebruik met pekel gevuld gewicht.|Controleer dagelijks of alles onderstaat en vul pekel aan indien nodig. Fermenteer circa 2–4 weken bij 20–22 °C.|Meet pH (≤4,6) wanneer bellen stoppen en koel.",
+  "Variant van algemene methode, niet afzonderlijk getest. Gebruik een gevalideerd recept voor fermentatie. Houd onder pekel bij ≤4 °C. Niet inmaken voor opslag bij kamertemperatuur. Gooi hele partij weg bij schimmel, slijm of stank."
+ ],
+ "fermented-cabbage-cauliflower": [
+  "Gefermenteerde kool en bloemkool",
+  "300 g kool, 200 g bloemkool; 2 tl inmaakzout. Gewicht en extra pekel: 3 el zout per Amerikaanse quart water.",
+  "Was en snijd groenten fijn; kneed met zout tot sap vrijkomt.|Druk aan in schoon voedselveilig vat tot driekwart; gebruik met pekel gevuld gewicht.|Controleer dagelijks of alles onderstaat en vul pekel aan indien nodig. Fermenteer circa 2–4 weken bij 20–22 °C.|Meet pH (≤4,6) wanneer bellen stoppen en koel.",
+  "Variant van algemene methode, niet afzonderlijk getest. Gebruik een gevalideerd recept voor fermentatie. Houd onder pekel bij ≤4 °C. Niet inmaken voor opslag bij kamertemperatuur. Gooi hele partij weg bij schimmel, slijm of stank."
+ ],
+ "fermented-cabbage-pepper": [
+  "Gefermenteerde kool en paprika",
+  "400 g kool, 100 g paprika; 2 tl inmaakzout. Gewicht en extra pekel: 3 el zout per Amerikaanse quart water.",
+  "Was en snijd groenten fijn; kneed met zout tot sap vrijkomt.|Druk aan in schoon voedselveilig vat tot driekwart; gebruik met pekel gevuld gewicht.|Controleer dagelijks of alles onderstaat en vul pekel aan indien nodig. Fermenteer circa 2–4 weken bij 20–22 °C.|Meet pH (≤4,6) wanneer bellen stoppen en koel.",
+  "Variant van algemene methode, niet afzonderlijk getest. Gebruik een gevalideerd recept voor fermentatie. Houd onder pekel bij ≤4 °C. Niet inmaken voor opslag bij kamertemperatuur. Gooi hele partij weg bij schimmel, slijm of stank."
+ ],
+ "fermented-cabbage-celeriac": [
+  "Gefermenteerde kool en knolselderij",
+  "400 g kool, 100 g knolselderij; 2 tl inmaakzout. Gewicht en extra pekel: 3 el zout per Amerikaanse quart water.",
+  "Was en snijd groenten fijn; kneed met zout tot sap vrijkomt.|Druk aan in schoon voedselveilig vat tot driekwart; gebruik met pekel gevuld gewicht.|Controleer dagelijks of alles onderstaat en vul pekel aan indien nodig. Fermenteer circa 2–4 weken bij 20–22 °C.|Meet pH (≤4,6) wanneer bellen stoppen en koel.",
+  "Variant van algemene methode, niet afzonderlijk getest. Gebruik een gevalideerd recept voor fermentatie. Houd onder pekel bij ≤4 °C. Niet inmaken voor opslag bij kamertemperatuur. Gooi hele partij weg bij schimmel, slijm of stank."
+ ],
+ "quick-cucumber-lemon": [
+  "Snelle komkommers met citroen",
+  "500 g komkommers, 20 ml citroensap, 5 g zout, dille",
+  "Was en snijd groenten dun.|Meng overige ingrediënten en voeg toe aan groenten.|Koel 2–4 uur.",
+  "Bewaar bij ≤4 °C maximaal 2 dagen. Niet inmaken voor opslag bij kamertemperatuur."
+ ],
+ "quick-fennel-orange": [
+  "Venkel met sinaasappel",
+  "250 g venkel, 100 ml azijn (5%), 100 ml water, 5 g zout, 10 g suiker, sinaasappelschil",
+  "Was en snijd groenten dun.|Meng overige ingrediënten en voeg toe aan groenten.|Koel 2–4 uur.",
+  "Bewaar bij ≤4 °C maximaal 2 dagen. Niet inmaken voor opslag bij kamertemperatuur."
+ ],
+ "quick-carrot-cumin": [
+  "Snelle wortels met karwij",
+  "250 g wortels, 100 ml azijn (5%), 100 ml water, 5 g zout, 10 g suiker, 1 tl karwij",
+  "Was en snijd groenten dun.|Meng overige ingrediënten en voeg toe aan groenten.|Koel 2–4 uur.",
+  "Bewaar bij ≤4 °C maximaal 2 dagen. Niet inmaken voor opslag bij kamertemperatuur."
+ ],
+ "cranberry-jam-fridge": [
+  "Cranberryjam voor de koelkast",
+  "500 g cranberry's, 250 g suiker, 30 ml water.",
+  "Was en snijd fruit of stelen.|Voeg suiker en water toe.|Laat al roerend 20–30 min zacht koken tot dik.|Koel snel.",
+  "Bewaar bij ≤4 °C maximaal 3 dagen of vries in porties in. Niet inmaken voor opslag bij kamertemperatuur."
+ ],
+ "orange-marmalade-fridge": [
+  "Sinaasappelmarmelade voor de koelkast",
+  "500 g geschild sinaasappelvruchtvlees, 250 g suiker, 30 ml water.",
+  "Was en snijd fruit of stelen.|Voeg suiker en water toe.|Laat al roerend 20–30 min zacht koken tot dik.|Koel snel.",
+  "Bewaar bij ≤4 °C maximaal 3 dagen of vries in porties in. Niet inmaken voor opslag bij kamertemperatuur."
+ ],
+ "rhubarb-jam-fridge": [
+  "Rabarberjam voor de koelkast",
+  "500 g rabarberstelen zonder bladeren, 250 g suiker, 30 ml water.",
+  "Was en snijd fruit of stelen.|Voeg suiker en water toe.|Laat al roerend 20–30 min zacht koken tot dik.|Koel snel.",
+  "Bewaar bij ≤4 °C maximaal 3 dagen of vries in porties in. Niet inmaken voor opslag bij kamertemperatuur."
+ ],
+ "pear-infusion": [
+  "Perenlikeur",
+  "250 g peren zonder klokhuis, 500 ml drinkbare wodka (40%), 30 g suiker.",
+  "Was en snijd fruit.|Doe in schone pot; voeg wodka en suiker toe.|Koel 7 dagen, roer regelmatig.|Zeef.",
+  "Alleen voor volwassenen. Bewaar gekoeld, niet langdurig. Uiteindelijk alcoholpercentage onbekend."
+ ],
+ "apple-infusion": [
+  "Appellikeur",
+  "250 g appels zonder klokhuis, 500 ml drinkbare wodka (40%), 30 g suiker.",
+  "Was en snijd fruit.|Doe in schone pot; voeg wodka en suiker toe.|Koel 7 dagen, roer regelmatig.|Zeef.",
+  "Alleen voor volwassenen. Bewaar gekoeld, niet langdurig. Uiteindelijk alcoholpercentage onbekend."
+ ],
+ "peach-infusion": [
+  "Perziklikeur",
+  "250 g ontpitte perziken, 500 ml drinkbare wodka (40%), 30 g suiker.",
+  "Was en snijd fruit.|Doe in schone pot; voeg wodka en suiker toe.|Koel 7 dagen, roer regelmatig.|Zeef.",
+  "Alleen voor volwassenen. Bewaar gekoeld, niet langdurig. Uiteindelijk alcoholpercentage onbekend."
+ ],
+ "apple-cranberry-sauce": [
+  "Appel-cranberrysaus",
+  "250 g appels, 150 g cranberry's, 60 g suiker, 80 ml water",
+  "Was en snijd fruit; verwijder klokhuizen of pitten.|Meng ingrediënten en laat 25–30 min zacht koken.|Koel snel in een schone bak.",
+  "Koel binnen 2 uur tot ≤4 °C; gebruik binnen 2 dagen of vries in. Niet inmaken voor opslag bij kamertemperatuur."
+ ],
+ "apricot-chutney": [
+  "Abrikozenchutney",
+  "400 g ontpitte abrikozen, 60 g ui, 60 ml azijn (5%), 40 g suiker",
+  "Was en snijd fruit; verwijder klokhuizen of pitten.|Meng ingrediënten en laat 25–30 min zacht koken.|Koel snel in een schone bak.",
+  "Koel binnen 2 uur tot ≤4 °C; gebruik binnen 2 dagen of vries in. Niet inmaken voor opslag bij kamertemperatuur."
+ ],
+ "peach-chutney": [
+  "Perzikchutney",
+  "400 g ontpitte perziken, 60 g ui, 60 ml azijn (5%), 40 g suiker, 5 g gember",
+  "Was en snijd fruit; verwijder klokhuizen of pitten.|Meng ingrediënten en laat 25–30 min zacht koken.|Koel snel in een schone bak.",
+  "Koel binnen 2 uur tot ≤4 °C; gebruik binnen 2 dagen of vries in. Niet inmaken voor opslag bij kamertemperatuur."
+ ],
+ "canned-tomato-juice": [
+  "Tomatensap in weckpotten",
+  "Rijpe tomaten; per pint 1 el gebotteld citroensap of ¼ tl citroenzuur; per quart 2 el of ½ tl.",
+  "Was, snijd en plet tomaten; breng aan de kook en laat 5 min zacht koken.|Zeef pitten en vellen eruit en kook sap opnieuw.|Voeg zuur toe aan elke pot, vul met heet sap en laat ½ inch vrije ruimte.|Verwerk in kokend water.",
+  "Pint: 35/40/45/50 min; quart: 40/45/50/55 min op 0–1000 / 1001–3000 / 3001–6000 / boven 6000 voet. Laat aanzuren nooit weg. Controleer sluiting."
+ ],
+ "canned-grape-juice": [
+  "Druivensap in weckpotten",
+  "Circa 3½ lb rijpe druiven per quart sap; water om te bedekken en eventueel suiker.",
+  "Was, ris, plet en bedek met kokend water; kook 10 min zacht.|Zeef, koel 24–48 uur en giet helder sap af.|Zoet indien gewenst, breng aan de kook en vul hete steriele potten met ¼ inch vrije ruimte.|Verwerk in kokend water.",
+  "Pint/quart: 5/10/15 min op 0–1000 / 1001–6000 / boven 6000 voet. Controleer sluiting."
+ ],
+ "canned-pickled-beets": [
+  "Ingelegde bieten in weckpotten",
+  "7 lb bieten (diameter 2–2½ inch), 4 Amerikaanse cups azijn (5%), 2 cups water, 2 cups suiker, 1½ tl inmaakzout, 2 kaneelstokjes, 12 kruidnagels, eventueel 4–6 uien.",
+  "Kook bieten 25–30 min, gooi kookwater weg; koel, schil en snijd ¼ inch dik.|Kook azijn, vers water, zout, suiker en kruiden in zakje.|Voeg bieten en gesneden uien toe; kook 5 min zacht en verwijder zakje.|Vul potten met bieten en marinade, laat ½ inch vrije ruimte; verwerk in kokend water.",
+  "Pint/quart: 30/35/40/45 min op 0–1000 / 1001–3000 / 3001–6000 / boven 6000 voet. Wijzig de verhouding azijn/water niet."
+ ],
+ "canned-rhubarb": [
+  "Rabarber in weckpotten",
+  "½ Amerikaanse cup suiker per quart gesneden rabarberstelen. Gooi bladeren weg.",
+  "Was schoongemaakte stelen en snijd in stukjes van ½–1 inch.|Meng met suiker tot sap vrijkomt.|Breng langzaam aan de kook en vul hete potten meteen met ½ inch vrije ruimte.|Sluit en verwerk in kokend water.",
+  "Pint/quart: 15/20/25 min op 0–1000 / 1001–6000 / boven 6000 voet. Controleer sluiting."
+ ],
+ "canned-whole-grapes": [
+  "Hele druiven in weckpotten",
+  "Circa 2 lb stevige niet geheel rijpe druiven per quart; lichte siroop (5¾ Amerikaanse cups water en 1½ cup suiker).",
+  "Ris en was druiven.|Bereid hete siroop.|Blancheer druiven 30 sec, laat uitlekken; vul met druiven en siroop met 1 inch vrije ruimte.|Verwerk in kokend water.",
+  "Pint/quart: 10/15/15/20 min op 0–1000 / 1001–3000 / 3001–6000 / boven 6000 voet. Alleen heet vullen. Controleer sluiting."
+ ],
+ "raspberry-juice-wine": [
+  "Wijn van frambozensap",
+  "4 l gepasteuriseerd frambozensap zonder conserveermiddelen; wijngist en voeding volgens instructies; suiker volgens hydrometer.",
+  "Ontsmet materiaal; meet dichtheid en zuurgraad, pas suiker indien nodig aan tot SG 1,085–1,090; pas zuurgraad aan volgens bron.|Voeg gist en voeding toe; plaats waterslot.|Controleer dichtheid en gistspecifieke temperatuur; hevel over onder waterslot volgens bron.|Hevel af na bevestiging van einde gisting en laat rijpen tot helder.",
+  "Alleen voor volwassenen. Aanpassing van algemene methode, niet afzonderlijk getest. Sluit actieve gisting nooit gasdicht af; bottel alleen na bevestigd einde."
+ ],
+ "blueberry-juice-wine": [
+  "Wijn van blauwebessensap",
+  "4 l gepasteuriseerd blauwebessensap zonder conserveermiddelen; wijngist en voeding volgens instructies; suiker volgens hydrometer.",
+  "Ontsmet materiaal; meet dichtheid en zuurgraad, pas suiker indien nodig aan tot SG 1,085–1,090; pas zuurgraad aan volgens bron.|Voeg gist en voeding toe; plaats waterslot.|Controleer dichtheid en gistspecifieke temperatuur; hevel over onder waterslot volgens bron.|Hevel af na bevestiging van einde gisting en laat rijpen tot helder.",
+  "Alleen voor volwassenen. Aanpassing van algemene methode, niet afzonderlijk getest. Sluit actieve gisting nooit gasdicht af; bottel alleen na bevestigd einde."
+ ],
+ "plum-juice-wine": [
+  "Wijn van pruimensap",
+  "4 l gepasteuriseerd pruimensap zonder conserveermiddelen; wijngist en voeding volgens instructies; suiker volgens hydrometer.",
+  "Ontsmet materiaal; meet dichtheid en zuurgraad, pas suiker indien nodig aan tot SG 1,085–1,090; pas zuurgraad aan volgens bron.|Voeg gist en voeding toe; plaats waterslot.|Controleer dichtheid en gistspecifieke temperatuur; hevel over onder waterslot volgens bron.|Hevel af na bevestiging van einde gisting en laat rijpen tot helder.",
+  "Alleen voor volwassenen. Aanpassing van algemene methode, niet afzonderlijk getest. Sluit actieve gisting nooit gasdicht af; bottel alleen na bevestigd einde."
+ ],
+ "peach-juice-wine": [
+  "Wijn van perziksap",
+  "4 l gepasteuriseerd perziksap zonder conserveermiddelen; wijngist en voeding volgens instructies; suiker volgens hydrometer.",
+  "Ontsmet materiaal; meet dichtheid en zuurgraad, pas suiker indien nodig aan tot SG 1,085–1,090; pas zuurgraad aan volgens bron.|Voeg gist en voeding toe; plaats waterslot.|Controleer dichtheid en gistspecifieke temperatuur; hevel over onder waterslot volgens bron.|Hevel af na bevestiging van einde gisting en laat rijpen tot helder.",
+  "Alleen voor volwassenen. Aanpassing van algemene methode, niet afzonderlijk getest. Sluit actieve gisting nooit gasdicht af; bottel alleen na bevestigd einde."
+ ],
+ "blackberry-juice-wine": [
+  "Wijn van bramensap",
+  "4 l gepasteuriseerd bramensap zonder conserveermiddelen; wijngist en voeding volgens instructies; suiker volgens hydrometer.",
+  "Ontsmet materiaal; meet dichtheid en zuurgraad, pas suiker indien nodig aan tot SG 1,085–1,090; pas zuurgraad aan volgens bron.|Voeg gist en voeding toe; plaats waterslot.|Controleer dichtheid en gistspecifieke temperatuur; hevel over onder waterslot volgens bron.|Hevel af na bevestiging van einde gisting en laat rijpen tot helder.",
+  "Alleen voor volwassenen. Aanpassing van algemene methode, niet afzonderlijk getest. Sluit actieve gisting nooit gasdicht af; bottel alleen na bevestigd einde."
+ ],
+ "kiwi-jam-fridge": [
+  "Kiwijam voor de koelkast",
+  "500 g geschilde kiwi's, 250 g suiker, 50 ml water.",
+  "Was en snijd voorbereid fruit of stelen.|Meng met suiker en water.|Laat 20–30 min zacht koken tot dik, roer.|Koel snel.",
+  "Bewaar bij ≤4 °C maximaal 3 dagen of vries in porties in. Niet inmaken voor opslag bij kamertemperatuur."
+ ],
+ "nectarine-jam-fridge": [
+  "Nectarinejam voor de koelkast",
+  "500 g ontpitte nectarines, 250 g suiker, 50 ml water.",
+  "Was en snijd voorbereid fruit of stelen.|Meng met suiker en water.|Laat 20–30 min zacht koken tot dik, roer.|Koel snel.",
+  "Bewaar bij ≤4 °C maximaal 3 dagen of vries in porties in. Niet inmaken voor opslag bij kamertemperatuur."
+ ],
+ "lemon-jam-fridge": [
+  "Citroenjam voor de koelkast",
+  "500 g citroenvruchtvlees zonder pitten, 250 g suiker, 50 ml water.",
+  "Was en snijd voorbereid fruit of stelen.|Meng met suiker en water.|Laat 20–30 min zacht koken tot dik, roer.|Koel snel.",
+  "Bewaar bij ≤4 °C maximaal 3 dagen of vries in porties in. Niet inmaken voor opslag bij kamertemperatuur."
+ ],
+ "strawberry-rhubarb-jam": [
+  "Aardbei-rabarberjam voor de koelkast",
+  "500 g aardbeien en rabarberstelen (250 g elk; gooi bladeren weg), 250 g suiker, 50 ml water.",
+  "Was en snijd voorbereid fruit of stelen.|Meng met suiker en water.|Laat 20–30 min zacht koken tot dik, roer.|Koel snel.",
+  "Bewaar bij ≤4 °C maximaal 3 dagen of vries in porties in. Niet inmaken voor opslag bij kamertemperatuur."
+ ],
+ "zucchini-relish": [
+  "Courgetterelish",
+  "300 g courgette, 80 g ui, 60 ml azijn (5%), 40 g suiker, 3 g zout",
+  "Was, maak schoon en snijd ingrediënten fijn.|Meng en laat al roerend 25–30 min zacht koken.|Doe in schone bak en koel snel.",
+  "Bewaar bij ≤4 °C maximaal 2 dagen of vries in. Niet inmaken voor opslag bij kamertemperatuur."
+ ],
+ "tomato-pepper-sauce": [
+  "Tomaten-paprikasaus",
+  "350 g tomaten, 150 g paprika, 10 ml olie, 3 g zout",
+  "Was, maak schoon en snijd ingrediënten fijn.|Meng en laat al roerend 25–30 min zacht koken.|Doe in schone bak en koel snel.",
+  "Bewaar bij ≤4 °C maximaal 2 dagen of vries in. Niet inmaken voor opslag bij kamertemperatuur."
+ ],
+ "pineapple-chutney": [
+  "Ananaschutney",
+  "400 g geschilde ananas, 60 g ui, 60 ml azijn (5%), 40 g suiker, 5 g gember",
+  "Was, maak schoon en snijd ingrediënten fijn.|Meng en laat al roerend 25–30 min zacht koken.|Doe in schone bak en koel snel.",
+  "Bewaar bij ≤4 °C maximaal 2 dagen of vries in. Niet inmaken voor opslag bij kamertemperatuur."
+ ],
+ "strawberry-infusion": [
+  "Aardbeienlikeur",
+  "250 g aardbeien zonder kroontjes, 500 ml drinkbare wodka (40%), 30 g suiker.",
+  "Was fruit en snijd of plet.|Doe in schone pot met wodka en suiker.|Koel 7 dagen, roer regelmatig.|Zeef in schone fles.",
+  "Alleen voor volwassenen. Bewaar gekoeld, niet langdurig. Uiteindelijk alcoholpercentage onbekend."
+ ],
+ "quince-infusion": [
+  "Kweepeerlikeur",
+  "250 g kweeperen zonder klokhuis, 500 ml drinkbare wodka (40%), 30 g suiker.",
+  "Was fruit en snijd of plet.|Doe in schone pot met wodka en suiker.|Koel 7 dagen, roer regelmatig.|Zeef in schone fles.",
+  "Alleen voor volwassenen. Bewaar gekoeld, niet langdurig. Uiteindelijk alcoholpercentage onbekend."
+ ],
+ "cranberry-infusion": [
+  "Cranberrylikeur",
+  "250 g cranberry's, 500 ml drinkbare wodka (40%), 30 g suiker.",
+  "Was fruit en snijd of plet.|Doe in schone pot met wodka en suiker.|Koel 7 dagen, roer regelmatig.|Zeef in schone fles.",
+  "Alleen voor volwassenen. Bewaar gekoeld, niet langdurig. Uiteindelijk alcoholpercentage onbekend."
  ]
 };
