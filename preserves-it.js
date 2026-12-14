@@ -1,4 +1,4 @@
-/* Italian translation in progress: 44/200. */
+/* Italian translation: 88/200. */
 window.SUNLIGHT_PRESERVES_IT={
  "canned-dill": [
   "Cetrioli all'aneto in conserva",
@@ -263,5 +263,269 @@ window.SUNLIGHT_PRESERVES_IT={
   "Circa 2½ lb di pesche a polpa gialla per quart; acqua o succo di mele. Non usare pesche a polpa bianca.",
   "Scottare 30–60 s, raffreddare, sbucciare e denocciolare.|Affettare e trattare contro l'imbrunimento secondo la fonte.|Portare la frutta a ebollizione in acqua o succo; riempire a caldo lasciando ½ pollice di spazio libero.|Trattare in acqua bollente.",
   "Pint: 20/25/30/35 min; quart: 25/30/35/40 min a quote di 0–1000 / 1001–3000 / 3001–6000 / oltre 6000 piedi. Verificare la tenuta."
+ ],
+ "canned-plums": [
+  "Prugne in conserva",
+  "2 lb di prugne per quart; acqua per coprire.",
+  "Lavare; dimezzare e denocciolare le prugne a nocciolo staccabile.|Bollire in acqua 2 min, coprire e lasciare riposare 20–30 min.|Mettere frutta e liquido caldi in vasetti caldi; lasciare ½ pollice di spazio libero, eliminare le bolle, pulire i bordi e applicare i coperchi.|Trattare in acqua bollente secondo la tabella.",
+  "Riempimento a caldo: pint 20/25/30/35 min; quart 25/30/35/40 min a quote di 0–1000 / 1001–3000 / 3001–6000 / oltre 6000 piedi. Contare dal ritorno a ebollizione. Verificare la tenuta dopo 12–24 ore."
+ ],
+ "canned-cherries": [
+  "Ciliegie in conserva",
+  "2½ lb di ciliegie per quart; ½ tazza d'acqua per quart di frutta scolata; acido ascorbico secondo la fonte.",
+  "Lavare, togliere piccioli e noccioli, trattare contro l'imbrunimento.|Aggiungere acqua e portare a ebollizione.|Mettere frutta e liquido caldi in vasetti caldi; lasciare ½ pollice di spazio libero, eliminare le bolle, pulire i bordi e applicare i coperchi.|Trattare in acqua bollente secondo la tabella.",
+  "Riempimento a caldo: pint 15/20/20/25 min; quart 20/25/30/35 min a quote di 0–1000 / 1001–3000 / 3001–6000 / oltre 6000 piedi. Contare dal ritorno a ebollizione. Verificare la tenuta dopo 12–24 ore."
+ ],
+ "canned-pears": [
+  "Pere europee in conserva",
+  "2½ lb di pere europee per quart; acqua o succo di mele, acido ascorbico secondo la fonte. Non usare pere asiatiche.",
+  "Sbucciare, dimezzare, togliere il torsolo e trattare contro l'imbrunimento.|Bollire la frutta nel liquido 5 min.|Mettere frutta e liquido caldi in vasetti caldi; lasciare ½ pollice di spazio libero, eliminare le bolle, pulire i bordi e applicare i coperchi.|Trattare in acqua bollente secondo la tabella.",
+  "Riempimento a caldo: pint 20/25/30/35 min; quart 25/30/35/40 min a quote di 0–1000 / 1001–3000 / 3001–6000 / oltre 6000 piedi. Contare dal ritorno a ebollizione. Verificare la tenuta dopo 12–24 ore."
+ ],
+ "canned-plum-preserves": [
+  "Confettura di prugne in conserva",
+  "5 tazze USA di prugne acidule denocciolate (circa 2½ lb), 4 tazze di zucchero, 1 tazza d'acqua.",
+  "Sterilizzare i vasetti.|Mescolare gli ingredienti e scaldare finché lo zucchero si scioglie.|Bollire circa 15 min mescolando, quasi fino alla gelificazione.|Riempire vasetti caldi lasciando ¼ di pollice di spazio libero, pulire i bordi, applicare i coperchi e trattare in acqua bollente.",
+  "Half-pint o pint: 5/10/15 min a quote di 0–1000 / 1001–6000 / oltre 6000 piedi. Non ridurre lo zucchero. Refrigerare dopo l'apertura."
+ ],
+ "roasted-pepper-sauce": [
+  "Salsa di peperoni arrostiti",
+  "400 g di peperoni, 15 ml di succo di limone, 15 ml di olio, 3 g di sale.",
+  "Arrostire i peperoni a 220 °C fino a renderli teneri (25–35 min).|Pelare e togliere i semi.|Frullare con gli altri ingredienti.",
+  "Refrigerare rapidamente a ≤4 °C entro 2 ore; consumare entro 2 giorni o congelare. Non preparare come conserva da dispensa."
+ ],
+ "cranberry-sauce": [
+  "Salsa di mirtilli rossi americani",
+  "300 g di mirtilli rossi americani, 100 ml d'acqua, 80 g di zucchero, 2 g di scorza d'arancia.",
+  "Sciacquare i frutti.|Bollire acqua e zucchero, aggiungere i frutti.|Cuocere a fuoco lento 10–15 min, aggiungere la scorza.",
+  "Refrigerare rapidamente a ≤4 °C entro 2 ore; consumare entro 2 giorni o congelare. Non preparare come conserva da dispensa."
+ ],
+ "mango-chutney": [
+  "Chutney di mango",
+  "400 g di mango, 60 g di cipolla, 60 ml di aceto al 5%, 40 g di zucchero, 5 g di zenzero.",
+  "Sbucciare e tritare mango e cipolla.|Mescolare tutti gli ingredienti.|Cuocere a fuoco lento 25 min fino ad addensamento.",
+  "Refrigerare rapidamente a ≤4 °C entro 2 ore; consumare entro 2 giorni o congelare. Non preparare come conserva da dispensa."
+ ],
+ "homemade-ketchup": [
+  "Ketchup da frigorifero",
+  "600 g di pomodori, 60 g di cipolla, 30 ml di aceto al 5%, 15 g di zucchero, 4 g di sale.",
+  "Tritare pomodori e cipolla.|Cuocere a fuoco lento 25 min; frullare.|Aggiungere gli altri ingredienti e cuocere fino ad addensamento.",
+  "Refrigerare rapidamente a ≤4 °C entro 2 ore; consumare entro 2 giorni o congelare. Non preparare come conserva da dispensa."
+ ],
+ "eggplant-spread": [
+  "Crema di melanzane arrostite",
+  "500 g di melanzane, 100 g di pomodori, 50 g di cipolla, 15 ml di olio, 3 g di sale.",
+  "Arrostire le melanzane a 200 °C fino a renderle tenere.|Pelare e tritare la polpa.|Cuocere con gli altri ingredienti 15 min a fuoco lento.",
+  "Refrigerare rapidamente a ≤4 °C entro 2 ore; consumare entro 2 giorni o congelare. Non preparare come conserva da dispensa."
+ ],
+ "orange-infusion": [
+  "Liquore all'arancia",
+  "scorza di 2 arance lavate, senza parte bianca; 500 ml di vodka alimentare al 40%, 20 g di zucchero.",
+  "Mettere gli ingredienti preparati in un vaso pulito.|Aggiungere vodka e zucchero, mescolare.|Refrigerare 3 giorni; filtrare.",
+  "Solo per adulti. Conservare al fresco, non a lungo; grado alcolico finale non determinato."
+ ],
+ "lemon-infusion": [
+  "Liquore al limone",
+  "scorza di 2 limoni lavati, senza parte bianca; 500 ml di vodka alimentare al 40%, 20 g di zucchero.",
+  "Mettere gli ingredienti preparati in un vaso pulito.|Aggiungere vodka e zucchero, mescolare.|Refrigerare 3 giorni; filtrare.",
+  "Solo per adulti. Conservare al fresco, non a lungo; grado alcolico finale non determinato."
+ ],
+ "ginger-infusion": [
+  "Liquore allo zenzero",
+  "30 g di zenzero pelato; 500 ml di vodka alimentare al 40%, 20 g di zucchero.",
+  "Mettere gli ingredienti preparati in un vaso pulito.|Aggiungere vodka e zucchero, mescolare.|Refrigerare 3 giorni; filtrare.",
+  "Solo per adulti. Conservare al fresco, non a lungo; grado alcolico finale non determinato."
+ ],
+ "cinnamon-infusion": [
+  "Liquore alla cannella",
+  "1 stecca di cannella; 500 ml di vodka alimentare al 40%, 20 g di zucchero.",
+  "Mettere gli ingredienti preparati in un vaso pulito.|Aggiungere vodka e zucchero, mescolare.|Refrigerare 2 giorni; filtrare.",
+  "Solo per adulti. Conservare al fresco, non a lungo; grado alcolico finale non determinato."
+ ],
+ "vanilla-infusion": [
+  "Liquore alla vaniglia",
+  "1 baccello di vaniglia inciso; 500 ml di vodka alimentare al 40%, 20 g di zucchero.",
+  "Mettere gli ingredienti preparati in un vaso pulito.|Aggiungere vodka e zucchero, mescolare.|Refrigerare 7 giorni; filtrare.",
+  "Solo per adulti. Conservare al fresco, non a lungo; grado alcolico finale non determinato."
+ ],
+ "quick-zucchini": [
+  "Zucchine marinate rapide",
+  "250 g di zucchine giovani, 100 ml di aceto al 5%, 100 ml d'acqua, 5 g di sale, 10 g di zucchero.",
+  "Tagliare a rondelle sottili.|Sciogliere sale e zucchero in aceto e acqua.|Coprire e refrigerare 4 ore.",
+  "Conservare a ≤4 °C fino a 2 giorni. Non preparare come conserva da dispensa."
+ ],
+ "quick-cauliflower": [
+  "Cavolfiore marinato rapido",
+  "250 g di cavolfiore, 100 ml di aceto al 5%, 100 ml d'acqua, 5 g di sale, 10 g di zucchero.",
+  "Dividere in piccole cimette.|Sciogliere sale e zucchero in aceto e acqua.|Coprire e refrigerare 4 ore.",
+  "Conservare a ≤4 °C fino a 2 giorni. Non preparare come conserva da dispensa."
+ ],
+ "quick-turnip": [
+  "Rape marinate rapide",
+  "250 g di rape, 100 ml di aceto al 5%, 100 ml d'acqua, 5 g di sale, 10 g di zucchero.",
+  "Pelare e tagliare a bastoncini.|Sciogliere sale e zucchero in aceto e acqua.|Coprire e refrigerare 4 ore.",
+  "Conservare a ≤4 °C fino a 2 giorni. Non preparare come conserva da dispensa."
+ ],
+ "still-pear-cider": [
+  "Sidro di pere non frizzante",
+  "4 l di succo di pere pastorizzato senza conservanti; lievito da sidro secondo il produttore.",
+  "Sanificare l'attrezzatura e misurare la densità iniziale.|Aggiungere il lievito e montare il gorgogliatore.|Controllare densità e temperatura secondo le istruzioni del lievito.|Dopo aver confermato la fine della fermentazione, travasare; non aggiungere zucchero per la carbonazione.",
+  "Solo per adulti. Non sigillare mai la fermentazione attiva senza sfogo del gas. Grado alcolico secondo le densità iniziale e finale."
+ ],
+ "canned-apple-slices": [
+  "Mele a fette in conserva",
+  "5 lb di mele affettate, 1 pint USA d'acqua; acido ascorbico secondo la fonte.",
+  "Sbucciare, togliere i torsoli, affettare e trattare contro l'imbrunimento.|Scolare, aggiungere acqua e bollire 5 min.|Mettere mele e liquido caldi in vasetti caldi lasciando ½ pollice di spazio libero.|Applicare i coperchi e trattare in acqua bollente.",
+  "Pint o quart: 20/25/30/35 min a quote di 0–1000 / 1001–3000 / 3001–6000 / oltre 6000 piedi. Verificare la tenuta dopo 12–24 ore."
+ ],
+ "canned-blueberries": [
+  "Mirtilli in conserva",
+  "Circa 1¾ lb di mirtilli per quart; acqua o succo di frutta.",
+  "Lavare e togliere i piccioli; nel caso dell'uva spina tagliare anche le estremità.|Aggiungere ½ tazza di liquido in ogni vasetto pulito.|Scottare i frutti 30 secondi e scolare; riempire i vasetti e completare con succo caldo lasciando ½ pollice di spazio libero.|Applicare i coperchi e trattare in acqua bollente.",
+  "Riempimento a caldo, pint o quart: 15/20/20/25 min a quote di 0–1000 / 1001–3000 / 3001–6000 / oltre 6000 piedi. Verificare la tenuta."
+ ],
+ "canned-currants": [
+  "Ribes in conserva",
+  "Circa 1¾ lb di ribes per quart; acqua o succo di frutta.",
+  "Lavare e togliere i piccioli; nel caso dell'uva spina tagliare anche le estremità.|Aggiungere ½ tazza di liquido in ogni vasetto pulito.|Scottare i frutti 30 secondi e scolare; riempire i vasetti e completare con succo caldo lasciando ½ pollice di spazio libero.|Applicare i coperchi e trattare in acqua bollente.",
+  "Riempimento a caldo, pint o quart: 15/20/20/25 min a quote di 0–1000 / 1001–3000 / 3001–6000 / oltre 6000 piedi. Verificare la tenuta."
+ ],
+ "canned-gooseberries": [
+  "Uva spina in conserva",
+  "Circa 1¾ lb di uva spina per quart; acqua o succo di frutta.",
+  "Lavare e togliere i piccioli; nel caso dell'uva spina tagliare anche le estremità.|Aggiungere ½ tazza di liquido in ogni vasetto pulito.|Scottare i frutti 30 secondi e scolare; riempire i vasetti e completare con succo caldo lasciando ½ pollice di spazio libero.|Applicare i coperchi e trattare in acqua bollente.",
+  "Riempimento a caldo, pint o quart: 15/20/20/25 min a quote di 0–1000 / 1001–3000 / 3001–6000 / oltre 6000 piedi. Verificare la tenuta."
+ ],
+ "barrel-hot-dill": [
+  "Cetrioli fermentati piccanti all'aneto",
+  "Per recipiente da 1 gallone USA: 4 lb di cetrioli, 8 tazze d'acqua, ½ tazza di sale per conserve, ¼ tazza di aceto al 5%, 2 cucchiai di semi di aneto, 2 peperoncini secchi.",
+  "Lavare e tagliare le estremità del fiore.|Disporre cetrioli e condimenti in un recipiente alimentare.|Sciogliere sale in aceto e acqua; coprire e mantenere immersi con un peso.|Fermentare 3–4 settimane a 21–24 °C; controllare più volte alla settimana.",
+  "Refrigerare dopo la fermentazione completa. Non modificare le proporzioni. Gettare le partite viscide, molli o maleodoranti."
+ ],
+ "barrel-spiced-dill": [
+  "Cetrioli fermentati all'aneto e spezie",
+  "Per recipiente da 1 gallone USA: 4 lb di cetrioli, 8 tazze d'acqua, ½ tazza di sale per conserve, ¼ tazza di aceto al 5%, 2 cucchiai di semi di aneto, 2 cucchiaini di spezie intere per sottaceti.",
+  "Lavare e tagliare le estremità del fiore.|Disporre cetrioli e condimenti in un recipiente alimentare.|Sciogliere sale in aceto e acqua; coprire e mantenere immersi con un peso.|Fermentare 3–4 settimane a 21–24 °C; controllare più volte alla settimana.",
+  "Refrigerare dopo la fermentazione completa. Non modificare le proporzioni. Gettare le partite viscide, molli o maleodoranti."
+ ],
+ "fermented-carrot-sticks": [
+  "Bastoncini di carote fermentati",
+  "500 g di carote, 1 quart USA d'acqua, 2 cucchiai di sale non iodato per conserve; recipiente alimentare, gorgogliatore e pH-metro.",
+  "Sciacquare le verdure. Tagliare a bastoncini.|Sciogliere il sale; mantenere le verdure sotto 1–2 pollici di salamoia con un peso.|Fermentare al buio a 20–22 °C con gorgogliatore per circa 3–4 settimane.|Controllare il pH; terminare solo quando cessano le bolle e pH ≤4,6.",
+  "Metodo generale UMN, formulazione non testata separatamente in laboratorio. Non preparare come conserva da dispensa. Refrigerare a ≤4 °C; gettare se compaiono segni di deterioramento."
+ ],
+ "fermented-sweet-peppers": [
+  "Peperoni dolci fermentati",
+  "500 g di peperoni dolci, 1 quart USA d'acqua, 2 cucchiai di sale non iodato per conserve; recipiente alimentare, gorgogliatore e pH-metro.",
+  "Sciacquare le verdure. Togliere i semi e tagliare in pezzi grandi.|Sciogliere il sale; mantenere le verdure sotto 1–2 pollici di salamoia con un peso.|Fermentare al buio a 20–22 °C con gorgogliatore per circa 3–4 settimane.|Controllare il pH; terminare solo quando cessano le bolle e pH ≤4,6.",
+  "Metodo generale UMN, formulazione non testata separatamente in laboratorio. Non preparare come conserva da dispensa. Refrigerare a ≤4 °C; gettare se compaiono segni di deterioramento."
+ ],
+ "fermented-hot-peppers": [
+  "Peperoncini fermentati",
+  "500 g di peperoncini, 1 quart USA d'acqua, 2 cucchiai di sale non iodato per conserve; recipiente alimentare, gorgogliatore e pH-metro.",
+  "Sciacquare le verdure. Indossare guanti; togliere i piccioli e incidere i peperoncini.|Sciogliere il sale; mantenere le verdure sotto 1–2 pollici di salamoia con un peso.|Fermentare al buio a 20–22 °C con gorgogliatore per circa 3–4 settimane.|Controllare il pH; terminare solo quando cessano le bolle e pH ≤4,6.",
+  "Metodo generale UMN, formulazione non testata separatamente in laboratorio. Non preparare come conserva da dispensa. Refrigerare a ≤4 °C; gettare se compaiono segni di deterioramento."
+ ],
+ "white-grape-juice-wine": [
+  "Vino da succo d'uva bianca",
+  "4 l di succo d'uva bianca pastorizzato senza conservanti; lievito enologico e nutriente secondo istruzioni; zucchero secondo densimetro.",
+  "Sanificare l'attrezzatura. Controllare la densità iniziale; se necessario regolare con zucchero a SG 1,085–1,090.|Aggiungere lievito e nutriente secondo istruzioni e montare il gorgogliatore.|Mantenere a 18–24 °C e controllare SG; a circa 1,020–1,030 travasare sotto gorgogliatore.|Dopo aver confermato la fine della fermentazione, travasare e maturare fino a chiarificazione.",
+  "Solo per adulti. Metodo generale, ricetta non validata separatamente. Imbottigliare solo dopo la conferma della fine della fermentazione; grado alcolico secondo la densità."
+ ],
+ "pear-juice-wine": [
+  "Vino da succo di pere",
+  "4 l di succo di pere pastorizzato senza conservanti; lievito enologico e nutriente secondo istruzioni; zucchero secondo densimetro.",
+  "Sanificare l'attrezzatura. Controllare la densità iniziale; se necessario regolare con zucchero a SG 1,085–1,090.|Aggiungere lievito e nutriente secondo istruzioni e montare il gorgogliatore.|Mantenere a 18–24 °C e controllare SG; a circa 1,020–1,030 travasare sotto gorgogliatore.|Dopo aver confermato la fine della fermentazione, travasare e maturare fino a chiarificazione.",
+  "Solo per adulti. Metodo generale, ricetta non validata separatamente. Imbottigliare solo dopo la conferma della fine della fermentazione; grado alcolico secondo la densità."
+ ],
+ "lime-infusion": [
+  "Liquore al lime",
+  "scorza di 2 lime lavati, senza parte bianca, 500 ml di vodka alimentare al 40%, 30 g di zucchero.",
+  "Mettere gli ingredienti in un vaso pulito.|Aggiungere vodka e zucchero.|Refrigerare 3 giorni, mescolando periodicamente.|Filtrare in una bottiglia pulita.",
+  "Solo per adulti. Conservare al fresco; non a lungo. Grado alcolico finale sconosciuto."
+ ],
+ "coffee-infusion": [
+  "Liquore al caffè",
+  "30 g di chicchi di caffè tostati, 500 ml di vodka alimentare al 40%, 30 g di zucchero.",
+  "Mettere gli ingredienti in un vaso pulito.|Aggiungere vodka e zucchero.|Refrigerare 3 giorni, mescolando periodicamente.|Filtrare in una bottiglia pulita.",
+  "Solo per adulti. Conservare al fresco; non a lungo. Grado alcolico finale sconosciuto."
+ ],
+ "blueberry-infusion": [
+  "Liquore di mirtilli",
+  "250 g di mirtilli sciacquati, 500 ml di vodka alimentare al 40%, 30 g di zucchero.",
+  "Mettere gli ingredienti in un vaso pulito.|Aggiungere vodka e zucchero.|Refrigerare 7 giorni, mescolando periodicamente.|Filtrare in una bottiglia pulita.",
+  "Solo per adulti. Conservare al fresco; non a lungo. Grado alcolico finale sconosciuto."
+ ],
+ "blackberry-infusion": [
+  "Liquore di more",
+  "250 g di more sciacquate, 500 ml di vodka alimentare al 40%, 30 g di zucchero.",
+  "Mettere gli ingredienti in un vaso pulito.|Aggiungere vodka e zucchero.|Refrigerare 7 giorni, mescolando periodicamente.|Filtrare in una bottiglia pulita.",
+  "Solo per adulti. Conservare al fresco; non a lungo. Grado alcolico finale sconosciuto."
+ ],
+ "apple-jam-fridge": [
+  "Confettura di mele da frigorifero",
+  "500 g di mele sbucciate, 200 g di zucchero, 15 ml di succo di limone.",
+  "Lavare e schiacciare o tagliare la frutta.|Mescolare con zucchero e succo.|Cuocere a fuoco lento 15–25 min, mescolando.|Raffreddare rapidamente.",
+  "Refrigerare a ≤4 °C fino a 3 giorni o congelare in porzioni. Non preparare come conserva da dispensa."
+ ],
+ "cherry-jam-fridge": [
+  "Confettura di ciliegie da frigorifero",
+  "500 g di ciliegie denocciolate, 200 g di zucchero, 15 ml di succo di limone.",
+  "Lavare e schiacciare o tagliare la frutta.|Mescolare con zucchero e succo.|Cuocere a fuoco lento 15–25 min, mescolando.|Raffreddare rapidamente.",
+  "Refrigerare a ≤4 °C fino a 3 giorni o congelare in porzioni. Non preparare come conserva da dispensa."
+ ],
+ "currant-jam-fridge": [
+  "Confettura di ribes da frigorifero",
+  "500 g di ribes, 200 g di zucchero, 15 ml di succo di limone.",
+  "Lavare e schiacciare o tagliare la frutta.|Mescolare con zucchero e succo.|Cuocere a fuoco lento 15–25 min, mescolando.|Raffreddare rapidamente.",
+  "Refrigerare a ≤4 °C fino a 3 giorni o congelare in porzioni. Non preparare come conserva da dispensa."
+ ],
+ "dried-parsley": [
+  "Prezzemolo essiccato",
+  "100 g di prezzemolo fresco.",
+  "Sciacquare e scuotere l'acqua; togliere le parti danneggiate.|Disporre in un unico strato nell'essiccatore a 35–46 °C.|Essiccare fino a rendere le foglie friabili, circa 1–4 ore; controllare regolarmente.|Raffreddare e chiudere ermeticamente.",
+  "Conservare all'asciutto e al buio; gettare se compare umidità o muffa."
+ ],
+ "dried-thyme": [
+  "Timo essiccato",
+  "100 g di timo fresco.",
+  "Sciacquare e scuotere l'acqua; togliere le parti danneggiate.|Disporre in un unico strato nell'essiccatore a 35–46 °C.|Essiccare fino a rendere le foglie friabili, circa 1–4 ore; controllare regolarmente.|Raffreddare e chiudere ermeticamente.",
+  "Conservare all'asciutto e al buio; gettare se compare umidità o muffa."
+ ],
+ "dried-rosemary": [
+  "Rosmarino essiccato",
+  "100 g di rosmarino fresco.",
+  "Sciacquare e scuotere l'acqua; togliere le parti danneggiate.|Disporre in un unico strato nell'essiccatore a 35–46 °C.|Essiccare fino a rendere le foglie friabili, circa 1–4 ore; controllare regolarmente.|Raffreddare e chiudere ermeticamente.",
+  "Conservare all'asciutto e al buio; gettare se compare umidità o muffa."
+ ],
+ "dried-oregano": [
+  "Origano essiccato",
+  "100 g di origano fresco.",
+  "Sciacquare e scuotere l'acqua; togliere le parti danneggiate.|Disporre in un unico strato nell'essiccatore a 35–46 °C.|Essiccare fino a rendere le foglie friabili, circa 1–4 ore; controllare regolarmente.|Raffreddare e chiudere ermeticamente.",
+  "Conservare all'asciutto e al buio; gettare se compare umidità o muffa."
+ ],
+ "quince-jam-fridge": [
+  "Confettura di mele cotogne da frigorifero",
+  "500 g di mele cotogne senza torsolo, 200 g di zucchero, 15 ml di succo di limone, 100 ml d'acqua.",
+  "Sbucciare, tagliare a cubetti e cuocere con 100 ml d'acqua fino a renderle tenere.|Aggiungere zucchero e succo di limone.|Cuocere a fuoco lento 15–25 min fino ad addensamento, mescolando.|Raffreddare rapidamente.",
+  "Refrigerare a ≤4 °C fino a 3 giorni o congelare in porzioni. Non preparare come conserva da dispensa."
+ ],
+ "gooseberry-jam-fridge": [
+  "Confettura di uva spina da frigorifero",
+  "500 g di uva spina, 200 g di zucchero, 15 ml di succo di limone.",
+  "Lavare, togliere le estremità e schiacciare i frutti.|Aggiungere zucchero e succo di limone.|Cuocere a fuoco lento 15–25 min fino ad addensamento, mescolando.|Raffreddare rapidamente.",
+  "Refrigerare a ≤4 °C fino a 3 giorni o congelare in porzioni. Non preparare come conserva da dispensa."
+ ],
+ "fig-jam-fridge": [
+  "Confettura di fichi da frigorifero",
+  "500 g di fichi, 200 g di zucchero, 15 ml di succo di limone.",
+  "Lavare i fichi, togliere i piccioli e tagliare.|Aggiungere zucchero e succo di limone.|Cuocere a fuoco lento 15–25 min fino ad addensamento, mescolando.|Raffreddare rapidamente.",
+  "Refrigerare a ≤4 °C fino a 3 giorni o congelare in porzioni. Non preparare come conserva da dispensa."
+ ],
+ "mango-jam-fridge": [
+  "Confettura di mango da frigorifero",
+  "500 g di polpa di mango, 200 g di zucchero, 15 ml di succo di limone.",
+  "Tagliare la polpa di mango a cubetti.|Aggiungere zucchero e succo di limone.|Cuocere a fuoco lento 15–25 min fino ad addensamento, mescolando.|Raffreddare rapidamente.",
+  "Refrigerare a ≤4 °C fino a 3 giorni o congelare in porzioni. Non preparare come conserva da dispensa."
  ]
 };
