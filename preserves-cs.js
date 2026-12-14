@@ -1,4 +1,4 @@
-/* Czech translation: 140/200. */
+/* Complete Czech translation: 200 recipes. */
 window.SUNLIGHT_PRESERVES_CS={
  "canned-dill": [
   "Zavařované okurky s koprem",
@@ -321,31 +321,31 @@ window.SUNLIGHT_PRESERVES_CS={
  "orange-infusion": [
   "Pomerančový likér",
   "kůra ze 2 omytých pomerančů bez bílé vrstvy; 500 ml konzumní vodky (40 %), 20 g cukru.",
-  "Vložte připravené suroviny do čisté sklenice.|Přidejte vodku a cukr, promíchejte.|Nechte 3 dny/dnů v lednici; přeceďte.",
+  "Vložte připravené suroviny do čisté sklenice.|Přidejte vodku a cukr, promíchejte.|Nechte 3 dny v lednici; přeceďte.",
   "Pouze pro dospělé. Uchovávejte v chladu, ne dlouhodobě; konečný obsah alkoholu není stanoven."
  ],
  "lemon-infusion": [
   "Citronový likér",
   "kůra ze 2 omytých citronů bez bílé vrstvy; 500 ml konzumní vodky (40 %), 20 g cukru.",
-  "Vložte připravené suroviny do čisté sklenice.|Přidejte vodku a cukr, promíchejte.|Nechte 3 dny/dnů v lednici; přeceďte.",
+  "Vložte připravené suroviny do čisté sklenice.|Přidejte vodku a cukr, promíchejte.|Nechte 3 dny v lednici; přeceďte.",
   "Pouze pro dospělé. Uchovávejte v chladu, ne dlouhodobě; konečný obsah alkoholu není stanoven."
  ],
  "ginger-infusion": [
   "Zázvorový likér",
   "30 g oloupaného zázvoru; 500 ml konzumní vodky (40 %), 20 g cukru.",
-  "Vložte připravené suroviny do čisté sklenice.|Přidejte vodku a cukr, promíchejte.|Nechte 3 dny/dnů v lednici; přeceďte.",
+  "Vložte připravené suroviny do čisté sklenice.|Přidejte vodku a cukr, promíchejte.|Nechte 3 dny v lednici; přeceďte.",
   "Pouze pro dospělé. Uchovávejte v chladu, ne dlouhodobě; konečný obsah alkoholu není stanoven."
  ],
  "cinnamon-infusion": [
   "Skořicový likér",
   "1 tyčinka skořice; 500 ml konzumní vodky (40 %), 20 g cukru.",
-  "Vložte připravené suroviny do čisté sklenice.|Přidejte vodku a cukr, promíchejte.|Nechte 2 dny/dnů v lednici; přeceďte.",
+  "Vložte připravené suroviny do čisté sklenice.|Přidejte vodku a cukr, promíchejte.|Nechte 2 dny v lednici; přeceďte.",
   "Pouze pro dospělé. Uchovávejte v chladu, ne dlouhodobě; konečný obsah alkoholu není stanoven."
  ],
  "vanilla-infusion": [
   "Vanilkový likér",
   "1 rozříznutý vanilkový lusk; 500 ml konzumní vodky (40 %), 20 g cukru.",
-  "Vložte připravené suroviny do čisté sklenice.|Přidejte vodku a cukr, promíchejte.|Nechte 7 dny/dnů v lednici; přeceďte.",
+  "Vložte připravené suroviny do čisté sklenice.|Přidejte vodku a cukr, promíchejte.|Nechte 7 dnů v lednici; přeceďte.",
   "Pouze pro dospělé. Uchovávejte v chladu, ne dlouhodobě; konečný obsah alkoholu není stanoven."
  ],
  "quick-zucchini": [
@@ -483,25 +483,25 @@ window.SUNLIGHT_PRESERVES_CS={
  "dried-parsley": [
   "Sušená petržel",
   "100 g čerstvé petržele.",
-  "Opláchněte a setřeste vodu; odstraňte poškozené části.|Rozložte v jedné vrstvě do sušičky při 35–46 °C.|Sušte, dokud se listy nedrolí, asi 1–4 h; pravidelně kontrolujte.|Nechte vychladnout a vzduchotěsně uzavřete.",
+  "Opláchněte a setřeste vodu; odstraňte poškozené části.|Rozložte v jedné vrstvě do sušičky při 35–46 °C.|Sušte, až se listy drolí, asi 1–4 h; pravidelně kontrolujte.|Nechte vychladnout a vzduchotěsně uzavřete.",
   "Uchovávejte v suchu a temnu; při vlhkosti či plísni vyhoďte."
  ],
  "dried-thyme": [
   "Sušený tymián",
   "100 g čerstvého tymiánu.",
-  "Opláchněte a setřeste vodu; odstraňte poškozené části.|Rozložte v jedné vrstvě do sušičky při 35–46 °C.|Sušte, dokud se listy nedrolí, asi 1–4 h; pravidelně kontrolujte.|Nechte vychladnout a vzduchotěsně uzavřete.",
+  "Opláchněte a setřeste vodu; odstraňte poškozené části.|Rozložte v jedné vrstvě do sušičky při 35–46 °C.|Sušte, až se listy drolí, asi 1–4 h; pravidelně kontrolujte.|Nechte vychladnout a vzduchotěsně uzavřete.",
   "Uchovávejte v suchu a temnu; při vlhkosti či plísni vyhoďte."
  ],
  "dried-rosemary": [
   "Sušený rozmarýn",
   "100 g čerstvého rozmarýnu.",
-  "Opláchněte a setřeste vodu; odstraňte poškozené části.|Rozložte v jedné vrstvě do sušičky při 35–46 °C.|Sušte, dokud se listy nedrolí, asi 1–4 h; pravidelně kontrolujte.|Nechte vychladnout a vzduchotěsně uzavřete.",
+  "Opláchněte a setřeste vodu; odstraňte poškozené části.|Rozložte v jedné vrstvě do sušičky při 35–46 °C.|Sušte, až se listy drolí, asi 1–4 h; pravidelně kontrolujte.|Nechte vychladnout a vzduchotěsně uzavřete.",
   "Uchovávejte v suchu a temnu; při vlhkosti či plísni vyhoďte."
  ],
  "dried-oregano": [
   "Sušené oregano",
   "100 g čerstvého oregana.",
-  "Opláchněte a setřeste vodu; odstraňte poškozené části.|Rozložte v jedné vrstvě do sušičky při 35–46 °C.|Sušte, dokud se listy nedrolí, asi 1–4 h; pravidelně kontrolujte.|Nechte vychladnout a vzduchotěsně uzavřete.",
+  "Opláchněte a setřeste vodu; odstraňte poškozené části.|Rozložte v jedné vrstvě do sušičky při 35–46 °C.|Sušte, až se listy drolí, asi 1–4 h; pravidelně kontrolujte.|Nechte vychladnout a vzduchotěsně uzavřete.",
   "Uchovávejte v suchu a temnu; při vlhkosti či plísni vyhoďte."
  ],
  "quince-jam-fridge": [
@@ -839,5 +839,365 @@ window.SUNLIGHT_PRESERVES_CS={
   "250 g klikvy, 500 ml konzumní vodky (40 %), 30 g cukru.",
   "Omyjte ovoce, nakrájejte nebo rozmačkejte.|Vložte do čisté sklenice s vodkou a cukrem.|Nechte 7 dnů v lednici, občas promíchejte.|Přeceďte do čisté lahve.",
   "Pouze pro dospělé. Uchovávejte v lednici, ne dlouhodobě. Konečný obsah alkoholu není znám."
+ ],
+ "canned-pickled-carrots": [
+  "Zavařená nakládaná mrkev",
+  "2¾ lb oloupané mrkve; 5½ amerického šálku octa (5 %), 1 šálek vody, 2 šálky cukru, 2 lžičky zavařovací soli, 8 lžiček hořčičných semínek, 4 lžičky celerových semínek.",
+  "Nakrájejte omytou mrkev na kolečka o tloušťce ½ palce.|Vařte ocet, vodu, cukr a sůl 3 min; přidejte mrkev a mírně vařte asi 10 min.|Do každé horké sklenice pint dejte 2 lžičky hořčičných a 1 lžičku celerových semínek; nad mrkví ponechte 1 palec a nad tekutinou ½ palce volného prostoru.|Uzavřete zavařovacími víčky a zavařujte ve vroucí vodě.",
+  "Pint: 15/20/25 min ve výšce 0–1000 / 1001–6000 / nad 6000 stop. Neměňte poměry. Po 12–24 h zkontrolujte těsnost."
+ ],
+ "canned-bread-butter-cucumber": [
+  "Sladkokyselé okurky",
+  "6 lb nakládaček, 8 amerických šálků nakrájené cibule, ½ šálku zavařovací soli, 4 šálky octa (5 %), 4½ šálku cukru, 2 lžíce hořčičných semínek, 1½ lžíce celerových semínek, 1 lžíce kurkumy.",
+  "Omyjte, odřízněte květní konce a nakrájejte na plátky 3/16 palce; smíchejte s cibulí a solí.|Zakryjte ledem, chlaďte 3–4 h a nechte okapat.|Vařte zbývající suroviny 10 min; přidejte zeleninu, znovu přiveďte k varu a naplňte s tekutinou, ponechte ½ palce volného prostoru.|Uzavřete zavařovacími víčky a zavařujte ve vroucí vodě.",
+  "Pint nebo quart: 10/15/20 min ve výšce 0–1000 / 1001–6000 / nad 6000 stop. Neměňte poměry. Po 12–24 h zkontrolujte těsnost."
+ ],
+ "canned-bread-butter-zucchini": [
+  "Sladkokyselé cukety",
+  "6 lb štíhlých cuket (průměr 1–1½ palce), 8 amerických šálků nakrájené cibule, ½ šálku zavařovací soli, 4 šálky octa (5 %), 4½ šálku cukru, 2 lžíce hořčičných semínek, 1½ lžíce celerových semínek, 1 lžíce kurkumy.",
+  "Omyjte, odřízněte květní konce a nakrájejte na plátky 3/16 palce; smíchejte s cibulí a solí.|Zakryjte ledem, chlaďte 3–4 h a nechte okapat.|Vařte zbývající suroviny 10 min; přidejte zeleninu, znovu přiveďte k varu a naplňte s tekutinou, ponechte ½ palce volného prostoru.|Uzavřete zavařovacími víčky a zavařujte ve vroucí vodě.",
+  "Pint nebo quart: 10/15/20 min ve výšce 0–1000 / 1001–6000 / nad 6000 stop. Neměňte poměry. Po 12–24 h zkontrolujte těsnost."
+ ],
+ "canned-pickled-cauliflower": [
+  "Zavařený nakládaný květák",
+  "12 amerických šálků růžiček květáku (1–2 palce), 4 šálky octa (5 %), 2 šálky cukru, 2 šálky nakrájené cibule, 1 šálek červené papriky na kostky, 2 lžíce hořčičných semínek, 1 lžíce celerových semínek, 1 lžička kurkumy, 1 lžička chilli vloček; sůl na blanšírování.",
+  "Omyjte, očistěte a vařte 3 min ve vodě se 4 lžičkami zavařovací soli na americký galon; sceďte a zchlaďte.|Mírně vařte ocet, cukr, cibuli, papriku a koření 5 min.|Rozdělte cibuli a papriku do sklenic; přidejte zeleninu a nálev s ½ palce volného prostoru.|Uzavřete zavařovacími víčky a zavařujte ve vroucí vodě.",
+  "Half-pint nebo pint: 10/15/20 min ve výšce 0–1000 / 1001–6000 / nad 6000 stop. Neměňte poměry. Po 12–24 h zkontrolujte těsnost."
+ ],
+ "canned-pickled-brussels": [
+  "Zavařená nakládaná růžičková kapusta",
+  "12 amerických šálků malých růžiček kapusty, 4 šálky octa (5 %), 2 šálky cukru, 2 šálky nakrájené cibule, 1 šálek červené papriky na kostky, 2 lžíce hořčičných semínek, 1 lžíce celerových semínek, 1 lžička kurkumy, 1 lžička chilli vloček; sůl na blanšírování.",
+  "Omyjte, očistěte a vařte 4 min ve vodě se 4 lžičkami zavařovací soli na americký galon; sceďte a zchlaďte.|Mírně vařte ocet, cukr, cibuli, papriku a koření 5 min.|Rozdělte cibuli a papriku do sklenic; přidejte zeleninu a nálev s ½ palce volného prostoru.|Uzavřete zavařovacími víčky a zavařujte ve vroucí vodě.",
+  "Half-pint nebo pint: 10/15/20 min ve výšce 0–1000 / 1001–6000 / nad 6000 stop. Neměňte poměry. Po 12–24 h zkontrolujte těsnost."
+ ],
+ "canned-pickled-okra": [
+  "Nakládaná okra s koprem",
+  "7 lb malých plodů okry, 6 malých chilli papriček, 4 lžičky koprových semínek, 8–9 stroužků česneku, ⅔ amerického šálku zavařovací soli, 6 šálků vody, 6 šálků octa (5 %).",
+  "Omyjte a očistěte okru.|Do každé sklenice pint vložte celé lusky a stroužek česneku, ponechte ½ palce volného prostoru.|Převařte ostatní suroviny a naplňte do ½ palce pod okraj.|Uzavřete zavařovacími víčky a zavařujte ve vroucí vodě.",
+  "Pint: 10/15/20 min ve výšce 0–1000 / 1001–6000 / nad 6000 stop. Neměňte poměry. Po 12–24 h zkontrolujte těsnost."
+ ],
+ "canned-pickled-bell-peppers": [
+  "Zavařené nakládané sladké papriky",
+  "7 lb sladkých paprik, 3½ amerického šálku cukru, 3 šálky octa (5 %), 3 šálky vody, 9 stroužků česneku, 4½ lžičky zavařovací soli.",
+  "Omyjte, odstraňte jádřince a nakrájejte na proužky.|Vařte cukr, ocet a vodu 1 min; přidejte papriky a znovu přiveďte k varu.|Do každé sterilní sklenice half-pint dejte ½ stroužku česneku a ¼ lžičky soli (pro pint dvojnásobek); naplňte paprikami a nálevem s ½ palce volného prostoru.|Uzavřete zavařovacími víčky a zavařujte ve vroucí vodě.",
+  "Half-pint nebo pint: 5/10/15 min ve výšce 0–1000 / 1001–6000 / nad 6000 stop. Neměňte poměry. Po 12–24 h zkontrolujte těsnost."
+ ],
+ "canned-pickled-hot-peppers": [
+  "Zavařené nakládané chilli papričky",
+  "4 lb chilli papriček a 3 lb sladkých paprik; 5 amerických šálků octa (5 %), 1 šálek vody, 4 lžičky zavařovací soli, 2 lžíce cukru, 2 stroužky česneku.",
+  "Použijte rukavice; omyjte papriky, malé 2–4krát nařízněte a velké rozčtvrťte.|Pečte při 400 °F 6–8 min, až se na slupce vytvoří puchýře; zchlaďte, oloupejte a malé papričky zploštěte. Naplňte sklenice s ½ palce volného prostoru.|Mírně vařte ostatní suroviny 10 min, vyjměte česnek a dolijte horký nálev do ½ palce pod okraj.|Uzavřete zavařovacími víčky a zavařujte ve vroucí vodě.",
+  "Half-pint nebo pint: 10/15/20 min ve výšce 0–1000 / 1001–6000 / nad 6000 stop. Neměňte poměry. Po 12–24 h zkontrolujte těsnost."
+ ],
+ "crock-red-cabbage": [
+  "Kvašené červené zelí v nádobě",
+  "500 g červeného zelí; 2¼ americké lžičky zavařovací soli; kvasná zátka, závaží a pH metr.",
+  "Omyjte a nakrouhejte nebo nastrouhejte suroviny najemno.|Promačkejte se solí, až pustí šťávu; pevně upěchujte do čisté potravinářské nádoby.|Zatižte pod hladinou nálevu; případně přidejte 2% nálev (20 g soli na litr vody). Nasaďte kvasnou zátku a uložte ve tmě při 20–22 °C.|Sledujte pH a ponoření; obvykle 3–4 týdny, hotovo po ustání bublinek a při pH ≤4,6.",
+  "Úprava obecné metody suchého solení, samostatně neověřená. Před přípravou použijte ověřený recept. Chlaďte při nejvýše 4 °C. Nezavařujte. Plesnivé, slizké či zapáchající dávky vyhoďte."
+ ],
+ "crock-cabbage-carrot": [
+  "Kvašené zelí s mrkví v nádobě",
+  "450 g zelí, 50 g mrkve; 2¼ americké lžičky zavařovací soli; kvasná zátka, závaží a pH metr.",
+  "Omyjte a nakrouhejte nebo nastrouhejte suroviny najemno.|Promačkejte se solí, až pustí šťávu; pevně upěchujte do čisté potravinářské nádoby.|Zatižte pod hladinou nálevu; případně přidejte 2% nálev (20 g soli na litr vody). Nasaďte kvasnou zátku a uložte ve tmě při 20–22 °C.|Sledujte pH a ponoření; obvykle 3–4 týdny, hotovo po ustání bublinek a při pH ≤4,6.",
+  "Úprava obecné metody suchého solení, samostatně neověřená. Před přípravou použijte ověřený recept. Chlaďte při nejvýše 4 °C. Nezavařujte. Plesnivé, slizké či zapáchající dávky vyhoďte."
+ ],
+ "crock-cabbage-apple": [
+  "Kvašené zelí s jablky v nádobě",
+  "450 g zelí, 50 g jablek bez jádřinců; 2¼ americké lžičky zavařovací soli; kvasná zátka, závaží a pH metr.",
+  "Omyjte a nakrouhejte nebo nastrouhejte suroviny najemno.|Promačkejte se solí, až pustí šťávu; pevně upěchujte do čisté potravinářské nádoby.|Zatižte pod hladinou nálevu; případně přidejte 2% nálev (20 g soli na litr vody). Nasaďte kvasnou zátku a uložte ve tmě při 20–22 °C.|Sledujte pH a ponoření; obvykle 3–4 týdny, hotovo po ustání bublinek a při pH ≤4,6.",
+  "Úprava obecné metody suchého solení, samostatně neověřená. Před přípravou použijte ověřený recept. Chlaďte při nejvýše 4 °C. Nezavařujte. Plesnivé, slizké či zapáchající dávky vyhoďte."
+ ],
+ "crock-cabbage-kohlrabi": [
+  "Kvašené zelí s kedlubnou v nádobě",
+  "400 g zelí, 100 g kedlubny; 2¼ americké lžičky zavařovací soli; kvasná zátka, závaží a pH metr.",
+  "Omyjte a nakrouhejte nebo nastrouhejte suroviny najemno.|Promačkejte se solí, až pustí šťávu; pevně upěchujte do čisté potravinářské nádoby.|Zatižte pod hladinou nálevu; případně přidejte 2% nálev (20 g soli na litr vody). Nasaďte kvasnou zátku a uložte ve tmě při 20–22 °C.|Sledujte pH a ponoření; obvykle 3–4 týdny, hotovo po ustání bublinek a při pH ≤4,6.",
+  "Úprava obecné metody suchého solení, samostatně neověřená. Před přípravou použijte ověřený recept. Chlaďte při nejvýše 4 °C. Nezavařujte. Plesnivé, slizké či zapáchající dávky vyhoďte."
+ ],
+ "fermented-grated-carrot": [
+  "Kvašená strouhaná mrkev",
+  "500 g mrkve; 2¼ americké lžičky zavařovací soli; kvasná zátka, závaží a pH metr.",
+  "Omyjte a nakrouhejte nebo nastrouhejte suroviny najemno.|Promačkejte se solí, až pustí šťávu; pevně upěchujte do čisté potravinářské nádoby.|Zatižte pod hladinou nálevu; případně přidejte 2% nálev (20 g soli na litr vody). Nasaďte kvasnou zátku a uložte ve tmě při 20–22 °C.|Sledujte pH a ponoření; obvykle 3–4 týdny, hotovo po ustání bublinek a při pH ≤4,6.",
+  "Úprava obecné metody suchého solení, samostatně neověřená. Před přípravou použijte ověřený recept. Chlaďte při nejvýše 4 °C. Nezavařujte. Plesnivé, slizké či zapáchající dávky vyhoďte."
+ ],
+ "fermented-red-white-cabbage": [
+  "Kvašené bílé a červené zelí",
+  "250 g bílého a 250 g červeného zelí; 2¼ americké lžičky zavařovací soli; kvasná zátka, závaží a pH metr.",
+  "Omyjte a nakrouhejte nebo nastrouhejte suroviny najemno.|Promačkejte se solí, až pustí šťávu; pevně upěchujte do čisté potravinářské nádoby.|Zatižte pod hladinou nálevu; případně přidejte 2% nálev (20 g soli na litr vody). Nasaďte kvasnou zátku a uložte ve tmě při 20–22 °C.|Sledujte pH a ponoření; obvykle 3–4 týdny, hotovo po ustání bublinek a při pH ≤4,6.",
+  "Úprava obecné metody suchého solení, samostatně neověřená. Před přípravou použijte ověřený recept. Chlaďte při nejvýše 4 °C. Nezavařujte. Plesnivé, slizké či zapáchající dávky vyhoďte."
+ ],
+ "fermented-turnip-carrot": [
+  "Kvašená vodnice s mrkví",
+  "300 g vodnice, 200 g mrkve; 2¼ americké lžičky zavařovací soli; kvasná zátka, závaží a pH metr.",
+  "Omyjte a nakrouhejte nebo nastrouhejte suroviny najemno.|Promačkejte se solí, až pustí šťávu; pevně upěchujte do čisté potravinářské nádoby.|Zatižte pod hladinou nálevu; případně přidejte 2% nálev (20 g soli na litr vody). Nasaďte kvasnou zátku a uložte ve tmě při 20–22 °C.|Sledujte pH a ponoření; obvykle 3–4 týdny, hotovo po ustání bublinek a při pH ≤4,6.",
+  "Úprava obecné metody suchého solení, samostatně neověřená. Před přípravou použijte ověřený recept. Chlaďte při nejvýše 4 °C. Nezavařujte. Plesnivé, slizké či zapáchající dávky vyhoďte."
+ ],
+ "fermented-cabbage-ginger": [
+  "Kvašené zelí se zázvorem",
+  "495 g zelí, 5 g zázvoru; 2¼ americké lžičky zavařovací soli; kvasná zátka, závaží a pH metr.",
+  "Omyjte a nakrouhejte nebo nastrouhejte suroviny najemno.|Promačkejte se solí, až pustí šťávu; pevně upěchujte do čisté potravinářské nádoby.|Zatižte pod hladinou nálevu; případně přidejte 2% nálev (20 g soli na litr vody). Nasaďte kvasnou zátku a uložte ve tmě při 20–22 °C.|Sledujte pH a ponoření; obvykle 3–4 týdny, hotovo po ustání bublinek a při pH ≤4,6.",
+  "Úprava obecné metody suchého solení, samostatně neověřená. Před přípravou použijte ověřený recept. Chlaďte při nejvýše 4 °C. Nezavařujte. Plesnivé, slizké či zapáchající dávky vyhoďte."
+ ],
+ "apricot-juice-wine": [
+  "Víno z meruňkové šťávy",
+  "4 l pasterované meruňkové šťávy bez konzervantů; vinné kvasinky a živná sůl podle návodu; cukr podle hustoměru.",
+  "Dezinfikujte vybavení, změřte kyselost a hustotu; upravte podle zdroje na cílové SG 1,085–1,090.|Přidejte kvasinky a živnou sůl, nasaďte kvasnou zátku.|Sledujte hustotu a teplotu vhodnou pro kvasinky; stočte podle zdroje.|Po potvrzeném konci kvašení stočte a nechte zrát do vyčeření.",
+  "Pouze pro dospělé. Úprava obecné metody, samostatně neověřený recept. Aktivní kvašení nikdy neuzavírejte bez odvodu plynu."
+ ],
+ "cranberry-juice-wine": [
+  "Víno z brusinkové šťávy",
+  "4 l pasterované brusinkové šťávy bez konzervantů; vinné kvasinky a živná sůl podle návodu; cukr podle hustoměru.",
+  "Dezinfikujte vybavení, změřte kyselost a hustotu; upravte podle zdroje na cílové SG 1,085–1,090.|Přidejte kvasinky a živnou sůl, nasaďte kvasnou zátku.|Sledujte hustotu a teplotu vhodnou pro kvasinky; stočte podle zdroje.|Po potvrzeném konci kvašení stočte a nechte zrát do vyčeření.",
+  "Pouze pro dospělé. Úprava obecné metody, samostatně neověřený recept. Aktivní kvašení nikdy neuzavírejte bez odvodu plynu."
+ ],
+ "plain-kombucha": [
+  "Kombucha z černého čaje",
+  "1 americký galon filtrované vody, 4–8 sáčků černého čaje, 1 šálek cukru, 1–2 šálky zralé startovací kombuchy, 1 SCOBY.",
+  "Čaj louhujte 10 min, vyjměte sáčky, rozpusťte cukr a zchlaďte.|Do čisté potravinářské nádoby přidejte SCOBY a startovací tekutinu.|Zakryjte čistou látkou; nechte kvasit 7–14 dnů při 18–26 °C, sledujte kyselost.|Přelijte do čistých nádob a ihned chlaďte bez sekundárního sycení.",
+  "Může obsahovat alkohol. Při výskytu plísně vyhoďte celou dávku. Uchovávejte v lednici."
+ ],
+ "baechu-kimchi": [
+  "Kimči z pekingského zelí",
+  "6–8 lb pekingského zelí, 1½ amerického šálku hrubé nejodované soli, 1 galon a ½ šálku vody, 2 lžíce mouky z lepkavé rýže, 1–10 stroužků česneku, 3 plátky zázvoru, 1 šálek korejského chilli prášku, 1–1½ lb daikonu, 10 jarních cibulek; volitelně asijská hruška a 1 lžička rybí omáčky.",
+  "Nakrájejte zelí na 2palcové kusy, ponořte do ½ šálku soli rozpuštěné v galonu vody, sceďte; vetřete zbytek soli a nechte 3–6 h stát.|Opláchněte 3–4krát a nechte 30 min okapat. Rýžovou mouku uvařte v ½ šálku vody, zchlaďte a přidejte koření a zeleninu na nudličky.|Smíchejte se zelím, naplňte čistou nádobu do dvou třetin; umožněte odvod plynu.|Nechte kvasit při asi 20 °C 1–2 dny nebo v lednici 3–4 dny; ověřte pH ≤4,6.",
+  "Uchovávejte při nejvýše 4 °C; nejlépe spotřebujte do 2 týdnů. Při plísni vyhoďte. Dodržte úplný postup ve zdroji."
+ ],
+ "canned-asparagus": [
+  "Nakládaný chřest",
+  "10 lb chřestu, 6 velkých stroužků česneku, po 4½ amerického šálku vody a octa (5 %), ½ šálku zavařovací soli, 3 lžičky koprových semínek; volitelně 6 malých chilli papriček.",
+  "Omyjte a zkraťte výhonky, aby se vešly do sklenic. Do každé ze šesti horkých širokohrdlých sklenic pint vložte stroužek česneku.|Naplňte chřestem, převařte zbytek surovin, rozdělte volitelné papričky a zalijte horkým nálevem s ½ palce volného prostoru.|Odstraňte bubliny, otřete okraje, uzavřete víčky a zavařujte ve vroucí vodě.",
+  "Pint: 10/15/20 min ve výšce 0–1000 / 1001–6000 / nad 6000 stop. Po 12–24 h zkontrolujte těsnost; neměňte poměry."
+ ],
+ "canned-dilled-green-beans": [
+  "Nakládané zelené fazolky s koprem",
+  "4 lb zelených fazolových lusků, 8–16 květenství kopru, ½ amerického šálku zavařovací soli, 4 šálky octa (5 %), 4 šálky vody; volitelně 8 stroužků česneku a 1 lžička chilli vloček.",
+  "Omyjte, očistěte a nakrájejte lusky na délku 4 palce.|Do každé sterilní sklenice pint vložte 1–2 květenství kopru a případně stroužek česneku; lusky postavte svisle.|Převařte vodu, ocet, sůl a chilli; zalijte s ½ palce volného prostoru, uzavřete a zavařujte ve vroucí vodě.",
+  "Pint: 5/10/15 min ve výšce 0–1000 / 1001–6000 / nad 6000 stop. Po 12–24 h zkontrolujte těsnost; neměňte poměry."
+ ],
+ "canned-dilled-yellow-beans": [
+  "Nakládané žluté fazolky s koprem",
+  "4 lb žlutých fazolových lusků, 8–16 květenství kopru, ½ amerického šálku zavařovací soli, 4 šálky octa (5 %), 4 šálky vody; volitelně 8 stroužků česneku a 1 lžička chilli vloček.",
+  "Omyjte, očistěte a nakrájejte lusky na délku 4 palce.|Do každé sterilní sklenice pint vložte 1–2 květenství kopru a případně stroužek česneku; lusky postavte svisle.|Převařte vodu, ocet, sůl a chilli; zalijte s ½ palce volného prostoru, uzavřete a zavařujte ve vroucí vodě.",
+  "Pint: 5/10/15 min ve výšce 0–1000 / 1001–6000 / nad 6000 stop. Po 12–24 h zkontrolujte těsnost; neměňte poměry."
+ ],
+ "canned-mixed-pickled-vegetables": [
+  "Zavařená nakládaná zeleninová směs",
+  "4 lb okurek, 2 lb malých cibulí, 4 americké šálky řapíkatého celeru, po 2 šálcích mrkve, červené papriky a květáku; 5 šálků octa (5 %), ¼ šálku hotové hořčice, ½ šálku zavařovací soli, 3½ šálku cukru, 3 lžíce celerových semínek, 2 lžíce hořčičných semínek, po ½ lžičce hřebíčku a kurkumy.",
+  "Připravte zeleninu na rozměry podle zdroje, smíchejte a chlaďte pod ledem 3–4 h.|Převařte ocet, hořčici, sůl, cukr a koření; sceďte zeleninu, přidejte do nálevu a zvolna znovu přiveďte k varu.|Oddělte zeleninu a uchovejte nálev. Naplňte sterilní sklenice pint nebo čisté quart zeleninou a tekutinou s ½ palce volného prostoru.|Uzavřete víčky a zavařujte ve vroucí vodě.",
+  "Pint: 5/10/15 min; quart: 10/15/20 min ve výšce 0–1000 / 1001–6000 / nad 6000 stop. Po 12–24 h zkontrolujte těsnost; neměňte poměry."
+ ],
+ "canned-three-bean-salad": [
+  "Nakládaný salát ze tří luštěnin",
+  "1½ amerického šálku blanšírovaných fazolových lusků, 1½ šálku okapaných konzervovaných červených fazolí, 1 šálek okapané konzervované cizrny, po ½ šálku cibule, celeru, zelené papriky a octa (5 %), ¼ šálku balené citronové šťávy, ¾ šálku cukru, ¼ šálku oleje, ½ lžičky zavařovací soli, 1¼ šálku vody.",
+  "Nakrájejte lusky na kusy 1–2 palce, blanšírujte 3 min a zchlaďte; červené fazole opláchněte a sceďte.|Převařte ocet, citronovou šťávu, cukr a vodu; odstavte a vmíchejte olej a sůl.|Přidejte zeleninu a luštěniny, přiveďte k mírnému varu; marinujte v lednici 12–14 h a znovu přiveďte k varu.|Naplňte čisté sklenice zeleninou a horkou tekutinou s ½ palce volného prostoru; zavařujte ve vroucí vodě.",
+  "Half-pint nebo pint: 15/20/25 min ve výšce 0–1000 / 1001–6000 / nad 6000 stop. Po 12–24 h zkontrolujte těsnost; neměňte poměry."
+ ],
+ "crock-cabbage-caraway": [
+  "Kvašené zelí s kmínem v nádobě",
+  "500 g zelí, 1 lžička kmínu; 2 americké lžičky zavařovací soli, závaží, kvasná zátka a pH metr.",
+  "Omyjte a nakrouhejte nebo nastrouhejte zeleninu najemno; přidejte sůl a uvedené koření.|Promačkejte do uvolnění šťávy, pevně upěchujte do čisté potravinářské nádoby.|Zatižte 1–2 palce pod nálevem; případně doplňte 2% nálev (20 g soli na litr vody).|Nasaďte kvasnou zátku a uložte ve tmě při 20–22 °C, sledujte pH a ponoření. Obvykle 3–4 týdny: ukončete až při pH ≤4,6 a ustání bublinek.",
+  "Úprava obecných doporučení UMN, samostatně neověřená. Před přípravou použijte ověřený recept. Chlaďte při nejvýše 4 °C; nezavařujte. Plesnivé, slizké nebo zapáchající dávky vyhoďte."
+ ],
+ "crock-cabbage-dill": [
+  "Kvašené zelí s koprem v nádobě",
+  "500 g zelí, 1 lžička koprových semínek; 2 americké lžičky zavařovací soli, závaží, kvasná zátka a pH metr.",
+  "Omyjte a nakrouhejte nebo nastrouhejte zeleninu najemno; přidejte sůl a uvedené koření.|Promačkejte do uvolnění šťávy, pevně upěchujte do čisté potravinářské nádoby.|Zatižte 1–2 palce pod nálevem; případně doplňte 2% nálev (20 g soli na litr vody).|Nasaďte kvasnou zátku a uložte ve tmě při 20–22 °C, sledujte pH a ponoření. Obvykle 3–4 týdny: ukončete až při pH ≤4,6 a ustání bublinek.",
+  "Úprava obecných doporučení UMN, samostatně neověřená. Před přípravou použijte ověřený recept. Chlaďte při nejvýše 4 °C; nezavařujte. Plesnivé, slizké nebo zapáchající dávky vyhoďte."
+ ],
+ "crock-cabbage-juniper": [
+  "Kvašené zelí s jalovcem v nádobě",
+  "500 g zelí, 3 jedlé jalovčinky; 2 americké lžičky zavařovací soli, závaží, kvasná zátka a pH metr.",
+  "Omyjte a nakrouhejte nebo nastrouhejte zeleninu najemno; přidejte sůl a uvedené koření.|Promačkejte do uvolnění šťávy, pevně upěchujte do čisté potravinářské nádoby.|Zatižte 1–2 palce pod nálevem; případně doplňte 2% nálev (20 g soli na litr vody).|Nasaďte kvasnou zátku a uložte ve tmě při 20–22 °C, sledujte pH a ponoření. Obvykle 3–4 týdny: ukončete až při pH ≤4,6 a ustání bublinek.",
+  "Úprava obecných doporučení UMN, samostatně neověřená. Před přípravou použijte ověřený recept. Chlaďte při nejvýše 4 °C; nezavařujte. Plesnivé, slizké nebo zapáchající dávky vyhoďte."
+ ],
+ "crock-cabbage-mustard": [
+  "Kvašené zelí s hořčicí v nádobě",
+  "500 g zelí, 1 lžička hořčičných semínek; 2 americké lžičky zavařovací soli, závaží, kvasná zátka a pH metr.",
+  "Omyjte a nakrouhejte nebo nastrouhejte zeleninu najemno; přidejte sůl a uvedené koření.|Promačkejte do uvolnění šťávy, pevně upěchujte do čisté potravinářské nádoby.|Zatižte 1–2 palce pod nálevem; případně doplňte 2% nálev (20 g soli na litr vody).|Nasaďte kvasnou zátku a uložte ve tmě při 20–22 °C, sledujte pH a ponoření. Obvykle 3–4 týdny: ukončete až při pH ≤4,6 a ustání bublinek.",
+  "Úprava obecných doporučení UMN, samostatně neověřená. Před přípravou použijte ověřený recept. Chlaďte při nejvýše 4 °C; nezavařujte. Plesnivé, slizké nebo zapáchající dávky vyhoďte."
+ ],
+ "crock-cabbage-coriander": [
+  "Kvašené zelí s koriandrem v nádobě",
+  "500 g zelí, 1 lžička koriandrových semínek; 2 americké lžičky zavařovací soli, závaží, kvasná zátka a pH metr.",
+  "Omyjte a nakrouhejte nebo nastrouhejte zeleninu najemno; přidejte sůl a uvedené koření.|Promačkejte do uvolnění šťávy, pevně upěchujte do čisté potravinářské nádoby.|Zatižte 1–2 palce pod nálevem; případně doplňte 2% nálev (20 g soli na litr vody).|Nasaďte kvasnou zátku a uložte ve tmě při 20–22 °C, sledujte pH a ponoření. Obvykle 3–4 týdny: ukončete až při pH ≤4,6 a ustání bublinek.",
+  "Úprava obecných doporučení UMN, samostatně neověřená. Před přípravou použijte ověřený recept. Chlaďte při nejvýše 4 °C; nezavařujte. Plesnivé, slizké nebo zapáchající dávky vyhoďte."
+ ],
+ "fermented-kohlrabi-carrot": [
+  "Kvašená kedlubna s mrkví",
+  "300 g kedlubny, 200 g mrkve; 2 americké lžičky zavařovací soli, závaží, kvasná zátka a pH metr.",
+  "Omyjte a nakrouhejte nebo nastrouhejte zeleninu najemno; přidejte sůl a uvedené koření.|Promačkejte do uvolnění šťávy, pevně upěchujte do čisté potravinářské nádoby.|Zatižte 1–2 palce pod nálevem; případně doplňte 2% nálev (20 g soli na litr vody).|Nasaďte kvasnou zátku a uložte ve tmě při 20–22 °C, sledujte pH a ponoření. Obvykle 3–4 týdny: ukončete až při pH ≤4,6 a ustání bublinek.",
+  "Úprava obecných doporučení UMN, samostatně neověřená. Před přípravou použijte ověřený recept. Chlaďte při nejvýše 4 °C; nezavařujte. Plesnivé, slizké nebo zapáchající dávky vyhoďte."
+ ],
+ "fermented-red-cabbage-beet": [
+  "Kvašené červené zelí s řepou",
+  "450 g červeného zelí, 50 g řepy; 2 americké lžičky zavařovací soli, závaží, kvasná zátka a pH metr.",
+  "Omyjte a nakrouhejte nebo nastrouhejte zeleninu najemno; přidejte sůl a uvedené koření.|Promačkejte do uvolnění šťávy, pevně upěchujte do čisté potravinářské nádoby.|Zatižte 1–2 palce pod nálevem; případně doplňte 2% nálev (20 g soli na litr vody).|Nasaďte kvasnou zátku a uložte ve tmě při 20–22 °C, sledujte pH a ponoření. Obvykle 3–4 týdny: ukončete až při pH ≤4,6 a ustání bublinek.",
+  "Úprava obecných doporučení UMN, samostatně neověřená. Před přípravou použijte ověřený recept. Chlaďte při nejvýše 4 °C; nezavařujte. Plesnivé, slizké nebo zapáchající dávky vyhoďte."
+ ],
+ "fermented-carrot-ginger": [
+  "Kvašená mrkev se zázvorem",
+  "495 g mrkve, 5 g zázvoru; 2 americké lžičky zavařovací soli, závaží, kvasná zátka a pH metr.",
+  "Omyjte a nakrouhejte nebo nastrouhejte zeleninu najemno; přidejte sůl a uvedené koření.|Promačkejte do uvolnění šťávy, pevně upěchujte do čisté potravinářské nádoby.|Zatižte 1–2 palce pod nálevem; případně doplňte 2% nálev (20 g soli na litr vody).|Nasaďte kvasnou zátku a uložte ve tmě při 20–22 °C, sledujte pH a ponoření. Obvykle 3–4 týdny: ukončete až při pH ≤4,6 a ustání bublinek.",
+  "Úprava obecných doporučení UMN, samostatně neověřená. Před přípravou použijte ověřený recept. Chlaďte při nejvýše 4 °C; nezavařujte. Plesnivé, slizké nebo zapáchající dávky vyhoďte."
+ ],
+ "fermented-cabbage-radish": [
+  "Kvašené zelí s ředkvičkami",
+  "400 g zelí, 100 g ředkviček; 2 americké lžičky zavařovací soli, závaží, kvasná zátka a pH metr.",
+  "Omyjte a nakrouhejte nebo nastrouhejte zeleninu najemno; přidejte sůl a uvedené koření.|Promačkejte do uvolnění šťávy, pevně upěchujte do čisté potravinářské nádoby.|Zatižte 1–2 palce pod nálevem; případně doplňte 2% nálev (20 g soli na litr vody).|Nasaďte kvasnou zátku a uložte ve tmě při 20–22 °C, sledujte pH a ponoření. Obvykle 3–4 týdny: ukončete až při pH ≤4,6 a ustání bublinek.",
+  "Úprava obecných doporučení UMN, samostatně neověřená. Před přípravou použijte ověřený recept. Chlaďte při nejvýše 4 °C; nezavařujte. Plesnivé, slizké nebo zapáchající dávky vyhoďte."
+ ],
+ "redcurrant-juice-wine": [
+  "Víno z červeného rybízu",
+  "4 l pasterované šťávy z červeného rybízu bez konzervantů; vinné kvasinky a živná sůl podle návodu; cukr podle hustoměru.",
+  "Dezinfikujte vybavení, změřte kyselost a hustotu; upravte podle zdroje na cílové SG 1,085–1,090.|Přidejte kvasinky a živnou sůl, nasaďte kvasnou zátku.|Sledujte hustotu a teplotu vhodnou pro kvasinky; stočte podle zdroje.|Po potvrzeném konci kvašení stočte a nechte zrát do vyčeření.",
+  "Pouze pro dospělé. Úprava obecné metody, samostatně neověřená. Lahvujte až po potvrzení konce kvašení; aktivní kvašení nikdy hermeticky neuzavírejte."
+ ],
+ "gooseberry-juice-wine": [
+  "Víno z angreštové šťávy",
+  "4 l pasterované angreštové šťávy bez konzervantů; vinné kvasinky a živná sůl podle návodu; cukr podle hustoměru.",
+  "Dezinfikujte vybavení, změřte kyselost a hustotu; upravte podle zdroje na cílové SG 1,085–1,090.|Přidejte kvasinky a živnou sůl, nasaďte kvasnou zátku.|Sledujte hustotu a teplotu vhodnou pro kvasinky; stočte podle zdroje.|Po potvrzeném konci kvašení stočte a nechte zrát do vyčeření.",
+  "Pouze pro dospělé. Úprava obecné metody, samostatně neověřená. Lahvujte až po potvrzení konce kvašení; aktivní kvašení nikdy hermeticky neuzavírejte."
+ ],
+ "pineapple-juice-wine": [
+  "Víno z ananasové šťávy",
+  "4 l pasterované ananasové šťávy bez konzervantů; vinné kvasinky a živná sůl podle návodu; cukr podle hustoměru.",
+  "Dezinfikujte vybavení, změřte kyselost a hustotu; upravte podle zdroje na cílové SG 1,085–1,090.|Přidejte kvasinky a živnou sůl, nasaďte kvasnou zátku.|Sledujte hustotu a teplotu vhodnou pro kvasinky; stočte podle zdroje.|Po potvrzeném konci kvašení stočte a nechte zrát do vyčeření.",
+  "Pouze pro dospělé. Úprava obecné metody, samostatně neověřená. Lahvujte až po potvrzení konce kvašení; aktivní kvašení nikdy hermeticky neuzavírejte."
+ ],
+ "traditional-still-mead": [
+  "Tradiční neperlivá medovina",
+  "14 lb medu, 4 americké galony vody, dva 5g sáčky šampaňských kvasinek, ½ lžičky živné soli (nebo dávka podle výrobku).",
+  "Smíchejte med a vodu, udržujte při 71 °C 20 min; zchlaďte na teplotu pro přidání kvasinek.|Dezinfikujte kvasnou nádobu, přidejte živnou sůl a připravené kvasinky; nasaďte kvasnou zátku a sledujte hustotu.|Podle potřeby stáčejte; po kvašení nechte vyčeřit a zrát 3–4 měsíce.|Lahvujte až po potvrzení konce; nepřidávejte cukr pro sycení.",
+  "Pouze pro dospělé. Aktivní kvašení nikdy hermeticky neuzavírejte; obsah alkoholu závisí na počáteční a konečné hustotě."
+ ],
+ "kombucha-ginger-serving": [
+  "Zázvorová kombucha",
+  "250 ml hotové vychlazené kombuchy, 5 g čerstvého zázvoru, 1 lžička medu, led.",
+  "Omyjte čerstvé suroviny, nakrájejte nebo rozmačkejte.|Smíchejte s hotovou kombuchou v čisté sklenici.|Podávejte s ledem. Nenechávejte druhotně kvasit.",
+  "Vypijte ihned nebo chlaďte při nejvýše 4 °C nejdéle 2 dny. Může obsahovat alkohol; neuzavírejte pro sycení."
+ ],
+ "kombucha-strawberry-basil": [
+  "Kombucha s jahodami a bazalkou",
+  "250 ml hotové vychlazené kombuchy, 50 g jahod, 3 lístky bazalky, led.",
+  "Omyjte čerstvé suroviny, nakrájejte nebo rozmačkejte.|Smíchejte s hotovou kombuchou v čisté sklenici.|Podávejte s ledem. Nenechávejte druhotně kvasit.",
+  "Vypijte ihned nebo chlaďte při nejvýše 4 °C nejdéle 2 dny. Může obsahovat alkohol; neuzavírejte pro sycení."
+ ],
+ "green-tomato-relish": [
+  "Relish ze zelených rajčat",
+  "10 lb zelených rajčat, po 1½ lb červených a zelených paprik, 2 lb cibule, ½ amerického šálku zavařovací soli, 4 šálky vody, 4 šálky cukru, 4 šálky octa (5 %), ⅓ šálku hotové žluté hořčice, 2 lžíce kukuřičného škrobu.",
+  "Nakrájejte zeleninu; zalijte solí rozpuštěnou ve vodě.|Přiveďte k varu, mírně vařte 5 min a sceďte.|Přidejte ostatní suroviny a zvolna vařte 5 min.|Naplňte sterilní sklenice pint s ½ palce volného prostoru.|Uzavřete víčky a zavařujte ve vroucí vodě.",
+  "Pint: 5/10/15 min ve výšce 0–1000 / 1001–6000 / nad 6000 stop. Před přípravou si přečtěte úplný recept ve zdroji; neměňte poměry. Zkontrolujte těsnost."
+ ],
+ "cucumber-relish": [
+  "Okurkový relish",
+  "12 amerických šálků nasekaných okurek, po 3 šálcích červených a zelených paprik, 1 šálek cibule, ¾ šálku zavařovací soli, 4 šálky ledu, 8 šálků vody, 2 šálky cukru, po 4 lžičkách hořčičných semínek, kurkumy, nového koření a hřebíčku, 6 šálků bílého octa (5 %).",
+  "Namočte zeleninu do vody se solí a ledem na 4 h; sceďte, zalijte čerstvou ledovou vodou na 1 h a opět sceďte.|Převařte ocet a cukr s kořením v sáčku; zalijte zeleninu a chlaďte 24 h.|Znovu přiveďte k varu a za horka naplňte čisté sklenice s ½ palce volného prostoru.|Uzavřete víčky a zavařujte ve vroucí vodě.",
+  "Half-pint/pint: 10/15/20 min ve výšce 0–1000 / 1001–6000 / nad 6000 stop. Před přípravou si přečtěte úplný recept ve zdroji; neměňte poměry. Zkontrolujte těsnost."
+ ],
+ "corn-relish": [
+  "Nakládaný kukuřičný relish",
+  "10 amerických šálků kukuřičných zrn, po 2½ šálku červených a zelených paprik a celeru, 1¼ šálku cibule, 1¾ šálku cukru, 5 šálků octa (5 %), 2½ lžíce zavařovací soli, 2½ lžičky celerových semínek, 2½ lžíce mleté hořčice, 1¼ lžičky kurkumy.",
+  "Vařte klasy 5 min, zchlaďte a odřízněte zrna.|Mírně vařte nakrájenou zeleninu kromě kukuřice s octem, cukrem, solí a celerovými semínky 5 min.|Rozmíchejte hořčici a kurkumu v ½ šálku horké směsi, vraťte s kukuřicí a mírně vařte 5 min.|Plňte za horka s ½ palce volného prostoru.|Uzavřete víčky a zavařujte ve vroucí vodě.",
+  "Half-pint/pint: 15/20/25 min ve výšce 0–1000 / 1001–6000 / nad 6000 stop. Před přípravou si přečtěte úplný recept ve zdroji; neměňte poměry. Zkontrolujte těsnost."
+ ],
+ "sweet-green-tomatoes": [
+  "Sladkokyselá zelená rajčata",
+  "10–11 lb zelených rajčat (16 amerických šálků nakrájených), 2 šálky nakrájené cibule, ¼ šálku zavařovací soli, 3 šálky hnědého cukru, 4 šálky octa (5 %), po 1 lžíci hořčičných semínek, nového koření, celerových semínek a hřebíčku.",
+  "Nakrájejte rajčata a cibuli; osolte na 4–6 h a sceďte.|Rozpusťte cukr v octu, přidejte sáček s kořením a zeleninu; případně přidejte jen minimum vody k pokrytí.|Mírně vařte 30 min, až jsou rajčata průsvitná; vyjměte koření.|Naplňte horkými rajčaty a nálevem s ½ palce volného prostoru.|Uzavřete víčky a zavařujte ve vroucí vodě.",
+  "Pint: 10/15/20; quart: 15/20/25 min ve výšce 0–1000 / 1001–6000 / nad 6000 stop. Před přípravou si přečtěte úplný recept ve zdroji; neměňte poměry. Zkontrolujte těsnost."
+ ],
+ "crock-garlic-dill": [
+  "Kvašené okurky s česnekem a koprem",
+  "Na nádobu o objemu 1 americký galon: 4 lb okurek, 8 šálků vody, ½ šálku zavařovací soli, ¼ šálku octa (5 %), 2 lžíce koprových semínek, 2 stroužky česneku.",
+  "Omyjte okurky, odřízněte 1/16 palce z květních konců.|Vrstvěte polovinu kopru, okurky a zbývající koření.|Rozpusťte sůl ve vodě a octu; zalijte nálevem a zatižte potravinářským závažím.|Nechte kvasit 3–4 týdny při 21–24 °C, kontrolujte několikrát týdně.",
+  "Varianta s volitelným kořením podle zdroje. Neměňte nálev. Hotové okurky chlaďte; měkké, slizké nebo zapáchající vyhoďte."
+ ],
+ "crock-garlic-hot-dill": [
+  "Kvašené okurky s česnekem a chilli",
+  "Na nádobu o objemu 1 americký galon: 4 lb okurek, 8 šálků vody, ½ šálku zavařovací soli, ¼ šálku octa (5 %), 2 lžíce koprových semínek, 2 stroužky česneku, 2 sušené chilli papričky.",
+  "Omyjte okurky, odřízněte 1/16 palce z květních konců.|Vrstvěte polovinu kopru, okurky a zbývající koření.|Rozpusťte sůl ve vodě a octu; zalijte nálevem a zatižte potravinářským závažím.|Nechte kvasit 3–4 týdny při 21–24 °C, kontrolujte několikrát týdně.",
+  "Varianta s volitelným kořením podle zdroje. Neměňte nálev. Hotové okurky chlaďte; měkké, slizké nebo zapáchající vyhoďte."
+ ],
+ "crock-garlic-spiced-dill": [
+  "Kvašené okurky s česnekem a kořením",
+  "Na nádobu o objemu 1 americký galon: 4 lb okurek, 8 šálků vody, ½ šálku zavařovací soli, ¼ šálku octa (5 %), 2 lžíce koprových semínek, 2 stroužky česneku, 2 lžičky celého nakládacího koření.",
+  "Omyjte okurky, odřízněte 1/16 palce z květních konců.|Vrstvěte polovinu kopru, okurky a zbývající koření.|Rozpusťte sůl ve vodě a octu; zalijte nálevem a zatižte potravinářským závažím.|Nechte kvasit 3–4 týdny při 21–24 °C, kontrolujte několikrát týdně.",
+  "Varianta s volitelným kořením podle zdroje. Neměňte nálev. Hotové okurky chlaďte; měkké, slizké nebo zapáchající vyhoďte."
+ ],
+ "crock-hot-spiced-dill": [
+  "Kvašené okurky s chilli a kořením",
+  "Na nádobu o objemu 1 americký galon: 4 lb okurek, 8 šálků vody, ½ šálku zavařovací soli, ¼ šálku octa (5 %), 2 lžíce koprových semínek, 2 sušené chilli papričky, 2 lžičky celého nakládacího koření.",
+  "Omyjte okurky, odřízněte 1/16 palce z květních konců.|Vrstvěte polovinu kopru, okurky a zbývající koření.|Rozpusťte sůl ve vodě a octu; zalijte nálevem a zatižte potravinářským závažím.|Nechte kvasit 3–4 týdny při 21–24 °C, kontrolujte několikrát týdně.",
+  "Varianta s volitelným kořením podle zdroje. Neměňte nálev. Hotové okurky chlaďte; měkké, slizké nebo zapáchající vyhoďte."
+ ],
+ "crock-full-spice-dill": [
+  "Kvašené okurky se třemi dochucovadly",
+  "Na nádobu o objemu 1 americký galon: 4 lb okurek, 8 šálků vody, ½ šálku zavařovací soli, ¼ šálku octa (5 %), 2 lžíce koprových semínek, 2 stroužky česneku, 2 sušené chilli papričky, 2 lžičky celého nakládacího koření.",
+  "Omyjte okurky, odřízněte 1/16 palce z květních konců.|Vrstvěte polovinu kopru, okurky a zbývající koření.|Rozpusťte sůl ve vodě a octu; zalijte nálevem a zatižte potravinářským závažím.|Nechte kvasit 3–4 týdny při 21–24 °C, kontrolujte několikrát týdně.",
+  "Varianta s volitelným kořením podle zdroje. Neměňte nálev. Hotové okurky chlaďte; měkké, slizké nebo zapáchající vyhoďte."
+ ],
+ "fermented-cabbage-fennel": [
+  "Kvašené zelí s fenyklem",
+  "2 kg zelí, 270 g fenyklu; 3 americké lžíce zavařovací soli, kvasná zátka, závaží a pH metr.",
+  "Omyjte a nakrouhejte suroviny najemno.|Promačkejte se solí do uvolnění šťávy; pevně upěchujte do čisté potravinářské nádoby.|Zatižte pod nálevem, případně přidejte 2% nálev. Nasaďte kvasnou zátku a udržujte 20–22 °C.|Sledujte pH a ponoření; obvykle 3–4 týdny. Chlaďte po ustání bublinek a při pH ≤4,6.",
+  "Úprava obecné metody, samostatně neověřená; použijte ověřené recepty ze zdroje. Nezavařujte; uchovávejte při nejvýše 4 °C. Zkažené dávky vyhoďte."
+ ],
+ "fermented-cabbage-daikon": [
+  "Kvašené zelí s daikonem",
+  "2 kg zelí, 270 g daikonu; 3 americké lžíce zavařovací soli, kvasná zátka, závaží a pH metr.",
+  "Omyjte a nakrouhejte suroviny najemno.|Promačkejte se solí do uvolnění šťávy; pevně upěchujte do čisté potravinářské nádoby.|Zatižte pod nálevem, případně přidejte 2% nálev. Nasaďte kvasnou zátku a udržujte 20–22 °C.|Sledujte pH a ponoření; obvykle 3–4 týdny. Chlaďte po ustání bublinek a při pH ≤4,6.",
+  "Úprava obecné metody, samostatně neověřená; použijte ověřené recepty ze zdroje. Nezavařujte; uchovávejte při nejvýše 4 °C. Zkažené dávky vyhoďte."
+ ],
+ "fermented-carrot-beet": [
+  "Kvašená mrkev s řepou",
+  "1,8 kg mrkve, 470 g řepy; 3 americké lžíce zavařovací soli, kvasná zátka, závaží a pH metr.",
+  "Omyjte a nakrouhejte suroviny najemno.|Promačkejte se solí do uvolnění šťávy; pevně upěchujte do čisté potravinářské nádoby.|Zatižte pod nálevem, případně přidejte 2% nálev. Nasaďte kvasnou zátku a udržujte 20–22 °C.|Sledujte pH a ponoření; obvykle 3–4 týdny. Chlaďte po ustání bublinek a při pH ≤4,6.",
+  "Úprava obecné metody, samostatně neověřená; použijte ověřené recepty ze zdroje. Nezavařujte; uchovávejte při nejvýše 4 °C. Zkažené dávky vyhoďte."
+ ],
+ "fermented-red-cabbage-apple": [
+  "Kvašené červené zelí s jablky",
+  "2 kg červeného zelí, 270 g jablek bez jádřinců; 3 americké lžíce zavařovací soli, kvasná zátka, závaží a pH metr.",
+  "Omyjte a nakrouhejte suroviny najemno.|Promačkejte se solí do uvolnění šťávy; pevně upěchujte do čisté potravinářské nádoby.|Zatižte pod nálevem, případně přidejte 2% nálev. Nasaďte kvasnou zátku a udržujte 20–22 °C.|Sledujte pH a ponoření; obvykle 3–4 týdny. Chlaďte po ustání bublinek a při pH ≤4,6.",
+  "Úprava obecné metody, samostatně neověřená; použijte ověřené recepty ze zdroje. Nezavařujte; uchovávejte při nejvýše 4 °C. Zkažené dávky vyhoďte."
+ ],
+ "pomegranate-juice-wine": [
+  "Víno z granátového jablka",
+  "4 l pasterované šťávy z granátového jablka bez konzervantů; vinné kvasinky a živná sůl podle návodu; cukr podle hustoměru.",
+  "Dezinfikujte vybavení; změřte hustotu a kyselost a upravte podle zdroje.|Přidejte kvasinky a živnou sůl; nasaďte kvasnou zátku.|Sledujte hustotu a teplotu vhodnou pro kvasinky; stočte podle zdroje.|Po potvrzeném konci kvašení stočte a nechte zrát do vyčeření.",
+  "Pouze pro dospělé. Úprava obecné metody, samostatně neověřená. Lahvujte až po potvrzení konce kvašení; aktivní kvašení nikdy hermeticky neuzavírejte."
+ ],
+ "quince-juice-wine": [
+  "Víno z kdoulové šťávy",
+  "4 l pasterované kdoulové šťávy bez konzervantů; vinné kvasinky a živná sůl podle návodu; cukr podle hustoměru.",
+  "Dezinfikujte vybavení; změřte hustotu a kyselost a upravte podle zdroje.|Přidejte kvasinky a živnou sůl; nasaďte kvasnou zátku.|Sledujte hustotu a teplotu vhodnou pro kvasinky; stočte podle zdroje.|Po potvrzeném konci kvašení stočte a nechte zrát do vyčeření.",
+  "Pouze pro dospělé. Úprava obecné metody, samostatně neověřená. Lahvujte až po potvrzení konce kvašení; aktivní kvašení nikdy hermeticky neuzavírejte."
+ ],
+ "mulberry-juice-wine": [
+  "Víno z morušové šťávy",
+  "4 l pasterované morušové šťávy bez konzervantů; vinné kvasinky a živná sůl podle návodu; cukr podle hustoměru.",
+  "Dezinfikujte vybavení; změřte hustotu a kyselost a upravte podle zdroje.|Přidejte kvasinky a živnou sůl; nasaďte kvasnou zátku.|Sledujte hustotu a teplotu vhodnou pro kvasinky; stočte podle zdroje.|Po potvrzeném konci kvašení stočte a nechte zrát do vyčeření.",
+  "Pouze pro dospělé. Úprava obecné metody, samostatně neověřená. Lahvujte až po potvrzení konce kvašení; aktivní kvašení nikdy hermeticky neuzavírejte."
+ ],
+ "milk-kefir": [
+  "Domácí mléčný kefír",
+  "2 americké šálky pasterovaného mléka (ne UHT), 2 lžíce aktivních mléčných kefírových zrn.",
+  "Umyjte si ruce a dezinfikujte vybavení.|Smíchejte zrna s mlékem v čisté sklenici; zakryjte čistou látkou.|Uchovávejte ve tmě při 18–29 °C 18–24 h; zkontrolujte pH 4,0–4,5.|Přeceďte do čisté nádoby a ihned zchlaďte.",
+  "Uchovávejte při nejvýše 4 °C; spotřebujte do 3 dnů. Vyhoďte, pokud není do 24 h dosaženo cílové kyselosti nebo se objeví plíseň."
+ ],
+ "kvass-mint-serving": [
+  "Chlebový kvas s mátou",
+  "250 ml hotového chlebového kvasu, 3 lístky máty, 10 ml citronové šťávy.",
+  "Připravte přísady a omyjte čerstvé suroviny.|Smíchejte s hotovým vychlazeným nápojem.|Podávejte ihned; nenechávejte druhotně kvasit.",
+  "Recept na podávání, nikoli na přípravu startovací kultury. Neuzavírejte pro sycení; může obsahovat alkohol. Chlaďte při nejvýše 4 °C nejdéle 24 h."
+ ],
+ "kefir-berry-serving": [
+  "Kefírový nápoj s bobulovým ovocem",
+  "250 ml hotového kefíru, 50 g omytého bobulového ovoce.",
+  "Připravte přísady a omyjte čerstvé suroviny.|Smíchejte s hotovým vychlazeným nápojem.|Podávejte ihned; nenechávejte druhotně kvasit.",
+  "Recept na podávání, nikoli na přípravu startovací kultury. Neuzavírejte pro sycení; může obsahovat alkohol. Chlaďte při nejvýše 4 °C nejdéle 24 h."
+ ],
+ "kombucha-lemon-serving": [
+  "Citronová kombucha",
+  "250 ml hotové kombuchy, 10 ml citronové šťávy, 2 lístky máty.",
+  "Připravte přísady a omyjte čerstvé suroviny.|Smíchejte s hotovým vychlazeným nápojem.|Podávejte ihned; nenechávejte druhotně kvasit.",
+  "Recept na podávání, nikoli na přípravu startovací kultury. Neuzavírejte pro sycení; může obsahovat alkohol. Chlaďte při nejvýše 4 °C nejdéle 24 h."
  ]
 };
