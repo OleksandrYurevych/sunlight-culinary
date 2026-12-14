@@ -1,4 +1,4 @@
-/* Romanian translation: 88/200. */
+/* Romanian translation: 140/200. */
 window.SUNLIGHT_PRESERVES_RO={
  "canned-dill": [
   "Castraveți conservați cu mărar",
@@ -527,5 +527,317 @@ window.SUNLIGHT_PRESERVES_RO={
   "500 g pulpă de mango, 200 g zahăr, 15 ml suc de lămâie.",
   "Tăiați pulpa de mango cubulețe.|Adăugați zahărul și sucul de lămâie.|Fierbeți la foc mic 15–25 min până se îngroașă, amestecând.|Răciți rapid.",
   "Păstrați la frigider la ≤4°C maximum 3 zile sau congelați în porții. Nu conservați la borcan."
+ ],
+ "pineapple-jam-fridge": [
+  "Gem de ananas la frigider",
+  "500 g ananas curățat, 200 g zahăr, 15 ml suc de lămâie.",
+  "Îndepărtați miezul tare și zdrobiți pulpa.|Adăugați zahărul și sucul de lămâie.|Fierbeți la foc mic 15–25 min până se îngroașă, amestecând.|Răciți rapid.",
+  "Păstrați la frigider la ≤4°C maximum 3 zile sau congelați în porții. Nu conservați la borcan."
+ ],
+ "carrot-apple-chutney": [
+  "Chutney de morcovi și mere",
+  "250 g morcovi, 250 g mere, 60 ml oțet 5%, 40 g zahăr, 5 g ghimbir.",
+  "Curățați morcovii și merele; scoateți cotoarele merelor.|Radeți și combinați cu celelalte ingrediente.|Fierbeți la foc mic 30 min până se înmoaie.",
+  "Răciți la ≤4°C în 2 ore; consumați în 2 zile sau congelați. Nu conservați la borcan."
+ ],
+ "onion-relish": [
+  "Sos relish de ceapă",
+  "300 g ceapă, 60 ml oțet 5%, 40 g zahăr, 3 g sare.",
+  "Feliați ceapa subțire.|Combinați cu oțetul, zahărul și sarea.|Fierbeți la foc mic 20–30 min, amestecând.",
+  "Răciți la ≤4°C în 2 ore; consumați în 2 zile sau congelați. Nu conservați la borcan."
+ ],
+ "beet-relish": [
+  "Relish de sfeclă",
+  "300 g sfeclă, 50 g ceapă, 50 ml oțet 5%, 20 g zahăr, 3 g sare.",
+  "Fierbeți sfecla până se înmoaie; curățați.|Radeți sfecla și tocați ceapa.|Combinați și fierbeți la foc mic 10 min.",
+  "Răciți la ≤4°C în 2 ore; consumați în 2 zile sau congelați. Nu conservați la borcan."
+ ],
+ "pear-chutney": [
+  "Chutney de pere",
+  "400 g pere, 80 g ceapă, 60 ml oțet 5%, 40 g zahăr, 5 g ghimbir.",
+  "Curățați perele și scoateți cotoarele.|Tocați perele și ceapa; combinați ingredientele.|Fierbeți la foc mic 25–35 min până se îngroașă.",
+  "Răciți la ≤4°C în 2 ore; consumați în 2 zile sau congelați. Nu conservați la borcan."
+ ],
+ "pumpkin-spread": [
+  "Pastă de dovleac",
+  "400 g dovleac, 80 g morcovi, 60 g ceapă, 15 ml ulei, 3 g sare.",
+  "Curățați și tocați legumele.|Fierbeți la foc mic cu ulei și puțină apă 25–35 min până se înmoaie.|Adăugați sarea și mixați.",
+  "Răciți la ≤4°C în 2 ore; consumați în 2 zile sau congelați. Nu conservați la borcan."
+ ],
+ "quick-kohlrabi": [
+  "Gulie marinată rapid",
+  "250 g gulie, 100 ml oțet 5%, 100 ml apă, 5 g sare, 10 g zahăr.",
+  "Curățați și tăiați în bastonașe subțiri.|Dizolvați sarea și zahărul în oțet și apă.|Acoperiți cu marinadă și țineți la frigider 2–4 ore.",
+  "Păstrați la ≤4°C maximum 2 zile. Nu conservați la borcan."
+ ],
+ "quick-red-cabbage": [
+  "Varză roșie marinată rapid",
+  "250 g varză roșie, 100 ml oțet 5%, 100 ml apă, 5 g sare, 10 g zahăr.",
+  "Tocați fin.|Dizolvați sarea și zahărul în oțet și apă.|Acoperiți cu marinadă și țineți la frigider 2–4 ore.",
+  "Păstrați la ≤4°C maximum 2 zile. Nu conservați la borcan."
+ ],
+ "quick-cucumber-sesame": [
+  "Castraveți rapizi cu susan",
+  "250 g castraveți, 5 g semințe de susan, 100 ml oțet 5%, 100 ml apă, 5 g sare, 10 g zahăr.",
+  "Spălați și feliați castraveții; adăugați susanul.|Dizolvați sarea și zahărul în oțet și apă.|Acoperiți cu marinadă și țineți la frigider 2–4 ore.",
+  "Păstrați la ≤4°C maximum 2 zile. Nu conservați la borcan."
+ ],
+ "quick-broccoli": [
+  "Broccoli marinat rapid",
+  "250 g broccoli, 100 ml oțet 5%, 100 ml apă, 5 g sare, 10 g zahăr.",
+  "Desfaceți buchețelele, opăriți 2 min și răciți.|Dizolvați sarea și zahărul în oțet și apă.|Acoperiți cu marinadă și țineți la frigider 2–4 ore.",
+  "Păstrați la ≤4°C maximum 2 zile. Nu conservați la borcan."
+ ],
+ "apricot-infusion": [
+  "Lichior de caise",
+  "250 g caise fără sâmburi, 500 ml vodcă alimentară 40%, 30 g zahăr.",
+  "Spălați, scoateți sâmburii și feliați fructele.|Puneți într-un borcan curat, adăugați vodca și zahărul.|Țineți la frigider 7 zile, amestecând periodic.|Strecurați într-o sticlă curată.",
+  "Doar pentru adulți. Păstrați la frigider; nu pentru depozitare îndelungată. Concentrația finală de alcool necunoscută."
+ ],
+ "plum-infusion": [
+  "Lichior de prune",
+  "250 g prune fără sâmburi, 500 ml vodcă alimentară 40%, 30 g zahăr.",
+  "Spălați, scoateți sâmburii și feliați fructele.|Puneți într-un borcan curat, adăugați vodca și zahărul.|Țineți la frigider 7 zile, amestecând periodic.|Strecurați într-o sticlă curată.",
+  "Doar pentru adulți. Păstrați la frigider; nu pentru depozitare îndelungată. Concentrația finală de alcool necunoscută."
+ ],
+ "canned-apricots": [
+  "Caise pentru iarnă",
+  "1–1,15 kg caise coapte la un quart de produs finit; apă sau suc de mere.",
+  "Spălați, tăiați în jumătăți și scoateți sâmburii.|Aduceți fructele la fierbere în apă sau suc.|Umpleți la cald cu fructe și lichid, lăsați ½ inch spațiu liber; eliminați bulele și puneți capacele.|Procesați în baie de apă clocotită conform tabelului.",
+  "Pint: 20/25/30/35 min; quart: 25/30/35/40 min la 0–1000 / 1001–3000 / 3001–6000 / peste 6000 ft. Verificați etanșeitatea după 12–24 ore."
+ ],
+ "canned-nectarines": [
+  "Nectarine pentru iarnă",
+  "1–1,15 kg nectarine coapte la un quart de produs finit; apă sau suc de mere.",
+  "Spălați, tăiați în jumătăți și scoateți sâmburii.|Aduceți fructele la fierbere în apă sau suc.|Umpleți la cald cu fructe și lichid, lăsați ½ inch spațiu liber; eliminați bulele și puneți capacele.|Procesați în baie de apă clocotită conform tabelului.",
+  "Pint: 20/25/30/35 min; quart: 25/30/35/40 min la 0–1000 / 1001–3000 / 3001–6000 / peste 6000 ft. Verificați etanșeitatea după 12–24 ore."
+ ],
+ "crock-cabbage-turnip": [
+  "Varză cu napi la butoi",
+  "350 g varză, 150 g napi; 2 lingurițe sare pentru murături. Greutate și saramură suplimentară: 3 linguri sare la un quart SUA de apă.",
+  "Spălați și feliați fin legumele; frământați cu sare până lasă suc.|Presați într-un vas alimentar curat până la trei sferturi din volum; folosiți o greutate umplută cu saramură.|Verificați zilnic scufundarea și completați saramura după nevoie. Fermentați la 20–22°C aproximativ 2–4 săptămâni.|Când nu mai apar bule, verificați pH-ul (≤4,6) și puneți la frigider.",
+  "Variantă a metodei generale pentru legume amestecate, netestată separat. Mențineți sub saramură la ≤4°C. Nu conservați la borcan. Aruncați întregul lot dacă apare mucegai, vâscozitate sau miros neplăcut."
+ ],
+ "crock-cabbage-parsnip": [
+  "Varză cu păstârnac la butoi",
+  "400 g varză, 100 g păstârnac; 2 lingurițe sare pentru murături. Greutate și saramură suplimentară: 3 linguri sare la un quart SUA de apă.",
+  "Spălați și feliați fin legumele; frământați cu sare până lasă suc.|Presați într-un vas alimentar curat până la trei sferturi din volum; folosiți o greutate umplută cu saramură.|Verificați zilnic scufundarea și completați saramura după nevoie. Fermentați la 20–22°C aproximativ 2–4 săptămâni.|Când nu mai apar bule, verificați pH-ul (≤4,6) și puneți la frigider.",
+  "Variantă a metodei generale pentru legume amestecate, netestată separat. Mențineți sub saramură la ≤4°C. Nu conservați la borcan. Aruncați întregul lot dacă apare mucegai, vâscozitate sau miros neplăcut."
+ ],
+ "crock-cabbage-beet": [
+  "Varză cu sfeclă la butoi",
+  "450 g varză, 50 g sfeclă; 2 lingurițe sare pentru murături. Greutate și saramură suplimentară: 3 linguri sare la un quart SUA de apă.",
+  "Spălați și feliați fin legumele; frământați cu sare până lasă suc.|Presați într-un vas alimentar curat până la trei sferturi din volum; folosiți o greutate umplută cu saramură.|Verificați zilnic scufundarea și completați saramura după nevoie. Fermentați la 20–22°C aproximativ 2–4 săptămâni.|Când nu mai apar bule, verificați pH-ul (≤4,6) și puneți la frigider.",
+  "Variantă a metodei generale pentru legume amestecate, netestată separat. Mențineți sub saramură la ≤4°C. Nu conservați la borcan. Aruncați întregul lot dacă apare mucegai, vâscozitate sau miros neplăcut."
+ ],
+ "fermented-cabbage-cauliflower": [
+  "Varză fermentată cu conopidă",
+  "300 g varză, 200 g conopidă; 2 lingurițe sare pentru murături. Greutate și saramură suplimentară: 3 linguri sare la un quart SUA de apă.",
+  "Spălați și feliați fin legumele; frământați cu sare până lasă suc.|Presați într-un vas alimentar curat până la trei sferturi din volum; folosiți o greutate umplută cu saramură.|Verificați zilnic scufundarea și completați saramura după nevoie. Fermentați la 20–22°C aproximativ 2–4 săptămâni.|Când nu mai apar bule, verificați pH-ul (≤4,6) și puneți la frigider.",
+  "Variantă a metodei generale pentru legume amestecate, netestată separat. Mențineți sub saramură la ≤4°C. Nu conservați la borcan. Aruncați întregul lot dacă apare mucegai, vâscozitate sau miros neplăcut."
+ ],
+ "fermented-cabbage-pepper": [
+  "Varză fermentată cu ardei dulce",
+  "400 g varză, 100 g ardei dulce; 2 lingurițe sare pentru murături. Greutate și saramură suplimentară: 3 linguri sare la un quart SUA de apă.",
+  "Spălați și feliați fin legumele; frământați cu sare până lasă suc.|Presați într-un vas alimentar curat până la trei sferturi din volum; folosiți o greutate umplută cu saramură.|Verificați zilnic scufundarea și completați saramura după nevoie. Fermentați la 20–22°C aproximativ 2–4 săptămâni.|Când nu mai apar bule, verificați pH-ul (≤4,6) și puneți la frigider.",
+  "Variantă a metodei generale pentru legume amestecate, netestată separat. Mențineți sub saramură la ≤4°C. Nu conservați la borcan. Aruncați întregul lot dacă apare mucegai, vâscozitate sau miros neplăcut."
+ ],
+ "fermented-cabbage-celeriac": [
+  "Varză fermentată cu rădăcină de țelină",
+  "400 g varză, 100 g rădăcină de țelină; 2 lingurițe sare pentru murături. Greutate și saramură suplimentară: 3 linguri sare la un quart SUA de apă.",
+  "Spălați și feliați fin legumele; frământați cu sare până lasă suc.|Presați într-un vas alimentar curat până la trei sferturi din volum; folosiți o greutate umplută cu saramură.|Verificați zilnic scufundarea și completați saramura după nevoie. Fermentați la 20–22°C aproximativ 2–4 săptămâni.|Când nu mai apar bule, verificați pH-ul (≤4,6) și puneți la frigider.",
+  "Variantă a metodei generale pentru legume amestecate, netestată separat. Mențineți sub saramură la ≤4°C. Nu conservați la borcan. Aruncați întregul lot dacă apare mucegai, vâscozitate sau miros neplăcut."
+ ],
+ "quick-cucumber-lemon": [
+  "Castraveți rapizi cu lămâie",
+  "500 g castraveți, 20 ml suc de lămâie, 5 g sare, mărar",
+  "Spălați și feliați subțire legumele.|Combinați celelalte ingrediente și adăugați peste legume.|Țineți la frigider 2–4 ore.",
+  "Păstrați la ≤4°C maximum 2 zile. Nu conservați la borcan."
+ ],
+ "quick-fennel-orange": [
+  "Fenicul cu portocală",
+  "250 g fenicul, 100 ml oțet 5%, 100 ml apă, 5 g sare, 10 g zahăr, coajă de portocală",
+  "Spălați și feliați subțire legumele.|Combinați celelalte ingrediente și adăugați peste legume.|Țineți la frigider 2–4 ore.",
+  "Păstrați la ≤4°C maximum 2 zile. Nu conservați la borcan."
+ ],
+ "quick-carrot-cumin": [
+  "Morcovi rapizi cu chimen",
+  "250 g morcovi, 100 ml oțet 5%, 100 ml apă, 5 g sare, 10 g zahăr, 1 linguriță chimen",
+  "Spălați și feliați subțire legumele.|Combinați celelalte ingrediente și adăugați peste legume.|Țineți la frigider 2–4 ore.",
+  "Păstrați la ≤4°C maximum 2 zile. Nu conservați la borcan."
+ ],
+ "cranberry-jam-fridge": [
+  "Gem de merișoare la frigider",
+  "500 g merișoare, 250 g zahăr, 30 ml apă.",
+  "Spălați și tocați fructele sau tijele.|Adăugați zahărul și apa.|Fierbeți la foc mic 20–30 min, amestecând, până se îngroașă.|Răciți rapid.",
+  "Păstrați la frigider la ≤4°C maximum 3 zile sau congelați. Nu conservați la borcan."
+ ],
+ "orange-marmalade-fridge": [
+  "Marmeladă de portocale la frigider",
+  "500 g pulpă de portocale curățată, 250 g zahăr, 30 ml apă.",
+  "Spălați și tocați fructele sau tijele.|Adăugați zahărul și apa.|Fierbeți la foc mic 20–30 min, amestecând, până se îngroașă.|Răciți rapid.",
+  "Păstrați la frigider la ≤4°C maximum 3 zile sau congelați. Nu conservați la borcan."
+ ],
+ "rhubarb-jam-fridge": [
+  "Gem de rubarbă la frigider",
+  "500 g tije de rubarbă fără frunze, 250 g zahăr, 30 ml apă.",
+  "Spălați și tocați fructele sau tijele.|Adăugați zahărul și apa.|Fierbeți la foc mic 20–30 min, amestecând, până se îngroașă.|Răciți rapid.",
+  "Păstrați la frigider la ≤4°C maximum 3 zile sau congelați. Nu conservați la borcan."
+ ],
+ "pear-infusion": [
+  "Lichior de pere",
+  "250 g pere fără cotor, 500 ml vodcă alimentară 40%, 30 g zahăr.",
+  "Spălați și feliați fructele.|Puneți într-un borcan curat; adăugați vodca și zahărul.|Țineți la frigider 7 zile, amestecând periodic.|Strecurați.",
+  "Doar pentru adulți. Păstrați la frigider; nu pentru depozitare îndelungată. Concentrația finală de alcool necunoscută."
+ ],
+ "apple-infusion": [
+  "Lichior de mere",
+  "250 g mere fără cotor, 500 ml vodcă alimentară 40%, 30 g zahăr.",
+  "Spălați și feliați fructele.|Puneți într-un borcan curat; adăugați vodca și zahărul.|Țineți la frigider 7 zile, amestecând periodic.|Strecurați.",
+  "Doar pentru adulți. Păstrați la frigider; nu pentru depozitare îndelungată. Concentrația finală de alcool necunoscută."
+ ],
+ "peach-infusion": [
+  "Lichior de piersici",
+  "250 g piersici fără sâmburi, 500 ml vodcă alimentară 40%, 30 g zahăr.",
+  "Spălați și feliați fructele.|Puneți într-un borcan curat; adăugați vodca și zahărul.|Țineți la frigider 7 zile, amestecând periodic.|Strecurați.",
+  "Doar pentru adulți. Păstrați la frigider; nu pentru depozitare îndelungată. Concentrația finală de alcool necunoscută."
+ ],
+ "apple-cranberry-sauce": [
+  "Sos de mere și merișoare",
+  "250 g mere, 150 g merișoare, 60 g zahăr, 80 ml apă",
+  "Spălați și tocați fructele; scoateți cotoarele sau sâmburii.|Combinați toate ingredientele și fierbeți la foc mic 25–30 min.|Răciți rapid într-un recipient curat.",
+  "Răciți la ≤4°C în 2 ore; consumați în 2 zile sau congelați. Nu conservați la borcan."
+ ],
+ "apricot-chutney": [
+  "Chutney de caise",
+  "400 g caise fără sâmburi, 60 g ceapă, 60 ml oțet 5%, 40 g zahăr",
+  "Spălați și tocați fructele; scoateți cotoarele sau sâmburii.|Combinați toate ingredientele și fierbeți la foc mic 25–30 min.|Răciți rapid într-un recipient curat.",
+  "Răciți la ≤4°C în 2 ore; consumați în 2 zile sau congelați. Nu conservați la borcan."
+ ],
+ "peach-chutney": [
+  "Chutney de piersici",
+  "400 g piersici fără sâmburi, 60 g ceapă, 60 ml oțet 5%, 40 g zahăr, 5 g ghimbir",
+  "Spălați și tocați fructele; scoateți cotoarele sau sâmburii.|Combinați toate ingredientele și fierbeți la foc mic 25–30 min.|Răciți rapid într-un recipient curat.",
+  "Răciți la ≤4°C în 2 ore; consumați în 2 zile sau congelați. Nu conservați la borcan."
+ ],
+ "canned-tomato-juice": [
+  "Suc de roșii pentru iarnă",
+  "Roșii coapte; la un pint adăugați 1 lingură suc de lămâie îmbuteliat sau ¼ linguriță acid citric; la un quart 2 linguri sau ½ linguriță.",
+  "Spălați, tăiați și zdrobiți roșiile; aduceți la fierbere și fierbeți 5 min.|Treceți prin sită pentru a elimina semințele și cojile, apoi fierbeți din nou sucul.|Acidifiați fiecare borcan, umpleți cu suc fierbinte, lăsând ½ inch spațiu liber.|Procesați în baie de apă clocotită.",
+  "Pint: 35/40/45/50 min; quart: 40/45/50/55 min la 0–1000 / 1001–3000 / 3001–6000 / peste 6000 ft. Nu omiteți acidifierea. Verificați etanșeitatea."
+ ],
+ "canned-grape-juice": [
+  "Suc de struguri pentru iarnă",
+  "Aproximativ 3½ lb struguri copți la un quart suc; apă pentru acoperire și zahăr opțional.",
+  "Spălați, desprindeți boabele, zdrobiți și acoperiți cu apă clocotită; fierbeți 10 min.|Strecurați, răciți la frigider 24–48 ore și decantați sucul limpede.|Îndulciți opțional, aduceți la fierbere și umpleți borcanele fierbinți sterilizate cu ¼ inch spațiu liber.|Procesați în baie de apă clocotită.",
+  "Pint/quart: 5/10/15 min la 0–1000 / 1001–6000 / peste 6000 ft. Verificați etanșeitatea."
+ ],
+ "canned-pickled-beets": [
+  "Sfeclă marinată pentru iarnă",
+  "7 lb sfeclă (diametru 2–2½ inch), 4 căni SUA oțet 5%, 2 căni apă, 2 căni zahăr, 1½ lingurițe sare pentru murături, 2 batoane scorțișoară, 12 cuișoare, opțional 4–6 cepe.",
+  "Fierbeți sfecla 25–30 min, aruncați apa de fierbere; răciți, curățați și feliați la ¼ inch.|Fierbeți oțetul, apa proaspătă, sarea, zahărul și condimentele într-un săculeț.|Adăugați sfecla și ceapa feliată; fierbeți la foc mic 5 min și scoateți săculețul.|Umpleți borcanele cu sfeclă și marinadă, lăsați ½ inch spațiu liber; procesați în apă clocotită.",
+  "Pint/quart: 30/35/40/45 min la 0–1000 / 1001–3000 / 3001–6000 / peste 6000 ft. Nu modificați proporțiile oțetului și apei."
+ ],
+ "canned-rhubarb": [
+  "Rubarbă pentru iarnă",
+  "½ cană SUA zahăr la un quart tije de rubarbă tocate. Aruncați frunzele.",
+  "Spălați tijele curățate și tăiați bucăți de ½–1 inch.|Amestecați cu zahărul până apare sucul.|Aduceți ușor la fierbere și umpleți imediat borcanele fierbinți, lăsând ½ inch spațiu liber.|Puneți capacele și procesați în apă clocotită.",
+  "Pint/quart: 15/20/25 min la 0–1000 / 1001–6000 / peste 6000 ft. Verificați etanșeitatea."
+ ],
+ "canned-whole-grapes": [
+  "Struguri întregi pentru iarnă",
+  "Aproximativ 2 lb struguri tari, insuficient copți, la un quart; sirop slab (5¾ căni SUA apă și 1½ căni zahăr).",
+  "Desprindeți și spălați boabele.|Pregătiți siropul fierbinte.|Opăriți strugurii 30 secunde, scurgeți; umpleți cu struguri și sirop, lăsând 1 inch spațiu liber.|Procesați în apă clocotită.",
+  "Pint/quart: 10/15/15/20 min la 0–1000 / 1001–3000 / 3001–6000 / peste 6000 ft. Numai umplere la cald. Verificați etanșeitatea."
+ ],
+ "raspberry-juice-wine": [
+  "Vin din suc de zmeură",
+  "4 l suc de zmeură pasteurizat fără conservanți; drojdie de vin și nutrient conform instrucțiunilor; zahăr după densimetru.",
+  "Igienizați echipamentul; verificați densitatea și aciditatea, ajustați zahărul dacă este necesar la SG 1,085–1,090; ajustați aciditatea conform sursei.|Adăugați drojdia și nutrientul; montați supapa de fermentare.|Monitorizați densitatea și temperatura specifică drojdiei; transferați sub supapă conform sursei.|După confirmarea finalizării fermentației, trageți de pe sediment și maturați până la limpezire.",
+  "Doar pentru adulți. Adaptare a metodei generale, nu o rețetă testată separat. Nu închideți ermetic fermentația activă; îmbuteliați doar după confirmarea finalizării."
+ ],
+ "blueberry-juice-wine": [
+  "Vin din suc de afine",
+  "4 l suc de afine pasteurizat fără conservanți; drojdie de vin și nutrient conform instrucțiunilor; zahăr după densimetru.",
+  "Igienizați echipamentul; verificați densitatea și aciditatea, ajustați zahărul dacă este necesar la SG 1,085–1,090; ajustați aciditatea conform sursei.|Adăugați drojdia și nutrientul; montați supapa de fermentare.|Monitorizați densitatea și temperatura specifică drojdiei; transferați sub supapă conform sursei.|După confirmarea finalizării fermentației, trageți de pe sediment și maturați până la limpezire.",
+  "Doar pentru adulți. Adaptare a metodei generale, nu o rețetă testată separat. Nu închideți ermetic fermentația activă; îmbuteliați doar după confirmarea finalizării."
+ ],
+ "plum-juice-wine": [
+  "Vin din suc de prune",
+  "4 l suc de prune pasteurizat fără conservanți; drojdie de vin și nutrient conform instrucțiunilor; zahăr după densimetru.",
+  "Igienizați echipamentul; verificați densitatea și aciditatea, ajustați zahărul dacă este necesar la SG 1,085–1,090; ajustați aciditatea conform sursei.|Adăugați drojdia și nutrientul; montați supapa de fermentare.|Monitorizați densitatea și temperatura specifică drojdiei; transferați sub supapă conform sursei.|După confirmarea finalizării fermentației, trageți de pe sediment și maturați până la limpezire.",
+  "Doar pentru adulți. Adaptare a metodei generale, nu o rețetă testată separat. Nu închideți ermetic fermentația activă; îmbuteliați doar după confirmarea finalizării."
+ ],
+ "peach-juice-wine": [
+  "Vin din suc de piersici",
+  "4 l suc de piersici pasteurizat fără conservanți; drojdie de vin și nutrient conform instrucțiunilor; zahăr după densimetru.",
+  "Igienizați echipamentul; verificați densitatea și aciditatea, ajustați zahărul dacă este necesar la SG 1,085–1,090; ajustați aciditatea conform sursei.|Adăugați drojdia și nutrientul; montați supapa de fermentare.|Monitorizați densitatea și temperatura specifică drojdiei; transferați sub supapă conform sursei.|După confirmarea finalizării fermentației, trageți de pe sediment și maturați până la limpezire.",
+  "Doar pentru adulți. Adaptare a metodei generale, nu o rețetă testată separat. Nu închideți ermetic fermentația activă; îmbuteliați doar după confirmarea finalizării."
+ ],
+ "blackberry-juice-wine": [
+  "Vin din suc de mure",
+  "4 l suc de mure pasteurizat fără conservanți; drojdie de vin și nutrient conform instrucțiunilor; zahăr după densimetru.",
+  "Igienizați echipamentul; verificați densitatea și aciditatea, ajustați zahărul dacă este necesar la SG 1,085–1,090; ajustați aciditatea conform sursei.|Adăugați drojdia și nutrientul; montați supapa de fermentare.|Monitorizați densitatea și temperatura specifică drojdiei; transferați sub supapă conform sursei.|După confirmarea finalizării fermentației, trageți de pe sediment și maturați până la limpezire.",
+  "Doar pentru adulți. Adaptare a metodei generale, nu o rețetă testată separat. Nu închideți ermetic fermentația activă; îmbuteliați doar după confirmarea finalizării."
+ ],
+ "kiwi-jam-fridge": [
+  "Gem de kiwi la frigider",
+  "500 g kiwi curățat, 250 g zahăr, 50 ml apă.",
+  "Spălați și tocați fructele sau tijele pregătite.|Combinați cu zahărul și apa.|Fierbeți la foc mic 20–30 min, amestecând, până se îngroașă.|Răciți rapid.",
+  "Păstrați la frigider la ≤4°C maximum 3 zile sau congelați. Nu conservați la borcan."
+ ],
+ "nectarine-jam-fridge": [
+  "Gem de nectarine la frigider",
+  "500 g nectarine fără sâmburi, 250 g zahăr, 50 ml apă.",
+  "Spălați și tocați fructele sau tijele pregătite.|Combinați cu zahărul și apa.|Fierbeți la foc mic 20–30 min, amestecând, până se îngroașă.|Răciți rapid.",
+  "Păstrați la frigider la ≤4°C maximum 3 zile sau congelați. Nu conservați la borcan."
+ ],
+ "lemon-jam-fridge": [
+  "Gem de lămâie la frigider",
+  "500 g pulpă de lămâie fără sâmburi, 250 g zahăr, 50 ml apă.",
+  "Spălați și tocați fructele sau tijele pregătite.|Combinați cu zahărul și apa.|Fierbeți la foc mic 20–30 min, amestecând, până se îngroașă.|Răciți rapid.",
+  "Păstrați la frigider la ≤4°C maximum 3 zile sau congelați. Nu conservați la borcan."
+ ],
+ "strawberry-rhubarb-jam": [
+  "Gem de căpșuni și rubarbă la frigider",
+  "500 g căpșuni și tije de rubarbă (250 g fiecare; aruncați frunzele), 250 g zahăr, 50 ml apă.",
+  "Spălați și tocați fructele sau tijele pregătite.|Combinați cu zahărul și apa.|Fierbeți la foc mic 20–30 min, amestecând, până se îngroașă.|Răciți rapid.",
+  "Păstrați la frigider la ≤4°C maximum 3 zile sau congelați. Nu conservați la borcan."
+ ],
+ "zucchini-relish": [
+  "Relish de dovlecei",
+  "300 g dovlecei, 80 g ceapă, 60 ml oțet 5%, 40 g zahăr, 3 g sare",
+  "Spălați, curățați și tocați fin ingredientele.|Combinați și fierbeți la foc mic 25–30 min, amestecând.|Transferați într-un recipient curat și răciți rapid.",
+  "Păstrați la frigider la ≤4°C maximum 2 zile sau congelați. Nu conservați la borcan."
+ ],
+ "tomato-pepper-sauce": [
+  "Sos de roșii și ardei",
+  "350 g roșii, 150 g ardei dulci, 10 ml ulei, 3 g sare",
+  "Spălați, curățați și tocați fin ingredientele.|Combinați și fierbeți la foc mic 25–30 min, amestecând.|Transferați într-un recipient curat și răciți rapid.",
+  "Păstrați la frigider la ≤4°C maximum 2 zile sau congelați. Nu conservați la borcan."
+ ],
+ "pineapple-chutney": [
+  "Chutney de ananas",
+  "400 g ananas curățat, 60 g ceapă, 60 ml oțet 5%, 40 g zahăr, 5 g ghimbir",
+  "Spălați, curățați și tocați fin ingredientele.|Combinați și fierbeți la foc mic 25–30 min, amestecând.|Transferați într-un recipient curat și răciți rapid.",
+  "Păstrați la frigider la ≤4°C maximum 2 zile sau congelați. Nu conservați la borcan."
+ ],
+ "strawberry-infusion": [
+  "Lichior de căpșuni",
+  "250 g căpșuni fără codițe, 500 ml vodcă alimentară 40%, 30 g zahăr.",
+  "Spălați fructele, feliați sau zdrobiți.|Puneți într-un borcan curat cu vodcă și zahăr.|Țineți la frigider 7 zile, amestecând periodic.|Strecurați într-o sticlă curată.",
+  "Doar pentru adulți. Păstrați la frigider; nu pentru depozitare îndelungată. Concentrația finală de alcool necunoscută."
+ ],
+ "quince-infusion": [
+  "Lichior de gutui",
+  "250 g gutui fără cotor, 500 ml vodcă alimentară 40%, 30 g zahăr.",
+  "Spălați fructele, feliați sau zdrobiți.|Puneți într-un borcan curat cu vodcă și zahăr.|Țineți la frigider 7 zile, amestecând periodic.|Strecurați într-o sticlă curată.",
+  "Doar pentru adulți. Păstrați la frigider; nu pentru depozitare îndelungată. Concentrația finală de alcool necunoscută."
+ ],
+ "cranberry-infusion": [
+  "Lichior de merișoare",
+  "250 g merișoare, 500 ml vodcă alimentară 40%, 30 g zahăr.",
+  "Spălați fructele, feliați sau zdrobiți.|Puneți într-un borcan curat cu vodcă și zahăr.|Țineți la frigider 7 zile, amestecând periodic.|Strecurați într-o sticlă curată.",
+  "Doar pentru adulți. Păstrați la frigider; nu pentru depozitare îndelungată. Concentrația finală de alcool necunoscută."
  ]
 };
