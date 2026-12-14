@@ -3839,5 +3839,485 @@ window.SUNLIGHT_PRESERVE_RECIPES=[
    "Cut cabbage into 2-inch pieces, dip in ½ cup salt dissolved in gallon water, drain; rub with remaining salt and rest 3–6 h.|Rinse 3–4 times and drain 30 min. Cook rice flour in ½ cup water, cool and add seasonings and julienned vegetables.|Mix with cabbage, fill clean vessel two-thirds full; allow gas to escape.|Ferment near 20°C for 1–2 days or refrigerated 3–4 days; verify pH ≤4.6.",
    "Keep refrigerated at ≤4°C; best within 2 weeks. Discard if mold appears. Follow full source method."
   ]
+ },
+ {
+  "cat": 0,
+  "id": "canned-asparagus",
+  "icons": "🌿🫙♨️",
+  "url": "https://nchfp.uga.edu/how/can/pickles/pickled-asparagus/",
+  "uk": [
+   "Маринована спаржа",
+   "10 фунтів (4,54 кг) спаржі, 6 зубчиків часнику, по 4½ американські чашки води та оцту 5%, ½ чашки солі для солінь, 3 ч. л. насіння кропу; 6 малих гострих перців за бажанням.",
+   "Промийте спаржу; обріжте до розміру банки. У 6 гарячих широкогорлих банок 473 мл покладіть по зубчику часнику.|Щільно укладіть спаржу, закип’ятіть решту компонентів, розподіліть гострий перець по банках, залийте гарячим маринадом із зазором 1,3 см.|Видаліть бульбашки, витріть краї, встановіть кришки, обробіть у киплячій воді.",
+   "473 мл: 10/15/20 хв. Висота 0–305 / 306–1829 / понад 1829 м. Перевірте герметичність через 12–24 год; не змінюйте пропорції."
+  ],
+  "ru": [
+   "Маринованная спаржа",
+   "10 фунтов (4,54 кг) спаржи, 6 зубчиков чеснока, по 4½ американской чашки воды и уксуса 5%, ½ чашки соли для солений, 3 ч. л. семян укропа; 6 маленьких острых перцев по желанию.",
+   "Промойте спаржу; обрежьте по размеру банки. В 6 горячих широкогорлых банок 473 мл положите по зубчику чеснока.|Плотно уложите спаржу, вскипятите остальные компоненты, распределите острый перец по банкам, залейте горячим маринадом с зазором 1,3 см.|Удалите пузырьки, вытрите края, установите крышки, обработайте в кипящей воде.",
+   "473 мл: 10/15/20 мин. Высота 0–305 / 306–1829 / выше 1829 м. Проверьте герметичность через 12–24 ч; не меняйте пропорции."
+  ],
+  "en": [
+   "Pickled asparagus",
+   "10 lb asparagus, 6 large garlic cloves, 4½ US cups each water and 5% vinegar, ½ cup canning salt, 3 tsp dill seed; optional 6 small hot peppers.",
+   "Wash and trim spears to fit jars. Add one garlic clove to each of six hot wide-mouth pint jars.|Pack spears, boil remaining ingredients, distribute optional peppers and cover with hot brine leaving ½ inch headspace.|Remove bubbles, wipe rims, apply lids and process in boiling water.",
+   "Pints: 10/15/20 min. Elevation 0–1,000 / 1,001–6,000 / above 6,000 ft. Check seals after 12–24 h; keep proportions unchanged."
+  ]
+ },
+ {
+  "cat": 0,
+  "id": "canned-dilled-green-beans",
+  "icons": "🌱🫙♨️",
+  "url": "https://nchfp.uga.edu/how/pickle/vegetable-pickles/dilled-beans/",
+  "uk": [
+   "Стручкова квасоля з кропом",
+   "1,814 кг зеленої стручкової квасолі, 8–16 суцвіть кропу, ½ чашки солі для солінь, 4 чашки оцту 5%, 4 чашки води; 8 зубчиків часнику та 1 ч. л. пластівців гострого перцю за бажанням.",
+   "Вимийте, обріжте кінці й наріжте стручки по 10 см.|У стерильні банки 473 мл покладіть по 1–2 суцвіття кропу й за бажанням зубчик часнику; укладіть квасолю вертикально.|Закип’ятіть воду, оцет, сіль і пластівці перцю; залийте із зазором 1,3 см, встановіть кришки та обробіть у киплячій воді.",
+   "473 мл: 5/10/15 хв. Висота 0–305 / 306–1829 / понад 1829 м. Перевірте герметичність через 12–24 год; не змінюйте пропорції."
+  ],
+  "ru": [
+   "Стручковая фасоль с укропом",
+   "1,814 кг зелёной стручковой фасоли, 8–16 соцветий укропа, ½ чашки соли для солений, 4 чашки уксуса 5%, 4 чашки воды; 8 зубчиков чеснока и 1 ч. л. хлопьев острого перца по желанию.",
+   "Вымойте, обрежьте концы и нарежьте стручки по 10 см.|В стерильные банки 473 мл положите по 1–2 соцветия укропа и по желанию зубчик чеснока; уложите фасоль вертикально.|Вскипятите воду, уксус, соль и хлопья перца; залейте с зазором 1,3 см, установите крышки и обработайте в кипящей воде.",
+   "473 мл: 5/10/15 мин. Высота 0–305 / 306–1829 / выше 1829 м. Проверьте герметичность через 12–24 ч; не меняйте пропорции."
+  ],
+  "en": [
+   "Pickled green beans with dill",
+   "4 lb green snap beans, 8–16 dill heads, ½ US cup pickling salt, 4 cups 5% vinegar, 4 cups water; optional 8 garlic cloves and 1 tsp hot pepper flakes.",
+   "Wash, trim and cut beans to 4-inch lengths.|Place 1–2 dill heads and optional garlic clove in each sterile pint jar; pack beans upright.|Boil water, vinegar, salt and pepper flakes; add brine leaving ½ inch headspace, apply lids and process in boiling water.",
+   "Pints: 5/10/15 min. Elevation 0–1,000 / 1,001–6,000 / above 6,000 ft. Check seals after 12–24 h; keep proportions unchanged."
+  ]
+ },
+ {
+  "cat": 0,
+  "id": "canned-dilled-yellow-beans",
+  "icons": "🌱🫙♨️",
+  "url": "https://nchfp.uga.edu/how/pickle/vegetable-pickles/dilled-beans/",
+  "uk": [
+   "Жовта стручкова квасоля з кропом",
+   "1,814 кг жовтої стручкової квасолі, 8–16 суцвіть кропу, ½ чашки солі для солінь, 4 чашки оцту 5%, 4 чашки води; 8 зубчиків часнику та 1 ч. л. пластівців гострого перцю за бажанням.",
+   "Вимийте, обріжте кінці й наріжте стручки по 10 см.|У стерильні банки 473 мл покладіть по 1–2 суцвіття кропу й за бажанням зубчик часнику; укладіть квасолю вертикально.|Закип’ятіть воду, оцет, сіль і пластівці перцю; залийте із зазором 1,3 см, встановіть кришки та обробіть у киплячій воді.",
+   "473 мл: 5/10/15 хв. Висота 0–305 / 306–1829 / понад 1829 м. Перевірте герметичність через 12–24 год; не змінюйте пропорції."
+  ],
+  "ru": [
+   "Жёлтая стручковая фасоль с укропом",
+   "1,814 кг жёлтой стручковой фасоли, 8–16 соцветий укропа, ½ чашки соли для солений, 4 чашки уксуса 5%, 4 чашки воды; 8 зубчиков чеснока и 1 ч. л. хлопьев острого перца по желанию.",
+   "Вымойте, обрежьте концы и нарежьте стручки по 10 см.|В стерильные банки 473 мл положите по 1–2 соцветия укропа и по желанию зубчик чеснока; уложите фасоль вертикально.|Вскипятите воду, уксус, соль и хлопья перца; залейте с зазором 1,3 см, установите крышки и обработайте в кипящей воде.",
+   "473 мл: 5/10/15 мин. Высота 0–305 / 306–1829 / выше 1829 м. Проверьте герметичность через 12–24 ч; не меняйте пропорции."
+  ],
+  "en": [
+   "Pickled yellow wax beans with dill",
+   "4 lb yellow snap beans, 8–16 dill heads, ½ US cup pickling salt, 4 cups 5% vinegar, 4 cups water; optional 8 garlic cloves and 1 tsp hot pepper flakes.",
+   "Wash, trim and cut beans to 4-inch lengths.|Place 1–2 dill heads and optional garlic clove in each sterile pint jar; pack beans upright.|Boil water, vinegar, salt and pepper flakes; add brine leaving ½ inch headspace, apply lids and process in boiling water.",
+   "Pints: 5/10/15 min. Elevation 0–1,000 / 1,001–6,000 / above 6,000 ft. Check seals after 12–24 h; keep proportions unchanged."
+  ]
+ },
+ {
+  "cat": 0,
+  "id": "canned-mixed-pickled-vegetables",
+  "icons": "🥒🥕♨️🫙",
+  "url": "https://nchfp.uga.edu/how/can/pickled-and-fermented/pickled-mixed-vegetables/",
+  "uk": [
+   "Мариноване овочеве асорті",
+   "1,814 кг огірків, 907 г дрібної цибулі, 4 чашки селери, по 2 чашки моркви, червоного перцю та цвітної капусти; 5 чашок оцту 5%, ¼ чашки готової гірчиці, ½ чашки солі, 3½ чашки цукру, 3 ст. л. насіння селери, 2 ст. л. гірчиці, по ½ ч. л. гвоздики й куркуми.",
+   "Підготуйте овочі за розмірами з джерела, змішайте та покрийте льодом на 3–4 год у холодильнику.|Закип’ятіть оцет, гірчицю, сіль, цукор та прянощі; злийте воду з овочів, додайте їх до маринаду та повільно доведіть до кипіння.|Відокремте овочі, збережіть маринад. Наповніть стерильні банки 473 мл або чисті 946 мл овочами й маринадом із зазором 1,3 см.|Встановіть кришки й обробіть у киплячій воді.",
+   "473 мл: 5/10/15 хв; 946 мл: 10/15/20 хв. Висота 0–305 / 306–1829 / понад 1829 м. Перевірте герметичність через 12–24 год; не змінюйте пропорції."
+  ],
+  "ru": [
+   "Маринованное овощное ассорти",
+   "1,814 кг огурцов, 907 г мелкого лука, 4 чашки сельдерея, по 2 чашки моркови, красного перца и цветной капусты; 5 чашек уксуса 5%, ¼ чашки готовой горчицы, ½ чашки соли, 3½ чашки сахара, 3 ст. л. семян сельдерея, 2 ст. л. горчицы, по ½ ч. л. гвоздики и куркумы.",
+   "Подготовьте овощи по размерам из источника, смешайте и покройте льдом на 3–4 ч в холодильнике.|Вскипятите уксус, горчицу, соль, сахар и специи; слейте воду с овощей, добавьте их в маринад и медленно доведите до кипения.|Отделите овощи, сохраните маринад. Наполните стерильные банки 473 мл или чистые 946 мл овощами и маринадом с зазором 1,3 см.|Установите крышки и обработайте в кипящей воде.",
+   "473 мл: 5/10/15 мин; 946 мл: 10/15/20 мин. Высота 0–305 / 306–1829 / выше 1829 м. Проверьте герметичность через 12–24 ч; не меняйте пропорции."
+  ],
+  "en": [
+   "Canned mixed pickled vegetables",
+   "4 lb cucumbers, 2 lb small onions, 4 US cups celery, 2 cups each carrots, red peppers and cauliflower; 5 cups 5% vinegar, ¼ cup prepared mustard, ½ cup pickling salt, 3½ cups sugar, 3 tbsp celery seed, 2 tbsp mustard seed, ½ tsp each cloves and turmeric.",
+   "Prepare vegetables to source dimensions, combine and chill covered in ice for 3–4 h.|Boil vinegar, mustard, salt, sugar and spices; drain vegetables, add to brine and slowly return to boil.|Separate vegetables and reserve brine. Pack sterile pints or clean quarts with solids and liquid leaving ½ inch headspace.|Apply lids and process in boiling water.",
+   "Pints: 5/10/15 min; quarts: 10/15/20 min. Elevation 0–1,000 / 1,001–6,000 / above 6,000 ft. Check seals after 12–24 h; keep proportions unchanged."
+  ]
+ },
+ {
+  "cat": 0,
+  "id": "canned-three-bean-salad",
+  "icons": "🫘🥣♨️🫙",
+  "url": "https://nchfp.uga.edu/how/pickle/relishes-salads/pickled-three-bean-salad/",
+  "uk": [
+   "Салат із трьох видів квасолі",
+   "1½ чашки бланшованої стручкової квасолі, 1½ чашки консервованої червоної квасолі, 1 чашка консервованого нуту (без рідини), по ½ чашки цибулі, селери, зеленого перцю й оцту 5%, ¼ чашки бутильованого лимонного соку, ¾ чашки цукру, ¼ чашки олії, ½ ч. л. солі, 1¼ чашки води.",
+   "Наріжте стручки по 2,5–5 см, бланшуйте 3 хв і охолодіть; промийте червону квасолю, злийте рідину.|Закип’ятіть оцет, лимонний сік, цукор та воду, зніміть з вогню, додайте олію і сіль.|Додайте овочі, квасолю та нут, доведіть до слабкого кипіння; маринуйте 12–14 год у холодильнику, потім закип’ятіть.|Наповніть чисті банки овочами та гарячою рідиною із зазором 1,3 см; обробіть у киплячій воді.",
+   "237 або 473 мл: 15/20/25 хв. Висота 0–305 / 306–1829 / понад 1829 м. Перевірте герметичність через 12–24 год; не змінюйте пропорції."
+  ],
+  "ru": [
+   "Салат из трёх видов фасоли",
+   "1½ чашки бланшированной стручковой фасоли, 1½ чашки консервированной красной фасоли, 1 чашка консервированного нута (без жидкости), по ½ чашки лука, сельдерея, зелёного перца и уксуса 5%, ¼ чашки бутилированного лимонного сока, ¾ чашки сахара, ¼ чашки масла, ½ ч. л. соли, 1¼ чашки воды.",
+   "Нарежьте стручки по 2,5–5 см, бланшируйте 3 мин и охладите; промойте красную фасоль, слейте жидкость.|Вскипятите уксус, лимонный сок, сахар и воду, снимите с огня, добавьте масло и соль.|Добавьте овощи, фасоль и нут, доведите до слабого кипения; маринуйте 12–14 ч в холодильнике, затем вскипятите.|Наполните чистые банки овощами и горячей жидкостью с зазором 1,3 см; обработайте в кипящей воде.",
+   "237 или 473 мл: 15/20/25 мин. Высота 0–305 / 306–1829 / выше 1829 м. Проверьте герметичность через 12–24 ч; не меняйте пропорции."
+  ],
+  "en": [
+   "Pickled three-bean salad",
+   "1½ US cups blanched snap beans, 1½ cups drained canned kidney beans, 1 cup drained canned chickpeas, ½ cup each onion, celery, green pepper and 5% vinegar, ¼ cup bottled lemon juice, ¾ cup sugar, ¼ cup oil, ½ tsp pickling salt, 1¼ cups water.",
+   "Cut snap beans into 1–2 inch pieces, blanch 3 min and cool; rinse and drain kidney beans.|Boil vinegar, lemon juice, sugar and water; remove from heat and mix in oil and salt.|Add vegetables and beans, bring to simmer; refrigerate to marinate 12–14 h, then bring to boil.|Pack clean jars with solids and hot liquid leaving ½ inch headspace; process in boiling water.",
+   "Half-pints or pints: 15/20/25 min. Elevation 0–1,000 / 1,001–6,000 / above 6,000 ft. Check seals after 12–24 h; keep proportions unchanged."
+  ]
+ },
+ {
+  "cat": 1,
+  "id": "crock-cabbage-caraway",
+  "icons": "🥬🧂🫙⏳",
+  "url": "https://extension.umn.edu/food/preparing/cooking-at-home/food-preservation/fermentation",
+  "uk": [
+   "Капуста з кмином у діжці",
+   "500 г капусти, 1 ч. л. кмину; 2 американські ч. л. солі для солінь, гніт, гідрозатвор, pH-метр.",
+   "Промийте овочі, дрібно нашаткуйте або натріть; додайте сіль і прянощі, якщо передбачено.|Перемішайте до появи соку, щільно укладіть у чисту харчову ємність.|Притисніть гнітом; рівень розсолу на 2,5–5 см вище овочів. За потреби долийте 2% розсіл (20 г солі на 1 л води).|Встановіть гідрозатвор, тримайте в темряві при 20–22 °C; контролюйте pH і занурення. Готовність орієнтовно 3–4 тижні: pH ≤4,6 та відсутність бульбашок.",
+   "Адаптація загальної методики UMN, не окрема випробувана рецептура. Зберігайте при ≤4 °C. Не закатувати. За плісняви, слизу або гнильного запаху викиньте."
+  ],
+  "ru": [
+   "Капуста с тмином в кадке",
+   "500 г капусты, 1 ч. л. тмина; 2 американские ч. л. соли для солений, гнёт, гидрозатвор, pH-метр.",
+   "Промойте овощи, мелко нашинкуйте или натрите; добавьте соль и пряности, если предусмотрены.|Перемешайте до появления сока, плотно уложите в чистую пищевую ёмкость.|Прижмите гнётом; уровень рассола на 2,5–5 см выше овощей. При необходимости долейте 2% рассол (20 г соли на 1 л воды).|Установите гидрозатвор, держите в темноте при 20–22 °C; контролируйте pH и погружение. Готовность примерно 3–4 недели: pH ≤4,6 и отсутствие пузырьков.",
+   "Адаптация общей методики UMN, не отдельная испытанная рецептура. Храните при ≤4 °C. Не закатывать. При плесени, слизи или гнилостном запахе выбросьте."
+  ],
+  "en": [
+   "Crock cabbage with caraway",
+   "500 g cabbage, 1 tsp caraway; 2 US tsp pickling salt, weight, airlock and pH meter.",
+   "Wash and finely shred or grate vegetables; add salt and any listed spices.|Massage until juice appears, pack tightly in clean food-grade vessel.|Weigh down under 1–2 inches of brine; add 2% brine (20 g salt per L water) if necessary.|Fit airlock and hold dark at 20–22°C, checking pH and submersion. Typically 3–4 weeks: finish only at pH ≤4.6 with bubbling stopped.",
+   "Adaptation of general UMN guidance, not separately tested. Refrigerate at ≤4°C; do not can. Discard moldy, slimy or putrid batches."
+  ]
+ },
+ {
+  "cat": 1,
+  "id": "crock-cabbage-dill",
+  "icons": "🥬🧂🫙⏳",
+  "url": "https://extension.umn.edu/food/preparing/cooking-at-home/food-preservation/fermentation",
+  "uk": [
+   "Капуста з кропом у діжці",
+   "500 г капусти, 1 ч. л. насіння кропу; 2 американські ч. л. солі для солінь, гніт, гідрозатвор, pH-метр.",
+   "Промийте овочі, дрібно нашаткуйте або натріть; додайте сіль і прянощі, якщо передбачено.|Перемішайте до появи соку, щільно укладіть у чисту харчову ємність.|Притисніть гнітом; рівень розсолу на 2,5–5 см вище овочів. За потреби долийте 2% розсіл (20 г солі на 1 л води).|Встановіть гідрозатвор, тримайте в темряві при 20–22 °C; контролюйте pH і занурення. Готовність орієнтовно 3–4 тижні: pH ≤4,6 та відсутність бульбашок.",
+   "Адаптація загальної методики UMN, не окрема випробувана рецептура. Зберігайте при ≤4 °C. Не закатувати. За плісняви, слизу або гнильного запаху викиньте."
+  ],
+  "ru": [
+   "Капуста с укропом в кадке",
+   "500 г капусты, 1 ч. л. семян укропа; 2 американские ч. л. соли для солений, гнёт, гидрозатвор, pH-метр.",
+   "Промойте овощи, мелко нашинкуйте или натрите; добавьте соль и пряности, если предусмотрены.|Перемешайте до появления сока, плотно уложите в чистую пищевую ёмкость.|Прижмите гнётом; уровень рассола на 2,5–5 см выше овощей. При необходимости долейте 2% рассол (20 г соли на 1 л воды).|Установите гидрозатвор, держите в темноте при 20–22 °C; контролируйте pH и погружение. Готовность примерно 3–4 недели: pH ≤4,6 и отсутствие пузырьков.",
+   "Адаптация общей методики UMN, не отдельная испытанная рецептура. Храните при ≤4 °C. Не закатывать. При плесени, слизи или гнилостном запахе выбросьте."
+  ],
+  "en": [
+   "Crock cabbage with dill",
+   "500 g cabbage, 1 tsp dill seed; 2 US tsp pickling salt, weight, airlock and pH meter.",
+   "Wash and finely shred or grate vegetables; add salt and any listed spices.|Massage until juice appears, pack tightly in clean food-grade vessel.|Weigh down under 1–2 inches of brine; add 2% brine (20 g salt per L water) if necessary.|Fit airlock and hold dark at 20–22°C, checking pH and submersion. Typically 3–4 weeks: finish only at pH ≤4.6 with bubbling stopped.",
+   "Adaptation of general UMN guidance, not separately tested. Refrigerate at ≤4°C; do not can. Discard moldy, slimy or putrid batches."
+  ]
+ },
+ {
+  "cat": 1,
+  "id": "crock-cabbage-juniper",
+  "icons": "🥬🧂🫙⏳",
+  "url": "https://extension.umn.edu/food/preparing/cooking-at-home/food-preservation/fermentation",
+  "uk": [
+   "Капуста з ялівцем у діжці",
+   "500 г капусти, 3 харчові ягоди ялівцю; 2 американські ч. л. солі для солінь, гніт, гідрозатвор, pH-метр.",
+   "Промийте овочі, дрібно нашаткуйте або натріть; додайте сіль і прянощі, якщо передбачено.|Перемішайте до появи соку, щільно укладіть у чисту харчову ємність.|Притисніть гнітом; рівень розсолу на 2,5–5 см вище овочів. За потреби долийте 2% розсіл (20 г солі на 1 л води).|Встановіть гідрозатвор, тримайте в темряві при 20–22 °C; контролюйте pH і занурення. Готовність орієнтовно 3–4 тижні: pH ≤4,6 та відсутність бульбашок.",
+   "Адаптація загальної методики UMN, не окрема випробувана рецептура. Зберігайте при ≤4 °C. Не закатувати. За плісняви, слизу або гнильного запаху викиньте."
+  ],
+  "ru": [
+   "Капуста с можжевельником в кадке",
+   "500 г капусты, 3 пищевые ягоды можжевельника; 2 американские ч. л. соли для солений, гнёт, гидрозатвор, pH-метр.",
+   "Промойте овощи, мелко нашинкуйте или натрите; добавьте соль и пряности, если предусмотрены.|Перемешайте до появления сока, плотно уложите в чистую пищевую ёмкость.|Прижмите гнётом; уровень рассола на 2,5–5 см выше овощей. При необходимости долейте 2% рассол (20 г соли на 1 л воды).|Установите гидрозатвор, держите в темноте при 20–22 °C; контролируйте pH и погружение. Готовность примерно 3–4 недели: pH ≤4,6 и отсутствие пузырьков.",
+   "Адаптация общей методики UMN, не отдельная испытанная рецептура. Храните при ≤4 °C. Не закатывать. При плесени, слизи или гнилостном запахе выбросьте."
+  ],
+  "en": [
+   "Crock cabbage with juniper",
+   "500 g cabbage, 3 culinary juniper berries; 2 US tsp pickling salt, weight, airlock and pH meter.",
+   "Wash and finely shred or grate vegetables; add salt and any listed spices.|Massage until juice appears, pack tightly in clean food-grade vessel.|Weigh down under 1–2 inches of brine; add 2% brine (20 g salt per L water) if necessary.|Fit airlock and hold dark at 20–22°C, checking pH and submersion. Typically 3–4 weeks: finish only at pH ≤4.6 with bubbling stopped.",
+   "Adaptation of general UMN guidance, not separately tested. Refrigerate at ≤4°C; do not can. Discard moldy, slimy or putrid batches."
+  ]
+ },
+ {
+  "cat": 1,
+  "id": "crock-cabbage-mustard",
+  "icons": "🥬🧂🫙⏳",
+  "url": "https://extension.umn.edu/food/preparing/cooking-at-home/food-preservation/fermentation",
+  "uk": [
+   "Капуста з гірчицею у діжці",
+   "500 г капусти, 1 ч. л. насіння гірчиці; 2 американські ч. л. солі для солінь, гніт, гідрозатвор, pH-метр.",
+   "Промийте овочі, дрібно нашаткуйте або натріть; додайте сіль і прянощі, якщо передбачено.|Перемішайте до появи соку, щільно укладіть у чисту харчову ємність.|Притисніть гнітом; рівень розсолу на 2,5–5 см вище овочів. За потреби долийте 2% розсіл (20 г солі на 1 л води).|Встановіть гідрозатвор, тримайте в темряві при 20–22 °C; контролюйте pH і занурення. Готовність орієнтовно 3–4 тижні: pH ≤4,6 та відсутність бульбашок.",
+   "Адаптація загальної методики UMN, не окрема випробувана рецептура. Зберігайте при ≤4 °C. Не закатувати. За плісняви, слизу або гнильного запаху викиньте."
+  ],
+  "ru": [
+   "Капуста с горчицей в кадке",
+   "500 г капусты, 1 ч. л. семян горчицы; 2 американские ч. л. соли для солений, гнёт, гидрозатвор, pH-метр.",
+   "Промойте овощи, мелко нашинкуйте или натрите; добавьте соль и пряности, если предусмотрены.|Перемешайте до появления сока, плотно уложите в чистую пищевую ёмкость.|Прижмите гнётом; уровень рассола на 2,5–5 см выше овощей. При необходимости долейте 2% рассол (20 г соли на 1 л воды).|Установите гидрозатвор, держите в темноте при 20–22 °C; контролируйте pH и погружение. Готовность примерно 3–4 недели: pH ≤4,6 и отсутствие пузырьков.",
+   "Адаптация общей методики UMN, не отдельная испытанная рецептура. Храните при ≤4 °C. Не закатывать. При плесени, слизи или гнилостном запахе выбросьте."
+  ],
+  "en": [
+   "Crock cabbage with mustard",
+   "500 g cabbage, 1 tsp mustard seed; 2 US tsp pickling salt, weight, airlock and pH meter.",
+   "Wash and finely shred or grate vegetables; add salt and any listed spices.|Massage until juice appears, pack tightly in clean food-grade vessel.|Weigh down under 1–2 inches of brine; add 2% brine (20 g salt per L water) if necessary.|Fit airlock and hold dark at 20–22°C, checking pH and submersion. Typically 3–4 weeks: finish only at pH ≤4.6 with bubbling stopped.",
+   "Adaptation of general UMN guidance, not separately tested. Refrigerate at ≤4°C; do not can. Discard moldy, slimy or putrid batches."
+  ]
+ },
+ {
+  "cat": 1,
+  "id": "crock-cabbage-coriander",
+  "icons": "🥬🧂🫙⏳",
+  "url": "https://extension.umn.edu/food/preparing/cooking-at-home/food-preservation/fermentation",
+  "uk": [
+   "Капуста з коріандром у діжці",
+   "500 г капусти, 1 ч. л. насіння коріандру; 2 американські ч. л. солі для солінь, гніт, гідрозатвор, pH-метр.",
+   "Промийте овочі, дрібно нашаткуйте або натріть; додайте сіль і прянощі, якщо передбачено.|Перемішайте до появи соку, щільно укладіть у чисту харчову ємність.|Притисніть гнітом; рівень розсолу на 2,5–5 см вище овочів. За потреби долийте 2% розсіл (20 г солі на 1 л води).|Встановіть гідрозатвор, тримайте в темряві при 20–22 °C; контролюйте pH і занурення. Готовність орієнтовно 3–4 тижні: pH ≤4,6 та відсутність бульбашок.",
+   "Адаптація загальної методики UMN, не окрема випробувана рецептура. Зберігайте при ≤4 °C. Не закатувати. За плісняви, слизу або гнильного запаху викиньте."
+  ],
+  "ru": [
+   "Капуста с кориандром в кадке",
+   "500 г капусты, 1 ч. л. семян кориандра; 2 американские ч. л. соли для солений, гнёт, гидрозатвор, pH-метр.",
+   "Промойте овощи, мелко нашинкуйте или натрите; добавьте соль и пряности, если предусмотрены.|Перемешайте до появления сока, плотно уложите в чистую пищевую ёмкость.|Прижмите гнётом; уровень рассола на 2,5–5 см выше овощей. При необходимости долейте 2% рассол (20 г соли на 1 л воды).|Установите гидрозатвор, держите в темноте при 20–22 °C; контролируйте pH и погружение. Готовность примерно 3–4 недели: pH ≤4,6 и отсутствие пузырьков.",
+   "Адаптация общей методики UMN, не отдельная испытанная рецептура. Храните при ≤4 °C. Не закатывать. При плесени, слизи или гнилостном запахе выбросьте."
+  ],
+  "en": [
+   "Crock cabbage with coriander",
+   "500 g cabbage, 1 tsp coriander seed; 2 US tsp pickling salt, weight, airlock and pH meter.",
+   "Wash and finely shred or grate vegetables; add salt and any listed spices.|Massage until juice appears, pack tightly in clean food-grade vessel.|Weigh down under 1–2 inches of brine; add 2% brine (20 g salt per L water) if necessary.|Fit airlock and hold dark at 20–22°C, checking pH and submersion. Typically 3–4 weeks: finish only at pH ≤4.6 with bubbling stopped.",
+   "Adaptation of general UMN guidance, not separately tested. Refrigerate at ≤4°C; do not can. Discard moldy, slimy or putrid batches."
+  ]
+ },
+ {
+  "cat": 3,
+  "id": "fermented-kohlrabi-carrot",
+  "icons": "🥬🧂🫙⏳",
+  "url": "https://extension.umn.edu/food/preparing/cooking-at-home/food-preservation/fermentation",
+  "uk": [
+   "Квашені кольрабі та морква",
+   "300 г кольрабі, 200 г моркви; 2 американські ч. л. солі для солінь, гніт, гідрозатвор, pH-метр.",
+   "Промийте овочі, дрібно нашаткуйте або натріть; додайте сіль і прянощі, якщо передбачено.|Перемішайте до появи соку, щільно укладіть у чисту харчову ємність.|Притисніть гнітом; рівень розсолу на 2,5–5 см вище овочів. За потреби долийте 2% розсіл (20 г солі на 1 л води).|Встановіть гідрозатвор, тримайте в темряві при 20–22 °C; контролюйте pH і занурення. Готовність орієнтовно 3–4 тижні: pH ≤4,6 та відсутність бульбашок.",
+   "Адаптація загальної методики UMN, не окрема випробувана рецептура. Зберігайте при ≤4 °C. Не закатувати. За плісняви, слизу або гнильного запаху викиньте."
+  ],
+  "ru": [
+   "Квашеные кольраби и морковь",
+   "300 г кольраби, 200 г моркови; 2 американские ч. л. соли для солений, гнёт, гидрозатвор, pH-метр.",
+   "Промойте овощи, мелко нашинкуйте или натрите; добавьте соль и пряности, если предусмотрены.|Перемешайте до появления сока, плотно уложите в чистую пищевую ёмкость.|Прижмите гнётом; уровень рассола на 2,5–5 см выше овощей. При необходимости долейте 2% рассол (20 г соли на 1 л воды).|Установите гидрозатвор, держите в темноте при 20–22 °C; контролируйте pH и погружение. Готовность примерно 3–4 недели: pH ≤4,6 и отсутствие пузырьков.",
+   "Адаптация общей методики UMN, не отдельная испытанная рецептура. Храните при ≤4 °C. Не закатывать. При плесени, слизи или гнилостном запахе выбросьте."
+  ],
+  "en": [
+   "Fermented kohlrabi and carrot",
+   "300 g kohlrabi, 200 g carrots; 2 US tsp pickling salt, weight, airlock and pH meter.",
+   "Wash and finely shred or grate vegetables; add salt and any listed spices.|Massage until juice appears, pack tightly in clean food-grade vessel.|Weigh down under 1–2 inches of brine; add 2% brine (20 g salt per L water) if necessary.|Fit airlock and hold dark at 20–22°C, checking pH and submersion. Typically 3–4 weeks: finish only at pH ≤4.6 with bubbling stopped.",
+   "Adaptation of general UMN guidance, not separately tested. Refrigerate at ≤4°C; do not can. Discard moldy, slimy or putrid batches."
+  ]
+ },
+ {
+  "cat": 3,
+  "id": "fermented-red-cabbage-beet",
+  "icons": "🥬🧂🫙⏳",
+  "url": "https://extension.umn.edu/food/preparing/cooking-at-home/food-preservation/fermentation",
+  "uk": [
+   "Квашена червона капуста з буряком",
+   "450 г червоної капусти, 50 г буряка; 2 американські ч. л. солі для солінь, гніт, гідрозатвор, pH-метр.",
+   "Промийте овочі, дрібно нашаткуйте або натріть; додайте сіль і прянощі, якщо передбачено.|Перемішайте до появи соку, щільно укладіть у чисту харчову ємність.|Притисніть гнітом; рівень розсолу на 2,5–5 см вище овочів. За потреби долийте 2% розсіл (20 г солі на 1 л води).|Встановіть гідрозатвор, тримайте в темряві при 20–22 °C; контролюйте pH і занурення. Готовність орієнтовно 3–4 тижні: pH ≤4,6 та відсутність бульбашок.",
+   "Адаптація загальної методики UMN, не окрема випробувана рецептура. Зберігайте при ≤4 °C. Не закатувати. За плісняви, слизу або гнильного запаху викиньте."
+  ],
+  "ru": [
+   "Квашеная красная капуста со свёклой",
+   "450 г красной капусты, 50 г свёклы; 2 американские ч. л. соли для солений, гнёт, гидрозатвор, pH-метр.",
+   "Промойте овощи, мелко нашинкуйте или натрите; добавьте соль и пряности, если предусмотрены.|Перемешайте до появления сока, плотно уложите в чистую пищевую ёмкость.|Прижмите гнётом; уровень рассола на 2,5–5 см выше овощей. При необходимости долейте 2% рассол (20 г соли на 1 л воды).|Установите гидрозатвор, держите в темноте при 20–22 °C; контролируйте pH и погружение. Готовность примерно 3–4 недели: pH ≤4,6 и отсутствие пузырьков.",
+   "Адаптация общей методики UMN, не отдельная испытанная рецептура. Храните при ≤4 °C. Не закатывать. При плесени, слизи или гнилостном запахе выбросьте."
+  ],
+  "en": [
+   "Fermented red cabbage and beet",
+   "450 g red cabbage, 50 g beet; 2 US tsp pickling salt, weight, airlock and pH meter.",
+   "Wash and finely shred or grate vegetables; add salt and any listed spices.|Massage until juice appears, pack tightly in clean food-grade vessel.|Weigh down under 1–2 inches of brine; add 2% brine (20 g salt per L water) if necessary.|Fit airlock and hold dark at 20–22°C, checking pH and submersion. Typically 3–4 weeks: finish only at pH ≤4.6 with bubbling stopped.",
+   "Adaptation of general UMN guidance, not separately tested. Refrigerate at ≤4°C; do not can. Discard moldy, slimy or putrid batches."
+  ]
+ },
+ {
+  "cat": 3,
+  "id": "fermented-carrot-ginger",
+  "icons": "🥬🧂🫙⏳",
+  "url": "https://extension.umn.edu/food/preparing/cooking-at-home/food-preservation/fermentation",
+  "uk": [
+   "Квашена морква з імбиром",
+   "495 г моркви, 5 г імбиру; 2 американські ч. л. солі для солінь, гніт, гідрозатвор, pH-метр.",
+   "Промийте овочі, дрібно нашаткуйте або натріть; додайте сіль і прянощі, якщо передбачено.|Перемішайте до появи соку, щільно укладіть у чисту харчову ємність.|Притисніть гнітом; рівень розсолу на 2,5–5 см вище овочів. За потреби долийте 2% розсіл (20 г солі на 1 л води).|Встановіть гідрозатвор, тримайте в темряві при 20–22 °C; контролюйте pH і занурення. Готовність орієнтовно 3–4 тижні: pH ≤4,6 та відсутність бульбашок.",
+   "Адаптація загальної методики UMN, не окрема випробувана рецептура. Зберігайте при ≤4 °C. Не закатувати. За плісняви, слизу або гнильного запаху викиньте."
+  ],
+  "ru": [
+   "Квашеная морковь с имбирём",
+   "495 г моркови, 5 г имбиря; 2 американские ч. л. соли для солений, гнёт, гидрозатвор, pH-метр.",
+   "Промойте овощи, мелко нашинкуйте или натрите; добавьте соль и пряности, если предусмотрены.|Перемешайте до появления сока, плотно уложите в чистую пищевую ёмкость.|Прижмите гнётом; уровень рассола на 2,5–5 см выше овощей. При необходимости долейте 2% рассол (20 г соли на 1 л воды).|Установите гидрозатвор, держите в темноте при 20–22 °C; контролируйте pH и погружение. Готовность примерно 3–4 недели: pH ≤4,6 и отсутствие пузырьков.",
+   "Адаптация общей методики UMN, не отдельная испытанная рецептура. Храните при ≤4 °C. Не закатывать. При плесени, слизи или гнилостном запахе выбросьте."
+  ],
+  "en": [
+   "Fermented carrot and ginger",
+   "495 g carrots, 5 g ginger; 2 US tsp pickling salt, weight, airlock and pH meter.",
+   "Wash and finely shred or grate vegetables; add salt and any listed spices.|Massage until juice appears, pack tightly in clean food-grade vessel.|Weigh down under 1–2 inches of brine; add 2% brine (20 g salt per L water) if necessary.|Fit airlock and hold dark at 20–22°C, checking pH and submersion. Typically 3–4 weeks: finish only at pH ≤4.6 with bubbling stopped.",
+   "Adaptation of general UMN guidance, not separately tested. Refrigerate at ≤4°C; do not can. Discard moldy, slimy or putrid batches."
+  ]
+ },
+ {
+  "cat": 3,
+  "id": "fermented-cabbage-radish",
+  "icons": "🥬🧂🫙⏳",
+  "url": "https://extension.umn.edu/food/preparing/cooking-at-home/food-preservation/fermentation",
+  "uk": [
+   "Квашена капуста з редисом",
+   "400 г капусти, 100 г редису; 2 американські ч. л. солі для солінь, гніт, гідрозатвор, pH-метр.",
+   "Промийте овочі, дрібно нашаткуйте або натріть; додайте сіль і прянощі, якщо передбачено.|Перемішайте до появи соку, щільно укладіть у чисту харчову ємність.|Притисніть гнітом; рівень розсолу на 2,5–5 см вище овочів. За потреби долийте 2% розсіл (20 г солі на 1 л води).|Встановіть гідрозатвор, тримайте в темряві при 20–22 °C; контролюйте pH і занурення. Готовність орієнтовно 3–4 тижні: pH ≤4,6 та відсутність бульбашок.",
+   "Адаптація загальної методики UMN, не окрема випробувана рецептура. Зберігайте при ≤4 °C. Не закатувати. За плісняви, слизу або гнильного запаху викиньте."
+  ],
+  "ru": [
+   "Квашеная капуста с редисом",
+   "400 г капусты, 100 г редиса; 2 американские ч. л. соли для солений, гнёт, гидрозатвор, pH-метр.",
+   "Промойте овощи, мелко нашинкуйте или натрите; добавьте соль и пряности, если предусмотрены.|Перемешайте до появления сока, плотно уложите в чистую пищевую ёмкость.|Прижмите гнётом; уровень рассола на 2,5–5 см выше овощей. При необходимости долейте 2% рассол (20 г соли на 1 л воды).|Установите гидрозатвор, держите в темноте при 20–22 °C; контролируйте pH и погружение. Готовность примерно 3–4 недели: pH ≤4,6 и отсутствие пузырьков.",
+   "Адаптация общей методики UMN, не отдельная испытанная рецептура. Храните при ≤4 °C. Не закатывать. При плесени, слизи или гнилостном запахе выбросьте."
+  ],
+  "en": [
+   "Fermented cabbage and radish",
+   "400 g cabbage, 100 g radishes; 2 US tsp pickling salt, weight, airlock and pH meter.",
+   "Wash and finely shred or grate vegetables; add salt and any listed spices.|Massage until juice appears, pack tightly in clean food-grade vessel.|Weigh down under 1–2 inches of brine; add 2% brine (20 g salt per L water) if necessary.|Fit airlock and hold dark at 20–22°C, checking pH and submersion. Typically 3–4 weeks: finish only at pH ≤4.6 with bubbling stopped.",
+   "Adaptation of general UMN guidance, not separately tested. Refrigerate at ≤4°C; do not can. Discard moldy, slimy or putrid batches."
+  ]
+ },
+ {
+  "cat": 6,
+  "id": "redcurrant-juice-wine",
+  "icons": "🍇🧃🫧🍷",
+  "url": "https://www.ndsu.edu/agriculture/extension/publications/garden-or-orchard-table-getting-started-home-winemaking",
+  "uk": [
+   "Вино з соку червоної смородини",
+   "4 л пастеризованого червоносмородинового соку без консервантів, винні дріжджі та живлення за інструкцією, цукор за ареометром.",
+   "Продезінфікуйте обладнання. Перевірте кислотність і початкову щільність, скоригуйте за методикою джерела; орієнтир SG 1,085–1,090.|Внесіть дріжджі та живлення, встановіть гідрозатвор.|Контролюйте щільність і температуру за інструкцією дріжджів; перелийте за методикою джерела.|Після підтвердження завершення бродіння зніміть з осаду, витримайте до прозорості.",
+   "18+. Адаптація загальної технології, не окрема випробувана рецептура. Розливайте лише після підтвердження завершення бродіння; не герметизуйте активне бродіння."
+  ],
+  "ru": [
+   "Вино из сока красной смородины",
+   "4 л пастеризованного красносмородинового сока без консервантов, винные дрожжи и питание по инструкции, сахар по ареометру.",
+   "Продезинфицируйте оборудование. Проверьте кислотность и начальную плотность, скорректируйте по методике источника; ориентир SG 1,085–1,090.|Внесите дрожжи и питание, установите гидрозатвор.|Контролируйте плотность и температуру по инструкции дрожжей; перелейте по методике источника.|После подтверждения окончания брожения снимите с осадка, выдержите до прозрачности.",
+   "18+. Адаптация общей технологии, не отдельная испытанная рецептура. Разливайте только после подтверждения окончания брожения; не герметизируйте активное брожение."
+  ],
+  "en": [
+   "Redcurrant juice wine",
+   "4 L pasteurized preservative-free redcurrant juice, wine yeast and nutrient as directed, sugar adjusted by hydrometer.",
+   "Sanitize equipment. Check acidity and gravity and adjust per reference; target SG 1.085–1.090.|Add yeast and nutrient, fit airlock.|Monitor gravity and yeast-specific temperature; rack per reference.|After confirming fermentation completion, rack and age until clear.",
+   "Adults only. General-method adaptation, not separately tested. Bottle only after confirmed completion; never seal active fermentation."
+  ]
+ },
+ {
+  "cat": 6,
+  "id": "gooseberry-juice-wine",
+  "icons": "🟢🧃🫧🍷",
+  "url": "https://www.ndsu.edu/agriculture/extension/publications/garden-or-orchard-table-getting-started-home-winemaking",
+  "uk": [
+   "Вино з соку аґрусу",
+   "4 л пастеризованого аґрусового соку без консервантів, винні дріжджі та живлення за інструкцією, цукор за ареометром.",
+   "Продезінфікуйте обладнання. Перевірте кислотність і початкову щільність, скоригуйте за методикою джерела; орієнтир SG 1,085–1,090.|Внесіть дріжджі та живлення, встановіть гідрозатвор.|Контролюйте щільність і температуру за інструкцією дріжджів; перелийте за методикою джерела.|Після підтвердження завершення бродіння зніміть з осаду, витримайте до прозорості.",
+   "18+. Адаптація загальної технології, не окрема випробувана рецептура. Розливайте лише після підтвердження завершення бродіння; не герметизуйте активне бродіння."
+  ],
+  "ru": [
+   "Вино из сока крыжовника",
+   "4 л пастеризованного крыжовникового сока без консервантов, винные дрожжи и питание по инструкции, сахар по ареометру.",
+   "Продезинфицируйте оборудование. Проверьте кислотность и начальную плотность, скорректируйте по методике источника; ориентир SG 1,085–1,090.|Внесите дрожжи и питание, установите гидрозатвор.|Контролируйте плотность и температуру по инструкции дрожжей; перелейте по методике источника.|После подтверждения окончания брожения снимите с осадка, выдержите до прозрачности.",
+   "18+. Адаптация общей технологии, не отдельная испытанная рецептура. Разливайте только после подтверждения окончания брожения; не герметизируйте активное брожение."
+  ],
+  "en": [
+   "Gooseberry juice wine",
+   "4 L pasteurized preservative-free gooseberry juice, wine yeast and nutrient as directed, sugar adjusted by hydrometer.",
+   "Sanitize equipment. Check acidity and gravity and adjust per reference; target SG 1.085–1.090.|Add yeast and nutrient, fit airlock.|Monitor gravity and yeast-specific temperature; rack per reference.|After confirming fermentation completion, rack and age until clear.",
+   "Adults only. General-method adaptation, not separately tested. Bottle only after confirmed completion; never seal active fermentation."
+  ]
+ },
+ {
+  "cat": 6,
+  "id": "pineapple-juice-wine",
+  "icons": "🍍🧃🫧🍷",
+  "url": "https://www.ndsu.edu/agriculture/extension/publications/garden-or-orchard-table-getting-started-home-winemaking",
+  "uk": [
+   "Ананасове вино із соку",
+   "4 л пастеризованого ананасового соку без консервантів, винні дріжджі та живлення за інструкцією, цукор за ареометром.",
+   "Продезінфікуйте обладнання. Перевірте кислотність і початкову щільність, скоригуйте за методикою джерела; орієнтир SG 1,085–1,090.|Внесіть дріжджі та живлення, встановіть гідрозатвор.|Контролюйте щільність і температуру за інструкцією дріжджів; перелийте за методикою джерела.|Після підтвердження завершення бродіння зніміть з осаду, витримайте до прозорості.",
+   "18+. Адаптація загальної технології, не окрема випробувана рецептура. Розливайте лише після підтвердження завершення бродіння; не герметизуйте активне бродіння."
+  ],
+  "ru": [
+   "Ананасовое вино из сока",
+   "4 л пастеризованного ананасового сока без консервантов, винные дрожжи и питание по инструкции, сахар по ареометру.",
+   "Продезинфицируйте оборудование. Проверьте кислотность и начальную плотность, скорректируйте по методике источника; ориентир SG 1,085–1,090.|Внесите дрожжи и питание, установите гидрозатвор.|Контролируйте плотность и температуру по инструкции дрожжей; перелейте по методике источника.|После подтверждения окончания брожения снимите с осадка, выдержите до прозрачности.",
+   "18+. Адаптация общей технологии, не отдельная испытанная рецептура. Разливайте только после подтверждения окончания брожения; не герметизируйте активное брожение."
+  ],
+  "en": [
+   "Pineapple juice wine",
+   "4 L pasteurized preservative-free pineapple juice, wine yeast and nutrient as directed, sugar adjusted by hydrometer.",
+   "Sanitize equipment. Check acidity and gravity and adjust per reference; target SG 1.085–1.090.|Add yeast and nutrient, fit airlock.|Monitor gravity and yeast-specific temperature; rack per reference.|After confirming fermentation completion, rack and age until clear.",
+   "Adults only. General-method adaptation, not separately tested. Bottle only after confirmed completion; never seal active fermentation."
+  ]
+ },
+ {
+  "cat": 8,
+  "id": "traditional-still-mead",
+  "icons": "🍯♨️🫧🍷",
+  "url": "https://hilo.hawaii.edu/academics/cafnrm/lavabee/BeeBlissfulMead.php",
+  "uk": [
+   "Медовуха без газування",
+   "6,35 кг меду, 15,14 л води, два пакети винних дріжджів Champagne по 5 г, ½ ч. л. живлення для дріжджів (або дотримуйтесь дозування конкретного продукту).",
+   "Змішайте мед і воду, прогрійте до 71 °C на 20 хв; охолодіть до температури внесення дріжджів.|Продезінфікуйте ферментер, додайте живлення і підготовлені дріжджі; встановіть гідрозатвор, контролюйте щільність.|Знімайте з осаду за потреби; після завершення бродіння освітліть і витримайте 3–4 місяці.|Розливайте після підтвердження завершення бродіння, без цукру для газування.",
+   "18+. Не герметизуйте активне бродіння; міцність залежить від початкової та кінцевої щільності."
+  ],
+  "ru": [
+   "Медовуха без газа",
+   "6,35 кг мёда, 15,14 л воды, два пакета винных дрожжей Champagne по 5 г, ½ ч. л. питания для дрожжей (или соблюдайте дозировку конкретного продукта).",
+   "Смешайте мёд и воду, прогрейте до 71 °C на 20 мин; охладите до температуры внесения дрожжей.|Продезинфицируйте ферментер, добавьте питание и подготовленные дрожжи; установите гидрозатвор, контролируйте плотность.|Снимайте с осадка по необходимости; после окончания брожения осветлите и выдержите 3–4 месяца.|Разливайте после подтверждения окончания брожения, без сахара для газации.",
+   "18+. Не герметизируйте активное брожение; крепость зависит от начальной и конечной плотности."
+  ],
+  "en": [
+   "Still traditional mead",
+   "14 lb honey, 4 US gallons water, two 5 g Champagne yeast packets, ½ tsp yeast nutrient (or follow the specific product dose).",
+   "Mix honey and water, hold at 71°C for 20 min; cool to pitching temperature.|Sanitize fermenter, add nutrient and prepared yeast; fit airlock and monitor gravity.|Rack as needed; after fermentation, clarify and age 3–4 months.|Bottle only after confirming completion; do not prime.",
+   "Adults only. Never seal active fermentation; ABV depends on starting and finishing gravity."
+  ]
+ },
+ {
+  "cat": 8,
+  "id": "kombucha-ginger-serving",
+  "icons": "🍵🥣🧊",
+  "url": "https://nchfp.uga.edu/how/ferment/recipes/kombucha-tea",
+  "uk": [
+   "Комбуча з імбиром",
+   "250 мл готової охолодженої комбучі, 5 г свіжого імбиру, 1 ч. л. меду, лід.",
+   "Промийте свіжі компоненти, подрібніть або розімніть.|Змішайте з готовою комбучею у чистій склянці.|Додайте лід і подавайте. Не залишайте для вторинного бродіння.",
+   "Споживайте відразу або тримайте при ≤4 °C до 2 діб. Може містити алкоголь; не герметизуйте для газування."
+  ],
+  "ru": [
+   "Комбуча с имбирём",
+   "250 мл готовой охлаждённой комбучи, 5 г свежего имбиря, 1 ч. л. мёда, лёд.",
+   "Промойте свежие компоненты, измельчите или разомните.|Смешайте с готовой комбучей в чистом стакане.|Добавьте лёд и подавайте. Не оставляйте для вторичного брожения.",
+   "Употребляйте сразу или держите при ≤4 °C до 2 суток. Может содержать алкоголь; не герметизируйте для газации."
+  ],
+  "en": [
+   "Ginger kombucha",
+   "250 mL finished chilled kombucha, 5 g fresh ginger, 1 tsp honey, ice.",
+   "Wash fresh ingredients, chop or muddle.|Mix with finished kombucha in a clean glass.|Serve over ice. Do not leave for secondary fermentation.",
+   "Drink immediately or refrigerate at ≤4°C up to 2 days. May contain alcohol; do not seal for carbonation."
+  ]
+ },
+ {
+  "cat": 8,
+  "id": "kombucha-strawberry-basil",
+  "icons": "🍵🥣🧊",
+  "url": "https://nchfp.uga.edu/how/ferment/recipes/kombucha-tea",
+  "uk": [
+   "Комбуча з полуницею та базиліком",
+   "250 мл готової охолодженої комбучі, 50 г полуниці, 3 листочки базиліку, лід.",
+   "Промийте свіжі компоненти, подрібніть або розімніть.|Змішайте з готовою комбучею у чистій склянці.|Додайте лід і подавайте. Не залишайте для вторинного бродіння.",
+   "Споживайте відразу або тримайте при ≤4 °C до 2 діб. Може містити алкоголь; не герметизуйте для газування."
+  ],
+  "ru": [
+   "Комбуча с клубникой и базиликом",
+   "250 мл готовой охлаждённой комбучи, 50 г клубники, 3 листочка базилика, лёд.",
+   "Промойте свежие компоненты, измельчите или разомните.|Смешайте с готовой комбучей в чистом стакане.|Добавьте лёд и подавайте. Не оставляйте для вторичного брожения.",
+   "Употребляйте сразу или держите при ≤4 °C до 2 суток. Может содержать алкоголь; не герметизируйте для газации."
+  ],
+  "en": [
+   "Strawberry basil kombucha",
+   "250 mL finished chilled kombucha, 50 g strawberries, 3 basil leaves, ice.",
+   "Wash fresh ingredients, chop or muddle.|Mix with finished kombucha in a clean glass.|Serve over ice. Do not leave for secondary fermentation.",
+   "Drink immediately or refrigerate at ≤4°C up to 2 days. May contain alcohol; do not seal for carbonation."
+  ]
  }
 ];
