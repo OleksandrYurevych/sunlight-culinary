@@ -1,0 +1,13 @@
+/* Shared community footer; inherits the selected planner palette if present. */
+#culinaryCommunity{box-sizing:border-box;max-width:100%;margin:18px auto 14px;padding:20px 14px;border:1px solid var(--meal-border,#ad895a);border-radius:16px;background:var(--meal-surface,#241a15);color:var(--meal-text,#fff1db);text-align:center;line-height:1.5;display:block;clear:both}
+#culinaryCommunity .culinary-community-brand{color:var(--meal-accent,#ebc987);font-size:12px;letter-spacing:.07em;font-weight:700}
+#culinaryCommunity .culinary-community-title{display:block;margin:6px 0;font-size:clamp(18px,3.3vw,24px);font-weight:700;color:var(--meal-accent,#ebc987);line-height:1.35}
+#culinaryCommunity .culinary-community-desc{margin:0 auto 14px;max-width:650px;font-size:14px;color:var(--meal-muted,#decbb6)}
+#culinaryCommunity .culinary-community-links{display:flex;align-items:stretch;justify-content:center;flex-wrap:wrap;gap:10px}
+#culinaryCommunity .culinary-social-link{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:46px;padding:10px 18px;border:1px solid #ffffff45;border-radius:11px;text-decoration:none;background:var(--social-color);color:#fff!important;font-weight:700;font-size:15px;line-height:1.25}
+#culinaryCommunity .culinary-social-link svg{width:22px;height:22px;flex:none}
+#culinaryCommunity .culinary-social-link:focus-visible{outline:3px solid var(--meal-accent,#ebc987);outline-offset:3px}
+#culinaryCommunity .culinary-social-link:hover{filter:brightness(1.14)}
+#culinaryCommunity .culinary-telegram{--social-color:#116e9c}#culinaryCommunity .culinary-facebook{--social-color:#1854b3}
+@media(max-width:420px){#culinaryCommunity{padding:15px 10px}#culinaryCommunity .culinary-social-link{flex:1 1 120px;padding:10px 12px}}
+@media print{#culinaryCommunity{display:none!important}}
