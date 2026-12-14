@@ -1,4 +1,4 @@
-/* First batch: compact trilingual recipes. */
+/* Compact multilingual recipe catalog. */
 window.SUNLIGHT_PRESERVE_RECIPES=[
  {
   "cat": 0,
@@ -190,6 +190,438 @@ window.SUNLIGHT_PRESERVE_RECIPES=[
    "300 g washed, pitted cherries, 500 mL food-grade 40% vodka, 50 g sugar.",
    "Pit cherries and place in a clean jar.|Add vodka and sugar.|Refrigerate for 7–14 days, stirring occasionally.|Strain into a clean bottle.",
    "Adults only. Keep refrigerated; not a validated shelf-stable preserve. Final alcohol content is not established."
+  ]
+ },
+ {
+  "cat": 2,
+  "id": "radish-quick",
+  "icons": "🔪🧂❄️",
+  "url": "https://extension.umn.edu/food/preparing/cooking-at-home/food-preservation/pickling",
+  "uk": [
+   "Редис у швидкому маринаді",
+   "250 г редису, 100 мл оцту 5%, 100 мл води, 5 г солі, 10 г цукру.",
+   "Наріжте редис.|Розчиніть сіль і цукор у воді з оцтом.|Залийте, поставте в холодильник на 2 години.",
+   "Тримайте при ≤4 °C, спожийте за 2 дні. Не консерви."
+  ],
+  "ru": [
+   "Редис в быстром маринаде",
+   "250 г редиса, 100 мл уксуса 5%, 100 мл воды, 5 г соли, 10 г сахара.",
+   "Нарежьте редис.|Растворите соль и сахар в воде с уксусом.|Залейте, поставьте в холодильник на 2 часа.",
+   "Хранить при ≤4 °C, употребить за 2 дня. Не консервы."
+  ],
+  "en": [
+   "Quick pickled radishes",
+   "250 g radishes, 100 mL 5% vinegar, 100 mL water, 5 g salt, 10 g sugar.",
+   "Slice radishes.|Dissolve salt and sugar in vinegar and water.|Pour over and refrigerate for 2 hours.",
+   "Refrigerate at ≤4°C; eat within 2 days. Not shelf-stable."
+  ]
+ },
+ {
+  "cat": 2,
+  "id": "red-onion",
+  "icons": "🔪🥣❄️",
+  "url": "https://extension.umn.edu/food/preparing/cooking-at-home/food-preservation/pickling",
+  "uk": [
+   "Маринована червона цибуля",
+   "200 г цибулі, 100 мл оцту 5%, 100 мл води, 8 г цукру, 4 г солі.",
+   "Наріжте тонкими кільцями.|Змішайте розчин і залийте цибулю.|Охолодіть 1–2 години.",
+   "Тримайте при ≤4 °C, спожийте за 2 дні. Не консерви."
+  ],
+  "ru": [
+   "Маринованный красный лук",
+   "200 г лука, 100 мл уксуса 5%, 100 мл воды, 8 г сахара, 4 г соли.",
+   "Нарежьте тонкими кольцами.|Смешайте раствор и залейте лук.|Охладите 1–2 часа.",
+   "Хранить при ≤4 °C, употребить за 2 дня. Не консервы."
+  ],
+  "en": [
+   "Pickled red onion",
+   "200 g onion, 100 mL 5% vinegar, 100 mL water, 8 g sugar, 4 g salt.",
+   "Slice into thin rings.|Mix brine and pour over onion.|Refrigerate 1–2 hours.",
+   "Refrigerate at ≤4°C; eat within 2 days. Not shelf-stable."
+  ]
+ },
+ {
+  "cat": 2,
+  "id": "carrot-ginger",
+  "icons": "🥕🔪❄️",
+  "url": "https://extension.umn.edu/food/preparing/cooking-at-home/food-preservation/pickling",
+  "uk": [
+   "Морква з імбиром",
+   "300 г моркви, 100 мл оцту 5%, 100 мл води, 5 г солі, 10 г цукру, 5 г імбиру.",
+   "Наріжте моркву тонкими смужками.|Змішайте маринад з тертим імбиром.|Залийте й охолодіть 4 години.",
+   "Тримайте при ≤4 °C, спожийте за 2 дні. Не консерви."
+  ],
+  "ru": [
+   "Морковь с имбирём",
+   "300 г моркови, 100 мл уксуса 5%, 100 мл воды, 5 г соли, 10 г сахара, 5 г имбиря.",
+   "Нарежьте морковь тонкими полосками.|Смешайте маринад с тёртым имбирём.|Залейте и охладите 4 часа.",
+   "Хранить при ≤4 °C, употребить за 2 дня. Не консервы."
+  ],
+  "en": [
+   "Ginger pickled carrots",
+   "300 g carrots, 100 mL 5% vinegar, 100 mL water, 5 g salt, 10 g sugar, 5 g ginger.",
+   "Cut carrots into thin strips.|Mix brine with grated ginger.|Cover and refrigerate 4 hours.",
+   "Refrigerate at ≤4°C; eat within 2 days. Not shelf-stable."
+  ]
+ },
+ {
+  "cat": 2,
+  "id": "beet-quick",
+  "icons": "♨️🔪❄️",
+  "url": "https://extension.umn.edu/food/preparing/cooking-at-home/food-preservation/pickling",
+  "uk": [
+   "Швидкий маринований буряк",
+   "300 г буряка, 80 мл оцту 5%, 80 мл води, 5 г солі, 10 г цукру.",
+   "Відваріть буряк до м’якості.|Очистіть і наріжте, змішайте з маринадом.|Охолодіть 3 години.",
+   "Тримайте при ≤4 °C, спожийте за 2 дні. Не консерви."
+  ],
+  "ru": [
+   "Быстрая маринованная свёкла",
+   "300 г свёклы, 80 мл уксуса 5%, 80 мл воды, 5 г соли, 10 г сахара.",
+   "Отварите свёклу до мягкости.|Очистите и нарежьте, смешайте с маринадом.|Охладите 3 часа.",
+   "Хранить при ≤4 °C, употребить за 2 дня. Не консервы."
+  ],
+  "en": [
+   "Quick pickled beets",
+   "300 g beets, 80 mL 5% vinegar, 80 mL water, 5 g salt, 10 g sugar.",
+   "Boil beets until tender.|Peel, slice and mix with brine.|Refrigerate 3 hours.",
+   "Refrigerate at ≤4°C; eat within 2 days. Not shelf-stable."
+  ]
+ },
+ {
+  "cat": 5,
+  "id": "tomato-sauce-fridge",
+  "icons": "🍅♨️❄️",
+  "url": "",
+  "uk": [
+   "Томатний соус для холодильника",
+   "500 г томатів, 1 цибулина, 10 мл олії, 3 г солі, базилік.",
+   "Наріжте цибулю, обсмажте в олії.|Додайте томати й сіль, тушкуйте 25 хв.|Подрібніть, додайте базилік; швидко охолодіть.",
+   "Тримайте при ≤4 °C, спожийте за 2 дні. Не консерви."
+  ],
+  "ru": [
+   "Томатный соус для холодильника",
+   "500 г томатов, 1 луковица, 10 мл масла, 3 г соли, базилик.",
+   "Нарежьте лук, обжарьте в масле.|Добавьте томаты и соль, тушите 25 мин.|Измельчите, добавьте базилик; быстро охладите.",
+   "Хранить при ≤4 °C, употребить за 2 дня. Не консервы."
+  ],
+  "en": [
+   "Refrigerated tomato sauce",
+   "500 g tomatoes, 1 onion, 10 mL oil, 3 g salt, basil.",
+   "Chop onion and sauté.|Add tomatoes and salt; simmer 25 min.|Blend, add basil and chill promptly.",
+   "Refrigerate at ≤4°C; eat within 2 days. Not shelf-stable."
+  ]
+ },
+ {
+  "cat": 5,
+  "id": "pepper-adjika-fridge",
+  "icons": "🌶️🥣❄️",
+  "url": "",
+  "uk": [
+   "Свіжа аджика",
+   "300 г солодкого перцю, 100 г томатів, 1 гострий перець, 2 зубчики часнику, 5 г солі.",
+   "Вимийте овочі, видаліть насіння.|Подрібніть із часником та сіллю.|Перекладіть у чисту ємність і охолодіть.",
+   "Тримайте при ≤4 °C, спожийте за 2 дні. Не консерви."
+  ],
+  "ru": [
+   "Свежая аджика",
+   "300 г сладкого перца, 100 г томатов, 1 острый перец, 2 зубчика чеснока, 5 г соли.",
+   "Вымойте овощи, удалите семена.|Измельчите с чесноком и солью.|Переложите в чистую ёмкость и охладите.",
+   "Хранить при ≤4 °C, употребить за 2 дня. Не консервы."
+  ],
+  "en": [
+   "Fresh adjika",
+   "300 g sweet pepper, 100 g tomatoes, 1 hot pepper, 2 garlic cloves, 5 g salt.",
+   "Wash vegetables and remove seeds.|Blend with garlic and salt.|Transfer to a clean container and refrigerate.",
+   "Refrigerate at ≤4°C; eat within 2 days. Not shelf-stable."
+  ]
+ },
+ {
+  "cat": 5,
+  "id": "apple-chutney-fridge",
+  "icons": "🍎♨️❄️",
+  "url": "",
+  "uk": [
+   "Яблучний чатні",
+   "400 г яблук, 80 г цибулі, 60 мл оцту 5%, 40 г цукру, 5 г імбиру.",
+   "Очистіть яблука та наріжте з цибулею.|Змішайте все і тушкуйте 25–35 хв.|Охолодіть у чистій ємності.",
+   "Тримайте при ≤4 °C, спожийте за 2 дні. Не консерви."
+  ],
+  "ru": [
+   "Яблочный чатни",
+   "400 г яблок, 80 г лука, 60 мл уксуса 5%, 40 г сахара, 5 г имбиря.",
+   "Очистите яблоки и нарежьте с луком.|Смешайте всё и тушите 25–35 мин.|Охладите в чистой ёмкости.",
+   "Хранить при ≤4 °C, употребить за 2 дня. Не консервы."
+  ],
+  "en": [
+   "Refrigerator apple chutney",
+   "400 g apples, 80 g onion, 60 mL 5% vinegar, 40 g sugar, 5 g ginger.",
+   "Peel apples and chop with onion.|Combine and simmer 25–35 min.|Chill in a clean container.",
+   "Refrigerate at ≤4°C; eat within 2 days. Not shelf-stable."
+  ]
+ },
+ {
+  "cat": 5,
+  "id": "plum-sauce-fridge",
+  "icons": "🟣♨️❄️",
+  "url": "",
+  "uk": [
+   "Сливовий соус",
+   "500 г слив без кісточок, 2 зубчики часнику, 5 г солі, коріандр, 50 мл води.",
+   "Варіть сливи з водою 15 хв.|Подрібніть і додайте спеції та часник.|Прогрійте 5 хв, швидко охолодіть.",
+   "Тримайте при ≤4 °C, спожийте за 2 дні. Не консерви."
+  ],
+  "ru": [
+   "Сливовый соус",
+   "500 г слив без косточек, 2 зубчика чеснока, 5 г соли, кориандр, 50 мл воды.",
+   "Варите сливы с водой 15 мин.|Измельчите и добавьте специи и чеснок.|Прогрейте 5 мин, быстро охладите.",
+   "Хранить при ≤4 °C, употребить за 2 дня. Не консервы."
+  ],
+  "en": [
+   "Plum sauce",
+   "500 g pitted plums, 2 garlic cloves, 5 g salt, coriander, 50 mL water.",
+   "Simmer plums with water 15 min.|Blend and add garlic and spices.|Heat 5 min and chill promptly.",
+   "Refrigerate at ≤4°C; eat within 2 days. Not shelf-stable."
+  ]
+ },
+ {
+  "cat": 4,
+  "id": "strawberry-fridge",
+  "icons": "🍓🥣♨️❄️",
+  "url": "",
+  "uk": [
+   "Полуничний джем",
+   "500 г полуниці, 200 г цукру, 15 мл лимонного соку.",
+   "Вимийте й подрібніть плоди.|Змішайте з цукром і соком.|Варіть 15–25 хв до бажаної густини, помішуючи.|Швидко охолодіть.",
+   "До 4 °C, до 3 днів, або заморозьте порціями. Не для зберігання за кімнатної температури."
+  ],
+  "ru": [
+   "Клубничный джем",
+   "500 г клубники, 200 г сахара, 15 мл лимонного сока.",
+   "Вымойте и измельчите плоды.|Смешайте с сахаром и соком.|Варите 15–25 мин до желаемой густоты, помешивая.|Быстро охладите.",
+   "До 4 °C, до 3 дней, или заморозьте порциями. Не для хранения при комнатной температуре."
+  ],
+  "en": [
+   "Strawberry refrigerator jam",
+   "500 g strawberries, 200 g sugar, 15 mL lemon juice.",
+   "Wash and crush fruit.|Mix with sugar and juice.|Simmer 15–25 min to desired thickness, stirring.|Chill promptly.",
+   "Refrigerate at ≤4°C up to 3 days or freeze in portions. Not shelf-stable."
+  ]
+ },
+ {
+  "cat": 4,
+  "id": "apricot-fridge",
+  "icons": "🍑🥣♨️❄️",
+  "url": "",
+  "uk": [
+   "Абрикосовий джем",
+   "500 г абрикосів без кісточок, 200 г цукру, 15 мл лимонного соку.",
+   "Вимийте й подрібніть плоди.|Змішайте з цукром і соком.|Варіть 15–25 хв до бажаної густини, помішуючи.|Швидко охолодіть.",
+   "До 4 °C, до 3 днів, або заморозьте порціями. Не для зберігання за кімнатної температури."
+  ],
+  "ru": [
+   "Абрикосовый джем",
+   "500 г абрикосов без косточек, 200 г сахара, 15 мл лимонного сока.",
+   "Вымойте и измельчите плоды.|Смешайте с сахаром и соком.|Варите 15–25 мин до желаемой густоты, помешивая.|Быстро охладите.",
+   "До 4 °C, до 3 дней, или заморозьте порциями. Не для хранения при комнатной температуре."
+  ],
+  "en": [
+   "Apricot refrigerator jam",
+   "500 g pitted apricots, 200 g sugar, 15 mL lemon juice.",
+   "Wash and crush fruit.|Mix with sugar and juice.|Simmer 15–25 min to desired thickness, stirring.|Chill promptly.",
+   "Refrigerate at ≤4°C up to 3 days or freeze in portions. Not shelf-stable."
+  ]
+ },
+ {
+  "cat": 4,
+  "id": "blueberry-fridge",
+  "icons": "🫐🥣♨️❄️",
+  "url": "",
+  "uk": [
+   "Чорничний джем",
+   "500 г чорниці, 200 г цукру, 15 мл лимонного соку.",
+   "Вимийте й подрібніть плоди.|Змішайте з цукром і соком.|Варіть 15–25 хв до бажаної густини, помішуючи.|Швидко охолодіть.",
+   "До 4 °C, до 3 днів, або заморозьте порціями. Не для зберігання за кімнатної температури."
+  ],
+  "ru": [
+   "Черничный джем",
+   "500 г черники, 200 г сахара, 15 мл лимонного сока.",
+   "Вымойте и измельчите плоды.|Смешайте с сахаром и соком.|Варите 15–25 мин до желаемой густоты, помешивая.|Быстро охладите.",
+   "До 4 °C, до 3 дней, или заморозьте порциями. Не для хранения при комнатной температуре."
+  ],
+  "en": [
+   "Blueberry refrigerator jam",
+   "500 g blueberries, 200 g sugar, 15 mL lemon juice.",
+   "Wash and crush fruit.|Mix with sugar and juice.|Simmer 15–25 min to desired thickness, stirring.|Chill promptly.",
+   "Refrigerate at ≤4°C up to 3 days or freeze in portions. Not shelf-stable."
+  ]
+ },
+ {
+  "cat": 9,
+  "id": "dried-mint",
+  "icons": "🌿💧☀️🫙",
+  "url": "https://nchfp.uga.edu/how/dry/herbs-specialty-foods/herbs/",
+  "uk": [
+   "Сушена м’ята",
+   "100 г свіжого м’яти.",
+   "Вимийте, струсіть воду, видаліть пошкоджене листя.|Розкладіть в один шар у дегідраторі при 35–46 °C.|Сушіть до крихкості, орієнтовно 1–4 год; перевіряйте.|Охолодіть та запакуйте герметично.",
+   "У сухому, прохолодному темному місці; за появи вологи чи плісняви викиньте."
+  ],
+  "ru": [
+   "Сушёная мята",
+   "100 г свежего мяты.",
+   "Вымойте, стряхните воду, удалите повреждённые листья.|Разложите одним слоем в дегидраторе при 35–46 °C.|Сушите до ломкости, примерно 1–4 ч; проверяйте.|Охладите и герметично упакуйте.",
+   "В сухом, прохладном тёмном месте; при появлении влаги или плесени выбросьте."
+  ],
+  "en": [
+   "Dried mint",
+   "100 g fresh mint.",
+   "Rinse, shake off water and remove damaged leaves.|Arrange in one layer in a dehydrator at 35–46°C.|Dry until brittle, about 1–4 h; check regularly.|Cool and pack airtight.",
+   "Store cool, dry and dark; discard if moisture or mold appears."
+  ]
+ },
+ {
+  "cat": 9,
+  "id": "dried-dill",
+  "icons": "🌿💧☀️🫙",
+  "url": "https://nchfp.uga.edu/how/dry/herbs-specialty-foods/herbs/",
+  "uk": [
+   "Сушений кріп",
+   "100 г свіжого кропу.",
+   "Вимийте, струсіть воду, видаліть пошкоджене листя.|Розкладіть в один шар у дегідраторі при 35–46 °C.|Сушіть до крихкості, орієнтовно 1–4 год; перевіряйте.|Охолодіть та запакуйте герметично.",
+   "У сухому, прохолодному темному місці; за появи вологи чи плісняви викиньте."
+  ],
+  "ru": [
+   "Сушёный укроп",
+   "100 г свежего укропа.",
+   "Вымойте, стряхните воду, удалите повреждённые листья.|Разложите одним слоем в дегидраторе при 35–46 °C.|Сушите до ломкости, примерно 1–4 ч; проверяйте.|Охладите и герметично упакуйте.",
+   "В сухом, прохладном тёмном месте; при появлении влаги или плесени выбросьте."
+  ],
+  "en": [
+   "Dried dill",
+   "100 g fresh dill.",
+   "Rinse, shake off water and remove damaged leaves.|Arrange in one layer in a dehydrator at 35–46°C.|Dry until brittle, about 1–4 h; check regularly.|Cool and pack airtight.",
+   "Store cool, dry and dark; discard if moisture or mold appears."
+  ]
+ },
+ {
+  "cat": 9,
+  "id": "dried-basil",
+  "icons": "🌿💧☀️🫙",
+  "url": "https://nchfp.uga.edu/how/dry/herbs-specialty-foods/herbs/",
+  "uk": [
+   "Сушений базилік",
+   "100 г свіжого базиліку.",
+   "Вимийте, струсіть воду, видаліть пошкоджене листя.|Розкладіть в один шар у дегідраторі при 35–46 °C.|Сушіть до крихкості, орієнтовно 1–4 год; перевіряйте.|Охолодіть та запакуйте герметично.",
+   "У сухому, прохолодному темному місці; за появи вологи чи плісняви викиньте."
+  ],
+  "ru": [
+   "Сушёный базилик",
+   "100 г свежего базилика.",
+   "Вымойте, стряхните воду, удалите повреждённые листья.|Разложите одним слоем в дегидраторе при 35–46 °C.|Сушите до ломкости, примерно 1–4 ч; проверяйте.|Охладите и герметично упакуйте.",
+   "В сухом, прохладном тёмном месте; при появлении влаги или плесени выбросьте."
+  ],
+  "en": [
+   "Dried basil",
+   "100 g fresh basil.",
+   "Rinse, shake off water and remove damaged leaves.|Arrange in one layer in a dehydrator at 35–46°C.|Dry until brittle, about 1–4 h; check regularly.|Cool and pack airtight.",
+   "Store cool, dry and dark; discard if moisture or mold appears."
+  ]
+ },
+ {
+  "cat": 6,
+  "id": "apple-wine",
+  "icons": "🍎🧃🫧🍷",
+  "url": "https://www.ndsu.edu/agriculture/extension/publications/garden-or-orchard-table-getting-started-home-winemaking",
+  "uk": [
+   "Яблучне вино",
+   "На 3,785 л: 3,18–7,26 кг яблук, вода до об’єму, близько 907 г цукру (SG 1,085–1,090), 2¼ ч. л. кислотної суміші, ½ ч. л. пектинази, ¼ ч. л. таніну, 1 ч. л. живлення, 1 таблетка Campden, 1 пакет винних дріжджів.",
+   "Продезінфікуйте обладнання; відтисніть сік з яблук без насіння.|Внесіть добавки, крім дріжджів, виміряйте SG; через 24 год додайте дріжджі.|За SG 1,010–1,020 перелийте під гідрозатвор; контролюйте щільність.|Після завершення бродіння зніміть з осаду, освітлюйте 8–12 тижнів.",
+   "18+. Розлив лише після стабільної кінцевої щільності та завершення бродіння. Дотримуйтеся повної методики."
+  ],
+  "ru": [
+   "Яблочное вино",
+   "На 3,785 л: 3,18–7,26 кг яблок, вода до объёма, около 907 г сахара (SG 1,085–1,090), 2¼ ч. л. кислотной смеси, ½ ч. л. пектиназы, ¼ ч. л. танина, 1 ч. л. питания, 1 таблетка Campden, 1 пакет винных дрожжей.",
+   "Продезинфицируйте оборудование; отожмите сок яблок без семян.|Внесите добавки, кроме дрожжей, измерьте SG; через 24 ч добавьте дрожжи.|При SG 1,010–1,020 перелейте под гидрозатвор; контролируйте плотность.|После завершения брожения снимите с осадка, осветляйте 8–12 недель.",
+   "18+. Розлив только после стабильной конечной плотности и окончания брожения. Следуйте полной методике."
+  ],
+  "en": [
+   "Apple wine",
+   "Per US gallon: 7–16 lb apples, water to volume, about 2 lb sugar (SG 1.085–1.090), 2¼ tsp acid blend, ½ tsp pectic enzyme, ¼ tsp tannin, 1 tsp nutrient, 1 Campden tablet, 1 packet wine yeast.",
+   "Sanitize equipment; press juice from cored apples.|Add non-yeast ingredients, measure SG; add yeast after 24 h.|At SG 1.010–1.020 transfer under airlock and monitor gravity.|Once fermentation ends, rack and clear for 8–12 weeks.",
+   "Adults only. Bottle only after stable final gravity confirms fermentation is finished. Follow full method."
+  ]
+ },
+ {
+  "cat": 6,
+  "id": "cherry-wine",
+  "icons": "🍒🥣🫧🍷",
+  "url": "https://www.ndsu.edu/agriculture/extension/publications/garden-or-orchard-table-getting-started-home-winemaking",
+  "uk": [
+   "Вишневе вино",
+   "На 3,785 л: 1,36 кг вишень, вода до об’єму, близько 1,02 кг цукру (SG 1,085–1,090), 1 ч. л. кислотної суміші, ¼ ч. л. таніну, 1 ч. л. живлення, ½ ч. л. пектинази, 1 Campden, 1 пакет винних дріжджів.",
+   "Вимийте, видаліть кісточки, відтисніть сік у чистий ферментер.|Внесіть усі добавки, крім дріжджів; через 24 год додайте дріжджі.|За SG 1,020–1,030 відокремте мезгу, перелийте під гідрозатвор; 20–27 °C.|Після завершення бродіння зніміть з осаду й освітліть.",
+   "18+. Перевіряйте стабільність кінцевої щільності перед розливом. Не герметизуйте активне бродіння."
+  ],
+  "ru": [
+   "Вишнёвое вино",
+   "На 3,785 л: 1,36 кг вишни, вода до объёма, около 1,02 кг сахара (SG 1,085–1,090), 1 ч. л. кислотной смеси, ¼ ч. л. танина, 1 ч. л. питания, ½ ч. л. пектиназы, 1 Campden, 1 пакет винных дрожжей.",
+   "Вымойте, удалите косточки, отожмите сок в чистый ферментер.|Внесите добавки, кроме дрожжей; через 24 ч добавьте дрожжи.|При SG 1,020–1,030 отделите мезгу, перелейте под гидрозатвор; 20–27 °C.|После завершения брожения снимите с осадка и осветлите.",
+   "18+. Проверьте стабильную конечную плотность перед розливом. Не герметизируйте активное брожение."
+  ],
+  "en": [
+   "Cherry wine",
+   "Per US gallon: 3 lb cherries, water to volume, about 2¼ lb sugar (SG 1.085–1.090), 1 tsp acid blend, ¼ tsp tannin, 1 tsp nutrient, ½ tsp pectic enzyme, 1 Campden, 1 packet wine yeast.",
+   "Wash, pit and press cherries into a sanitized fermenter.|Add ingredients except yeast; add yeast after 24 h.|At SG 1.020–1.030 remove pulp, transfer under airlock; 20–27°C.|After fermentation ends, rack and clarify.",
+   "Adults only. Check stable final gravity before bottling. Never seal active fermentation."
+  ]
+ },
+ {
+  "cat": 7,
+  "id": "raspberry-infusion",
+  "icons": "🍓🫙❄️🍷",
+  "url": "",
+  "uk": [
+   "Малинова настоянка",
+   "250 г малини, 500 мл питної горілки 40%, 50 г цукру.",
+   "Переберіть і вимийте ягоди.|Змішайте з горілкою та цукром у чистій банці.|Настоюйте в холодильнику 7–14 днів, періодично перемішуйте.|Процідіть.",
+   "18+. Зберігайте охолодженим; кінцеву міцність не визначено. Не для тривалого зберігання."
+  ],
+  "ru": [
+   "Малиновая настойка",
+   "250 г малины, 500 мл пищевой водки 40%, 50 г сахара.",
+   "Переберите и вымойте ягоды.|Смешайте с водкой и сахаром в чистой банке.|Настаивайте в холодильнике 7–14 дней, периодически перемешивайте.|Процедите.",
+   "18+. Храните охлаждённым; конечная крепость не определена. Не для длительного хранения."
+  ],
+  "en": [
+   "Raspberry infusion",
+   "250 g raspberries, 500 mL beverage-grade 40% vodka, 50 g sugar.",
+   "Sort and rinse berries.|Combine with vodka and sugar in a clean jar.|Refrigerate 7–14 days, stirring occasionally.|Strain.",
+   "Adults only. Keep refrigerated; final ABV unknown. Not for long-term storage."
+  ]
+ },
+ {
+  "cat": 7,
+  "id": "currant-infusion",
+  "icons": "🫐🫙❄️🍷",
+  "url": "",
+  "uk": [
+   "Смородинова настоянка",
+   "250 г чорної смородини, 500 мл питної горілки 40%, 50 г цукру.",
+   "Переберіть і вимийте ягоди.|Змішайте з горілкою та цукром у чистій банці.|Настоюйте в холодильнику 7–14 днів, періодично перемішуйте.|Процідіть.",
+   "18+. Зберігайте охолодженим; кінцеву міцність не визначено. Не для тривалого зберігання."
+  ],
+  "ru": [
+   "Смородиновая настойка",
+   "250 г чёрной смородины, 500 мл пищевой водки 40%, 50 г сахара.",
+   "Переберите и вымойте ягоды.|Смешайте с водкой и сахаром в чистой банке.|Настаивайте в холодильнике 7–14 дней, периодически перемешивайте.|Процедите.",
+   "18+. Храните охлаждённым; конечная крепость не определена. Не для длительного хранения."
+  ],
+  "en": [
+   "Blackcurrant infusion",
+   "250 g blackcurrants, 500 mL beverage-grade 40% vodka, 50 g sugar.",
+   "Sort and rinse berries.|Combine with vodka and sugar in a clean jar.|Refrigerate 7–14 days, stirring occasionally.|Strain.",
+   "Adults only. Keep refrigerated; final ABV unknown. Not for long-term storage."
   ]
  }
 ];
