@@ -1,4 +1,4 @@
-/* Lithuanian translation in progress: 75 of 200 recipes. Do not enable until complete. */
+/* Lithuanian translation in progress: 140 of 200 recipes. Do not enable until complete. */
 window.SUNLIGHT_PRESERVES_LT={
   "canned-dill": [
     "Konservuoti agurkai su krapais",
@@ -449,5 +449,395 @@ window.SUNLIGHT_PRESERVES_LT={
     "30 g skrudintų kavos pupelių, 500 ml gerti tinkamos degtinės (40 %), 30 g cukraus.",
     "Sudėk ingredientus į švarų stiklainį.|Įpilk degtinės ir suberk cukrų.|Laikyk šaldytuve 3 dienas, retkarčiais pamaišyk.|Perkošk į švarų butelį.",
     "Tik suaugusiesiems. Laikyk šaltai, ne ilgą laiką; galutinis alkoholio kiekis nenustatytas."
+  ],
+  "blueberry-infusion": [
+    "Mėlynių likeris",
+    "250 g nuplautų mėlynių, 500 ml gerti tinkamos degtinės (40 %), 30 g cukraus.",
+    "Sudėk ingredientus į švarų stiklainį.|Įpilk degtinės ir suberk cukrų.|Laikyk šaldytuve 7 dienas, retkarčiais pamaišyk.|Perkošk į švarų butelį.",
+    "Tik suaugusiesiems. Laikyk šaltai, ne ilgą laiką; galutinis alkoholio kiekis nenustatytas."
+  ],
+  "blackberry-infusion": [
+    "Gervuogių likeris",
+    "250 g nuplautų sodo gervuogių, 500 ml gerti tinkamos degtinės (40 %), 30 g cukraus.",
+    "Sudėk ingredientus į švarų stiklainį.|Įpilk degtinės ir suberk cukrų.|Laikyk šaldytuve 7 dienas, retkarčiais pamaišyk.|Perkošk į švarų butelį.",
+    "Tik suaugusiesiems. Laikyk šaltai, ne ilgą laiką; galutinis alkoholio kiekis nenustatytas."
+  ],
+  "apple-jam-fridge": [
+    "Obuolių uogienė laikymui šaldytuve",
+    "500 g nuluptų obuolių, 200 g cukraus, 15 ml citrinų sulčių.",
+    "Nuplauk vaisius ar uogas, sutrink arba supjaustyk.|Sumaišyk su cukrumi ir vaisių sultimis.|Maišydamas troškink 15–25 minutes.|Greitai atvėsink.",
+    "Laikyk šaldytuve iki 4 °C temperatūroje iki 3 dienų arba užšaldyk porcijomis. Nekonservuok laikymui kambario temperatūroje."
+  ],
+  "cherry-jam-fridge": [
+    "Vyšnių uogienė laikymui šaldytuve",
+    "500 g vyšnių be kauliukų, 200 g cukraus, 15 ml citrinų sulčių.",
+    "Nuplauk vaisius ar uogas, sutrink arba supjaustyk.|Sumaišyk su cukrumi ir vaisių sultimis.|Maišydamas troškink 15–25 minutes.|Greitai atvėsink.",
+    "Laikyk šaldytuve iki 4 °C temperatūroje iki 3 dienų arba užšaldyk porcijomis. Nekonservuok laikymui kambario temperatūroje."
+  ],
+  "currant-jam-fridge": [
+    "Serbentų uogienė laikymui šaldytuve",
+    "500 g serbentų, 200 g cukraus, 15 ml citrinų sulčių.",
+    "Nuplauk vaisius ar uogas, sutrink arba supjaustyk.|Sumaišyk su cukrumi ir vaisių sultimis.|Maišydamas troškink 15–25 minutes.|Greitai atvėsink.",
+    "Laikyk šaldytuve iki 4 °C temperatūroje iki 3 dienų arba užšaldyk porcijomis. Nekonservuok laikymui kambario temperatūroje."
+  ],
+  "dried-parsley": [
+    "Džiovintos petražolės",
+    "100 g šviežių petražolių lapų.",
+    "Nuplauk ir nukratyk vandenį; pašalink pažeistas dalis.|Paskleisk vienu sluoksniu džiovyklėje 35–46 °C temperatūroje.|Džiovink apie 1–4 valandas, kol lapai lengvai trupės; reguliariai tikrink.|Atvėsink ir sandariai uždaryk.",
+    "Laikyk sausoje ir tamsioje vietoje; atsiradus drėgmei ar pelėsiui išmesk."
+  ],
+  "dried-thyme": [
+    "Džiovinti čiobreliai",
+    "100 g šviežių čiobrelių.",
+    "Nuplauk ir nukratyk vandenį; pašalink pažeistas dalis.|Paskleisk vienu sluoksniu džiovyklėje 35–46 °C temperatūroje.|Džiovink apie 1–4 valandas, kol lapai lengvai trupės; reguliariai tikrink.|Atvėsink ir sandariai uždaryk.",
+    "Laikyk sausoje ir tamsioje vietoje; atsiradus drėgmei ar pelėsiui išmesk."
+  ],
+  "dried-rosemary": [
+    "Džiovinti rozmarinai",
+    "100 g šviežių rozmarinų.",
+    "Nuplauk ir nukratyk vandenį; pašalink pažeistas dalis.|Paskleisk vienu sluoksniu džiovyklėje 35–46 °C temperatūroje.|Džiovink apie 1–4 valandas, kol lapai lengvai trupės; reguliariai tikrink.|Atvėsink ir sandariai uždaryk.",
+    "Laikyk sausoje ir tamsioje vietoje; atsiradus drėgmei ar pelėsiui išmesk."
+  ],
+  "dried-oregano": [
+    "Džiovinti raudonėliai",
+    "100 g šviežių raudonėlių.",
+    "Nuplauk ir nukratyk vandenį; pašalink pažeistas dalis.|Paskleisk vienu sluoksniu džiovyklėje 35–46 °C temperatūroje.|Džiovink apie 1–4 valandas, kol lapai lengvai trupės; reguliariai tikrink.|Atvėsink ir sandariai uždaryk.",
+    "Laikyk sausoje ir tamsioje vietoje; atsiradus drėgmei ar pelėsiui išmesk."
+  ],
+  "quince-jam-fridge": [
+    "Svarainių uogienė laikymui šaldytuve",
+    "500 g svarainių be sėklalizdžių, 200 g cukraus, 15 ml citrinų sulčių, 100 ml vandens.",
+    "Nulupk, supjaustyk kubeliais ir virk 100 ml vandens, kol suminkštės.|Sudėk cukrų ir citrinų sultis.|Maišydamas troškink 15–25 minutes, kol masė sutirštės.|Greitai atvėsink.",
+    "Laikyk šaldytuve iki 4 °C temperatūroje iki 3 dienų arba užšaldyk porcijomis. Nekonservuok laikymui kambario temperatūroje."
+  ],
+  "gooseberry-jam-fridge": [
+    "Agrastų uogienė laikymui šaldytuve",
+    "500 g agrastų, 200 g cukraus, 15 ml citrinų sulčių.",
+    "Nuplauk, pašalink galus ir sutrink uogas.|Sudėk cukrų ir citrinų sultis.|Maišydamas troškink 15–25 minutes, kol masė sutirštės.|Greitai atvėsink.",
+    "Laikyk šaldytuve iki 4 °C temperatūroje iki 3 dienų arba užšaldyk porcijomis. Nekonservuok laikymui kambario temperatūroje."
+  ],
+  "fig-jam-fridge": [
+    "Figų uogienė laikymui šaldytuve",
+    "500 g figų, 200 g cukraus, 15 ml citrinų sulčių.",
+    "Nuplauk figas, pašalink kotelius ir susmulkink.|Sudėk cukrų ir citrinų sultis.|Maišydamas troškink 15–25 minutes, kol masė sutirštės.|Greitai atvėsink.",
+    "Laikyk šaldytuve iki 4 °C temperatūroje iki 3 dienų arba užšaldyk porcijomis. Nekonservuok laikymui kambario temperatūroje."
+  ],
+  "mango-jam-fridge": [
+    "Mangų uogienė laikymui šaldytuve",
+    "500 g mangų minkštimo, 200 g cukraus, 15 ml citrinų sulčių.",
+    "Supjaustyk mangų minkštimą kubeliais.|Sudėk cukrų ir citrinų sultis.|Maišydamas troškink 15–25 minutes, kol masė sutirštės.|Greitai atvėsink.",
+    "Laikyk šaldytuve iki 4 °C temperatūroje iki 3 dienų arba užšaldyk porcijomis. Nekonservuok laikymui kambario temperatūroje."
+  ],
+  "pineapple-jam-fridge": [
+    "Ananasų uogienė laikymui šaldytuve",
+    "500 g nuluptų ananasų, 200 g cukraus, 15 ml citrinų sulčių.",
+    "Pašalink kietą šerdį ir sutrink minkštimą.|Sudėk cukrų ir citrinų sultis.|Maišydamas troškink 15–25 minutes, kol masė sutirštės.|Greitai atvėsink.",
+    "Laikyk šaldytuve iki 4 °C temperatūroje iki 3 dienų arba užšaldyk. Nekonservuok laikymui kambario temperatūroje."
+  ],
+  "carrot-apple-chutney": [
+    "Morkų ir obuolių čatnis",
+    "250 g morkų, 250 g obuolių, 60 ml acto (5 %), 40 g cukraus, 5 g imbiero.",
+    "Nulupk morkas ir obuolius; išpjauk obuolių sėklalizdžius.|Sutarkuok ir sumaišyk su likusiais ingredientais.|Troškink 30 minučių, kol suminkštės.",
+    "Atvėsink iki 4 °C per 2 valandas; suvartok per 2 dienas arba užšaldyk. Nekonservuok laikymui kambario temperatūroje."
+  ],
+  "onion-relish": [
+    "Svogūnų relisas",
+    "300 g svogūnų, 60 ml acto (5 %), 40 g cukraus, 3 g druskos.",
+    "Supjaustyk svogūnus plonais griežinėliais.|Sumaišyk su actu, cukrumi ir druska.|Maišydamas troškink 20–30 minučių.",
+    "Atvėsink iki 4 °C per 2 valandas; suvartok per 2 dienas arba užšaldyk. Nekonservuok laikymui kambario temperatūroje."
+  ],
+  "beet-relish": [
+    "Burokėlių relisas",
+    "300 g burokėlių, 50 g svogūnų, 50 ml acto (5 %), 20 g cukraus, 3 g druskos.",
+    "Išvirk burokėlius, kol suminkštės, ir nulupk.|Sutarkuok burokėlius ir susmulkink svogūną.|Sumaišyk ir troškink 10 minučių.",
+    "Atvėsink iki 4 °C per 2 valandas; suvartok per 2 dienas arba užšaldyk. Nekonservuok laikymui kambario temperatūroje."
+  ],
+  "pear-chutney": [
+    "Kriaušių čatnis",
+    "400 g kriaušių, 80 g svogūnų, 60 ml acto (5 %), 40 g cukraus, 5 g imbiero.",
+    "Nulupk kriaušes ir išpjauk sėklalizdžius.|Susmulkink kriaušes ir svogūną; sumaišyk visus ingredientus.|Troškink 25–35 minutes, kol sutirštės.",
+    "Atvėsink iki 4 °C per 2 valandas; suvartok per 2 dienas arba užšaldyk. Nekonservuok laikymui kambario temperatūroje."
+  ],
+  "pumpkin-spread": [
+    "Moliūgų tyrė",
+    "400 g moliūgų, 80 g morkų, 60 g svogūnų, 15 ml aliejaus, 3 g druskos.",
+    "Nulupk ir supjaustyk daržoves.|Troškink aliejuje su trupučiu vandens 25–35 minutes, kol suminkštės.|Įdėk druskos ir sutrink iki vientisos masės.",
+    "Atvėsink iki 4 °C per 2 valandas; suvartok per 2 dienas arba užšaldyk. Nekonservuok laikymui kambario temperatūroje."
+  ],
+  "quick-kohlrabi": [
+    "Greitai marinuotos kaliaropės",
+    "250 g kaliaropių, 100 ml acto (5 %), 100 ml vandens, 5 g druskos, 10 g cukraus.",
+    "Nulupk ir supjaustyk plonais šiaudeliais.|Ištirpink druską ir cukrų acte bei vandenyje.|Užpilk daržoves ir šaldyk šaldytuve 2–4 valandas.",
+    "Laikyk šaldytuve iki 4 °C temperatūroje iki 2 dienų. Nekonservuok laikymui kambario temperatūroje."
+  ],
+  "quick-red-cabbage": [
+    "Greitai marinuoti raudonieji kopūstai",
+    "250 g raudonųjų kopūstų, 100 ml acto (5 %), 100 ml vandens, 5 g druskos, 10 g cukraus.",
+    "Smulkiai supjaustyk.|Ištirpink druską ir cukrų acte bei vandenyje.|Užpilk daržoves ir šaldyk šaldytuve 2–4 valandas.",
+    "Laikyk šaldytuve iki 4 °C temperatūroje iki 2 dienų. Nekonservuok laikymui kambario temperatūroje."
+  ],
+  "quick-cucumber-sesame": [
+    "Greitai marinuoti agurkai su sezamais",
+    "250 g agurkų, 5 g sezamų sėklų, 100 ml acto (5 %), 100 ml vandens, 5 g druskos, 10 g cukraus.",
+    "Nuplauk ir supjaustyk agurkus; įdėk sezamų sėklų.|Ištirpink druską ir cukrų acte bei vandenyje.|Užpilk daržoves ir šaldyk šaldytuve 2–4 valandas.",
+    "Laikyk šaldytuve iki 4 °C temperatūroje iki 2 dienų. Nekonservuok laikymui kambario temperatūroje."
+  ],
+  "quick-broccoli": [
+    "Greitai marinuoti brokoliai",
+    "250 g brokolių, 100 ml acto (5 %), 100 ml vandens, 5 g druskos, 10 g cukraus.",
+    "Suskaidyk žiedynais, blanširuok 2 minutes ir atvėsink.|Ištirpink druską ir cukrų acte bei vandenyje.|Užpilk daržoves ir šaldyk šaldytuve 2–4 valandas.",
+    "Laikyk šaldytuve iki 4 °C temperatūroje iki 2 dienų. Nekonservuok laikymui kambario temperatūroje."
+  ],
+  "apricot-infusion": [
+    "Abrikosų likeris",
+    "250 g abrikosų be kauliukų, 500 ml gerti tinkamos degtinės (40 %), 30 g cukraus.",
+    "Nuplauk vaisius, išimk kauliukus ir supjaustyk.|Sudėk į švarų stiklainį, įpilk degtinės ir suberk cukrų.|Laikyk šaldytuve 7 dienas, retkarčiais pamaišyk.|Perkošk į švarų butelį.",
+    "Tik suaugusiesiems. Laikyk šaldytuve, ne ilgą laiką. Galutinis alkoholio kiekis nežinomas."
+  ],
+  "plum-infusion": [
+    "Slyvų likeris",
+    "250 g slyvų be kauliukų, 500 ml gerti tinkamos degtinės (40 %), 30 g cukraus.",
+    "Nuplauk vaisius, išimk kauliukus ir supjaustyk.|Sudėk į švarų stiklainį, įpilk degtinės ir suberk cukrų.|Laikyk šaldytuve 7 dienas, retkarčiais pamaišyk.|Perkošk į švarų butelį.",
+    "Tik suaugusiesiems. Laikyk šaldytuve, ne ilgą laiką. Galutinis alkoholio kiekis nežinomas."
+  ],
+  "canned-apricots": [
+    "Konservuoti abrikosai",
+    "1–1,15 kg prinokusių abrikosų vienam quart gatavo produkto; vandens arba obuolių sulčių.",
+    "Nuplauk vaisius, perpjauk pusiau ir išimk kauliukus.|Užvirink vaisius vandenyje arba sultyse.|Pripildyk karštais vaisiais ir skysčiu, palik ½ colio laisvos vietos; pašalink oro burbuliukus ir uždaryk dangteliu.|Apdorok verdančio vandens vonelėje pagal lentelę.",
+    "Pint: 20/25/30/35 minučių; quart: 25/30/35/40 minučių aukštyje 0–1000 / 1001–3000 / 3001–6000 / virš 6000 pėdų. Patikrink sandarumą po 12–24 valandų."
+  ],
+  "canned-nectarines": [
+    "Konservuoti nektarinai",
+    "1–1,15 kg prinokusių nektarinų vienam quart gatavo produkto; vandens arba obuolių sulčių.",
+    "Nuplauk vaisius, perpjauk pusiau ir išimk kauliukus.|Užvirink vaisius vandenyje arba sultyse.|Pripildyk karštais vaisiais ir skysčiu, palik ½ colio laisvos vietos; pašalink oro burbuliukus ir uždaryk dangteliu.|Apdorok verdančio vandens vonelėje pagal lentelę.",
+    "Pint: 20/25/30/35 minučių; quart: 25/30/35/40 minučių aukštyje 0–1000 / 1001–3000 / 3001–6000 / virš 6000 pėdų. Patikrink sandarumą po 12–24 valandų."
+  ],
+  "crock-cabbage-turnip": [
+    "Rauginti kopūstai su ropėmis",
+    "350 g baltųjų kopūstų, 150 g ropių; 2 arbatiniai šaukšteliai konservavimo druskos. Svoris ir papildomas sūrymas: 3 valgomieji šaukštai konservavimo druskos vienam JAV quart vandens.",
+    "Nuplauk daržoves ir smulkiai supjaustyk; minkyk su druska, kol išsiskirs skystis.|Tvirtai suspausk švariame maistui tinkamame inde, kol jis bus pripildytas iki trijų ketvirtadalių; naudok sūrymu pripildytą svorį.|Kasdien tikrink, ar daržovės apsemtos, ir prireikus papildyk sūrymu. Raugink 20–22 °C temperatūroje apie 2–4 savaites.|Nustojus burbuliuoti patikrink pH (≤4,6) ir padėk į šaldytuvą.",
+    "Bendrojo metodo variantas, nepriklausomai nepatvirtintas. Prieš gamindamas naudok patvirtintą receptą. Laikyk po sūrymu iki 4 °C temperatūroje. Nekonservuok laikymui kambario temperatūroje. Atsiradus pelėsiui, gleivėms ar nemaloniam kvapui išmesk visą partiją."
+  ],
+  "crock-cabbage-parsnip": [
+    "Rauginti kopūstai su pastarnokais",
+    "400 g baltųjų kopūstų, 100 g pastarnokų; 2 arbatiniai šaukšteliai konservavimo druskos. Svoris ir papildomas sūrymas: 3 valgomieji šaukštai konservavimo druskos vienam JAV quart vandens.",
+    "Nuplauk daržoves ir smulkiai supjaustyk; minkyk su druska, kol išsiskirs skystis.|Tvirtai suspausk švariame maistui tinkamame inde, kol jis bus pripildytas iki trijų ketvirtadalių; naudok sūrymu pripildytą svorį.|Kasdien tikrink, ar daržovės apsemtos, ir prireikus papildyk sūrymu. Raugink 20–22 °C temperatūroje apie 2–4 savaites.|Nustojus burbuliuoti patikrink pH (≤4,6) ir padėk į šaldytuvą.",
+    "Bendrojo metodo variantas, nepriklausomai nepatvirtintas. Prieš gamindamas naudok patvirtintą receptą. Laikyk po sūrymu iki 4 °C temperatūroje. Nekonservuok laikymui kambario temperatūroje. Atsiradus pelėsiui, gleivėms ar nemaloniam kvapui išmesk visą partiją."
+  ],
+  "crock-cabbage-beet": [
+    "Rauginti kopūstai su burokėliais",
+    "450 g baltųjų kopūstų, 50 g burokėlių; 2 arbatiniai šaukšteliai konservavimo druskos. Svoris ir papildomas sūrymas: 3 valgomieji šaukštai konservavimo druskos vienam JAV quart vandens.",
+    "Nuplauk daržoves ir smulkiai supjaustyk; minkyk su druska, kol išsiskirs skystis.|Tvirtai suspausk švariame maistui tinkamame inde, kol jis bus pripildytas iki trijų ketvirtadalių; naudok sūrymu pripildytą svorį.|Kasdien tikrink, ar daržovės apsemtos, ir prireikus papildyk sūrymu. Raugink 20–22 °C temperatūroje apie 2–4 savaites.|Nustojus burbuliuoti patikrink pH (≤4,6) ir padėk į šaldytuvą.",
+    "Bendrojo metodo variantas, nepriklausomai nepatvirtintas. Prieš gamindamas naudok patvirtintą receptą. Laikyk po sūrymu iki 4 °C temperatūroje. Nekonservuok laikymui kambario temperatūroje. Atsiradus pelėsiui, gleivėms ar nemaloniam kvapui išmesk visą partiją."
+  ],
+  "fermented-cabbage-cauliflower": [
+    "Rauginti kopūstai su žiediniais kopūstais",
+    "300 g baltųjų kopūstų, 200 g žiedinių kopūstų; 2 arbatiniai šaukšteliai konservavimo druskos. Svoris ir papildomas sūrymas: 3 valgomieji šaukštai konservavimo druskos vienam JAV quart vandens.",
+    "Nuplauk daržoves ir smulkiai supjaustyk; minkyk su druska, kol išsiskirs skystis.|Tvirtai suspausk švariame maistui tinkamame inde, kol jis bus pripildytas iki trijų ketvirtadalių; naudok sūrymu pripildytą svorį.|Kasdien tikrink, ar daržovės apsemtos, ir prireikus papildyk sūrymu. Raugink 20–22 °C temperatūroje apie 2–4 savaites.|Nustojus burbuliuoti patikrink pH (≤4,6) ir padėk į šaldytuvą.",
+    "Bendrojo metodo variantas, nepriklausomai nepatvirtintas. Prieš gamindamas naudok patvirtintą receptą. Laikyk po sūrymu iki 4 °C temperatūroje. Nekonservuok laikymui kambario temperatūroje. Atsiradus pelėsiui, gleivėms ar nemaloniam kvapui išmesk visą partiją."
+  ],
+  "fermented-cabbage-pepper": [
+    "Rauginti kopūstai su paprikomis",
+    "400 g baltųjų kopūstų, 100 g paprikų; 2 arbatiniai šaukšteliai konservavimo druskos. Svoris ir papildomas sūrymas: 3 valgomieji šaukštai konservavimo druskos vienam JAV quart vandens.",
+    "Nuplauk daržoves ir smulkiai supjaustyk; minkyk su druska, kol išsiskirs skystis.|Tvirtai suspausk švariame maistui tinkamame inde, kol jis bus pripildytas iki trijų ketvirtadalių; naudok sūrymu pripildytą svorį.|Kasdien tikrink, ar daržovės apsemtos, ir prireikus papildyk sūrymu. Raugink 20–22 °C temperatūroje apie 2–4 savaites.|Nustojus burbuliuoti patikrink pH (≤4,6) ir padėk į šaldytuvą.",
+    "Bendrojo metodo variantas, nepriklausomai nepatvirtintas. Prieš gamindamas naudok patvirtintą receptą. Laikyk po sūrymu iki 4 °C temperatūroje. Nekonservuok laikymui kambario temperatūroje. Atsiradus pelėsiui, gleivėms ar nemaloniam kvapui išmesk visą partiją."
+  ],
+  "fermented-cabbage-celeriac": [
+    "Rauginti kopūstai su šakniniais salierais",
+    "400 g baltųjų kopūstų, 100 g šakninių salierų; 2 arbatiniai šaukšteliai konservavimo druskos. Svoris ir papildomas sūrymas: 3 valgomieji šaukštai konservavimo druskos vienam JAV quart vandens.",
+    "Nuplauk daržoves ir smulkiai supjaustyk; minkyk su druska, kol išsiskirs skystis.|Tvirtai suspausk švariame maistui tinkamame inde, kol jis bus pripildytas iki trijų ketvirtadalių; naudok sūrymu pripildytą svorį.|Kasdien tikrink, ar daržovės apsemtos, ir prireikus papildyk sūrymu. Raugink 20–22 °C temperatūroje apie 2–4 savaites.|Nustojus burbuliuoti patikrink pH (≤4,6) ir padėk į šaldytuvą.",
+    "Bendrojo metodo variantas, nepriklausomai nepatvirtintas. Prieš gamindamas naudok patvirtintą receptą. Laikyk po sūrymu iki 4 °C temperatūroje. Nekonservuok laikymui kambario temperatūroje. Atsiradus pelėsiui, gleivėms ar nemaloniam kvapui išmesk visą partiją."
+  ],
+  "quick-cucumber-lemon": [
+    "Greitai paruošti agurkai su citrina",
+    "500 g agurkų, 20 ml citrinų sulčių, 5 g druskos, krapų",
+    "Nuplauk daržoves ir plonai supjaustyk.|Sumaišyk likusius ingredientus ir sudėk į daržoves.|Šaldyk šaldytuve 2–4 valandas.",
+    "Laikyk šaldytuve iki 4 °C temperatūroje iki 2 dienų. Nekonservuok laikymui kambario temperatūroje."
+  ],
+  "quick-fennel-orange": [
+    "Pankoliai su apelsinais",
+    "250 g pankolių, 100 ml acto (5 %), 100 ml vandens, 5 g druskos, 10 g cukraus, apelsino žievelės",
+    "Nuplauk daržoves ir plonai supjaustyk.|Sumaišyk likusius ingredientus ir sudėk į daržoves.|Šaldyk šaldytuve 2–4 valandas.",
+    "Laikyk šaldytuve iki 4 °C temperatūroje iki 2 dienų. Nekonservuok laikymui kambario temperatūroje."
+  ],
+  "quick-carrot-cumin": [
+    "Greitai marinuotos morkos su kmynais",
+    "250 g morkų, 100 ml acto (5 %), 100 ml vandens, 5 g druskos, 10 g cukraus, 1 arbatinis šaukštelis kmynų (Carum carvi)",
+    "Nuplauk daržoves ir plonai supjaustyk.|Sumaišyk likusius ingredientus ir sudėk į daržoves.|Šaldyk šaldytuve 2–4 valandas.",
+    "Laikyk šaldytuve iki 4 °C temperatūroje iki 2 dienų. Nekonservuok laikymui kambario temperatūroje."
+  ],
+  "cranberry-jam-fridge": [
+    "Spanguolių uogienė laikymui šaldytuve",
+    "500 g spanguolių, 250 g cukraus, 30 ml vandens.",
+    "Nuplauk vaisius arba stiebus ir supjaustyk.|Sudėk cukrų ir vandenį.|Maišydamas troškink 20–30 minučių, kol masė sutirštės.|Greitai atvėsink.",
+    "Laikyk šaldytuve iki 4 °C temperatūroje iki 3 dienų arba užšaldyk. Nekonservuok laikymui kambario temperatūroje."
+  ],
+  "orange-marmalade-fridge": [
+    "Apelsinų marmeladas laikymui šaldytuve",
+    "500 g nuluptų apelsinų minkštimo, 250 g cukraus, 30 ml vandens.",
+    "Nuplauk vaisius arba stiebus ir supjaustyk.|Sudėk cukrų ir vandenį.|Maišydamas troškink 20–30 minučių, kol masė sutirštės.|Greitai atvėsink.",
+    "Laikyk šaldytuve iki 4 °C temperatūroje iki 3 dienų arba užšaldyk. Nekonservuok laikymui kambario temperatūroje."
+  ],
+  "rhubarb-jam-fridge": [
+    "Rabarbarų uogienė laikymui šaldytuve",
+    "500 g rabarbarų stiebų be lapų, 250 g cukraus, 30 ml vandens.",
+    "Nuplauk vaisius arba stiebus ir supjaustyk.|Sudėk cukrų ir vandenį.|Maišydamas troškink 20–30 minučių, kol masė sutirštės.|Greitai atvėsink.",
+    "Laikyk šaldytuve iki 4 °C temperatūroje iki 3 dienų arba užšaldyk. Nekonservuok laikymui kambario temperatūroje."
+  ],
+  "pear-infusion": [
+    "Kriaušių likeris",
+    "250 g kriaušių be sėklalizdžių, 500 ml gerti tinkamos degtinės (40 %), 30 g cukraus.",
+    "Nuplauk ir supjaustyk vaisius.|Sudėk į švarų stiklainį, įpilk degtinės ir suberk cukrų.|Laikyk šaldytuve 7 dienas, retkarčiais pamaišyk.|Perkošk.",
+    "Tik suaugusiesiems. Laikyk šaldytuve, ne ilgą laiką. Galutinis alkoholio kiekis nežinomas."
+  ],
+  "apple-infusion": [
+    "Obuolių likeris",
+    "250 g obuolių be sėklalizdžių, 500 ml gerti tinkamos degtinės (40 %), 30 g cukraus.",
+    "Nuplauk ir supjaustyk vaisius.|Sudėk į švarų stiklainį, įpilk degtinės ir suberk cukrų.|Laikyk šaldytuve 7 dienas, retkarčiais pamaišyk.|Perkošk.",
+    "Tik suaugusiesiems. Laikyk šaldytuve, ne ilgą laiką. Galutinis alkoholio kiekis nežinomas."
+  ],
+  "peach-infusion": [
+    "Persikų likeris",
+    "250 g persikų be kauliukų, 500 ml gerti tinkamos degtinės (40 %), 30 g cukraus.",
+    "Nuplauk ir supjaustyk vaisius.|Sudėk į švarų stiklainį, įpilk degtinės ir suberk cukrų.|Laikyk šaldytuve 7 dienas, retkarčiais pamaišyk.|Perkošk.",
+    "Tik suaugusiesiems. Laikyk šaldytuve, ne ilgą laiką. Galutinis alkoholio kiekis nežinomas."
+  ],
+  "apple-cranberry-sauce": [
+    "Obuolių ir spanguolių padažas",
+    "250 g obuolių, 150 g spanguolių, 60 g cukraus, 80 ml vandens",
+    "Nuplauk ir supjaustyk vaisius; pašalink sėklalizdžius arba kauliukus.|Sumaišyk visus ingredientus ir troškink 25–30 minučių.|Greitai atvėsink švariame inde.",
+    "Atvėsink iki 4 °C per 2 valandas; suvartok per 2 dienas arba užšaldyk. Nekonservuok laikymui kambario temperatūroje."
+  ],
+  "apricot-chutney": [
+    "Abrikosų čatnis",
+    "400 g abrikosų be kauliukų, 60 g svogūnų, 60 ml acto (5 %), 40 g cukraus",
+    "Nuplauk ir supjaustyk vaisius; pašalink sėklalizdžius arba kauliukus.|Sumaišyk visus ingredientus ir troškink 25–30 minučių.|Greitai atvėsink švariame inde.",
+    "Atvėsink iki 4 °C per 2 valandas; suvartok per 2 dienas arba užšaldyk. Nekonservuok laikymui kambario temperatūroje."
+  ],
+  "peach-chutney": [
+    "Persikų čatnis",
+    "400 g persikų be kauliukų, 60 g svogūnų, 60 ml acto (5 %), 40 g cukraus, 5 g imbiero",
+    "Nuplauk ir supjaustyk vaisius; pašalink sėklalizdžius arba kauliukus.|Sumaišyk visus ingredientus ir troškink 25–30 minučių.|Greitai atvėsink švariame inde.",
+    "Atvėsink iki 4 °C per 2 valandas; suvartok per 2 dienas arba užšaldyk. Nekonservuok laikymui kambario temperatūroje."
+  ],
+  "canned-tomato-juice": [
+    "Konservuotos pomidorų sultys",
+    "Prinokę pomidorai; vienam pint įpilk 1 valgomąjį šaukštą citrinų sulčių iš butelio arba ¼ arbatinio šaukštelio citrinų rūgšties; vienam quart atitinkamai 2 valgomuosius šaukštus arba ½ arbatinio šaukštelio.",
+    "Nuplauk, supjaustyk ir sutrink pomidorus; užvirink ir troškink 5 minutes.|Nukošk sėklas bei odeles ir vėl užvirink sultis.|Į kiekvieną stiklainį įdėk nustatytą rūgšties kiekį; pripildyk karštomis pomidorų sultimis, palik ½ colio laisvos vietos.|Apdorok verdančio vandens vonelėje.",
+    "Pint: 35/40/45/50 minučių; quart: 40/45/50/55 minučių aukštyje 0–1000 / 1001–3000 / 3001–6000 / virš 6000 pėdų. Niekada nepraleisk rūgšties įdėjimo. Patikrink dangtelių sandarumą."
+  ],
+  "canned-grape-juice": [
+    "Konservuotos vynuogių sultys",
+    "Apie 3½ lb prinokusių vynuogių vienam quart sulčių; vandens uogoms apsemti, cukraus pagal skonį.",
+    "Nuplauk vynuoges, pašalink kotelius, sutrink ir užpilk verdančiu vandeniu; troškink 10 minučių.|Perkošk, atvėsink šaldytuve 24–48 valandas ir atskirk skaidrias sultis nuo nuosėdų.|Pasaldink pagal skonį ir užvirink; pripildyk karštus sterilizuotus stiklainius, palik ¼ colio laisvos vietos.|Apdorok verdančio vandens vonelėje.",
+    "Pint/quart: 5/10/15 minučių aukštyje 0–1000 / 1001–6000 / virš 6000 pėdų. Patikrink dangtelių sandarumą."
+  ],
+  "canned-pickled-beets": [
+    "Konservuoti marinuoti burokėliai",
+    "7 lb burokėlių (2–2½ colio skersmens), 4 JAV cup acto (5 %), 2 cup vandens, 2 cup cukraus, 1½ arbatinio šaukštelio konservavimo druskos, 2 cinamono lazdelės, 12 gvazdikėlių, pasirinktinai 4–6 svogūnai.",
+    "Virk burokėlius 25–30 minučių ir išpilk virimo vandenį; atvėsink, nulupk ir supjaustyk ¼ colio storio griežinėliais.|Užvirink actą, šviežią vandenį, druską, cukrų ir prieskonių maišelį.|Sudėk burokėlius ir susmulkintus svogūnus, troškink 5 minutes ir išimk prieskonių maišelį.|Pripildyk stiklainius burokėliais ir marinatu, palik ½ colio laisvos vietos; apdorok verdančio vandens vonelėje.",
+    "Pint/quart: 30/35/40/45 minučių aukštyje 0–1000 / 1001–3000 / 3001–6000 / virš 6000 pėdų. Nekeisk acto ir vandens santykio."
+  ],
+  "canned-rhubarb": [
+    "Konservuoti virti rabarbarai",
+    "½ JAV cup cukraus vienam quart supjaustytų rabarbarų stiebų. Lapus išmesk.",
+    "Nuplauk nuvalytus stiebus ir supjaustyk ½–1 colio ilgio gabalėliais.|Sumaišyk su cukrumi, kol išsiskirs skystis.|Lėtai užvirink ir iškart pripildyk karštus stiklainius, palik ½ colio laisvos vietos.|Uždaryk dangteliu ir apdorok verdančio vandens vonelėje.",
+    "Pint/quart: 15/20/25 minučių aukštyje 0–1000 / 1001–6000 / virš 6000 pėdų. Patikrink dangtelių sandarumą."
+  ],
+  "canned-whole-grapes": [
+    "Konservuotos nesmulkintos vynuogės",
+    "Apie 2 lb kietų neprinokusių vynuogių vienam quart; lengvas cukraus sirupas (5¾ JAV cup vandens, 1½ cup cukraus).",
+    "Pašalink vynuogių kotelius ir nuplauk uogas.|Paruošk karštą cukraus sirupą.|Blanširuok vynuoges 30 sekundžių ir nusausink; pripildyk stiklainius vynuogėmis ir sirupu, palik 1 colio laisvos vietos.|Apdorok verdančio vandens vonelėje.",
+    "Pint/quart: 10/15/15/20 minučių aukštyje 0–1000 / 1001–3000 / 3001–6000 / virš 6000 pėdų. Tik karštas išpilstymas. Patikrink dangtelių sandarumą."
+  ],
+  "raspberry-juice-wine": [
+    "Aviečių sulčių vynas",
+    "4 L pasterizuotų aviečių sulčių be konservantų; vyno mielių ir mielių maistinių medžiagų pagal instrukciją; cukraus pagal hidrometro rodmenis.",
+    "Dezinfekuok įrangą; išmatuok santykinį tankį ir rūgštingumą, prireikus pridėk cukraus iki SG 1,085–1,090; sureguliuok rūgštingumą pagal šaltinį.|Įdėk mieles ir mielių maistines medžiagas bei įstatyk hidraulinį užraktą.|Stebėk santykinį tankį ir mielėms tinkamą temperatūrą; perpilk į indą su hidrauliniu užraktu pagal šaltinį.|Visiškai pasibaigus fermentacijai nupilk nuo nuosėdų ir brandink, kol išskaidrės.",
+    "Tik suaugusiesiems. Bendrojo metodo pritaikymas, o ne nepriklausomai patvirtintas receptas. Aktyvios fermentacijos metu niekada neuždaryk sandariai; išpilstyk į butelius tik visiškai pasibaigus fermentacijai."
+  ],
+  "blueberry-juice-wine": [
+    "Mėlynių sulčių vynas",
+    "4 L pasterizuotų mėlynių sulčių be konservantų; vyno mielių ir mielių maistinių medžiagų pagal instrukciją; cukraus pagal hidrometro rodmenis.",
+    "Dezinfekuok įrangą; išmatuok santykinį tankį ir rūgštingumą, prireikus pridėk cukraus iki SG 1,085–1,090; sureguliuok rūgštingumą pagal šaltinį.|Įdėk mieles ir mielių maistines medžiagas bei įstatyk hidraulinį užraktą.|Stebėk santykinį tankį ir mielėms tinkamą temperatūrą; perpilk į indą su hidrauliniu užraktu pagal šaltinį.|Visiškai pasibaigus fermentacijai nupilk nuo nuosėdų ir brandink, kol išskaidrės.",
+    "Tik suaugusiesiems. Bendrojo metodo pritaikymas, o ne nepriklausomai patvirtintas receptas. Aktyvios fermentacijos metu niekada neuždaryk sandariai; išpilstyk į butelius tik visiškai pasibaigus fermentacijai."
+  ],
+  "plum-juice-wine": [
+    "Slyvų sulčių vynas",
+    "4 L pasterizuotų slyvų sulčių be konservantų; vyno mielių ir mielių maistinių medžiagų pagal instrukciją; cukraus pagal hidrometro rodmenis.",
+    "Dezinfekuok įrangą; išmatuok santykinį tankį ir rūgštingumą, prireikus pridėk cukraus iki SG 1,085–1,090; sureguliuok rūgštingumą pagal šaltinį.|Įdėk mieles ir mielių maistines medžiagas bei įstatyk hidraulinį užraktą.|Stebėk santykinį tankį ir mielėms tinkamą temperatūrą; perpilk į indą su hidrauliniu užraktu pagal šaltinį.|Visiškai pasibaigus fermentacijai nupilk nuo nuosėdų ir brandink, kol išskaidrės.",
+    "Tik suaugusiesiems. Bendrojo metodo pritaikymas, o ne nepriklausomai patvirtintas receptas. Aktyvios fermentacijos metu niekada neuždaryk sandariai; išpilstyk į butelius tik visiškai pasibaigus fermentacijai."
+  ],
+  "peach-juice-wine": [
+    "Persikų sulčių vynas",
+    "4 L pasterizuotų persikų sulčių be konservantų; vyno mielių ir mielių maistinių medžiagų pagal instrukciją; cukraus pagal hidrometro rodmenis.",
+    "Dezinfekuok įrangą; išmatuok santykinį tankį ir rūgštingumą, prireikus pridėk cukraus iki SG 1,085–1,090; sureguliuok rūgštingumą pagal šaltinį.|Įdėk mieles ir mielių maistines medžiagas bei įstatyk hidraulinį užraktą.|Stebėk santykinį tankį ir mielėms tinkamą temperatūrą; perpilk į indą su hidrauliniu užraktu pagal šaltinį.|Visiškai pasibaigus fermentacijai nupilk nuo nuosėdų ir brandink, kol išskaidrės.",
+    "Tik suaugusiesiems. Bendrojo metodo pritaikymas, o ne nepriklausomai patvirtintas receptas. Aktyvios fermentacijos metu niekada neuždaryk sandariai; išpilstyk į butelius tik visiškai pasibaigus fermentacijai."
+  ],
+  "blackberry-juice-wine": [
+    "Gervuogių sulčių vynas",
+    "4 L pasterizuotų sodo gervuogių sulčių be konservantų; vyno mielių ir mielių maistinių medžiagų pagal instrukciją; cukraus pagal hidrometro rodmenis.",
+    "Dezinfekuok įrangą; išmatuok santykinį tankį ir rūgštingumą, prireikus pridėk cukraus iki SG 1,085–1,090; sureguliuok rūgštingumą pagal šaltinį.|Įdėk mieles ir mielių maistines medžiagas bei įstatyk hidraulinį užraktą.|Stebėk santykinį tankį ir mielėms tinkamą temperatūrą; perpilk į indą su hidrauliniu užraktu pagal šaltinį.|Visiškai pasibaigus fermentacijai nupilk nuo nuosėdų ir brandink, kol išskaidrės.",
+    "Tik suaugusiesiems. Bendrojo metodo pritaikymas, o ne nepriklausomai patvirtintas receptas. Aktyvios fermentacijos metu niekada neuždaryk sandariai; išpilstyk į butelius tik visiškai pasibaigus fermentacijai."
+  ],
+  "kiwi-jam-fridge": [
+    "Kivių uogienė laikymui šaldytuve",
+    "500 g nuluptų kivių, 250 g cukraus, 50 ml vandens.",
+    "Nuplauk paruoštus vaisius arba stiebus ir supjaustyk.|Sumaišyk su cukrumi ir vandeniu.|Maišydamas troškink 20–30 minučių, kol masė sutirštės.|Greitai atvėsink.",
+    "Laikyk šaldytuve iki 4 °C temperatūroje iki 3 dienų arba užšaldyk. Nekonservuok laikymui kambario temperatūroje."
+  ],
+  "nectarine-jam-fridge": [
+    "Nektarinų uogienė laikymui šaldytuve",
+    "500 g nektarinų be kauliukų, 250 g cukraus, 50 ml vandens.",
+    "Nuplauk paruoštus vaisius arba stiebus ir supjaustyk.|Sumaišyk su cukrumi ir vandeniu.|Maišydamas troškink 20–30 minučių, kol masė sutirštės.|Greitai atvėsink.",
+    "Laikyk šaldytuve iki 4 °C temperatūroje iki 3 dienų arba užšaldyk. Nekonservuok laikymui kambario temperatūroje."
+  ],
+  "lemon-jam-fridge": [
+    "Citrinų uogienė laikymui šaldytuve",
+    "500 g citrinų minkštimo be sėklų, 250 g cukraus, 50 ml vandens.",
+    "Nuplauk paruoštus vaisius arba stiebus ir supjaustyk.|Sumaišyk su cukrumi ir vandeniu.|Maišydamas troškink 20–30 minučių, kol masė sutirštės.|Greitai atvėsink.",
+    "Laikyk šaldytuve iki 4 °C temperatūroje iki 3 dienų arba užšaldyk. Nekonservuok laikymui kambario temperatūroje."
+  ],
+  "strawberry-rhubarb-jam": [
+    "Braškių ir rabarbarų uogienė laikymui šaldytuve",
+    "500 g braškių ir rabarbarų stiebų (po 250 g; lapus išmesk), 250 g cukraus, 50 ml vandens.",
+    "Nuplauk paruoštus vaisius arba stiebus ir supjaustyk.|Sumaišyk su cukrumi ir vandeniu.|Maišydamas troškink 20–30 minučių, kol masė sutirštės.|Greitai atvėsink.",
+    "Laikyk šaldytuve iki 4 °C temperatūroje iki 3 dienų arba užšaldyk. Nekonservuok laikymui kambario temperatūroje."
+  ],
+  "zucchini-relish": [
+    "Cukinijų relisas",
+    "300 g cukinijų, 80 g svogūnų, 60 ml acto (5 %), 40 g cukraus, 3 g druskos",
+    "Nuplauk, nuvalyk ir smulkiai supjaustyk ingredientus.|Sumaišyk ir maišydamas troškink 25–30 minučių.|Perkelk į švarų indą ir greitai atvėsink.",
+    "Laikyk šaldytuve iki 4 °C temperatūroje iki 2 dienų arba užšaldyk. Nekonservuok laikymui kambario temperatūroje."
+  ],
+  "tomato-pepper-sauce": [
+    "Pomidorų ir paprikų padažas",
+    "350 g pomidorų, 150 g paprikų, 10 ml aliejaus, 3 g druskos",
+    "Nuplauk, nuvalyk ir smulkiai supjaustyk ingredientus.|Sumaišyk ir maišydamas troškink 25–30 minučių.|Perkelk į švarų indą ir greitai atvėsink.",
+    "Laikyk šaldytuve iki 4 °C temperatūroje iki 2 dienų arba užšaldyk. Nekonservuok laikymui kambario temperatūroje."
+  ],
+  "pineapple-chutney": [
+    "Ananasų čatnis",
+    "400 g nuluptų ananasų, 60 g svogūnų, 60 ml acto (5 %), 40 g cukraus, 5 g imbiero",
+    "Nuplauk, nuvalyk ir smulkiai supjaustyk ingredientus.|Sumaišyk ir maišydamas troškink 25–30 minučių.|Perkelk į švarų indą ir greitai atvėsink.",
+    "Laikyk šaldytuve iki 4 °C temperatūroje iki 2 dienų arba užšaldyk. Nekonservuok laikymui kambario temperatūroje."
+  ],
+  "strawberry-infusion": [
+    "Braškių likeris",
+    "250 g braškių be kotelių, 500 ml gerti tinkamos degtinės (40 %), 30 g cukraus.",
+    "Nuplauk vaisius arba uogas ir supjaustyk arba sutrink.|Sudėk į švarų stiklainį kartu su degtine ir cukrumi.|Laikyk šaldytuve 7 dienas, retkarčiais pamaišyk.|Perkošk į švarų butelį.",
+    "Tik suaugusiesiems. Laikyk šaldytuve, ne ilgą laiką. Galutinis alkoholio kiekis nežinomas."
+  ],
+  "quince-infusion": [
+    "Svarainių likeris",
+    "250 g svarainių be sėklalizdžių, 500 ml gerti tinkamos degtinės (40 %), 30 g cukraus.",
+    "Nuplauk vaisius arba uogas ir supjaustyk arba sutrink.|Sudėk į švarų stiklainį kartu su degtine ir cukrumi.|Laikyk šaldytuve 7 dienas, retkarčiais pamaišyk.|Perkošk į švarų butelį.",
+    "Tik suaugusiesiems. Laikyk šaldytuve, ne ilgą laiką. Galutinis alkoholio kiekis nežinomas."
+  ],
+  "cranberry-infusion": [
+    "Spanguolių likeris",
+    "250 g spanguolių, 500 ml gerti tinkamos degtinės (40 %), 30 g cukraus.",
+    "Nuplauk vaisius arba uogas ir supjaustyk arba sutrink.|Sudėk į švarų stiklainį kartu su degtine ir cukrumi.|Laikyk šaldytuve 7 dienas, retkarčiais pamaišyk.|Perkošk į švarų butelį.",
+    "Tik suaugusiesiems. Laikyk šaldytuve, ne ilgą laiką. Galutinis alkoholio kiekis nežinomas."
   ]
 };
