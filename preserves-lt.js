@@ -1,4 +1,4 @@
-/* Lithuanian translation in progress: 140 of 200 recipes. Do not enable until complete. */
+/* Complete Lithuanian translation: 200 recipes. */
 window.SUNLIGHT_PRESERVES_LT={
   "canned-dill": [
     "Konservuoti agurkai su krapais",
@@ -839,5 +839,365 @@ window.SUNLIGHT_PRESERVES_LT={
     "250 g spanguolių, 500 ml gerti tinkamos degtinės (40 %), 30 g cukraus.",
     "Nuplauk vaisius arba uogas ir supjaustyk arba sutrink.|Sudėk į švarų stiklainį kartu su degtine ir cukrumi.|Laikyk šaldytuve 7 dienas, retkarčiais pamaišyk.|Perkošk į švarų butelį.",
     "Tik suaugusiesiems. Laikyk šaldytuve, ne ilgą laiką. Galutinis alkoholio kiekis nežinomas."
+  ],
+  "canned-pickled-carrots": [
+    "Konservuotos marinuotos morkos",
+    "2¾ lb nuluptų morkų; 5½ JAV cup acto (5 %), 1 cup vandens, 2 cup cukraus, 2 arbatiniai šaukšteliai konservavimo druskos, 8 arbatiniai šaukšteliai garstyčių sėklų, 4 arbatiniai šaukšteliai salierų sėklų.",
+    "Supjaustyk nuplautas morkas ½ colio storio griežinėliais.|Virk actą, vandenį, cukrų ir druską 3 minutes; sudėk morkas ir troškink apie 10 minučių.|Į kiekvieną karštą pint stiklainį įdėk 2 arbatinius šaukštelius garstyčių sėklų ir 1 arbatinį šaukštelį salierų sėklų; virš morkų palik 1 colio, o virš skysčio ½ colio laisvos vietos.|Uždėk konservavimo dangtelius ir apdorok verdančio vandens vonelėje.",
+    "Pint: 15/20/25 minučių aukštyje 0–1000 / 1001–6000 / virš 6000 pėdų. Nekeisk ingredientų proporcijų. Patikrink sandarumą po 12–24 valandų."
+  ],
+  "canned-bread-butter-cucumber": [
+    "Saldžiarūgščiai marinuoti agurkai",
+    "6 lb marinavimui tinkamų agurkų, 8 JAV cup susmulkintų svogūnų, ½ cup konservavimo druskos, 4 cup acto (5 %), 4½ cup cukraus, 2 valgomieji šaukštai garstyčių sėklų, 1½ valgomojo šaukšto salierų sėklų, 1 valgomasis šaukštas ciberžolės.",
+    "Nuplauk, nupjauk žiedų galus ir supjaustyk 3/16 colio storio griežinėliais; sumaišyk su svogūnais ir druska.|Uždenk ledu, šaldyk 3–4 valandas ir nusausink.|Virk likusius ingredientus 10 minučių; sudėk daržoves, vėl užvirink ir pripildyk stiklainius su skysčiu, palikdamas ½ colio laisvos vietos.|Uždėk konservavimo dangtelius ir apdorok verdančio vandens vonelėje.",
+    "Pint arba quart: 10/15/20 minučių aukštyje 0–1000 / 1001–6000 / virš 6000 pėdų. Nekeisk ingredientų proporcijų. Patikrink sandarumą po 12–24 valandų."
+  ],
+  "canned-bread-butter-zucchini": [
+    "Saldžiarūgštės marinuotos cukinijos",
+    "6 lb plonų cukinijų (1–1½ colio skersmens), 8 JAV cup susmulkintų svogūnų, ½ cup konservavimo druskos, 4 cup acto (5 %), 4½ cup cukraus, 2 valgomieji šaukštai garstyčių sėklų, 1½ valgomojo šaukšto salierų sėklų, 1 valgomasis šaukštas ciberžolės.",
+    "Nuplauk, nupjauk žiedų galus ir supjaustyk 3/16 colio storio griežinėliais; sumaišyk su svogūnais ir druska.|Uždenk ledu, šaldyk 3–4 valandas ir nusausink.|Virk likusius ingredientus 10 minučių; sudėk daržoves, vėl užvirink ir pripildyk stiklainius su skysčiu, palikdamas ½ colio laisvos vietos.|Uždėk konservavimo dangtelius ir apdorok verdančio vandens vonelėje.",
+    "Pint arba quart: 10/15/20 minučių aukštyje 0–1000 / 1001–6000 / virš 6000 pėdų. Nekeisk ingredientų proporcijų. Patikrink sandarumą po 12–24 valandų."
+  ],
+  "canned-pickled-cauliflower": [
+    "Konservuoti marinuoti žiediniai kopūstai",
+    "12 JAV cup žiedinių kopūstų žiedynų (1–2 colių), 4 cup acto (5 %), 2 cup cukraus, 2 cup susmulkintų svogūnų, 1 cup kubeliais supjaustytų raudonųjų paprikų, 2 valgomieji šaukštai garstyčių sėklų, 1 valgomasis šaukštas salierų sėklų, 1 arbatinis šaukštelis ciberžolės, 1 arbatinis šaukštelis aitriųjų paprikų dribsnių; druskos blanširavimui.",
+    "Nuplauk ir nuvalyk, blanširuok 3 minutes vandenyje, į kurį įdėta 4 arbatiniai šaukšteliai konservavimo druskos vienam JAV galonui; nusausink ir atvėsink.|Troškink actą, cukrų, svogūnus, paprikas ir prieskonius 5 minutes.|Paskirstyk svogūnus ir paprikas stiklainiuose; sudėk daržoves ir marinatą, palik ½ colio laisvos vietos.|Uždėk konservavimo dangtelius ir apdorok verdančio vandens vonelėje.",
+    "Half-pint arba pint: 10/15/20 minučių aukštyje 0–1000 / 1001–6000 / virš 6000 pėdų. Nekeisk ingredientų proporcijų. Patikrink sandarumą po 12–24 valandų."
+  ],
+  "canned-pickled-brussels": [
+    "Konservuoti marinuoti briuseliniai kopūstai",
+    "12 JAV cup mažų briuselinių kopūstų, 4 cup acto (5 %), 2 cup cukraus, 2 cup susmulkintų svogūnų, 1 cup kubeliais supjaustytų raudonųjų paprikų, 2 valgomieji šaukštai garstyčių sėklų, 1 valgomasis šaukštas salierų sėklų, 1 arbatinis šaukštelis ciberžolės, 1 arbatinis šaukštelis aitriųjų paprikų dribsnių; druskos blanširavimui.",
+    "Nuplauk ir nuvalyk, blanširuok 4 minutes vandenyje, į kurį įdėta 4 arbatiniai šaukšteliai konservavimo druskos vienam JAV galonui; nusausink ir atvėsink.|Troškink actą, cukrų, svogūnus, paprikas ir prieskonius 5 minutes.|Paskirstyk svogūnus ir paprikas stiklainiuose; sudėk daržoves ir marinatą, palik ½ colio laisvos vietos.|Uždėk konservavimo dangtelius ir apdorok verdančio vandens vonelėje.",
+    "Half-pint arba pint: 10/15/20 minučių aukštyje 0–1000 / 1001–6000 / virš 6000 pėdų. Nekeisk ingredientų proporcijų. Patikrink sandarumą po 12–24 valandų."
+  ],
+  "canned-pickled-okra": [
+    "Marinuotos okros su krapais",
+    "7 lb mažų okrų ankščių, 6 mažos aitriosios paprikos, 4 arbatiniai šaukšteliai krapų sėklų, 8–9 česnako skiltelės, ⅔ JAV cup konservavimo druskos, 6 cup vandens, 6 cup acto (5 %).",
+    "Nuplauk ir nuvalyk okras.|Į kiekvieną pint stiklainį sudėk nesmulkintas okrų ankštis ir vieną česnako skiltelę, palik ½ colio laisvos vietos.|Užvirink likusius ingredientus ir įpilk marinato iki ½ colio žemiau stiklainio krašto.|Uždėk konservavimo dangtelius ir apdorok verdančio vandens vonelėje.",
+    "Pint: 10/15/20 minučių aukštyje 0–1000 / 1001–6000 / virš 6000 pėdų. Nekeisk ingredientų proporcijų. Patikrink sandarumą po 12–24 valandų."
+  ],
+  "canned-pickled-bell-peppers": [
+    "Konservuotos marinuotos paprikos",
+    "7 lb paprikų, 3½ JAV cup cukraus, 3 cup acto (5 %), 3 cup vandens, 9 česnako skiltelės, 4½ arbatinio šaukštelio konservavimo druskos.",
+    "Nuplauk, pašalink sėklas ir supjaustyk juostelėmis.|Virk cukrų, actą ir vandenį 1 minutę; sudėk paprikas ir vėl užvirink.|Į kiekvieną sterilų half-pint stiklainį įdėk ½ česnako skiltelės ir ¼ arbatinio šaukštelio druskos (pint stiklainiui dvigubai daugiau); pripildyk paprikomis ir marinatu, palik ½ colio laisvos vietos.|Uždėk konservavimo dangtelius ir apdorok verdančio vandens vonelėje.",
+    "Half-pint arba pint: 5/10/15 minučių aukštyje 0–1000 / 1001–6000 / virš 6000 pėdų. Nekeisk ingredientų proporcijų. Patikrink sandarumą po 12–24 valandų."
+  ],
+  "canned-pickled-hot-peppers": [
+    "Konservuotos marinuotos aitriosios paprikos",
+    "4 lb aitriųjų paprikų ir 3 lb paprikų; 5 JAV cup acto (5 %), 1 cup vandens, 4 arbatiniai šaukšteliai konservavimo druskos, 2 valgomieji šaukštai cukraus, 2 česnako skiltelės.",
+    "Mūvėk pirštines; nuplauk aitriąsias paprikas, mažose padaryk 2–4 įpjovas, dideles supjaustyk ketvirčiais.|Kepk 400 °F temperatūroje 6–8 minutes, kol odelė išsipūs; atvėsink, nulupk ir suplok mažas paprikas. Pripildyk stiklainius, palik ½ colio laisvos vietos.|Troškink likusius ingredientus 10 minučių, išimk česnaką ir įpilk karšto marinato iki ½ colio žemiau stiklainio krašto.|Uždėk konservavimo dangtelius ir apdorok verdančio vandens vonelėje.",
+    "Half-pint arba pint: 10/15/20 minučių aukštyje 0–1000 / 1001–6000 / virš 6000 pėdų. Nekeisk ingredientų proporcijų. Patikrink sandarumą po 12–24 valandų."
+  ],
+  "crock-red-cabbage": [
+    "Inde rauginti raudonieji kopūstai",
+    "500 g raudonųjų kopūstų; 2¼ JAV arbatinio šaukštelio konservavimo druskos; hidraulinis užraktas, svoris ir pH matuoklis.",
+    "Nuplauk ingredientus ir supjaustyk arba sutarkuok.|Minkyk su druska, kol išsiskirs skystis; tvirtai suspausk švariame maistui tinkamame inde.|Naudok svorį, kad viskas būtų po sūrymu; prireikus įpilk 2 % sūrymo (20 g druskos litrui vandens). Įstatyk hidraulinį užraktą ir laikyk tamsoje 20–22 °C temperatūroje.|Stebėk pH ir ar viskas apsemta; paprastai 3–4 savaitės, paruošta nustojus burbuliuoti ir kai pH ≤4,6.",
+    "Bendrojo sauso sūdymo metodo pritaikymas, nepriklausomai nepatvirtintas. Prieš gamindamas naudok patvirtintą receptą. Laikyk šaldytuve iki 4 °C temperatūroje. Nekonservuok laikymui kambario temperatūroje. Išmesk supelijusias, gleivėtas ar nemalonaus kvapo partijas."
+  ],
+  "crock-cabbage-carrot": [
+    "Rauginti kopūstai su morkomis",
+    "450 g baltųjų kopūstų, 50 g morkų; 2¼ JAV arbatinio šaukštelio konservavimo druskos; hidraulinis užraktas, svoris ir pH matuoklis.",
+    "Nuplauk ingredientus ir supjaustyk arba sutarkuok.|Minkyk su druska, kol išsiskirs skystis; tvirtai suspausk švariame maistui tinkamame inde.|Naudok svorį, kad viskas būtų po sūrymu; prireikus įpilk 2 % sūrymo (20 g druskos litrui vandens). Įstatyk hidraulinį užraktą ir laikyk tamsoje 20–22 °C temperatūroje.|Stebėk pH ir ar viskas apsemta; paprastai 3–4 savaitės, paruošta nustojus burbuliuoti ir kai pH ≤4,6.",
+    "Bendrojo sauso sūdymo metodo pritaikymas, nepriklausomai nepatvirtintas. Prieš gamindamas naudok patvirtintą receptą. Laikyk šaldytuve iki 4 °C temperatūroje. Nekonservuok laikymui kambario temperatūroje. Išmesk supelijusias, gleivėtas ar nemalonaus kvapo partijas."
+  ],
+  "crock-cabbage-apple": [
+    "Rauginti kopūstai su obuoliais",
+    "450 g baltųjų kopūstų, 50 g obuolių be sėklalizdžių; 2¼ JAV arbatinio šaukštelio konservavimo druskos; hidraulinis užraktas, svoris ir pH matuoklis.",
+    "Nuplauk ingredientus ir supjaustyk arba sutarkuok.|Minkyk su druska, kol išsiskirs skystis; tvirtai suspausk švariame maistui tinkamame inde.|Naudok svorį, kad viskas būtų po sūrymu; prireikus įpilk 2 % sūrymo (20 g druskos litrui vandens). Įstatyk hidraulinį užraktą ir laikyk tamsoje 20–22 °C temperatūroje.|Stebėk pH ir ar viskas apsemta; paprastai 3–4 savaitės, paruošta nustojus burbuliuoti ir kai pH ≤4,6.",
+    "Bendrojo sauso sūdymo metodo pritaikymas, nepriklausomai nepatvirtintas. Prieš gamindamas naudok patvirtintą receptą. Laikyk šaldytuve iki 4 °C temperatūroje. Nekonservuok laikymui kambario temperatūroje. Išmesk supelijusias, gleivėtas ar nemalonaus kvapo partijas."
+  ],
+  "crock-cabbage-kohlrabi": [
+    "Rauginti kopūstai su kaliaropėmis",
+    "400 g baltųjų kopūstų, 100 g kaliaropių; 2¼ JAV arbatinio šaukštelio konservavimo druskos; hidraulinis užraktas, svoris ir pH matuoklis.",
+    "Nuplauk ingredientus ir supjaustyk arba sutarkuok.|Minkyk su druska, kol išsiskirs skystis; tvirtai suspausk švariame maistui tinkamame inde.|Naudok svorį, kad viskas būtų po sūrymu; prireikus įpilk 2 % sūrymo (20 g druskos litrui vandens). Įstatyk hidraulinį užraktą ir laikyk tamsoje 20–22 °C temperatūroje.|Stebėk pH ir ar viskas apsemta; paprastai 3–4 savaitės, paruošta nustojus burbuliuoti ir kai pH ≤4,6.",
+    "Bendrojo sauso sūdymo metodo pritaikymas, nepriklausomai nepatvirtintas. Prieš gamindamas naudok patvirtintą receptą. Laikyk šaldytuve iki 4 °C temperatūroje. Nekonservuok laikymui kambario temperatūroje. Išmesk supelijusias, gleivėtas ar nemalonaus kvapo partijas."
+  ],
+  "fermented-grated-carrot": [
+    "Raugintos tarkuotos morkos",
+    "500 g morkų; 2¼ JAV arbatinio šaukštelio konservavimo druskos; hidraulinis užraktas, svoris ir pH matuoklis.",
+    "Nuplauk ingredientus ir supjaustyk arba sutarkuok.|Minkyk su druska, kol išsiskirs skystis; tvirtai suspausk švariame maistui tinkamame inde.|Naudok svorį, kad viskas būtų po sūrymu; prireikus įpilk 2 % sūrymo (20 g druskos litrui vandens). Įstatyk hidraulinį užraktą ir laikyk tamsoje 20–22 °C temperatūroje.|Stebėk pH ir ar viskas apsemta; paprastai 3–4 savaitės, paruošta nustojus burbuliuoti ir kai pH ≤4,6.",
+    "Bendrojo sauso sūdymo metodo pritaikymas, nepriklausomai nepatvirtintas. Prieš gamindamas naudok patvirtintą receptą. Laikyk šaldytuve iki 4 °C temperatūroje. Nekonservuok laikymui kambario temperatūroje. Išmesk supelijusias, gleivėtas ar nemalonaus kvapo partijas."
+  ],
+  "fermented-red-white-cabbage": [
+    "Rauginti baltieji ir raudonieji kopūstai",
+    "250 g baltųjų kopūstų ir 250 g raudonųjų kopūstų; 2¼ JAV arbatinio šaukštelio konservavimo druskos; hidraulinis užraktas, svoris ir pH matuoklis.",
+    "Nuplauk ingredientus ir supjaustyk arba sutarkuok.|Minkyk su druska, kol išsiskirs skystis; tvirtai suspausk švariame maistui tinkamame inde.|Naudok svorį, kad viskas būtų po sūrymu; prireikus įpilk 2 % sūrymo (20 g druskos litrui vandens). Įstatyk hidraulinį užraktą ir laikyk tamsoje 20–22 °C temperatūroje.|Stebėk pH ir ar viskas apsemta; paprastai 3–4 savaitės, paruošta nustojus burbuliuoti ir kai pH ≤4,6.",
+    "Bendrojo sauso sūdymo metodo pritaikymas, nepriklausomai nepatvirtintas. Prieš gamindamas naudok patvirtintą receptą. Laikyk šaldytuve iki 4 °C temperatūroje. Nekonservuok laikymui kambario temperatūroje. Išmesk supelijusias, gleivėtas ar nemalonaus kvapo partijas."
+  ],
+  "fermented-turnip-carrot": [
+    "Raugintos ropės su morkomis",
+    "300 g ropių, 200 g morkų; 2¼ JAV arbatinio šaukštelio konservavimo druskos; hidraulinis užraktas, svoris ir pH matuoklis.",
+    "Nuplauk ingredientus ir supjaustyk arba sutarkuok.|Minkyk su druska, kol išsiskirs skystis; tvirtai suspausk švariame maistui tinkamame inde.|Naudok svorį, kad viskas būtų po sūrymu; prireikus įpilk 2 % sūrymo (20 g druskos litrui vandens). Įstatyk hidraulinį užraktą ir laikyk tamsoje 20–22 °C temperatūroje.|Stebėk pH ir ar viskas apsemta; paprastai 3–4 savaitės, paruošta nustojus burbuliuoti ir kai pH ≤4,6.",
+    "Bendrojo sauso sūdymo metodo pritaikymas, nepriklausomai nepatvirtintas. Prieš gamindamas naudok patvirtintą receptą. Laikyk šaldytuve iki 4 °C temperatūroje. Nekonservuok laikymui kambario temperatūroje. Išmesk supelijusias, gleivėtas ar nemalonaus kvapo partijas."
+  ],
+  "fermented-cabbage-ginger": [
+    "Rauginti kopūstai su imbieru",
+    "495 g baltųjų kopūstų, 5 g imbiero; 2¼ JAV arbatinio šaukštelio konservavimo druskos; hidraulinis užraktas, svoris ir pH matuoklis.",
+    "Nuplauk ingredientus ir supjaustyk arba sutarkuok.|Minkyk su druska, kol išsiskirs skystis; tvirtai suspausk švariame maistui tinkamame inde.|Naudok svorį, kad viskas būtų po sūrymu; prireikus įpilk 2 % sūrymo (20 g druskos litrui vandens). Įstatyk hidraulinį užraktą ir laikyk tamsoje 20–22 °C temperatūroje.|Stebėk pH ir ar viskas apsemta; paprastai 3–4 savaitės, paruošta nustojus burbuliuoti ir kai pH ≤4,6.",
+    "Bendrojo sauso sūdymo metodo pritaikymas, nepriklausomai nepatvirtintas. Prieš gamindamas naudok patvirtintą receptą. Laikyk šaldytuve iki 4 °C temperatūroje. Nekonservuok laikymui kambario temperatūroje. Išmesk supelijusias, gleivėtas ar nemalonaus kvapo partijas."
+  ],
+  "apricot-juice-wine": [
+    "Abrikosų sulčių vynas",
+    "4 L pasterizuotų abrikosų sulčių be konservantų; vyno mielių ir mielių maistinių medžiagų pagal instrukciją; cukraus pagal hidrometro rodmenis.",
+    "Dezinfekuok įrangą, išmatuok rūgštingumą ir santykinį tankį; sureguliuok SG pagal šaltinį iki 1,085–1,090.|Įdėk mieles ir mielių maistines medžiagas bei įstatyk hidraulinį užraktą.|Stebėk santykinį tankį ir mielėms tinkamą temperatūrą; nupilk nuo nuosėdų pagal šaltinį.|Visiškai pasibaigus fermentacijai nupilk nuo nuosėdų ir brandink, kol išskaidrės.",
+    "Tik suaugusiesiems. Bendrojo metodo pritaikymas, o ne nepriklausomai patvirtintas receptas. Niekada neuždaryk aktyviai fermentuojamo indo be dujų išėjimo angos."
+  ],
+  "cranberry-juice-wine": [
+    "Spanguolių sulčių vynas",
+    "4 L pasterizuotų spanguolių sulčių be konservantų; vyno mielių ir mielių maistinių medžiagų pagal instrukciją; cukraus pagal hidrometro rodmenis.",
+    "Dezinfekuok įrangą, išmatuok rūgštingumą ir santykinį tankį; sureguliuok SG pagal šaltinį iki 1,085–1,090.|Įdėk mieles ir mielių maistines medžiagas bei įstatyk hidraulinį užraktą.|Stebėk santykinį tankį ir mielėms tinkamą temperatūrą; nupilk nuo nuosėdų pagal šaltinį.|Visiškai pasibaigus fermentacijai nupilk nuo nuosėdų ir brandink, kol išskaidrės.",
+    "Tik suaugusiesiems. Bendrojo metodo pritaikymas, o ne nepriklausomai patvirtintas receptas. Niekada neuždaryk aktyviai fermentuojamo indo be dujų išėjimo angos."
+  ],
+  "plain-kombucha": [
+    "Juodosios arbatos kombučia",
+    "1 JAV galonas filtruoto vandens, 4–8 juodosios arbatos maišeliai, 1 cup cukraus, 1–2 cup paruoštos kombučios raugo skysčiui, 1 SCOBY.",
+    "Leisk arbatai pritraukti 10 minučių, išimk arbatos maišelius, ištirpink cukrų ir atvėsink.|Į švarų maistui tinkamą indą įdėk SCOBY ir raugo skystį.|Uždenk švariu audiniu; fermentuok 7–14 dienų 18–26 °C temperatūroje ir stebėk rūgštingumą.|Perpilk į švarų indą ir iškart atšaldyk šaldytuve, be antrosios gazuojančios fermentacijos.",
+    "Gali būti alkoholio. Pastebėjęs pelėsį išmesk visą partiją. Laikyk šaldytuve."
+  ],
+  "baechu-kimchi": [
+    "Pekininių kopūstų kimči",
+    "6–8 lb pekininių kopūstų, 1½ JAV cup rupios nejoduotos druskos, 1 galonas ir ½ cup vandens, 2 valgomieji šaukštai lipniųjų ryžių miltų, 1–10 česnako skiltelių, 3 imbiero griežinėliai, 1 cup korėjietiškų aitriųjų paprikų miltelių, 1–1½ lb daikonų, 10 svogūnų laiškų; pasirinktinai azijinė kriaušė ir 1 arbatinis šaukštelis žuvų padažo.",
+    "Supjaustyk pekininį kopūstą 2 colių dydžio gabalėliais, pamerk į viename galone vandens ištirpintos ½ cup druskos tirpalą ir nusausink; minkyk su likusia druska ir palik 3–6 valandas.|Nuplauk 3–4 kartus ir nusausink 30 minučių. Virk ryžių miltus ½ cup vandens, atvėsink ir sudėk prieskonius bei supjaustytas daržoves.|Sumaišyk su kopūstais, pripildyk švarų indą iki dviejų trečdalių; užtikrink dujų išėjimą.|Raugink maždaug 20 °C temperatūroje 1–2 dienas arba šaldytuve 3–4 dienas; įsitikink, kad pH ≤4,6.",
+    "Laikyk šaldytuve iki 4 °C temperatūroje; pageidautina suvartoti per 2 savaites. Atsiradus pelėsiui išmesk. Laikykis viso metodo šaltinyje."
+  ],
+  "canned-asparagus": [
+    "Marinuoti smidrai",
+    "10 lb smidrų, 6 didelės česnako skiltelės, po 4½ JAV cup vandens ir acto (5 %), ½ cup konservavimo druskos, 3 arbatiniai šaukšteliai krapų sėklų; pasirinktinai 6 mažos aitriosios paprikos.",
+    "Nuplauk smidrus ir supjaustyk pagal stiklainių dydį. Į kiekvieną iš šešių karštų plačiakaklių pint stiklainių įdėk po vieną česnako skiltelę.|Pripildyk smidrais, užvirink likusius ingredientus, pasirinktinai paskirstyk aitriąsias paprikas stiklainiuose ir užpilk karštu marinatu, palikdamas ½ colio laisvos vietos.|Pašalink oro burbuliukus, nuvalyk stiklainių kraštus, uždaryk dangteliais ir apdorok verdančio vandens vonelėje.",
+    "Pint: 10/15/20 minučių aukštyje 0–1000 / 1001–6000 / virš 6000 pėdų. Patikrink sandarumą po 12–24 valandų; nekeisk ingredientų proporcijų."
+  ],
+  "canned-dilled-green-beans": [
+    "Marinuotos žaliosios pupelės su krapais",
+    "4 lb šviežių žaliųjų pupelių, 8–16 krapų žiedynų, ½ JAV cup konservavimo druskos, 4 cup acto (5 %), 4 cup vandens; pasirinktinai 8 česnako skiltelės ir 1 arbatinis šaukštelis aitriųjų paprikų dribsnių.",
+    "Nuplauk ir nuvalyk pupeles, supjaustyk 4 colių ilgio gabalėliais.|Į kiekvieną sterilų pint stiklainį įdėk 1–2 krapų žiedynus ir pasirinktinai česnako skiltelę; pupeles sudėk vertikaliai.|Užvirink vandenį, actą, druską ir aitriąsias paprikas; užpilk, palikdamas ½ colio laisvos vietos, uždaryk dangteliu ir apdorok verdančio vandens vonelėje.",
+    "Pint: 5/10/15 minučių aukštyje 0–1000 / 1001–6000 / virš 6000 pėdų. Patikrink sandarumą po 12–24 valandų."
+  ],
+  "canned-dilled-yellow-beans": [
+    "Marinuotos geltonosios vaškinės pupelės su krapais",
+    "4 lb šviežių geltonųjų pupelių, 8–16 krapų žiedynų, ½ JAV cup konservavimo druskos, 4 cup acto (5 %), 4 cup vandens; pasirinktinai 8 česnako skiltelės ir 1 arbatinis šaukštelis aitriųjų paprikų dribsnių.",
+    "Nuplauk ir nuvalyk pupeles, supjaustyk 4 colių ilgio gabalėliais.|Į kiekvieną sterilų pint stiklainį įdėk 1–2 krapų žiedynus ir pasirinktinai česnako skiltelę; pupeles sudėk vertikaliai.|Užvirink vandenį, actą, druską ir aitriąsias paprikas; užpilk, palikdamas ½ colio laisvos vietos, uždaryk dangteliu ir apdorok verdančio vandens vonelėje.",
+    "Pint: 5/10/15 minučių aukštyje 0–1000 / 1001–6000 / virš 6000 pėdų. Patikrink sandarumą po 12–24 valandų."
+  ],
+  "canned-mixed-pickled-vegetables": [
+    "Konservuotas marinuotų daržovių mišinys",
+    "4 lb agurkų, 2 lb mažų svogūnų, 4 JAV cup salierų stiebų, po 2 cup morkų, raudonųjų paprikų ir žiedinių kopūstų; 5 cup acto (5 %), ¼ cup paruoštų garstyčių, ½ cup konservavimo druskos, 3½ cup cukraus, 3 valgomieji šaukštai salierų sėklų, 2 valgomieji šaukštai garstyčių sėklų, po ½ arbatinio šaukštelio gvazdikėlių ir ciberžolės.",
+    "Paruošk daržoves šaltinyje nurodyto dydžio, sumaišyk ir šaldyk po ledu 3–4 valandas.|Užvirink actą, garstyčias, druską, cukrų ir prieskonius; nusausink daržoves, sudėk į marinatą ir lėtai vėl užvirink.|Atskirk daržoves nuo marinato ir išsaugok marinatą. Pripildyk sterilius pint arba švarius quart stiklainius daržovėmis ir skysčiu, palik ½ colio laisvos vietos.|Uždaryk dangteliu ir apdorok verdančio vandens vonelėje.",
+    "Pint: 5/10/15 minučių; quart: 10/15/20 minučių aukštyje 0–1000 / 1001–6000 / virš 6000 pėdų. Patikrink sandarumą po 12–24 valandų."
+  ],
+  "canned-three-bean-salad": [
+    "Marinuotos trijų rūšių pupelių salotos",
+    "1½ JAV cup blanširuotų šviežių žaliųjų pupelių, 1½ cup nusausintų konservuotų raudonųjų pupelių, 1 cup nusausintų konservuotų avinžirnių, po ½ cup svogūnų, salierų, žaliųjų paprikų ir acto (5 %), ¼ cup citrinų sulčių iš butelio, ¾ cup cukraus, ¼ cup aliejaus, ½ arbatinio šaukštelio konservavimo druskos, 1¼ cup vandens.",
+    "Supjaustyk žaliąsias pupeles 1–2 colių ilgio gabalėliais, blanširuok 3 minutes ir atvėsink; nuplauk ir nusausink raudonąsias pupeles.|Užvirink actą, citrinų sultis, cukrų ir vandenį; nukelk nuo ugnies ir įmaišyk aliejų bei druską.|Sudėk daržoves ir pupeles, atsargiai užvirink; marinuok šaldytuve 12–14 valandų ir vėl užvirink.|Pripildyk švarius stiklainius daržovėmis ir karštu skysčiu, palik ½ colio laisvos vietos; apdorok verdančio vandens vonelėje.",
+    "Half-pint arba pint: 15/20/25 minučių aukštyje 0–1000 / 1001–6000 / virš 6000 pėdų. Patikrink sandarumą po 12–24 valandų."
+  ],
+  "crock-cabbage-caraway": [
+    "Rauginti kopūstai su kmynais",
+    "500 g baltųjų kopūstų, 1 arbatinis šaukštelis kmynų (Carum carvi); 2 JAV arbatiniai šaukšteliai konservavimo druskos; hidraulinis užraktas, svoris ir pH matuoklis.",
+    "Nuplauk daržoves ir supjaustyk arba sutarkuok; įdėk nurodytą druskos ir prieskonių kiekį.|Minkyk, kol išsiskirs skystis, ir tvirtai suspausk švariame maistui tinkamame inde.|Naudok svorį, kad viskas būtų 1–2 coliais žemiau sūrymo paviršiaus; prireikus įpilk 2 % sūrymo (20 g druskos litrui vandens).|Įstatyk hidraulinį užraktą, laikyk tamsoje 20–22 °C temperatūroje, stebėk pH ir ar viskas apsemta. Paprastai 3–4 savaitės: baik tik kai pH ≤4,6 ir nustos burbuliuoti.",
+    "Bendrųjų UMN rekomendacijų pritaikymas, nepriklausomai nepatvirtintas. Prieš gamindamas naudok patvirtintą receptą. Laikyk šaldytuve iki 4 °C temperatūroje; nekonservuok laikymui kambario temperatūroje. Išmesk supelijusias, gleivėtas ar nemalonaus kvapo partijas."
+  ],
+  "crock-cabbage-dill": [
+    "Rauginti kopūstai su krapais",
+    "500 g baltųjų kopūstų, 1 arbatinis šaukštelis krapų sėklų; 2 JAV arbatiniai šaukšteliai konservavimo druskos; hidraulinis užraktas, svoris ir pH matuoklis.",
+    "Nuplauk daržoves ir supjaustyk arba sutarkuok; įdėk nurodytą druskos ir prieskonių kiekį.|Minkyk, kol išsiskirs skystis, ir tvirtai suspausk švariame maistui tinkamame inde.|Naudok svorį, kad viskas būtų 1–2 coliais žemiau sūrymo paviršiaus; prireikus įpilk 2 % sūrymo (20 g druskos litrui vandens).|Įstatyk hidraulinį užraktą, laikyk tamsoje 20–22 °C temperatūroje, stebėk pH ir ar viskas apsemta. Paprastai 3–4 savaitės: baik tik kai pH ≤4,6 ir nustos burbuliuoti.",
+    "Bendrųjų UMN rekomendacijų pritaikymas, nepriklausomai nepatvirtintas. Prieš gamindamas naudok patvirtintą receptą. Laikyk šaldytuve iki 4 °C temperatūroje; nekonservuok laikymui kambario temperatūroje. Išmesk supelijusias, gleivėtas ar nemalonaus kvapo partijas."
+  ],
+  "crock-cabbage-juniper": [
+    "Rauginti kopūstai su kadagių uogomis",
+    "500 g baltųjų kopūstų, 3 valgomos kadagių uogos; 2 JAV arbatiniai šaukšteliai konservavimo druskos; hidraulinis užraktas, svoris ir pH matuoklis.",
+    "Nuplauk daržoves ir supjaustyk arba sutarkuok; įdėk nurodytą druskos ir prieskonių kiekį.|Minkyk, kol išsiskirs skystis, ir tvirtai suspausk švariame maistui tinkamame inde.|Naudok svorį, kad viskas būtų 1–2 coliais žemiau sūrymo paviršiaus; prireikus įpilk 2 % sūrymo (20 g druskos litrui vandens).|Įstatyk hidraulinį užraktą, laikyk tamsoje 20–22 °C temperatūroje, stebėk pH ir ar viskas apsemta. Paprastai 3–4 savaitės: baik tik kai pH ≤4,6 ir nustos burbuliuoti.",
+    "Bendrųjų UMN rekomendacijų pritaikymas, nepriklausomai nepatvirtintas. Prieš gamindamas naudok patvirtintą receptą. Laikyk šaldytuve iki 4 °C temperatūroje; nekonservuok laikymui kambario temperatūroje. Išmesk supelijusias, gleivėtas ar nemalonaus kvapo partijas."
+  ],
+  "crock-cabbage-mustard": [
+    "Rauginti kopūstai su garstyčių sėklomis",
+    "500 g baltųjų kopūstų, 1 arbatinis šaukštelis garstyčių sėklų; 2 JAV arbatiniai šaukšteliai konservavimo druskos; hidraulinis užraktas, svoris ir pH matuoklis.",
+    "Nuplauk daržoves ir supjaustyk arba sutarkuok; įdėk nurodytą druskos ir prieskonių kiekį.|Minkyk, kol išsiskirs skystis, ir tvirtai suspausk švariame maistui tinkamame inde.|Naudok svorį, kad viskas būtų 1–2 coliais žemiau sūrymo paviršiaus; prireikus įpilk 2 % sūrymo (20 g druskos litrui vandens).|Įstatyk hidraulinį užraktą, laikyk tamsoje 20–22 °C temperatūroje, stebėk pH ir ar viskas apsemta. Paprastai 3–4 savaitės: baik tik kai pH ≤4,6 ir nustos burbuliuoti.",
+    "Bendrųjų UMN rekomendacijų pritaikymas, nepriklausomai nepatvirtintas. Prieš gamindamas naudok patvirtintą receptą. Laikyk šaldytuve iki 4 °C temperatūroje; nekonservuok laikymui kambario temperatūroje. Išmesk supelijusias, gleivėtas ar nemalonaus kvapo partijas."
+  ],
+  "crock-cabbage-coriander": [
+    "Rauginti kopūstai su kalendrų sėklomis",
+    "500 g baltųjų kopūstų, 1 arbatinis šaukštelis kalendrų sėklų; 2 JAV arbatiniai šaukšteliai konservavimo druskos; hidraulinis užraktas, svoris ir pH matuoklis.",
+    "Nuplauk daržoves ir supjaustyk arba sutarkuok; įdėk nurodytą druskos ir prieskonių kiekį.|Minkyk, kol išsiskirs skystis, ir tvirtai suspausk švariame maistui tinkamame inde.|Naudok svorį, kad viskas būtų 1–2 coliais žemiau sūrymo paviršiaus; prireikus įpilk 2 % sūrymo (20 g druskos litrui vandens).|Įstatyk hidraulinį užraktą, laikyk tamsoje 20–22 °C temperatūroje, stebėk pH ir ar viskas apsemta. Paprastai 3–4 savaitės: baik tik kai pH ≤4,6 ir nustos burbuliuoti.",
+    "Bendrųjų UMN rekomendacijų pritaikymas, nepriklausomai nepatvirtintas. Prieš gamindamas naudok patvirtintą receptą. Laikyk šaldytuve iki 4 °C temperatūroje; nekonservuok laikymui kambario temperatūroje. Išmesk supelijusias, gleivėtas ar nemalonaus kvapo partijas."
+  ],
+  "fermented-kohlrabi-carrot": [
+    "Raugintos kaliaropės su morkomis",
+    "300 g kaliaropių, 200 g morkų; 2 JAV arbatiniai šaukšteliai konservavimo druskos; hidraulinis užraktas, svoris ir pH matuoklis.",
+    "Nuplauk daržoves ir supjaustyk arba sutarkuok; įdėk nurodytą druskos ir prieskonių kiekį.|Minkyk, kol išsiskirs skystis, ir tvirtai suspausk švariame maistui tinkamame inde.|Naudok svorį, kad viskas būtų 1–2 coliais žemiau sūrymo paviršiaus; prireikus įpilk 2 % sūrymo (20 g druskos litrui vandens).|Įstatyk hidraulinį užraktą, laikyk tamsoje 20–22 °C temperatūroje, stebėk pH ir ar viskas apsemta. Paprastai 3–4 savaitės: baik tik kai pH ≤4,6 ir nustos burbuliuoti.",
+    "Bendrųjų UMN rekomendacijų pritaikymas, nepriklausomai nepatvirtintas. Prieš gamindamas naudok patvirtintą receptą. Laikyk šaldytuve iki 4 °C temperatūroje; nekonservuok laikymui kambario temperatūroje. Išmesk supelijusias, gleivėtas ar nemalonaus kvapo partijas."
+  ],
+  "fermented-red-cabbage-beet": [
+    "Rauginti raudonieji kopūstai su burokėliais",
+    "450 g raudonųjų kopūstų, 50 g burokėlių; 2 JAV arbatiniai šaukšteliai konservavimo druskos; hidraulinis užraktas, svoris ir pH matuoklis.",
+    "Nuplauk daržoves ir supjaustyk arba sutarkuok; įdėk nurodytą druskos ir prieskonių kiekį.|Minkyk, kol išsiskirs skystis, ir tvirtai suspausk švariame maistui tinkamame inde.|Naudok svorį, kad viskas būtų 1–2 coliais žemiau sūrymo paviršiaus; prireikus įpilk 2 % sūrymo (20 g druskos litrui vandens).|Įstatyk hidraulinį užraktą, laikyk tamsoje 20–22 °C temperatūroje, stebėk pH ir ar viskas apsemta. Paprastai 3–4 savaitės: baik tik kai pH ≤4,6 ir nustos burbuliuoti.",
+    "Bendrųjų UMN rekomendacijų pritaikymas, nepriklausomai nepatvirtintas. Prieš gamindamas naudok patvirtintą receptą. Laikyk šaldytuve iki 4 °C temperatūroje; nekonservuok laikymui kambario temperatūroje. Išmesk supelijusias, gleivėtas ar nemalonaus kvapo partijas."
+  ],
+  "fermented-carrot-ginger": [
+    "Raugintos morkos su imbieru",
+    "495 g morkų, 5 g imbiero; 2 JAV arbatiniai šaukšteliai konservavimo druskos; hidraulinis užraktas, svoris ir pH matuoklis.",
+    "Nuplauk daržoves ir supjaustyk arba sutarkuok; įdėk nurodytą druskos ir prieskonių kiekį.|Minkyk, kol išsiskirs skystis, ir tvirtai suspausk švariame maistui tinkamame inde.|Naudok svorį, kad viskas būtų 1–2 coliais žemiau sūrymo paviršiaus; prireikus įpilk 2 % sūrymo (20 g druskos litrui vandens).|Įstatyk hidraulinį užraktą, laikyk tamsoje 20–22 °C temperatūroje, stebėk pH ir ar viskas apsemta. Paprastai 3–4 savaitės: baik tik kai pH ≤4,6 ir nustos burbuliuoti.",
+    "Bendrųjų UMN rekomendacijų pritaikymas, nepriklausomai nepatvirtintas. Prieš gamindamas naudok patvirtintą receptą. Laikyk šaldytuve iki 4 °C temperatūroje; nekonservuok laikymui kambario temperatūroje. Išmesk supelijusias, gleivėtas ar nemalonaus kvapo partijas."
+  ],
+  "fermented-cabbage-radish": [
+    "Rauginti kopūstai su ridikėliais",
+    "400 g baltųjų kopūstų, 100 g ridikėlių; 2 JAV arbatiniai šaukšteliai konservavimo druskos; hidraulinis užraktas, svoris ir pH matuoklis.",
+    "Nuplauk daržoves ir supjaustyk arba sutarkuok; įdėk nurodytą druskos ir prieskonių kiekį.|Minkyk, kol išsiskirs skystis, ir tvirtai suspausk švariame maistui tinkamame inde.|Naudok svorį, kad viskas būtų 1–2 coliais žemiau sūrymo paviršiaus; prireikus įpilk 2 % sūrymo (20 g druskos litrui vandens).|Įstatyk hidraulinį užraktą, laikyk tamsoje 20–22 °C temperatūroje, stebėk pH ir ar viskas apsemta. Paprastai 3–4 savaitės: baik tik kai pH ≤4,6 ir nustos burbuliuoti.",
+    "Bendrųjų UMN rekomendacijų pritaikymas, nepriklausomai nepatvirtintas. Prieš gamindamas naudok patvirtintą receptą. Laikyk šaldytuve iki 4 °C temperatūroje; nekonservuok laikymui kambario temperatūroje. Išmesk supelijusias, gleivėtas ar nemalonaus kvapo partijas."
+  ],
+  "redcurrant-juice-wine": [
+    "Raudonųjų serbentų sulčių vynas",
+    "4 L pasterizuotų raudonųjų serbentų sulčių be konservantų; vyno mielių ir mielių maistinių medžiagų pagal instrukciją; cukraus pagal hidrometro rodmenis.",
+    "Dezinfekuok įrangą, išmatuok rūgštingumą ir santykinį tankį; sureguliuok SG pagal šaltinį iki 1,085–1,090.|Įdėk mieles ir mielių maistines medžiagas bei įstatyk hidraulinį užraktą.|Stebėk santykinį tankį ir mielėms tinkamą temperatūrą; nupilk nuo nuosėdų pagal šaltinį.|Visiškai pasibaigus fermentacijai nupilk nuo nuosėdų ir brandink, kol išskaidrės.",
+    "Tik suaugusiesiems. Bendrojo metodo pritaikymas, nepriklausomai nepatvirtintas. Išpilstyk į butelius tik visiškai pasibaigus fermentacijai; aktyvios fermentacijos metu niekada neuždaryk sandariai."
+  ],
+  "gooseberry-juice-wine": [
+    "Agrastų sulčių vynas",
+    "4 L pasterizuotų agrastų sulčių be konservantų; vyno mielių ir mielių maistinių medžiagų pagal instrukciją; cukraus pagal hidrometro rodmenis.",
+    "Dezinfekuok įrangą, išmatuok rūgštingumą ir santykinį tankį; sureguliuok SG pagal šaltinį iki 1,085–1,090.|Įdėk mieles ir mielių maistines medžiagas bei įstatyk hidraulinį užraktą.|Stebėk santykinį tankį ir mielėms tinkamą temperatūrą; nupilk nuo nuosėdų pagal šaltinį.|Visiškai pasibaigus fermentacijai nupilk nuo nuosėdų ir brandink, kol išskaidrės.",
+    "Tik suaugusiesiems. Bendrojo metodo pritaikymas, nepriklausomai nepatvirtintas. Išpilstyk į butelius tik visiškai pasibaigus fermentacijai; aktyvios fermentacijos metu niekada neuždaryk sandariai."
+  ],
+  "pineapple-juice-wine": [
+    "Ananasų sulčių vynas",
+    "4 L pasterizuotų ananasų sulčių be konservantų; vyno mielių ir mielių maistinių medžiagų pagal instrukciją; cukraus pagal hidrometro rodmenis.",
+    "Dezinfekuok įrangą, išmatuok rūgštingumą ir santykinį tankį; sureguliuok SG pagal šaltinį iki 1,085–1,090.|Įdėk mieles ir mielių maistines medžiagas bei įstatyk hidraulinį užraktą.|Stebėk santykinį tankį ir mielėms tinkamą temperatūrą; nupilk nuo nuosėdų pagal šaltinį.|Visiškai pasibaigus fermentacijai nupilk nuo nuosėdų ir brandink, kol išskaidrės.",
+    "Tik suaugusiesiems. Bendrojo metodo pritaikymas, nepriklausomai nepatvirtintas. Išpilstyk į butelius tik visiškai pasibaigus fermentacijai; aktyvios fermentacijos metu niekada neuždaryk sandariai."
+  ],
+  "traditional-still-mead": [
+    "Tradicinis negazuotas midus",
+    "14 lb medaus, 4 JAV galonai vandens, du pakeliai šampano mielių, po 5 g, ½ arbatinio šaukštelio mielių maistinių medžiagų (arba kiekis pagal produkto instrukciją).",
+    "Sumaišyk medų ir vandenį, palaikyk 71 °C temperatūroje 20 minučių; atvėsink iki mielėms tinkamos temperatūros.|Dezinfekuok fermentavimo indą, įdėk mielių maistinių medžiagų ir paruoštų mielių; įstatyk hidraulinį užraktą ir stebėk santykinį tankį.|Prireikus nupilk nuo nuosėdų; pasibaigus fermentacijai palik skaidrėti ir bręsti 3–4 mėnesius.|Išpilstyk į butelius tik visiškai pasibaigus fermentacijai; nedėk cukraus gazavimui.",
+    "Tik suaugusiesiems. Aktyvios fermentacijos metu niekada neuždaryk sandariai; alkoholio kiekis priklauso nuo pradinio ir galutinio santykinio tankio."
+  ],
+  "kombucha-ginger-serving": [
+    "Imbierų kombučia",
+    "250 ml paruoštos atšaldytos kombučios, 5 g šviežio imbiero, 1 arbatinis šaukštelis medaus, ledo.",
+    "Nuplauk šviežius ingredientus, supjaustyk arba sutrink.|Sumaišyk su paruošta kombučia švarioje stiklinėje.|Patiekiama su ledu. Nefermentuok pakartotinai.",
+    "Gerk iškart arba laikyk iki 4 °C temperatūroje iki 2 dienų. Gali būti alkoholio; neuždaryk sandariai gazavimui."
+  ],
+  "kombucha-strawberry-basil": [
+    "Braškių ir bazilikų kombučia",
+    "250 ml paruoštos atšaldytos kombučios, 50 g braškių, 3 bazilikų lapai, ledo.",
+    "Nuplauk šviežius ingredientus, supjaustyk arba sutrink.|Sumaišyk su paruošta kombučia švarioje stiklinėje.|Patiekiama su ledu. Nefermentuok pakartotinai.",
+    "Gerk iškart arba laikyk iki 4 °C temperatūroje iki 2 dienų. Gali būti alkoholio; neuždaryk sandariai gazavimui."
+  ],
+  "green-tomato-relish": [
+    "Žaliųjų pomidorų relisas",
+    "10 lb žaliųjų pomidorų, po 1½ lb raudonųjų ir žaliųjų paprikų, 2 lb svogūnų, ½ JAV cup konservavimo druskos, 4 cup vandens, 4 cup cukraus, 4 cup acto (5 %), ⅓ cup paruoštų geltonųjų garstyčių, 2 valgomieji šaukštai kukurūzų krakmolo.",
+    "Susmulkink daržoves; užpilk vandenyje ištirpinta druska.|Užvirink, troškink 5 minutes ir nusausink.|Sudėk likusius ingredientus ir švelniai virk 5 minutes.|Pripildyk sterilius pint stiklainius, palik ½ colio laisvos vietos.|Uždaryk dangteliu ir apdorok verdančio vandens vonelėje.",
+    "Pint: 5/10/15 minučių aukštyje 0–1000 / 1001–6000 / virš 6000 pėdų. Prieš gamindamas perskaityk visą receptą šaltinyje; nekeisk ingredientų proporcijų. Patikrink dangtelių sandarumą."
+  ],
+  "cucumber-relish": [
+    "Agurkų relisas",
+    "12 JAV cup susmulkintų agurkų, po 3 cup raudonųjų ir žaliųjų paprikų, 1 cup svogūnų, ¾ cup konservavimo druskos, 4 cup ledo, 8 cup vandens, 2 cup cukraus, po 4 arbatinius šaukštelius garstyčių sėklų, ciberžolės, kvapiųjų pipirų ir gvazdikėlių, 6 cup baltojo acto (5 %).",
+    "Mirkyk daržoves pasūdytame lediniame vandenyje 4 valandas; nusausink, mirkyk naujame lediniame vandenyje 1 valandą ir vėl nusausink.|Užvirink actą ir cukrų kartu su prieskonių maišeliu; užpilk daržoves ir šaldyk šaldytuve 24 valandas.|Vėl užvirink, pripildyk švarius stiklainius karštu mišiniu ir palik ½ colio laisvos vietos.|Uždaryk dangteliu ir apdorok verdančio vandens vonelėje.",
+    "Half-pint/pint: 10/15/20 minučių aukštyje 0–1000 / 1001–6000 / virš 6000 pėdų. Prieš gamindamas perskaityk visą receptą šaltinyje; nekeisk ingredientų proporcijų. Patikrink dangtelių sandarumą."
+  ],
+  "corn-relish": [
+    "Marinuotų kukurūzų relisas",
+    "10 JAV cup kukurūzų grūdų, po 2½ cup raudonųjų paprikų, žaliųjų paprikų ir salierų, 1¼ cup svogūnų, 1¾ cup cukraus, 5 cup acto (5 %), 2½ valgomojo šaukšto konservavimo druskos, 2½ arbatinio šaukštelio salierų sėklų, 2½ valgomojo šaukšto garstyčių miltelių, 1¼ arbatinio šaukštelio ciberžolės.",
+    "Virk kukurūzų burbuoles 5 minutes, atvėsink ir nupjauk grūdus.|Troškink susmulkintas daržoves, išskyrus kukurūzus, su actu, cukrumi, druska ir salierų sėklomis 5 minutes.|Sumaišyk garstyčias ir ciberžolę su ½ cup karšto mišinio, supilk atgal kartu su kukurūzais ir troškink 5 minutes.|Pripildyk karštu mišiniu ir palik ½ colio laisvos vietos.|Uždaryk dangteliu ir apdorok verdančio vandens vonelėje.",
+    "Half-pint/pint: 15/20/25 minučių aukštyje 0–1000 / 1001–6000 / virš 6000 pėdų. Prieš gamindamas perskaityk visą receptą šaltinyje; nekeisk ingredientų proporcijų. Patikrink dangtelių sandarumą."
+  ],
+  "sweet-green-tomatoes": [
+    "Saldžiarūgščiai žalieji pomidorai",
+    "10–11 lb žaliųjų pomidorų (16 JAV cup susmulkintų), 2 cup susmulkintų svogūnų, ¼ cup konservavimo druskos, 3 cup rudojo cukraus, 4 cup acto (5 %), po 1 valgomąjį šaukštą garstyčių sėklų, kvapiųjų pipirų, salierų sėklų ir gvazdikėlių.",
+    "Susmulkink pomidorus ir svogūnus; įdėk druskos, palik 4–6 valandas ir nusausink.|Ištirpink cukrų acte, sudėk prieskonių maišelį ir daržoves; prireikus įpilk vandens tik tiek, kad apsemtų.|Troškink 30 minučių, kol pomidorai taps pusiau permatomi; išimk prieskonius.|Pripildyk karštais pomidorais ir marinatu, palik ½ colio laisvos vietos.|Uždaryk dangteliu ir apdorok verdančio vandens vonelėje.",
+    "Pint: 10/15/20; quart: 15/20/25 minučių aukštyje 0–1000 / 1001–6000 / virš 6000 pėdų. Prieš gamindamas perskaityk visą receptą šaltinyje; nekeisk ingredientų proporcijų. Patikrink dangtelių sandarumą."
+  ],
+  "crock-garlic-dill": [
+    "Rauginti agurkai su česnakais ir krapais",
+    "1 JAV galono talpos indui: 4 lb agurkų, 8 cup vandens, ½ cup konservavimo druskos, ¼ cup acto (5 %), 2 valgomieji šaukštai krapų sėklų, 2 česnako skiltelės.",
+    "Nuplauk agurkus ir nupjauk 1/16 colio nuo žiedų galų.|Sluoksniuok pusę krapų, agurkus ir likusius prieskonius.|Ištirpink druską vandenyje ir acte; užpilk ir prispausk maistui tinkamu svoriu.|Raugink 21–24 °C temperatūroje 3–4 savaites, tikrink kelis kartus per savaitę.",
+    "Variantas su šaltinyje leidžiamais pasirinktiniais prieskoniais. Nekeisk sūrymo. Paruoštus agurkus laikyk šaldytuve; išmesk minkštus, gleivėtus ar nemalonaus kvapo agurkus."
+  ],
+  "crock-garlic-hot-dill": [
+    "Rauginti agurkai su česnakais ir aitriosiomis paprikomis",
+    "1 JAV galono talpos indui: 4 lb agurkų, 8 cup vandens, ½ cup konservavimo druskos, ¼ cup acto (5 %), 2 valgomieji šaukštai krapų sėklų, 2 česnako skiltelės, 2 džiovintos aitriosios paprikos.",
+    "Nuplauk agurkus ir nupjauk 1/16 colio nuo žiedų galų.|Sluoksniuok pusę krapų, agurkus ir likusius prieskonius.|Ištirpink druską vandenyje ir acte; užpilk ir prispausk maistui tinkamu svoriu.|Raugink 21–24 °C temperatūroje 3–4 savaites, tikrink kelis kartus per savaitę.",
+    "Variantas su šaltinyje leidžiamais pasirinktiniais prieskoniais. Nekeisk sūrymo. Paruoštus agurkus laikyk šaldytuve; išmesk minkštus, gleivėtus ar nemalonaus kvapo agurkus."
+  ],
+  "crock-garlic-spiced-dill": [
+    "Rauginti agurkai su česnakais ir prieskoniais",
+    "1 JAV galono talpos indui: 4 lb agurkų, 8 cup vandens, ½ cup konservavimo druskos, ¼ cup acto (5 %), 2 valgomieji šaukštai krapų sėklų, 2 česnako skiltelės, 2 arbatiniai šaukšteliai nesmulkintų marinavimo prieskonių.",
+    "Nuplauk agurkus ir nupjauk 1/16 colio nuo žiedų galų.|Sluoksniuok pusę krapų, agurkus ir likusius prieskonius.|Ištirpink druską vandenyje ir acte; užpilk ir prispausk maistui tinkamu svoriu.|Raugink 21–24 °C temperatūroje 3–4 savaites, tikrink kelis kartus per savaitę.",
+    "Variantas su šaltinyje leidžiamais pasirinktiniais prieskoniais. Nekeisk sūrymo. Paruoštus agurkus laikyk šaldytuve; išmesk minkštus, gleivėtus ar nemalonaus kvapo agurkus."
+  ],
+  "crock-hot-spiced-dill": [
+    "Rauginti agurkai su aitriosiomis paprikomis ir prieskoniais",
+    "1 JAV galono talpos indui: 4 lb agurkų, 8 cup vandens, ½ cup konservavimo druskos, ¼ cup acto (5 %), 2 valgomieji šaukštai krapų sėklų, 2 džiovintos aitriosios paprikos, 2 arbatiniai šaukšteliai nesmulkintų marinavimo prieskonių.",
+    "Nuplauk agurkus ir nupjauk 1/16 colio nuo žiedų galų.|Sluoksniuok pusę krapų, agurkus ir likusius prieskonius.|Ištirpink druską vandenyje ir acte; užpilk ir prispausk maistui tinkamu svoriu.|Raugink 21–24 °C temperatūroje 3–4 savaites, tikrink kelis kartus per savaitę.",
+    "Variantas su šaltinyje leidžiamais pasirinktiniais prieskoniais. Nekeisk sūrymo. Paruoštus agurkus laikyk šaldytuve; išmesk minkštus, gleivėtus ar nemalonaus kvapo agurkus."
+  ],
+  "crock-full-spice-dill": [
+    "Rauginti agurkai su trimis priedais",
+    "1 JAV galono talpos indui: 4 lb agurkų, 8 cup vandens, ½ cup konservavimo druskos, ¼ cup acto (5 %), 2 valgomieji šaukštai krapų sėklų, 2 česnako skiltelės, 2 džiovintos aitriosios paprikos, 2 arbatiniai šaukšteliai nesmulkintų marinavimo prieskonių.",
+    "Nuplauk agurkus ir nupjauk 1/16 colio nuo žiedų galų.|Sluoksniuok pusę krapų, agurkus ir likusius prieskonius.|Ištirpink druską vandenyje ir acte; užpilk ir prispausk maistui tinkamu svoriu.|Raugink 21–24 °C temperatūroje 3–4 savaites, tikrink kelis kartus per savaitę.",
+    "Variantas su šaltinyje leidžiamais pasirinktiniais prieskoniais. Nekeisk sūrymo. Paruoštus agurkus laikyk šaldytuve; išmesk minkštus, gleivėtus ar nemalonaus kvapo agurkus."
+  ],
+  "fermented-cabbage-fennel": [
+    "Rauginti kopūstai su pankoliais",
+    "2 kg baltųjų kopūstų, 270 g pankolių; 3 JAV valgomieji šaukštai konservavimo druskos, hidraulinis užraktas, svoris ir pH matuoklis.",
+    "Nuplauk ingredientus ir smulkiai supjaustyk.|Minkyk su druska, kol išsiskirs skystis; tvirtai suspausk švariame maistui tinkamame inde.|Naudok svorį, kad viskas būtų po sūrymu; prireikus įpilk 2 % sūrymo. Įstatyk hidraulinį užraktą ir laikyk 20–22 °C temperatūroje.|Stebėk pH ir ar viskas apsemta; paprastai 3–4 savaitės. Nustojus burbuliuoti ir kai pH ≤4,6, padėk į šaldytuvą.",
+    "Bendrojo metodo pritaikymas, nepriklausomai nepatvirtintas; naudok šaltinio patvirtintą receptą. Nekonservuok laikymui kambario temperatūroje; laikyk iki 4 °C temperatūroje. Išmesk sugedusias partijas."
+  ],
+  "fermented-cabbage-daikon": [
+    "Rauginti kopūstai su daikonais",
+    "2 kg baltųjų kopūstų, 270 g daikonų; 3 JAV valgomieji šaukštai konservavimo druskos, hidraulinis užraktas, svoris ir pH matuoklis.",
+    "Nuplauk ingredientus ir smulkiai supjaustyk.|Minkyk su druska, kol išsiskirs skystis; tvirtai suspausk švariame maistui tinkamame inde.|Naudok svorį, kad viskas būtų po sūrymu; prireikus įpilk 2 % sūrymo. Įstatyk hidraulinį užraktą ir laikyk 20–22 °C temperatūroje.|Stebėk pH ir ar viskas apsemta; paprastai 3–4 savaitės. Nustojus burbuliuoti ir kai pH ≤4,6, padėk į šaldytuvą.",
+    "Bendrojo metodo pritaikymas, nepriklausomai nepatvirtintas; naudok šaltinio patvirtintą receptą. Nekonservuok laikymui kambario temperatūroje; laikyk iki 4 °C temperatūroje. Išmesk sugedusias partijas."
+  ],
+  "fermented-carrot-beet": [
+    "Raugintos morkos su burokėliais",
+    "1,8 kg morkų, 470 g burokėlių; 3 JAV valgomieji šaukštai konservavimo druskos, hidraulinis užraktas, svoris ir pH matuoklis.",
+    "Nuplauk ingredientus ir smulkiai supjaustyk.|Minkyk su druska, kol išsiskirs skystis; tvirtai suspausk švariame maistui tinkamame inde.|Naudok svorį, kad viskas būtų po sūrymu; prireikus įpilk 2 % sūrymo. Įstatyk hidraulinį užraktą ir laikyk 20–22 °C temperatūroje.|Stebėk pH ir ar viskas apsemta; paprastai 3–4 savaitės. Nustojus burbuliuoti ir kai pH ≤4,6, padėk į šaldytuvą.",
+    "Bendrojo metodo pritaikymas, nepriklausomai nepatvirtintas; naudok šaltinio patvirtintą receptą. Nekonservuok laikymui kambario temperatūroje; laikyk iki 4 °C temperatūroje. Išmesk sugedusias partijas."
+  ],
+  "fermented-red-cabbage-apple": [
+    "Rauginti raudonieji kopūstai su obuoliais",
+    "2 kg raudonųjų kopūstų, 270 g obuolių be sėklalizdžių; 3 JAV valgomieji šaukštai konservavimo druskos, hidraulinis užraktas, svoris ir pH matuoklis.",
+    "Nuplauk ingredientus ir smulkiai supjaustyk.|Minkyk su druska, kol išsiskirs skystis; tvirtai suspausk švariame maistui tinkamame inde.|Naudok svorį, kad viskas būtų po sūrymu; prireikus įpilk 2 % sūrymo. Įstatyk hidraulinį užraktą ir laikyk 20–22 °C temperatūroje.|Stebėk pH ir ar viskas apsemta; paprastai 3–4 savaitės. Nustojus burbuliuoti ir kai pH ≤4,6, padėk į šaldytuvą.",
+    "Bendrojo metodo pritaikymas, nepriklausomai nepatvirtintas; naudok šaltinio patvirtintą receptą. Nekonservuok laikymui kambario temperatūroje; laikyk iki 4 °C temperatūroje. Išmesk sugedusias partijas."
+  ],
+  "pomegranate-juice-wine": [
+    "Granatų sulčių vynas",
+    "4 L pasterizuotų granatų sulčių be konservantų; vyno mielių ir mielių maistinių medžiagų pagal instrukciją; cukraus pagal hidrometro rodmenis.",
+    "Dezinfekuok įrangą; išmatuok santykinį tankį ir rūgštingumą bei sureguliuok pagal šaltinį.|Įdėk mieles ir mielių maistines medžiagas bei įstatyk hidraulinį užraktą.|Stebėk santykinį tankį ir mielėms tinkamą temperatūrą; nupilk nuo nuosėdų pagal šaltinį.|Visiškai pasibaigus fermentacijai nupilk nuo nuosėdų ir brandink, kol išskaidrės.",
+    "Tik suaugusiesiems. Bendrojo metodo pritaikymas, nepriklausomai nepatvirtintas. Išpilstyk į butelius tik visiškai pasibaigus fermentacijai; aktyvios fermentacijos metu niekada neuždaryk sandariai."
+  ],
+  "quince-juice-wine": [
+    "Svarainių sulčių vynas",
+    "4 L pasterizuotų svarainių sulčių be konservantų; vyno mielių ir mielių maistinių medžiagų pagal instrukciją; cukraus pagal hidrometro rodmenis.",
+    "Dezinfekuok įrangą; išmatuok santykinį tankį ir rūgštingumą bei sureguliuok pagal šaltinį.|Įdėk mieles ir mielių maistines medžiagas bei įstatyk hidraulinį užraktą.|Stebėk santykinį tankį ir mielėms tinkamą temperatūrą; nupilk nuo nuosėdų pagal šaltinį.|Visiškai pasibaigus fermentacijai nupilk nuo nuosėdų ir brandink, kol išskaidrės.",
+    "Tik suaugusiesiems. Bendrojo metodo pritaikymas, nepriklausomai nepatvirtintas. Išpilstyk į butelius tik visiškai pasibaigus fermentacijai; aktyvios fermentacijos metu niekada neuždaryk sandariai."
+  ],
+  "mulberry-juice-wine": [
+    "Šilkmedžio uogų sulčių vynas",
+    "4 L pasterizuotų šilkmedžio uogų sulčių be konservantų; vyno mielių ir mielių maistinių medžiagų pagal instrukciją; cukraus pagal hidrometro rodmenis.",
+    "Dezinfekuok įrangą; išmatuok santykinį tankį ir rūgštingumą bei sureguliuok pagal šaltinį.|Įdėk mieles ir mielių maistines medžiagas bei įstatyk hidraulinį užraktą.|Stebėk santykinį tankį ir mielėms tinkamą temperatūrą; nupilk nuo nuosėdų pagal šaltinį.|Visiškai pasibaigus fermentacijai nupilk nuo nuosėdų ir brandink, kol išskaidrės.",
+    "Tik suaugusiesiems. Bendrojo metodo pritaikymas, nepriklausomai nepatvirtintas. Išpilstyk į butelius tik visiškai pasibaigus fermentacijai; aktyvios fermentacijos metu niekada neuždaryk sandariai."
+  ],
+  "milk-kefir": [
+    "Naminis pieno kefyras",
+    "2 JAV cup pasterizuoto pieno (ne UHT), 2 valgomieji šaukštai aktyvių pieno kefyro grūdelių.",
+    "Nusiplauk rankas ir dezinfekuok įrangą.|Sumaišyk kefyro grūdelius su pienu švariame stiklainyje ir uždenk švariu audiniu.|Laikyk tamsoje 18–29 °C temperatūroje 18–24 valandas; patikrink pH 4,0–4,5.|Perkošk į švarų indą ir iškart atšaldyk šaldytuve.",
+    "Laikyk šaldytuve iki 4 °C temperatūroje; išgerk per 3 dienas. Išmesk, jei per 24 valandas nepasiekiamas norimas rūgštingumas arba atsiranda pelėsis."
+  ],
+  "kvass-mint-serving": [
+    "Duonos gira su pipirmėtėmis",
+    "250 ml paruoštos duonos giros, 3 pipirmėčių lapai, 10 ml citrinų sulčių.",
+    "Paruošk priedus ir nuplauk šviežius ingredientus.|Sumaišyk su paruoštu atšaldytu gėrimu.|Patiek iškart; nefermentuok pakartotinai.",
+    "Patiekimo receptas, ne raugo gamybai. Neuždaryk sandariai gazavimui; gali būti alkoholio. Laikyk šaldytuve iki 4 °C temperatūroje iki 24 valandų."
+  ],
+  "kefir-berry-serving": [
+    "Kefyras su miško uogomis",
+    "250 ml paruošto kefyro, 50 g nuplautų miško uogų.",
+    "Paruošk priedus ir nuplauk šviežius ingredientus.|Sumaišyk su paruoštu atšaldytu gėrimu.|Patiek iškart; nefermentuok pakartotinai.",
+    "Patiekimo receptas, ne raugo gamybai. Neuždaryk sandariai gazavimui; gali būti alkoholio. Laikyk šaldytuve iki 4 °C temperatūroje iki 24 valandų."
+  ],
+  "kombucha-lemon-serving": [
+    "Citrinų kombučia",
+    "250 ml paruoštos kombučios, 10 ml citrinų sulčių, 2 pipirmėčių lapai.",
+    "Paruošk priedus ir nuplauk šviežius ingredientus.|Sumaišyk su paruoštu atšaldytu gėrimu.|Patiek iškart; nefermentuok pakartotinai.",
+    "Patiekimo receptas, ne raugo gamybai. Neuždaryk sandariai gazavimui; gali būti alkoholio. Laikyk šaldytuve iki 4 °C temperatūroje iki 24 valandų."
   ]
 };
