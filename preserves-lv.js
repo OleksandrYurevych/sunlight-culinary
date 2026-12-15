@@ -1,4 +1,4 @@
-/* Latvian translation in progress: 110 of 200 recipes. Do not enable until complete. */
+/* Complete Latvian translation: 200 recipes. */
 window.SUNLIGHT_PRESERVES_LV={
   "canned-dill": [
     "Konservēti diļļu gurķi",
@@ -659,5 +659,545 @@ window.SUNLIGHT_PRESERVES_LV={
     "250 g fenheļa, 100 ml etiķa (5 %), 100 ml ūdens, 5 g sāls, 10 g cukura, apelsīna miza",
     "Nomazgā dārzeņus un plāni sagriez.|Sajauc pārējās sastāvdaļas un pievieno dārzeņiem.|Atdzesē ledusskapī 2–4 stundas.",
     "Glabā ledusskapī līdz 4 °C temperatūrā līdz 2 dienām. Nekonservē glabāšanai istabas temperatūrā."
+  ],
+  "quick-carrot-cumin": [
+    "Ātri marinēti burkāni ar ķimenēm",
+    "250 g burkānu, 100 ml etiķa (5 %), 100 ml ūdens, 5 g sāls, 10 g cukura, 1 tējkarote ķimeņu (Carum carvi)",
+    "Nomazgā dārzeņus un plāni sagriez.|Sajauc pārējās sastāvdaļas un pievieno dārzeņiem.|Atdzesē ledusskapī 2–4 stundas.",
+    "Glabā ledusskapī līdz 4 °C temperatūrā līdz 2 dienām. Nekonservē glabāšanai istabas temperatūrā."
+  ],
+  "cranberry-jam-fridge": [
+    "Dzērveņu ievārījums glabāšanai ledusskapī",
+    "500 g dzērveņu, 250 g cukura, 30 ml ūdens.",
+    "Nomazgā augļus vai kātus un sagriez.|Pievieno cukuru un ūdeni.|Maisot sautē 20–30 minūtes, līdz masa sabiezē.|Ātri atdzesē.",
+    "Glabā ledusskapī līdz 4 °C temperatūrā līdz 3 dienām vai sasaldē. Nekonservē glabāšanai istabas temperatūrā."
+  ],
+  "orange-marmalade-fridge": [
+    "Apelsīnu marmelāde glabāšanai ledusskapī",
+    "500 g nomizotu apelsīnu mīkstuma, 250 g cukura, 30 ml ūdens.",
+    "Nomazgā augļus vai kātus un sagriez.|Pievieno cukuru un ūdeni.|Maisot sautē 20–30 minūtes, līdz masa sabiezē.|Ātri atdzesē.",
+    "Glabā ledusskapī līdz 4 °C temperatūrā līdz 3 dienām vai sasaldē. Nekonservē glabāšanai istabas temperatūrā."
+  ],
+  "rhubarb-jam-fridge": [
+    "Rabarberu ievārījums glabāšanai ledusskapī",
+    "500 g rabarberu kātu bez lapām, 250 g cukura, 30 ml ūdens.",
+    "Nomazgā augļus vai kātus un sagriez.|Pievieno cukuru un ūdeni.|Maisot sautē 20–30 minūtes, līdz masa sabiezē.|Ātri atdzesē.",
+    "Glabā ledusskapī līdz 4 °C temperatūrā līdz 3 dienām vai sasaldē. Nekonservē glabāšanai istabas temperatūrā."
+  ],
+  "pear-infusion": [
+    "Bumbieru liķieris",
+    "250 g bumbieru bez serdēm, 500 ml dzeršanai paredzēta degvīna (40 %), 30 g cukura.",
+    "Nomazgā un sagriez augļus.|Ievieto tīrā burkā, pievieno degvīnu un cukuru.|Glabā ledusskapī 7 dienas, ik pa laikam apmaisi.|Izkās.",
+    "Tikai pieaugušajiem. Glabā ledusskapī, ne ilgstoši. Beigu alkohola saturs nav zināms."
+  ],
+  "apple-infusion": [
+    "Ābolu liķieris",
+    "250 g ābolu bez serdēm, 500 ml dzeršanai paredzēta degvīna (40 %), 30 g cukura.",
+    "Nomazgā un sagriez augļus.|Ievieto tīrā burkā, pievieno degvīnu un cukuru.|Glabā ledusskapī 7 dienas, ik pa laikam apmaisi.|Izkās.",
+    "Tikai pieaugušajiem. Glabā ledusskapī, ne ilgstoši. Beigu alkohola saturs nav zināms."
+  ],
+  "peach-infusion": [
+    "Persiku liķieris",
+    "250 g persiku bez kauliņiem, 500 ml dzeršanai paredzēta degvīna (40 %), 30 g cukura.",
+    "Nomazgā un sagriez augļus.|Ievieto tīrā burkā, pievieno degvīnu un cukuru.|Glabā ledusskapī 7 dienas, ik pa laikam apmaisi.|Izkās.",
+    "Tikai pieaugušajiem. Glabā ledusskapī, ne ilgstoši. Beigu alkohola saturs nav zināms."
+  ],
+  "apple-cranberry-sauce": [
+    "Ābolu un dzērveņu mērce",
+    "250 g ābolu, 150 g dzērveņu, 60 g cukura, 80 ml ūdens",
+    "Nomazgā un sagriez augļus; izņem serdes vai kauliņus.|Sajauc visas sastāvdaļas un sautē 25–30 minūtes.|Ātri atdzesē tīrā traukā.",
+    "Atdzesē līdz 4 °C 2 stundu laikā; izlieto 2 dienu laikā vai sasaldē. Nekonservē glabāšanai istabas temperatūrā."
+  ],
+  "apricot-chutney": [
+    "Aprikožu čatnijs",
+    "400 g aprikožu bez kauliņiem, 60 g sīpolu, 60 ml etiķa (5 %), 40 g cukura",
+    "Nomazgā un sagriez augļus; izņem serdes vai kauliņus.|Sajauc visas sastāvdaļas un sautē 25–30 minūtes.|Ātri atdzesē tīrā traukā.",
+    "Atdzesē līdz 4 °C 2 stundu laikā; izlieto 2 dienu laikā vai sasaldē. Nekonservē glabāšanai istabas temperatūrā."
+  ],
+  "peach-chutney": [
+    "Persiku čatnijs",
+    "400 g persiku bez kauliņiem, 60 g sīpolu, 60 ml etiķa (5 %), 40 g cukura, 5 g ingvera",
+    "Nomazgā un sagriez augļus; izņem serdes vai kauliņus.|Sajauc visas sastāvdaļas un sautē 25–30 minūtes.|Ātri atdzesē tīrā traukā.",
+    "Atdzesē līdz 4 °C 2 stundu laikā; izlieto 2 dienu laikā vai sasaldē. Nekonservē glabāšanai istabas temperatūrā."
+  ],
+  "canned-tomato-juice": [
+    "Konservēta tomātu sula",
+    "Gatavi tomāti; uz pint pievieno 1 ēdamkaroti pudelēs pildītas citronu sulas vai ¼ tējkarotes citronskābes; uz quart attiecīgi 2 ēdamkarotes vai ½ tējkarotes.",
+    "Nomazgā, sagriez un saspaidi tomātus; uzvāri un sautē 5 minūtes.|Izkās sēklas un mizas un atkārtoti uzvāri sulu.|Katrā burkā pievieno noteikto skābes daudzumu; piepildi ar karstu tomātu sulu, atstāj ½ collas brīvas vietas.|Apstrādā verdoša ūdens peldē.",
+    "Pint: 35/40/45/50 minūtes; quart: 40/45/50/55 minūtes augstumā 0–1000 / 1001–3000 / 3001–6000 / virs 6000 pēdām. Nekad neizlaid skābes pievienošanu. Pārbaudi vāku hermētiskumu."
+  ],
+  "canned-grape-juice": [
+    "Konservēta vīnogu sula",
+    "Apmēram 3½ lb gatavu vīnogu uz quart sulas; ūdens ogu pārklāšanai, cukurs pēc vēlēšanās.",
+    "Nomazgā vīnogas, noņem kātiņus, saspaidi un pārlej ar verdošu ūdeni; sautē 10 minūtes.|Izkās, atdzesē ledusskapī 24–48 stundas un atdali dzidro sulu no nogulsnēm.|Saldini pēc garšas un uzvāri; piepildi karstas sterilizētas burkas, atstāj ¼ collas brīvas vietas.|Apstrādā verdoša ūdens peldē.",
+    "Pint/quart: 5/10/15 minūtes augstumā 0–1000 / 1001–6000 / virs 6000 pēdām. Pārbaudi vāku hermētiskumu."
+  ],
+  "canned-pickled-beets": [
+    "Konservētas marinētas bietes",
+    "7 lb biešu (diametrs 2–2½ collas), 4 ASV cup etiķa (5 %), 2 cup ūdens, 2 cup cukura, 1½ tējkarotes konservēšanas sāls, 2 kanēļa standziņas, 12 krustnagliņas, pēc vēlēšanās 4–6 sīpoli.",
+    "Vāri bietes 25–30 minūtes un izlej vārīšanas ūdeni; atdzesē, nomizo un sagriez ¼ collas biezās šķēlēs.|Uzvāri etiķi, svaigu ūdeni, sāli, cukuru un garšvielu maisiņu.|Pievieno bietes un sasmalcinātos sīpolus, sautē 5 minūtes un izņem garšvielu maisiņu.|Piepildi burkas ar bietēm un marinādi, atstāj ½ collas brīvas vietas; apstrādā verdoša ūdens peldē.",
+    "Pint/quart: 30/35/40/45 minūtes augstumā 0–1000 / 1001–3000 / 3001–6000 / virs 6000 pēdām. Nemaini etiķa un ūdens attiecību."
+  ],
+  "canned-rhubarb": [
+    "Konservēti vārīti rabarberi",
+    "½ ASV cup cukura uz quart sagrieztu rabarberu kātu. Izmet lapas.",
+    "Nomazgā notīrītos kātus un sagriez ½–1 collas garos gabalos.|Sajauc ar cukuru, līdz izdalās šķidrums.|Lēni uzvāri un tūlīt piepildi karstas burkas, atstāj ½ collas brīvas vietas.|Aizver ar vāku un apstrādā verdoša ūdens peldē.",
+    "Pint/quart: 15/20/25 minūtes augstumā 0–1000 / 1001–6000 / virs 6000 pēdām. Pārbaudi vāku hermētiskumu."
+  ],
+  "canned-whole-grapes": [
+    "Konservētas veselas vīnogas",
+    "Apmēram 2 lb cietu negatavu vīnogu uz quart; viegls cukura sīrups (5¾ ASV cup ūdens, 1½ cup cukura).",
+    "Noņem vīnogu kātiņus un nomazgā ogas.|Pagatavo karstu cukura sīrupu.|Blanšē vīnogas 30 sekundes un notecini; piepildi burkas ar vīnogām un sīrupu, atstāj 1 collas brīvas vietas.|Apstrādā verdoša ūdens peldē.",
+    "Pint/quart: 10/15/15/20 minūtes augstumā 0–1000 / 1001–3000 / 3001–6000 / virs 6000 pēdām. Tikai karstā pildīšana. Pārbaudi vāku hermētiskumu."
+  ],
+  "raspberry-juice-wine": [
+    "Aveņu sulas vīns",
+    "4 L pasterizētas aveņu sulas bez konservantiem; vīna raugs un rauga barības vielas saskaņā ar norādījumiem; cukurs atbilstoši hidrometra rādījumam.",
+    "Dezinficē aprīkojumu; izmēri relatīvo blīvumu un skābumu, vajadzības gadījumā pievieno cukuru līdz SG 1,085–1,090; koriģē skābumu saskaņā ar avotu.|Pievieno raugu un rauga barības vielas un uzstādi hidroslēgu.|Uzraugi relatīvo blīvumu un raugam piemērotu temperatūru; pārlej traukā ar hidroslēgu saskaņā ar avotu.|Kad rūgšana noteikti beigusies, nolej no nogulsnēm un nogatavini līdz dzidrumam.",
+    "Tikai pieaugušajiem. Vispārīgās metodes pielāgojums, nevis neatkarīgi validēta recepte. Aktīvas rūgšanas laikā nekad neaizver hermētiski; pildi pudelēs tikai tad, kad rūgšana noteikti beigusies."
+  ],
+  "blueberry-juice-wine": [
+    "Melleņu sulas vīns",
+    "4 L pasterizētas melleņu sulas bez konservantiem; vīna raugs un rauga barības vielas saskaņā ar norādījumiem; cukurs atbilstoši hidrometra rādījumam.",
+    "Dezinficē aprīkojumu; izmēri relatīvo blīvumu un skābumu, vajadzības gadījumā pievieno cukuru līdz SG 1,085–1,090; koriģē skābumu saskaņā ar avotu.|Pievieno raugu un rauga barības vielas un uzstādi hidroslēgu.|Uzraugi relatīvo blīvumu un raugam piemērotu temperatūru; pārlej traukā ar hidroslēgu saskaņā ar avotu.|Kad rūgšana noteikti beigusies, nolej no nogulsnēm un nogatavini līdz dzidrumam.",
+    "Tikai pieaugušajiem. Vispārīgās metodes pielāgojums, nevis neatkarīgi validēta recepte. Aktīvas rūgšanas laikā nekad neaizver hermētiski; pildi pudelēs tikai tad, kad rūgšana noteikti beigusies."
+  ],
+  "plum-juice-wine": [
+    "Plūmju sulas vīns",
+    "4 L pasterizētas plūmju sulas bez konservantiem; vīna raugs un rauga barības vielas saskaņā ar norādījumiem; cukurs atbilstoši hidrometra rādījumam.",
+    "Dezinficē aprīkojumu; izmēri relatīvo blīvumu un skābumu, vajadzības gadījumā pievieno cukuru līdz SG 1,085–1,090; koriģē skābumu saskaņā ar avotu.|Pievieno raugu un rauga barības vielas un uzstādi hidroslēgu.|Uzraugi relatīvo blīvumu un raugam piemērotu temperatūru; pārlej traukā ar hidroslēgu saskaņā ar avotu.|Kad rūgšana noteikti beigusies, nolej no nogulsnēm un nogatavini līdz dzidrumam.",
+    "Tikai pieaugušajiem. Vispārīgās metodes pielāgojums, nevis neatkarīgi validēta recepte. Aktīvas rūgšanas laikā nekad neaizver hermētiski; pildi pudelēs tikai tad, kad rūgšana noteikti beigusies."
+  ],
+  "peach-juice-wine": [
+    "Persiku sulas vīns",
+    "4 L pasterizētas persiku sulas bez konservantiem; vīna raugs un rauga barības vielas saskaņā ar norādījumiem; cukurs atbilstoši hidrometra rādījumam.",
+    "Dezinficē aprīkojumu; izmēri relatīvo blīvumu un skābumu, vajadzības gadījumā pievieno cukuru līdz SG 1,085–1,090; koriģē skābumu saskaņā ar avotu.|Pievieno raugu un rauga barības vielas un uzstādi hidroslēgu.|Uzraugi relatīvo blīvumu un raugam piemērotu temperatūru; pārlej traukā ar hidroslēgu saskaņā ar avotu.|Kad rūgšana noteikti beigusies, nolej no nogulsnēm un nogatavini līdz dzidrumam.",
+    "Tikai pieaugušajiem. Vispārīgās metodes pielāgojums, nevis neatkarīgi validēta recepte. Aktīvas rūgšanas laikā nekad neaizver hermētiski; pildi pudelēs tikai tad, kad rūgšana noteikti beigusies."
+  ],
+  "blackberry-juice-wine": [
+    "Kazeņu sulas vīns",
+    "4 L pasterizētas dārza kazeņu sulas bez konservantiem; vīna raugs un rauga barības vielas saskaņā ar norādījumiem; cukurs atbilstoši hidrometra rādījumam.",
+    "Dezinficē aprīkojumu; izmēri relatīvo blīvumu un skābumu, vajadzības gadījumā pievieno cukuru līdz SG 1,085–1,090; koriģē skābumu saskaņā ar avotu.|Pievieno raugu un rauga barības vielas un uzstādi hidroslēgu.|Uzraugi relatīvo blīvumu un raugam piemērotu temperatūru; pārlej traukā ar hidroslēgu saskaņā ar avotu.|Kad rūgšana noteikti beigusies, nolej no nogulsnēm un nogatavini līdz dzidrumam.",
+    "Tikai pieaugušajiem. Vispārīgās metodes pielāgojums, nevis neatkarīgi validēta recepte. Aktīvas rūgšanas laikā nekad neaizver hermētiski; pildi pudelēs tikai tad, kad rūgšana noteikti beigusies."
+  ],
+  "kiwi-jam-fridge": [
+    "Kivi ievārījums glabāšanai ledusskapī",
+    "500 g nomizotu kivi, 250 g cukura, 50 ml ūdens.",
+    "Nomazgā sagatavotos augļus vai kātus un sagriez.|Sajauc ar cukuru un ūdeni.|Maisot sautē 20–30 minūtes, līdz masa sabiezē.|Ātri atdzesē.",
+    "Glabā ledusskapī līdz 4 °C temperatūrā līdz 3 dienām vai sasaldē. Nekonservē glabāšanai istabas temperatūrā."
+  ],
+  "nectarine-jam-fridge": [
+    "Nektarīnu ievārījums glabāšanai ledusskapī",
+    "500 g nektarīnu bez kauliņiem, 250 g cukura, 50 ml ūdens.",
+    "Nomazgā sagatavotos augļus vai kātus un sagriez.|Sajauc ar cukuru un ūdeni.|Maisot sautē 20–30 minūtes, līdz masa sabiezē.|Ātri atdzesē.",
+    "Glabā ledusskapī līdz 4 °C temperatūrā līdz 3 dienām vai sasaldē. Nekonservē glabāšanai istabas temperatūrā."
+  ],
+  "lemon-jam-fridge": [
+    "Citronu ievārījums glabāšanai ledusskapī",
+    "500 g citronu mīkstuma bez sēklām, 250 g cukura, 50 ml ūdens.",
+    "Nomazgā sagatavotos augļus vai kātus un sagriez.|Sajauc ar cukuru un ūdeni.|Maisot sautē 20–30 minūtes, līdz masa sabiezē.|Ātri atdzesē.",
+    "Glabā ledusskapī līdz 4 °C temperatūrā līdz 3 dienām vai sasaldē. Nekonservē glabāšanai istabas temperatūrā."
+  ],
+  "strawberry-rhubarb-jam": [
+    "Zemeņu un rabarberu ievārījums glabāšanai ledusskapī",
+    "500 g zemeņu un rabarberu kātu (250 g katra; izmet lapas), 250 g cukura, 50 ml ūdens.",
+    "Nomazgā sagatavotos augļus vai kātus un sagriez.|Sajauc ar cukuru un ūdeni.|Maisot sautē 20–30 minūtes, līdz masa sabiezē.|Ātri atdzesē.",
+    "Glabā ledusskapī līdz 4 °C temperatūrā līdz 3 dienām vai sasaldē. Nekonservē glabāšanai istabas temperatūrā."
+  ],
+  "zucchini-relish": [
+    "Kabaču relish mērce",
+    "300 g kabaču, 80 g sīpolu, 60 ml etiķa (5 %), 40 g cukura, 3 g sāls",
+    "Nomazgā, notīri un smalki sasmalcini sastāvdaļas.|Sajauc un maisot sautē 25–30 minūtes.|Pārliec tīrā traukā un ātri atdzesē.",
+    "Glabā ledusskapī līdz 4 °C temperatūrā līdz 2 dienām vai sasaldē. Nekonservē glabāšanai istabas temperatūrā."
+  ],
+  "tomato-pepper-sauce": [
+    "Tomātu un paprikas mērce",
+    "350 g tomātu, 150 g paprikas, 10 ml eļļas, 3 g sāls",
+    "Nomazgā, notīri un smalki sasmalcini sastāvdaļas.|Sajauc un maisot sautē 25–30 minūtes.|Pārliec tīrā traukā un ātri atdzesē.",
+    "Glabā ledusskapī līdz 4 °C temperatūrā līdz 2 dienām vai sasaldē. Nekonservē glabāšanai istabas temperatūrā."
+  ],
+  "pineapple-chutney": [
+    "Ananasu čatnijs",
+    "400 g nomizota ananasa, 60 g sīpolu, 60 ml etiķa (5 %), 40 g cukura, 5 g ingvera",
+    "Nomazgā, notīri un smalki sasmalcini sastāvdaļas.|Sajauc un maisot sautē 25–30 minūtes.|Pārliec tīrā traukā un ātri atdzesē.",
+    "Glabā ledusskapī līdz 4 °C temperatūrā līdz 2 dienām vai sasaldē. Nekonservē glabāšanai istabas temperatūrā."
+  ],
+  "strawberry-infusion": [
+    "Zemeņu liķieris",
+    "250 g zemeņu bez kātiņiem, 500 ml dzeršanai paredzēta degvīna (40 %), 30 g cukura.",
+    "Nomazgā augļus vai ogas un sagriez vai saspaidi.|Ievieto tīrā burkā kopā ar degvīnu un cukuru.|Glabā ledusskapī 7 dienas, ik pa laikam apmaisi.|Izkās tīrā pudelē.",
+    "Tikai pieaugušajiem. Glabā ledusskapī, ne ilgstoši. Beigu alkohola saturs nav zināms."
+  ],
+  "quince-infusion": [
+    "Cidoniju liķieris",
+    "250 g cidoniju bez serdēm, 500 ml dzeršanai paredzēta degvīna (40 %), 30 g cukura.",
+    "Nomazgā augļus vai ogas un sagriez vai saspaidi.|Ievieto tīrā burkā kopā ar degvīnu un cukuru.|Glabā ledusskapī 7 dienas, ik pa laikam apmaisi.|Izkās tīrā pudelē.",
+    "Tikai pieaugušajiem. Glabā ledusskapī, ne ilgstoši. Beigu alkohola saturs nav zināms."
+  ],
+  "cranberry-infusion": [
+    "Dzērveņu liķieris",
+    "250 g dzērveņu, 500 ml dzeršanai paredzēta degvīna (40 %), 30 g cukura.",
+    "Nomazgā augļus vai ogas un sagriez vai saspaidi.|Ievieto tīrā burkā kopā ar degvīnu un cukuru.|Glabā ledusskapī 7 dienas, ik pa laikam apmaisi.|Izkās tīrā pudelē.",
+    "Tikai pieaugušajiem. Glabā ledusskapī, ne ilgstoši. Beigu alkohola saturs nav zināms."
+  ],
+  "canned-pickled-carrots": [
+    "Konservēti marinēti burkāni",
+    "2¾ lb nomizotu burkānu; 5½ ASV cup etiķa (5 %), 1 cup ūdens, 2 cup cukura, 2 tējkarotes konservēšanas sāls, 8 tējkarotes sinepju sēklu, 4 tējkarotes seleriju sēklu.",
+    "Sagriez nomazgātos burkānus ½ collas biezās šķēlēs.|Vāri etiķi, ūdeni, cukuru un sāli 3 minūtes; pievieno burkānus un sautē apmēram 10 minūtes.|Katrā karstā pint burkā ievieto 2 tējkarotes sinepju sēklu un 1 tējkaroti seleriju sēklu; virs burkāniem atstāj 1 collu un virs šķidruma ½ collas brīvas vietas.|Uzliec konservēšanas vākus un apstrādā verdoša ūdens peldē.",
+    "Pint: 15/20/25 minūtes augstumā 0–1000 / 1001–6000 / virs 6000 pēdām. Nemaini sastāvdaļu proporcijas. Pārbaudi hermētiskumu pēc 12–24 stundām."
+  ],
+  "canned-bread-butter-cucumber": [
+    "Saldskābi marinēti gurķi",
+    "6 lb marinēšanai piemērotu gurķu, 8 ASV cup sasmalcinātu sīpolu, ½ cup konservēšanas sāls, 4 cup etiķa (5 %), 4½ cup cukura, 2 ēdamkarotes sinepju sēklu, 1½ ēdamkarotes seleriju sēklu, 1 ēdamkarote kurkumas.",
+    "Nomazgā, nogriez ziedu galus un sagriez 3/16 collas biezās šķēlēs; sajauc ar sīpoliem un sāli.|Pārklāj ar ledu, atdzesē 3–4 stundas un notecini.|Vāri pārējās sastāvdaļas 10 minūtes; pievieno dārzeņus, atkārtoti uzvāri un piepildi burkas ar šķidrumu, atstājot ½ collas brīvas vietas.|Uzliec konservēšanas vākus un apstrādā verdoša ūdens peldē.",
+    "Pint vai quart: 10/15/20 minūtes augstumā 0–1000 / 1001–6000 / virs 6000 pēdām. Nemaini sastāvdaļu proporcijas. Pārbaudi hermētiskumu pēc 12–24 stundām."
+  ],
+  "canned-bread-butter-zucchini": [
+    "Saldskābi marinēti kabači",
+    "6 lb tievu kabaču (diametrs 1–1½ collas), 8 ASV cup sasmalcinātu sīpolu, ½ cup konservēšanas sāls, 4 cup etiķa (5 %), 4½ cup cukura, 2 ēdamkarotes sinepju sēklu, 1½ ēdamkarotes seleriju sēklu, 1 ēdamkarote kurkumas.",
+    "Nomazgā, nogriez ziedu galus un sagriez 3/16 collas biezās šķēlēs; sajauc ar sīpoliem un sāli.|Pārklāj ar ledu, atdzesē 3–4 stundas un notecini.|Vāri pārējās sastāvdaļas 10 minūtes; pievieno dārzeņus, atkārtoti uzvāri un piepildi burkas ar šķidrumu, atstājot ½ collas brīvas vietas.|Uzliec konservēšanas vākus un apstrādā verdoša ūdens peldē.",
+    "Pint vai quart: 10/15/20 minūtes augstumā 0–1000 / 1001–6000 / virs 6000 pēdām. Nemaini sastāvdaļu proporcijas. Pārbaudi hermētiskumu pēc 12–24 stundām."
+  ],
+  "canned-pickled-cauliflower": [
+    "Konservēti marinēti ziedkāposti",
+    "12 ASV cup ziedkāpostu ziedkopu (1–2 collas), 4 cup etiķa (5 %), 2 cup cukura, 2 cup sasmalcinātu sīpolu, 1 cup kubiņos sagrieztas sarkanās paprikas, 2 ēdamkarotes sinepju sēklu, 1 ēdamkarote seleriju sēklu, 1 tējkarote kurkumas, 1 tējkarote čili pārslu; sāls blanšēšanai.",
+    "Nomazgā un notīri, blanšē 3 minūtes ūdenī, kam pievienotas 4 tējkarotes konservēšanas sāls uz ASV galonu; notecini un atdzesē.|Sautē etiķi, cukuru, sīpolus, papriku un garšvielas 5 minūtes.|Sadali sīpolus un papriku burkās; pievieno dārzeņus un marinādi, atstāj ½ collas brīvas vietas.|Uzliec konservēšanas vākus un apstrādā verdoša ūdens peldē.",
+    "Half-pint vai pint: 10/15/20 minūtes augstumā 0–1000 / 1001–6000 / virs 6000 pēdām. Nemaini sastāvdaļu proporcijas. Pārbaudi hermētiskumu pēc 12–24 stundām."
+  ],
+  "canned-pickled-brussels": [
+    "Konservēti marinēti Briseles kāposti",
+    "12 ASV cup mazu Briseles kāpostu, 4 cup etiķa (5 %), 2 cup cukura, 2 cup sasmalcinātu sīpolu, 1 cup kubiņos sagrieztas sarkanās paprikas, 2 ēdamkarotes sinepju sēklu, 1 ēdamkarote seleriju sēklu, 1 tējkarote kurkumas, 1 tējkarote čili pārslu; sāls blanšēšanai.",
+    "Nomazgā un notīri, blanšē 4 minūtes ūdenī, kam pievienotas 4 tējkarotes konservēšanas sāls uz ASV galonu; notecini un atdzesē.|Sautē etiķi, cukuru, sīpolus, papriku un garšvielas 5 minūtes.|Sadali sīpolus un papriku burkās; pievieno dārzeņus un marinādi, atstāj ½ collas brīvas vietas.|Uzliec konservēšanas vākus un apstrādā verdoša ūdens peldē.",
+    "Half-pint vai pint: 10/15/20 minūtes augstumā 0–1000 / 1001–6000 / virs 6000 pēdām. Nemaini sastāvdaļu proporcijas. Pārbaudi hermētiskumu pēc 12–24 stundām."
+  ],
+  "canned-pickled-okra": [
+    "Marinēta okra ar dillēm",
+    "7 lb mazu okras pākšu, 6 mazi asi čili pipari, 4 tējkarotes diļļu sēklu, 8–9 ķiploka daiviņas, ⅔ ASV cup konservēšanas sāls, 6 cup ūdens, 6 cup etiķa (5 %).",
+    "Nomazgā un notīri okru.|Katrā pint burkā ievieto veselas okras pākstis un vienu ķiploka daiviņu, atstāj ½ collas brīvas vietas.|Uzvāri pārējās sastāvdaļas un ielej marinādi ½ collas zem burkas malas.|Uzliec konservēšanas vākus un apstrādā verdoša ūdens peldē.",
+    "Pint: 10/15/20 minūtes augstumā 0–1000 / 1001–6000 / virs 6000 pēdām. Nemaini sastāvdaļu proporcijas. Pārbaudi hermētiskumu pēc 12–24 stundām."
+  ],
+  "canned-pickled-bell-peppers": [
+    "Konservēta marinēta paprika",
+    "7 lb paprikas, 3½ ASV cup cukura, 3 cup etiķa (5 %), 3 cup ūdens, 9 ķiploka daiviņas, 4½ tējkarotes konservēšanas sāls.",
+    "Nomazgā, izņem sēklas un sagriez sloksnēs.|Vāri cukuru, etiķi un ūdeni 1 minūti; pievieno papriku un atkārtoti uzvāri.|Katrā sterilā half-pint burkā ievieto ½ ķiploka daiviņas un ¼ tējkarotes sāls (pint burkai divkāršs daudzums); piepildi ar papriku un marinādi, atstāj ½ collas brīvas vietas.|Uzliec konservēšanas vākus un apstrādā verdoša ūdens peldē.",
+    "Half-pint vai pint: 5/10/15 minūtes augstumā 0–1000 / 1001–6000 / virs 6000 pēdām. Nemaini sastāvdaļu proporcijas. Pārbaudi hermētiskumu pēc 12–24 stundām."
+  ],
+  "canned-pickled-hot-peppers": [
+    "Konservēti marinēti asie čili pipari",
+    "4 lb aso čili piparu un 3 lb paprikas; 5 ASV cup etiķa (5 %), 1 cup ūdens, 4 tējkarotes konservēšanas sāls, 2 ēdamkarotes cukura, 2 ķiploka daiviņas.",
+    "Lieto cimdus; nomazgā čili, mazajos izdari 2–4 iegriezumus, lielos sagriez četrās daļās.|Cep 400 °F temperatūrā 6–8 minūtes, līdz miza uzpūšas; atdzesē, nomizo un saplacini mazos čili. Piepildi burkas, atstāj ½ collas brīvas vietas.|Sautē pārējās sastāvdaļas 10 minūtes, izņem ķiplokus un ielej karstu marinādi ½ collas zem burkas malas.|Uzliec konservēšanas vākus un apstrādā verdoša ūdens peldē.",
+    "Half-pint vai pint: 10/15/20 minūtes augstumā 0–1000 / 1001–6000 / virs 6000 pēdām. Nemaini sastāvdaļu proporcijas. Pārbaudi hermētiskumu pēc 12–24 stundām."
+  ],
+  "crock-red-cabbage": [
+    "Traukā skābēti sarkanie kāposti",
+    "500 g sarkano kāpostu; 2¼ ASV tējkarotes konservēšanas sāls; hidroslēgs, slogs un pH mērītājs.",
+    "Nomazgā sastāvdaļas un saēvelē vai sarīvē.|Mīci ar sāli, līdz izdalās šķidrums; cieši sablīvē tīrā pārtikai piemērotā traukā.|Izmanto slogu, lai viss atrastos zem sālījuma; vajadzības gadījumā pievieno 2 % sālījumu (20 g sāls uz litru ūdens). Uzstādi hidroslēgu un glabā tumsā 20–22 °C temperatūrā.|Uzraugi pH un pārklājumu ar šķidrumu; parasti 3–4 nedēļas, gatavs, kad burbuļošana beigusies un pH ≤4,6.",
+    "Sausās sālīšanas vispārīgās metodes pielāgojums, nav neatkarīgi validēts. Pirms gatavošanas izmanto validētu recepti. Glabā ledusskapī līdz 4 °C temperatūrā. Nekonservē glabāšanai istabas temperatūrā. Izmet sapelējušas, gļotainas partijas vai partijas ar nepatīkamu smaku."
+  ],
+  "crock-cabbage-carrot": [
+    "Skābēti kāposti ar burkāniem",
+    "450 g balto kāpostu, 50 g burkānu; 2¼ ASV tējkarotes konservēšanas sāls; hidroslēgs, slogs un pH mērītājs.",
+    "Nomazgā sastāvdaļas un saēvelē vai sarīvē.|Mīci ar sāli, līdz izdalās šķidrums; cieši sablīvē tīrā pārtikai piemērotā traukā.|Izmanto slogu, lai viss atrastos zem sālījuma; vajadzības gadījumā pievieno 2 % sālījumu (20 g sāls uz litru ūdens). Uzstādi hidroslēgu un glabā tumsā 20–22 °C temperatūrā.|Uzraugi pH un pārklājumu ar šķidrumu; parasti 3–4 nedēļas, gatavs, kad burbuļošana beigusies un pH ≤4,6.",
+    "Sausās sālīšanas vispārīgās metodes pielāgojums, nav neatkarīgi validēts. Pirms gatavošanas izmanto validētu recepti. Glabā ledusskapī līdz 4 °C temperatūrā. Nekonservē glabāšanai istabas temperatūrā. Izmet sapelējušas, gļotainas partijas vai partijas ar nepatīkamu smaku."
+  ],
+  "crock-cabbage-apple": [
+    "Skābēti kāposti ar āboliem",
+    "450 g balto kāpostu, 50 g ābolu bez serdēm; 2¼ ASV tējkarotes konservēšanas sāls; hidroslēgs, slogs un pH mērītājs.",
+    "Nomazgā sastāvdaļas un saēvelē vai sarīvē.|Mīci ar sāli, līdz izdalās šķidrums; cieši sablīvē tīrā pārtikai piemērotā traukā.|Izmanto slogu, lai viss atrastos zem sālījuma; vajadzības gadījumā pievieno 2 % sālījumu (20 g sāls uz litru ūdens). Uzstādi hidroslēgu un glabā tumsā 20–22 °C temperatūrā.|Uzraugi pH un pārklājumu ar šķidrumu; parasti 3–4 nedēļas, gatavs, kad burbuļošana beigusies un pH ≤4,6.",
+    "Sausās sālīšanas vispārīgās metodes pielāgojums, nav neatkarīgi validēts. Pirms gatavošanas izmanto validētu recepti. Glabā ledusskapī līdz 4 °C temperatūrā. Nekonservē glabāšanai istabas temperatūrā. Izmet sapelējušas, gļotainas partijas vai partijas ar nepatīkamu smaku."
+  ],
+  "crock-cabbage-kohlrabi": [
+    "Skābēti kāposti ar kolrābjiem",
+    "400 g balto kāpostu, 100 g kolrābju; 2¼ ASV tējkarotes konservēšanas sāls; hidroslēgs, slogs un pH mērītājs.",
+    "Nomazgā sastāvdaļas un saēvelē vai sarīvē.|Mīci ar sāli, līdz izdalās šķidrums; cieši sablīvē tīrā pārtikai piemērotā traukā.|Izmanto slogu, lai viss atrastos zem sālījuma; vajadzības gadījumā pievieno 2 % sālījumu (20 g sāls uz litru ūdens). Uzstādi hidroslēgu un glabā tumsā 20–22 °C temperatūrā.|Uzraugi pH un pārklājumu ar šķidrumu; parasti 3–4 nedēļas, gatavs, kad burbuļošana beigusies un pH ≤4,6.",
+    "Sausās sālīšanas vispārīgās metodes pielāgojums, nav neatkarīgi validēts. Pirms gatavošanas izmanto validētu recepti. Glabā ledusskapī līdz 4 °C temperatūrā. Nekonservē glabāšanai istabas temperatūrā. Izmet sapelējušas, gļotainas partijas vai partijas ar nepatīkamu smaku."
+  ],
+  "fermented-grated-carrot": [
+    "Skābēti rīvēti burkāni",
+    "500 g burkānu; 2¼ ASV tējkarotes konservēšanas sāls; hidroslēgs, slogs un pH mērītājs.",
+    "Nomazgā sastāvdaļas un saēvelē vai sarīvē.|Mīci ar sāli, līdz izdalās šķidrums; cieši sablīvē tīrā pārtikai piemērotā traukā.|Izmanto slogu, lai viss atrastos zem sālījuma; vajadzības gadījumā pievieno 2 % sālījumu (20 g sāls uz litru ūdens). Uzstādi hidroslēgu un glabā tumsā 20–22 °C temperatūrā.|Uzraugi pH un pārklājumu ar šķidrumu; parasti 3–4 nedēļas, gatavs, kad burbuļošana beigusies un pH ≤4,6.",
+    "Sausās sālīšanas vispārīgās metodes pielāgojums, nav neatkarīgi validēts. Pirms gatavošanas izmanto validētu recepti. Glabā ledusskapī līdz 4 °C temperatūrā. Nekonservē glabāšanai istabas temperatūrā. Izmet sapelējušas, gļotainas partijas vai partijas ar nepatīkamu smaku."
+  ],
+  "fermented-red-white-cabbage": [
+    "Skābēti baltie un sarkanie kāposti",
+    "250 g balto kāpostu un 250 g sarkano kāpostu; 2¼ ASV tējkarotes konservēšanas sāls; hidroslēgs, slogs un pH mērītājs.",
+    "Nomazgā sastāvdaļas un saēvelē vai sarīvē.|Mīci ar sāli, līdz izdalās šķidrums; cieši sablīvē tīrā pārtikai piemērotā traukā.|Izmanto slogu, lai viss atrastos zem sālījuma; vajadzības gadījumā pievieno 2 % sālījumu (20 g sāls uz litru ūdens). Uzstādi hidroslēgu un glabā tumsā 20–22 °C temperatūrā.|Uzraugi pH un pārklājumu ar šķidrumu; parasti 3–4 nedēļas, gatavs, kad burbuļošana beigusies un pH ≤4,6.",
+    "Sausās sālīšanas vispārīgās metodes pielāgojums, nav neatkarīgi validēts. Pirms gatavošanas izmanto validētu recepti. Glabā ledusskapī līdz 4 °C temperatūrā. Nekonservē glabāšanai istabas temperatūrā. Izmet sapelējušas, gļotainas partijas vai partijas ar nepatīkamu smaku."
+  ],
+  "fermented-turnip-carrot": [
+    "Skābēti rāceņi ar burkāniem",
+    "300 g rāceņu, 200 g burkānu; 2¼ ASV tējkarotes konservēšanas sāls; hidroslēgs, slogs un pH mērītājs.",
+    "Nomazgā sastāvdaļas un saēvelē vai sarīvē.|Mīci ar sāli, līdz izdalās šķidrums; cieši sablīvē tīrā pārtikai piemērotā traukā.|Izmanto slogu, lai viss atrastos zem sālījuma; vajadzības gadījumā pievieno 2 % sālījumu (20 g sāls uz litru ūdens). Uzstādi hidroslēgu un glabā tumsā 20–22 °C temperatūrā.|Uzraugi pH un pārklājumu ar šķidrumu; parasti 3–4 nedēļas, gatavs, kad burbuļošana beigusies un pH ≤4,6.",
+    "Sausās sālīšanas vispārīgās metodes pielāgojums, nav neatkarīgi validēts. Pirms gatavošanas izmanto validētu recepti. Glabā ledusskapī līdz 4 °C temperatūrā. Nekonservē glabāšanai istabas temperatūrā. Izmet sapelējušas, gļotainas partijas vai partijas ar nepatīkamu smaku."
+  ],
+  "fermented-cabbage-ginger": [
+    "Skābēti kāposti ar ingveru",
+    "495 g balto kāpostu, 5 g ingvera; 2¼ ASV tējkarotes konservēšanas sāls; hidroslēgs, slogs un pH mērītājs.",
+    "Nomazgā sastāvdaļas un saēvelē vai sarīvē.|Mīci ar sāli, līdz izdalās šķidrums; cieši sablīvē tīrā pārtikai piemērotā traukā.|Izmanto slogu, lai viss atrastos zem sālījuma; vajadzības gadījumā pievieno 2 % sālījumu (20 g sāls uz litru ūdens). Uzstādi hidroslēgu un glabā tumsā 20–22 °C temperatūrā.|Uzraugi pH un pārklājumu ar šķidrumu; parasti 3–4 nedēļas, gatavs, kad burbuļošana beigusies un pH ≤4,6.",
+    "Sausās sālīšanas vispārīgās metodes pielāgojums, nav neatkarīgi validēts. Pirms gatavošanas izmanto validētu recepti. Glabā ledusskapī līdz 4 °C temperatūrā. Nekonservē glabāšanai istabas temperatūrā. Izmet sapelējušas, gļotainas partijas vai partijas ar nepatīkamu smaku."
+  ],
+  "apricot-juice-wine": [
+    "Aprikožu sulas vīns",
+    "4 L pasterizētas aprikožu sulas bez konservantiem; vīna raugs un rauga barības vielas saskaņā ar norādījumiem; cukurs atbilstoši hidrometra rādījumam.",
+    "Dezinficē aprīkojumu, izmēri skābumu un relatīvo blīvumu; koriģē SG saskaņā ar avotu līdz 1,085–1,090.|Pievieno raugu un rauga barības vielas un uzstādi hidroslēgu.|Uzraugi relatīvo blīvumu un raugam piemērotu temperatūru; nolej no nogulsnēm saskaņā ar avotu.|Kad rūgšana noteikti beigusies, nolej no nogulsnēm un nogatavini līdz dzidrumam.",
+    "Tikai pieaugušajiem. Vispārīgās metodes pielāgojums, nevis neatkarīgi validēta recepte. Nekad neaizver aktīvi rūgstošu trauku bez gāzes izplūdes."
+  ],
+  "cranberry-juice-wine": [
+    "Dzērveņu sulas vīns",
+    "4 L pasterizētas dzērveņu sulas bez konservantiem; vīna raugs un rauga barības vielas saskaņā ar norādījumiem; cukurs atbilstoši hidrometra rādījumam.",
+    "Dezinficē aprīkojumu, izmēri skābumu un relatīvo blīvumu; koriģē SG saskaņā ar avotu līdz 1,085–1,090.|Pievieno raugu un rauga barības vielas un uzstādi hidroslēgu.|Uzraugi relatīvo blīvumu un raugam piemērotu temperatūru; nolej no nogulsnēm saskaņā ar avotu.|Kad rūgšana noteikti beigusies, nolej no nogulsnēm un nogatavini līdz dzidrumam.",
+    "Tikai pieaugušajiem. Vispārīgās metodes pielāgojums, nevis neatkarīgi validēta recepte. Nekad neaizver aktīvi rūgstošu trauku bez gāzes izplūdes."
+  ],
+  "plain-kombucha": [
+    "Melnās tējas kombuča",
+    "1 ASV galons filtrēta ūdens, 4–8 melnās tējas maisiņi, 1 cup cukura, 1–2 cup gatavas kombučas ierauga šķidrumam, 1 SCOBY.",
+    "Ļauj tējai ievilkties 10 minūtes, izņem tējas maisiņus, izšķīdini cukuru un atdzesē.|Pievieno SCOBY un ierauga šķidrumu tīrā pārtikai piemērotā traukā.|Pārklāj ar tīru audumu; raudzē 7–14 dienas 18–26 °C temperatūrā un uzraugi skābumu.|Pārlej tīrā traukā un tūlīt atdzesē ledusskapī, bez otrreizējas gāzējošas raudzēšanas.",
+    "Var saturēt alkoholu. Ja redzams pelējums, izmet visu partiju. Glabā ledusskapī."
+  ],
+  "baechu-kimchi": [
+    "Ķīnas kāpostu kimči",
+    "6–8 lb Ķīnas kāpostu, 1½ ASV cup rupja nejodēta sāls, 1 galons un ½ cup ūdens, 2 ēdamkarotes lipīgo rīsu miltu, 1–10 ķiploka daiviņas, 3 ingvera šķēles, 1 cup korejiešu čili pulvera, 1–1½ lb daikona, 10 lociņi; pēc vēlēšanās Āzijas bumbieris un 1 tējkarote zivju mērces.",
+    "Sagriez Ķīnas kāpostu 2 collas lielos gabalos, iemērc vienā galonā ūdens izšķīdinātā ½ cup sāls šķīdumā un notecini; mīci ar atlikušo sāli un ļauj nostāvēties 3–6 stundas.|Noskalo 3–4 reizes un notecini 30 minūtes. Vāri rīsu miltus ½ cup ūdens, atdzesē un pievieno garšvielas un saēvelētos dārzeņus.|Sajauc ar kāpostiem, piepildi tīru trauku par divām trešdaļām; nodrošini gāzes izplūdi.|Raudzē apmēram 20 °C temperatūrā 1–2 dienas vai ledusskapī 3–4 dienas; pārliecinies, ka pH ≤4,6.",
+    "Glabā ledusskapī līdz 4 °C temperatūrā; vēlams izlietot 2 nedēļu laikā. Pelējuma gadījumā izmet. Ievēro pilnu metodi avotā."
+  ],
+  "canned-asparagus": [
+    "Marinēti sparģeļi",
+    "10 lb sparģeļu, 6 lielas ķiploka daiviņas, 4½ ASV cup katra: ūdens un etiķis (5 %), ½ cup konservēšanas sāls, 3 tējkarotes diļļu sēklu; pēc vēlēšanās 6 mazi asi čili pipari.",
+    "Nomazgā sparģeļus un sagriez atbilstoši burku izmēram. Katrā no sešām karstām platmutes pint burkām ievieto vienu ķiploka daiviņu.|Piepildi ar sparģeļiem, uzvāri pārējās sastāvdaļas, pēc vēlēšanās sadali čili burkās un pārlej karstu marinādi, atstājot ½ collas brīvas vietas.|Izņem gaisa burbuļus, noslauki burku malas, aizver ar vākiem un apstrādā verdoša ūdens peldē.",
+    "Pint: 10/15/20 minūtes augstumā 0–1000 / 1001–6000 / virs 6000 pēdām. Pārbaudi hermētiskumu pēc 12–24 stundām; nemaini sastāvdaļu proporcijas."
+  ],
+  "canned-dilled-green-beans": [
+    "Marinētas zaļās pupiņas ar dillēm",
+    "4 lb svaigu zaļo pupiņu, 8–16 diļļu ziedkopas, ½ ASV cup konservēšanas sāls, 4 cup etiķa (5 %), 4 cup ūdens; pēc vēlēšanās 8 ķiploka daiviņas un 1 tējkarote čili pārslu.",
+    "Nomazgā un notīri pupiņas un sagriez 4 collas garos gabalos.|Katrā sterilā pint burkā ievieto 1–2 diļļu ziedkopas un pēc vēlēšanās ķiploka daiviņu; novieto pupiņas vertikāli.|Uzvāri ūdeni, etiķi, sāli un čili; pārlej, atstājot ½ collas brīvas vietas, aizver ar vāku un apstrādā verdoša ūdens peldē.",
+    "Pint: 5/10/15 minūtes augstumā 0–1000 / 1001–6000 / virs 6000 pēdām. Pārbaudi hermētiskumu pēc 12–24 stundām."
+  ],
+  "canned-dilled-yellow-beans": [
+    "Marinētas dzeltenās vaska pupiņas ar dillēm",
+    "4 lb svaigu dzelteno pupiņu, 8–16 diļļu ziedkopas, ½ ASV cup konservēšanas sāls, 4 cup etiķa (5 %), 4 cup ūdens; pēc vēlēšanās 8 ķiploka daiviņas un 1 tējkarote čili pārslu.",
+    "Nomazgā un notīri pupiņas un sagriez 4 collas garos gabalos.|Katrā sterilā pint burkā ievieto 1–2 diļļu ziedkopas un pēc vēlēšanās ķiploka daiviņu; novieto pupiņas vertikāli.|Uzvāri ūdeni, etiķi, sāli un čili; pārlej, atstājot ½ collas brīvas vietas, aizver ar vāku un apstrādā verdoša ūdens peldē.",
+    "Pint: 5/10/15 minūtes augstumā 0–1000 / 1001–6000 / virs 6000 pēdām. Pārbaudi hermētiskumu pēc 12–24 stundām."
+  ],
+  "canned-mixed-pickled-vegetables": [
+    "Konservēts marinētu dārzeņu maisījums",
+    "4 lb gurķu, 2 lb mazu sīpolu, 4 ASV cup seleriju kātu, 2 cup katra: burkāni, sarkanā paprika un ziedkāposti; 5 cup etiķa (5 %), ¼ cup gatavu sinepju, ½ cup konservēšanas sāls, 3½ cup cukura, 3 ēdamkarotes seleriju sēklu, 2 ēdamkarotes sinepju sēklu, ½ tējkarotes katra: krustnagliņas un kurkuma.",
+    "Sagatavo dārzeņus avotā norādītajā izmērā, sajauc un atdzesē zem ledus 3–4 stundas.|Uzvāri etiķi, sinepes, sāli, cukuru un garšvielas; notecini dārzeņus, pievieno marinādei un lēni atkārtoti uzvāri.|Atdali dārzeņus no marinādes un saglabā marinādi. Piepildi sterilās pint burkas vai tīrās quart burkas ar dārzeņiem un šķidrumu, atstāj ½ collas brīvas vietas.|Aizver ar vāku un apstrādā verdoša ūdens peldē.",
+    "Pint: 5/10/15 minūtes; quart: 10/15/20 minūtes augstumā 0–1000 / 1001–6000 / virs 6000 pēdām. Pārbaudi hermētiskumu pēc 12–24 stundām."
+  ],
+  "canned-three-bean-salad": [
+    "Marinēti triju pupiņu salāti",
+    "1½ ASV cup blanšētu svaigu zaļo pupiņu, 1½ cup notecinātu konservētu sarkano pupiņu, 1 cup notecinātu konservētu turku zirņu, ½ cup katra: sīpoli, selerijas, zaļā paprika un etiķis (5 %), ¼ cup pudelēs pildītas citronu sulas, ¾ cup cukura, ¼ cup eļļas, ½ tējkarotes konservēšanas sāls, 1¼ cup ūdens.",
+    "Sagriez zaļās pupiņas 1–2 collas garos gabalos, blanšē 3 minūtes un atdzesē; noskalo un notecini sarkanās pupiņas.|Uzvāri etiķi, citronu sulu, cukuru un ūdeni; noņem no uguns un iemaisi eļļu un sāli.|Pievieno dārzeņus un pupiņas, uzmanīgi uzvāri; marinē ledusskapī 12–14 stundas un atkārtoti uzvāri.|Piepildi tīras burkas ar dārzeņiem un karstu šķidrumu, atstāj ½ collas brīvas vietas; apstrādā verdoša ūdens peldē.",
+    "Half-pint vai pint: 15/20/25 minūtes augstumā 0–1000 / 1001–6000 / virs 6000 pēdām. Pārbaudi hermētiskumu pēc 12–24 stundām."
+  ],
+  "crock-cabbage-caraway": [
+    "Skābēti kāposti ar ķimenēm",
+    "500 g balto kāpostu, 1 tējkarote ķimeņu (Carum carvi); 2 ASV tējkarotes konservēšanas sāls; hidroslēgs, slogs un pH mērītājs.",
+    "Nomazgā dārzeņus un saēvelē vai sarīvē; pievieno noteikto sāli un garšvielas.|Mīci, līdz izdalās šķidrums, un cieši sablīvē tīrā pārtikai piemērotā traukā.|Izmanto slogu, lai viss atrastos 1–2 collas zem sālījuma virsmas; vajadzības gadījumā pievieno 2 % sālījumu (20 g sāls uz litru ūdens).|Uzstādi hidroslēgu, glabā tumsā 20–22 °C temperatūrā, uzraugi pH un pārklājumu ar šķidrumu. Parasti 3–4 nedēļas: pabeidz tikai tad, kad pH ≤4,6 un burbuļošana beigusies.",
+    "UMN vispārīgo ieteikumu pielāgojums, nav neatkarīgi validēts. Pirms gatavošanas izmanto validētu recepti. Glabā ledusskapī līdz 4 °C temperatūrā; nekonservē glabāšanai istabas temperatūrā. Izmet sapelējušas, gļotainas partijas vai partijas ar nepatīkamu smaku."
+  ],
+  "crock-cabbage-dill": [
+    "Skābēti kāposti ar dillēm",
+    "500 g balto kāpostu, 1 tējkarote diļļu sēklu; 2 ASV tējkarotes konservēšanas sāls; hidroslēgs, slogs un pH mērītājs.",
+    "Nomazgā dārzeņus un saēvelē vai sarīvē; pievieno noteikto sāli un garšvielas.|Mīci, līdz izdalās šķidrums, un cieši sablīvē tīrā pārtikai piemērotā traukā.|Izmanto slogu, lai viss atrastos 1–2 collas zem sālījuma virsmas; vajadzības gadījumā pievieno 2 % sālījumu (20 g sāls uz litru ūdens).|Uzstādi hidroslēgu, glabā tumsā 20–22 °C temperatūrā, uzraugi pH un pārklājumu ar šķidrumu. Parasti 3–4 nedēļas: pabeidz tikai tad, kad pH ≤4,6 un burbuļošana beigusies.",
+    "UMN vispārīgo ieteikumu pielāgojums, nav neatkarīgi validēts. Pirms gatavošanas izmanto validētu recepti. Glabā ledusskapī līdz 4 °C temperatūrā; nekonservē glabāšanai istabas temperatūrā. Izmet sapelējušas, gļotainas partijas vai partijas ar nepatīkamu smaku."
+  ],
+  "crock-cabbage-juniper": [
+    "Skābēti kāposti ar kadiķogām",
+    "500 g balto kāpostu, 3 ēdamas kadiķogas; 2 ASV tējkarotes konservēšanas sāls; hidroslēgs, slogs un pH mērītājs.",
+    "Nomazgā dārzeņus un saēvelē vai sarīvē; pievieno noteikto sāli un garšvielas.|Mīci, līdz izdalās šķidrums, un cieši sablīvē tīrā pārtikai piemērotā traukā.|Izmanto slogu, lai viss atrastos 1–2 collas zem sālījuma virsmas; vajadzības gadījumā pievieno 2 % sālījumu (20 g sāls uz litru ūdens).|Uzstādi hidroslēgu, glabā tumsā 20–22 °C temperatūrā, uzraugi pH un pārklājumu ar šķidrumu. Parasti 3–4 nedēļas: pabeidz tikai tad, kad pH ≤4,6 un burbuļošana beigusies.",
+    "UMN vispārīgo ieteikumu pielāgojums, nav neatkarīgi validēts. Pirms gatavošanas izmanto validētu recepti. Glabā ledusskapī līdz 4 °C temperatūrā; nekonservē glabāšanai istabas temperatūrā. Izmet sapelējušas, gļotainas partijas vai partijas ar nepatīkamu smaku."
+  ],
+  "crock-cabbage-mustard": [
+    "Skābēti kāposti ar sinepju sēklām",
+    "500 g balto kāpostu, 1 tējkarote sinepju sēklu; 2 ASV tējkarotes konservēšanas sāls; hidroslēgs, slogs un pH mērītājs.",
+    "Nomazgā dārzeņus un saēvelē vai sarīvē; pievieno noteikto sāli un garšvielas.|Mīci, līdz izdalās šķidrums, un cieši sablīvē tīrā pārtikai piemērotā traukā.|Izmanto slogu, lai viss atrastos 1–2 collas zem sālījuma virsmas; vajadzības gadījumā pievieno 2 % sālījumu (20 g sāls uz litru ūdens).|Uzstādi hidroslēgu, glabā tumsā 20–22 °C temperatūrā, uzraugi pH un pārklājumu ar šķidrumu. Parasti 3–4 nedēļas: pabeidz tikai tad, kad pH ≤4,6 un burbuļošana beigusies.",
+    "UMN vispārīgo ieteikumu pielāgojums, nav neatkarīgi validēts. Pirms gatavošanas izmanto validētu recepti. Glabā ledusskapī līdz 4 °C temperatūrā; nekonservē glabāšanai istabas temperatūrā. Izmet sapelējušas, gļotainas partijas vai partijas ar nepatīkamu smaku."
+  ],
+  "crock-cabbage-coriander": [
+    "Skābēti kāposti ar koriandra sēklām",
+    "500 g balto kāpostu, 1 tējkarote koriandra sēklu; 2 ASV tējkarotes konservēšanas sāls; hidroslēgs, slogs un pH mērītājs.",
+    "Nomazgā dārzeņus un saēvelē vai sarīvē; pievieno noteikto sāli un garšvielas.|Mīci, līdz izdalās šķidrums, un cieši sablīvē tīrā pārtikai piemērotā traukā.|Izmanto slogu, lai viss atrastos 1–2 collas zem sālījuma virsmas; vajadzības gadījumā pievieno 2 % sālījumu (20 g sāls uz litru ūdens).|Uzstādi hidroslēgu, glabā tumsā 20–22 °C temperatūrā, uzraugi pH un pārklājumu ar šķidrumu. Parasti 3–4 nedēļas: pabeidz tikai tad, kad pH ≤4,6 un burbuļošana beigusies.",
+    "UMN vispārīgo ieteikumu pielāgojums, nav neatkarīgi validēts. Pirms gatavošanas izmanto validētu recepti. Glabā ledusskapī līdz 4 °C temperatūrā; nekonservē glabāšanai istabas temperatūrā. Izmet sapelējušas, gļotainas partijas vai partijas ar nepatīkamu smaku."
+  ],
+  "fermented-kohlrabi-carrot": [
+    "Skābēti kolrābji ar burkāniem",
+    "300 g kolrābju, 200 g burkānu; 2 ASV tējkarotes konservēšanas sāls; hidroslēgs, slogs un pH mērītājs.",
+    "Nomazgā dārzeņus un saēvelē vai sarīvē; pievieno noteikto sāli un garšvielas.|Mīci, līdz izdalās šķidrums, un cieši sablīvē tīrā pārtikai piemērotā traukā.|Izmanto slogu, lai viss atrastos 1–2 collas zem sālījuma virsmas; vajadzības gadījumā pievieno 2 % sālījumu (20 g sāls uz litru ūdens).|Uzstādi hidroslēgu, glabā tumsā 20–22 °C temperatūrā, uzraugi pH un pārklājumu ar šķidrumu. Parasti 3–4 nedēļas: pabeidz tikai tad, kad pH ≤4,6 un burbuļošana beigusies.",
+    "UMN vispārīgo ieteikumu pielāgojums, nav neatkarīgi validēts. Pirms gatavošanas izmanto validētu recepti. Glabā ledusskapī līdz 4 °C temperatūrā; nekonservē glabāšanai istabas temperatūrā. Izmet sapelējušas, gļotainas partijas vai partijas ar nepatīkamu smaku."
+  ],
+  "fermented-red-cabbage-beet": [
+    "Skābēti sarkanie kāposti ar bietēm",
+    "450 g sarkano kāpostu, 50 g biešu; 2 ASV tējkarotes konservēšanas sāls; hidroslēgs, slogs un pH mērītājs.",
+    "Nomazgā dārzeņus un saēvelē vai sarīvē; pievieno noteikto sāli un garšvielas.|Mīci, līdz izdalās šķidrums, un cieši sablīvē tīrā pārtikai piemērotā traukā.|Izmanto slogu, lai viss atrastos 1–2 collas zem sālījuma virsmas; vajadzības gadījumā pievieno 2 % sālījumu (20 g sāls uz litru ūdens).|Uzstādi hidroslēgu, glabā tumsā 20–22 °C temperatūrā, uzraugi pH un pārklājumu ar šķidrumu. Parasti 3–4 nedēļas: pabeidz tikai tad, kad pH ≤4,6 un burbuļošana beigusies.",
+    "UMN vispārīgo ieteikumu pielāgojums, nav neatkarīgi validēts. Pirms gatavošanas izmanto validētu recepti. Glabā ledusskapī līdz 4 °C temperatūrā; nekonservē glabāšanai istabas temperatūrā. Izmet sapelējušas, gļotainas partijas vai partijas ar nepatīkamu smaku."
+  ],
+  "fermented-carrot-ginger": [
+    "Skābēti burkāni ar ingveru",
+    "495 g burkānu, 5 g ingvera; 2 ASV tējkarotes konservēšanas sāls; hidroslēgs, slogs un pH mērītājs.",
+    "Nomazgā dārzeņus un saēvelē vai sarīvē; pievieno noteikto sāli un garšvielas.|Mīci, līdz izdalās šķidrums, un cieši sablīvē tīrā pārtikai piemērotā traukā.|Izmanto slogu, lai viss atrastos 1–2 collas zem sālījuma virsmas; vajadzības gadījumā pievieno 2 % sālījumu (20 g sāls uz litru ūdens).|Uzstādi hidroslēgu, glabā tumsā 20–22 °C temperatūrā, uzraugi pH un pārklājumu ar šķidrumu. Parasti 3–4 nedēļas: pabeidz tikai tad, kad pH ≤4,6 un burbuļošana beigusies.",
+    "UMN vispārīgo ieteikumu pielāgojums, nav neatkarīgi validēts. Pirms gatavošanas izmanto validētu recepti. Glabā ledusskapī līdz 4 °C temperatūrā; nekonservē glabāšanai istabas temperatūrā. Izmet sapelējušas, gļotainas partijas vai partijas ar nepatīkamu smaku."
+  ],
+  "fermented-cabbage-radish": [
+    "Skābēti kāposti ar redīsiem",
+    "400 g balto kāpostu, 100 g redīsu; 2 ASV tējkarotes konservēšanas sāls; hidroslēgs, slogs un pH mērītājs.",
+    "Nomazgā dārzeņus un saēvelē vai sarīvē; pievieno noteikto sāli un garšvielas.|Mīci, līdz izdalās šķidrums, un cieši sablīvē tīrā pārtikai piemērotā traukā.|Izmanto slogu, lai viss atrastos 1–2 collas zem sālījuma virsmas; vajadzības gadījumā pievieno 2 % sālījumu (20 g sāls uz litru ūdens).|Uzstādi hidroslēgu, glabā tumsā 20–22 °C temperatūrā, uzraugi pH un pārklājumu ar šķidrumu. Parasti 3–4 nedēļas: pabeidz tikai tad, kad pH ≤4,6 un burbuļošana beigusies.",
+    "UMN vispārīgo ieteikumu pielāgojums, nav neatkarīgi validēts. Pirms gatavošanas izmanto validētu recepti. Glabā ledusskapī līdz 4 °C temperatūrā; nekonservē glabāšanai istabas temperatūrā. Izmet sapelējušas, gļotainas partijas vai partijas ar nepatīkamu smaku."
+  ],
+  "redcurrant-juice-wine": [
+    "Sarkano jāņogu sulas vīns",
+    "4 L pasterizētas sarkano jāņogu sulas bez konservantiem; vīna raugs un rauga barības vielas saskaņā ar norādījumiem; cukurs atbilstoši hidrometra rādījumam.",
+    "Dezinficē aprīkojumu, izmēri skābumu un relatīvo blīvumu; koriģē SG saskaņā ar avotu līdz 1,085–1,090.|Pievieno raugu un rauga barības vielas un uzstādi hidroslēgu.|Uzraugi relatīvo blīvumu un raugam piemērotu temperatūru; nolej no nogulsnēm saskaņā ar avotu.|Kad rūgšana noteikti beigusies, nolej no nogulsnēm un nogatavini līdz dzidrumam.",
+    "Tikai pieaugušajiem. Vispārīgās metodes pielāgojums, nav neatkarīgi validēts. Pildi pudelēs tikai tad, kad rūgšana noteikti beigusies; aktīvas rūgšanas laikā nekad neaizver hermētiski."
+  ],
+  "gooseberry-juice-wine": [
+    "Ērkšķogu sulas vīns",
+    "4 L pasterizētas ērkšķogu sulas bez konservantiem; vīna raugs un rauga barības vielas saskaņā ar norādījumiem; cukurs atbilstoši hidrometra rādījumam.",
+    "Dezinficē aprīkojumu, izmēri skābumu un relatīvo blīvumu; koriģē SG saskaņā ar avotu līdz 1,085–1,090.|Pievieno raugu un rauga barības vielas un uzstādi hidroslēgu.|Uzraugi relatīvo blīvumu un raugam piemērotu temperatūru; nolej no nogulsnēm saskaņā ar avotu.|Kad rūgšana noteikti beigusies, nolej no nogulsnēm un nogatavini līdz dzidrumam.",
+    "Tikai pieaugušajiem. Vispārīgās metodes pielāgojums, nav neatkarīgi validēts. Pildi pudelēs tikai tad, kad rūgšana noteikti beigusies; aktīvas rūgšanas laikā nekad neaizver hermētiski."
+  ],
+  "pineapple-juice-wine": [
+    "Ananasu sulas vīns",
+    "4 L pasterizētas ananasu sulas bez konservantiem; vīna raugs un rauga barības vielas saskaņā ar norādījumiem; cukurs atbilstoši hidrometra rādījumam.",
+    "Dezinficē aprīkojumu, izmēri skābumu un relatīvo blīvumu; koriģē SG saskaņā ar avotu līdz 1,085–1,090.|Pievieno raugu un rauga barības vielas un uzstādi hidroslēgu.|Uzraugi relatīvo blīvumu un raugam piemērotu temperatūru; nolej no nogulsnēm saskaņā ar avotu.|Kad rūgšana noteikti beigusies, nolej no nogulsnēm un nogatavini līdz dzidrumam.",
+    "Tikai pieaugušajiem. Vispārīgās metodes pielāgojums, nav neatkarīgi validēts. Pildi pudelēs tikai tad, kad rūgšana noteikti beigusies; aktīvas rūgšanas laikā nekad neaizver hermētiski."
+  ],
+  "traditional-still-mead": [
+    "Tradicionāls negāzēts medalus",
+    "14 lb medus, 4 ASV galoni ūdens, divas šampanieša rauga paciņas, katra 5 g, ½ tējkarotes rauga barības vielu (vai daudzums saskaņā ar produkta norādījumiem).",
+    "Sajauc medu un ūdeni, uzturi 71 °C temperatūru 20 minūtes; atdzesē līdz rauga pievienošanai piemērotai temperatūrai.|Dezinficē raudzēšanas trauku, pievieno rauga barības vielas un sagatavotu raugu; uzstādi hidroslēgu un uzraugi relatīvo blīvumu.|Vajadzības gadījumā nolej no nogulsnēm; pēc rūgšanas ļauj dzidrināties un nogatavoties 3–4 mēnešus.|Pildi pudelēs, kad rūgšana noteikti beigusies; nepievieno cukuru gāzēšanai.",
+    "Tikai pieaugušajiem. Aktīvas rūgšanas laikā nekad neaizver hermētiski; alkohola saturs ir atkarīgs no sākotnējā un beigu relatīvā blīvuma."
+  ],
+  "kombucha-ginger-serving": [
+    "Ingvera kombuča",
+    "250 ml gatavas atdzesētas kombučas, 5 g svaiga ingvera, 1 tējkarote medus, ledus.",
+    "Nomazgā svaigās sastāvdaļas, sagriez vai saspaidi.|Sajauc ar gatavu kombuču tīrā glāzē.|Pasniedz ar ledu. Neraudzē atkārtoti.",
+    "Dzer tūlīt vai glabā līdz 4 °C temperatūrā līdz 2 dienām. Var saturēt alkoholu; neaizver hermētiski gāzēšanai."
+  ],
+  "kombucha-strawberry-basil": [
+    "Zemeņu un bazilika kombuča",
+    "250 ml gatavas atdzesētas kombučas, 50 g zemeņu, 3 bazilika lapas, ledus.",
+    "Nomazgā svaigās sastāvdaļas, sagriez vai saspaidi.|Sajauc ar gatavu kombuču tīrā glāzē.|Pasniedz ar ledu. Neraudzē atkārtoti.",
+    "Dzer tūlīt vai glabā līdz 4 °C temperatūrā līdz 2 dienām. Var saturēt alkoholu; neaizver hermētiski gāzēšanai."
+  ],
+  "green-tomato-relish": [
+    "Zaļo tomātu relish mērce",
+    "10 lb zaļo tomātu, 1½ lb katra: sarkanā un zaļā paprika, 2 lb sīpolu, ½ ASV cup konservēšanas sāls, 4 cup ūdens, 4 cup cukura, 4 cup etiķa (5 %), ⅓ cup gatavu dzelteno sinepju, 2 ēdamkarotes kukurūzas cietes.",
+    "Sasmalcini dārzeņus; pārlej ar ūdenī izšķīdinātu sāli.|Uzvāri, sautē 5 minūtes un notecini.|Pievieno pārējās sastāvdaļas un viegli vāri 5 minūtes.|Piepildi sterilas pint burkas, atstāj ½ collas brīvas vietas.|Aizver ar vāku un apstrādā verdoša ūdens peldē.",
+    "Pint: 5/10/15 minūtes augstumā 0–1000 / 1001–6000 / virs 6000 pēdām. Pirms gatavošanas izlasi pilnu recepti avotā; nemaini sastāvdaļu proporcijas. Pārbaudi vāku hermētiskumu."
+  ],
+  "cucumber-relish": [
+    "Gurķu relish mērce",
+    "12 ASV cup sasmalcinātu gurķu, 3 cup katra: sarkanā un zaļā paprika, 1 cup sīpolu, ¾ cup konservēšanas sāls, 4 cup ledus, 8 cup ūdens, 2 cup cukura, 4 tējkarotes katra: sinepju sēklas, kurkuma, smaržīgie pipari un krustnagliņas, 6 cup baltā etiķa (5 %).",
+    "Mērcē dārzeņus sālītā ledusūdenī 4 stundas; notecini, mērcē svaigā ledusūdenī 1 stundu un atkal notecini.|Uzvāri etiķi un cukuru kopā ar garšvielu maisiņu; pārlej dārzeņiem un atdzesē ledusskapī 24 stundas.|Atkārtoti uzvāri, piepildi tīras burkas ar karsto maisījumu un atstāj ½ collas brīvas vietas.|Aizver ar vāku un apstrādā verdoša ūdens peldē.",
+    "Half-pint/pint: 10/15/20 minūtes augstumā 0–1000 / 1001–6000 / virs 6000 pēdām. Pirms gatavošanas izlasi pilnu recepti avotā; nemaini sastāvdaļu proporcijas. Pārbaudi vāku hermētiskumu."
+  ],
+  "corn-relish": [
+    "Marinēta kukurūzas relish mērce",
+    "10 ASV cup kukurūzas graudu, 2½ cup katra: sarkanā paprika, zaļā paprika un selerijas, 1¼ cup sīpolu, 1¾ cup cukura, 5 cup etiķa (5 %), 2½ ēdamkarotes konservēšanas sāls, 2½ tējkarotes seleriju sēklu, 2½ ēdamkarotes sinepju pulvera, 1¼ tējkarotes kurkumas.",
+    "Vāri kukurūzas vālītes 5 minūtes, atdzesē un nogriez graudus.|Sautē sasmalcinātos dārzeņus, izņemot kukurūzu, ar etiķi, cukuru, sāli un seleriju sēklām 5 minūtes.|Sajauc sinepes un kurkumu ar ½ cup karstā maisījuma, ielej atpakaļ kopā ar kukurūzu un sautē 5 minūtes.|Piepildi ar karsto maisījumu un atstāj ½ collas brīvas vietas.|Aizver ar vāku un apstrādā verdoša ūdens peldē.",
+    "Half-pint/pint: 15/20/25 minūtes augstumā 0–1000 / 1001–6000 / virs 6000 pēdām. Pirms gatavošanas izlasi pilnu recepti avotā; nemaini sastāvdaļu proporcijas. Pārbaudi vāku hermētiskumu."
+  ],
+  "sweet-green-tomatoes": [
+    "Saldskābi zaļie tomāti",
+    "10–11 lb zaļo tomātu (16 ASV cup sasmalcinātu), 2 cup sasmalcinātu sīpolu, ¼ cup konservēšanas sāls, 3 cup brūnā cukura, 4 cup etiķa (5 %), 1 ēdamkarote katra: sinepju sēklas, smaržīgie pipari, seleriju sēklas un krustnagliņas.",
+    "Sasmalcini tomātus un sīpolus; pievieno sāli, ļauj nostāvēties 4–6 stundas un notecini.|Izšķīdini cukuru etiķī, pievieno garšvielu maisiņu un dārzeņus; vajadzības gadījumā pievieno ūdeni tikai pārklāšanai.|Sautē 30 minūtes, līdz tomāti ir puscaurspīdīgi; izņem garšvielas.|Piepildi ar karstiem tomātiem un marinādi, atstāj ½ collas brīvas vietas.|Aizver ar vāku un apstrādā verdoša ūdens peldē.",
+    "Pint: 10/15/20; quart: 15/20/25 minūtes augstumā 0–1000 / 1001–6000 / virs 6000 pēdām. Pirms gatavošanas izlasi pilnu recepti avotā; nemaini sastāvdaļu proporcijas. Pārbaudi vāku hermētiskumu."
+  ],
+  "crock-garlic-dill": [
+    "Skābēti gurķi ar ķiplokiem un dillēm",
+    "1 ASV galona tilpuma traukam: 4 lb gurķu, 8 cup ūdens, ½ cup konservēšanas sāls, ¼ cup etiķa (5 %), 2 ēdamkarotes diļļu sēklu, 2 ķiploka daiviņas.",
+    "Nomazgā gurķus un nogriez 1/16 collas no ziedu galiem.|Kārtām liec pusi diļļu, gurķus un pārējās garšvielas.|Izšķīdini sāli ūdenī un etiķī; pārlej un noslogo ar pārtikai piemērotu slogu.|Raudzē 21–24 °C temperatūrā 3–4 nedēļas, pārbaudi vairākas reizes nedēļā.",
+    "Variants ar avotā atļautajām izvēles garšvielām. Nemaini sālījumu. Gatavos gurķus glabā ledusskapī; izmet mīkstus, gļotainus gurķus vai gurķus ar nepatīkamu smaku."
+  ],
+  "crock-garlic-hot-dill": [
+    "Skābēti gurķi ar ķiplokiem un čili",
+    "1 ASV galona tilpuma traukam: 4 lb gurķu, 8 cup ūdens, ½ cup konservēšanas sāls, ¼ cup etiķa (5 %), 2 ēdamkarotes diļļu sēklu, 2 ķiploka daiviņas, 2 kaltēti asi čili pipari.",
+    "Nomazgā gurķus un nogriez 1/16 collas no ziedu galiem.|Kārtām liec pusi diļļu, gurķus un pārējās garšvielas.|Izšķīdini sāli ūdenī un etiķī; pārlej un noslogo ar pārtikai piemērotu slogu.|Raudzē 21–24 °C temperatūrā 3–4 nedēļas, pārbaudi vairākas reizes nedēļā.",
+    "Variants ar avotā atļautajām izvēles garšvielām. Nemaini sālījumu. Gatavos gurķus glabā ledusskapī; izmet mīkstus, gļotainus gurķus vai gurķus ar nepatīkamu smaku."
+  ],
+  "crock-garlic-spiced-dill": [
+    "Skābēti gurķi ar ķiplokiem un garšvielām",
+    "1 ASV galona tilpuma traukam: 4 lb gurķu, 8 cup ūdens, ½ cup konservēšanas sāls, ¼ cup etiķa (5 %), 2 ēdamkarotes diļļu sēklu, 2 ķiploka daiviņas, 2 tējkarotes veselu marinēšanas garšvielu.",
+    "Nomazgā gurķus un nogriez 1/16 collas no ziedu galiem.|Kārtām liec pusi diļļu, gurķus un pārējās garšvielas.|Izšķīdini sāli ūdenī un etiķī; pārlej un noslogo ar pārtikai piemērotu slogu.|Raudzē 21–24 °C temperatūrā 3–4 nedēļas, pārbaudi vairākas reizes nedēļā.",
+    "Variants ar avotā atļautajām izvēles garšvielām. Nemaini sālījumu. Gatavos gurķus glabā ledusskapī; izmet mīkstus, gļotainus gurķus vai gurķus ar nepatīkamu smaku."
+  ],
+  "crock-hot-spiced-dill": [
+    "Skābēti gurķi ar čili un garšvielām",
+    "1 ASV galona tilpuma traukam: 4 lb gurķu, 8 cup ūdens, ½ cup konservēšanas sāls, ¼ cup etiķa (5 %), 2 ēdamkarotes diļļu sēklu, 2 kaltēti asi čili pipari, 2 tējkarotes veselu marinēšanas garšvielu.",
+    "Nomazgā gurķus un nogriez 1/16 collas no ziedu galiem.|Kārtām liec pusi diļļu, gurķus un pārējās garšvielas.|Izšķīdini sāli ūdenī un etiķī; pārlej un noslogo ar pārtikai piemērotu slogu.|Raudzē 21–24 °C temperatūrā 3–4 nedēļas, pārbaudi vairākas reizes nedēļā.",
+    "Variants ar avotā atļautajām izvēles garšvielām. Nemaini sālījumu. Gatavos gurķus glabā ledusskapī; izmet mīkstus, gļotainus gurķus vai gurķus ar nepatīkamu smaku."
+  ],
+  "crock-full-spice-dill": [
+    "Skābēti gurķi ar trim piedevām",
+    "1 ASV galona tilpuma traukam: 4 lb gurķu, 8 cup ūdens, ½ cup konservēšanas sāls, ¼ cup etiķa (5 %), 2 ēdamkarotes diļļu sēklu, 2 ķiploka daiviņas, 2 kaltēti asi čili pipari, 2 tējkarotes veselu marinēšanas garšvielu.",
+    "Nomazgā gurķus un nogriez 1/16 collas no ziedu galiem.|Kārtām liec pusi diļļu, gurķus un pārējās garšvielas.|Izšķīdini sāli ūdenī un etiķī; pārlej un noslogo ar pārtikai piemērotu slogu.|Raudzē 21–24 °C temperatūrā 3–4 nedēļas, pārbaudi vairākas reizes nedēļā.",
+    "Variants ar avotā atļautajām izvēles garšvielām. Nemaini sālījumu. Gatavos gurķus glabā ledusskapī; izmet mīkstus, gļotainus gurķus vai gurķus ar nepatīkamu smaku."
+  ],
+  "fermented-cabbage-fennel": [
+    "Skābēti kāposti ar fenheli",
+    "2 kg balto kāpostu, 270 g fenheļa; 3 ASV ēdamkarotes konservēšanas sāls, hidroslēgs, slogs un pH mērītājs.",
+    "Nomazgā sastāvdaļas un smalki saēvelē.|Mīci ar sāli, līdz izdalās šķidrums; cieši sablīvē tīrā pārtikai piemērotā traukā.|Izmanto slogu, lai viss būtu zem sālījuma; vajadzības gadījumā pievieno 2 % sālījumu. Uzstādi hidroslēgu un glabā 20–22 °C temperatūrā.|Uzraugi pH un pārklājumu ar šķidrumu; parasti 3–4 nedēļas. Kad burbuļošana beigusies un pH ≤4,6, ievieto ledusskapī.",
+    "Vispārīgās metodes pielāgojums, nav neatkarīgi validēts; izmanto avota validētu recepti. Nekonservē glabāšanai istabas temperatūrā; glabā līdz 4 °C temperatūrā. Izmet bojātās partijas."
+  ],
+  "fermented-cabbage-daikon": [
+    "Skābēti kāposti ar daikonu",
+    "2 kg balto kāpostu, 270 g daikona; 3 ASV ēdamkarotes konservēšanas sāls, hidroslēgs, slogs un pH mērītājs.",
+    "Nomazgā sastāvdaļas un smalki saēvelē.|Mīci ar sāli, līdz izdalās šķidrums; cieši sablīvē tīrā pārtikai piemērotā traukā.|Izmanto slogu, lai viss būtu zem sālījuma; vajadzības gadījumā pievieno 2 % sālījumu. Uzstādi hidroslēgu un glabā 20–22 °C temperatūrā.|Uzraugi pH un pārklājumu ar šķidrumu; parasti 3–4 nedēļas. Kad burbuļošana beigusies un pH ≤4,6, ievieto ledusskapī.",
+    "Vispārīgās metodes pielāgojums, nav neatkarīgi validēts; izmanto avota validētu recepti. Nekonservē glabāšanai istabas temperatūrā; glabā līdz 4 °C temperatūrā. Izmet bojātās partijas."
+  ],
+  "fermented-carrot-beet": [
+    "Skābēti burkāni ar bietēm",
+    "1,8 kg burkānu, 470 g biešu; 3 ASV ēdamkarotes konservēšanas sāls, hidroslēgs, slogs un pH mērītājs.",
+    "Nomazgā sastāvdaļas un smalki saēvelē.|Mīci ar sāli, līdz izdalās šķidrums; cieši sablīvē tīrā pārtikai piemērotā traukā.|Izmanto slogu, lai viss būtu zem sālījuma; vajadzības gadījumā pievieno 2 % sālījumu. Uzstādi hidroslēgu un glabā 20–22 °C temperatūrā.|Uzraugi pH un pārklājumu ar šķidrumu; parasti 3–4 nedēļas. Kad burbuļošana beigusies un pH ≤4,6, ievieto ledusskapī.",
+    "Vispārīgās metodes pielāgojums, nav neatkarīgi validēts; izmanto avota validētu recepti. Nekonservē glabāšanai istabas temperatūrā; glabā līdz 4 °C temperatūrā. Izmet bojātās partijas."
+  ],
+  "fermented-red-cabbage-apple": [
+    "Skābēti sarkanie kāposti ar āboliem",
+    "2 kg sarkano kāpostu, 270 g ābolu bez serdēm; 3 ASV ēdamkarotes konservēšanas sāls, hidroslēgs, slogs un pH mērītājs.",
+    "Nomazgā sastāvdaļas un smalki saēvelē.|Mīci ar sāli, līdz izdalās šķidrums; cieši sablīvē tīrā pārtikai piemērotā traukā.|Izmanto slogu, lai viss būtu zem sālījuma; vajadzības gadījumā pievieno 2 % sālījumu. Uzstādi hidroslēgu un glabā 20–22 °C temperatūrā.|Uzraugi pH un pārklājumu ar šķidrumu; parasti 3–4 nedēļas. Kad burbuļošana beigusies un pH ≤4,6, ievieto ledusskapī.",
+    "Vispārīgās metodes pielāgojums, nav neatkarīgi validēts; izmanto avota validētu recepti. Nekonservē glabāšanai istabas temperatūrā; glabā līdz 4 °C temperatūrā. Izmet bojātās partijas."
+  ],
+  "pomegranate-juice-wine": [
+    "Granātābolu sulas vīns",
+    "4 L pasterizētas granātābolu sulas bez konservantiem; vīna raugs un rauga barības vielas saskaņā ar norādījumiem; cukurs atbilstoši hidrometra rādījumam.",
+    "Dezinficē aprīkojumu; izmēri relatīvo blīvumu un skābumu un koriģē saskaņā ar avotu.|Pievieno raugu un rauga barības vielas un uzstādi hidroslēgu.|Uzraugi relatīvo blīvumu un raugam piemērotu temperatūru; nolej no nogulsnēm saskaņā ar avotu.|Kad rūgšana noteikti beigusies, nolej no nogulsnēm un nogatavini līdz dzidrumam.",
+    "Tikai pieaugušajiem. Vispārīgās metodes pielāgojums, nav neatkarīgi validēts. Pildi pudelēs tikai tad, kad rūgšana noteikti beigusies; aktīvas rūgšanas laikā nekad neaizver hermētiski."
+  ],
+  "quince-juice-wine": [
+    "Cidoniju sulas vīns",
+    "4 L pasterizētas cidoniju sulas bez konservantiem; vīna raugs un rauga barības vielas saskaņā ar norādījumiem; cukurs atbilstoši hidrometra rādījumam.",
+    "Dezinficē aprīkojumu; izmēri relatīvo blīvumu un skābumu un koriģē saskaņā ar avotu.|Pievieno raugu un rauga barības vielas un uzstādi hidroslēgu.|Uzraugi relatīvo blīvumu un raugam piemērotu temperatūru; nolej no nogulsnēm saskaņā ar avotu.|Kad rūgšana noteikti beigusies, nolej no nogulsnēm un nogatavini līdz dzidrumam.",
+    "Tikai pieaugušajiem. Vispārīgās metodes pielāgojums, nav neatkarīgi validēts. Pildi pudelēs tikai tad, kad rūgšana noteikti beigusies; aktīvas rūgšanas laikā nekad neaizver hermētiski."
+  ],
+  "mulberry-juice-wine": [
+    "Zīdkoka ogu sulas vīns",
+    "4 L pasterizētas zīdkoka ogu sulas bez konservantiem; vīna raugs un rauga barības vielas saskaņā ar norādījumiem; cukurs atbilstoši hidrometra rādījumam.",
+    "Dezinficē aprīkojumu; izmēri relatīvo blīvumu un skābumu un koriģē saskaņā ar avotu.|Pievieno raugu un rauga barības vielas un uzstādi hidroslēgu.|Uzraugi relatīvo blīvumu un raugam piemērotu temperatūru; nolej no nogulsnēm saskaņā ar avotu.|Kad rūgšana noteikti beigusies, nolej no nogulsnēm un nogatavini līdz dzidrumam.",
+    "Tikai pieaugušajiem. Vispārīgās metodes pielāgojums, nav neatkarīgi validēts. Pildi pudelēs tikai tad, kad rūgšana noteikti beigusies; aktīvas rūgšanas laikā nekad neaizver hermētiski."
+  ],
+  "milk-kefir": [
+    "Mājas piena kefīrs",
+    "2 ASV cup pasterizēta piena (ne UHT), 2 ēdamkarotes aktīvu piena kefīra graudu.",
+    "Nomazgā rokas un dezinficē aprīkojumu.|Sajauc kefīra graudus ar pienu tīrā burkā un pārklāj ar tīru audumu.|Glabā tumsā 18–29 °C temperatūrā 18–24 stundas; pārbaudi pH 4,0–4,5.|Izkās tīrā traukā un tūlīt atdzesē ledusskapī.",
+    "Glabā ledusskapī līdz 4 °C temperatūrā; izdzer 3 dienu laikā. Izmet, ja 24 stundu laikā netiek sasniegts vēlamais skābums vai rodas pelējums."
+  ],
+  "kvass-mint-serving": [
+    "Maizes kvass ar piparmētru",
+    "250 ml gatava maizes kvasa, 3 piparmētru lapas, 10 ml citronu sulas.",
+    "Sagatavo piedevas un nomazgā svaigās sastāvdaļas.|Sajauc ar gatavu atdzesētu dzērienu.|Pasniedz tūlīt; neraudzē atkārtoti.",
+    "Pasniegšanas recepte, nevis ierauga gatavošanai. Neaizver hermētiski gāzēšanai; var saturēt alkoholu. Glabā ledusskapī līdz 4 °C temperatūrā līdz 24 stundām."
+  ],
+  "kefir-berry-serving": [
+    "Kefīrs ar meža ogām",
+    "250 ml gatava kefīra, 50 g nomazgātu meža ogu.",
+    "Sagatavo piedevas un nomazgā svaigās sastāvdaļas.|Sajauc ar gatavu atdzesētu dzērienu.|Pasniedz tūlīt; neraudzē atkārtoti.",
+    "Pasniegšanas recepte, nevis ierauga gatavošanai. Neaizver hermētiski gāzēšanai; var saturēt alkoholu. Glabā ledusskapī līdz 4 °C temperatūrā līdz 24 stundām."
+  ],
+  "kombucha-lemon-serving": [
+    "Citronu kombuča",
+    "250 ml gatavas kombučas, 10 ml citronu sulas, 2 piparmētru lapas.",
+    "Sagatavo piedevas un nomazgā svaigās sastāvdaļas.|Sajauc ar gatavu atdzesētu dzērienu.|Pasniedz tūlīt; neraudzē atkārtoti.",
+    "Pasniegšanas recepte, nevis ierauga gatavošanai. Neaizver hermētiski gāzēšanai; var saturēt alkoholu. Glabā ledusskapī līdz 4 °C temperatūrā līdz 24 stundām."
   ]
 };
