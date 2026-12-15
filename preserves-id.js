@@ -1,4 +1,4 @@
-/* Indonesian translation in progress: 100/200 recipes. Not enabled in language menu. */
+/* Complete Indonesian translation: 200 recipes. */
 window.SUNLIGHT_PRESERVES_ID={
  "canned-dill": [
   "Acar mentimun dill dalam stoples",
@@ -599,5 +599,605 @@ window.SUNLIGHT_PRESERVES_ID={
   "250 g plum tanpa biji, 500 ml vodka layak minum (40 %), 30 g gula.",
   "Cuci buah, buang biji dan potong.|Masukkan ke stoples bersih lalu tambahkan vodka dan gula.|Simpan dalam kulkas selama 7 hari, aduk sesekali.|Saring ke botol bersih.",
   "Khusus orang dewasa. Simpan dalam kulkas, jangan simpan lama. Kadar alkohol akhir tidak diketahui."
+ ],
+ "canned-apricots": [
+  "Aprikot dalam stoples",
+  "1–1,15 kg aprikot matang per quart hasil jadi; air atau sari apel.",
+  "Cuci buah, belah dua dan buang bijinya.|Didihkan buah dalam air atau sari buah.|Isi dengan buah dan cairan panas, sisakan ruang ½ inci; keluarkan gelembung udara dan pasang tutup.|Proses dalam penangas air mendidih sesuai tabel.",
+  "Pint: 20/25/30/35 menit; quart: 25/30/35/40 menit pada ketinggian 0–1000 / 1001–3000 / 3001–6000 / di atas 6000 kaki. Periksa kekedapan setelah 12–24 jam."
+ ],
+ "canned-nectarines": [
+  "Nektarin dalam stoples",
+  "1–1,15 kg nektarin matang per quart hasil jadi; air atau sari apel.",
+  "Cuci buah, belah dua dan buang bijinya.|Didihkan buah dalam air atau sari buah.|Isi dengan buah dan cairan panas, sisakan ruang ½ inci; keluarkan gelembung udara dan pasang tutup.|Proses dalam penangas air mendidih sesuai tabel.",
+  "Pint: 20/25/30/35 menit; quart: 25/30/35/40 menit pada ketinggian 0–1000 / 1001–3000 / 3001–6000 / di atas 6000 kaki. Periksa kekedapan setelah 12–24 jam."
+ ],
+ "crock-cabbage-turnip": [
+  "Kubis fermentasi dengan turnip",
+  "350 g kubis, 150 g turnip; 2 sendok teh garam khusus acar. Pemberat dan larutan garam tambahan: 3 sendok makan garam khusus acar per quart AS air.",
+  "Cuci sayuran dan iris halus; remas dengan garam hingga mengeluarkan air.|Padatkan ke dalam wadah bersih yang aman pangan hingga tiga perempat penuh; gunakan pemberat berisi larutan garam.|Periksa setiap hari agar sayuran tetap terendam dan tambahkan larutan garam bila perlu. Fermentasikan pada 20–22 °C selama sekitar 2–4 minggu.|Saat gelembung berhenti, periksa pH (≤4,6) lalu simpan dalam kulkas.",
+  "Variasi metode umum, belum divalidasi secara independen. Gunakan resep tervalidasi sebelum membuatnya. Simpan terendam larutan garam pada suhu maksimal 4 °C. Jangan lakukan pengalengan untuk penyimpanan suhu ruang. Jika ada jamur, lendir atau bau tidak sedap, buang seluruh hasil."
+ ],
+ "crock-cabbage-parsnip": [
+  "Kubis fermentasi dengan parsnip",
+  "400 g kubis, 100 g parsnip; 2 sendok teh garam khusus acar. Pemberat dan larutan garam tambahan: 3 sendok makan garam khusus acar per quart AS air.",
+  "Cuci sayuran dan iris halus; remas dengan garam hingga mengeluarkan air.|Padatkan ke dalam wadah bersih yang aman pangan hingga tiga perempat penuh; gunakan pemberat berisi larutan garam.|Periksa setiap hari agar sayuran tetap terendam dan tambahkan larutan garam bila perlu. Fermentasikan pada 20–22 °C selama sekitar 2–4 minggu.|Saat gelembung berhenti, periksa pH (≤4,6) lalu simpan dalam kulkas.",
+  "Variasi metode umum, belum divalidasi secara independen. Gunakan resep tervalidasi sebelum membuatnya. Simpan terendam larutan garam pada suhu maksimal 4 °C. Jangan lakukan pengalengan untuk penyimpanan suhu ruang. Jika ada jamur, lendir atau bau tidak sedap, buang seluruh hasil."
+ ],
+ "crock-cabbage-beet": [
+  "Kubis fermentasi dengan bit",
+  "450 g kubis, 50 g bit; 2 sendok teh garam khusus acar. Pemberat dan larutan garam tambahan: 3 sendok makan garam khusus acar per quart AS air.",
+  "Cuci sayuran dan iris halus; remas dengan garam hingga mengeluarkan air.|Padatkan ke dalam wadah bersih yang aman pangan hingga tiga perempat penuh; gunakan pemberat berisi larutan garam.|Periksa setiap hari agar sayuran tetap terendam dan tambahkan larutan garam bila perlu. Fermentasikan pada 20–22 °C selama sekitar 2–4 minggu.|Saat gelembung berhenti, periksa pH (≤4,6) lalu simpan dalam kulkas.",
+  "Variasi metode umum, belum divalidasi secara independen. Gunakan resep tervalidasi sebelum membuatnya. Simpan terendam larutan garam pada suhu maksimal 4 °C. Jangan lakukan pengalengan untuk penyimpanan suhu ruang. Jika ada jamur, lendir atau bau tidak sedap, buang seluruh hasil."
+ ],
+ "fermented-cabbage-cauliflower": [
+  "Kubis fermentasi dengan kembang kol",
+  "300 g kubis, 200 g kembang kol; 2 sendok teh garam khusus acar. Pemberat dan larutan garam tambahan: 3 sendok makan garam khusus acar per quart AS air.",
+  "Cuci sayuran dan iris halus; remas dengan garam hingga mengeluarkan air.|Padatkan ke dalam wadah bersih yang aman pangan hingga tiga perempat penuh; gunakan pemberat berisi larutan garam.|Periksa setiap hari agar sayuran tetap terendam dan tambahkan larutan garam bila perlu. Fermentasikan pada 20–22 °C selama sekitar 2–4 minggu.|Saat gelembung berhenti, periksa pH (≤4,6) lalu simpan dalam kulkas.",
+  "Variasi metode umum, belum divalidasi secara independen. Gunakan resep tervalidasi sebelum membuatnya. Simpan terendam larutan garam pada suhu maksimal 4 °C. Jangan lakukan pengalengan untuk penyimpanan suhu ruang. Jika ada jamur, lendir atau bau tidak sedap, buang seluruh hasil."
+ ],
+ "fermented-cabbage-pepper": [
+  "Kubis fermentasi dengan paprika",
+  "400 g kubis, 100 g paprika manis; 2 sendok teh garam khusus acar. Pemberat dan larutan garam tambahan: 3 sendok makan garam khusus acar per quart AS air.",
+  "Cuci sayuran dan iris halus; remas dengan garam hingga mengeluarkan air.|Padatkan ke dalam wadah bersih yang aman pangan hingga tiga perempat penuh; gunakan pemberat berisi larutan garam.|Periksa setiap hari agar sayuran tetap terendam dan tambahkan larutan garam bila perlu. Fermentasikan pada 20–22 °C selama sekitar 2–4 minggu.|Saat gelembung berhenti, periksa pH (≤4,6) lalu simpan dalam kulkas.",
+  "Variasi metode umum, belum divalidasi secara independen. Gunakan resep tervalidasi sebelum membuatnya. Simpan terendam larutan garam pada suhu maksimal 4 °C. Jangan lakukan pengalengan untuk penyimpanan suhu ruang. Jika ada jamur, lendir atau bau tidak sedap, buang seluruh hasil."
+ ],
+ "fermented-cabbage-celeriac": [
+  "Kubis fermentasi dengan akar seledri",
+  "400 g kubis, 100 g akar seledri; 2 sendok teh garam khusus acar. Pemberat dan larutan garam tambahan: 3 sendok makan garam khusus acar per quart AS air.",
+  "Cuci sayuran dan iris halus; remas dengan garam hingga mengeluarkan air.|Padatkan ke dalam wadah bersih yang aman pangan hingga tiga perempat penuh; gunakan pemberat berisi larutan garam.|Periksa setiap hari agar sayuran tetap terendam dan tambahkan larutan garam bila perlu. Fermentasikan pada 20–22 °C selama sekitar 2–4 minggu.|Saat gelembung berhenti, periksa pH (≤4,6) lalu simpan dalam kulkas.",
+  "Variasi metode umum, belum divalidasi secara independen. Gunakan resep tervalidasi sebelum membuatnya. Simpan terendam larutan garam pada suhu maksimal 4 °C. Jangan lakukan pengalengan untuk penyimpanan suhu ruang. Jika ada jamur, lendir atau bau tidak sedap, buang seluruh hasil."
+ ],
+ "quick-cucumber-lemon": [
+  "Mentimun lemon siap cepat",
+  "500 g mentimun, 20 ml air lemon, 5 g garam, dill",
+  "Cuci sayuran dan iris tipis.|Campur bahan lain lalu tambahkan ke sayuran.|Dinginkan selama 2–4 jam.",
+  "Simpan dalam kulkas pada suhu maksimal 4 °C, maksimal 2 hari. Jangan lakukan pengalengan untuk penyimpanan suhu ruang."
+ ],
+ "quick-fennel-orange": [
+  "Fennel dengan jeruk",
+  "250 g fennel, 100 ml cuka (5 %), 100 ml air, 5 g garam, 10 g gula, kulit jeruk",
+  "Cuci sayuran dan iris tipis.|Campur bahan lain lalu tambahkan ke sayuran.|Dinginkan selama 2–4 jam.",
+  "Simpan dalam kulkas pada suhu maksimal 4 °C, maksimal 2 hari. Jangan lakukan pengalengan untuk penyimpanan suhu ruang."
+ ],
+ "quick-carrot-cumin": [
+  "Wortel caraway siap cepat",
+  "250 g wortel, 100 ml cuka (5 %), 100 ml air, 5 g garam, 10 g gula, 1 sendok teh caraway (Carum carvi)",
+  "Cuci sayuran dan iris tipis.|Campur bahan lain lalu tambahkan ke sayuran.|Dinginkan selama 2–4 jam.",
+  "Simpan dalam kulkas pada suhu maksimal 4 °C, maksimal 2 hari. Jangan lakukan pengalengan untuk penyimpanan suhu ruang."
+ ],
+ "cranberry-jam-fridge": [
+  "Selai cranberry simpan dingin",
+  "500 g cranberry, 250 g gula, 30 ml air.",
+  "Cuci buah atau batang lalu potong.|Tambahkan gula dan air.|Masak dengan api kecil sambil diaduk selama 20–30 menit hingga mengental.|Dinginkan dengan cepat.",
+  "Simpan dalam kulkas pada suhu maksimal 4 °C, maksimal 3 hari atau bekukan. Jangan lakukan pengalengan untuk penyimpanan suhu ruang."
+ ],
+ "orange-marmalade-fridge": [
+  "Marmalade jeruk simpan dingin",
+  "500 g daging jeruk kupas, 250 g gula, 30 ml air.",
+  "Cuci buah atau batang lalu potong.|Tambahkan gula dan air.|Masak dengan api kecil sambil diaduk selama 20–30 menit hingga mengental.|Dinginkan dengan cepat.",
+  "Simpan dalam kulkas pada suhu maksimal 4 °C, maksimal 3 hari atau bekukan. Jangan lakukan pengalengan untuk penyimpanan suhu ruang."
+ ],
+ "rhubarb-jam-fridge": [
+  "Selai rhubarb simpan dingin",
+  "500 g batang rhubarb tanpa daun, 250 g gula, 30 ml air.",
+  "Cuci buah atau batang lalu potong.|Tambahkan gula dan air.|Masak dengan api kecil sambil diaduk selama 20–30 menit hingga mengental.|Dinginkan dengan cepat.",
+  "Simpan dalam kulkas pada suhu maksimal 4 °C, maksimal 3 hari atau bekukan. Jangan lakukan pengalengan untuk penyimpanan suhu ruang."
+ ],
+ "pear-infusion": [
+  "Likur pir",
+  "250 g pir tanpa bagian tengah, 500 ml vodka layak minum (40 %), 30 g gula.",
+  "Cuci dan potong buah.|Masukkan ke stoples bersih, tambahkan vodka dan gula.|Simpan dalam kulkas selama 7 hari, aduk sesekali.|Saring.",
+  "Khusus orang dewasa. Simpan dalam kulkas, jangan simpan lama. Kadar alkohol akhir tidak diketahui."
+ ],
+ "apple-infusion": [
+  "Likur apel",
+  "250 g apel tanpa bagian tengah, 500 ml vodka layak minum (40 %), 30 g gula.",
+  "Cuci dan potong buah.|Masukkan ke stoples bersih, tambahkan vodka dan gula.|Simpan dalam kulkas selama 7 hari, aduk sesekali.|Saring.",
+  "Khusus orang dewasa. Simpan dalam kulkas, jangan simpan lama. Kadar alkohol akhir tidak diketahui."
+ ],
+ "peach-infusion": [
+  "Likur persik",
+  "250 g persik tanpa biji, 500 ml vodka layak minum (40 %), 30 g gula.",
+  "Cuci dan potong buah.|Masukkan ke stoples bersih, tambahkan vodka dan gula.|Simpan dalam kulkas selama 7 hari, aduk sesekali.|Saring.",
+  "Khusus orang dewasa. Simpan dalam kulkas, jangan simpan lama. Kadar alkohol akhir tidak diketahui."
+ ],
+ "apple-cranberry-sauce": [
+  "Saus apel dan cranberry",
+  "250 g apel, 150 g cranberry, 60 g gula, 80 ml air",
+  "Cuci dan potong buah; buang bagian tengah atau bijinya.|Campur semua bahan dan masak dengan api kecil selama 25–30 menit.|Dinginkan dengan cepat dalam wadah bersih.",
+  "Dinginkan hingga maksimal 4 °C dalam 2 jam; konsumsi dalam 2 hari atau bekukan. Jangan lakukan pengalengan untuk penyimpanan suhu ruang."
+ ],
+ "apricot-chutney": [
+  "Chutney aprikot",
+  "400 g aprikot tanpa biji, 60 g bawang bombai, 60 ml cuka (5 %), 40 g gula",
+  "Cuci dan potong buah; buang bagian tengah atau bijinya.|Campur semua bahan dan masak dengan api kecil selama 25–30 menit.|Dinginkan dengan cepat dalam wadah bersih.",
+  "Dinginkan hingga maksimal 4 °C dalam 2 jam; konsumsi dalam 2 hari atau bekukan. Jangan lakukan pengalengan untuk penyimpanan suhu ruang."
+ ],
+ "peach-chutney": [
+  "Chutney persik",
+  "400 g persik tanpa biji, 60 g bawang bombai, 60 ml cuka (5 %), 40 g gula, 5 g jahe",
+  "Cuci dan potong buah; buang bagian tengah atau bijinya.|Campur semua bahan dan masak dengan api kecil selama 25–30 menit.|Dinginkan dengan cepat dalam wadah bersih.",
+  "Dinginkan hingga maksimal 4 °C dalam 2 jam; konsumsi dalam 2 hari atau bekukan. Jangan lakukan pengalengan untuk penyimpanan suhu ruang."
+ ],
+ "canned-tomato-juice": [
+  "Sari tomat dalam stoples",
+  "Tomat matang; per pint tambahkan 1 sendok makan air lemon kemasan botol atau ¼ sendok teh asam sitrat; per quart masing-masing 2 sendok makan atau ½ sendok teh.",
+  "Cuci, potong dan hancurkan tomat; didihkan lalu masak dengan api kecil selama 5 menit.|Saring untuk memisahkan biji dan kulit, didihkan kembali sarinya.|Tambahkan asam yang diperlukan ke setiap stoples; isi dengan sari tomat panas, sisakan ruang ½ inci.|Proses dalam penangas air mendidih.",
+  "Pint: 35/40/45/50 menit; quart: 40/45/50/55 menit pada ketinggian 0–1000 / 1001–3000 / 3001–6000 / di atas 6000 kaki. Jangan pernah melewatkan penambahan asam. Periksa kekedapan tutup."
+ ],
+ "canned-grape-juice": [
+  "Sari anggur dalam stoples",
+  "Sekitar 3½ lb anggur matang per quart sari buah; air hingga terendam, gula opsional.",
+  "Cuci anggur, buang tangkai, hancurkan dan tutupi dengan air mendidih; masak dengan api kecil selama 10 menit.|Saring, dinginkan selama 24–48 jam dan pisahkan sari jernih dari endapan.|Tambahkan pemanis sesuai selera lalu didihkan; isi stoples steril yang panas, sisakan ruang ¼ inci.|Proses dalam penangas air mendidih.",
+  "Pint/quart: 5/10/15 menit pada ketinggian 0–1000 / 1001–6000 / di atas 6000 kaki. Periksa kekedapan tutup."
+ ],
+ "canned-pickled-beets": [
+  "Acar bit dalam stoples",
+  "7 lb bit (diameter 2–2½ inci), 4 cangkir AS cuka (5 %), 2 cangkir air, 2 cangkir gula, 1½ sendok teh garam khusus acar, 2 batang kayu manis, 12 butir cengkih, opsional 4–6 bawang bombai.",
+  "Rebus bit selama 25–30 menit dan buang air rebusannya; dinginkan, kupas dan iris setebal ¼ inci.|Didihkan cuka, air baru, garam, gula dan rempah dalam kantong.|Tambahkan bit dan bawang bombai cincang, masak dengan api kecil selama 5 menit, lalu keluarkan kantong rempah.|Isi stoples dengan bit dan larutan acar, sisakan ruang ½ inci; proses dalam penangas air mendidih.",
+  "Pint/quart: 30/35/40/45 menit pada ketinggian 0–1000 / 1001–3000 / 3001–6000 / di atas 6000 kaki. Jangan ubah perbandingan cuka dan air."
+ ],
+ "canned-rhubarb": [
+  "Rhubarb matang dalam stoples",
+  "½ cangkir AS gula per quart batang rhubarb yang dipotong. Buang daunnya.",
+  "Cuci batang yang sudah dibersihkan dan potong sepanjang ½–1 inci.|Campur dengan gula hingga mengeluarkan air.|Didihkan perlahan dan segera isi stoples panas, sisakan ruang ½ inci.|Pasang tutup dan proses dalam penangas air mendidih.",
+  "Pint/quart: 15/20/25 menit pada ketinggian 0–1000 / 1001–6000 / di atas 6000 kaki. Periksa kekedapan tutup."
+ ],
+ "canned-whole-grapes": [
+  "Anggur utuh dalam stoples",
+  "Sekitar 2 lb anggur keras yang belum matang per quart; sirop ringan (5¾ cangkir AS air dan 1½ cangkir gula).",
+  "Buang tangkai anggur dan cuci.|Siapkan sirop panas.|Blansir anggur selama 30 detik lalu tiriskan; isi dengan anggur dan sirop, sisakan ruang 1 inci.|Proses dalam penangas air mendidih.",
+  "Pint/quart: 10/15/15/20 menit pada ketinggian 0–1000 / 1001–3000 / 3001–6000 / di atas 6000 kaki. Hanya pengisian panas. Periksa kekedapan tutup."
+ ],
+ "raspberry-juice-wine": [
+  "Anggur dari sari raspberry",
+  "4 L sari raspberry pasteurisasi tanpa pengawet; ragi anggur dan nutrisi ragi sesuai petunjuk; gula berdasarkan pembacaan hidrometer.",
+  "Sanitasi peralatan; ukur berat jenis dan keasaman, bila perlu tambahkan gula hingga SG 1,085–1,090; sesuaikan keasaman menurut sumber.|Tambahkan ragi dan nutrisi ragi, pasang airlock.|Pantau berat jenis dan suhu yang sesuai untuk ragi; pindahkan ke wadah ber-airlock sesuai sumber.|Setelah fermentasi dipastikan selesai, pisahkan endapan dan matangkan hingga jernih.",
+  "Khusus orang dewasa. Adaptasi metode umum, bukan resep yang divalidasi secara independen. Jangan pernah menutup kedap udara fermentasi aktif; botolkan hanya setelah dipastikan selesai."
+ ],
+ "blueberry-juice-wine": [
+  "Anggur dari sari blueberry",
+  "4 L sari blueberry pasteurisasi tanpa pengawet; ragi anggur dan nutrisi ragi sesuai petunjuk; gula berdasarkan pembacaan hidrometer.",
+  "Sanitasi peralatan; ukur berat jenis dan keasaman, bila perlu tambahkan gula hingga SG 1,085–1,090; sesuaikan keasaman menurut sumber.|Tambahkan ragi dan nutrisi ragi, pasang airlock.|Pantau berat jenis dan suhu yang sesuai untuk ragi; pindahkan ke wadah ber-airlock sesuai sumber.|Setelah fermentasi dipastikan selesai, pisahkan endapan dan matangkan hingga jernih.",
+  "Khusus orang dewasa. Adaptasi metode umum, bukan resep yang divalidasi secara independen. Jangan pernah menutup kedap udara fermentasi aktif; botolkan hanya setelah dipastikan selesai."
+ ],
+ "plum-juice-wine": [
+  "Anggur dari sari plum",
+  "4 L sari plum pasteurisasi tanpa pengawet; ragi anggur dan nutrisi ragi sesuai petunjuk; gula berdasarkan pembacaan hidrometer.",
+  "Sanitasi peralatan; ukur berat jenis dan keasaman, bila perlu tambahkan gula hingga SG 1,085–1,090; sesuaikan keasaman menurut sumber.|Tambahkan ragi dan nutrisi ragi, pasang airlock.|Pantau berat jenis dan suhu yang sesuai untuk ragi; pindahkan ke wadah ber-airlock sesuai sumber.|Setelah fermentasi dipastikan selesai, pisahkan endapan dan matangkan hingga jernih.",
+  "Khusus orang dewasa. Adaptasi metode umum, bukan resep yang divalidasi secara independen. Jangan pernah menutup kedap udara fermentasi aktif; botolkan hanya setelah dipastikan selesai."
+ ],
+ "peach-juice-wine": [
+  "Anggur dari sari persik",
+  "4 L sari persik pasteurisasi tanpa pengawet; ragi anggur dan nutrisi ragi sesuai petunjuk; gula berdasarkan pembacaan hidrometer.",
+  "Sanitasi peralatan; ukur berat jenis dan keasaman, bila perlu tambahkan gula hingga SG 1,085–1,090; sesuaikan keasaman menurut sumber.|Tambahkan ragi dan nutrisi ragi, pasang airlock.|Pantau berat jenis dan suhu yang sesuai untuk ragi; pindahkan ke wadah ber-airlock sesuai sumber.|Setelah fermentasi dipastikan selesai, pisahkan endapan dan matangkan hingga jernih.",
+  "Khusus orang dewasa. Adaptasi metode umum, bukan resep yang divalidasi secara independen. Jangan pernah menutup kedap udara fermentasi aktif; botolkan hanya setelah dipastikan selesai."
+ ],
+ "blackberry-juice-wine": [
+  "Anggur dari sari blackberry",
+  "4 L sari blackberry pasteurisasi tanpa pengawet; ragi anggur dan nutrisi ragi sesuai petunjuk; gula berdasarkan pembacaan hidrometer.",
+  "Sanitasi peralatan; ukur berat jenis dan keasaman, bila perlu tambahkan gula hingga SG 1,085–1,090; sesuaikan keasaman menurut sumber.|Tambahkan ragi dan nutrisi ragi, pasang airlock.|Pantau berat jenis dan suhu yang sesuai untuk ragi; pindahkan ke wadah ber-airlock sesuai sumber.|Setelah fermentasi dipastikan selesai, pisahkan endapan dan matangkan hingga jernih.",
+  "Khusus orang dewasa. Adaptasi metode umum, bukan resep yang divalidasi secara independen. Jangan pernah menutup kedap udara fermentasi aktif; botolkan hanya setelah dipastikan selesai."
+ ],
+ "kiwi-jam-fridge": [
+  "Selai kiwi simpan dingin",
+  "500 g kiwi kupas, 250 g gula, 50 ml air.",
+  "Cuci buah atau batang yang telah disiapkan lalu potong.|Campur dengan gula dan air.|Masak dengan api kecil sambil diaduk selama 20–30 menit hingga mengental.|Dinginkan dengan cepat.",
+  "Simpan dalam kulkas pada suhu maksimal 4 °C, maksimal 3 hari atau bekukan. Jangan lakukan pengalengan untuk penyimpanan suhu ruang."
+ ],
+ "nectarine-jam-fridge": [
+  "Selai nektarin simpan dingin",
+  "500 g nektarin tanpa biji, 250 g gula, 50 ml air.",
+  "Cuci buah atau batang yang telah disiapkan lalu potong.|Campur dengan gula dan air.|Masak dengan api kecil sambil diaduk selama 20–30 menit hingga mengental.|Dinginkan dengan cepat.",
+  "Simpan dalam kulkas pada suhu maksimal 4 °C, maksimal 3 hari atau bekukan. Jangan lakukan pengalengan untuk penyimpanan suhu ruang."
+ ],
+ "lemon-jam-fridge": [
+  "Selai lemon simpan dingin",
+  "500 g daging lemon tanpa biji, 250 g gula, 50 ml air.",
+  "Cuci buah atau batang yang telah disiapkan lalu potong.|Campur dengan gula dan air.|Masak dengan api kecil sambil diaduk selama 20–30 menit hingga mengental.|Dinginkan dengan cepat.",
+  "Simpan dalam kulkas pada suhu maksimal 4 °C, maksimal 3 hari atau bekukan. Jangan lakukan pengalengan untuk penyimpanan suhu ruang."
+ ],
+ "strawberry-rhubarb-jam": [
+  "Selai stroberi dan rhubarb simpan dingin",
+  "500 g stroberi dan batang rhubarb (masing-masing 250 g; buang daun), 250 g gula, 50 ml air.",
+  "Cuci buah atau batang yang telah disiapkan lalu potong.|Campur dengan gula dan air.|Masak dengan api kecil sambil diaduk selama 20–30 menit hingga mengental.|Dinginkan dengan cepat.",
+  "Simpan dalam kulkas pada suhu maksimal 4 °C, maksimal 3 hari atau bekukan. Jangan lakukan pengalengan untuk penyimpanan suhu ruang."
+ ],
+ "zucchini-relish": [
+  "Relish zucchini",
+  "300 g zucchini, 80 g bawang bombai, 60 ml cuka (5 %), 40 g gula, 3 g garam",
+  "Cuci, bersihkan dan cincang halus bahan.|Campur dan masak dengan api kecil sambil diaduk selama 25–30 menit.|Pindahkan ke wadah bersih dan dinginkan dengan cepat.",
+  "Simpan dalam kulkas pada suhu maksimal 4 °C, maksimal 2 hari atau bekukan. Jangan lakukan pengalengan untuk penyimpanan suhu ruang."
+ ],
+ "tomato-pepper-sauce": [
+  "Saus tomat dan paprika",
+  "350 g tomat, 150 g paprika manis, 10 ml minyak, 3 g garam",
+  "Cuci, bersihkan dan cincang halus bahan.|Campur dan masak dengan api kecil sambil diaduk selama 25–30 menit.|Pindahkan ke wadah bersih dan dinginkan dengan cepat.",
+  "Simpan dalam kulkas pada suhu maksimal 4 °C, maksimal 2 hari atau bekukan. Jangan lakukan pengalengan untuk penyimpanan suhu ruang."
+ ],
+ "pineapple-chutney": [
+  "Chutney nanas",
+  "400 g nanas kupas, 60 g bawang bombai, 60 ml cuka (5 %), 40 g gula, 5 g jahe",
+  "Cuci, bersihkan dan cincang halus bahan.|Campur dan masak dengan api kecil sambil diaduk selama 25–30 menit.|Pindahkan ke wadah bersih dan dinginkan dengan cepat.",
+  "Simpan dalam kulkas pada suhu maksimal 4 °C, maksimal 2 hari atau bekukan. Jangan lakukan pengalengan untuk penyimpanan suhu ruang."
+ ],
+ "strawberry-infusion": [
+  "Likur stroberi",
+  "250 g stroberi tanpa tangkai, 500 ml vodka layak minum (40 %), 30 g gula.",
+  "Cuci buah lalu potong atau hancurkan.|Masukkan ke stoples bersih bersama vodka dan gula.|Simpan dalam kulkas selama 7 hari, aduk sesekali.|Saring ke botol bersih.",
+  "Khusus orang dewasa. Simpan dalam kulkas, jangan simpan lama. Kadar alkohol akhir tidak diketahui."
+ ],
+ "quince-infusion": [
+  "Likur quince",
+  "250 g quince tanpa bagian tengah, 500 ml vodka layak minum (40 %), 30 g gula.",
+  "Cuci buah lalu potong atau hancurkan.|Masukkan ke stoples bersih bersama vodka dan gula.|Simpan dalam kulkas selama 7 hari, aduk sesekali.|Saring ke botol bersih.",
+  "Khusus orang dewasa. Simpan dalam kulkas, jangan simpan lama. Kadar alkohol akhir tidak diketahui."
+ ],
+ "cranberry-infusion": [
+  "Likur cranberry",
+  "250 g cranberry, 500 ml vodka layak minum (40 %), 30 g gula.",
+  "Cuci buah lalu potong atau hancurkan.|Masukkan ke stoples bersih bersama vodka dan gula.|Simpan dalam kulkas selama 7 hari, aduk sesekali.|Saring ke botol bersih.",
+  "Khusus orang dewasa. Simpan dalam kulkas, jangan simpan lama. Kadar alkohol akhir tidak diketahui."
+ ],
+ "canned-pickled-carrots": [
+  "Acar wortel dalam stoples",
+  "2¾ lb wortel kupas; 5½ cangkir AS cuka (5 %), 1 cangkir air, 2 cangkir gula, 2 sendok teh garam khusus acar, 8 sendok teh biji mustard, 4 sendok teh biji seledri.",
+  "Iris wortel yang telah dicuci berbentuk bulat setebal ½ inci.|Didihkan cuka, air, gula dan garam selama 3 menit; tambahkan wortel dan masak dengan api kecil sekitar 10 menit.|Masukkan 2 sendok teh biji mustard dan 1 sendok teh biji seledri ke setiap stoples pint panas; sisakan ruang 1 inci di atas wortel dan ½ inci di atas cairan.|Pasang tutup khusus pengalengan dan proses dalam penangas air mendidih.",
+  "Pint: 15/20/25 menit pada ketinggian 0–1000 / 1001–6000 / di atas 6000 kaki. Jangan ubah perbandingan bahan. Periksa kekedapan setelah 12–24 jam."
+ ],
+ "canned-bread-butter-cucumber": [
+  "Acar mentimun asam manis",
+  "6 lb mentimun khusus acar, 8 cangkir AS bawang bombai cincang, ½ cangkir garam khusus acar, 4 cangkir cuka (5 %), 4½ cangkir gula, 2 sendok makan biji mustard, 1½ sendok makan biji seledri, 1 sendok makan kunyit.",
+  "Cuci, potong ujung bekas bunga dan iris setebal 3/16 inci; campur dengan bawang bombai dan garam.|Tutupi dengan es, dinginkan selama 3–4 jam lalu tiriskan.|Didihkan bahan lain selama 10 menit; tambahkan sayuran dan didihkan kembali, isi bersama cairan dengan ruang ½ inci.|Pasang tutup khusus pengalengan dan proses dalam penangas air mendidih.",
+  "Pint atau quart: 10/15/20 menit pada ketinggian 0–1000 / 1001–6000 / di atas 6000 kaki. Jangan ubah perbandingan bahan. Periksa kekedapan setelah 12–24 jam."
+ ],
+ "canned-bread-butter-zucchini": [
+  "Acar zucchini asam manis",
+  "6 lb zucchini ramping (diameter 1–1½ inci), 8 cangkir AS bawang bombai cincang, ½ cangkir garam khusus acar, 4 cangkir cuka (5 %), 4½ cangkir gula, 2 sendok makan biji mustard, 1½ sendok makan biji seledri, 1 sendok makan kunyit.",
+  "Cuci, potong ujung bekas bunga dan iris setebal 3/16 inci; campur dengan bawang bombai dan garam.|Tutupi dengan es, dinginkan selama 3–4 jam lalu tiriskan.|Didihkan bahan lain selama 10 menit; tambahkan sayuran dan didihkan kembali, isi bersama cairan dengan ruang ½ inci.|Pasang tutup khusus pengalengan dan proses dalam penangas air mendidih.",
+  "Pint atau quart: 10/15/20 menit pada ketinggian 0–1000 / 1001–6000 / di atas 6000 kaki. Jangan ubah perbandingan bahan. Periksa kekedapan setelah 12–24 jam."
+ ],
+ "canned-pickled-cauliflower": [
+  "Acar kembang kol dalam stoples",
+  "12 cangkir AS kuntum kembang kol (1–2 inci), 4 cangkir cuka (5 %), 2 cangkir gula, 2 cangkir bawang bombai cincang, 1 cangkir paprika merah potong dadu, 2 sendok makan biji mustard, 1 sendok makan biji seledri, 1 sendok teh kunyit, 1 sendok teh serpihan cabai; garam untuk blansir.",
+  "Cuci dan bersihkan, blansir selama 3 menit dalam air dengan 4 sendok teh garam khusus acar per galon AS; tiriskan dan dinginkan.|Didihkan cuka, gula, bawang bombai, paprika dan rempah dengan api kecil selama 5 menit.|Bagikan bawang dan paprika ke stoples; tambahkan sayuran dan larutan acar, sisakan ruang ½ inci.|Pasang tutup khusus pengalengan dan proses dalam penangas air mendidih.",
+  "Half-pint atau pint: 10/15/20 menit pada ketinggian 0–1000 / 1001–6000 / di atas 6000 kaki. Jangan ubah perbandingan bahan. Periksa kekedapan setelah 12–24 jam."
+ ],
+ "canned-pickled-brussels": [
+  "Acar kubis Brussel dalam stoples",
+  "12 cangkir AS kubis Brussel kecil, 4 cangkir cuka (5 %), 2 cangkir gula, 2 cangkir bawang bombai cincang, 1 cangkir paprika merah potong dadu, 2 sendok makan biji mustard, 1 sendok makan biji seledri, 1 sendok teh kunyit, 1 sendok teh serpihan cabai; garam untuk blansir.",
+  "Cuci dan bersihkan, blansir selama 4 menit dalam air dengan 4 sendok teh garam khusus acar per galon AS; tiriskan dan dinginkan.|Didihkan cuka, gula, bawang bombai, paprika dan rempah dengan api kecil selama 5 menit.|Bagikan bawang dan paprika ke stoples; tambahkan sayuran dan larutan acar, sisakan ruang ½ inci.|Pasang tutup khusus pengalengan dan proses dalam penangas air mendidih.",
+  "Half-pint atau pint: 10/15/20 menit pada ketinggian 0–1000 / 1001–6000 / di atas 6000 kaki. Jangan ubah perbandingan bahan. Periksa kekedapan setelah 12–24 jam."
+ ],
+ "canned-pickled-okra": [
+  "Acar okra dengan dill",
+  "7 lb okra kecil, 6 cabai pedas kecil, 4 sendok teh biji dill, 8–9 siung bawang putih, ⅔ cangkir AS garam khusus acar, 6 cangkir air, 6 cangkir cuka (5 %).",
+  "Cuci dan bersihkan okra.|Masukkan okra utuh dan satu siung bawang putih ke setiap stoples pint, sisakan ruang ½ inci.|Didihkan bahan lain dan tuangkan hingga ½ inci di bawah bibir stoples.|Pasang tutup khusus pengalengan dan proses dalam penangas air mendidih.",
+  "Pint: 10/15/20 menit pada ketinggian 0–1000 / 1001–6000 / di atas 6000 kaki. Jangan ubah perbandingan bahan. Periksa kekedapan setelah 12–24 jam."
+ ],
+ "canned-pickled-bell-peppers": [
+  "Acar paprika manis dalam stoples",
+  "7 lb paprika manis, 3½ cangkir AS gula, 3 cangkir cuka (5 %), 3 cangkir air, 9 siung bawang putih, 4½ sendok teh garam khusus acar.",
+  "Cuci, buang biji dan iris memanjang.|Didihkan gula, cuka dan air selama 1 menit; tambahkan paprika dan didihkan kembali.|Masukkan ½ siung bawang putih dan ¼ sendok teh garam ke setiap stoples half-pint steril (dua kali lipat untuk pint); isi dengan paprika dan larutan acar, sisakan ruang ½ inci.|Pasang tutup khusus pengalengan dan proses dalam penangas air mendidih.",
+  "Half-pint atau pint: 5/10/15 menit pada ketinggian 0–1000 / 1001–6000 / di atas 6000 kaki. Jangan ubah perbandingan bahan. Periksa kekedapan setelah 12–24 jam."
+ ],
+ "canned-pickled-hot-peppers": [
+  "Acar cabai pedas dalam stoples",
+  "4 lb cabai pedas dan 3 lb paprika manis; 5 cangkir AS cuka (5 %), 1 cangkir air, 4 sendok teh garam khusus acar, 2 sendok makan gula, 2 siung bawang putih.",
+  "Gunakan sarung tangan; cuci cabai, buat 2–4 sayatan pada cabai kecil dan belah cabai besar menjadi empat.|Panggang pada 400 °F selama 6–8 menit hingga kulit melepuh; dinginkan, kupas dan pipihkan cabai kecil. Isi stoples dengan ruang ½ inci.|Didihkan bahan lain dengan api kecil selama 10 menit, keluarkan bawang putih dan tuangkan larutan acar panas hingga ½ inci di bawah bibir stoples.|Pasang tutup khusus pengalengan dan proses dalam penangas air mendidih.",
+  "Half-pint atau pint: 10/15/20 menit pada ketinggian 0–1000 / 1001–6000 / di atas 6000 kaki. Jangan ubah perbandingan bahan. Periksa kekedapan setelah 12–24 jam."
+ ],
+ "crock-red-cabbage": [
+  "Kubis merah fermentasi dalam wadah",
+  "500 g kubis merah; 2¼ sendok teh AS garam khusus acar; airlock, pemberat dan alat ukur pH.",
+  "Cuci bahan lalu iris halus atau parut.|Remas dengan garam hingga mengeluarkan air; padatkan ke dalam wadah bersih yang aman pangan.|Gunakan pemberat agar terendam larutan garam; jika perlu tambahkan larutan garam 2 % (20 g garam per liter air). Pasang airlock dan simpan di tempat gelap pada 20–22 °C.|Pantau pH dan pastikan tetap terendam; biasanya memerlukan 3–4 minggu, siap ketika gelembung berhenti dan pH ≤4,6.",
+  "Adaptasi metode penggaraman kering umum, belum divalidasi secara independen. Gunakan resep tervalidasi sebelum membuatnya. Simpan dalam kulkas pada suhu maksimal 4 °C. Jangan lakukan pengalengan untuk penyimpanan suhu ruang. Buang hasil berjamur, berlendir atau berbau tidak sedap."
+ ],
+ "crock-cabbage-carrot": [
+  "Kubis fermentasi dengan wortel",
+  "450 g kubis, 50 g wortel; 2¼ sendok teh AS garam khusus acar; airlock, pemberat dan alat ukur pH.",
+  "Cuci bahan lalu iris halus atau parut.|Remas dengan garam hingga mengeluarkan air; padatkan ke dalam wadah bersih yang aman pangan.|Gunakan pemberat agar terendam larutan garam; jika perlu tambahkan larutan garam 2 % (20 g garam per liter air). Pasang airlock dan simpan di tempat gelap pada 20–22 °C.|Pantau pH dan pastikan tetap terendam; biasanya memerlukan 3–4 minggu, siap ketika gelembung berhenti dan pH ≤4,6.",
+  "Adaptasi metode penggaraman kering umum, belum divalidasi secara independen. Gunakan resep tervalidasi sebelum membuatnya. Simpan dalam kulkas pada suhu maksimal 4 °C. Jangan lakukan pengalengan untuk penyimpanan suhu ruang. Buang hasil berjamur, berlendir atau berbau tidak sedap."
+ ],
+ "crock-cabbage-apple": [
+  "Kubis fermentasi dengan apel",
+  "450 g kubis, 50 g apel tanpa bagian tengah; 2¼ sendok teh AS garam khusus acar; airlock, pemberat dan alat ukur pH.",
+  "Cuci bahan lalu iris halus atau parut.|Remas dengan garam hingga mengeluarkan air; padatkan ke dalam wadah bersih yang aman pangan.|Gunakan pemberat agar terendam larutan garam; jika perlu tambahkan larutan garam 2 % (20 g garam per liter air). Pasang airlock dan simpan di tempat gelap pada 20–22 °C.|Pantau pH dan pastikan tetap terendam; biasanya memerlukan 3–4 minggu, siap ketika gelembung berhenti dan pH ≤4,6.",
+  "Adaptasi metode penggaraman kering umum, belum divalidasi secara independen. Gunakan resep tervalidasi sebelum membuatnya. Simpan dalam kulkas pada suhu maksimal 4 °C. Jangan lakukan pengalengan untuk penyimpanan suhu ruang. Buang hasil berjamur, berlendir atau berbau tidak sedap."
+ ],
+ "crock-cabbage-kohlrabi": [
+  "Kubis fermentasi dengan kohlrabi",
+  "400 g kubis, 100 g kohlrabi; 2¼ sendok teh AS garam khusus acar; airlock, pemberat dan alat ukur pH.",
+  "Cuci bahan lalu iris halus atau parut.|Remas dengan garam hingga mengeluarkan air; padatkan ke dalam wadah bersih yang aman pangan.|Gunakan pemberat agar terendam larutan garam; jika perlu tambahkan larutan garam 2 % (20 g garam per liter air). Pasang airlock dan simpan di tempat gelap pada 20–22 °C.|Pantau pH dan pastikan tetap terendam; biasanya memerlukan 3–4 minggu, siap ketika gelembung berhenti dan pH ≤4,6.",
+  "Adaptasi metode penggaraman kering umum, belum divalidasi secara independen. Gunakan resep tervalidasi sebelum membuatnya. Simpan dalam kulkas pada suhu maksimal 4 °C. Jangan lakukan pengalengan untuk penyimpanan suhu ruang. Buang hasil berjamur, berlendir atau berbau tidak sedap."
+ ],
+ "fermented-grated-carrot": [
+  "Wortel parut fermentasi",
+  "500 g wortel; 2¼ sendok teh AS garam khusus acar; airlock, pemberat dan alat ukur pH.",
+  "Cuci bahan lalu iris halus atau parut.|Remas dengan garam hingga mengeluarkan air; padatkan ke dalam wadah bersih yang aman pangan.|Gunakan pemberat agar terendam larutan garam; jika perlu tambahkan larutan garam 2 % (20 g garam per liter air). Pasang airlock dan simpan di tempat gelap pada 20–22 °C.|Pantau pH dan pastikan tetap terendam; biasanya memerlukan 3–4 minggu, siap ketika gelembung berhenti dan pH ≤4,6.",
+  "Adaptasi metode penggaraman kering umum, belum divalidasi secara independen. Gunakan resep tervalidasi sebelum membuatnya. Simpan dalam kulkas pada suhu maksimal 4 °C. Jangan lakukan pengalengan untuk penyimpanan suhu ruang. Buang hasil berjamur, berlendir atau berbau tidak sedap."
+ ],
+ "fermented-red-white-cabbage": [
+  "Kubis putih dan merah fermentasi",
+  "250 g kubis putih dan 250 g kubis merah; 2¼ sendok teh AS garam khusus acar; airlock, pemberat dan alat ukur pH.",
+  "Cuci bahan lalu iris halus atau parut.|Remas dengan garam hingga mengeluarkan air; padatkan ke dalam wadah bersih yang aman pangan.|Gunakan pemberat agar terendam larutan garam; jika perlu tambahkan larutan garam 2 % (20 g garam per liter air). Pasang airlock dan simpan di tempat gelap pada 20–22 °C.|Pantau pH dan pastikan tetap terendam; biasanya memerlukan 3–4 minggu, siap ketika gelembung berhenti dan pH ≤4,6.",
+  "Adaptasi metode penggaraman kering umum, belum divalidasi secara independen. Gunakan resep tervalidasi sebelum membuatnya. Simpan dalam kulkas pada suhu maksimal 4 °C. Jangan lakukan pengalengan untuk penyimpanan suhu ruang. Buang hasil berjamur, berlendir atau berbau tidak sedap."
+ ],
+ "fermented-turnip-carrot": [
+  "Turnip fermentasi dengan wortel",
+  "300 g turnip, 200 g wortel; 2¼ sendok teh AS garam khusus acar; airlock, pemberat dan alat ukur pH.",
+  "Cuci bahan lalu iris halus atau parut.|Remas dengan garam hingga mengeluarkan air; padatkan ke dalam wadah bersih yang aman pangan.|Gunakan pemberat agar terendam larutan garam; jika perlu tambahkan larutan garam 2 % (20 g garam per liter air). Pasang airlock dan simpan di tempat gelap pada 20–22 °C.|Pantau pH dan pastikan tetap terendam; biasanya memerlukan 3–4 minggu, siap ketika gelembung berhenti dan pH ≤4,6.",
+  "Adaptasi metode penggaraman kering umum, belum divalidasi secara independen. Gunakan resep tervalidasi sebelum membuatnya. Simpan dalam kulkas pada suhu maksimal 4 °C. Jangan lakukan pengalengan untuk penyimpanan suhu ruang. Buang hasil berjamur, berlendir atau berbau tidak sedap."
+ ],
+ "fermented-cabbage-ginger": [
+  "Kubis fermentasi dengan jahe",
+  "495 g kubis, 5 g jahe; 2¼ sendok teh AS garam khusus acar; airlock, pemberat dan alat ukur pH.",
+  "Cuci bahan lalu iris halus atau parut.|Remas dengan garam hingga mengeluarkan air; padatkan ke dalam wadah bersih yang aman pangan.|Gunakan pemberat agar terendam larutan garam; jika perlu tambahkan larutan garam 2 % (20 g garam per liter air). Pasang airlock dan simpan di tempat gelap pada 20–22 °C.|Pantau pH dan pastikan tetap terendam; biasanya memerlukan 3–4 minggu, siap ketika gelembung berhenti dan pH ≤4,6.",
+  "Adaptasi metode penggaraman kering umum, belum divalidasi secara independen. Gunakan resep tervalidasi sebelum membuatnya. Simpan dalam kulkas pada suhu maksimal 4 °C. Jangan lakukan pengalengan untuk penyimpanan suhu ruang. Buang hasil berjamur, berlendir atau berbau tidak sedap."
+ ],
+ "apricot-juice-wine": [
+  "Anggur dari sari aprikot",
+  "4 L sari aprikot pasteurisasi tanpa pengawet; ragi anggur dan nutrisi ragi sesuai petunjuk; gula berdasarkan pembacaan hidrometer.",
+  "Sanitasi peralatan, ukur keasaman dan berat jenis; sesuaikan hingga target SG 1,085–1,090 menurut sumber.|Tambahkan ragi dan nutrisi ragi, pasang airlock.|Pantau berat jenis dan suhu yang sesuai untuk ragi; pisahkan endapan sesuai sumber.|Setelah fermentasi dipastikan selesai, pisahkan endapan dan matangkan hingga jernih.",
+  "Khusus orang dewasa. Adaptasi metode umum, bukan resep yang divalidasi secara independen. Jangan pernah menutup fermentasi aktif tanpa jalur pelepasan gas."
+ ],
+ "cranberry-juice-wine": [
+  "Anggur dari sari cranberry",
+  "4 L sari cranberry pasteurisasi tanpa pengawet; ragi anggur dan nutrisi ragi sesuai petunjuk; gula berdasarkan pembacaan hidrometer.",
+  "Sanitasi peralatan, ukur keasaman dan berat jenis; sesuaikan hingga target SG 1,085–1,090 menurut sumber.|Tambahkan ragi dan nutrisi ragi, pasang airlock.|Pantau berat jenis dan suhu yang sesuai untuk ragi; pisahkan endapan sesuai sumber.|Setelah fermentasi dipastikan selesai, pisahkan endapan dan matangkan hingga jernih.",
+  "Khusus orang dewasa. Adaptasi metode umum, bukan resep yang divalidasi secara independen. Jangan pernah menutup fermentasi aktif tanpa jalur pelepasan gas."
+ ],
+ "plain-kombucha": [
+  "Kombucha teh hitam",
+  "1 galon AS air tersaring, 4–8 kantong teh hitam, 1 cangkir gula, 1–2 cangkir kombucha matang sebagai starter, 1 SCOBY.",
+  "Seduh teh selama 10 menit, keluarkan kantong teh, larutkan gula dan dinginkan.|Tambahkan SCOBY dan cairan starter ke wadah bersih yang aman pangan.|Tutup dengan kain bersih; fermentasikan selama 7–14 hari pada 18–26 °C, pantau keasaman.|Pindahkan ke wadah bersih dan segera simpan dalam kulkas tanpa karbonasi kedua.",
+  "Dapat mengandung alkohol. Jika terlihat jamur, buang seluruh hasil. Simpan dalam kulkas."
+ ],
+ "baechu-kimchi": [
+  "Kimchi sawi putih",
+  "6–8 lb sawi putih, 1½ cangkir AS garam kasar tanpa iodium, 1 galon dan ½ cangkir air, 2 sendok makan tepung beras ketan, 1–10 siung bawang putih, 3 iris jahe, 1 cangkir bubuk cabai Korea, 1–1½ lb daikon, 10 batang daun bawang; opsional pir Asia dan 1 sendok teh kecap ikan.",
+  "Potong sawi putih menjadi bagian 2 inci, celupkan ke dalam ½ cangkir garam yang dilarutkan dalam satu galon air lalu tiriskan; remas dengan sisa garam dan diamkan 3–6 jam.|Bilas 3–4 kali dan tiriskan selama 30 menit. Masak tepung beras dalam ½ cangkir air, dinginkan lalu tambahkan bumbu dan sayuran iris.|Campur dengan sawi putih, isi wadah bersih hingga dua pertiga; biarkan gas keluar.|Fermentasikan sekitar 20 °C selama 1–2 hari atau dalam kulkas selama 3–4 hari; pastikan pH ≤4,6.",
+  "Simpan dalam kulkas pada suhu maksimal 4 °C; sebaiknya konsumsi dalam 2 minggu. Buang jika berjamur. Ikuti metode lengkap dari sumber."
+ ],
+ "canned-asparagus": [
+  "Acar asparagus",
+  "10 lb asparagus, 6 siung bawang putih besar, masing-masing 4½ cangkir AS air dan cuka (5 %), ½ cangkir garam khusus acar, 3 sendok teh biji dill; opsional 6 cabai kecil.",
+  "Cuci asparagus dan potong agar muat dalam stoples. Masukkan satu siung bawang putih ke masing-masing dari enam stoples pint panas bermulut lebar.|Isi dengan asparagus, didihkan bahan lain, bagikan cabai opsional dan tuangkan larutan acar panas dengan ruang ½ inci.|Keluarkan gelembung, seka bibir stoples, pasang tutup dan proses dalam penangas air mendidih.",
+  "Pint: 10/15/20 menit pada ketinggian 0–1000 / 1001–6000 / di atas 6000 kaki. Periksa kekedapan setelah 12–24 jam; jangan ubah perbandingan bahan."
+ ],
+ "canned-dilled-green-beans": [
+  "Acar buncis hijau dengan dill",
+  "4 lb buncis hijau segar, 8–16 kuntum bunga dill, ½ cangkir AS garam khusus acar, 4 cangkir cuka (5 %), 4 cangkir air; opsional 8 siung bawang putih dan 1 sendok teh serpihan cabai.",
+  "Cuci dan bersihkan buncis, potong sepanjang 4 inci.|Masukkan 1–2 kuntum bunga dill dan satu siung bawang putih opsional ke setiap stoples pint steril; susun buncis secara tegak.|Didihkan air, cuka, garam dan cabai; tuangkan dengan ruang ½ inci, pasang tutup dan proses dalam penangas air mendidih.",
+  "Pint: 5/10/15 menit pada ketinggian 0–1000 / 1001–6000 / di atas 6000 kaki. Periksa kekedapan setelah 12–24 jam; jangan ubah perbandingan bahan."
+ ],
+ "canned-dilled-yellow-beans": [
+  "Acar buncis kuning dengan dill",
+  "4 lb buncis kuning segar, 8–16 kuntum bunga dill, ½ cangkir AS garam khusus acar, 4 cangkir cuka (5 %), 4 cangkir air; opsional 8 siung bawang putih dan 1 sendok teh serpihan cabai.",
+  "Cuci dan bersihkan buncis, potong sepanjang 4 inci.|Masukkan 1–2 kuntum bunga dill dan satu siung bawang putih opsional ke setiap stoples pint steril; susun buncis secara tegak.|Didihkan air, cuka, garam dan cabai; tuangkan dengan ruang ½ inci, pasang tutup dan proses dalam penangas air mendidih.",
+  "Pint: 5/10/15 menit pada ketinggian 0–1000 / 1001–6000 / di atas 6000 kaki. Periksa kekedapan setelah 12–24 jam; jangan ubah perbandingan bahan."
+ ],
+ "canned-mixed-pickled-vegetables": [
+  "Acar sayuran campur dalam stoples",
+  "4 lb mentimun, 2 lb bawang bombai kecil, 4 cangkir AS batang seledri, masing-masing 2 cangkir wortel, paprika merah dan kembang kol; 5 cangkir cuka (5 %), ¼ cangkir mustard siap pakai, ½ cangkir garam khusus acar, 3½ cangkir gula, 3 sendok makan biji seledri, 2 sendok makan biji mustard, masing-masing ½ sendok teh cengkih dan kunyit.",
+  "Siapkan sayuran dengan ukuran sesuai sumber, campur dan dinginkan di bawah es selama 3–4 jam.|Didihkan cuka, mustard, garam, gula dan rempah; tiriskan sayuran dan masukkan ke larutan acar, didihkan kembali perlahan.|Pisahkan sayuran dan simpan larutan acar. Isi stoples pint steril atau quart bersih dengan sayuran dan cairan, sisakan ruang ½ inci.|Pasang tutup dan proses dalam penangas air mendidih.",
+  "Pint: 5/10/15 menit; quart: 10/15/20 menit pada ketinggian 0–1000 / 1001–6000 / di atas 6000 kaki. Periksa kekedapan setelah 12–24 jam; jangan ubah perbandingan bahan."
+ ],
+ "canned-three-bean-salad": [
+  "Salad marinasi tiga jenis kacang",
+  "1½ cangkir AS buncis segar yang telah direbus, 1½ cangkir kacang merah kalengan yang ditiriskan, 1 cangkir kacang arab kalengan yang ditiriskan, masing-masing ½ cangkir bawang bombai, seledri, paprika hijau dan cuka (5 %), ¼ cangkir air lemon kemasan botol, ¾ cangkir gula, ¼ cangkir minyak, ½ sendok teh garam khusus acar, 1¼ cangkir air.",
+  "Potong buncis sepanjang 1–2 inci, blansir selama 3 menit lalu dinginkan; bilas dan tiriskan kacang merah.|Didihkan cuka, air lemon, gula dan air; angkat dari api lalu campurkan minyak dan garam.|Tambahkan sayuran dan kacang-kacangan, didihkan perlahan; rendam dalam kulkas selama 12–14 jam lalu didihkan kembali.|Isi stoples bersih dengan sayuran dan cairan panas, sisakan ruang ½ inci; proses dalam penangas air mendidih.",
+  "Half-pint atau pint: 15/20/25 menit pada ketinggian 0–1000 / 1001–6000 / di atas 6000 kaki. Periksa kekedapan setelah 12–24 jam; jangan ubah perbandingan bahan."
+ ],
+ "crock-cabbage-caraway": [
+  "Kubis fermentasi dengan caraway",
+  "500 g kubis, 1 sendok teh caraway (Carum carvi); 2 sendok teh AS garam khusus acar; airlock, pemberat dan alat ukur pH.",
+  "Cuci sayuran dan iris halus atau parut; tambahkan garam dan rempah yang ditentukan.|Remas hingga mengeluarkan air, padatkan ke dalam wadah bersih yang aman pangan.|Gunakan pemberat agar tetap 1–2 inci di bawah permukaan larutan garam; bila perlu tambahkan larutan garam 2 % (20 g garam per liter air).|Pasang airlock dan simpan di tempat gelap pada 20–22 °C, pantau pH dan pastikan tetap terendam. Biasanya 3–4 minggu: akhiri hanya saat pH ≤4,6 dan gelembung berhenti.",
+  "Adaptasi anjuran umum UMN, belum divalidasi secara independen. Gunakan resep tervalidasi sebelum membuatnya. Simpan dalam kulkas pada suhu maksimal 4 °C; jangan lakukan pengalengan untuk penyimpanan suhu ruang. Buang hasil berjamur, berlendir atau berbau tidak sedap."
+ ],
+ "crock-cabbage-dill": [
+  "Kubis fermentasi dengan dill",
+  "500 g kubis, 1 sendok teh biji dill; 2 sendok teh AS garam khusus acar; airlock, pemberat dan alat ukur pH.",
+  "Cuci sayuran dan iris halus atau parut; tambahkan garam dan rempah yang ditentukan.|Remas hingga mengeluarkan air, padatkan ke dalam wadah bersih yang aman pangan.|Gunakan pemberat agar tetap 1–2 inci di bawah permukaan larutan garam; bila perlu tambahkan larutan garam 2 % (20 g garam per liter air).|Pasang airlock dan simpan di tempat gelap pada 20–22 °C, pantau pH dan pastikan tetap terendam. Biasanya 3–4 minggu: akhiri hanya saat pH ≤4,6 dan gelembung berhenti.",
+  "Adaptasi anjuran umum UMN, belum divalidasi secara independen. Gunakan resep tervalidasi sebelum membuatnya. Simpan dalam kulkas pada suhu maksimal 4 °C; jangan lakukan pengalengan untuk penyimpanan suhu ruang. Buang hasil berjamur, berlendir atau berbau tidak sedap."
+ ],
+ "crock-cabbage-juniper": [
+  "Kubis fermentasi dengan juniper",
+  "500 g kubis, 3 buah juniper yang dapat dimakan; 2 sendok teh AS garam khusus acar; airlock, pemberat dan alat ukur pH.",
+  "Cuci sayuran dan iris halus atau parut; tambahkan garam dan rempah yang ditentukan.|Remas hingga mengeluarkan air, padatkan ke dalam wadah bersih yang aman pangan.|Gunakan pemberat agar tetap 1–2 inci di bawah permukaan larutan garam; bila perlu tambahkan larutan garam 2 % (20 g garam per liter air).|Pasang airlock dan simpan di tempat gelap pada 20–22 °C, pantau pH dan pastikan tetap terendam. Biasanya 3–4 minggu: akhiri hanya saat pH ≤4,6 dan gelembung berhenti.",
+  "Adaptasi anjuran umum UMN, belum divalidasi secara independen. Gunakan resep tervalidasi sebelum membuatnya. Simpan dalam kulkas pada suhu maksimal 4 °C; jangan lakukan pengalengan untuk penyimpanan suhu ruang. Buang hasil berjamur, berlendir atau berbau tidak sedap."
+ ],
+ "crock-cabbage-mustard": [
+  "Kubis fermentasi dengan biji mustard",
+  "500 g kubis, 1 sendok teh biji mustard; 2 sendok teh AS garam khusus acar; airlock, pemberat dan alat ukur pH.",
+  "Cuci sayuran dan iris halus atau parut; tambahkan garam dan rempah yang ditentukan.|Remas hingga mengeluarkan air, padatkan ke dalam wadah bersih yang aman pangan.|Gunakan pemberat agar tetap 1–2 inci di bawah permukaan larutan garam; bila perlu tambahkan larutan garam 2 % (20 g garam per liter air).|Pasang airlock dan simpan di tempat gelap pada 20–22 °C, pantau pH dan pastikan tetap terendam. Biasanya 3–4 minggu: akhiri hanya saat pH ≤4,6 dan gelembung berhenti.",
+  "Adaptasi anjuran umum UMN, belum divalidasi secara independen. Gunakan resep tervalidasi sebelum membuatnya. Simpan dalam kulkas pada suhu maksimal 4 °C; jangan lakukan pengalengan untuk penyimpanan suhu ruang. Buang hasil berjamur, berlendir atau berbau tidak sedap."
+ ],
+ "crock-cabbage-coriander": [
+  "Kubis fermentasi dengan ketumbar",
+  "500 g kubis, 1 sendok teh biji ketumbar; 2 sendok teh AS garam khusus acar; airlock, pemberat dan alat ukur pH.",
+  "Cuci sayuran dan iris halus atau parut; tambahkan garam dan rempah yang ditentukan.|Remas hingga mengeluarkan air, padatkan ke dalam wadah bersih yang aman pangan.|Gunakan pemberat agar tetap 1–2 inci di bawah permukaan larutan garam; bila perlu tambahkan larutan garam 2 % (20 g garam per liter air).|Pasang airlock dan simpan di tempat gelap pada 20–22 °C, pantau pH dan pastikan tetap terendam. Biasanya 3–4 minggu: akhiri hanya saat pH ≤4,6 dan gelembung berhenti.",
+  "Adaptasi anjuran umum UMN, belum divalidasi secara independen. Gunakan resep tervalidasi sebelum membuatnya. Simpan dalam kulkas pada suhu maksimal 4 °C; jangan lakukan pengalengan untuk penyimpanan suhu ruang. Buang hasil berjamur, berlendir atau berbau tidak sedap."
+ ],
+ "fermented-kohlrabi-carrot": [
+  "Kohlrabi fermentasi dengan wortel",
+  "300 g kohlrabi, 200 g wortel; 2 sendok teh AS garam khusus acar; airlock, pemberat dan alat ukur pH.",
+  "Cuci sayuran dan iris halus atau parut; tambahkan garam dan rempah yang ditentukan.|Remas hingga mengeluarkan air, padatkan ke dalam wadah bersih yang aman pangan.|Gunakan pemberat agar tetap 1–2 inci di bawah permukaan larutan garam; bila perlu tambahkan larutan garam 2 % (20 g garam per liter air).|Pasang airlock dan simpan di tempat gelap pada 20–22 °C, pantau pH dan pastikan tetap terendam. Biasanya 3–4 minggu: akhiri hanya saat pH ≤4,6 dan gelembung berhenti.",
+  "Adaptasi anjuran umum UMN, belum divalidasi secara independen. Gunakan resep tervalidasi sebelum membuatnya. Simpan dalam kulkas pada suhu maksimal 4 °C; jangan lakukan pengalengan untuk penyimpanan suhu ruang. Buang hasil berjamur, berlendir atau berbau tidak sedap."
+ ],
+ "fermented-red-cabbage-beet": [
+  "Kubis merah fermentasi dengan bit",
+  "450 g kubis merah, 50 g bit; 2 sendok teh AS garam khusus acar; airlock, pemberat dan alat ukur pH.",
+  "Cuci sayuran dan iris halus atau parut; tambahkan garam dan rempah yang ditentukan.|Remas hingga mengeluarkan air, padatkan ke dalam wadah bersih yang aman pangan.|Gunakan pemberat agar tetap 1–2 inci di bawah permukaan larutan garam; bila perlu tambahkan larutan garam 2 % (20 g garam per liter air).|Pasang airlock dan simpan di tempat gelap pada 20–22 °C, pantau pH dan pastikan tetap terendam. Biasanya 3–4 minggu: akhiri hanya saat pH ≤4,6 dan gelembung berhenti.",
+  "Adaptasi anjuran umum UMN, belum divalidasi secara independen. Gunakan resep tervalidasi sebelum membuatnya. Simpan dalam kulkas pada suhu maksimal 4 °C; jangan lakukan pengalengan untuk penyimpanan suhu ruang. Buang hasil berjamur, berlendir atau berbau tidak sedap."
+ ],
+ "fermented-carrot-ginger": [
+  "Wortel fermentasi dengan jahe",
+  "495 g wortel, 5 g jahe; 2 sendok teh AS garam khusus acar; airlock, pemberat dan alat ukur pH.",
+  "Cuci sayuran dan iris halus atau parut; tambahkan garam dan rempah yang ditentukan.|Remas hingga mengeluarkan air, padatkan ke dalam wadah bersih yang aman pangan.|Gunakan pemberat agar tetap 1–2 inci di bawah permukaan larutan garam; bila perlu tambahkan larutan garam 2 % (20 g garam per liter air).|Pasang airlock dan simpan di tempat gelap pada 20–22 °C, pantau pH dan pastikan tetap terendam. Biasanya 3–4 minggu: akhiri hanya saat pH ≤4,6 dan gelembung berhenti.",
+  "Adaptasi anjuran umum UMN, belum divalidasi secara independen. Gunakan resep tervalidasi sebelum membuatnya. Simpan dalam kulkas pada suhu maksimal 4 °C; jangan lakukan pengalengan untuk penyimpanan suhu ruang. Buang hasil berjamur, berlendir atau berbau tidak sedap."
+ ],
+ "fermented-cabbage-radish": [
+  "Kubis fermentasi dengan lobak merah",
+  "400 g kubis, 100 g lobak merah; 2 sendok teh AS garam khusus acar; airlock, pemberat dan alat ukur pH.",
+  "Cuci sayuran dan iris halus atau parut; tambahkan garam dan rempah yang ditentukan.|Remas hingga mengeluarkan air, padatkan ke dalam wadah bersih yang aman pangan.|Gunakan pemberat agar tetap 1–2 inci di bawah permukaan larutan garam; bila perlu tambahkan larutan garam 2 % (20 g garam per liter air).|Pasang airlock dan simpan di tempat gelap pada 20–22 °C, pantau pH dan pastikan tetap terendam. Biasanya 3–4 minggu: akhiri hanya saat pH ≤4,6 dan gelembung berhenti.",
+  "Adaptasi anjuran umum UMN, belum divalidasi secara independen. Gunakan resep tervalidasi sebelum membuatnya. Simpan dalam kulkas pada suhu maksimal 4 °C; jangan lakukan pengalengan untuk penyimpanan suhu ruang. Buang hasil berjamur, berlendir atau berbau tidak sedap."
+ ],
+ "redcurrant-juice-wine": [
+  "Anggur dari sari redcurrant",
+  "4 L sari redcurrant pasteurisasi tanpa pengawet; ragi anggur dan nutrisi ragi sesuai petunjuk; gula berdasarkan pembacaan hidrometer.",
+  "Sanitasi peralatan, ukur keasaman dan berat jenis; sesuaikan hingga target SG 1,085–1,090 menurut sumber.|Tambahkan ragi dan nutrisi ragi, pasang airlock.|Pantau berat jenis dan suhu yang sesuai untuk ragi; pisahkan endapan sesuai sumber.|Setelah fermentasi dipastikan selesai, pisahkan endapan dan matangkan hingga jernih.",
+  "Khusus orang dewasa. Adaptasi metode umum, belum divalidasi secara independen. Botolkan hanya setelah fermentasi dipastikan selesai; jangan pernah menutup kedap udara fermentasi aktif."
+ ],
+ "gooseberry-juice-wine": [
+  "Anggur dari sari gooseberry",
+  "4 L sari gooseberry pasteurisasi tanpa pengawet; ragi anggur dan nutrisi ragi sesuai petunjuk; gula berdasarkan pembacaan hidrometer.",
+  "Sanitasi peralatan, ukur keasaman dan berat jenis; sesuaikan hingga target SG 1,085–1,090 menurut sumber.|Tambahkan ragi dan nutrisi ragi, pasang airlock.|Pantau berat jenis dan suhu yang sesuai untuk ragi; pisahkan endapan sesuai sumber.|Setelah fermentasi dipastikan selesai, pisahkan endapan dan matangkan hingga jernih.",
+  "Khusus orang dewasa. Adaptasi metode umum, belum divalidasi secara independen. Botolkan hanya setelah fermentasi dipastikan selesai; jangan pernah menutup kedap udara fermentasi aktif."
+ ],
+ "pineapple-juice-wine": [
+  "Anggur dari sari nanas",
+  "4 L sari nanas pasteurisasi tanpa pengawet; ragi anggur dan nutrisi ragi sesuai petunjuk; gula berdasarkan pembacaan hidrometer.",
+  "Sanitasi peralatan, ukur keasaman dan berat jenis; sesuaikan hingga target SG 1,085–1,090 menurut sumber.|Tambahkan ragi dan nutrisi ragi, pasang airlock.|Pantau berat jenis dan suhu yang sesuai untuk ragi; pisahkan endapan sesuai sumber.|Setelah fermentasi dipastikan selesai, pisahkan endapan dan matangkan hingga jernih.",
+  "Khusus orang dewasa. Adaptasi metode umum, belum divalidasi secara independen. Botolkan hanya setelah fermentasi dipastikan selesai; jangan pernah menutup kedap udara fermentasi aktif."
+ ],
+ "traditional-still-mead": [
+  "Anggur madu tradisional tanpa karbonasi",
+  "14 lb madu, 4 galon AS air, dua bungkus ragi sampanye masing-masing 5 g, ½ sendok teh nutrisi ragi (atau dosis menurut petunjuk produk).",
+  "Campur madu dan air, pertahankan pada 71 °C selama 20 menit; dinginkan hingga suhu yang sesuai untuk penambahan ragi.|Sanitasi wadah fermentasi, tambahkan nutrisi ragi dan ragi yang telah disiapkan; pasang airlock dan pantau berat jenis.|Pisahkan endapan sesuai kebutuhan; setelah fermentasi, diamkan selama 3–4 bulan agar jernih dan matang.|Botolkan setelah dipastikan selesai; jangan tambahkan gula untuk karbonasi.",
+  "Khusus orang dewasa. Jangan pernah menutup kedap udara fermentasi aktif; kadar alkohol bergantung pada berat jenis awal dan akhir."
+ ],
+ "kombucha-ginger-serving": [
+  "Kombucha jahe",
+  "250 ml kombucha siap minum yang telah didinginkan, 5 g jahe segar, 1 sendok teh madu, es.",
+  "Cuci bahan segar, potong atau hancurkan.|Campur dengan kombucha siap minum dalam gelas bersih.|Sajikan dengan es. Jangan lakukan fermentasi kedua.",
+  "Segera minum atau simpan pada suhu maksimal 4 °C selama maksimal 2 hari. Dapat mengandung alkohol; jangan tutup rapat untuk karbonasi."
+ ],
+ "kombucha-strawberry-basil": [
+  "Kombucha stroberi dan basil",
+  "250 ml kombucha siap minum yang telah didinginkan, 50 g stroberi, 3 daun basil, es.",
+  "Cuci bahan segar, potong atau hancurkan.|Campur dengan kombucha siap minum dalam gelas bersih.|Sajikan dengan es. Jangan lakukan fermentasi kedua.",
+  "Segera minum atau simpan pada suhu maksimal 4 °C selama maksimal 2 hari. Dapat mengandung alkohol; jangan tutup rapat untuk karbonasi."
+ ],
+ "green-tomato-relish": [
+  "Relish tomat hijau",
+  "10 lb tomat hijau, masing-masing 1½ lb paprika merah dan hijau, 2 lb bawang bombai, ½ cangkir AS garam khusus acar, 4 cangkir air, 4 cangkir gula, 4 cangkir cuka (5 %), ⅓ cangkir mustard kuning siap pakai, 2 sendok makan pati jagung.",
+  "Cincang sayuran; tuangkan garam yang telah dilarutkan dalam air.|Didihkan, masak dengan api kecil selama 5 menit lalu tiriskan.|Tambahkan bahan lain dan didihkan perlahan selama 5 menit.|Isi stoples pint steril dengan ruang ½ inci.|Pasang tutup dan proses dalam penangas air mendidih.",
+  "Pint: 5/10/15 menit pada ketinggian 0–1000 / 1001–6000 / di atas 6000 kaki. Baca resep lengkap dari sumber sebelum membuatnya; jangan ubah perbandingan bahan. Periksa kekedapan tutup."
+ ],
+ "cucumber-relish": [
+  "Relish mentimun",
+  "12 cangkir AS mentimun cincang, masing-masing 3 cangkir paprika merah dan hijau, 1 cangkir bawang bombai, ¾ cangkir garam khusus acar, 4 cangkir es, 8 cangkir air, 2 cangkir gula, masing-masing 4 sendok teh biji mustard, kunyit, allspice dan cengkih, 6 cangkir cuka putih (5 %).",
+  "Rendam sayuran dalam air es bergaram selama 4 jam; tiriskan, rendam dalam air es baru selama 1 jam lalu tiriskan kembali.|Didihkan cuka dan gula bersama rempah dalam kantong; tuangkan ke sayuran dan dinginkan selama 24 jam.|Didihkan kembali, isi stoples bersih selagi panas dengan ruang ½ inci.|Pasang tutup dan proses dalam penangas air mendidih.",
+  "Half-pint/pint: 10/15/20 menit pada ketinggian 0–1000 / 1001–6000 / di atas 6000 kaki. Baca resep lengkap dari sumber sebelum membuatnya; jangan ubah perbandingan bahan. Periksa kekedapan tutup."
+ ],
+ "corn-relish": [
+  "Relish acar jagung",
+  "10 cangkir AS biji jagung, masing-masing 2½ cangkir paprika merah, paprika hijau dan seledri, 1¼ cangkir bawang bombai, 1¾ cangkir gula, 5 cangkir cuka (5 %), 2½ sendok makan garam khusus acar, 2½ sendok teh biji seledri, 2½ sendok makan mustard bubuk, 1¼ sendok teh kunyit.",
+  "Rebus tongkol jagung selama 5 menit, dinginkan lalu pipil.|Masak sayuran cincang selain jagung bersama cuka, gula, garam dan biji seledri dengan api kecil selama 5 menit.|Campur mustard dan kunyit dalam ½ cangkir campuran panas, masukkan kembali bersama jagung dan masak dengan api kecil selama 5 menit.|Isi selagi panas, sisakan ruang ½ inci.|Pasang tutup dan proses dalam penangas air mendidih.",
+  "Half-pint/pint: 15/20/25 menit pada ketinggian 0–1000 / 1001–6000 / di atas 6000 kaki. Baca resep lengkap dari sumber sebelum membuatnya; jangan ubah perbandingan bahan. Periksa kekedapan tutup."
+ ],
+ "sweet-green-tomatoes": [
+  "Tomat hijau asam manis",
+  "10–11 lb tomat hijau (16 cangkir AS setelah dicincang), 2 cangkir bawang bombai cincang, ¼ cangkir garam khusus acar, 3 cangkir gula cokelat, 4 cangkir cuka (5 %), masing-masing 1 sendok makan biji mustard, allspice, biji seledri dan cengkih.",
+  "Cincang tomat dan bawang bombai; beri garam dan diamkan 4–6 jam lalu tiriskan.|Larutkan gula dalam cuka, tambahkan kantong rempah dan sayuran; bila perlu tambahkan air sesedikit mungkin hanya hingga terendam.|Masak dengan api kecil selama 30 menit hingga tomat agak transparan; keluarkan rempah.|Isi dengan tomat dan larutan acar panas, sisakan ruang ½ inci.|Pasang tutup dan proses dalam penangas air mendidih.",
+  "Pint: 10/15/20; quart: 15/20/25 menit pada ketinggian 0–1000 / 1001–6000 / di atas 6000 kaki. Baca resep lengkap dari sumber sebelum membuatnya; jangan ubah perbandingan bahan. Periksa kekedapan tutup."
+ ],
+ "crock-garlic-dill": [
+  "Mentimun fermentasi dengan bawang putih dan dill",
+  "Untuk wadah 1 galon AS: 4 lb mentimun, 8 cangkir air, ½ cangkir garam khusus acar, ¼ cangkir cuka (5 %), 2 sendok makan biji dill, 2 siung bawang putih.",
+  "Cuci mentimun, potong 1/16 inci dari ujung bekas bunga.|Susun separuh dill, mentimun dan sisa rempah berlapis.|Larutkan garam dalam air dan cuka; tuangkan larutan dan tekan dengan pemberat aman pangan.|Fermentasikan pada 21–24 °C selama 3–4 minggu, periksa beberapa kali seminggu.",
+  "Variasi dengan rempah opsional sesuai sumber. Jangan ubah larutan garam. Simpan mentimun yang telah siap dalam kulkas; buang yang lunak, berlendir atau berbau tidak sedap."
+ ],
+ "crock-garlic-hot-dill": [
+  "Mentimun fermentasi dengan bawang putih dan cabai",
+  "Untuk wadah 1 galon AS: 4 lb mentimun, 8 cangkir air, ½ cangkir garam khusus acar, ¼ cangkir cuka (5 %), 2 sendok makan biji dill, 2 siung bawang putih, 2 cabai pedas kering.",
+  "Cuci mentimun, potong 1/16 inci dari ujung bekas bunga.|Susun separuh dill, mentimun dan sisa rempah berlapis.|Larutkan garam dalam air dan cuka; tuangkan larutan dan tekan dengan pemberat aman pangan.|Fermentasikan pada 21–24 °C selama 3–4 minggu, periksa beberapa kali seminggu.",
+  "Variasi dengan rempah opsional sesuai sumber. Jangan ubah larutan garam. Simpan mentimun yang telah siap dalam kulkas; buang yang lunak, berlendir atau berbau tidak sedap."
+ ],
+ "crock-garlic-spiced-dill": [
+  "Mentimun fermentasi dengan bawang putih dan rempah",
+  "Untuk wadah 1 galon AS: 4 lb mentimun, 8 cangkir air, ½ cangkir garam khusus acar, ¼ cangkir cuka (5 %), 2 sendok makan biji dill, 2 siung bawang putih, 2 sendok teh rempah acar utuh.",
+  "Cuci mentimun, potong 1/16 inci dari ujung bekas bunga.|Susun separuh dill, mentimun dan sisa rempah berlapis.|Larutkan garam dalam air dan cuka; tuangkan larutan dan tekan dengan pemberat aman pangan.|Fermentasikan pada 21–24 °C selama 3–4 minggu, periksa beberapa kali seminggu.",
+  "Variasi dengan rempah opsional sesuai sumber. Jangan ubah larutan garam. Simpan mentimun yang telah siap dalam kulkas; buang yang lunak, berlendir atau berbau tidak sedap."
+ ],
+ "crock-hot-spiced-dill": [
+  "Mentimun fermentasi dengan cabai dan rempah",
+  "Untuk wadah 1 galon AS: 4 lb mentimun, 8 cangkir air, ½ cangkir garam khusus acar, ¼ cangkir cuka (5 %), 2 sendok makan biji dill, 2 cabai pedas kering, 2 sendok teh rempah acar utuh.",
+  "Cuci mentimun, potong 1/16 inci dari ujung bekas bunga.|Susun separuh dill, mentimun dan sisa rempah berlapis.|Larutkan garam dalam air dan cuka; tuangkan larutan dan tekan dengan pemberat aman pangan.|Fermentasikan pada 21–24 °C selama 3–4 minggu, periksa beberapa kali seminggu.",
+  "Variasi dengan rempah opsional sesuai sumber. Jangan ubah larutan garam. Simpan mentimun yang telah siap dalam kulkas; buang yang lunak, berlendir atau berbau tidak sedap."
+ ],
+ "crock-full-spice-dill": [
+  "Mentimun fermentasi dengan tiga tambahan",
+  "Untuk wadah 1 galon AS: 4 lb mentimun, 8 cangkir air, ½ cangkir garam khusus acar, ¼ cangkir cuka (5 %), 2 sendok makan biji dill, 2 siung bawang putih, 2 cabai pedas kering, 2 sendok teh rempah acar utuh.",
+  "Cuci mentimun, potong 1/16 inci dari ujung bekas bunga.|Susun separuh dill, mentimun dan sisa rempah berlapis.|Larutkan garam dalam air dan cuka; tuangkan larutan dan tekan dengan pemberat aman pangan.|Fermentasikan pada 21–24 °C selama 3–4 minggu, periksa beberapa kali seminggu.",
+  "Variasi dengan rempah opsional sesuai sumber. Jangan ubah larutan garam. Simpan mentimun yang telah siap dalam kulkas; buang yang lunak, berlendir atau berbau tidak sedap."
+ ],
+ "fermented-cabbage-fennel": [
+  "Kubis fermentasi dengan fennel",
+  "2 kg kubis, 270 g fennel; 3 sendok makan AS garam khusus acar, airlock, pemberat dan alat ukur pH.",
+  "Cuci bahan dan iris halus.|Remas dengan garam hingga mengeluarkan air; padatkan dalam wadah bersih yang aman pangan.|Gunakan pemberat agar terendam larutan garam, bila perlu tambahkan larutan garam 2 %. Pasang airlock dan pertahankan 20–22 °C.|Pantau pH dan pastikan tetap terendam; biasanya 3–4 minggu. Saat gelembung berhenti dan pH ≤4,6, simpan dalam kulkas.",
+  "Adaptasi metode umum, belum divalidasi secara independen; gunakan resep tervalidasi dari sumber. Jangan lakukan pengalengan untuk penyimpanan suhu ruang; simpan pada suhu maksimal 4 °C. Buang hasil yang rusak."
+ ],
+ "fermented-cabbage-daikon": [
+  "Kubis fermentasi dengan daikon",
+  "2 kg kubis, 270 g daikon; 3 sendok makan AS garam khusus acar, airlock, pemberat dan alat ukur pH.",
+  "Cuci bahan dan iris halus.|Remas dengan garam hingga mengeluarkan air; padatkan dalam wadah bersih yang aman pangan.|Gunakan pemberat agar terendam larutan garam, bila perlu tambahkan larutan garam 2 %. Pasang airlock dan pertahankan 20–22 °C.|Pantau pH dan pastikan tetap terendam; biasanya 3–4 minggu. Saat gelembung berhenti dan pH ≤4,6, simpan dalam kulkas.",
+  "Adaptasi metode umum, belum divalidasi secara independen; gunakan resep tervalidasi dari sumber. Jangan lakukan pengalengan untuk penyimpanan suhu ruang; simpan pada suhu maksimal 4 °C. Buang hasil yang rusak."
+ ],
+ "fermented-carrot-beet": [
+  "Wortel fermentasi dengan bit",
+  "1,8 kg wortel, 470 g bit; 3 sendok makan AS garam khusus acar, airlock, pemberat dan alat ukur pH.",
+  "Cuci bahan dan iris halus.|Remas dengan garam hingga mengeluarkan air; padatkan dalam wadah bersih yang aman pangan.|Gunakan pemberat agar terendam larutan garam, bila perlu tambahkan larutan garam 2 %. Pasang airlock dan pertahankan 20–22 °C.|Pantau pH dan pastikan tetap terendam; biasanya 3–4 minggu. Saat gelembung berhenti dan pH ≤4,6, simpan dalam kulkas.",
+  "Adaptasi metode umum, belum divalidasi secara independen; gunakan resep tervalidasi dari sumber. Jangan lakukan pengalengan untuk penyimpanan suhu ruang; simpan pada suhu maksimal 4 °C. Buang hasil yang rusak."
+ ],
+ "fermented-red-cabbage-apple": [
+  "Kubis merah fermentasi dengan apel",
+  "2 kg kubis merah, 270 g apel tanpa bagian tengah; 3 sendok makan AS garam khusus acar, airlock, pemberat dan alat ukur pH.",
+  "Cuci bahan dan iris halus.|Remas dengan garam hingga mengeluarkan air; padatkan dalam wadah bersih yang aman pangan.|Gunakan pemberat agar terendam larutan garam, bila perlu tambahkan larutan garam 2 %. Pasang airlock dan pertahankan 20–22 °C.|Pantau pH dan pastikan tetap terendam; biasanya 3–4 minggu. Saat gelembung berhenti dan pH ≤4,6, simpan dalam kulkas.",
+  "Adaptasi metode umum, belum divalidasi secara independen; gunakan resep tervalidasi dari sumber. Jangan lakukan pengalengan untuk penyimpanan suhu ruang; simpan pada suhu maksimal 4 °C. Buang hasil yang rusak."
+ ],
+ "pomegranate-juice-wine": [
+  "Anggur dari sari delima",
+  "4 L sari delima pasteurisasi tanpa pengawet; ragi anggur dan nutrisi ragi sesuai petunjuk; gula berdasarkan pembacaan hidrometer.",
+  "Sanitasi peralatan; ukur berat jenis dan keasaman lalu sesuaikan menurut sumber.|Tambahkan ragi dan nutrisi ragi, pasang airlock.|Pantau berat jenis dan suhu yang sesuai untuk ragi; pisahkan endapan sesuai sumber.|Setelah fermentasi dipastikan selesai, pisahkan endapan dan matangkan hingga jernih.",
+  "Khusus orang dewasa. Adaptasi metode umum, belum divalidasi secara independen. Botolkan hanya setelah fermentasi dipastikan selesai; jangan pernah menutup kedap udara fermentasi aktif."
+ ],
+ "quince-juice-wine": [
+  "Anggur dari sari quince",
+  "4 L sari quince pasteurisasi tanpa pengawet; ragi anggur dan nutrisi ragi sesuai petunjuk; gula berdasarkan pembacaan hidrometer.",
+  "Sanitasi peralatan; ukur berat jenis dan keasaman lalu sesuaikan menurut sumber.|Tambahkan ragi dan nutrisi ragi, pasang airlock.|Pantau berat jenis dan suhu yang sesuai untuk ragi; pisahkan endapan sesuai sumber.|Setelah fermentasi dipastikan selesai, pisahkan endapan dan matangkan hingga jernih.",
+  "Khusus orang dewasa. Adaptasi metode umum, belum divalidasi secara independen. Botolkan hanya setelah fermentasi dipastikan selesai; jangan pernah menutup kedap udara fermentasi aktif."
+ ],
+ "mulberry-juice-wine": [
+  "Anggur dari sari murbei",
+  "4 L sari murbei pasteurisasi tanpa pengawet; ragi anggur dan nutrisi ragi sesuai petunjuk; gula berdasarkan pembacaan hidrometer.",
+  "Sanitasi peralatan; ukur berat jenis dan keasaman lalu sesuaikan menurut sumber.|Tambahkan ragi dan nutrisi ragi, pasang airlock.|Pantau berat jenis dan suhu yang sesuai untuk ragi; pisahkan endapan sesuai sumber.|Setelah fermentasi dipastikan selesai, pisahkan endapan dan matangkan hingga jernih.",
+  "Khusus orang dewasa. Adaptasi metode umum, belum divalidasi secara independen. Botolkan hanya setelah fermentasi dipastikan selesai; jangan pernah menutup kedap udara fermentasi aktif."
+ ],
+ "milk-kefir": [
+  "Kefir susu buatan rumah",
+  "2 cangkir AS susu pasteurisasi (bukan UHT), 2 sendok makan butiran kefir susu aktif.",
+  "Cuci tangan dan sanitasi peralatan.|Campur butiran kefir dengan susu dalam stoples bersih, tutup dengan kain bersih.|Simpan di tempat gelap pada 18–29 °C selama 18–24 jam; periksa pH 4,0–4,5.|Saring ke wadah bersih dan segera dinginkan.",
+  "Simpan dalam kulkas pada suhu maksimal 4 °C; konsumsi dalam 3 hari. Buang jika keasaman target tidak tercapai dalam 24 jam atau muncul jamur."
+ ],
+ "kvass-mint-serving": [
+  "Kvass roti dengan mint",
+  "250 ml kvass roti siap minum, 3 daun mint, 10 ml air lemon.",
+  "Siapkan bahan tambahan dan cuci bahan segar.|Campur dengan minuman siap minum yang telah didinginkan.|Segera sajikan; jangan lakukan fermentasi kedua.",
+  "Resep penyajian, bukan untuk menyiapkan kultur starter. Jangan tutup rapat untuk karbonasi; dapat mengandung alkohol. Simpan dalam kulkas pada suhu maksimal 4 °C selama maksimal 24 jam."
+ ],
+ "kefir-berry-serving": [
+  "Kefir dengan beri liar",
+  "250 ml kefir siap minum, 50 g beri liar yang telah dicuci.",
+  "Siapkan bahan tambahan dan cuci bahan segar.|Campur dengan minuman siap minum yang telah didinginkan.|Segera sajikan; jangan lakukan fermentasi kedua.",
+  "Resep penyajian, bukan untuk menyiapkan kultur starter. Jangan tutup rapat untuk karbonasi; dapat mengandung alkohol. Simpan dalam kulkas pada suhu maksimal 4 °C selama maksimal 24 jam."
+ ],
+ "kombucha-lemon-serving": [
+  "Kombucha lemon",
+  "250 ml kombucha siap minum, 10 ml air lemon, 2 daun mint.",
+  "Siapkan bahan tambahan dan cuci bahan segar.|Campur dengan minuman siap minum yang telah didinginkan.|Segera sajikan; jangan lakukan fermentasi kedua.",
+  "Resep penyajian, bukan untuk menyiapkan kultur starter. Jangan tutup rapat untuk karbonasi; dapat mengandung alkohol. Simpan dalam kulkas pada suhu maksimal 4 °C selama maksimal 24 jam."
  ]
 };
