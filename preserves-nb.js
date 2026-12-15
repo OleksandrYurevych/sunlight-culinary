@@ -1,4 +1,4 @@
-/* Norwegian Bokmål translation in progress: 100/200 recipes. Not enabled in language menu. */
+/* Complete Norwegian Bokmål translation: 200 recipes. */
 window.SUNLIGHT_PRESERVES_NB={
  "canned-dill": [
   "Hermetiserte dillagurker",
@@ -599,5 +599,605 @@ window.SUNLIGHT_PRESERVES_NB={
   "250 g plommer uten stein, 500 ml drikkbar vodka (40 %), 30 g sukker.",
   "Vask frukten, fjern steinene og skjær i biter.|Legg i et rent glass og tilsett vodka og sukker.|Oppbevar i kjøleskap i 7 dager, rør av og til.|Sil over i en ren flaske.",
   "Kun for voksne. Oppbevar i kjøleskap, ikke over lengre tid. Endelig alkoholinnhold er ukjent."
+ ],
+ "canned-apricots": [
+  "Hermetiserte aprikoser",
+  "1–1,15 kg modne aprikoser per quart ferdig produkt; vann eller eplejuice.",
+  "Vask frukten, del i to og fjern steinene.|Kok opp frukten i vann eller fruktjuice.|Fyll med varm frukt og væske, la det være ½ tomme ledig plass øverst; fjern luftbobler og sett på lokk.|Varmebehandle i kokende vannbad etter tabellen.",
+  "Pint: 20/25/30/35 minutter; quart: 25/30/35/40 minutter ved høyde 0–1000 / 1001–3000 / 3001–6000 / over 6000 fot. Kontroller forseglingen etter 12–24 timer."
+ ],
+ "canned-nectarines": [
+  "Hermetiserte nektariner",
+  "1–1,15 kg modne nektariner per quart ferdig produkt; vann eller eplejuice.",
+  "Vask frukten, del i to og fjern steinene.|Kok opp frukten i vann eller fruktjuice.|Fyll med varm frukt og væske, la det være ½ tomme ledig plass øverst; fjern luftbobler og sett på lokk.|Varmebehandle i kokende vannbad etter tabellen.",
+  "Pint: 20/25/30/35 minutter; quart: 25/30/35/40 minutter ved høyde 0–1000 / 1001–3000 / 3001–6000 / over 6000 fot. Kontroller forseglingen etter 12–24 timer."
+ ],
+ "crock-cabbage-turnip": [
+  "Fermentert kål med nepe",
+  "350 g hodekål, 150 g nepe; 2 ts syltesalt. Vekt og ekstra saltlake: 3 ss syltesalt per amerikansk quart vann.",
+  "Vask grønnsakene og finsnitt; masser med salt til væsken frigjøres.|Pakk tett i en ren beholder egnet for mat til den er tre fjerdedeler full; bruk en vekt fylt med saltlake.|Kontroller daglig at grønnsakene er dekket, og tilsett saltlake ved behov. Fermenter ved 20–22 °C i ca. 2–4 uker.|Når boblene opphører, kontroller pH (≤4,6) og sett i kjøleskap.",
+  "Variant av en generell metode, ikke uavhengig validert. Bruk en validert oppskrift før tilberedning. Oppbevar dekket av saltlake ved høyst 4 °C. Ikke hermetiser for oppbevaring ved romtemperatur. Kast hele porsjonen ved mugg, slim eller vond lukt."
+ ],
+ "crock-cabbage-parsnip": [
+  "Fermentert kål med pastinakk",
+  "400 g hodekål, 100 g pastinakk; 2 ts syltesalt. Vekt og ekstra saltlake: 3 ss syltesalt per amerikansk quart vann.",
+  "Vask grønnsakene og finsnitt; masser med salt til væsken frigjøres.|Pakk tett i en ren beholder egnet for mat til den er tre fjerdedeler full; bruk en vekt fylt med saltlake.|Kontroller daglig at grønnsakene er dekket, og tilsett saltlake ved behov. Fermenter ved 20–22 °C i ca. 2–4 uker.|Når boblene opphører, kontroller pH (≤4,6) og sett i kjøleskap.",
+  "Variant av en generell metode, ikke uavhengig validert. Bruk en validert oppskrift før tilberedning. Oppbevar dekket av saltlake ved høyst 4 °C. Ikke hermetiser for oppbevaring ved romtemperatur. Kast hele porsjonen ved mugg, slim eller vond lukt."
+ ],
+ "crock-cabbage-beet": [
+  "Fermentert kål med rødbete",
+  "450 g hodekål, 50 g rødbete; 2 ts syltesalt. Vekt og ekstra saltlake: 3 ss syltesalt per amerikansk quart vann.",
+  "Vask grønnsakene og finsnitt; masser med salt til væsken frigjøres.|Pakk tett i en ren beholder egnet for mat til den er tre fjerdedeler full; bruk en vekt fylt med saltlake.|Kontroller daglig at grønnsakene er dekket, og tilsett saltlake ved behov. Fermenter ved 20–22 °C i ca. 2–4 uker.|Når boblene opphører, kontroller pH (≤4,6) og sett i kjøleskap.",
+  "Variant av en generell metode, ikke uavhengig validert. Bruk en validert oppskrift før tilberedning. Oppbevar dekket av saltlake ved høyst 4 °C. Ikke hermetiser for oppbevaring ved romtemperatur. Kast hele porsjonen ved mugg, slim eller vond lukt."
+ ],
+ "fermented-cabbage-cauliflower": [
+  "Fermentert kål med blomkål",
+  "300 g hodekål, 200 g blomkål; 2 ts syltesalt. Vekt og ekstra saltlake: 3 ss syltesalt per amerikansk quart vann.",
+  "Vask grønnsakene og finsnitt; masser med salt til væsken frigjøres.|Pakk tett i en ren beholder egnet for mat til den er tre fjerdedeler full; bruk en vekt fylt med saltlake.|Kontroller daglig at grønnsakene er dekket, og tilsett saltlake ved behov. Fermenter ved 20–22 °C i ca. 2–4 uker.|Når boblene opphører, kontroller pH (≤4,6) og sett i kjøleskap.",
+  "Variant av en generell metode, ikke uavhengig validert. Bruk en validert oppskrift før tilberedning. Oppbevar dekket av saltlake ved høyst 4 °C. Ikke hermetiser for oppbevaring ved romtemperatur. Kast hele porsjonen ved mugg, slim eller vond lukt."
+ ],
+ "fermented-cabbage-pepper": [
+  "Fermentert kål med paprika",
+  "400 g hodekål, 100 g paprika; 2 ts syltesalt. Vekt og ekstra saltlake: 3 ss syltesalt per amerikansk quart vann.",
+  "Vask grønnsakene og finsnitt; masser med salt til væsken frigjøres.|Pakk tett i en ren beholder egnet for mat til den er tre fjerdedeler full; bruk en vekt fylt med saltlake.|Kontroller daglig at grønnsakene er dekket, og tilsett saltlake ved behov. Fermenter ved 20–22 °C i ca. 2–4 uker.|Når boblene opphører, kontroller pH (≤4,6) og sett i kjøleskap.",
+  "Variant av en generell metode, ikke uavhengig validert. Bruk en validert oppskrift før tilberedning. Oppbevar dekket av saltlake ved høyst 4 °C. Ikke hermetiser for oppbevaring ved romtemperatur. Kast hele porsjonen ved mugg, slim eller vond lukt."
+ ],
+ "fermented-cabbage-celeriac": [
+  "Fermentert kål med sellerirot",
+  "400 g hodekål, 100 g sellerirot; 2 ts syltesalt. Vekt og ekstra saltlake: 3 ss syltesalt per amerikansk quart vann.",
+  "Vask grønnsakene og finsnitt; masser med salt til væsken frigjøres.|Pakk tett i en ren beholder egnet for mat til den er tre fjerdedeler full; bruk en vekt fylt med saltlake.|Kontroller daglig at grønnsakene er dekket, og tilsett saltlake ved behov. Fermenter ved 20–22 °C i ca. 2–4 uker.|Når boblene opphører, kontroller pH (≤4,6) og sett i kjøleskap.",
+  "Variant av en generell metode, ikke uavhengig validert. Bruk en validert oppskrift før tilberedning. Oppbevar dekket av saltlake ved høyst 4 °C. Ikke hermetiser for oppbevaring ved romtemperatur. Kast hele porsjonen ved mugg, slim eller vond lukt."
+ ],
+ "quick-cucumber-lemon": [
+  "Hurtige agurker med sitron",
+  "500 g agurker, 20 ml sitronsaft, 5 g salt, dill",
+  "Vask grønnsakene og skjær i tynne skiver.|Bland de øvrige ingrediensene og tilsett grønnsakene.|Sett kjølig i 2–4 timer.",
+  "Oppbevar i kjøleskap ved høyst 4 °C, høyst 2 dager. Ikke hermetiser for oppbevaring ved romtemperatur."
+ ],
+ "quick-fennel-orange": [
+  "Fennikel med appelsin",
+  "250 g fennikel, 100 ml eddik (5 %), 100 ml vann, 5 g salt, 10 g sukker, appelsinskall",
+  "Vask grønnsakene og skjær i tynne skiver.|Bland de øvrige ingrediensene og tilsett grønnsakene.|Sett kjølig i 2–4 timer.",
+  "Oppbevar i kjøleskap ved høyst 4 °C, høyst 2 dager. Ikke hermetiser for oppbevaring ved romtemperatur."
+ ],
+ "quick-carrot-cumin": [
+  "Hurtigsyltede gulrøtter med karve",
+  "250 g gulrøtter, 100 ml eddik (5 %), 100 ml vann, 5 g salt, 10 g sukker, 1 ts karve (Carum carvi)",
+  "Vask grønnsakene og skjær i tynne skiver.|Bland de øvrige ingrediensene og tilsett grønnsakene.|Sett kjølig i 2–4 timer.",
+  "Oppbevar i kjøleskap ved høyst 4 °C, høyst 2 dager. Ikke hermetiser for oppbevaring ved romtemperatur."
+ ],
+ "cranberry-jam-fridge": [
+  "Tranebærsyltetøy til kjøleoppbevaring",
+  "500 g tranebær, 250 g sukker, 30 ml vann.",
+  "Vask frukten eller stilkene og skjær i biter.|Tilsett sukker og vann.|La småkoke under omrøring i 20–30 minutter til blandingen tykner.|Avkjøl raskt.",
+  "Oppbevar i kjøleskap ved høyst 4 °C, høyst 3 dager, eller frys ned. Ikke hermetiser for oppbevaring ved romtemperatur."
+ ],
+ "orange-marmalade-fridge": [
+  "Appelsinmarmelade til kjøleoppbevaring",
+  "500 g skrelt appelsinkjøtt, 250 g sukker, 30 ml vann.",
+  "Vask frukten eller stilkene og skjær i biter.|Tilsett sukker og vann.|La småkoke under omrøring i 20–30 minutter til blandingen tykner.|Avkjøl raskt.",
+  "Oppbevar i kjøleskap ved høyst 4 °C, høyst 3 dager, eller frys ned. Ikke hermetiser for oppbevaring ved romtemperatur."
+ ],
+ "rhubarb-jam-fridge": [
+  "Rabarbrasyltetøy til kjøleoppbevaring",
+  "500 g rabarbrastilker uten blader, 250 g sukker, 30 ml vann.",
+  "Vask frukten eller stilkene og skjær i biter.|Tilsett sukker og vann.|La småkoke under omrøring i 20–30 minutter til blandingen tykner.|Avkjøl raskt.",
+  "Oppbevar i kjøleskap ved høyst 4 °C, høyst 3 dager, eller frys ned. Ikke hermetiser for oppbevaring ved romtemperatur."
+ ],
+ "pear-infusion": [
+  "Pærelikør",
+  "250 g pærer uten kjernehus, 500 ml drikkbar vodka (40 %), 30 g sukker.",
+  "Vask og skjær frukten.|Legg i et rent glass og tilsett vodka og sukker.|Oppbevar i kjøleskap i 7 dager, rør av og til.|Sil.",
+  "Kun for voksne. Oppbevar i kjøleskap, ikke over lengre tid. Endelig alkoholinnhold er ukjent."
+ ],
+ "apple-infusion": [
+  "Eplelikør",
+  "250 g epler uten kjernehus, 500 ml drikkbar vodka (40 %), 30 g sukker.",
+  "Vask og skjær frukten.|Legg i et rent glass og tilsett vodka og sukker.|Oppbevar i kjøleskap i 7 dager, rør av og til.|Sil.",
+  "Kun for voksne. Oppbevar i kjøleskap, ikke over lengre tid. Endelig alkoholinnhold er ukjent."
+ ],
+ "peach-infusion": [
+  "Ferskenlikør",
+  "250 g ferskener uten stein, 500 ml drikkbar vodka (40 %), 30 g sukker.",
+  "Vask og skjær frukten.|Legg i et rent glass og tilsett vodka og sukker.|Oppbevar i kjøleskap i 7 dager, rør av og til.|Sil.",
+  "Kun for voksne. Oppbevar i kjøleskap, ikke over lengre tid. Endelig alkoholinnhold er ukjent."
+ ],
+ "apple-cranberry-sauce": [
+  "Eple- og tranebærsaus",
+  "250 g epler, 150 g tranebær, 60 g sukker, 80 ml vann",
+  "Vask og skjær frukten; fjern kjernehus eller steiner.|Bland alle ingrediensene og la småkoke i 25–30 minutter.|Avkjøl raskt i en ren beholder.",
+  "Avkjøl til høyst 4 °C innen 2 timer; spis innen 2 dager eller frys ned. Ikke hermetiser for oppbevaring ved romtemperatur."
+ ],
+ "apricot-chutney": [
+  "Aprikoschutney",
+  "400 g aprikoser uten stein, 60 g løk, 60 ml eddik (5 %), 40 g sukker",
+  "Vask og skjær frukten; fjern kjernehus eller steiner.|Bland alle ingrediensene og la småkoke i 25–30 minutter.|Avkjøl raskt i en ren beholder.",
+  "Avkjøl til høyst 4 °C innen 2 timer; spis innen 2 dager eller frys ned. Ikke hermetiser for oppbevaring ved romtemperatur."
+ ],
+ "peach-chutney": [
+  "Ferskenchutney",
+  "400 g ferskener uten stein, 60 g løk, 60 ml eddik (5 %), 40 g sukker, 5 g ingefær",
+  "Vask og skjær frukten; fjern kjernehus eller steiner.|Bland alle ingrediensene og la småkoke i 25–30 minutter.|Avkjøl raskt i en ren beholder.",
+  "Avkjøl til høyst 4 °C innen 2 timer; spis innen 2 dager eller frys ned. Ikke hermetiser for oppbevaring ved romtemperatur."
+ ],
+ "canned-tomato-juice": [
+  "Hermetisert tomatjuice",
+  "Modne tomater; per pint tilsettes 1 ss sitronsaft på flaske eller ¼ ts sitronsyre; per quart henholdsvis 2 ss eller ½ ts.",
+  "Vask, skjær og knus tomatene; kok opp og la småkoke i 5 minutter.|Sil bort frø og skall, og kok opp juicen på nytt.|Tilsett foreskrevet mengde syre i hvert glass; fyll med varm tomatjuice og la det være ½ tomme ledig plass øverst.|Varmebehandle i kokende vannbad.",
+  "Pint: 35/40/45/50 minutter; quart: 40/45/50/55 minutter ved høyde 0–1000 / 1001–3000 / 3001–6000 / over 6000 fot. Utelat aldri syretilsetningen. Kontroller at lokkene er tette."
+ ],
+ "canned-grape-juice": [
+  "Hermetisert druejuice",
+  "Ca. 3½ lb modne druer per quart juice; vann slik at druene dekkes, sukker valgfritt.",
+  "Vask druene, fjern stilkene, knus dem og dekk med kokende vann; la småkoke i 10 minutter.|Sil, sett kjølig i 24–48 timer og skill den klare juicen fra bunnfallet.|Søt etter smak og kok opp; fyll varme, steriliserte glass og la det være ¼ tomme ledig plass øverst.|Varmebehandle i kokende vannbad.",
+  "Pint/quart: 5/10/15 minutter ved høyde 0–1000 / 1001–6000 / over 6000 fot. Kontroller at lokkene er tette."
+ ],
+ "canned-pickled-beets": [
+  "Hermetiserte syltede rødbeter",
+  "7 lb rødbeter (diameter 2–2½ tommer), 4 amerikanske cups eddik (5 %), 2 cups vann, 2 cups sukker, 1½ ts syltesalt, 2 kanelstenger, 12 nellikspiker, valgfritt 4–6 løk.",
+  "Kok rødbetene i 25–30 minutter og kast kokevannet; avkjøl, skrell og skjær i ¼ tomme tykke skiver.|Kok opp eddik, friskt vann, salt, sukker og krydder i en pose.|Tilsett rødbeter og hakket løk, la småkoke i 5 minutter og fjern krydderposen.|Fyll glass med rødbeter og lake, la det være ½ tomme ledig plass øverst; varmebehandle i kokende vannbad.",
+  "Pint/quart: 30/35/40/45 minutter ved høyde 0–1000 / 1001–3000 / 3001–6000 / over 6000 fot. Ikke endre blandingsforholdet mellom eddik og vann."
+ ],
+ "canned-rhubarb": [
+  "Hermetisert kokt rabarbra",
+  "½ amerikansk cup sukker per quart oppskårne rabarbrastilker. Kast bladene.",
+  "Vask de rensede stilkene og skjær i ½–1 tomme lange biter.|Bland med sukker til væsken frigjøres.|Kok langsomt opp og fyll straks varme glass, la det være ½ tomme ledig plass øverst.|Sett på lokk og varmebehandle i kokende vannbad.",
+  "Pint/quart: 15/20/25 minutter ved høyde 0–1000 / 1001–6000 / over 6000 fot. Kontroller at lokkene er tette."
+ ],
+ "canned-whole-grapes": [
+  "Hermetiserte hele druer",
+  "Ca. 2 lb faste umodne druer per quart; tynn sukkerlake (5¾ amerikanske cups vann, 1½ cups sukker).",
+  "Fjern druestilkene og vask druene.|Tilbered varm sukkerlake.|Forvell druene i 30 sekunder og la renne av; fyll med druer og sukkerlake, la det være 1 tomme ledig plass øverst.|Varmebehandle i kokende vannbad.",
+  "Pint/quart: 10/15/15/20 minutter ved høyde 0–1000 / 1001–3000 / 3001–6000 / over 6000 fot. Kun varm fylling. Kontroller at lokkene er tette."
+ ],
+ "raspberry-juice-wine": [
+  "Vin av bringebærjuice",
+  "4 L pasteurisert bringebærjuice uten konserveringsmidler; vingjær og gjærnæring etter anvisningene; sukker etter avlesningen på hydrometeret.",
+  "Desinfiser utstyret; mål egenvekt og syreinnhold, tilsett om nødvendig sukker til SG 1,085–1,090; juster syreinnholdet etter kilden.|Tilsett gjær og gjærnæring, og sett på gjærlås.|Følg egenvekt og egnet temperatur for gjæren; overfør til beholder med gjærlås etter kilden.|Når gjæringen er bekreftet avsluttet, stikk om fra bunnfallet og lagre til væsken klarner.",
+  "Kun for voksne. Tilpasning av en generell metode, ikke en uavhengig validert oppskrift. Lukk aldri lufttett under aktiv gjæring; tapp på flasker først når gjæringen er bekreftet avsluttet."
+ ],
+ "blueberry-juice-wine": [
+  "Vin av blåbærjuice",
+  "4 L pasteurisert blåbærjuice uten konserveringsmidler; vingjær og gjærnæring etter anvisningene; sukker etter avlesningen på hydrometeret.",
+  "Desinfiser utstyret; mål egenvekt og syreinnhold, tilsett om nødvendig sukker til SG 1,085–1,090; juster syreinnholdet etter kilden.|Tilsett gjær og gjærnæring, og sett på gjærlås.|Følg egenvekt og egnet temperatur for gjæren; overfør til beholder med gjærlås etter kilden.|Når gjæringen er bekreftet avsluttet, stikk om fra bunnfallet og lagre til væsken klarner.",
+  "Kun for voksne. Tilpasning av en generell metode, ikke en uavhengig validert oppskrift. Lukk aldri lufttett under aktiv gjæring; tapp på flasker først når gjæringen er bekreftet avsluttet."
+ ],
+ "plum-juice-wine": [
+  "Vin av plommejuice",
+  "4 L pasteurisert plommejuice uten konserveringsmidler; vingjær og gjærnæring etter anvisningene; sukker etter avlesningen på hydrometeret.",
+  "Desinfiser utstyret; mål egenvekt og syreinnhold, tilsett om nødvendig sukker til SG 1,085–1,090; juster syreinnholdet etter kilden.|Tilsett gjær og gjærnæring, og sett på gjærlås.|Følg egenvekt og egnet temperatur for gjæren; overfør til beholder med gjærlås etter kilden.|Når gjæringen er bekreftet avsluttet, stikk om fra bunnfallet og lagre til væsken klarner.",
+  "Kun for voksne. Tilpasning av en generell metode, ikke en uavhengig validert oppskrift. Lukk aldri lufttett under aktiv gjæring; tapp på flasker først når gjæringen er bekreftet avsluttet."
+ ],
+ "peach-juice-wine": [
+  "Vin av ferskenjuice",
+  "4 L pasteurisert ferskenjuice uten konserveringsmidler; vingjær og gjærnæring etter anvisningene; sukker etter avlesningen på hydrometeret.",
+  "Desinfiser utstyret; mål egenvekt og syreinnhold, tilsett om nødvendig sukker til SG 1,085–1,090; juster syreinnholdet etter kilden.|Tilsett gjær og gjærnæring, og sett på gjærlås.|Følg egenvekt og egnet temperatur for gjæren; overfør til beholder med gjærlås etter kilden.|Når gjæringen er bekreftet avsluttet, stikk om fra bunnfallet og lagre til væsken klarner.",
+  "Kun for voksne. Tilpasning av en generell metode, ikke en uavhengig validert oppskrift. Lukk aldri lufttett under aktiv gjæring; tapp på flasker først når gjæringen er bekreftet avsluttet."
+ ],
+ "blackberry-juice-wine": [
+  "Vin av bjørnebærjuice",
+  "4 L pasteurisert bjørnebærjuice uten konserveringsmidler; vingjær og gjærnæring etter anvisningene; sukker etter avlesningen på hydrometeret.",
+  "Desinfiser utstyret; mål egenvekt og syreinnhold, tilsett om nødvendig sukker til SG 1,085–1,090; juster syreinnholdet etter kilden.|Tilsett gjær og gjærnæring, og sett på gjærlås.|Følg egenvekt og egnet temperatur for gjæren; overfør til beholder med gjærlås etter kilden.|Når gjæringen er bekreftet avsluttet, stikk om fra bunnfallet og lagre til væsken klarner.",
+  "Kun for voksne. Tilpasning av en generell metode, ikke en uavhengig validert oppskrift. Lukk aldri lufttett under aktiv gjæring; tapp på flasker først når gjæringen er bekreftet avsluttet."
+ ],
+ "kiwi-jam-fridge": [
+  "Kiwisyltetøy til kjøleoppbevaring",
+  "500 g skrelt kiwi, 250 g sukker, 50 ml vann.",
+  "Vask klargjort frukt eller stilker og skjær i biter.|Bland med sukker og vann.|La småkoke under omrøring i 20–30 minutter til blandingen tykner.|Avkjøl raskt.",
+  "Oppbevar i kjøleskap ved høyst 4 °C, høyst 3 dager, eller frys ned. Ikke hermetiser for oppbevaring ved romtemperatur."
+ ],
+ "nectarine-jam-fridge": [
+  "Nektarinsyltetøy til kjøleoppbevaring",
+  "500 g nektariner uten stein, 250 g sukker, 50 ml vann.",
+  "Vask klargjort frukt eller stilker og skjær i biter.|Bland med sukker og vann.|La småkoke under omrøring i 20–30 minutter til blandingen tykner.|Avkjøl raskt.",
+  "Oppbevar i kjøleskap ved høyst 4 °C, høyst 3 dager, eller frys ned. Ikke hermetiser for oppbevaring ved romtemperatur."
+ ],
+ "lemon-jam-fridge": [
+  "Sitronsyltetøy til kjøleoppbevaring",
+  "500 g sitronkjøtt uten frø, 250 g sukker, 50 ml vann.",
+  "Vask klargjort frukt eller stilker og skjær i biter.|Bland med sukker og vann.|La småkoke under omrøring i 20–30 minutter til blandingen tykner.|Avkjøl raskt.",
+  "Oppbevar i kjøleskap ved høyst 4 °C, høyst 3 dager, eller frys ned. Ikke hermetiser for oppbevaring ved romtemperatur."
+ ],
+ "strawberry-rhubarb-jam": [
+  "Jordbær- og rabarbrasyltetøy til kjøleoppbevaring",
+  "500 g jordbær og rabarbrastilker (250 g av hver; kast bladene), 250 g sukker, 50 ml vann.",
+  "Vask klargjort frukt eller stilker og skjær i biter.|Bland med sukker og vann.|La småkoke under omrøring i 20–30 minutter til blandingen tykner.|Avkjøl raskt.",
+  "Oppbevar i kjøleskap ved høyst 4 °C, høyst 3 dager, eller frys ned. Ikke hermetiser for oppbevaring ved romtemperatur."
+ ],
+ "zucchini-relish": [
+  "Squashrelish",
+  "300 g squash, 80 g løk, 60 ml eddik (5 %), 40 g sukker, 3 g salt",
+  "Vask, rens og finhakk ingrediensene.|Bland og la småkoke under omrøring i 25–30 minutter.|Overfør til en ren beholder og avkjøl raskt.",
+  "Oppbevar i kjøleskap ved høyst 4 °C, høyst 2 dager, eller frys ned. Ikke hermetiser for oppbevaring ved romtemperatur."
+ ],
+ "tomato-pepper-sauce": [
+  "Tomat- og paprikasaus",
+  "350 g tomater, 150 g paprika, 10 ml olje, 3 g salt",
+  "Vask, rens og finhakk ingrediensene.|Bland og la småkoke under omrøring i 25–30 minutter.|Overfør til en ren beholder og avkjøl raskt.",
+  "Oppbevar i kjøleskap ved høyst 4 °C, høyst 2 dager, eller frys ned. Ikke hermetiser for oppbevaring ved romtemperatur."
+ ],
+ "pineapple-chutney": [
+  "Ananaschutney",
+  "400 g skrelt ananas, 60 g løk, 60 ml eddik (5 %), 40 g sukker, 5 g ingefær",
+  "Vask, rens og finhakk ingrediensene.|Bland og la småkoke under omrøring i 25–30 minutter.|Overfør til en ren beholder og avkjøl raskt.",
+  "Oppbevar i kjøleskap ved høyst 4 °C, høyst 2 dager, eller frys ned. Ikke hermetiser for oppbevaring ved romtemperatur."
+ ],
+ "strawberry-infusion": [
+  "Jordbærlikør",
+  "250 g jordbær uten stilker, 500 ml drikkbar vodka (40 %), 30 g sukker.",
+  "Vask frukten og skjær eller mos den.|Legg i et rent glass sammen med vodka og sukker.|Oppbevar i kjøleskap i 7 dager, rør av og til.|Sil over i en ren flaske.",
+  "Kun for voksne. Oppbevar i kjøleskap, ikke over lengre tid. Endelig alkoholinnhold er ukjent."
+ ],
+ "quince-infusion": [
+  "Kvedelikør",
+  "250 g kvede uten kjernehus, 500 ml drikkbar vodka (40 %), 30 g sukker.",
+  "Vask frukten og skjær eller mos den.|Legg i et rent glass sammen med vodka og sukker.|Oppbevar i kjøleskap i 7 dager, rør av og til.|Sil over i en ren flaske.",
+  "Kun for voksne. Oppbevar i kjøleskap, ikke over lengre tid. Endelig alkoholinnhold er ukjent."
+ ],
+ "cranberry-infusion": [
+  "Tranebærlikør",
+  "250 g tranebær, 500 ml drikkbar vodka (40 %), 30 g sukker.",
+  "Vask frukten og skjær eller mos den.|Legg i et rent glass sammen med vodka og sukker.|Oppbevar i kjøleskap i 7 dager, rør av og til.|Sil over i en ren flaske.",
+  "Kun for voksne. Oppbevar i kjøleskap, ikke over lengre tid. Endelig alkoholinnhold er ukjent."
+ ],
+ "canned-pickled-carrots": [
+  "Hermetiserte syltede gulrøtter",
+  "2¾ lb skrelte gulrøtter; 5½ amerikanske cups eddik (5 %), 1 cup vann, 2 cups sukker, 2 ts syltesalt, 8 ts sennepsfrø, 4 ts sellerifrø.",
+  "Skjær vaskede gulrøtter i ½ tomme tykke skiver.|Kok eddik, vann, sukker og salt i 3 minutter; tilsett gulrøtter og la småkoke i ca. 10 minutter.|Legg 2 ts sennepsfrø og 1 ts sellerifrø i hvert varmt pintglass; la det være 1 tomme ledig plass over gulrøttene og ½ tomme over væsken.|Sett på konserveringslokk og varmebehandle i kokende vannbad.",
+  "Pint: 15/20/25 minutter ved høyde 0–1000 / 1001–6000 / over 6000 fot. Ikke endre blandingsforholdene. Kontroller forseglingen etter 12–24 timer."
+ ],
+ "canned-bread-butter-cucumber": [
+  "Sursøte syltede agurker",
+  "6 lb sylteagurker, 8 amerikanske cups hakket løk, ½ cup syltesalt, 4 cups eddik (5 %), 4½ cups sukker, 2 ss sennepsfrø, 1½ ss sellerifrø, 1 ss gurkemeie.",
+  "Vask, skjær av blomsterendene og skjær i 3/16 tomme tykke skiver; bland med løk og salt.|Dekk med is, sett kjølig i 3–4 timer og la renne av.|Kok de øvrige ingrediensene i 10 minutter; tilsett grønnsakene og kok opp igjen, fyll sammen med væsken og la det være ½ tomme ledig plass øverst.|Sett på konserveringslokk og varmebehandle i kokende vannbad.",
+  "Pint eller quart: 10/15/20 minutter ved høyde 0–1000 / 1001–6000 / over 6000 fot. Ikke endre blandingsforholdene. Kontroller forseglingen etter 12–24 timer."
+ ],
+ "canned-bread-butter-zucchini": [
+  "Sursøt syltet squash",
+  "6 lb smal squash (diameter 1–1½ tomme), 8 amerikanske cups hakket løk, ½ cup syltesalt, 4 cups eddik (5 %), 4½ cups sukker, 2 ss sennepsfrø, 1½ ss sellerifrø, 1 ss gurkemeie.",
+  "Vask, skjær av blomsterendene og skjær i 3/16 tomme tykke skiver; bland med løk og salt.|Dekk med is, sett kjølig i 3–4 timer og la renne av.|Kok de øvrige ingrediensene i 10 minutter; tilsett grønnsakene og kok opp igjen, fyll sammen med væsken og la det være ½ tomme ledig plass øverst.|Sett på konserveringslokk og varmebehandle i kokende vannbad.",
+  "Pint eller quart: 10/15/20 minutter ved høyde 0–1000 / 1001–6000 / over 6000 fot. Ikke endre blandingsforholdene. Kontroller forseglingen etter 12–24 timer."
+ ],
+ "canned-pickled-cauliflower": [
+  "Hermetisert syltet blomkål",
+  "12 amerikanske cups blomkålbuketter (1–2 tommer), 4 cups eddik (5 %), 2 cups sukker, 2 cups hakket løk, 1 cup rød paprika i terninger, 2 ss sennepsfrø, 1 ss sellerifrø, 1 ts gurkemeie, 1 ts chiliflak; salt til forvelling.",
+  "Vask og rens, forvell i 3 minutter i vann med 4 ts syltesalt per amerikansk gallon; la renne av og avkjøl.|La eddik, sukker, løk, paprika og krydder småkoke i 5 minutter.|Fordel løk og paprika i glassene; tilsett grønnsaker og lake, la det være ½ tomme ledig plass øverst.|Sett på konserveringslokk og varmebehandle i kokende vannbad.",
+  "Half-pint eller pint: 10/15/20 minutter ved høyde 0–1000 / 1001–6000 / over 6000 fot. Ikke endre blandingsforholdene. Kontroller forseglingen etter 12–24 timer."
+ ],
+ "canned-pickled-brussels": [
+  "Hermetisert syltet rosenkål",
+  "12 amerikanske cups små rosenkål, 4 cups eddik (5 %), 2 cups sukker, 2 cups hakket løk, 1 cup rød paprika i terninger, 2 ss sennepsfrø, 1 ss sellerifrø, 1 ts gurkemeie, 1 ts chiliflak; salt til forvelling.",
+  "Vask og rens, forvell i 4 minutter i vann med 4 ts syltesalt per amerikansk gallon; la renne av og avkjøl.|La eddik, sukker, løk, paprika og krydder småkoke i 5 minutter.|Fordel løk og paprika i glassene; tilsett grønnsaker og lake, la det være ½ tomme ledig plass øverst.|Sett på konserveringslokk og varmebehandle i kokende vannbad.",
+  "Half-pint eller pint: 10/15/20 minutter ved høyde 0–1000 / 1001–6000 / over 6000 fot. Ikke endre blandingsforholdene. Kontroller forseglingen etter 12–24 timer."
+ ],
+ "canned-pickled-okra": [
+  "Syltet okra med dill",
+  "7 lb små okrabelger, 6 små sterke chilier, 4 ts dillfrø, 8–9 fedd hvitløk, ⅔ amerikansk cup syltesalt, 6 cups vann, 6 cups eddik (5 %).",
+  "Vask og rens okraen.|Legg hel okra og et fedd hvitløk i hvert pintglass, la det være ½ tomme ledig plass øverst.|Kok opp de øvrige ingrediensene og hell på til ½ tomme under glasskanten.|Sett på konserveringslokk og varmebehandle i kokende vannbad.",
+  "Pint: 10/15/20 minutter ved høyde 0–1000 / 1001–6000 / over 6000 fot. Ikke endre blandingsforholdene. Kontroller forseglingen etter 12–24 timer."
+ ],
+ "canned-pickled-bell-peppers": [
+  "Hermetisert syltet paprika",
+  "7 lb paprika, 3½ amerikanske cups sukker, 3 cups eddik (5 %), 3 cups vann, 9 fedd hvitløk, 4½ ts syltesalt.",
+  "Vask, fjern frøene og skjær i strimler.|Kok sukker, eddik og vann i 1 minutt; tilsett paprikaen og kok opp igjen.|Legg ½ fedd hvitløk og ¼ ts salt i hvert sterilt half-pintglass (dobbel mengde for pint); fyll med paprika og lake, la det være ½ tomme ledig plass øverst.|Sett på konserveringslokk og varmebehandle i kokende vannbad.",
+  "Half-pint eller pint: 5/10/15 minutter ved høyde 0–1000 / 1001–6000 / over 6000 fot. Ikke endre blandingsforholdene. Kontroller forseglingen etter 12–24 timer."
+ ],
+ "canned-pickled-hot-peppers": [
+  "Hermetisert syltet sterk chili",
+  "4 lb sterk chili og 3 lb paprika; 5 amerikanske cups eddik (5 %), 1 cup vann, 4 ts syltesalt, 2 ss sukker, 2 fedd hvitløk.",
+  "Bruk hansker; vask chilien, lag 2–4 snitt i små chilier og del store i fire.|Stek ved 400 °F i 6–8 minutter til skallet får blærer; avkjøl, fjern skallet og trykk små chilier flate. Fyll glassene med ½ tomme ledig plass øverst.|La de øvrige ingrediensene småkoke i 10 minutter, fjern hvitløken og hell varm lake på til ½ tomme under glasskanten.|Sett på konserveringslokk og varmebehandle i kokende vannbad.",
+  "Half-pint eller pint: 10/15/20 minutter ved høyde 0–1000 / 1001–6000 / over 6000 fot. Ikke endre blandingsforholdene. Kontroller forseglingen etter 12–24 timer."
+ ],
+ "crock-red-cabbage": [
+  "Fermentert rødkål i beholder",
+  "500 g rødkål; 2¼ amerikanske ts syltesalt; gjærlås, vekt og pH-måler.",
+  "Vask ingrediensene og finsnitt eller riv dem.|Masser med salt til væsken frigjøres; pakk tett i en ren beholder egnet for mat.|Bruk en vekt slik at alt dekkes av saltlake; tilsett ved behov 2 % saltlake (20 g salt per liter vann). Sett på gjærlås og oppbevar mørkt ved 20–22 °C.|Kontroller pH og at alt er dekket; normalt tar det 3–4 uker, ferdig når boblene opphører og pH ≤4,6.",
+  "Tilpasning av en generell tørrsaltingsmetode, ikke uavhengig validert. Bruk en validert oppskrift før tilberedning. Oppbevar i kjøleskap ved høyst 4 °C. Ikke hermetiser for oppbevaring ved romtemperatur. Kast porsjoner som er mugne, slimete eller lukter vondt."
+ ],
+ "crock-cabbage-carrot": [
+  "Fermentert kål med gulrot",
+  "450 g hodekål, 50 g gulrot; 2¼ amerikanske ts syltesalt; gjærlås, vekt og pH-måler.",
+  "Vask ingrediensene og finsnitt eller riv dem.|Masser med salt til væsken frigjøres; pakk tett i en ren beholder egnet for mat.|Bruk en vekt slik at alt dekkes av saltlake; tilsett ved behov 2 % saltlake (20 g salt per liter vann). Sett på gjærlås og oppbevar mørkt ved 20–22 °C.|Kontroller pH og at alt er dekket; normalt tar det 3–4 uker, ferdig når boblene opphører og pH ≤4,6.",
+  "Tilpasning av en generell tørrsaltingsmetode, ikke uavhengig validert. Bruk en validert oppskrift før tilberedning. Oppbevar i kjøleskap ved høyst 4 °C. Ikke hermetiser for oppbevaring ved romtemperatur. Kast porsjoner som er mugne, slimete eller lukter vondt."
+ ],
+ "crock-cabbage-apple": [
+  "Fermentert kål med eple",
+  "450 g hodekål, 50 g eple uten kjernehus; 2¼ amerikanske ts syltesalt; gjærlås, vekt og pH-måler.",
+  "Vask ingrediensene og finsnitt eller riv dem.|Masser med salt til væsken frigjøres; pakk tett i en ren beholder egnet for mat.|Bruk en vekt slik at alt dekkes av saltlake; tilsett ved behov 2 % saltlake (20 g salt per liter vann). Sett på gjærlås og oppbevar mørkt ved 20–22 °C.|Kontroller pH og at alt er dekket; normalt tar det 3–4 uker, ferdig når boblene opphører og pH ≤4,6.",
+  "Tilpasning av en generell tørrsaltingsmetode, ikke uavhengig validert. Bruk en validert oppskrift før tilberedning. Oppbevar i kjøleskap ved høyst 4 °C. Ikke hermetiser for oppbevaring ved romtemperatur. Kast porsjoner som er mugne, slimete eller lukter vondt."
+ ],
+ "crock-cabbage-kohlrabi": [
+  "Fermentert kål med knutekål",
+  "400 g hodekål, 100 g knutekål; 2¼ amerikanske ts syltesalt; gjærlås, vekt og pH-måler.",
+  "Vask ingrediensene og finsnitt eller riv dem.|Masser med salt til væsken frigjøres; pakk tett i en ren beholder egnet for mat.|Bruk en vekt slik at alt dekkes av saltlake; tilsett ved behov 2 % saltlake (20 g salt per liter vann). Sett på gjærlås og oppbevar mørkt ved 20–22 °C.|Kontroller pH og at alt er dekket; normalt tar det 3–4 uker, ferdig når boblene opphører og pH ≤4,6.",
+  "Tilpasning av en generell tørrsaltingsmetode, ikke uavhengig validert. Bruk en validert oppskrift før tilberedning. Oppbevar i kjøleskap ved høyst 4 °C. Ikke hermetiser for oppbevaring ved romtemperatur. Kast porsjoner som er mugne, slimete eller lukter vondt."
+ ],
+ "fermented-grated-carrot": [
+  "Fermenterte revne gulrøtter",
+  "500 g gulrøtter; 2¼ amerikanske ts syltesalt; gjærlås, vekt og pH-måler.",
+  "Vask ingrediensene og finsnitt eller riv dem.|Masser med salt til væsken frigjøres; pakk tett i en ren beholder egnet for mat.|Bruk en vekt slik at alt dekkes av saltlake; tilsett ved behov 2 % saltlake (20 g salt per liter vann). Sett på gjærlås og oppbevar mørkt ved 20–22 °C.|Kontroller pH og at alt er dekket; normalt tar det 3–4 uker, ferdig når boblene opphører og pH ≤4,6.",
+  "Tilpasning av en generell tørrsaltingsmetode, ikke uavhengig validert. Bruk en validert oppskrift før tilberedning. Oppbevar i kjøleskap ved høyst 4 °C. Ikke hermetiser for oppbevaring ved romtemperatur. Kast porsjoner som er mugne, slimete eller lukter vondt."
+ ],
+ "fermented-red-white-cabbage": [
+  "Fermentert hodekål og rødkål",
+  "250 g hodekål og 250 g rødkål; 2¼ amerikanske ts syltesalt; gjærlås, vekt og pH-måler.",
+  "Vask ingrediensene og finsnitt eller riv dem.|Masser med salt til væsken frigjøres; pakk tett i en ren beholder egnet for mat.|Bruk en vekt slik at alt dekkes av saltlake; tilsett ved behov 2 % saltlake (20 g salt per liter vann). Sett på gjærlås og oppbevar mørkt ved 20–22 °C.|Kontroller pH og at alt er dekket; normalt tar det 3–4 uker, ferdig når boblene opphører og pH ≤4,6.",
+  "Tilpasning av en generell tørrsaltingsmetode, ikke uavhengig validert. Bruk en validert oppskrift før tilberedning. Oppbevar i kjøleskap ved høyst 4 °C. Ikke hermetiser for oppbevaring ved romtemperatur. Kast porsjoner som er mugne, slimete eller lukter vondt."
+ ],
+ "fermented-turnip-carrot": [
+  "Fermentert nepe med gulrot",
+  "300 g nepe, 200 g gulrot; 2¼ amerikanske ts syltesalt; gjærlås, vekt og pH-måler.",
+  "Vask ingrediensene og finsnitt eller riv dem.|Masser med salt til væsken frigjøres; pakk tett i en ren beholder egnet for mat.|Bruk en vekt slik at alt dekkes av saltlake; tilsett ved behov 2 % saltlake (20 g salt per liter vann). Sett på gjærlås og oppbevar mørkt ved 20–22 °C.|Kontroller pH og at alt er dekket; normalt tar det 3–4 uker, ferdig når boblene opphører og pH ≤4,6.",
+  "Tilpasning av en generell tørrsaltingsmetode, ikke uavhengig validert. Bruk en validert oppskrift før tilberedning. Oppbevar i kjøleskap ved høyst 4 °C. Ikke hermetiser for oppbevaring ved romtemperatur. Kast porsjoner som er mugne, slimete eller lukter vondt."
+ ],
+ "fermented-cabbage-ginger": [
+  "Fermentert kål med ingefær",
+  "495 g hodekål, 5 g ingefær; 2¼ amerikanske ts syltesalt; gjærlås, vekt og pH-måler.",
+  "Vask ingrediensene og finsnitt eller riv dem.|Masser med salt til væsken frigjøres; pakk tett i en ren beholder egnet for mat.|Bruk en vekt slik at alt dekkes av saltlake; tilsett ved behov 2 % saltlake (20 g salt per liter vann). Sett på gjærlås og oppbevar mørkt ved 20–22 °C.|Kontroller pH og at alt er dekket; normalt tar det 3–4 uker, ferdig når boblene opphører og pH ≤4,6.",
+  "Tilpasning av en generell tørrsaltingsmetode, ikke uavhengig validert. Bruk en validert oppskrift før tilberedning. Oppbevar i kjøleskap ved høyst 4 °C. Ikke hermetiser for oppbevaring ved romtemperatur. Kast porsjoner som er mugne, slimete eller lukter vondt."
+ ],
+ "apricot-juice-wine": [
+  "Vin av aprikosjuice",
+  "4 L pasteurisert aprikosjuice uten konserveringsmidler; vingjær og gjærnæring etter anvisningene; sukker etter avlesningen på hydrometeret.",
+  "Desinfiser utstyret, mål syreinnhold og egenvekt; juster til mål-SG 1,085–1,090 etter kilden.|Tilsett gjær og gjærnæring, og sett på gjærlås.|Følg egenvekt og egnet temperatur for gjæren; stikk om fra bunnfallet etter kilden.|Når gjæringen er bekreftet avsluttet, stikk om fra bunnfallet og lagre til væsken klarner.",
+  "Kun for voksne. Tilpasning av en generell metode, ikke en uavhengig validert oppskrift. Lukk aldri en aktiv gjæring uten mulighet for gassutslipp."
+ ],
+ "cranberry-juice-wine": [
+  "Vin av tranebærjuice",
+  "4 L pasteurisert tranebærjuice uten konserveringsmidler; vingjær og gjærnæring etter anvisningene; sukker etter avlesningen på hydrometeret.",
+  "Desinfiser utstyret, mål syreinnhold og egenvekt; juster til mål-SG 1,085–1,090 etter kilden.|Tilsett gjær og gjærnæring, og sett på gjærlås.|Følg egenvekt og egnet temperatur for gjæren; stikk om fra bunnfallet etter kilden.|Når gjæringen er bekreftet avsluttet, stikk om fra bunnfallet og lagre til væsken klarner.",
+  "Kun for voksne. Tilpasning av en generell metode, ikke en uavhengig validert oppskrift. Lukk aldri en aktiv gjæring uten mulighet for gassutslipp."
+ ],
+ "plain-kombucha": [
+  "Kombucha av svart te",
+  "1 amerikansk gallon filtrert vann, 4–8 poser svart te, 1 cup sukker, 1–2 cups moden kombucha som startvæske, 1 SCOBY.",
+  "La teen trekke i 10 minutter, fjern teposene, løs opp sukkeret og avkjøl.|Tilsett SCOBY og startvæske i en ren beholder egnet for mat.|Dekk med et rent klede; fermenter i 7–14 dager ved 18–26 °C og følg syreinnholdet.|Overfør til en ren beholder og sett straks kjølig uten en ny gjæring for kullsyredannelse.",
+  "Kan inneholde alkohol. Kast hele porsjonen ved synlig mugg. Oppbevar i kjøleskap."
+ ],
+ "baechu-kimchi": [
+  "Kimchi med kinakål",
+  "6–8 lb kinakål, 1½ amerikansk cup grovt jodfritt salt, 1 gallon og ½ cup vann, 2 ss mel av klebrig ris, 1–10 fedd hvitløk, 3 skiver ingefær, 1 cup koreansk chilipulver, 1–1½ lb daikon, 10 vårløk; valgfritt asiatisk pære og 1 ts fiskesaus.",
+  "Skjær kinakålen i 2 tommer store biter, dypp i ½ cup salt oppløst i en gallon vann og la renne av; masser inn resten av saltet og la stå i 3–6 timer.|Skyll 3–4 ganger og la renne av i 30 minutter. Kok rismel med ½ cup vann, avkjøl og tilsett krydder og strimlede grønnsaker.|Bland med kålen, fyll en ren beholder til to tredjedeler; la gass slippe ut.|Fermenter ved ca. 20 °C i 1–2 dager eller i kjøleskap i 3–4 dager; bekreft pH ≤4,6.",
+  "Oppbevar i kjøleskap ved høyst 4 °C; spis helst innen 2 uker. Kast ved mugg. Følg hele metoden i kilden."
+ ],
+ "canned-asparagus": [
+  "Syltet asparges",
+  "10 lb asparges, 6 store fedd hvitløk, 4½ amerikanske cups av hver: vann og eddik (5 %), ½ cup syltesalt, 3 ts dillfrø; valgfritt 6 små sterke chilier.",
+  "Vask aspargesen og skjær til slik at den passer i glassene. Legg et fedd hvitløk i hvert av seks varme pintglass med vid åpning.|Fyll med asparges, kok opp de øvrige ingrediensene, fordel valgfri chili og hell på varm lake med ½ tomme ledig plass øverst.|Fjern luftbobler, tørk av glasskanten, sett på lokk og varmebehandle i kokende vannbad.",
+  "Pint: 10/15/20 minutter ved høyde 0–1000 / 1001–6000 / over 6000 fot. Kontroller forseglingen etter 12–24 timer; ikke endre blandingsforholdene."
+ ],
+ "canned-dilled-green-beans": [
+  "Syltede grønne bønner med dill",
+  "4 lb ferske grønne bønner, 8–16 dillkroner, ½ amerikansk cup syltesalt, 4 cups eddik (5 %), 4 cups vann; valgfritt 8 fedd hvitløk og 1 ts chiliflak.",
+  "Vask og rens bønnene og skjær i 4 tommer lange biter.|Legg 1–2 dillkroner og eventuelt et fedd hvitløk i hvert sterilt pintglass; still bønnene oppreist.|Kok opp vann, eddik, salt og chili; hell over med ½ tomme ledig plass øverst, sett på lokk og varmebehandle i kokende vannbad.",
+  "Pint: 5/10/15 minutter ved høyde 0–1000 / 1001–6000 / over 6000 fot. Kontroller forseglingen etter 12–24 timer; ikke endre blandingsforholdene."
+ ],
+ "canned-dilled-yellow-beans": [
+  "Syltede gule voksbønner med dill",
+  "4 lb ferske gule bønner, 8–16 dillkroner, ½ amerikansk cup syltesalt, 4 cups eddik (5 %), 4 cups vann; valgfritt 8 fedd hvitløk og 1 ts chiliflak.",
+  "Vask og rens bønnene og skjær i 4 tommer lange biter.|Legg 1–2 dillkroner og eventuelt et fedd hvitløk i hvert sterilt pintglass; still bønnene oppreist.|Kok opp vann, eddik, salt og chili; hell over med ½ tomme ledig plass øverst, sett på lokk og varmebehandle i kokende vannbad.",
+  "Pint: 5/10/15 minutter ved høyde 0–1000 / 1001–6000 / over 6000 fot. Kontroller forseglingen etter 12–24 timer; ikke endre blandingsforholdene."
+ ],
+ "canned-mixed-pickled-vegetables": [
+  "Hermetiserte blandede syltede grønnsaker",
+  "4 lb agurker, 2 lb små løk, 4 amerikanske cups stangselleri, 2 cups av hver: gulrøtter, rød paprika og blomkål; 5 cups eddik (5 %), ¼ cup ferdig sennep, ½ cup syltesalt, 3½ cups sukker, 3 ss sellerifrø, 2 ss sennepsfrø, ½ ts av hver: nellik og gurkemeie.",
+  "Klargjør grønnsakene i størrelsen angitt i kilden, bland og avkjøl under is i 3–4 timer.|Kok opp eddik, sennep, salt, sukker og krydder; la grønnsakene renne av, legg dem i laken og kok langsomt opp igjen.|Skill grønnsakene fra laken og ta vare på laken. Fyll sterile pintglass eller rene quartglass med grønnsaker og væske, la det være ½ tomme ledig plass øverst.|Sett på lokk og varmebehandle i kokende vannbad.",
+  "Pint: 5/10/15 minutter; quart: 10/15/20 minutter ved høyde 0–1000 / 1001–6000 / over 6000 fot. Kontroller forseglingen etter 12–24 timer; ikke endre blandingsforholdene."
+ ],
+ "canned-three-bean-salad": [
+  "Marinert salat med tre slags bønner",
+  "1½ amerikansk cup forvellede ferske grønne bønner, 1½ cup avrente kidneybønner fra boks, 1 cup avrente kikerter fra boks, ½ cup av hver: løk, selleri, grønn paprika og eddik (5 %), ¼ cup sitronsaft på flaske, ¾ cup sukker, ¼ cup olje, ½ ts syltesalt, 1¼ cup vann.",
+  "Skjær grønne bønner i 1–2 tommer lange biter, forvell i 3 minutter og avkjøl; skyll kidneybønnene og la renne av.|Kok opp eddik, sitronsaft, sukker og vann; ta av varmen og bland inn olje og salt.|Tilsett grønnsaker og bønner, kok forsiktig opp; mariner i kjøleskap i 12–14 timer og kok opp igjen.|Fyll rene glass med grønnsaker og varm væske, la det være ½ tomme ledig plass øverst; varmebehandle i kokende vannbad.",
+  "Half-pint eller pint: 15/20/25 minutter ved høyde 0–1000 / 1001–6000 / over 6000 fot. Kontroller forseglingen etter 12–24 timer; ikke endre blandingsforholdene."
+ ],
+ "crock-cabbage-caraway": [
+  "Fermentert kål med karve",
+  "500 g hodekål, 1 ts karve (Carum carvi); 2 amerikanske ts syltesalt; gjærlås, vekt og pH-måler.",
+  "Vask grønnsakene og finsnitt eller riv dem; tilsett foreskrevet salt og krydder.|Masser til væsken frigjøres, og pakk tett i en ren beholder egnet for mat.|Bruk en vekt slik at alt ligger 1–2 tommer under saltlaken; tilsett ved behov 2 % saltlake (20 g salt per liter vann).|Sett på gjærlås, oppbevar mørkt ved 20–22 °C, kontroller pH og at alt er dekket. Normalt 3–4 uker: avslutt bare når pH ≤4,6 og boblene har opphørt.",
+  "Tilpasning av UMNs generelle anbefalinger, ikke uavhengig validert. Bruk en validert oppskrift før tilberedning. Oppbevar i kjøleskap ved høyst 4 °C; ikke hermetiser for oppbevaring ved romtemperatur. Kast porsjoner som er mugne, slimete eller lukter vondt."
+ ],
+ "crock-cabbage-dill": [
+  "Fermentert kål med dill",
+  "500 g hodekål, 1 ts dillfrø; 2 amerikanske ts syltesalt; gjærlås, vekt og pH-måler.",
+  "Vask grønnsakene og finsnitt eller riv dem; tilsett foreskrevet salt og krydder.|Masser til væsken frigjøres, og pakk tett i en ren beholder egnet for mat.|Bruk en vekt slik at alt ligger 1–2 tommer under saltlaken; tilsett ved behov 2 % saltlake (20 g salt per liter vann).|Sett på gjærlås, oppbevar mørkt ved 20–22 °C, kontroller pH og at alt er dekket. Normalt 3–4 uker: avslutt bare når pH ≤4,6 og boblene har opphørt.",
+  "Tilpasning av UMNs generelle anbefalinger, ikke uavhengig validert. Bruk en validert oppskrift før tilberedning. Oppbevar i kjøleskap ved høyst 4 °C; ikke hermetiser for oppbevaring ved romtemperatur. Kast porsjoner som er mugne, slimete eller lukter vondt."
+ ],
+ "crock-cabbage-juniper": [
+  "Fermentert kål med einerbær",
+  "500 g hodekål, 3 spiselige einerbær; 2 amerikanske ts syltesalt; gjærlås, vekt og pH-måler.",
+  "Vask grønnsakene og finsnitt eller riv dem; tilsett foreskrevet salt og krydder.|Masser til væsken frigjøres, og pakk tett i en ren beholder egnet for mat.|Bruk en vekt slik at alt ligger 1–2 tommer under saltlaken; tilsett ved behov 2 % saltlake (20 g salt per liter vann).|Sett på gjærlås, oppbevar mørkt ved 20–22 °C, kontroller pH og at alt er dekket. Normalt 3–4 uker: avslutt bare når pH ≤4,6 og boblene har opphørt.",
+  "Tilpasning av UMNs generelle anbefalinger, ikke uavhengig validert. Bruk en validert oppskrift før tilberedning. Oppbevar i kjøleskap ved høyst 4 °C; ikke hermetiser for oppbevaring ved romtemperatur. Kast porsjoner som er mugne, slimete eller lukter vondt."
+ ],
+ "crock-cabbage-mustard": [
+  "Fermentert kål med sennepsfrø",
+  "500 g hodekål, 1 ts sennepsfrø; 2 amerikanske ts syltesalt; gjærlås, vekt og pH-måler.",
+  "Vask grønnsakene og finsnitt eller riv dem; tilsett foreskrevet salt og krydder.|Masser til væsken frigjøres, og pakk tett i en ren beholder egnet for mat.|Bruk en vekt slik at alt ligger 1–2 tommer under saltlaken; tilsett ved behov 2 % saltlake (20 g salt per liter vann).|Sett på gjærlås, oppbevar mørkt ved 20–22 °C, kontroller pH og at alt er dekket. Normalt 3–4 uker: avslutt bare når pH ≤4,6 og boblene har opphørt.",
+  "Tilpasning av UMNs generelle anbefalinger, ikke uavhengig validert. Bruk en validert oppskrift før tilberedning. Oppbevar i kjøleskap ved høyst 4 °C; ikke hermetiser for oppbevaring ved romtemperatur. Kast porsjoner som er mugne, slimete eller lukter vondt."
+ ],
+ "crock-cabbage-coriander": [
+  "Fermentert kål med korianderfrø",
+  "500 g hodekål, 1 ts korianderfrø; 2 amerikanske ts syltesalt; gjærlås, vekt og pH-måler.",
+  "Vask grønnsakene og finsnitt eller riv dem; tilsett foreskrevet salt og krydder.|Masser til væsken frigjøres, og pakk tett i en ren beholder egnet for mat.|Bruk en vekt slik at alt ligger 1–2 tommer under saltlaken; tilsett ved behov 2 % saltlake (20 g salt per liter vann).|Sett på gjærlås, oppbevar mørkt ved 20–22 °C, kontroller pH og at alt er dekket. Normalt 3–4 uker: avslutt bare når pH ≤4,6 og boblene har opphørt.",
+  "Tilpasning av UMNs generelle anbefalinger, ikke uavhengig validert. Bruk en validert oppskrift før tilberedning. Oppbevar i kjøleskap ved høyst 4 °C; ikke hermetiser for oppbevaring ved romtemperatur. Kast porsjoner som er mugne, slimete eller lukter vondt."
+ ],
+ "fermented-kohlrabi-carrot": [
+  "Fermentert knutekål med gulrot",
+  "300 g knutekål, 200 g gulrot; 2 amerikanske ts syltesalt; gjærlås, vekt og pH-måler.",
+  "Vask grønnsakene og finsnitt eller riv dem; tilsett foreskrevet salt og krydder.|Masser til væsken frigjøres, og pakk tett i en ren beholder egnet for mat.|Bruk en vekt slik at alt ligger 1–2 tommer under saltlaken; tilsett ved behov 2 % saltlake (20 g salt per liter vann).|Sett på gjærlås, oppbevar mørkt ved 20–22 °C, kontroller pH og at alt er dekket. Normalt 3–4 uker: avslutt bare når pH ≤4,6 og boblene har opphørt.",
+  "Tilpasning av UMNs generelle anbefalinger, ikke uavhengig validert. Bruk en validert oppskrift før tilberedning. Oppbevar i kjøleskap ved høyst 4 °C; ikke hermetiser for oppbevaring ved romtemperatur. Kast porsjoner som er mugne, slimete eller lukter vondt."
+ ],
+ "fermented-red-cabbage-beet": [
+  "Fermentert rødkål med rødbete",
+  "450 g rødkål, 50 g rødbete; 2 amerikanske ts syltesalt; gjærlås, vekt og pH-måler.",
+  "Vask grønnsakene og finsnitt eller riv dem; tilsett foreskrevet salt og krydder.|Masser til væsken frigjøres, og pakk tett i en ren beholder egnet for mat.|Bruk en vekt slik at alt ligger 1–2 tommer under saltlaken; tilsett ved behov 2 % saltlake (20 g salt per liter vann).|Sett på gjærlås, oppbevar mørkt ved 20–22 °C, kontroller pH og at alt er dekket. Normalt 3–4 uker: avslutt bare når pH ≤4,6 og boblene har opphørt.",
+  "Tilpasning av UMNs generelle anbefalinger, ikke uavhengig validert. Bruk en validert oppskrift før tilberedning. Oppbevar i kjøleskap ved høyst 4 °C; ikke hermetiser for oppbevaring ved romtemperatur. Kast porsjoner som er mugne, slimete eller lukter vondt."
+ ],
+ "fermented-carrot-ginger": [
+  "Fermenterte gulrøtter med ingefær",
+  "495 g gulrøtter, 5 g ingefær; 2 amerikanske ts syltesalt; gjærlås, vekt og pH-måler.",
+  "Vask grønnsakene og finsnitt eller riv dem; tilsett foreskrevet salt og krydder.|Masser til væsken frigjøres, og pakk tett i en ren beholder egnet for mat.|Bruk en vekt slik at alt ligger 1–2 tommer under saltlaken; tilsett ved behov 2 % saltlake (20 g salt per liter vann).|Sett på gjærlås, oppbevar mørkt ved 20–22 °C, kontroller pH og at alt er dekket. Normalt 3–4 uker: avslutt bare når pH ≤4,6 og boblene har opphørt.",
+  "Tilpasning av UMNs generelle anbefalinger, ikke uavhengig validert. Bruk en validert oppskrift før tilberedning. Oppbevar i kjøleskap ved høyst 4 °C; ikke hermetiser for oppbevaring ved romtemperatur. Kast porsjoner som er mugne, slimete eller lukter vondt."
+ ],
+ "fermented-cabbage-radish": [
+  "Fermentert kål med reddiker",
+  "400 g hodekål, 100 g reddiker; 2 amerikanske ts syltesalt; gjærlås, vekt og pH-måler.",
+  "Vask grønnsakene og finsnitt eller riv dem; tilsett foreskrevet salt og krydder.|Masser til væsken frigjøres, og pakk tett i en ren beholder egnet for mat.|Bruk en vekt slik at alt ligger 1–2 tommer under saltlaken; tilsett ved behov 2 % saltlake (20 g salt per liter vann).|Sett på gjærlås, oppbevar mørkt ved 20–22 °C, kontroller pH og at alt er dekket. Normalt 3–4 uker: avslutt bare når pH ≤4,6 og boblene har opphørt.",
+  "Tilpasning av UMNs generelle anbefalinger, ikke uavhengig validert. Bruk en validert oppskrift før tilberedning. Oppbevar i kjøleskap ved høyst 4 °C; ikke hermetiser for oppbevaring ved romtemperatur. Kast porsjoner som er mugne, slimete eller lukter vondt."
+ ],
+ "redcurrant-juice-wine": [
+  "Vin av ripsjuice",
+  "4 L pasteurisert ripsjuice uten konserveringsmidler; vingjær og gjærnæring etter anvisningene; sukker etter avlesningen på hydrometeret.",
+  "Desinfiser utstyret, mål syreinnhold og egenvekt; juster til mål-SG 1,085–1,090 etter kilden.|Tilsett gjær og gjærnæring, og sett på gjærlås.|Følg egenvekt og egnet temperatur for gjæren; stikk om fra bunnfallet etter kilden.|Når gjæringen er bekreftet avsluttet, stikk om fra bunnfallet og lagre til væsken klarner.",
+  "Kun for voksne. Tilpasning av en generell metode, ikke uavhengig validert. Tapp på flasker først når gjæringen er bekreftet avsluttet; lukk aldri lufttett under aktiv gjæring."
+ ],
+ "gooseberry-juice-wine": [
+  "Vin av stikkelsbærjuice",
+  "4 L pasteurisert stikkelsbærjuice uten konserveringsmidler; vingjær og gjærnæring etter anvisningene; sukker etter avlesningen på hydrometeret.",
+  "Desinfiser utstyret, mål syreinnhold og egenvekt; juster til mål-SG 1,085–1,090 etter kilden.|Tilsett gjær og gjærnæring, og sett på gjærlås.|Følg egenvekt og egnet temperatur for gjæren; stikk om fra bunnfallet etter kilden.|Når gjæringen er bekreftet avsluttet, stikk om fra bunnfallet og lagre til væsken klarner.",
+  "Kun for voksne. Tilpasning av en generell metode, ikke uavhengig validert. Tapp på flasker først når gjæringen er bekreftet avsluttet; lukk aldri lufttett under aktiv gjæring."
+ ],
+ "pineapple-juice-wine": [
+  "Vin av ananasjuice",
+  "4 L pasteurisert ananasjuice uten konserveringsmidler; vingjær og gjærnæring etter anvisningene; sukker etter avlesningen på hydrometeret.",
+  "Desinfiser utstyret, mål syreinnhold og egenvekt; juster til mål-SG 1,085–1,090 etter kilden.|Tilsett gjær og gjærnæring, og sett på gjærlås.|Følg egenvekt og egnet temperatur for gjæren; stikk om fra bunnfallet etter kilden.|Når gjæringen er bekreftet avsluttet, stikk om fra bunnfallet og lagre til væsken klarner.",
+  "Kun for voksne. Tilpasning av en generell metode, ikke uavhengig validert. Tapp på flasker først når gjæringen er bekreftet avsluttet; lukk aldri lufttett under aktiv gjæring."
+ ],
+ "traditional-still-mead": [
+  "Tradisjonell mjød uten kullsyre",
+  "14 lb honning, 4 amerikanske gallons vann, to pakker champagnegjær à 5 g, ½ ts gjærnæring (eller dose etter produktets anvisninger).",
+  "Bland honning og vann, hold ved 71 °C i 20 minutter; avkjøl til egnet temperatur for tilsetting av gjær.|Desinfiser gjæringsbeholderen, tilsett gjærnæring og klargjort gjær; sett på gjærlås og følg egenvekten.|Stikk om fra bunnfallet ved behov; etter gjæringen, la klarne og modne i 3–4 måneder.|Tapp på flasker når gjæringen er bekreftet avsluttet; ikke tilsett sukker for karbonering.",
+  "Kun for voksne. Lukk aldri lufttett under aktiv gjæring; alkoholinnholdet avhenger av opprinnelig og endelig egenvekt."
+ ],
+ "kombucha-ginger-serving": [
+  "Ingefærkombucha",
+  "250 ml ferdig, avkjølt kombucha, 5 g fersk ingefær, 1 ts honning, is.",
+  "Vask ferske ingredienser, skjær eller mos dem.|Bland med ferdig kombucha i et rent glass.|Server med is. Ingen ny fermentering.",
+  "Drikk straks eller oppbevar ved høyst 4 °C i høyst 2 dager. Kan inneholde alkohol; ikke lukk lufttett for å danne kullsyre."
+ ],
+ "kombucha-strawberry-basil": [
+  "Kombucha med jordbær og basilikum",
+  "250 ml ferdig, avkjølt kombucha, 50 g jordbær, 3 basilikumblader, is.",
+  "Vask ferske ingredienser, skjær eller mos dem.|Bland med ferdig kombucha i et rent glass.|Server med is. Ingen ny fermentering.",
+  "Drikk straks eller oppbevar ved høyst 4 °C i høyst 2 dager. Kan inneholde alkohol; ikke lukk lufttett for å danne kullsyre."
+ ],
+ "green-tomato-relish": [
+  "Relish av grønne tomater",
+  "10 lb grønne tomater, 1½ lb av hver: rød og grønn paprika, 2 lb løk, ½ amerikansk cup syltesalt, 4 cups vann, 4 cups sukker, 4 cups eddik (5 %), ⅓ cup ferdig gul sennep, 2 ss maisstivelse.",
+  "Hakk grønnsakene; hell over salt oppløst i vann.|Kok opp, la småkoke i 5 minutter og la renne av.|Tilsett de øvrige ingrediensene og kok forsiktig i 5 minutter.|Fyll sterile pintglass med ½ tomme ledig plass øverst.|Sett på lokk og varmebehandle i kokende vannbad.",
+  "Pint: 5/10/15 minutter ved høyde 0–1000 / 1001–6000 / over 6000 fot. Les hele oppskriften i kilden før tilberedning; ikke endre blandingsforholdene. Kontroller at lokkene er tette."
+ ],
+ "cucumber-relish": [
+  "Agurkrelish",
+  "12 amerikanske cups hakket agurk, 3 cups av hver: rød og grønn paprika, 1 cup løk, ¾ cup syltesalt, 4 cups is, 8 cups vann, 2 cups sukker, 4 ts av hver: sennepsfrø, gurkemeie, allehånde og nellik, 6 cups hvit eddik (5 %).",
+  "Legg grønnsakene i saltet isvann i 4 timer; la renne av, legg i nytt isvann i 1 time og la renne av igjen.|Kok opp eddik og sukker med krydderposen; hell over grønnsakene og sett kjølig i 24 timer.|Kok opp igjen, fyll rene glass mens blandingen er varm, med ½ tomme ledig plass øverst.|Sett på lokk og varmebehandle i kokende vannbad.",
+  "Half-pint/pint: 10/15/20 minutter ved høyde 0–1000 / 1001–6000 / over 6000 fot. Les hele oppskriften i kilden før tilberedning; ikke endre blandingsforholdene. Kontroller at lokkene er tette."
+ ],
+ "corn-relish": [
+  "Syltet maisrelish",
+  "10 amerikanske cups maiskorn, 2½ cups av hver: rød paprika, grønn paprika og selleri, 1¼ cup løk, 1¾ cup sukker, 5 cups eddik (5 %), 2½ ss syltesalt, 2½ ts sellerifrø, 2½ ss sennepspulver, 1¼ ts gurkemeie.",
+  "Kok maiskolbene i 5 minutter, avkjøl og skjær av maiskornene.|La hakkede grønnsaker unntatt mais småkoke med eddik, sukker, salt og sellerifrø i 5 minutter.|Bland sennep og gurkemeie med ½ cup av den varme blandingen, hell tilbake sammen med maisen og la småkoke i 5 minutter.|Fyll mens blandingen er varm, la det være ½ tomme ledig plass øverst.|Sett på lokk og varmebehandle i kokende vannbad.",
+  "Half-pint/pint: 15/20/25 minutter ved høyde 0–1000 / 1001–6000 / over 6000 fot. Les hele oppskriften i kilden før tilberedning; ikke endre blandingsforholdene. Kontroller at lokkene er tette."
+ ],
+ "sweet-green-tomatoes": [
+  "Sursøte grønne tomater",
+  "10–11 lb grønne tomater (16 amerikanske cups hakkede), 2 cups hakket løk, ¼ cup syltesalt, 3 cups brunt sukker, 4 cups eddik (5 %), 1 ss av hver: sennepsfrø, allehånde, sellerifrø og nellik.",
+  "Hakk tomater og løk; tilsett salt, la stå i 4–6 timer og la renne av.|Løs opp sukkeret i eddiken, tilsett krydderposen og grønnsakene; tilsett ved behov bare nok vann til å dekke.|La småkoke i 30 minutter til tomatene er halvgjennomsiktige; fjern krydderet.|Fyll med varme tomater og lake, la det være ½ tomme ledig plass øverst.|Sett på lokk og varmebehandle i kokende vannbad.",
+  "Pint: 10/15/20; quart: 15/20/25 minutter ved høyde 0–1000 / 1001–6000 / over 6000 fot. Les hele oppskriften i kilden før tilberedning; ikke endre blandingsforholdene. Kontroller at lokkene er tette."
+ ],
+ "crock-garlic-dill": [
+  "Fermenterte agurker med hvitløk og dill",
+  "Til en beholder på 1 amerikansk gallon: 4 lb agurker, 8 cups vann, ½ cup syltesalt, ¼ cup eddik (5 %), 2 ss dillfrø, 2 fedd hvitløk.",
+  "Vask agurkene og skjær 1/16 tomme av blomsterendene.|Legg halvparten av dillen, agurkene og resten av krydderet lagvis.|Løs opp salt i vann og eddik; hell over og press ned med en vekt egnet for mat.|Fermenter ved 21–24 °C i 3–4 uker, og kontroller flere ganger i uken.",
+  "Variant med valgfritt krydder etter kilden. Ikke endre saltlaken. Oppbevar ferdige agurker i kjøleskap; kast dem som er myke, slimete eller lukter vondt."
+ ],
+ "crock-garlic-hot-dill": [
+  "Fermenterte agurker med hvitløk og chili",
+  "Til en beholder på 1 amerikansk gallon: 4 lb agurker, 8 cups vann, ½ cup syltesalt, ¼ cup eddik (5 %), 2 ss dillfrø, 2 fedd hvitløk, 2 tørkede sterke chilier.",
+  "Vask agurkene og skjær 1/16 tomme av blomsterendene.|Legg halvparten av dillen, agurkene og resten av krydderet lagvis.|Løs opp salt i vann og eddik; hell over og press ned med en vekt egnet for mat.|Fermenter ved 21–24 °C i 3–4 uker, og kontroller flere ganger i uken.",
+  "Variant med valgfritt krydder etter kilden. Ikke endre saltlaken. Oppbevar ferdige agurker i kjøleskap; kast dem som er myke, slimete eller lukter vondt."
+ ],
+ "crock-garlic-spiced-dill": [
+  "Fermenterte agurker med hvitløk og krydder",
+  "Til en beholder på 1 amerikansk gallon: 4 lb agurker, 8 cups vann, ½ cup syltesalt, ¼ cup eddik (5 %), 2 ss dillfrø, 2 fedd hvitløk, 2 ts hele syltekrydder.",
+  "Vask agurkene og skjær 1/16 tomme av blomsterendene.|Legg halvparten av dillen, agurkene og resten av krydderet lagvis.|Løs opp salt i vann og eddik; hell over og press ned med en vekt egnet for mat.|Fermenter ved 21–24 °C i 3–4 uker, og kontroller flere ganger i uken.",
+  "Variant med valgfritt krydder etter kilden. Ikke endre saltlaken. Oppbevar ferdige agurker i kjøleskap; kast dem som er myke, slimete eller lukter vondt."
+ ],
+ "crock-hot-spiced-dill": [
+  "Fermenterte agurker med chili og krydder",
+  "Til en beholder på 1 amerikansk gallon: 4 lb agurker, 8 cups vann, ½ cup syltesalt, ¼ cup eddik (5 %), 2 ss dillfrø, 2 tørkede sterke chilier, 2 ts hele syltekrydder.",
+  "Vask agurkene og skjær 1/16 tomme av blomsterendene.|Legg halvparten av dillen, agurkene og resten av krydderet lagvis.|Løs opp salt i vann og eddik; hell over og press ned med en vekt egnet for mat.|Fermenter ved 21–24 °C i 3–4 uker, og kontroller flere ganger i uken.",
+  "Variant med valgfritt krydder etter kilden. Ikke endre saltlaken. Oppbevar ferdige agurker i kjøleskap; kast dem som er myke, slimete eller lukter vondt."
+ ],
+ "crock-full-spice-dill": [
+  "Fermenterte agurker med tre ekstra ingredienser",
+  "Til en beholder på 1 amerikansk gallon: 4 lb agurker, 8 cups vann, ½ cup syltesalt, ¼ cup eddik (5 %), 2 ss dillfrø, 2 fedd hvitløk, 2 tørkede sterke chilier, 2 ts hele syltekrydder.",
+  "Vask agurkene og skjær 1/16 tomme av blomsterendene.|Legg halvparten av dillen, agurkene og resten av krydderet lagvis.|Løs opp salt i vann og eddik; hell over og press ned med en vekt egnet for mat.|Fermenter ved 21–24 °C i 3–4 uker, og kontroller flere ganger i uken.",
+  "Variant med valgfritt krydder etter kilden. Ikke endre saltlaken. Oppbevar ferdige agurker i kjøleskap; kast dem som er myke, slimete eller lukter vondt."
+ ],
+ "fermented-cabbage-fennel": [
+  "Fermentert kål med fennikel",
+  "2 kg hodekål, 270 g fennikel; 3 amerikanske ss syltesalt, gjærlås, vekt og pH-måler.",
+  "Vask ingrediensene og finsnitt.|Masser med salt til væsken frigjøres; pakk tett i en ren beholder egnet for mat.|Bruk en vekt slik at alt dekkes av saltlake, tilsett ved behov 2 % saltlake. Sett på gjærlås og hold 20–22 °C.|Kontroller pH og at alt er dekket; normalt 3–4 uker. Når boblene opphører og pH ≤4,6, sett i kjøleskap.",
+  "Tilpasning av en generell metode, ikke uavhengig validert; bruk en validert oppskrift fra kilden. Ikke hermetiser for oppbevaring ved romtemperatur; oppbevar ved høyst 4 °C. Kast bedervede porsjoner."
+ ],
+ "fermented-cabbage-daikon": [
+  "Fermentert kål med daikon",
+  "2 kg hodekål, 270 g daikon; 3 amerikanske ss syltesalt, gjærlås, vekt og pH-måler.",
+  "Vask ingrediensene og finsnitt.|Masser med salt til væsken frigjøres; pakk tett i en ren beholder egnet for mat.|Bruk en vekt slik at alt dekkes av saltlake, tilsett ved behov 2 % saltlake. Sett på gjærlås og hold 20–22 °C.|Kontroller pH og at alt er dekket; normalt 3–4 uker. Når boblene opphører og pH ≤4,6, sett i kjøleskap.",
+  "Tilpasning av en generell metode, ikke uavhengig validert; bruk en validert oppskrift fra kilden. Ikke hermetiser for oppbevaring ved romtemperatur; oppbevar ved høyst 4 °C. Kast bedervede porsjoner."
+ ],
+ "fermented-carrot-beet": [
+  "Fermenterte gulrøtter med rødbete",
+  "1,8 kg gulrøtter, 470 g rødbeter; 3 amerikanske ss syltesalt, gjærlås, vekt og pH-måler.",
+  "Vask ingrediensene og finsnitt.|Masser med salt til væsken frigjøres; pakk tett i en ren beholder egnet for mat.|Bruk en vekt slik at alt dekkes av saltlake, tilsett ved behov 2 % saltlake. Sett på gjærlås og hold 20–22 °C.|Kontroller pH og at alt er dekket; normalt 3–4 uker. Når boblene opphører og pH ≤4,6, sett i kjøleskap.",
+  "Tilpasning av en generell metode, ikke uavhengig validert; bruk en validert oppskrift fra kilden. Ikke hermetiser for oppbevaring ved romtemperatur; oppbevar ved høyst 4 °C. Kast bedervede porsjoner."
+ ],
+ "fermented-red-cabbage-apple": [
+  "Fermentert rødkål med eple",
+  "2 kg rødkål, 270 g eple uten kjernehus; 3 amerikanske ss syltesalt, gjærlås, vekt og pH-måler.",
+  "Vask ingrediensene og finsnitt.|Masser med salt til væsken frigjøres; pakk tett i en ren beholder egnet for mat.|Bruk en vekt slik at alt dekkes av saltlake, tilsett ved behov 2 % saltlake. Sett på gjærlås og hold 20–22 °C.|Kontroller pH og at alt er dekket; normalt 3–4 uker. Når boblene opphører og pH ≤4,6, sett i kjøleskap.",
+  "Tilpasning av en generell metode, ikke uavhengig validert; bruk en validert oppskrift fra kilden. Ikke hermetiser for oppbevaring ved romtemperatur; oppbevar ved høyst 4 °C. Kast bedervede porsjoner."
+ ],
+ "pomegranate-juice-wine": [
+  "Vin av granateplejuice",
+  "4 L pasteurisert granateplejuice uten konserveringsmidler; vingjær og gjærnæring etter anvisningene; sukker etter avlesningen på hydrometeret.",
+  "Desinfiser utstyret; mål egenvekt og syreinnhold, og juster etter kilden.|Tilsett gjær og gjærnæring, og sett på gjærlås.|Følg egenvekt og egnet temperatur for gjæren; stikk om fra bunnfallet etter kilden.|Når gjæringen er bekreftet avsluttet, stikk om fra bunnfallet og lagre til væsken klarner.",
+  "Kun for voksne. Tilpasning av en generell metode, ikke uavhengig validert. Tapp på flasker først når gjæringen er bekreftet avsluttet; lukk aldri lufttett under aktiv gjæring."
+ ],
+ "quince-juice-wine": [
+  "Vin av kvedejuice",
+  "4 L pasteurisert kvedejuice uten konserveringsmidler; vingjær og gjærnæring etter anvisningene; sukker etter avlesningen på hydrometeret.",
+  "Desinfiser utstyret; mål egenvekt og syreinnhold, og juster etter kilden.|Tilsett gjær og gjærnæring, og sett på gjærlås.|Følg egenvekt og egnet temperatur for gjæren; stikk om fra bunnfallet etter kilden.|Når gjæringen er bekreftet avsluttet, stikk om fra bunnfallet og lagre til væsken klarner.",
+  "Kun for voksne. Tilpasning av en generell metode, ikke uavhengig validert. Tapp på flasker først når gjæringen er bekreftet avsluttet; lukk aldri lufttett under aktiv gjæring."
+ ],
+ "mulberry-juice-wine": [
+  "Vin av morbærjuice",
+  "4 L pasteurisert morbærjuice uten konserveringsmidler; vingjær og gjærnæring etter anvisningene; sukker etter avlesningen på hydrometeret.",
+  "Desinfiser utstyret; mål egenvekt og syreinnhold, og juster etter kilden.|Tilsett gjær og gjærnæring, og sett på gjærlås.|Følg egenvekt og egnet temperatur for gjæren; stikk om fra bunnfallet etter kilden.|Når gjæringen er bekreftet avsluttet, stikk om fra bunnfallet og lagre til væsken klarner.",
+  "Kun for voksne. Tilpasning av en generell metode, ikke uavhengig validert. Tapp på flasker først når gjæringen er bekreftet avsluttet; lukk aldri lufttett under aktiv gjæring."
+ ],
+ "milk-kefir": [
+  "Hjemmelaget melkekefir",
+  "2 amerikanske cups pasteurisert melk (ikke UHT), 2 ss aktive melkekefirkorn.",
+  "Vask hendene og desinfiser utstyret.|Bland kefirkorn med melk i et rent glass og dekk med et rent klede.|Oppbevar mørkt ved 18–29 °C i 18–24 timer; kontroller pH 4,0–4,5.|Sil over i en ren beholder og sett straks kjølig.",
+  "Oppbevar i kjøleskap ved høyst 4 °C; drikk innen 3 dager. Kast hvis ønsket syreinnhold ikke nås innen 24 timer eller det oppstår mugg."
+ ],
+ "kvass-mint-serving": [
+  "Brødkvass med mynte",
+  "250 ml ferdig brødkvass, 3 mynteblader, 10 ml sitronsaft.",
+  "Klargjør ekstra ingredienser og vask ferske råvarer.|Bland med ferdig, avkjølt drikk.|Server straks; ingen ny fermentering.",
+  "Serveringsoppskrift, ikke for fremstilling av startkultur. Ikke lukk lufttett for å danne kullsyre; kan inneholde alkohol. Oppbevar i kjøleskap ved høyst 4 °C i høyst 24 timer."
+ ],
+ "kefir-berry-serving": [
+  "Kefir med ville bær",
+  "250 ml ferdig kefir, 50 g vaskede ville bær.",
+  "Klargjør ekstra ingredienser og vask ferske råvarer.|Bland med ferdig, avkjølt drikk.|Server straks; ingen ny fermentering.",
+  "Serveringsoppskrift, ikke for fremstilling av startkultur. Ikke lukk lufttett for å danne kullsyre; kan inneholde alkohol. Oppbevar i kjøleskap ved høyst 4 °C i høyst 24 timer."
+ ],
+ "kombucha-lemon-serving": [
+  "Sitronkombucha",
+  "250 ml ferdig kombucha, 10 ml sitronsaft, 2 mynteblader.",
+  "Klargjør ekstra ingredienser og vask ferske råvarer.|Bland med ferdig, avkjølt drikk.|Server straks; ingen ny fermentering.",
+  "Serveringsoppskrift, ikke for fremstilling av startkultur. Ikke lukk lufttett for å danne kullsyre; kan inneholde alkohol. Oppbevar i kjøleskap ved høyst 4 °C i høyst 24 timer."
  ]
 };
