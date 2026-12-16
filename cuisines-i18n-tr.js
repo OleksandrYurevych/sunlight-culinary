@@ -1,4 +1,4 @@
-/* Turkish translation: 600/1000; not yet enabled in the UI. */
+/* Turkish translation: 720/1000; not yet enabled in the UI. */
 window.SUNLIGHT_CUISINES_TR={
   "labels": [
     "Dünya mutfakları",
@@ -3612,6 +3612,726 @@ window.SUNLIGHT_CUISINES_TR={
       "name": "Tourtière – Kanada etli turtası",
       "ingredients": "turta hamuru, domuz kıyması, soğan, patates, baharatlar",
       "preparation": "Kıymayı soğan ve patatesle 71 °C'ye ulaşana kadar pişirin, hamurun içine kapatıp tamamen pişene kadar fırınlayın."
+    },
+    "600": {
+      "source": "CA:Butter tarts",
+      "name": "Butter tarts – tereyağlı tartöletler",
+      "ingredients": "hamur, tereyağı, esmer şeker, yumurta",
+      "preparation": "Hamurla kaplanmış kalıpları tereyağı, şeker ve yumurta karışımıyla doldurun; iç harç 71 °C'ye ulaşana kadar fırınlayın."
+    },
+    "601": {
+      "source": "CA:Split pea soup",
+      "name": "Kırık bezelye çorbası",
+      "ingredients": "ikiye bölünmüş bezelye, havuç, soğan, pişmiş jambon",
+      "preparation": "Bezelye ve sebzeleri yumuşayana kadar haşlayın, jambonu ekleyip iyice ısıtın."
+    },
+    "602": {
+      "source": "CA:Maple baked beans",
+      "name": "Akçaağaç şuruplu fırın fasulyesi",
+      "ingredients": "haşlanmış küçük kuru fasulye, akçaağaç şurubu, soğan, hardal",
+      "preparation": "Fasulyeyi soğan, şurup ve hardalla karıştırıp üzeri kapalı olarak fokurdayana kadar fırınlayın."
+    },
+    "603": {
+      "source": "CU:Ropa vieja",
+      "name": "Ropa vieja – didiklenmiş dana eti",
+      "ingredients": "dana eti, domates, biber, soğan, kimyon",
+      "preparation": "Dana etini yumuşayana kadar pişirin, didikleyip domates, biber ve soğanla pişirin."
+    },
+    "604": {
+      "source": "CU:Picadillo",
+      "name": "Küba usulü picadillo",
+      "ingredients": "dana kıyması, domates, soğan, zeytin, kuru üzüm",
+      "preparation": "Kıymayı 71 °C'ye ulaşana kadar pişirin, domates, soğan, zeytin ve kuru üzümü ekleyip kısık ateşte pişirin."
+    },
+    "605": {
+      "source": "CU:Tostones",
+      "name": "Tostones – kızarmış yeşil muz",
+      "ingredients": "yeşil pişirmelik muz, sıvı yağ, tuz",
+      "preparation": "Soyulmuş muz parçalarını yumuşayana kadar kızartın, yassılaştırıp çıtırlaşana kadar tekrar kızartın."
+    },
+    "606": {
+      "source": "CU:Flan cubano",
+      "name": "Küba usulü flan",
+      "ingredients": "yumurta, yoğunlaştırılmış süt, süt, şeker",
+      "preparation": "Yumurta ve süt karışımını kalıptaki karamelin üzerine dökün, benmari usulü iç sıcaklık 71 °C'ye ulaşana kadar fırınlayıp hızla soğutun."
+    },
+    "607": {
+      "source": "JM:Jerk chicken",
+      "name": "Jamaika usulü jerk tavuk",
+      "ingredients": "tavuk, yenibahar, kekik, acı biber, taze soğan",
+      "preparation": "Tavuğu baharatlarla buzdolabında marine edin, iç sıcaklığı 74 °C'ye ulaşana kadar fırında veya ızgarada pişirin."
+    },
+    "608": {
+      "source": "JM:Jamaican beef patty",
+      "name": "Jamaika dana etli böreği",
+      "ingredients": "hamur, dana kıyması, soğan, köri baharatları",
+      "preparation": "Kıymayı baharatlarla 71 °C'ye ulaşana kadar pişirin, hamur dairelerini doldurup tamamen pişene kadar fırınlayın."
+    },
+    "609": {
+      "source": "JM:Festival",
+      "name": "Festival – Jamaika lokması",
+      "ingredients": "un, mısır irmiği, şeker, kabartma tozu, su",
+      "preparation": "Hamuru hazırlayıp küçük uzun parçalar şekillendirin, içleri tamamen pişene kadar kızartın."
+    },
+    "610": {
+      "source": "JM:Callaloo-style greens",
+      "name": "Callaloo usulü sebzeler",
+      "ingredients": "ıspanak, domates, soğan, kekik",
+      "preparation": "Yıkanmış ıspanağı soğan, domates ve kekikle yumuşayana kadar pişirin. Ispanaklı uyarlamadır."
+    },
+    "611": {
+      "source": "DO:Sancocho dominicano",
+      "name": "Dominik usulü sancocho",
+      "ingredients": "tavuk, dana eti, bal kabağı, pişirmelik muz, patates",
+      "preparation": "Dana etini yumuşayana kadar pişirin, tavuk ve sebzeleri ekleyin. Tavuk 74 °C'ye ulaşana ve sebzeler yumuşayana kadar pişirin."
+    },
+    "612": {
+      "source": "DO:Habichuelas guisadas",
+      "name": "Habichuelas guisadas – fasulye yemeği",
+      "ingredients": "haşlanmış fasulye, domates, soğan, sarımsak, kekik",
+      "preparation": "Haşlanmış fasulyeyi kavrulmuş soğan, sarımsak, kekik ve domatesle koyulaşana kadar pişirin."
+    },
+    "613": {
+      "source": "DO:Pollo guisado",
+      "name": "Pollo guisado – tavuk yahnisi",
+      "ingredients": "tavuk, domates, biber, soğan, kekik",
+      "preparation": "Tavuğu kızartın, sebzeleri ekleyip et 74 °C'ye ulaşana kadar pişirin."
+    },
+    "614": {
+      "source": "DO:Habichuelas con dulce",
+      "name": "Habichuelas con dulce – tatlı fasulye",
+      "ingredients": "haşlanmış kırmızı fasulye, süt, Hindistan cevizi sütü, şeker, tarçın",
+      "preparation": "Haşlanmış fasulyeyi sütle ezin, Hindistan cevizi sütü, şeker ve tarçınla kremsi olana kadar pişirin."
+    },
+    "615": {
+      "source": "CR:Olla de carne",
+      "name": "Olla de carne – dana eti yahnisi",
+      "ingredients": "dana eti, mısır, patates, havuç, bal kabağı",
+      "preparation": "Dana etini yumuşayana kadar pişirin, sebzeleri ekleyip onlar da yumuşayana kadar pişirin."
+    },
+    "616": {
+      "source": "CR:Chorreadas",
+      "name": "Chorreadas – mısır krepleri",
+      "ingredients": "taze mısır, un, süt, sıvı yağ",
+      "preparation": "Mısırı un ve sütle blenderdan geçirin ve küçük krepleri tamamen pişirin."
+    },
+    "617": {
+      "source": "CR:Picadillo de chayote",
+      "name": "Chayote picadillo – sebzeli kıyma",
+      "ingredients": "çayot, soğan, dana kıyması, sarımsak",
+      "preparation": "Kıymayı 71 °C'ye ulaşana kadar pişirin, soyulmuş ve küp doğranmış çayot ile soğanı ekleyip yumuşayana kadar pişirin."
+    },
+    "618": {
+      "source": "CR:Arroz con pollo",
+      "name": "Tavuklu pilav",
+      "ingredients": "pirinç, tavuk, havuç, biber, bezelye",
+      "preparation": "Tavuğu 74 °C'ye ulaşana kadar pişirip didikleyin. Tavuk suyunda pişirilmiş pirinç ve sebzelerle karıştırın."
+    },
+    "619": {
+      "source": "CL:Pastel de choclo",
+      "name": "Pastel de choclo – mısırlı fırın yemeği",
+      "ingredients": "mısır, süt, dana kıyması, soğan",
+      "preparation": "Kıymayı soğanla 71 °C'ye ulaşana kadar pişirin, pişmiş mısır püresiyle kaplayıp iyice ısınıp kızarana kadar fırınlayın."
+    },
+    "620": {
+      "source": "CL:Cazuela de ave",
+      "name": "Cazuela de ave – tavuk çorbası",
+      "ingredients": "tavuk, patates, bal kabağı, mısır, pirinç",
+      "preparation": "Tavuğu sebze ve pirinçle bütün malzemeler yumuşayana ve tavuk 74 °C'ye ulaşana kadar pişirin."
+    },
+    "621": {
+      "source": "CL:Sopaipillas",
+      "name": "Sopaipillas – bal kabaklı kızarmış hamur",
+      "ingredients": "un, pişmiş bal kabağı, tereyağı, sıvı yağ",
+      "preparation": "Bal kabağını unla yoğurun, yuvarlaklar kesip tamamen pişene kadar kızartın."
+    },
+    "622": {
+      "source": "CL:Leche asada",
+      "name": "Leche asada – fırında süt tatlısı",
+      "ingredients": "süt, yumurta, şeker, vanilya",
+      "preparation": "Malzemeleri çırpıp kalıpta iç sıcaklık 71 °C'ye ulaşana kadar fırınlayın; hızla soğutun."
+    },
+    "623": {
+      "source": "EC:Locro de papa",
+      "name": "Locro de papa – patates çorbası",
+      "ingredients": "patates, süt, soğan, peynir, annatto",
+      "preparation": "Patatesleri soğan ve annatoyla haşlayıp kısmen ezin, süt ve peynir ekleyip iyice ısıtın."
+    },
+    "624": {
+      "source": "EC:Encebollado",
+      "name": "Encebollado – ton balığı çorbası",
+      "ingredients": "ton balığı, hazır soyulmuş yenilebilir manyok, domates, soğan, misket limonu",
+      "preparation": "İşlenmiş manyoku ambalaj talimatlarına göre hazırlayın. Ton balığını domatesli suda 63 °C'ye ulaşana kadar pişirin, manyoku ekleyip soğan ve misket limonuyla tamamlayın."
+    },
+    "625": {
+      "source": "EC:Bolón de verde",
+      "name": "Bolón de verde – peynirli yeşil muz topları",
+      "ingredients": "yeşil pişirmelik muz, peynir, sıvı yağ",
+      "preparation": "Soyulmuş muzları yumuşayana kadar pişirip peynirle ezin, toplar şekillendirip içleri iyice ısınana kadar kızartın."
+    },
+    "626": {
+      "source": "EC:Arroz con menestra",
+      "name": "Arroz con menestra – mercimekli pilav",
+      "ingredients": "pirinç, mercimek, domates, soğan, kimyon",
+      "preparation": "Mercimeği sebzelerle yumuşayana kadar pişirin ve haşlanmış pirinçle servis edin."
+    },
+    "627": {
+      "source": "BO:Silpancho",
+      "name": "Silpancho",
+      "ingredients": "dana biftek, galeta unu, pirinç, patates, yumurta",
+      "preparation": "Bütün bifteği galeta ununa bulayın, iç sıcaklığı 63 °C'ye ulaşana kadar pişirip üç dakika dinlendirin. Pilav, haşlanmış patates ve tamamen pişmiş yumurtayla servis edin."
+    },
+    "628": {
+      "source": "BO:Salteñas-inspired pastry",
+      "name": "Salteñas usulü börek",
+      "ingredients": "hamur, dana kıyması, patates, bezelye, soğan",
+      "preparation": "Etli sebzeli harcı 71 °C'ye ulaşana kadar pişirip hızla soğutun, hamuru doldurup tamamen pişene kadar fırınlayın."
+    },
+    "629": {
+      "source": "BO:Majadito",
+      "name": "Majadito",
+      "ingredients": "pirinç, pişmiş dana eti, soğan, domates, yumurta",
+      "preparation": "Pirinci domates ve soğanla pişirin, didiklenmiş pişmiş dana eti ekleyip iyice ısıtın. Pişmiş yumurtayla servis edin."
+    },
+    "630": {
+      "source": "BO:Humintas al horno",
+      "name": "Fırında humintas",
+      "ingredients": "taze mısır, peynir, tereyağı, anason",
+      "preparation": "Mısırı ezip peynir, tereyağı ve anasonla karıştırın, küçük kalıplarda katılaşana kadar fırınlayın."
+    },
+    "631": {
+      "source": "PY:Chipa",
+      "name": "Chipa – peynirli halkalar",
+      "ingredients": "hazır yenilebilir manyok nişastası, peynir, yumurta, tereyağı",
+      "preparation": "Hamuru karıştırın, halkalar şekillendirip tamamen pişene kadar fırınlayın."
+    },
+    "632": {
+      "source": "PY:Mbejú",
+      "name": "Mbejú – manyoklu peynir ekmeği",
+      "ingredients": "hazır yenilebilir manyok nişastası, peynir, tereyağı, süt",
+      "preparation": "Taneli bir hamur hazırlayın, tavaya bastırarak yayın ve iki tarafını tamamen pişirin."
+    },
+    "633": {
+      "source": "PY:Bori bori",
+      "name": "Bori bori – mısır toplu tavuk çorbası",
+      "ingredients": "tavuk, tavuk suyu, mısır irmiği, peynir, sebzeler",
+      "preparation": "Tavuk ve sebzeleri etin iç sıcaklığı 74 °C olana kadar pişirin, küçük mısır ve peynir toplarını ekleyip tamamen pişirin."
+    },
+    "634": {
+      "source": "PY:Chipa guasu",
+      "name": "Chipa guasu – mısırlı fırın yemeği",
+      "ingredients": "taze mısır, süt, peynir, yumurta, soğan",
+      "preparation": "Mısırı sütle ezin, kavrulmuş soğan, peynir ve yumurta ekleyin, ortası 71 °C'ye ulaşana kadar fırınlayın."
+    },
+    "635": {
+      "source": "AU:Lamingtons",
+      "name": "Lamington – Avustralya kekleri",
+      "ingredients": "pandispanya, kakao, pudra şekeri, rendelenmiş Hindistan cevizi",
+      "preparation": "Pişmiş pandispanyayı küp kesin, kakaolu kaplamaya batırıp rendelenmiş Hindistan cevizine bulayın."
+    },
+    "636": {
+      "source": "AU:Australian meat pie",
+      "name": "Avustralya etli turtası",
+      "ingredients": "hamur, dana kıyması, soğan, et sosu",
+      "preparation": "Kıymayı soğan ve sosla 71 °C'ye ulaşana kadar pişirin, hamuru doldurup tamamen pişene kadar fırınlayın."
+    },
+    "637": {
+      "source": "AU:ANZAC biscuits",
+      "name": "ANZAC kurabiyesi",
+      "ingredients": "yulaf ezmesi, un, rendelenmiş Hindistan cevizi, altın şurup, tereyağı",
+      "preparation": "Kuru malzemeleri eritilmiş tereyağı ve şurupla karıştırın, kurabiyeler şekillendirip tamamen pişene kadar fırınlayın."
+    },
+    "638": {
+      "source": "AU:Pumpkin soup",
+      "name": "Bal kabağı çorbası",
+      "ingredients": "bal kabağı, soğan, et veya sebze suyu, krema",
+      "preparation": "Bal kabağı ve soğanı et veya sebze suyunda yumuşayana kadar pişirin, blenderdan geçirip krema ekleyin ve iyice ısıtın."
+    },
+    "639": {
+      "source": "NZ:Hāngī-inspired oven meal",
+      "name": "Hāngī usulü fırın yemeği",
+      "ingredients": "tavuk, tatlı patates, bal kabağı, lahana",
+      "preparation": "Tavuk ve sebzeleri üzeri kapalı fırın kabında sebzeler yumuşayana ve tavuk 74 °C'ye ulaşana kadar pişirin. Fırın uyarlamasıdır."
+    },
+    "640": {
+      "source": "NZ:Pavlova",
+      "name": "Pavlova",
+      "ingredients": "yumurta akı, şeker, mısır nişastası, krema, meyve",
+      "preparation": "Pastörize yumurta akını şekerle çırpın, bezeyi katılaşana kadar fırınlayıp soğutun, çırpılmış krema ve yıkanmış meyveyle süsleyin."
+    },
+    "641": {
+      "source": "NZ:Afghan biscuits",
+      "name": "Afghan kurabiyesi",
+      "ingredients": "un, tereyağı, kakao, mısır gevreği, çikolata",
+      "preparation": "Hamuru mısır gevreğiyle karıştırın, küçük kurabiyeleri pişirip soğutun, çikolatalı kaplamayla süsleyin."
+    },
+    "642": {
+      "source": "NZ:Māori fry bread",
+      "name": "Maori kızarmış ekmeği",
+      "ingredients": "un, ekmek mayası, su, tuz, sıvı yağ",
+      "preparation": "Hamuru mayalandırın, küçük parçalar şekillendirip içleri tamamen pişene kadar kızartın."
+    },
+    "643": {
+      "source": "FJ:Fish lolo",
+      "name": "Fish lolo – Hindistan cevizli balık",
+      "ingredients": "balık, Hindistan cevizi sütü, soğan, domates",
+      "preparation": "Balığı sebzeler ve Hindistan cevizi sütüyle iç sıcaklığı 63 °C'ye ulaşana kadar pişirin."
+    },
+    "644": {
+      "source": "FJ:Fijian chicken curry",
+      "name": "Fiji tavuk körisi",
+      "ingredients": "tavuk, patates, soğan, sarımsak, köri baharatları",
+      "preparation": "Tavuk ve patatesleri baharatlarla patatesler yumuşayana ve et 74 °C'ye ulaşana kadar pişirin."
+    },
+    "645": {
+      "source": "FJ:Vakalolo-inspired coconut pudding",
+      "name": "Vakalolo usulü Hindistan cevizli puding",
+      "ingredients": "hazır yenilebilir manyok unu, Hindistan cevizi sütü, şeker",
+      "preparation": "Ticari olarak işlenmiş manyok ununu ambalaj talimatlarına göre Hindistan cevizi sütü ve şekerle tamamen pişirin. Uyarlanmış tariftir."
+    },
+    "646": {
+      "source": "FJ:Lovo-inspired roasted vegetables",
+      "name": "Lovo usulü fırın sebzeleri",
+      "ingredients": "tatlı patates, bal kabağı, pişirmelik muz, Hindistan cevizi sütü",
+      "preparation": "Soyulmuş sebzeleri Hindistan cevizi sütüyle kapaklı fırın kabında yumuşayana kadar pişirin. Fırın uyarlamasıdır."
+    },
+    "647": {
+      "source": "WS:Pani popo",
+      "name": "Pani popo – Hindistan cevizli çörekler",
+      "ingredients": "un, ekmek mayası, su, Hindistan cevizi sütü, şeker",
+      "preparation": "Mayalı hamurdan çörekler şekillendirin, etrafına şekerli Hindistan cevizi sütü döküp tamamen pişene kadar fırınlayın."
+    },
+    "648": {
+      "source": "WS:Fa'alifu fa'i",
+      "name": "Fa'alifu fa'i – Hindistan cevizli muz",
+      "ingredients": "yeşil pişirmelik muz, Hindistan cevizi sütü, soğan",
+      "preparation": "Soyulmuş muzları yumuşayana kadar haşlayıp süzün, Hindistan cevizi sütü ve soğanla pişirin."
+    },
+    "649": {
+      "source": "WS:Koko alaisa",
+      "name": "Koko alaisa – kakaolu pirinç",
+      "ingredients": "pirinç, kakao, Hindistan cevizi sütü, şeker",
+      "preparation": "Pirinci yumuşayana kadar pişirin, kakao, Hindistan cevizi sütü ve şeker ekleyip kremsi olana kadar pişirin."
+    },
+    "650": {
+      "source": "WS:Palusami-inspired spinach",
+      "name": "Palusami usulü ıspanak",
+      "ingredients": "ıspanak, Hindistan cevizi kreması, soğan",
+      "preparation": "Yıkanmış ıspanak ve soğanı Hindistan cevizi kremasıyla kapaklı fırın kabında yumuşayana kadar pişirin. Ispanaklı uyarlamadır."
+    },
+    "651": {
+      "source": "TO:Lu pulu-inspired beef",
+      "name": "Lu pulu usulü dana eti",
+      "ingredients": "pişmiş konserve dana eti, ıspanak, Hindistan cevizi sütü, soğan",
+      "preparation": "Pişmiş et, yıkanmış ıspanak ve soğanı Hindistan cevizi sütüyle tamamen ısınana kadar fırınlayın. Ispanaklı uyarlamadır."
+    },
+    "652": {
+      "source": "TO:'Otai",
+      "name": "'Ōtai – karpuz içeceği",
+      "ingredients": "karpuz, Hindistan cevizi sütü, misket limonu",
+      "preparation": "Karpuzun kabuğunu kesmeden önce yıkayın, içini soğuk Hindistan cevizi sütü ve misket limonuyla ezin, hemen servis edin."
+    },
+    "653": {
+      "source": "TO:Topai",
+      "name": "Topai – Hindistan cevizli hamur topları",
+      "ingredients": "un, su, kabartma tozu, Hindistan cevizi sütü",
+      "preparation": "Hamuru hazırlayın, küçük topları tamamen pişene kadar haşlayın ve sıcak Hindistan cevizi sütüyle servis edin."
+    },
+    "654": {
+      "source": "TO:Faikakai mei",
+      "name": "Faikakai mei – tatlı ekmek ağacı meyvesi",
+      "ingredients": "yenilebilir ekmek ağacı meyvesi, Hindistan cevizi sütü, şeker",
+      "preparation": "Meyveyi soyup çekirdeklerini çıkarın, yumuşayana kadar haşlayın ve hafif ateşte pişirilmiş Hindistan cevizi sütlü şeker sosuyla servis edin."
+    },
+    "655": {
+      "source": "PG:Kaukau with coconut",
+      "name": "Hindistan cevizli kaukau",
+      "ingredients": "tatlı patates, Hindistan cevizi sütü, tuz",
+      "preparation": "Soyulmuş tatlı patatesi Hindistan cevizi sütünde yumuşayana kadar pişirin."
+    },
+    "656": {
+      "source": "PG:Saksak-inspired dumplings",
+      "name": "Saksak usulü hamur topları",
+      "ingredients": "hazır sago nişastası, muz, Hindistan cevizi sütü",
+      "preparation": "Ezilmiş muzu sago nişastasıyla karıştırın, küçük porsiyonları buharda tamamen pişirin ve sıcak Hindistan cevizi sütüyle servis edin."
+    },
+    "657": {
+      "source": "PG:Coconut fish stew",
+      "name": "Hindistan cevizli balık yahnisi",
+      "ingredients": "balık, Hindistan cevizi sütü, domates, soğan",
+      "preparation": "Sebzeleri Hindistan cevizi sütünde pişirin, balığı ekleyip iç sıcaklığı 63 °C'ye ulaşana kadar pişirin."
+    },
+    "658": {
+      "source": "PG:Pumpkin and greens",
+      "name": "Yeşillikli bal kabağı",
+      "ingredients": "bal kabağı, ıspanak, Hindistan cevizi sütü",
+      "preparation": "Bal kabağını yumuşayana kadar pişirin, yıkanmış ıspanak ve Hindistan cevizi sütü ekleyip tamamen pişirin."
+    },
+    "659": {
+      "source": "VU:Tuluk-inspired parcels",
+      "name": "Tuluk usulü dolgulu bohçalar",
+      "ingredients": "hazır yenilebilir manyok unu, dana kıyması, soğan, Hindistan cevizi sütü",
+      "preparation": "Manyok hamurunu ambalaj talimatlarına göre hazırlayın, pişmiş dana eti ve soğanla doldurun. Hamur pişene ve iç harç 74 °C'ye ulaşana kadar buharda pişirin."
+    },
+    "660": {
+      "source": "VU:Simboro-inspired rolls",
+      "name": "Simboro usulü rulolar",
+      "ingredients": "tatlı patates, lahana yaprakları, Hindistan cevizi sütü",
+      "preparation": "Rendelenmiş tatlı patatesi kısa süre haşlanmış lahana yapraklarına sarıp Hindistan cevizi sütünde yumuşayana kadar pişirin."
+    },
+    "661": {
+      "source": "VU:Island fish parcels",
+      "name": "Ada usulü balık bohçaları",
+      "ingredients": "balık, Hindistan cevizi sütü, misket limonu, gıdaya uygun muz yaprakları",
+      "preparation": "Balığı Hindistan cevizi sütüyle temiz yapraklara sarın, iç sıcaklığı 63 °C'ye ulaşana kadar buharda pişirip misket limonu ekleyin."
+    },
+    "662": {
+      "source": "VU:Breadfruit with coconut",
+      "name": "Hindistan cevizli ekmek ağacı meyvesi",
+      "ingredients": "yenilebilir ekmek ağacı meyvesi, Hindistan cevizi sütü, tuz",
+      "preparation": "Meyveyi soyup çekirdeklerini çıkarın, yumuşayana kadar haşlayın, Hindistan cevizi sütünü ekleyip ısıtın."
+    },
+    "663": {
+      "source": "SB:Coconut sweet potato mash",
+      "name": "Hindistan cevizli tatlı patates püresi",
+      "ingredients": "tatlı patates, Hindistan cevizi kreması, tuz",
+      "preparation": "Soyulmuş tatlı patatesi haşlayın, Hindistan cevizi kremasıyla ezip iyice ısıtın."
+    },
+    "664": {
+      "source": "SB:Baked plantains",
+      "name": "Fırında muz",
+      "ingredients": "olgun pişirmelik muz, Hindistan cevizi sütü",
+      "preparation": "Muzları soyup dilimleyin ve Hindistan cevizi sütüyle yumuşayana kadar fırınlayın."
+    },
+    "665": {
+      "source": "SB:Tuna and pumpkin soup",
+      "name": "Ton balıklı bal kabağı çorbası",
+      "ingredients": "ton balığı, bal kabağı, soğan, Hindistan cevizi sütü",
+      "preparation": "Bal kabağı ve soğanı yumuşayana kadar pişirin, ton balığı ve Hindistan cevizi sütünü ekleyip balık 63 °C'ye ulaşana kadar pişirin."
+    },
+    "666": {
+      "source": "SB:Island greens with coconut",
+      "name": "Ada usulü Hindistan cevizli sebzeler",
+      "ingredients": "ıspanak, soğan, Hindistan cevizi sütü",
+      "preparation": "Yıkanmış ıspanak ve soğanı Hindistan cevizi sütünde yumuşayana kadar pişirin."
+    },
+    "667": {
+      "source": "BN:Nasi katok",
+      "name": "Nasi katok – tavuklu pilav",
+      "ingredients": "pirinç, tavuk, acı biber, soğan",
+      "preparation": "Pirinci haşlayın, tavuğu iç sıcaklığı 74 °C'ye ulaşana kadar kızartın veya fırınlayın ve pişmiş biberli soğan sosuyla servis edin."
+    },
+    "668": {
+      "source": "BN:Kelupis",
+      "name": "Kelupis – yaprakta pirinç",
+      "ingredients": "yapışkan pirinç, Hindistan cevizi sütü, gıdaya uygun muz yaprağı",
+      "preparation": "Islatılmış pirinci Hindistan cevizi sütüyle temiz yapraklara sarın ve yumuşayana kadar buharda pişirin."
+    },
+    "669": {
+      "source": "BN:Pulut panggang",
+      "name": "Pulut panggang – dolgulu yapışkan pirinç",
+      "ingredients": "yapışkan pirinç, pişmiş karides, Hindistan cevizi, muz yaprakları",
+      "preparation": "Pişmiş pirinci pişmiş karides ve Hindistan ceviziyle doldurun, gıdaya uygun temiz yapraklara sarıp tamamı iyice ısınana kadar fırınlayın."
+    },
+    "670": {
+      "source": "BN:Kuih cincin",
+      "name": "Kuih cincin – pirinç halkaları",
+      "ingredients": "pirinç unu, palm şekeri, su, sıvı yağ",
+      "preparation": "Unu çözünmüş şekerle karıştırın, küçük halkalar şekillendirip tamamen pişene kadar kızartın."
+    },
+    "671": {
+      "source": "TL:Ikan sabuko-inspired fish",
+      "name": "Ikan sabuko usulü balık",
+      "ingredients": "balık, demirhindi, acı biber, sarımsak",
+      "preparation": "Balığı demirhindi ve baharatlarla tatlandırıp iç sıcaklığı 63 °C'ye ulaşana kadar ızgarada pişirin."
+    },
+    "672": {
+      "source": "TL:Feijoada",
+      "name": "Timor usulü feijoada",
+      "ingredients": "haşlanmış fasulye, domuz eti, domates, soğan",
+      "preparation": "Eti sebzelerle yumuşayıp iyice pişene kadar pişirin, fasulyeyi ekleyip iyice ısıtın."
+    },
+    "673": {
+      "source": "TL:Bibinka-inspired coconut cake",
+      "name": "Bibinka usulü Hindistan cevizli kek",
+      "ingredients": "pirinç unu, Hindistan cevizi sütü, yumurta, şeker",
+      "preparation": "Hamuru çırpıp tamamen katılaşana ve ortası 71 °C'ye ulaşana kadar fırınlayın."
+    },
+    "674": {
+      "source": "TL:Corn and pumpkin soup",
+      "name": "Mısırlı bal kabağı çorbası",
+      "ingredients": "mısır, bal kabağı, soğan, et veya sebze suyu",
+      "preparation": "Sebzeleri et veya sebze suyunda yumuşayana kadar pişirin."
+    },
+    "675": {
+      "source": "BT:Kewa datshi",
+      "name": "Kewa datshi – peynirli patates",
+      "ingredients": "patates, peynir, acı biber, tereyağı",
+      "preparation": "Patates dilimlerini acı biberle yumuşayana kadar pişirin, pastörize peynir ekleyip erimesini sağlayın."
+    },
+    "676": {
+      "source": "BT:Shamu datshi",
+      "name": "Shamu datshi – peynirli mantar",
+      "ingredients": "kültür mantarı, peynir, acı biber, soğan",
+      "preparation": "Mantarı soğan ve acı biberle tamamen pişirin, peyniri ekleyip eritin."
+    },
+    "677": {
+      "source": "BT:Jasha maru",
+      "name": "Jasha maru – baharatlı tavuk",
+      "ingredients": "tavuk, zencefil, domates, sarımsak, acı biber",
+      "preparation": "Küp doğranmış tavuğu sebze ve baharatlarla et 74 °C'ye ulaşana kadar pişirin."
+    },
+    "678": {
+      "source": "BT:Hoentay-inspired dumplings",
+      "name": "Hoentay usulü mantı",
+      "ingredients": "karabuğday unu, şalgam yaprakları, peynir, soğan",
+      "preparation": "Karabuğday hamurunu pişmiş yenilebilir yapraklı sebzeler ve peynirle doldurup buharda tamamen pişirin."
+    },
+    "679": {
+      "source": "MV:Garudhiya",
+      "name": "Garudhiya – ton balığı suyu",
+      "ingredients": "ton balığı, su, tuz, misket limonu, soğan",
+      "preparation": "Ton balığını iç sıcaklığı 63 °C'ye ulaşana kadar haşlayın ve balık suyunu misket limonu ve soğanla servis edin."
+    },
+    "680": {
+      "source": "MV:Mas riha",
+      "name": "Mas riha – ton balığı körisi",
+      "ingredients": "ton balığı, Hindistan cevizi sütü, köri baharatları, soğan",
+      "preparation": "Soğan ve baharatları Hindistan cevizi sütünde pişirin, ton balığını ekleyip 63 °C'ye ulaşana kadar pişirin."
+    },
+    "681": {
+      "source": "MV:Bajiya",
+      "name": "Bajiya – ton balıklı börek",
+      "ingredients": "hamur, pişmiş ton balığı, soğan, köri baharatları",
+      "preparation": "Hamuru pişmiş ton balığı ve soğanla doldurun, kapatıp tamamen pişene kadar kızartın."
+    },
+    "682": {
+      "source": "MV:Saagu bondibai",
+      "name": "Saagu bondibai – sago pudingi",
+      "ingredients": "gıda sınıfı sago, Hindistan cevizi sütü, şeker, kakule",
+      "preparation": "Sagoyu talimatlara göre şeffaflaşana kadar pişirin, Hindistan cevizi sütü ve baharatları ekleyip koyulaşana kadar pişirin."
+    },
+    "683": {
+      "source": "AF:Kabuli palaw",
+      "name": "Kabuli palaw – Afgan kuzu etli pilavı",
+      "ingredients": "pirinç, kuzu eti, havuç, kuru üzüm, kimyon",
+      "preparation": "Kuzu etini yumuşayana kadar pişirin, pirinci et suyunda pişirip kavrulmuş havuç ve kuru üzümle tamamlayın."
+    },
+    "684": {
+      "source": "AF:Bolani",
+      "name": "Bolani – Afgan dolgulu ekmeği",
+      "ingredients": "un, su, patates, taze soğan",
+      "preparation": "İnce hamuru ezilmiş haşlanmış patates ve taze soğanla doldurup katlayın, tavada tamamen pişirin."
+    },
+    "685": {
+      "source": "AF:Ashak",
+      "name": "Ashak – pırasalı mantı",
+      "ingredients": "mantı hamuru, pırasa, yoğurt, dana kıyması",
+      "preparation": "Pırasa dolgulu mantıları tamamen haşlayın, yoğurt ve 71 °C'ye ulaşana kadar pişirilmiş kıyma sosuyla servis edin."
+    },
+    "686": {
+      "source": "AF:Firni",
+      "name": "Firni – pirinç kreması",
+      "ingredients": "süt, pirinç unu, şeker, kakule",
+      "preparation": "Pirinç ununu süte ekleyip koyulaşana ve tamamen pişene kadar pişirin, hızla soğutun."
+    },
+    "687": {
+      "source": "TM:Palaw",
+      "name": "Palaw – Türkmen kuzu etli pilavı",
+      "ingredients": "pirinç, kuzu eti, havuç, soğan",
+      "preparation": "Kuzu eti ve sebzeleri yumuşayana kadar pişirin, pirinç ve suyu ekleyip pirinç yumuşayana kadar pişirin."
+    },
+    "688": {
+      "source": "TM:Ichlekli",
+      "name": "Ichlekli – etli börek",
+      "ingredients": "un, kuzu kıyması, soğan, su",
+      "preparation": "Baharatlı kıymayı ince hamura sarın ve iç harç 71 °C'ye ulaşana kadar fırınlayın."
+    },
+    "689": {
+      "source": "TM:Gutap with greens",
+      "name": "Yeşillikli gutap",
+      "ingredients": "un, su, ıspanak, soğan",
+      "preparation": "İnce hamuru pişmiş ıspanak ve soğanla doldurup katlayın, tavada tamamen pişirin."
+    },
+    "690": {
+      "source": "TM:Pishme",
+      "name": "Pishme – Türkmen kızarmış hamuru",
+      "ingredients": "un, ekmek mayası, süt, sıvı yağ",
+      "preparation": "Hamuru mayalandırın, küçük parçalar kesip içleri tamamen pişene kadar kızartın."
+    },
+    "691": {
+      "source": "KP:Onban-inspired rice soup",
+      "name": "Onban usulü pirinç çorbası",
+      "ingredients": "pirinç, tavuk, mantar, tavuk suyu",
+      "preparation": "Tavuğu suyunda 74 °C'ye ulaşana kadar pişirin, pişmiş mantarları ekleyip pirincin üzerinde servis edin."
+    },
+    "692": {
+      "source": "KP:Nokdujeon",
+      "name": "Nokdujeon – maş fasulyesi mücveri",
+      "ingredients": "maş fasulyesi, soğan, kimchi, sıvı yağ",
+      "preparation": "Fasulyeleri buzdolabında ıslatıp ezin, sebzelerle karıştırıp mücverleri tamamen pişirin."
+    },
+    "693": {
+      "source": "KP:Dubu bap-inspired tofu rice",
+      "name": "Dubu bap usulü tofulu pilav",
+      "ingredients": "sert tofu, pirinç, acı biber, taze soğan",
+      "preparation": "Tofu ceplerini iyice ısınana kadar kızartın, yeni pişmiş pirinçle doldurup acı biber ve taze soğanla tatlandırın."
+    },
+    "694": {
+      "source": "KP:Songpyeon-inspired rice cakes",
+      "name": "Songpyeon usulü pirinç kekleri",
+      "ingredients": "pirinç unu, su, susam, şeker",
+      "preparation": "Pirinç hamurunu susam ve şekerle doldurup kapatın ve buharda tamamen pişirin."
+    },
+    "695": {
+      "source": "BY:Machanka",
+      "name": "Machanka – Belarus domuz eti yahnisi",
+      "ingredients": "domuz eti, soğan, un, ekşi krema",
+      "preparation": "Eti yumuşayıp iyice pişene kadar pişirin, sosu un ve ekşi kremayla koyulaştırıp tamamen pişirin."
+    },
+    "696": {
+      "source": "BY:Kartofelnaya babka",
+      "name": "Kartofelnaya babka – patates güveci",
+      "ingredients": "patates, soğan, yumurta, pişmiş domuz pastırması",
+      "preparation": "Rendelenmiş patatesi soğan, yumurta ve pastırmayla karıştırıp patatesler yumuşayana ve ortası 71 °C'ye ulaşana kadar fırınlayın."
+    },
+    "697": {
+      "source": "BY:Kolduny",
+      "name": "Kolduny – dolgulu patates mücveri",
+      "ingredients": "patates, domuz kıyması, soğan, nişasta",
+      "preparation": "Baharatlanmış kıymayı rendelenmiş patates hamuruna sarıp iç harç 71 °C'ye ulaşana kadar hafif ateşte pişirin."
+    },
+    "698": {
+      "source": "BY:Krambambula-inspired spiced tea",
+      "name": "Krambambula usulü baharatlı çay",
+      "ingredients": "çay, bal, tarçın, karanfil",
+      "preparation": "Çayı baharatlarla demleyin, süzüp bal ekleyin. Alkolsüz uyarlamadır."
+    },
+    "699": {
+      "source": "RU:Shchi",
+      "name": "Şçi – Rus lahana çorbası",
+      "ingredients": "lahana, patates, havuç, soğan, et veya sebze suyu",
+      "preparation": "Doğranmış sebzeleri et veya sebze suyunda yumuşayana kadar pişirin."
+    },
+    "700": {
+      "source": "RU:Pelmeni",
+      "name": "Pelmeni – Rus mantısı",
+      "ingredients": "un, su, dana ve domuz kıyması, soğan",
+      "preparation": "Hamur dairelerini etle doldurup kapatın, iç harç 71 °C'ye ulaşana kadar haşlayın."
+    },
+    "701": {
+      "source": "RU:Blini",
+      "name": "Blini – Rus krepleri",
+      "ingredients": "un, süt, yumurta, tereyağı",
+      "preparation": "Hamuru çırpın, ince kreplerin iki tarafını tamamen pişirin."
+    },
+    "702": {
+      "source": "RU:Rassolnik",
+      "name": "Rassolnik – salatalık turşusu çorbası",
+      "ingredients": "arpa, patates, salatalık turşusu, havuç, et veya sebze suyu",
+      "preparation": "Arpa ve sebzeleri yumuşayana kadar pişirin, turşuyu ekleyip iyice ısıtın."
+    },
+    "703": {
+      "source": "AD:Escudella",
+      "name": "Escudella",
+      "ingredients": "dana eti, tavuk, haşlanmış nohut, patates, lahana",
+      "preparation": "Dana etini yumuşayana kadar pişirin, tavuk ve sebzeleri ekleyin, tavuk 74 °C'ye ulaşana kadar pişirin. Nohudu ekleyip ısıtın."
+    },
+    "704": {
+      "source": "AD:Trout with almonds",
+      "name": "Bademli alabalık",
+      "ingredients": "alabalık, badem, limon, tereyağı",
+      "preparation": "Alabalığı iç sıcaklığı 63 °C'ye ulaşana kadar pişirip kavrulmuş badem ve limonla servis edin."
+    },
+    "705": {
+      "source": "AD:Canelons",
+      "name": "Cannelloni – dolgulu makarna",
+      "ingredients": "boru makarna, pişmiş kıyma, süt, un, peynir",
+      "preparation": "Makarnayı pişmiş kıymayla doldurup sütlü peynirli sosla kaplayın, makarna yumuşayana ve iç harç 74 °C'ye ulaşana kadar fırınlayın."
+    },
+    "706": {
+      "source": "AD:Coca with apple",
+      "name": "Elmalı coca",
+      "ingredients": "un, ekmek mayası, sıvı yağ, elma, şeker",
+      "preparation": "Mayalı hamuru açın, elma dilimleri ve şekerle kaplayıp tamamen pişene kadar fırınlayın."
+    },
+    "707": {
+      "source": "MC:Socca",
+      "name": "Socca – nohut unlu yassı ekmek",
+      "ingredients": "nohut unu, su, zeytinyağı, tuz",
+      "preparation": "Hamuru hazırlayıp ince tabaka hâlinde yayın, yüksek sıcaklıkta tamamen pişip çıtırlaşana kadar fırınlayın."
+    },
+    "708": {
+      "source": "MC:Pissaladière",
+      "name": "Pissaladière – soğanlı tart",
+      "ingredients": "ekmek hamuru, soğan, ançüez, zeytin",
+      "preparation": "Hamurun üzerini kavrulmuş soğan, tüketime hazır ançüez ve zeytinle kaplayıp tamamen pişene kadar fırınlayın."
+    },
+    "709": {
+      "source": "MC:Fougasse monégasque-inspired bread",
+      "name": "Monako usulü fougasse ekmeği",
+      "ingredients": "un, ekmek mayası, şeker, anason, portakal çiçeği suyu",
+      "preparation": "Tatlı hamuru gıdaya uygun portakal çiçeği suyuyla yoğurun, mayalandırıp tamamen pişene kadar fırınlayın."
+    },
+    "710": {
+      "source": "MC:Mediterranean stuffed vegetables",
+      "name": "Akdeniz usulü sebze dolması",
+      "ingredients": "kabak, domates, dana kıyması, soğan, yeşillikler",
+      "preparation": "Sebzelerin içini oyun, baharatlı kıymayla doldurun ve iç harç 71 °C'ye ulaşana kadar fırınlayın."
+    },
+    "711": {
+      "source": "SM:Torta tre monti-inspired wafers",
+      "name": "Torta tre monti usulü gofret",
+      "ingredients": "gofret yaprakları, fındık kreması, çikolata",
+      "preparation": "Hazır gofretleri fındık kremasıyla kat kat dizin ve kenarlarını eritilmiş çikolatayla kaplayın."
+    },
+    "712": {
+      "source": "SM:Passatelli in broth",
+      "name": "Et suyunda passatelli",
+      "ingredients": "galeta unu, parmesan, yumurta, et veya sebze suyu",
+      "preparation": "Galeta unu, peynir ve yumurtayı karıştırın, kısa şeritler hâlinde sıkıp et veya sebze suyunda tamamen pişirin."
+    },
+    "713": {
+      "source": "SM:Strozzapreti with tomato",
+      "name": "Domatesli strozzapreti",
+      "ingredients": "un, su, domates, sarımsak, zeytinyağı",
+      "preparation": "Hamur şeritlerini burarak şekillendirin, tamamen haşlayıp koyulaştırılmış domates sosuyla servis edin."
+    },
+    "714": {
+      "source": "SM:Bustrengo-inspired cake",
+      "name": "Bustrengo usulü kek",
+      "ingredients": "mısır irmiği, un, süt, elma, kuru üzüm, yumurta",
+      "preparation": "Hamuru meyvelerle karıştırın, ortası 71 °C'ye ulaşana ve tamamen pişene kadar fırınlayın."
+    },
+    "715": {
+      "source": "UA:Deruny",
+      "name": "Deruny – Ukrayna patates mücveri",
+      "ingredients": "patates, soğan, yumurta, un, sıvı yağ",
+      "preparation": "Patates ve soğanı rendeleyin, fazla suyunu süzüp yumurta ve unla karıştırın. Küçük mücverlerin iki tarafını tamamen pişirin."
+    },
+    "716": {
+      "source": "UA:Kapusniak",
+      "name": "Kapusniak – lahana turşusu çorbası",
+      "ingredients": "lahana turşusu, patates, darı, soğan, havuç, et veya sebze suyu",
+      "preparation": "Patates ve yıkanmış darıyı et veya sebze suyunda pişirin, kavrulmuş sebzeler ve lahana turşusunu ekleyip yumuşayana kadar pişirin."
+    },
+    "717": {
+      "source": "MD:Colțunași with cheese",
+      "name": "Peynirli colțunași",
+      "ingredients": "un, su, yumurta, taze peynir, tuz",
+      "preparation": "Hamuru yoğurup ince açın, daireleri peynirle doldurup kapatın. Hamur tamamen pişene kadar haşlayın."
+    },
+    "718": {
+      "source": "GE:Ajapsandali",
+      "name": "Ajapsandali – Gürcü sebze yemeği",
+      "ingredients": "patlıcan, biber, domates, soğan, sarımsak, fesleğen",
+      "preparation": "Küp doğranmış sebzeleri ayrı ayrı kavurun, domates ve sarımsakla karıştırıp yumuşayana kadar pişirin ve fesleğen ekleyin."
+    },
+    "719": {
+      "source": "AM:Gata",
+      "name": "Gata – Ermeni tatlısı",
+      "ingredients": "un, tereyağı, şeker, yoğurt, yumurta",
+      "preparation": "Yumuşak yoğurtlu hamur hazırlayın, ufalanmış tereyağı, un ve şeker karışımıyla doldurup kapatın. 180 °C'de kızarıp tamamen pişene kadar fırınlayın."
     }
   }
 };
