@@ -1,4 +1,4 @@
-/* Partial translation: 400/1000. Not enabled until complete. */
+/* Partial translation: 500/1000. Not enabled until complete. */
 window.SUNLIGHT_CUISINES_FR={
   "labels": [
     "Cuisines du monde",
@@ -2412,6 +2412,606 @@ window.SUNLIGHT_CUISINES_FR={
       "name": "Waterzooi de poulet",
       "ingredients": "poulet, poireau, carotte, crème, bouillon",
       "preparation": "Faire mijoter le poulet et les légumes dans le bouillon jusqu’à 74 °C à cœur pour le poulet ; ajouter la crème."
+    },
+    "400": {
+      "source": "BE:Liège waffles",
+      "name": "Gaufres de Liège",
+      "ingredients": "farine, levure boulangère, œufs, beurre, sucre perlé",
+      "preparation": "Préparer une pâte levée enrichie, incorporer le sucre perlé et cuire au gaufrier."
+    },
+    "401": {
+      "source": "BE:Chicons au gratin",
+      "name": "Chicons au gratin",
+      "ingredients": "endives, jambon cuit, lait, farine, fromage",
+      "preparation": "Cuire les endives jusqu’à tendreté, les entourer de jambon, napper de sauce au fromage et faire gratiner."
+    },
+    "402": {
+      "source": "BE:Moules-frites",
+      "name": "Moules-frites",
+      "ingredients": "moules fraîches, céleri, oignon, pommes de terre",
+      "preparation": "Cuire les moules nettoyées à la vapeur avec les légumes jusqu’à ouverture et cuisson complète ; jeter celles restées fermées et servir avec les frites."
+    },
+    "403": {
+      "source": "LU:Bouneschlupp",
+      "name": "Bouneschlupp – soupe de haricots verts",
+      "ingredients": "haricots verts, pommes de terre, oignon, bouillon",
+      "preparation": "Faire mijoter les légumes coupés dans le bouillon jusqu’à tendreté."
+    },
+    "404": {
+      "source": "LU:Quetschentaart",
+      "name": "Quetschentaart – tarte aux prunes",
+      "ingredients": "farine, beurre, sucre, prunes",
+      "preparation": "Foncer un moule de pâte, répartir les prunes dénoyautées et cuire à 180 °C jusqu’à cuisson complète."
+    },
+    "405": {
+      "source": "LU:Kniddelen",
+      "name": "Kniddelen – quenelles luxembourgeoises",
+      "ingredients": "farine, œufs, lait, beurre",
+      "preparation": "Plonger de petites cuillerées de pâte épaisse dans l’eau bouillante, cuire complètement puis mélanger au beurre."
+    },
+    "406": {
+      "source": "LU:Rieslingspaschtéit-inspired pastry",
+      "name": "Feuilleté façon Rieslingspaschtéit",
+      "ingredients": "pâte, porc haché, oignon, herbes",
+      "preparation": "Garnir la pâte de porc assaisonné et cuire jusqu’à 71 °C à cœur. Variante simplifiée sans vin ni gelée."
+    },
+    "407": {
+      "source": "IS:Kjötsúpa",
+      "name": "Kjötsúpa – soupe islandaise à l’agneau",
+      "ingredients": "agneau, pommes de terre, carottes, rutabaga",
+      "preparation": "Faire mijoter l’agneau jusqu’à tendreté, ajouter les légumes et poursuivre jusqu’à cuisson complète."
+    },
+    "408": {
+      "source": "IS:Pönnukökur",
+      "name": "Pönnukökur – crêpes islandaises",
+      "ingredients": "farine, lait, œufs, beurre",
+      "preparation": "Fouetter la pâte et cuire de fines crêpes des deux côtés."
+    },
+    "409": {
+      "source": "IS:Skyr with berries",
+      "name": "Skyr aux baies",
+      "ingredients": "skyr, baies lavées, flocons d’avoine",
+      "preparation": "Mélanger le skyr froid avec les baies et les flocons, servir immédiatement."
+    },
+    "410": {
+      "source": "IS:Rúgbrauð-inspired oven bread",
+      "name": "Pain au four façon Rúgbrauð",
+      "ingredients": "farine de seigle, farine de blé, babeurre, sirop, bicarbonate",
+      "preparation": "Préparer une pâte épaisse et cuire à basse température dans un moule couvert adapté au four jusqu’à cuisson complète. Variante au four."
+    },
+    "411": {
+      "source": "EE:Kama with kefir",
+      "name": "Kama au kéfir",
+      "ingredients": "farine de kama prête à consommer, kéfir, baies",
+      "preparation": "Mélanger la farine de kama du commerce au kéfir froid et ajouter les baies lavées."
+    },
+    "412": {
+      "source": "EE:Mulgikapsad",
+      "name": "Mulgikapsad – choucroute à l’orge",
+      "ingredients": "choucroute, orge perlé, porc, oignon",
+      "preparation": "Faire mijoter le porc, la choucroute et l’orge jusqu’à cuisson complète de la viande et tendreté des céréales."
+    },
+    "413": {
+      "source": "EE:Kohuke-inspired curd dessert",
+      "name": "Dessert au fromage blanc façon Kohuke",
+      "ingredients": "fromage blanc, sucre, chocolat",
+      "preparation": "Mélanger le fromage blanc pasteurisé et le sucre, façonner, refroidir puis enrober de chocolat fondu ; conserver au réfrigérateur."
+    },
+    "414": {
+      "source": "EE:Kartulisalat",
+      "name": "Kartulisalat – salade estonienne de pommes de terre",
+      "ingredients": "pommes de terre, carottes, petits pois, cornichons, mayonnaise",
+      "preparation": "Cuire les légumes, refroidir rapidement, couper en dés et mélanger aux cornichons et à la mayonnaise du commerce ; réfrigérer."
+    },
+    "415": {
+      "source": "LV:Sklandrausis",
+      "name": "Sklandrausis – tartelettes de seigle",
+      "ingredients": "farine de seigle, pommes de terre, carottes, beurre",
+      "preparation": "Former des fonds de pâte de seigle, garnir de purées de pommes de terre et de carottes cuites et enfourner jusqu’à cuisson de la pâte."
+    },
+    "416": {
+      "source": "LV:Rupjmaizes kārtojums",
+      "name": "Rupjmaizes kārtojums – dessert au pain de seigle",
+      "ingredients": "miettes de pain de seigle, confiture de baies, crème fouettée",
+      "preparation": "Faire griller les miettes, refroidir, alterner avec la confiture et la crème fouettée, puis réfrigérer."
+    },
+    "417": {
+      "source": "LV:Frikadeļu zupa",
+      "name": "Frikadeļu zupa – soupe aux boulettes",
+      "ingredients": "porc haché, pommes de terre, carottes, oignon, bouillon",
+      "preparation": "Faire mijoter les légumes et les petites boulettes dans le bouillon jusqu’à 71 °C à cœur pour la viande."
+    },
+    "418": {
+      "source": "LV:Biezpiena plācenīši",
+      "name": "Biezpiena plācenīši – galettes de fromage blanc",
+      "ingredients": "fromage blanc, œuf, farine, sucre",
+      "preparation": "Mélanger les ingrédients, former de petites galettes et cuire complètement à la poêle."
+    },
+    "419": {
+      "source": "LT:Cepelinai",
+      "name": "Cepelinai – quenelles lituaniennes de pommes de terre",
+      "ingredients": "pommes de terre, porc haché, oignon, fécule",
+      "preparation": "Mélanger les pommes de terre râpées et pressées aux pommes de terre cuites et à la fécule, enfermer la farce et cuire doucement à l’eau jusqu’à 71 °C à cœur."
+    },
+    "420": {
+      "source": "LT:Kugelis",
+      "name": "Kugelis – gratin de pommes de terre",
+      "ingredients": "pommes de terre, lait, œufs, oignon, lard cuit",
+      "preparation": "Mélanger les pommes de terre râpées, le lait, les œufs, l’oignon et le lard ; enfourner jusqu’à tendreté des pommes de terre et prise des œufs."
+    },
+    "421": {
+      "source": "LT:Kibinai",
+      "name": "Kibinai – chaussons farcis",
+      "ingredients": "farine, beurre, crème aigre, agneau haché, oignon",
+      "preparation": "Garnir les disques de pâte d’agneau assaisonné et d’oignon, fermer et cuire jusqu’à 71 °C au centre."
+    },
+    "422": {
+      "source": "LT:Varškėčiai",
+      "name": "Varškėčiai – galettes de fromage blanc",
+      "ingredients": "fromage blanc, farine, œuf, beurre",
+      "preparation": "Mélanger le fromage blanc, la farine et l’œuf, former des galettes et cuire complètement."
+    },
+    "423": {
+      "source": "SI:Ajdovi žganci",
+      "name": "Ajdovi žganci – bouillie de sarrasin",
+      "ingredients": "farine de sarrasin, eau, sel, beurre",
+      "preparation": "Cuire la farine dans l’eau salée en remuant jusqu’à obtention de miettes bien cuites ; ajouter le beurre."
+    },
+    "424": {
+      "source": "SI:Potica",
+      "name": "Potica – roulé aux noix",
+      "ingredients": "farine, levure boulangère, lait, noix, sucre",
+      "preparation": "Étaler la pâte levée, répartir la garniture aux noix, rouler et cuire complètement au four."
+    },
+    "425": {
+      "source": "SI:Ričet",
+      "name": "Ričet – ragoût d’orge",
+      "ingredients": "orge perlé, haricots cuits, carotte, pomme de terre, oignon",
+      "preparation": "Faire mijoter l’orge avec les légumes jusqu’à tendreté, ajouter les haricots cuits et bien réchauffer."
+    },
+    "426": {
+      "source": "SI:Štruklji with cheese",
+      "name": "Štruklji au fromage",
+      "ingredients": "farine, eau, fromage blanc, œuf",
+      "preparation": "Étaler la garniture de fromage blanc et d’œuf sur la pâte fine, rouler et cuire à la vapeur jusqu’à cuisson de la pâte et 71 °C au centre."
+    },
+    "427": {
+      "source": "BA:Begova čorba",
+      "name": "Begova čorba – soupe de poulet",
+      "ingredients": "poulet, carotte, gombo, bouillon, crème",
+      "preparation": "Faire mijoter le poulet et les légumes jusqu’à 74 °C à cœur pour la viande, effilocher le poulet et ajouter la crème."
+    },
+    "428": {
+      "source": "BA:Kljukuša",
+      "name": "Kljukuša – galette de pommes de terre",
+      "ingredients": "pommes de terre, farine, oignon, huile",
+      "preparation": "Mélanger les pommes de terre râpées, l’oignon et la farine, étaler finement dans un plat huilé et cuire au four."
+    },
+    "429": {
+      "source": "BA:Tufahije",
+      "name": "Tufahije – pommes farcies",
+      "ingredients": "pommes, noix, sucre, eau",
+      "preparation": "Évider les pommes, les cuire doucement jusqu’à tendreté, garnir de noix moulues et servir avec le sirop."
+    },
+    "430": {
+      "source": "BA:Bosanski lonac",
+      "name": "Bosanski lonac – ragoût bosnien",
+      "ingredients": "bœuf, chou, pomme de terre, carotte, oignon",
+      "preparation": "Alterner les couches de viande et de légumes, ajouter de l’eau et mijoter à couvert jusqu’à cuisson complète et tendreté de la viande."
+    },
+    "431": {
+      "source": "ME:Cicvara",
+      "name": "Cicvara",
+      "ingredients": "semoule de maïs, kajmak, fromage, eau",
+      "preparation": "Cuire la semoule dans l’eau, incorporer le kajmak pasteurisé et le fromage jusqu’à épaississement et cuisson complète."
+    },
+    "432": {
+      "source": "ME:Priganice",
+      "name": "Priganice – beignets",
+      "ingredients": "farine, levure boulangère, eau, huile",
+      "preparation": "Laisser lever la pâte souple et faire frire de petites cuillerées jusqu’à cuisson à cœur."
+    },
+    "433": {
+      "source": "ME:Raštan with potatoes",
+      "name": "Raštan aux pommes de terre",
+      "ingredients": "chou cavalier, pommes de terre, oignon, huile d’olive",
+      "preparation": "Faire mijoter le chou lavé avec les pommes de terre et l’oignon jusqu’à tendreté, assaisonner avec l’huile."
+    },
+    "434": {
+      "source": "ME:Riblja čorba",
+      "name": "Riblja čorba – soupe de poisson",
+      "ingredients": "poisson, tomates, oignon, carotte, bouillon",
+      "preparation": "Faire mijoter les légumes dans le bouillon, ajouter le poisson sans arêtes et cuire jusqu’à 63 °C à cœur."
+    },
+    "435": {
+      "source": "MK:Turli tava",
+      "name": "Turli tava – légumes au four",
+      "ingredients": "aubergine, pomme de terre, poivron, tomates, oignon",
+      "preparation": "Cuire les légumes coupés au four avec de l’huile et un peu d’eau jusqu’à tendreté."
+    },
+    "436": {
+      "source": "MK:Pindjur",
+      "name": "Pindjur",
+      "ingredients": "poivron, aubergine, tomates, ail",
+      "preparation": "Rôtir, peler et hacher les légumes, mijoter avec l’ail ; conserver au réfrigérateur, ne pas mettre en conserve."
+    },
+    "437": {
+      "source": "MK:Zelnik",
+      "name": "Zelnik – feuilleté aux poireaux",
+      "ingredients": "pâte filo, poireau, fromage, œuf",
+      "preparation": "Faire fondre le poireau, mélanger avec le fromage et l’œuf, alterner avec les feuilles de filo et cuire jusqu’à 71 °C au centre."
+    },
+    "438": {
+      "source": "MK:Sutlijaš",
+      "name": "Sutlijaš – riz au lait",
+      "ingredients": "riz, lait, sucre, cannelle",
+      "preparation": "Faire mijoter le riz dans le lait jusqu’à tendreté, sucrer et ajouter la cannelle ; refroidir rapidement les restes."
+    },
+    "439": {
+      "source": "AL:Fërgesë",
+      "name": "Fërgesë",
+      "ingredients": "poivrons, tomates, fromage frais, oignon",
+      "preparation": "Faire revenir les légumes, incorporer le fromage pasteurisé et enfourner jusqu’à frémissement."
+    },
+    "440": {
+      "source": "AL:Byrek with spinach",
+      "name": "Byrek aux épinards",
+      "ingredients": "pâte filo, épinards, fromage, œuf",
+      "preparation": "Faire tomber les épinards lavés, mélanger au fromage et à l’œuf, envelopper de filo et cuire jusqu’à 71 °C à cœur."
+    },
+    "441": {
+      "source": "AL:Qofte",
+      "name": "Qofte – boulettes albanaises",
+      "ingredients": "bœuf haché, oignon, chapelure, herbes",
+      "preparation": "Mélanger la viande assaisonnée, former des boulettes aplaties et cuire jusqu’à 71 °C à cœur."
+    },
+    "442": {
+      "source": "AL:Trilece",
+      "name": "Trilece – gâteau aux trois laits",
+      "ingredients": "œufs, farine, sucre, lait, crème, lait concentré",
+      "preparation": "Cuire complètement la génoise, laisser refroidir, imbiber du mélange de laits et réfrigérer."
+    },
+    "443": {
+      "source": "CY:Halloumi with grilled vegetables",
+      "name": "Halloumi aux légumes grillés",
+      "ingredients": "halloumi, courgette, poivron, huile d’olive",
+      "preparation": "Griller les légumes lavés et coupés jusqu’à tendreté et le halloumi jusqu’à coloration dorée."
+    },
+    "444": {
+      "source": "CY:Koupepia",
+      "name": "Koupepia – feuilles de vigne farcies",
+      "ingredients": "feuilles de vigne, porc haché, riz, tomates, citron",
+      "preparation": "Envelopper la viande assaisonnée et le riz cuit dans les feuilles préparées et mijoter jusqu’à 71 °C à cœur."
+    },
+    "445": {
+      "source": "CY:Flaounes",
+      "name": "Flaounes – chaussons chypriotes au fromage",
+      "ingredients": "farine, levure boulangère, fromage, œufs, menthe",
+      "preparation": "Garnir la pâte levée de fromage, d’œufs et de menthe, rabattre les bords et cuire jusqu’à 71 °C au centre."
+    },
+    "446": {
+      "source": "CY:Loukoumades",
+      "name": "Loukoumades – beignets au miel",
+      "ingredients": "farine, levure boulangère, eau, miel",
+      "preparation": "Laisser lever la pâte, frire de petites portions jusqu’à cuisson à cœur et arroser de miel."
+    },
+    "447": {
+      "source": "MT:Bigilla",
+      "name": "Bigilla – purée de fèves",
+      "ingredients": "fèves cuites, ail, persil, huile d’olive",
+      "preparation": "Écraser les fèves cuites avec l’ail, le persil et l’huile ; réfrigérer. Éviter les fèves en cas de déficit en G6PD."
+    },
+    "448": {
+      "source": "MT:Pastizzi",
+      "name": "Pastizzi – feuilletés maltais",
+      "ingredients": "pâte feuilletée, ricotta, œuf",
+      "preparation": "Garnir la pâte de ricotta et d’œuf, fermer et cuire jusqu’à 71 °C au centre."
+    },
+    "449": {
+      "source": "MT:Soppa tal-armla",
+      "name": "Soppa tal-armla – soupe maltaise",
+      "ingredients": "pomme de terre, chou-fleur, carotte, petits pois, fromage",
+      "preparation": "Faire mijoter les légumes jusqu’à tendreté, ajouter le fromage pasteurisé et bien réchauffer."
+    },
+    "450": {
+      "source": "MT:Imqaret",
+      "name": "Imqaret – chaussons aux dattes",
+      "ingredients": "pâte, pâte de dattes, cannelle, zeste d’orange",
+      "preparation": "Garnir la pâte fine de dattes et d’épices, fermer et frire jusqu’à cuisson complète."
+    },
+    "451": {
+      "source": "KZ:Baursak",
+      "name": "Baursak – beignets kazakhs",
+      "ingredients": "farine, levure boulangère, lait, huile",
+      "preparation": "Pétrir la pâte levée, laisser lever, couper en petits morceaux et frire jusqu’à cuisson à cœur."
+    },
+    "452": {
+      "source": "KZ:Shelpek",
+      "name": "Shelpek – galettes kazakhes",
+      "ingredients": "farine, eau, sel, huile",
+      "preparation": "Pétrir la pâte, étaler en disques fins et cuire complètement des deux côtés."
+    },
+    "453": {
+      "source": "KZ:Kuyrdak with beef",
+      "name": "Kuyrdak au bœuf",
+      "ingredients": "bœuf, oignon, pommes de terre, huile",
+      "preparation": "Faire revenir le bœuf, ajouter l’oignon et les pommes de terre et mijoter jusqu’à cuisson complète et tendreté de la viande."
+    },
+    "454": {
+      "source": "KZ:Nauryz kozhe-inspired soup",
+      "name": "Soupe façon Nauryz kozhe",
+      "ingredients": "bœuf, orge, riz, eau, kéfir",
+      "preparation": "Faire mijoter le bœuf et les céréales jusqu’à tendreté, ajouter le kéfir pasteurisé au service. Variante simplifiée."
+    },
+    "455": {
+      "source": "KG:Oromo",
+      "name": "Oromo – roulé à la courge",
+      "ingredients": "farine, eau, courge, oignon, huile",
+      "preparation": "Répartir la courge et l’oignon coupés sur la pâte fine, rouler et cuire complètement à la vapeur."
+    },
+    "456": {
+      "source": "KG:Borsok",
+      "name": "Borsok – beignets kirghiz",
+      "ingredients": "farine, levure boulangère, eau, huile",
+      "preparation": "Laisser lever la pâte, couper en petits carrés et frire jusqu’à cuisson à cœur."
+    },
+    "457": {
+      "source": "KG:Kesme",
+      "name": "Kesme – soupe de nouilles",
+      "ingredients": "nouilles, agneau, carotte, oignon, bouillon",
+      "preparation": "Faire mijoter l’agneau avec les légumes jusqu’à tendreté, ajouter les nouilles et cuire complètement."
+    },
+    "458": {
+      "source": "KG:Manty with pumpkin",
+      "name": "Manty à la courge",
+      "ingredients": "farine, eau, courge, oignon, beurre",
+      "preparation": "Garnir les carrés de pâte fine de courge et d’oignon, fermer et cuire complètement à la vapeur."
+    },
+    "459": {
+      "source": "TJ:Oshi palav",
+      "name": "Oshi palav – pilaf tadjik",
+      "ingredients": "riz, agneau, carotte, oignon, cumin",
+      "preparation": "Faire revenir l’agneau, mijoter avec les légumes jusqu’à tendreté, ajouter le riz et l’eau puis cuire complètement."
+    },
+    "460": {
+      "source": "TJ:Mastoba",
+      "name": "Mastoba – soupe de riz",
+      "ingredients": "riz, bœuf, carotte, tomates, oignon",
+      "preparation": "Faire mijoter le bœuf avec les légumes jusqu’à tendreté, ajouter le riz et cuire jusqu’à ce qu’il soit tendre."
+    },
+    "461": {
+      "source": "TJ:Sambusa with greens",
+      "name": "Sambusa aux légumes verts",
+      "ingredients": "pâte, épinards, oignon, huile",
+      "preparation": "Garnir la pâte d’épinards et d’oignon cuits, fermer et enfourner jusqu’à cuisson de la pâte."
+    },
+    "462": {
+      "source": "TJ:Shirbirinj",
+      "name": "Shirbirinj – riz au lait",
+      "ingredients": "riz, lait, beurre, sucre",
+      "preparation": "Faire mijoter le riz dans le lait jusqu’à tendreté, ajouter le beurre et le sucre ; refroidir rapidement les restes."
+    },
+    "463": {
+      "source": "MN:Buuz",
+      "name": "Buuz – raviolis mongols",
+      "ingredients": "farine, eau, agneau haché, oignon",
+      "preparation": "Garnir les disques de pâte de viande et d’oignon, fermer en plissant et cuire à la vapeur jusqu’à 71 °C à cœur."
+    },
+    "464": {
+      "source": "MN:Khuushuur",
+      "name": "Khuushuur – chaussons frits",
+      "ingredients": "farine, eau, bœuf haché, oignon, huile",
+      "preparation": "Garnir les disques de pâte, fermer et frire jusqu’à 71 °C au cœur de la viande."
+    },
+    "465": {
+      "source": "MN:Banshtai shol",
+      "name": "Banshtai shol – soupe de raviolis",
+      "ingredients": "farine, eau, bœuf haché, oignon, bouillon",
+      "preparation": "Former de petits raviolis à la viande et les faire mijoter dans le bouillon jusqu’à 71 °C au centre."
+    },
+    "466": {
+      "source": "MN:Boortsog",
+      "name": "Boortsog – biscuits frits",
+      "ingredients": "farine, lait, beurre, sucre, huile",
+      "preparation": "Pétrir la pâte, découper de petites formes et frire jusqu’à cuisson complète."
+    },
+    "467": {
+      "source": "NP:Vegetable momo",
+      "name": "Momo aux légumes",
+      "ingredients": "farine, eau, chou, carotte, oignon",
+      "preparation": "Garnir les disques de pâte de légumes revenus, fermer et cuire à la vapeur jusqu’à cuisson de la pâte."
+    },
+    "468": {
+      "source": "NP:Aloo tama",
+      "name": "Aloo tama – pommes de terre au bambou",
+      "ingredients": "pommes de terre, pousses de bambou préparées du commerce, haricots cuits, épices",
+      "preparation": "Faire mijoter les pommes de terre avec les épices, ajouter les haricots cuits et le bambou préparé, puis bien réchauffer."
+    },
+    "469": {
+      "source": "NP:Sel roti",
+      "name": "Sel roti – anneaux de riz frits",
+      "ingredients": "farine de riz, sucre, lait, huile",
+      "preparation": "Préparer une pâte épaisse, verser en petits anneaux dans l’huile chaude et frire jusqu’à cuisson complète."
+    },
+    "470": {
+      "source": "NP:Tarkari",
+      "name": "Tarkari – curry de légumes",
+      "ingredients": "pommes de terre, chou-fleur, petits pois, curcuma, cumin",
+      "preparation": "Faire revenir les épices et mijoter les légumes avec un peu d’eau jusqu’à tendreté."
+    },
+    "471": {
+      "source": "BD:Shorshe maach",
+      "name": "Shorshe maach – poisson à la moutarde",
+      "ingredients": "poisson, pâte de moutarde, curcuma, piment, huile",
+      "preparation": "Faire mijoter le poisson dans la sauce à la moutarde et aux épices jusqu’à 63 °C à cœur."
+    },
+    "472": {
+      "source": "BD:Aloo bhorta",
+      "name": "Aloo bhorta – purée de pommes de terre",
+      "ingredients": "pommes de terre, oignon, piment, huile de moutarde alimentaire",
+      "preparation": "Cuire les pommes de terre et les écraser avec l’oignon haché, le piment et l’huile alimentaire."
+    },
+    "473": {
+      "source": "BD:Dim bhuna",
+      "name": "Dim bhuna – œufs en sauce",
+      "ingredients": "œufs durs, oignon, tomates, curcuma, cumin",
+      "preparation": "Faire mijoter l’oignon, les tomates et les épices en sauce, ajouter les œufs durs écalés et bien réchauffer."
+    },
+    "474": {
+      "source": "BD:Payesh",
+      "name": "Payesh – riz au lait",
+      "ingredients": "riz, lait, sucre, cardamome",
+      "preparation": "Faire mijoter le riz dans le lait jusqu’à consistance crémeuse, ajouter le sucre et la cardamome ; refroidir rapidement pour conserver."
+    },
+    "475": {
+      "source": "LK:Pol sambol",
+      "name": "Pol sambol – condiment à la noix de coco",
+      "ingredients": "noix de coco, oignon, piment, citron vert",
+      "preparation": "Mélanger la noix de coco râpée avec l’oignon finement haché, le piment et le citron vert ; servir frais et réfrigérer les restes."
+    },
+    "476": {
+      "source": "LK:Kottu roti",
+      "name": "Kottu roti",
+      "ingredients": "pain plat, œufs, carotte, poireau, épices à curry",
+      "preparation": "Faire sauter les légumes et les œufs jusqu’à cuisson complète, ajouter le pain plat cuit coupé et les épices, puis bien réchauffer."
+    },
+    "477": {
+      "source": "LK:Kiribath",
+      "name": "Kiribath – riz au lait de coco",
+      "ingredients": "riz, lait de coco, sel",
+      "preparation": "Cuire le riz jusqu’à tendreté, ajouter le lait de coco et mijoter jusqu’à absorption, presser dans un moule et découper."
+    },
+    "478": {
+      "source": "LK:Watalappam",
+      "name": "Watalappam – crème à la noix de coco",
+      "ingredients": "œufs, lait de coco, jaggery, cardamome",
+      "preparation": "Fouetter les œufs avec le lait de coco, le jaggery dissous et la cardamome, cuire à la vapeur jusqu’à 71 °C au centre."
+    },
+    "479": {
+      "source": "MY:Roti canai",
+      "name": "Roti canai – pain plat malaisien",
+      "ingredients": "farine, eau, sel, huile",
+      "preparation": "Pétrir la pâte souple, laisser reposer à couvert, étirer finement avec de l’huile, plier et cuire complètement sur une plaque."
+    },
+    "480": {
+      "source": "MY:Mee goreng mamak",
+      "name": "Mee goreng mamak – nouilles sautées",
+      "ingredients": "nouilles, tofu, œuf, germes de haricots, sauce soja",
+      "preparation": "Faire sauter le tofu, l’œuf et les germes jusqu’à cuisson complète, ajouter les nouilles préparées et la sauce puis bien réchauffer."
+    },
+    "481": {
+      "source": "MY:Ayam masak merah",
+      "name": "Ayam masak merah – poulet en sauce rouge",
+      "ingredients": "poulet, tomates, oignon, piment, gingembre",
+      "preparation": "Faire mijoter le poulet revenu avec les légumes mixés et les épices jusqu’à 74 °C à cœur."
+    },
+    "482": {
+      "source": "MY:Bubur pulut hitam",
+      "name": "Bubur pulut hitam – riz gluant noir",
+      "ingredients": "riz gluant noir, lait de coco, sucre de palme",
+      "preparation": "Faire mijoter le riz trempé jusqu’à tendreté, sucrer et servir avec du lait de coco chaud."
+    },
+    "483": {
+      "source": "SG:Hainanese chicken rice",
+      "name": "Riz au poulet de Hainan",
+      "ingredients": "poulet, riz, gingembre, ail, concombre",
+      "preparation": "Cuire doucement le poulet avec le gingembre et l’ail jusqu’à 74 °C à cœur, cuire le riz dans le bouillon et servir avec le concombre lavé."
+    },
+    "484": {
+      "source": "SG:Char kway teow",
+      "name": "Char kway teow – nouilles de riz sautées",
+      "ingredients": "nouilles de riz plates, œufs, crevettes, germes de haricots, sauce soja",
+      "preparation": "Faire sauter les crevettes, les œufs et les germes jusqu’à cuisson complète, ajouter les nouilles et la sauce puis bien réchauffer."
+    },
+    "485": {
+      "source": "SG:Curry laksa",
+      "name": "Laksa au curry",
+      "ingredients": "nouilles de riz, lait de coco, pâte de laksa, crevettes cuites, tofu",
+      "preparation": "Faire mijoter la pâte avec le lait de coco, ajouter le tofu et les crevettes cuites et bien réchauffer ; servir sur les nouilles préparées."
+    },
+    "486": {
+      "source": "SG:Chwee kueh",
+      "name": "Chwee kueh – gâteaux de riz vapeur",
+      "ingredients": "farine de riz, eau, radis mariné, huile",
+      "preparation": "Cuire la pâte de riz à la vapeur dans de petits moules résistants à la chaleur jusqu’à prise, garnir de radis mariné haché et revenu."
+    },
+    "487": {
+      "source": "KH:Amok-style fish curry",
+      "name": "Curry de poisson façon amok",
+      "ingredients": "poisson, lait de coco, œuf, citronnelle, curcuma",
+      "preparation": "Mixer les aromates avec le lait de coco et l’œuf, mélanger avec le poisson sans arêtes et cuire à la vapeur jusqu’à 71 °C dans toute la préparation."
+    },
+    "488": {
+      "source": "KH:Lok lak",
+      "name": "Lok lak – bœuf sauté",
+      "ingredients": "lamelles de bœuf, ail, sauce soja, citron vert, poivre noir",
+      "preparation": "Faire sauter le bœuf assaisonné jusqu’à cuisson sûre et servir avec une sauce au citron vert et au poivre."
+    },
+    "489": {
+      "source": "KH:Samlor machu",
+      "name": "Samlor machu – soupe acidulée",
+      "ingredients": "poisson, tamarin, ananas, tomates, herbes",
+      "preparation": "Faire mijoter les fruits et légumes avec le tamarin, ajouter le poisson et cuire jusqu’à 63 °C à cœur."
+    },
+    "490": {
+      "source": "KH:Num ansom chek",
+      "name": "Num ansom chek – riz gluant à la banane",
+      "ingredients": "riz gluant, banane, lait de coco, feuilles de bananier",
+      "preparation": "Envelopper le riz trempé, la banane et le lait de coco dans des feuilles de bananier nettoyées et adaptées au contact alimentaire, cuire à la vapeur jusqu’à tendreté complète du riz."
+    },
+    "491": {
+      "source": "LA:Khao niao",
+      "name": "Khao niao – riz gluant",
+      "ingredients": "riz gluant, eau",
+      "preparation": "Faire tremper le riz au réfrigérateur, égoutter et cuire à la vapeur jusqu’à tendreté ; servir chaud."
+    },
+    "492": {
+      "source": "LA:Khao piak sen",
+      "name": "Khao piak sen – soupe de nouilles",
+      "ingredients": "nouilles de riz, poulet, bouillon, gingembre, oignons nouveaux",
+      "preparation": "Faire mijoter le poulet dans le bouillon au gingembre jusqu’à 74 °C à cœur, effilocher la viande, ajouter les nouilles et cuire jusqu’à tendreté."
+    },
+    "493": {
+      "source": "LA:Mok pa",
+      "name": "Mok pa – poisson en papillote",
+      "ingredients": "poisson, aneth, citronnelle, échalote, feuilles de bananier",
+      "preparation": "Assaisonner le poisson avec les aromates hachés, envelopper dans les feuilles nettoyées adaptées au contact alimentaire et cuire à la vapeur jusqu’à 63 °C à cœur."
+    },
+    "494": {
+      "source": "LA:Jeow mak len",
+      "name": "Jeow mak len – sauce aux tomates",
+      "ingredients": "tomates, piment, ail, échalote, citron vert",
+      "preparation": "Rôtir les légumes jusqu’à tendreté, écraser avec le citron vert et assaisonner ; réfrigérer les restes."
+    },
+    "495": {
+      "source": "MM:Mohinga",
+      "name": "Mohinga – soupe birmane de poisson",
+      "ingredients": "poisson, nouilles de riz, citronnelle, oignon, farine de pois chiches",
+      "preparation": "Faire mijoter le poisson avec les aromates jusqu’à cuisson complète, retirer les arêtes, lier le bouillon avec la farine de pois chiches et bien cuire ; servir avec les nouilles."
+    },
+    "496": {
+      "source": "MM:Ohn no khao swè",
+      "name": "Ohn no khao swè – nouilles au lait de coco",
+      "ingredients": "poulet, nouilles de blé, lait de coco, oignon, farine de pois chiches",
+      "preparation": "Faire mijoter le poulet et l’oignon dans le bouillon de coco jusqu’à 74 °C à cœur, incorporer la farine de pois chiches et bien cuire ; servir avec les nouilles."
+    },
+    "497": {
+      "source": "MM:Lahpet thoke",
+      "name": "Lahpet thoke – salade de feuilles de thé",
+      "ingredients": "feuilles de thé fermentées du commerce, chou, tomates, cacahuètes grillées, sésame",
+      "preparation": "Mélanger les feuilles fermentées comestibles préparées avec les légumes lavés et hachés, les cacahuètes grillées et le sésame ; servir frais."
+    },
+    "498": {
+      "source": "MM:Shan noodles",
+      "name": "Nouilles Shan",
+      "ingredients": "nouilles de riz, poulet haché, tomates, ail, cacahuètes",
+      "preparation": "Cuire le poulet haché avec les tomates et l’ail jusqu’à 74 °C, servir sur les nouilles cuites avec les cacahuètes grillées."
+    },
+    "499": {
+      "source": "IR:Ghormeh sabzi",
+      "name": "Ghormeh sabzi – ragoût iranien aux herbes",
+      "ingredients": "bœuf, persil, coriandre, fenugrec, haricots rouges cuits, citron vert séché",
+      "preparation": "Faire revenir les herbes lavées, mijoter le bœuf avec les herbes et le citron vert séché jusqu’à tendreté, ajouter les haricots cuits et bien réchauffer."
     }
   }
 };
