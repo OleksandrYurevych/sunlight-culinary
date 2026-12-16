@@ -3848,5 +3848,225 @@ window.SUNLIGHT_HONEY_LOCALES = {
         "Tiada jumlah tetap sejagat. Madu boleh dikelaskan berdasarkan sumber bunga utama, asal nektar atau embun madu, kawasan, pemprosesan atau tekstur. Ratusan nama berdasarkan bunga dan kawasan digunakan. Satu madu boleh tergolong dalam beberapa kategori serentak."
       ]
     }
+  },
+  "sv": {
+    "ui": [
+      "Honung",
+      "Upptäck honungssorter, bin, konsistenser och säker konsumtion.",
+      "Ge inte honung till barn under 12 månader. Honung innehåller fritt socker: konsumera med måtta.",
+      "Alla",
+      "Sorter",
+      "Konsistens",
+      "Näring och kvalitet",
+      "Bin",
+      "Ladda ned bild",
+      "Dela",
+      "Kopiera",
+      "Kopierat",
+      "Åtgärden kunde inte slutföras",
+      "Källor",
+      "Artiklar på engelska — översättning pågår.",
+      "← Hemgjorda konserver"
+    ],
+    "articles": {
+      "acacia": [
+        "Akaciahonung",
+        "Kommer vanligtvis från robinia (Robinia pseudoacacia), inte från äkta akacior. Den är ljus och mild och förblir ofta flytande längre tack vare sin sockersammansättning. Passar till te, salladsdressingar och lätta desserter."
+      ],
+      "linden": [
+        "Lindhonung",
+        "Bina besöker lindens (Tilia) doftande blommor. Honungen kan vara ljusgul till bärnstensfärgad och ha en karakteristisk örtig doft. Smaken varierar med region och årstid. Passar till drycker och färskost."
+      ],
+      "buckwheat": [
+        "Bovetehonung",
+        "Kommer från bovetets (Fagopyrum esculentum) blommor. Den är vanligtvis mörk med kraftig maltig eller jordig smak. Passar till pepparkakor, marinader och fullkornsbakverk. Färgen i sig bevisar inte renhet."
+      ],
+      "sunflower": [
+        "Solroshonung",
+        "Bina samlar nektar från solrosor (Helianthus annuus). Färsk honung är ofta gyllene och kan kristallisera relativt snabbt till en ljus, fast massa. Detta är en naturlig fysikalisk förändring, inte ett bevis på förfalskning. Bred den på bröd eller rör ned den i gröt."
+      ],
+      "rapeseed": [
+        "Rapshonung",
+        "Kommer från rapsblommor (Brassica napus). Den är vanligtvis ljus och mild och kristalliserar ofta snabbt på grund av förhållandet mellan sockerarterna. Finkristalliserad rapshonung är särskilt lätt att breda ut."
+      ],
+      "clover": [
+        "Klöverhonung",
+        "Klöverarter (Trifolium) ger nektar med vanligtvis mild blommig smak. Färgen och kristalliseringshastigheten beror på blandningen av växter som bina besöker. En mångsidig vardagshonung till yoghurt och bakning."
+      ],
+      "lavender": [
+        "Lavendelhonung",
+        "Kommer huvudsakligen från lavendelns (Lavandula) nektar. Den är ofta aromatisk med blommiga och ibland örtiga toner. Den skiljer sig från honung med tillsatt lavendelarom. Servera till frukt eller mjuka ostar."
+      ],
+      "chestnut": [
+        "Kastanjehonung",
+        "Honung från äkta kastanj (Castanea sativa) har ofta mörk bärnstensfärg och en fyllig, ibland bitter smak. Passar till lagrade ostar. Äkta kastanj är inte samma växt som hästkastanj."
+      ],
+      "heather": [
+        "Ljunghonung",
+        "Ljung (Calluna vulgaris) ger en karakteristisk aromatisk honung som kan ha en geléliknande konsistens. Denna konsistens skiljer sig från vanlig kristallisering. Den distinkta smaken passar till mörkt bröd och ost."
+      ],
+      "manuka": [
+        "Mānukahonung",
+        "Kommer från Leptospermum scoparium i Nya Zeeland, med närbesläktad produktion i Australien. Halten metylglyoxal kan mätas och certifieringssystemen varierar. Mānukahonung av livsmedelskvalitet ersätter inte medicinsk behandling eller sterila medicinska sårprodukter."
+      ],
+      "wildflower": [
+        "Vildblomshonung",
+        "En flerblommig honung från nektar från flera växtarter. Färg, arom och konsistens varierar med det lokala landskapet och årstiden. Ett blomnamn anger det huvudsakliga ursprunget, inte nödvändigtvis en enda växtart."
+      ],
+      "honeydew": [
+        "Honungsdaggshonung",
+        "Bina samlar inte enbart blomnektar utan även sockerhaltiga växtutsöndringar eller utsöndringar från växtätande insekter. Honungsdaggshonung från skog är ofta mörk och mindre utpräglat blommig. Det är en erkänd honungskategori, inte en förfalskad produkt."
+      ],
+      "crystallization": [
+        "Flytande, tjock och kristalliserad honung",
+        "Glukos bildar naturligt kristaller i många honungssorter. Sockerarternas förhållande, fuktighet, temperatur och kristallisationskärnor påverkar hastigheten och konsistensen. Fast honung kan vara äkta. Mjuka upp den försiktigt i ett ljummet vattenbad och undvik överhettning och att vatten kommer in i burken."
+      ],
+      "cream": [
+        "Krämig honung",
+        "Kontrollerad finkristallisering skapar en slät, bredbar konsistens. Ren krämig honung behöver inte innehålla grädde eller mjölkprodukter. Kontrollera ingrediensförteckningen eftersom vissa produkter innehåller tillsatt frukt eller aromämnen."
+      ],
+      "comb": [
+        "Kakhonung",
+        "Honungen säljs i ätbara kakor av bivax. Den kan ätas direkt eller pressas ur cellerna; vaxet kan tuggas och sedan spottas ut. Precis som annan honung får den inte ges till barn under 12 månader."
+      ],
+      "nutrition": [
+        "Näringsvärde och möjliga fördelar",
+        "Honung består huvudsakligen av sockerarter och vatten med små mängder andra föreningar. Den ger energi men räknas som fritt socker och bör konsumeras med måtta. Den kan lindra hosta hos personer över ett år, men botar inte infektioner och ersätter inte behandling."
+      ],
+      "storage": [
+        "Säker förvaring och kvalitet",
+        "Förvara honung i en ren, tättslutande livsmedelsbehållare på en torr plats skyddad från värme och direkt solljus. Använd en ren och torr sked. Ihållande skum, sur lukt eller ovanlig jäsning kan tyda på för mycket fukt eller försämring. Hemmatester med vatten eller eld kan inte tillförlitligt fastställa äkthet."
+      ],
+      "safety": [
+        "Vem bör undvika honung?",
+        "Ge aldrig honung, inte ens tillagad honung, till barn under 12 månader på grund av risken för spädbarnsbotulism. Personer med känd honungsallergi bör undvika den. Personer med diabetes behöver ta hänsyn till kolhydratinnehållet; honung är inte ett sockerfritt alternativ."
+      ],
+      "bees": [
+        "Vilka bin producerar honung?",
+        "Det västliga honungsbiet (Apis mellifera) hålls i stor utsträckning inom jordbruket. Asiatiska honungsbin omfattar Apis cerana, A. dorsata och A. florea. Även gaddlösa bin lagrar honung. Arbetsbin samlar och bearbetar nektar, drottningen lägger ägg och drönarna är hanar. Alla biarter producerar inte honung som kan skördas."
+      ],
+      "nectar": [
+        "Från nektar till honung",
+        "Samlarbin för nektar till kupan. Bina tillsätter enzymer, överför nektar mellan arbetsbina, placerar den i vaxceller och minskar fuktigheten genom avdunstning och ventilation. Mogen honung kan förseglas med vax. Bisamhället använder den som energireserv."
+      ],
+      "pollination": [
+        "Pollinering och binas dans",
+        "Honungsbin överför pollen mellan blommor när de söker föda, vilket främjar många växters fortplantning. Vippdansen kan förmedla information om födans riktning och avstånd. Plantera olika lokala blommor, undvik onödig användning av bekämpningsmedel och skydda både vilda bins livsmiljöer och odlade bisamhällen."
+      ],
+      "varieties": [
+        "Hur många honungssorter finns det?",
+        "Det finns inget universellt fast antal. Honung kan klassificeras efter huvudsakligt blomursprung, nektar- eller honungsdaggsursprung, geografiskt område, bearbetning eller konsistens. Hundratals blom- och regionnamn används. En honung kan tillhöra flera kategorier samtidigt."
+      ]
+    }
+  },
+  "da": {
+    "ui": [
+      "Honning",
+      "Oplev honningtyper, bier, konsistenser og sikkert indtag.",
+      "Giv ikke honning til børn under 12 måneder. Honning indeholder frit sukker: indtag med måde.",
+      "Alle",
+      "Typer",
+      "Konsistens",
+      "Ernæring og kvalitet",
+      "Bier",
+      "Download billede",
+      "Del",
+      "Kopiér",
+      "Kopieret",
+      "Handlingen kunne ikke gennemføres",
+      "Kilder",
+      "Artikler på engelsk — oversættelse er i gang.",
+      "← Hjemmelavede konserves"
+    ],
+    "articles": {
+      "acacia": [
+        "Akaciehonning",
+        "Fremstilles normalt af robinie (Robinia pseudoacacia) snarere end af ægte akacietræer. Den er lys og mild og forbliver ofte flydende i længere tid på grund af sin sukkersammensætning. Velegnet til te, salatdressinger og lette desserter."
+      ],
+      "linden": [
+        "Lindehonning",
+        "Bierne besøger lindens (Tilia) duftende blomster. Honningen kan være lysegul til ravfarvet med en karakteristisk urteagtig aroma. Smagen varierer med region og årstid. Nyd den sammen med drikkevarer og friskost."
+      ],
+      "buckwheat": [
+        "Boghvedehonning",
+        "Stammer fra boghvedens (Fagopyrum esculentum) blomster. Den er typisk mørk med en kraftig maltet eller jordagtig smag. Passer til honningkager, marinader og fuldkornsbagværk. Farven alene beviser ikke renhed."
+      ],
+      "sunflower": [
+        "Solsikkehonning",
+        "Bierne indsamler nektar fra solsikker (Helianthus annuus). Frisk honning er ofte gylden og kan krystallisere forholdsvis hurtigt til en lys, fast masse. Dette er en normal fysisk ændring, ikke et bevis på forfalskning. Smør den på brød eller rør den i grød."
+      ],
+      "rapeseed": [
+        "Rapshonning",
+        "Stammer fra rapsblomster (Brassica napus). Den er normalt lys og mild og krystalliserer ofte hurtigt på grund af forholdet mellem sukkerarterne. Finkrystalliseret rapshonning er særligt velegnet som smørepålæg."
+      ],
+      "clover": [
+        "Kløverhonning",
+        "Kløverarter (Trifolium) giver nektar med en generelt mild blomstersmag. Farve og krystalliseringshastighed afhænger af blandingen af planter, bierne besøger. En alsidig hverdagshonning til yoghurt og bagning."
+      ],
+      "lavender": [
+        "Lavendelhonning",
+        "Stammer hovedsageligt fra lavendelens (Lavandula) nektar. Den er ofte aromatisk med blomsteragtige og undertiden urteagtige noter. Den adskiller sig fra honning tilsat lavendelaroma. Server den med frugt eller bløde oste."
+      ],
+      "chestnut": [
+        "Kastanjehonning",
+        "Honning fra ægte kastanje (Castanea sativa) har ofte en mørk ravfarve og en fyldig, undertiden bitter smag. Passer godt til lagret ost. Ægte kastanje er ikke den samme plante som hestekastanje."
+      ],
+      "heather": [
+        "Lynghonning",
+        "Hedelyng (Calluna vulgaris) giver en karakteristisk aromatisk honning, som kan have geléagtig konsistens. Denne konsistens adskiller sig fra almindelig krystallisering. Den markante smag passer til mørkt brød og ost."
+      ],
+      "manuka": [
+        "Mānukahonning",
+        "Stammer fra Leptospermum scoparium i New Zealand, med beslægtet produktion i Australien. Indholdet af methylglyoxal kan måles, og certificeringssystemerne varierer. Mānukahonning til fødevarer erstatter ikke medicinsk behandling eller sterile medicinske sårprodukter."
+      ],
+      "wildflower": [
+        "Vildblomsthonning",
+        "En flerblomstret honning fremstillet af nektar fra flere plantearter. Farve, aroma og konsistens varierer med det lokale landskab og årstiden. Et blomsternavn angiver den overvejende oprindelse, ikke nødvendigvis én enkelt plante."
+      ],
+      "honeydew": [
+        "Honningdughonning",
+        "Bierne indsamler ikke blot blomsternektar, men også sukkerholdige planteudskillelser eller udskillelser fra planteædende insekter. Honningdughonning fra skove er ofte mørk og mindre blomsteragtig. Det er en anerkendt honningkategori, ikke et forfalsket produkt."
+      ],
+      "crystallization": [
+        "Flydende, tyk og krystalliseret honning",
+        "Glukose danner naturligt krystaller i mange honningtyper. Sukkerforhold, fugtighed, temperatur og krystallisationskerner påvirker hastighed og konsistens. Fast honning kan være ægte. Blødgør den forsigtigt i et lunt vandbad, og undgå overophedning og vand i glasset."
+      ],
+      "cream": [
+        "Cremet honning",
+        "Kontrolleret finkrystallisering skaber en glat konsistens, som er let at smøre. Ren cremet honning behøver ikke indeholde fløde eller mejeriprodukter. Tjek ingredienslisten, da nogle produkter indeholder tilsat frugt eller aroma."
+      ],
+      "comb": [
+        "Tavlehonning",
+        "Honningen sælges i spiselige tavler af bivoks. Den kan spises direkte eller presses ud af cellerne; voksen kan tygges og derefter spyttes ud. Som anden honning må den ikke gives til børn under 12 måneder."
+      ],
+      "nutrition": [
+        "Næringsværdi og mulige fordele",
+        "Honning består hovedsageligt af sukkerarter og vand med små mængder andre forbindelser. Den giver energi, men regnes som frit sukker og bør indtages med måde. Den kan lindre hoste hos personer over et år, men helbreder ikke infektioner og erstatter ikke behandling."
+      ],
+      "storage": [
+        "Sikker opbevaring og kvalitet",
+        "Opbevar honning i en ren, tætsluttende fødevareegnet beholder på et tørt sted væk fra varme og direkte sollys. Brug en ren, tør ske. Vedvarende skum, sur lugt eller usædvanlig gæring kan være tegn på for meget fugt eller fordærvelse. Hjemmetest med vand eller ild kan ikke pålideligt fastslå ægthed."
+      ],
+      "safety": [
+        "Hvem bør undgå honning?",
+        "Giv aldrig honning, heller ikke tilberedt honning, til børn under 12 måneder på grund af risikoen for spædbarnsbotulisme. Personer med kendt honningallergi bør undgå den. Personer med diabetes skal medregne kulhydratindholdet; honning er ikke et sukkerfrit alternativ."
+      ],
+      "bees": [
+        "Hvilke bier producerer honning?",
+        "Den vestlige honningbi (Apis mellifera) holdes i vidt omfang i landbruget. Asiatiske honningbier omfatter Apis cerana, A. dorsata og A. florea. Brodløse bier oplagrer også honning. Arbejderbier samler og bearbejder nektar; dronningen lægger æg, og dronerne er hanner. Ikke alle biarter producerer honning, der kan høstes."
+      ],
+      "nectar": [
+        "Fra nektar til honning",
+        "Trækbier bringer nektar til bistadet. Bierne tilsætter enzymer, overfører nektaren mellem arbejderbier, anbringer den i voksceller og reducerer fugtigheden gennem fordampning og ventilation. Moden honning kan forsegles med voks. Bifamilien bruger den som energireserve."
+      ],
+      "pollination": [
+        "Bestøvning og biernes dans",
+        "Honningbier overfører pollen mellem blomster, når de søger føde, og understøtter mange planters formering. Vippedansen kan formidle oplysninger om fødens retning og afstand. Plant forskellige hjemmehørende blomster, undgå unødvendig brug af pesticider, og beskyt både vilde biers levesteder og holdte bifamilier."
+      ],
+      "varieties": [
+        "Hvor mange honningtyper findes der?",
+        "Der findes ikke et universelt fast antal. Honning kan klassificeres efter den dominerende blomsterkilde, nektar- eller honningdugoprindelse, geografi og forarbejdning eller konsistens. Hundredvis af blomster- og regionsnavne anvendes. En honning kan tilhøre flere kategorier på én gang."
+      ]
+    }
   }
 };
