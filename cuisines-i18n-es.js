@@ -1,4 +1,4 @@
-/* Partial translation: 300/1000. Not enabled until complete. */
+/* Partial translation: 400/1000. Not enabled until complete. */
 window.SUNLIGHT_CUISINES_ES={
   "labels": [
     "Cocinas del mundo",
@@ -1812,6 +1812,606 @@ window.SUNLIGHT_CUISINES_ES={
       "name": "Banitsa – pastel búlgaro de queso",
       "ingredients": "masa filo, queso sirene, huevos, yogur, aceite",
       "preparation": "Rellenar las hojas de masa filo con queso, huevo y yogur, enrollar y colocar en un molde; hornear a 180 °C hasta que esté dorado y el relleno alcance 71 °C."
+    },
+    "300": {
+      "source": "BG:Tarator",
+      "name": "Tarator – sopa fría búlgara",
+      "ingredients": "yogur, pepino, ajo, eneldo, nueces, agua",
+      "preparation": "Mezclar pepino lavado y picado con yogur, agua potable, ajo, eneldo y nueces y refrigerar antes de servir."
+    },
+    "301": {
+      "source": "BG:Mish-mash",
+      "name": "Mish-mash – revuelto búlgaro",
+      "ingredients": "huevos, pimientos, tomates, queso sirene, cebolla",
+      "preparation": "Pochar las verduras hasta que estén tiernas, añadir queso y huevos batidos y cocinar hasta que los huevos cuajen completamente."
+    },
+    "302": {
+      "source": "BG:Bob chorba",
+      "name": "Bob chorba – sopa de alubias",
+      "ingredients": "alubias blancas cocidas, zanahoria, cebolla, tomates, menta",
+      "preparation": "Cocer las verduras hasta que estén tiernas, añadir alubias cocidas y menta, llevar de nuevo a ebullición suave y calentar bien."
+    },
+    "303": {
+      "source": "RS:Proja",
+      "name": "Proja – pan serbio de maíz",
+      "ingredients": "sémola de maíz, yogur, huevos, aceite, levadura química",
+      "preparation": "Mezclar los ingredientes, verter en un molde aceitado y hornear a 190 °C hasta que el centro esté firme."
+    },
+    "304": {
+      "source": "RS:Ajvar",
+      "name": "Ajvar – crema de pimientos",
+      "ingredients": "pimientos rojos, berenjenas, ajo, aceite, vinagre",
+      "preparation": "Asar las verduras hasta que estén tiernas, pelar, triturar y cocinar con ajo, aceite y vinagre. Conservar refrigerado; no es una receta de conserva estable."
+    },
+    "305": {
+      "source": "RS:Ćevapi",
+      "name": "Ćevapi – rollitos de carne a la parrilla",
+      "ingredients": "carne picada de ternera y cordero, sal, pimienta, cebolla",
+      "preparation": "Sazonar la carne, formar pequeños cilindros y asar hasta alcanzar 71 °C en el centro; servir con cebolla."
+    },
+    "306": {
+      "source": "RS:Gibanica",
+      "name": "Gibanica – pastel serbio de queso",
+      "ingredients": "masa filo, queso fresco, huevos, yogur, aceite",
+      "preparation": "Mezclar queso, huevos y yogur, disponer en capas con hojas de masa filo arrugadas en un molde aceitado y hornear a 180 °C hasta que el relleno alcance 71 °C."
+    },
+    "307": {
+      "source": "HR:Crni rižot",
+      "name": "Crni rižot – risotto negro",
+      "ingredients": "arroz, sepia, tinta de calamar de calidad alimentaria, cebolla, caldo",
+      "preparation": "Sofreír la sepia preparada y la cebolla, añadir arroz y caldo poco a poco, incorporar tinta y cocinar hasta que la sepia esté hecha y el arroz tierno."
+    },
+    "308": {
+      "source": "HR:Soparnik",
+      "name": "Soparnik – empanada croata de acelgas",
+      "ingredients": "harina, agua, acelgas, cebolla, aceite de oliva, ajo",
+      "preparation": "Estirar dos láminas finas de masa, rellenar con acelgas lavadas y picadas y cebolla, cerrar y hornear hasta que la masa y el relleno estén hechos; pincelar con aceite al ajo."
+    },
+    "309": {
+      "source": "HR:Fritule",
+      "name": "Fritule – buñuelos croatas",
+      "ingredients": "harina, yogur, huevo, azúcar, levadura química, pasas",
+      "preparation": "Preparar una masa espesa, freír pequeñas cucharadas hasta que estén doradas y hechas por dentro, escurrir y servir."
+    },
+    "310": {
+      "source": "HR:Maneštra",
+      "name": "Maneštra – sopa croata de verduras",
+      "ingredients": "alubias cocidas, maíz, patata, zanahoria, cebolla",
+      "preparation": "Cocer las verduras cortadas y el maíz hasta que estén tiernos, añadir alubias cocidas y calentar bien."
+    },
+    "311": {
+      "source": "GB:Shepherd's pie",
+      "name": "Shepherd's pie – pastel de cordero",
+      "ingredients": "carne picada de cordero, patatas, zanahoria, cebolla, guisantes, caldo",
+      "preparation": "Cocinar el cordero picado con verduras y caldo hasta 71 °C, cubrir con puré de patatas y hornear hasta que todo esté muy caliente."
+    },
+    "312": {
+      "source": "GB:Yorkshire pudding",
+      "name": "Pudin de Yorkshire",
+      "ingredients": "harina, leche, huevos, aceite",
+      "preparation": "Batir la masa, verter con cuidado en un molde de magdalenas aceitado y precalentado y hornear a 220 °C hasta que suba y cuaje por completo."
+    },
+    "313": {
+      "source": "GB:Apple crumble",
+      "name": "Crumble de manzana",
+      "ingredients": "manzanas, harina, mantequilla, azúcar, canela",
+      "preparation": "Colocar manzanas en rodajas en un molde, desmenuzar mantequilla con harina y azúcar, repartir encima y hornear a 180 °C hasta que las manzanas estén tiernas y la cobertura cocida."
+    },
+    "314": {
+      "source": "GB:Welsh rarebit",
+      "name": "Welsh rarebit – tostadas galesas de queso",
+      "ingredients": "pan, cheddar, leche, harina, mostaza",
+      "preparation": "Cocinar una salsa espesa de leche y harina, incorporar queso y mostaza, untar sobre tostadas y gratinar hasta que la salsa burbujee."
+    },
+    "315": {
+      "source": "IE:Irish stew",
+      "name": "Estofado irlandés",
+      "ingredients": "cordero, patatas, zanahorias, cebollas, caldo",
+      "preparation": "Cocinar el cordero con cebollas y caldo hasta que esté tierno, añadir patatas y zanahorias y cocinar completamente."
+    },
+    "316": {
+      "source": "IE:Soda bread",
+      "name": "Pan irlandés de bicarbonato",
+      "ingredients": "harina, suero de mantequilla, bicarbonato, sal",
+      "preparation": "Mezclar ingredientes secos con suero de mantequilla hasta formar una masa blanda, dar forma y hornear a 200 °C hasta que esté completamente cocido."
+    },
+    "317": {
+      "source": "IE:Boxty",
+      "name": "Boxty – tortitas irlandesas de patata",
+      "ingredients": "patatas crudas, puré de patatas, harina, leche, mantequilla",
+      "preparation": "Mezclar patatas crudas ralladas con puré, harina y leche; cocinar completamente pequeñas tortitas."
+    },
+    "318": {
+      "source": "IE:Champ",
+      "name": "Champ – puré con cebolleta",
+      "ingredients": "patatas, cebolletas, leche, mantequilla",
+      "preparation": "Cocer y aplastar las patatas, calentar las cebolletas picadas en leche e incorporar al puré con mantequilla."
+    },
+    "319": {
+      "source": "NL:Erwtensoep",
+      "name": "Erwtensoep – sopa neerlandesa de guisantes",
+      "ingredients": "guisantes partidos, puerro, zanahoria, apionabo, embutido ahumado cocido",
+      "preparation": "Cocer los guisantes enjuagados con verduras cortadas hasta que estén tiernos y la sopa espese, añadir embutido y calentar bien."
+    },
+    "320": {
+      "source": "NL:Poffertjes",
+      "name": "Poffertjes – minitortitas neerlandesas",
+      "ingredients": "harina de trigo sarraceno, harina de trigo, levadura de panadería, leche, mantequilla",
+      "preparation": "Dejar levar la masa, cocinar pequeñas tortitas en una sartén para poffertjes hasta que estén hechas por dentro y servir con mantequilla."
+    },
+    "321": {
+      "source": "NL:Hutspot",
+      "name": "Hutspot – puré neerlandés de zanahoria",
+      "ingredients": "patatas, zanahorias, cebollas, mantequilla",
+      "preparation": "Cocer patatas, zanahorias y cebollas hasta que estén tiernas, escurrir y aplastar con mantequilla."
+    },
+    "322": {
+      "source": "NL:Appeltaart",
+      "name": "Appeltaart – tarta neerlandesa de manzana",
+      "ingredients": "harina, mantequilla, azúcar, huevo, manzanas, canela",
+      "preparation": "Preparar la masa, forrar un molde, rellenar con manzanas en rodajas y canela, cubrir con tiras de masa y hornear a 180 °C hasta que esté cocida."
+    },
+    "323": {
+      "source": "SE:Köttbullar",
+      "name": "Köttbullar – albóndigas suecas",
+      "ingredients": "carne picada de ternera y cerdo, pan rallado, leche, cebolla, huevo",
+      "preparation": "Mezclar la carne con pan rallado remojado, cebolla y huevo, formar albóndigas y cocinar hasta alcanzar 71 °C en el centro."
+    },
+    "324": {
+      "source": "SE:Raggmunk",
+      "name": "Raggmunk – tortitas suecas de patata",
+      "ingredients": "patatas, harina, leche, huevo, mantequilla",
+      "preparation": "Mezclar patatas ralladas con la masa y cocinar tortitas finas por ambos lados hasta que las patatas y la masa estén hechas."
+    },
+    "325": {
+      "source": "SE:Kanelbullar",
+      "name": "Kanelbullar – rollos suecos de canela",
+      "ingredients": "harina, levadura de panadería, leche, mantequilla, azúcar, canela",
+      "preparation": "Preparar la masa y dejar levar, estirar y untar con mantequilla, azúcar y canela, enrollar, cortar y hornear a 200 °C hasta que esté hecha."
+    },
+    "326": {
+      "source": "SE:Pytt i panna",
+      "name": "Pytt i panna – salteado sueco de patatas",
+      "ingredients": "patatas cocidas, ternera cocida, cebolla, huevo",
+      "preparation": "Cortar las patatas y la ternera cocidas en dados, saltear con cebolla hasta que todo esté muy caliente; servir con huevo completamente cocinado."
+    },
+    "327": {
+      "source": "FI:Karjalanpiirakka",
+      "name": "Karjalanpiirakka – empanadillas carelias",
+      "ingredients": "harina de centeno, agua, arroz, leche, mantequilla",
+      "preparation": "Cocer arroz en leche, estirar la masa de centeno en óvalos finos, rellenar y plegar los bordes, hornear hasta que la masa esté cocida y pincelar con mantequilla."
+    },
+    "328": {
+      "source": "FI:Pannukakku",
+      "name": "Pannukakku – tortita finlandesa al horno",
+      "ingredients": "leche, huevos, harina, azúcar, mantequilla",
+      "preparation": "Batir la masa, verter en una fuente untada con mantequilla y hornear a 200 °C hasta que esté completamente firme y dorada."
+    },
+    "329": {
+      "source": "FI:Mustikkapiirakka",
+      "name": "Mustikkapiirakka – tarta finlandesa de arándanos",
+      "ingredients": "harina, mantequilla, arándanos, crema agria, huevo, azúcar",
+      "preparation": "Forrar un molde con masa, añadir arándanos y mezcla de crema agria y huevo y hornear a 180 °C hasta que el relleno cuaje y alcance al menos 71 °C."
+    },
+    "330": {
+      "source": "FI:Kaalilaatikko",
+      "name": "Kaalilaatikko – pastel finlandés de col",
+      "ingredients": "col, ternera picada, arroz cocido, cebolla, caldo",
+      "preparation": "Cocinar la carne picada hasta 71 °C, pochar col y cebolla, mezclar con arroz y caldo y hornear hasta que todo esté muy caliente."
+    },
+    "331": {
+      "source": "NO:Fårikål",
+      "name": "Fårikål – cordero noruego con col",
+      "ingredients": "cordero, col, granos de pimienta negra, agua",
+      "preparation": "Disponer capas de cordero y col con pimienta, añadir agua y cocinar tapado hasta que la carne esté bien cocida y tierna."
+    },
+    "332": {
+      "source": "NO:Fiskekaker",
+      "name": "Fiskekaker – tortitas noruegas de pescado",
+      "ingredients": "pescado blanco, leche, almidón de patata, sal",
+      "preparation": "Triturar pescado frío sin espinas con leche y almidón, formar tortitas y cocinar hasta alcanzar 63 °C en el centro."
+    },
+    "333": {
+      "source": "NO:Lefse",
+      "name": "Lefse – pan plano noruego",
+      "ingredients": "patatas cocidas, harina, mantequilla, nata",
+      "preparation": "Aplastar las patatas enfriadas con mantequilla, nata y harina, estirar finamente y cocinar en una plancha caliente hasta que estén hechas."
+    },
+    "334": {
+      "source": "NO:Lapskaus",
+      "name": "Lapskaus – estofado noruego",
+      "ingredients": "ternera, patata, zanahoria, nabo sueco, cebolla, caldo",
+      "preparation": "Cocer dados de ternera en caldo hasta que estén tiernos, añadir verduras en dados y seguir cocinando hasta que todo esté hecho."
+    },
+    "335": {
+      "source": "AZ:Qutab with greens",
+      "name": "Qutab de hierbas",
+      "ingredients": "harina, agua, espinacas, eneldo, cilantro, mantequilla",
+      "preparation": "Estirar discos finos de masa, rellenar con hojas lavadas y picadas, doblar y cocinar completamente por ambos lados en una sartén."
+    },
+    "336": {
+      "source": "AZ:Kükü",
+      "name": "Kükü – tortilla azerbaiyana de hierbas",
+      "ingredients": "huevos, perejil, cilantro, eneldo, cebolletas",
+      "preparation": "Mezclar huevos batidos con hierbas lavadas y picadas y cocinar tapado a fuego bajo hasta que cuajen completamente."
+    },
+    "337": {
+      "source": "AZ:Piti-inspired lamb stew",
+      "name": "Estofado de cordero al estilo piti",
+      "ingredients": "cordero, garbanzos cocidos, patata, cebolla, azafrán",
+      "preparation": "Cocer cordero y cebolla hasta que la carne esté tierna, añadir patata y garbanzos cocidos, cocinar completamente y sazonar con azafrán."
+    },
+    "338": {
+      "source": "AZ:Şəkərbura",
+      "name": "Şəkərbura – pastelitos de avellana",
+      "ingredients": "harina, mantequilla, leche, huevo, avellanas, azúcar",
+      "preparation": "Preparar una masa blanda, rellenar pequeños discos con avellanas molidas y azúcar, cerrar y hornear hasta que estén hechos."
+    },
+    "339": {
+      "source": "UZ:Manti",
+      "name": "Manti – raviolis uzbekos al vapor",
+      "ingredients": "harina, agua, carne picada de cordero, cebolla, sal",
+      "preparation": "Amasar, estirar cuadrados finos, rellenar con carne sazonada y cebolla, cerrar y cocinar al vapor hasta que el relleno alcance 71 °C."
+    },
+    "340": {
+      "source": "UZ:Samsa with pumpkin",
+      "name": "Samsa de calabaza",
+      "ingredients": "masa, calabaza, cebolla, comino, aceite",
+      "preparation": "Rellenar discos de masa con calabaza en dados, cebolla y comino, cerrar en triángulos y hornear a 200 °C hasta que la masa y la calabaza estén hechas."
+    },
+    "341": {
+      "source": "UZ:Shurpa",
+      "name": "Shurpa – sopa de cordero",
+      "ingredients": "cordero, patatas, zanahorias, cebolla, tomates",
+      "preparation": "Cocer el cordero hasta que esté tierno, añadir trozos grandes de verduras y cocinar hasta que la carne y las verduras estén hechas."
+    },
+    "342": {
+      "source": "UZ:Achichuk",
+      "name": "Achichuk – ensalada uzbeka",
+      "ingredients": "tomates, cebolla, chile, sal",
+      "preparation": "Lavar tomates y chile, cortar finamente tomates y cebolla pelada, mezclar y sazonar justo antes de servir."
+    },
+    "343": {
+      "source": "IL:Shakshuka",
+      "name": "Shakshuka",
+      "ingredients": "huevos, tomates, pimientos, cebolla, comino",
+      "preparation": "Cocinar las verduras y el comino hasta obtener una salsa espesa, añadir los huevos y cocinar tapado hasta que claras y yemas estén firmes."
+    },
+    "344": {
+      "source": "IL:Sabich",
+      "name": "Sabich – pita de berenjena",
+      "ingredients": "pan de pita, berenjena, huevo duro, pepino, tahini",
+      "preparation": "Asar o freír berenjena hasta que esté tierna, rellenar el pan con berenjena, huevo cocido, pepino lavado y tahini."
+    },
+    "345": {
+      "source": "IL:Ptitim",
+      "name": "Ptitim – cuscús israelí",
+      "ingredients": "cuscús israelí, cebolla, aceite de oliva, caldo",
+      "preparation": "Sofreír brevemente cebolla y ptitim, añadir caldo y cocinar según el envase hasta que esté tierno."
+    },
+    "346": {
+      "source": "IL:Challah",
+      "name": "Jalá – pan trenzado",
+      "ingredients": "harina, levadura de panadería, agua, huevos, aceite, azúcar",
+      "preparation": "Amasar la masa enriquecida, dejar levar, trenzar y pincelar con huevo; hornear a 180 °C hasta que esté completamente cocida."
+    },
+    "347": {
+      "source": "MA:Harira",
+      "name": "Harira – sopa marroquí",
+      "ingredients": "tomates, lentejas, garbanzos cocidos, cebolla, apio, cilantro",
+      "preparation": "Cocer tomates, verduras y lentejas hasta que estén tiernos, añadir garbanzos cocidos y cilantro lavado y calentar bien."
+    },
+    "348": {
+      "source": "MA:Chicken tagine with olives",
+      "name": "Tajín de pollo con aceitunas",
+      "ingredients": "pollo, cebolla, aceitunas, limón en conserva, jengibre, cúrcuma",
+      "preparation": "Guisar pollo con cebollas, especias y poca agua hasta que alcance 74 °C, añadir aceitunas y limón en conserva comercial y calentar bien."
+    },
+    "349": {
+      "source": "MA:Couscous with vegetables",
+      "name": "Cuscús con verduras",
+      "ingredients": "cuscús, zanahoria, calabacín, calabaza, garbanzos cocidos, caldo",
+      "preparation": "Cocer verduras en caldo especiado, añadir garbanzos cocidos, preparar cuscús según las instrucciones y servir juntos."
+    },
+    "350": {
+      "source": "MA:Baghrir",
+      "name": "Baghrir – crepes marroquíes",
+      "ingredients": "sémola fina, harina, levadura de panadería, agua, levadura química",
+      "preparation": "Batir hasta obtener una masa homogénea y dejar levar, verter pequeñas porciones en una sartén y cocinar por un lado hasta que la superficie y el centro estén completamente firmes."
+    },
+    "351": {
+      "source": "TN:Ojja",
+      "name": "Ojja – huevos tunecinos",
+      "ingredients": "huevos, tomates, pimientos, ajo, harissa",
+      "preparation": "Cocinar tomates, pimientos, ajo y harissa hasta que espesen, añadir huevos y dejar que cuajen completamente."
+    },
+    "352": {
+      "source": "TN:Salade méchouia",
+      "name": "Ensalada méchouia",
+      "ingredients": "pimientos, tomates, cebolla, ajo, aceite de oliva, alcaravea",
+      "preparation": "Asar verduras hasta que estén tiernas, pelar pimientos, picar y sazonar con aceite, ajo y alcaravea; refrigerar rápidamente."
+    },
+    "353": {
+      "source": "TN:Brik with potato and egg",
+      "name": "Brik de patata y huevo",
+      "ingredients": "hojas finas de masa, patatas cocidas, huevo, perejil, aceite",
+      "preparation": "Rellenar la masa con puré de patata, perejil y huevo, doblar y freír con cuidado hasta que la masa esté crujiente y el huevo completamente cocido."
+    },
+    "354": {
+      "source": "TN:Makroudh",
+      "name": "Makroudh – dulces de dátiles",
+      "ingredients": "sémola, mantequilla, pasta de dátiles, canela, almíbar",
+      "preparation": "Preparar la masa de sémola, encerrar pasta de dátiles con canela, cortar rombos y hornear hasta que estén hechos; sumergir en almíbar."
+    },
+    "355": {
+      "source": "ET:Atkilt wat",
+      "name": "Atkilt wat – guiso etíope de verduras",
+      "ingredients": "col, zanahoria, patata, cúrcuma",
+      "preparation": "Cocer las verduras cortadas con cúrcuma y poca agua hasta que estén tiernas."
+    },
+    "356": {
+      "source": "ET:Kik alicha",
+      "name": "Kik alicha – guisantes partidos etíopes",
+      "ingredients": "guisantes partidos, cebolla, cúrcuma, ajo",
+      "preparation": "Cocer los guisantes con cebolla pochada, ajo y cúrcuma hasta que estén completamente tiernos."
+    },
+    "357": {
+      "source": "ET:Gomen",
+      "name": "Gomen – berza etíope",
+      "ingredients": "berza, cebolla, ajo, jengibre",
+      "preparation": "Lavar y picar las hojas; cocinar con cebolla, ajo y jengibre hasta que estén tiernas."
+    },
+    "358": {
+      "source": "ET:Doro wat",
+      "name": "Doro wat – guiso etíope de pollo",
+      "ingredients": "pollo, cebolla, berbere, huevos cocidos",
+      "preparation": "Pochar cebollas, añadir especias y pollo, cocinar hasta 74 °C en el centro; incorporar huevos cocidos."
+    },
+    "359": {
+      "source": "NG:Moi moi",
+      "name": "Moi moi – pastel de alubias al vapor",
+      "ingredients": "carillas peladas, pimiento, cebolla, aceite",
+      "preparation": "Remojar las alubias en el frigorífico, triturar con verduras y agua y cocinar completamente al vapor en pequeños moldes resistentes al calor."
+    },
+    "360": {
+      "source": "NG:Akara",
+      "name": "Akara – buñuelos de alubias",
+      "ingredients": "carillas peladas, cebolla, pimiento, aceite",
+      "preparation": "Triturar las alubias remojadas en el frigorífico con cebolla y pimiento; freír pequeñas porciones hasta que estén completamente hechas por dentro."
+    },
+    "361": {
+      "source": "NG:Egusi soup",
+      "name": "Sopa egusi",
+      "ingredients": "semillas de egusi de calidad alimentaria, espinacas, cebolla, ternera, caldo",
+      "preparation": "Cocinar la ternera hasta que esté tierna, añadir semillas molidas y espinacas lavadas y cocinar completamente."
+    },
+    "362": {
+      "source": "NG:Nigerian fried rice",
+      "name": "Arroz frito nigeriano",
+      "ingredients": "arroz, zanahoria, guisantes, pimiento, curry en polvo",
+      "preparation": "Cocer arroz, saltear verduras con curry, mezclar con arroz caliente y calentar bien."
+    },
+    "363": {
+      "source": "TH:Pad see ew",
+      "name": "Pad see ew – fideos tailandeses",
+      "ingredients": "fideos de arroz, huevos, brócoli chino, salsa de soja",
+      "preparation": "Saltear brócoli y huevos hasta que estén completamente cocinados, añadir fideos preparados y salsa de soja y calentar bien."
+    },
+    "364": {
+      "source": "TH:Tom kha gai",
+      "name": "Tom kha gai – sopa de pollo y coco",
+      "ingredients": "pollo, leche de coco, galanga, hierba limón, lima",
+      "preparation": "Cocer leche de coco con especias y pollo hasta que la carne alcance 74 °C en el centro, aderezar con lima."
+    },
+    "365": {
+      "source": "TH:Khao pad",
+      "name": "Khao pad – arroz frito tailandés",
+      "ingredients": "arroz cocido, huevo, cebolla, salsa de pescado, cebolletas",
+      "preparation": "Cocinar huevo y cebolla, añadir arroz recién cocido o refrigerado de forma segura y salsa de pescado y saltear hasta que esté muy caliente."
+    },
+    "366": {
+      "source": "TH:Pad krapow gai",
+      "name": "Pad krapow gai – pollo con albahaca",
+      "ingredients": "pollo picado, albahaca sagrada, ajo, chile, salsa de soja",
+      "preparation": "Freír ajo y chile con pollo picado hasta alcanzar 74 °C en el centro, añadir salsa y albahaca lavada."
+    },
+    "367": {
+      "source": "VN:Canh chua",
+      "name": "Canh chua – sopa vietnamita agria",
+      "ingredients": "pescado, piña, tomates, tamarindo, hierbas",
+      "preparation": "Cocer piña, tomates y tamarindo en caldo, añadir pescado y cocinar hasta 63 °C en el centro."
+    },
+    "368": {
+      "source": "VN:Cơm tấm-style pork rice",
+      "name": "Arroz con cerdo al estilo cơm tấm",
+      "ingredients": "arroz partido, chuletas de cerdo, salsa de pescado, pepino",
+      "preparation": "Cocer arroz, asar cerdo hasta al menos 63 °C en el centro y dejar reposar tres minutos; servir con pepino lavado y salsa."
+    },
+    "369": {
+      "source": "VN:Bánh xèo",
+      "name": "Bánh xèo – crepes vietnamitas",
+      "ingredients": "harina de arroz, cúrcuma, leche de coco, gambas cocidas, brotes de judía",
+      "preparation": "Preparar una masa fina y cocinar con gambas cocidas y brotes hasta que la masa y los brotes estén completamente hechos."
+    },
+    "370": {
+      "source": "VN:Cháo gà",
+      "name": "Cháo gà – gachas de arroz con pollo",
+      "ingredients": "arroz, pollo, jengibre, caldo",
+      "preparation": "Cocer arroz y pollo con jengibre hasta que el arroz esté tierno y la carne alcance 74 °C; desmenuzar la carne."
+    },
+    "371": {
+      "source": "ID:Nasi goreng",
+      "name": "Nasi goreng – arroz frito indonesio",
+      "ingredients": "arroz cocido, huevo, ajo, chalota, salsa de soja dulce",
+      "preparation": "Cocinar el huevo, sofreír ajo y chalota, añadir arroz recién cocido o refrigerado de forma segura y salsa y calentar hasta que esté muy caliente."
+    },
+    "372": {
+      "source": "ID:Sayur lodeh",
+      "name": "Sayur lodeh – verduras al coco",
+      "ingredients": "berenjena, col, judías verdes, leche de coco, especias",
+      "preparation": "Cocer las verduras cortadas en leche de coco y especias hasta que estén completamente cocinadas."
+    },
+    "373": {
+      "source": "ID:Tempeh kecap",
+      "name": "Tempeh kecap",
+      "ingredients": "tempeh, salsa de soja dulce, ajo, chalota, aceite",
+      "preparation": "Cortar tempeh comercial en rodajas y cocinar completamente, añadir ajo y chalota pochados y salsa."
+    },
+    "374": {
+      "source": "ID:Soto ayam",
+      "name": "Soto ayam – sopa indonesia de pollo",
+      "ingredients": "pollo, cúrcuma, jengibre, fideos, caldo",
+      "preparation": "Cocer pollo con especias en caldo hasta alcanzar 74 °C en el centro, desmenuzar y servir con fideos cocidos."
+    },
+    "375": {
+      "source": "PH:Sinigang",
+      "name": "Sinigang – sopa filipina agria",
+      "ingredients": "cerdo, tamarindo, tomates, rábano, verduras de hoja",
+      "preparation": "Cocer el cerdo hasta que esté tierno, añadir verduras y tamarindo y cocinar completamente."
+    },
+    "376": {
+      "source": "PH:Pancit bihon",
+      "name": "Pancit bihon – fideos filipinos",
+      "ingredients": "fideos de arroz, pollo, col, zanahoria, salsa de soja",
+      "preparation": "Cocinar pollo hasta 74 °C, saltear verduras, añadir fideos preparados y salsa y calentar bien."
+    },
+    "377": {
+      "source": "PH:Tortang talong",
+      "name": "Tortang talong – tortilla de berenjena",
+      "ingredients": "berenjena, huevos, aceite",
+      "preparation": "Asar berenjena hasta que esté tierna, pelar y aplanar, sumergir en huevo batido y freír hasta que el huevo cuaje completamente."
+    },
+    "378": {
+      "source": "PH:Champorado",
+      "name": "Champorado – arroz filipino con cacao",
+      "ingredients": "arroz glutinoso, cacao, azúcar, leche",
+      "preparation": "Cocer el arroz en agua hasta que esté tierno, incorporar cacao y azúcar y servir con leche."
+    },
+    "379": {
+      "source": "PK:Aloo keema",
+      "name": "Aloo keema – carne picada con patatas",
+      "ingredients": "ternera picada, patatas, cebolla, tomates, comino",
+      "preparation": "Cocinar carne picada hasta 71 °C, añadir patatas, tomates y especias y guisar hasta que las patatas estén tiernas."
+    },
+    "380": {
+      "source": "PK:Chicken karahi",
+      "name": "Chicken karahi – pollo especiado",
+      "ingredients": "pollo, tomates, jengibre, ajo, chile",
+      "preparation": "Cocinar el pollo con especias y tomates hasta que la salsa espese y la carne alcance 74 °C."
+    },
+    "381": {
+      "source": "PK:Chana chaat",
+      "name": "Chana chaat – ensalada de garbanzos",
+      "ingredients": "garbanzos cocidos, patata, cebolla, tomates, limón",
+      "preparation": "Cocer la patata y enfriar rápidamente, mezclar con garbanzos cocidos y verduras lavadas y aderezar con limón."
+    },
+    "382": {
+      "source": "PK:Kheer",
+      "name": "Kheer – arroz con leche",
+      "ingredients": "arroz, leche, cardamomo, azúcar",
+      "preparation": "Cocer arroz en leche hasta que esté tierno y cremoso, añadir azúcar y cardamomo; refrigerar rápidamente si se conserva."
+    },
+    "383": {
+      "source": "AR:Locro",
+      "name": "Locro",
+      "ingredients": "maíz tipo hominy, alubias cocidas, calabaza, ternera, cebolla",
+      "preparation": "Cocer el maíz preparado y la ternera hasta que estén tiernos, añadir alubias y calabaza y cocinar hasta que espese."
+    },
+    "384": {
+      "source": "AR:Empanadas de carne",
+      "name": "Empanadas de carne",
+      "ingredients": "masa, ternera picada, cebolla, pimentón",
+      "preparation": "Cocinar la carne picada con cebolla hasta 71 °C, rellenar discos de masa, cerrar y hornear hasta que la masa esté completamente cocida."
+    },
+    "385": {
+      "source": "AR:Provoleta",
+      "name": "Provoleta",
+      "ingredients": "provolone, orégano, aceite",
+      "preparation": "Asar rodajas gruesas de queso en una sartén pequeña resistente al calor hasta que burbujeen y espolvorear orégano."
+    },
+    "386": {
+      "source": "AR:Alfajores de maicena",
+      "name": "Alfajores de maicena",
+      "ingredients": "almidón de maíz, harina, mantequilla, yema de huevo, dulce de leche",
+      "preparation": "Preparar masa de galletas, cortar discos, hornear hasta que estén cocidos y enfriar, unir de dos en dos con dulce de leche."
+    },
+    "387": {
+      "source": "PE:Lomo saltado",
+      "name": "Lomo saltado",
+      "ingredients": "tiras de ternera, cebolla, tomates, salsa de soja, patatas",
+      "preparation": "Saltear la carne y verduras hasta que estén bien cocinadas, sazonar con salsa de soja y servir con bastones de patata cocinados."
+    },
+    "388": {
+      "source": "PE:Ají de gallina",
+      "name": "Ají de gallina",
+      "ingredients": "pollo, pan, leche, ají amarillo, nueces",
+      "preparation": "Cocinar pollo hasta 74 °C, desmenuzar y guisar en una salsa triturada de pan, leche, ají y nueces."
+    },
+    "389": {
+      "source": "PE:Arroz chaufa",
+      "name": "Arroz chaufa",
+      "ingredients": "arroz cocido, huevo, cebolleta, salsa de soja, pollo cocido",
+      "preparation": "Cocinar el huevo, añadir arroz recién cocido o refrigerado de forma segura y pollo, saltear con salsa hasta que esté muy caliente."
+    },
+    "390": {
+      "source": "PE:Chupe de camarones",
+      "name": "Chupe de camarones",
+      "ingredients": "camarones, patatas, maíz, leche, cebolla, caldo",
+      "preparation": "Cocer verduras hasta que estén tiernas, añadir leche y camarones y cocinar hasta que los camarones estén opacos y completamente hechos."
+    },
+    "391": {
+      "source": "CO:Ajiaco",
+      "name": "Ajiaco colombiano",
+      "ingredients": "pollo, patatas, maíz, guascas, caldo",
+      "preparation": "Cocer pollo y verduras con hierbas hasta que las patatas estén tiernas y el pollo alcance 74 °C."
+    },
+    "392": {
+      "source": "CO:Patacones",
+      "name": "Patacones",
+      "ingredients": "plátanos verdes de cocinar, aceite, sal",
+      "preparation": "Freír trozos de plátano pelado hasta que estén tiernos, aplanar y volver a freír hasta que estén crujientes y completamente cocidos."
+    },
+    "393": {
+      "source": "CO:Changua",
+      "name": "Changua",
+      "ingredients": "leche, agua, huevos, cebolletas, cilantro",
+      "preparation": "Cocer leche y agua con cebolletas, añadir huevos y cocinar hasta que claras y yemas estén firmes; aderezar con cilantro."
+    },
+    "394": {
+      "source": "CO:Arroz con coco",
+      "name": "Arroz con coco colombiano",
+      "ingredients": "arroz, leche de coco, agua, sal",
+      "preparation": "Reducir suavemente la leche de coco, añadir arroz, agua y sal y cocinar hasta que esté tierno."
+    },
+    "395": {
+      "source": "DK:Frikadeller",
+      "name": "Frikadeller – albóndigas danesas",
+      "ingredients": "cerdo picado, cebolla, huevo, harina",
+      "preparation": "Mezclar los ingredientes, formar albóndigas y cocinar hasta alcanzar 71 °C en el centro."
+    },
+    "396": {
+      "source": "DK:Rødgrød",
+      "name": "Rødgrød – postre danés de frutos rojos",
+      "ingredients": "frutos rojos, azúcar, almidón de patata",
+      "preparation": "Cocer frutos rojos con azúcar, añadir almidón diluido y calentar hasta que espese."
+    },
+    "397": {
+      "source": "DK:Æbleskiver",
+      "name": "Æbleskiver – tortitas danesas esféricas",
+      "ingredients": "harina, huevos, suero de mantequilla, levadura química",
+      "preparation": "Batir la masa y cocinar en una sartén con cavidades redondas, girando hasta que estén completamente hechas."
+    },
+    "398": {
+      "source": "DK:Brændende kærlighed",
+      "name": "Brændende kærlighed – puré danés con tocino",
+      "ingredients": "patatas, leche, mantequilla, tocino, cebolla",
+      "preparation": "Aplastar las patatas cocidas con leche y mantequilla; decorar con tocino y cebollas completamente cocinados."
+    },
+    "399": {
+      "source": "BE:Waterzooi",
+      "name": "Waterzooi – guiso belga de pollo",
+      "ingredients": "pollo, puerro, zanahoria, nata, caldo",
+      "preparation": "Cocer pollo y verduras en caldo hasta que la carne alcance 74 °C; añadir nata."
     }
   }
 };
