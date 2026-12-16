@@ -1,4 +1,4 @@
-/* Partial translation: 100/1000. Not enabled until complete. */
+/* Partial translation: 200/1000. Not enabled until complete. */
 window.SUNLIGHT_CUISINES_PL={
   "labels": [
     "Kuchnie świata",
@@ -612,6 +612,606 @@ window.SUNLIGHT_CUISINES_PL={
       "name": "Gulasz w stylu romazava",
       "ingredients": "wołowina, jadalne warzywa liściaste, pomidory, imbir",
       "preparation": "Duś wołowinę z pomidorami i imbirem do miękkości; dodaj umyte jadalne liście i dokładnie ugotuj."
+    },
+    "100": {
+      "source": "US:Cornbread",
+      "name": "Chleb kukurydziany",
+      "ingredients": "kasza kukurydziana, mąka, mleko, jajko, proszek do pieczenia",
+      "preparation": "Połącz suche i mokre składniki, piecz w 200°C, aż środek się zetnie."
+    },
+    "101": {
+      "source": "CA:Poutine",
+      "name": "Poutine",
+      "ingredients": "ziemniaki, skrzepy serowe, sos pieczeniowy",
+      "preparation": "Upiecz lub usmaż słupki ziemniaczane, dodaj pasteryzowany ser i gorący sos."
+    },
+    "102": {
+      "source": "CU:Moros y cristianos",
+      "name": "Moros y cristianos",
+      "ingredients": "ryż, ugotowana czarna fasola, cebula, kmin rzymski",
+      "preparation": "Podsmaż cebulę i kmin, dodaj ryż, ugotowaną fasolę i wodę, gotuj do miękkości ryżu."
+    },
+    "103": {
+      "source": "JM:Rice and peas",
+      "name": "Ryż z fasolą",
+      "ingredients": "ryż, ugotowana czerwona fasola, mleko kokosowe, tymianek",
+      "preparation": "Gotuj ryż z ugotowaną fasolą, mlekiem kokosowym i tymiankiem do miękkości."
+    },
+    "104": {
+      "source": "DO:Mangú",
+      "name": "Mangú",
+      "ingredients": "zielone plantany, cebula, olej, ocet",
+      "preparation": "Ugotuj obrane plantany, rozgnieć z odrobiną wody z gotowania, dodaj zeszkloną cebulę i ocet."
+    },
+    "105": {
+      "source": "CR:Gallo pinto",
+      "name": "Gallo pinto",
+      "ingredients": "ugotowany ryż, ugotowana fasola, cebula, kolendra",
+      "preparation": "Podsmaż cebulę, dodaj świeżo ugotowany lub bezpiecznie schłodzony ryż i fasolę, dokładnie podgrzej i dodaj kolendrę."
+    },
+    "106": {
+      "source": "CL:Porotos granados",
+      "name": "Porotos granados",
+      "ingredients": "ugotowana fasola, kukurydza, dynia, bazylia",
+      "preparation": "Gotuj dynię i kukurydzę do miękkości, dodaj ugotowaną fasolę i bazylię, dokładnie podgrzej."
+    },
+    "107": {
+      "source": "EC:Llapingachos",
+      "name": "Llapingachos",
+      "ingredients": "ziemniaki, ser, cebula, olej annato",
+      "preparation": "Rozgnieć ugotowane ziemniaki z ugotowaną cebulą, uformuj placki nadziewane serem i smaż na płycie do pełnego podgrzania."
+    },
+    "108": {
+      "source": "BO:Sopa de maní",
+      "name": "Zupa orzechowa",
+      "ingredients": "mielone orzeszki ziemne, ziemniaki, marchew, wołowina, bulion",
+      "preparation": "Gotuj wołowinę i warzywa w bulionie, dodaj orzeszki i dokładnie ugotuj wszystkie składniki."
+    },
+    "109": {
+      "source": "PY:Sopa paraguaya",
+      "name": "Sopa paraguaya",
+      "ingredients": "kasza kukurydziana, ser, mleko, jajka, cebula",
+      "preparation": "Wymieszaj zeszkloną cebulę z kaszą, serem, mlekiem i jajkami; piecz w 180°C do ścięcia."
+    },
+    "110": {
+      "source": "AU:Damper",
+      "name": "Damper",
+      "ingredients": "mąka, proszek do pieczenia, mleko, masło",
+      "preparation": "Rozetrzyj masło z mąką i proszkiem, dodaj mleko, uformuj bochenek i piecz w 200°C do pełnej gotowości."
+    },
+    "111": {
+      "source": "NZ:Kūmara mash",
+      "name": "Purée z batatów",
+      "ingredients": "bataty, masło, mleko",
+      "preparation": "Obierz i ugotuj bataty do miękkości, odcedź i rozgnieć z masłem i ciepłym mlekiem."
+    },
+    "112": {
+      "source": "FJ:Rourou-style spinach",
+      "name": "Szpinak w stylu rourou",
+      "ingredients": "szpinak, mleko kokosowe, cebula, czosnek",
+      "preparation": "Umyj szpinak i duś z zeszkloną cebulą, czosnkiem i mlekiem kokosowym. W tej wersji szpinak zastępuje liście taro."
+    },
+    "113": {
+      "source": "WS:Sapasui",
+      "name": "Sapasui",
+      "ingredients": "makaron szklany, kurczak, sos sojowy, cebula, czosnek",
+      "preparation": "Ugotuj kurczaka z cebulą i czosnkiem do 74°C wewnątrz, dodaj przygotowany makaron i sos sojowy, dobrze podgrzej."
+    },
+    "114": {
+      "source": "TO:Faikakai topai",
+      "name": "Faikakai topai",
+      "ingredients": "mąka, woda, mleko kokosowe, cukier",
+      "preparation": "Zagnieć mąkę z wodą na ciasto, ugotuj małe kluski do gotowości, podawaj z łagodnie gotowanym kokosowym sosem karmelowym."
+    },
+    "115": {
+      "source": "PG:Mumu-inspired baked vegetables",
+      "name": "Pieczone warzywa w stylu mumu",
+      "ingredients": "bataty, dynia, banany do gotowania, mleko kokosowe",
+      "preparation": "Umieść obrane warzywa z mlekiem kokosowym w przykrytym naczyniu i piecz do miękkości. Wersja piekarnikowa."
+    },
+    "116": {
+      "source": "VU:Laplap-inspired baked yam",
+      "name": "Pieczony pochrzyn w stylu laplap",
+      "ingredients": "jadalny pochrzyn, mleko kokosowe, sól",
+      "preparation": "Zetrzyj obrany pochrzyn, połącz z mlekiem kokosowym, piecz pod przykryciem do pełnej gotowości. Uproszczona wersja piekarnikowa."
+    },
+    "117": {
+      "source": "SB:Fish with coconut milk",
+      "name": "Ryba w mleku kokosowym",
+      "ingredients": "ryba, mleko kokosowe, cebula, limonka",
+      "preparation": "Duś rybę z mlekiem kokosowym i cebulą do 63°C wewnątrz, dodaj limonkę."
+    },
+    "118": {
+      "source": "BN:Ambuyat",
+      "name": "Ambuyat",
+      "ingredients": "skrobia sago spożywcza, woda, sos do maczania",
+      "preparation": "Przygotuj skrobię z wodą zgodnie z instrukcją, aż zżeluje i będzie ugotowana; podawaj z sosem."
+    },
+    "119": {
+      "source": "TL:Batar daan",
+      "name": "Batar daan",
+      "ingredients": "kukurydza, dynia, ugotowana fasola mung, cebula",
+      "preparation": "Gotuj kukurydzę i dynię z cebulą do miękkości, dodaj ugotowaną fasolę mung i podgrzej."
+    },
+    "120": {
+      "source": "BT:Ema datshi",
+      "name": "Ema datshi",
+      "ingredients": "papryczki chili, pasteryzowany ser, cebula, masło",
+      "preparation": "Duś pokrojone papryczki i cebulę z odrobiną wody, dodaj ser i masło, mieszaj do roztopienia."
+    },
+    "121": {
+      "source": "MV:Mas huni",
+      "name": "Mas huni",
+      "ingredients": "tuńczyk z puszki, starty kokos, cebula, limonka",
+      "preparation": "Odcedź tuńczyka, wymieszaj z kokosem, posiekaną cebulą i limonką; podawaj świeże z płaskim chlebem."
+    },
+    "122": {
+      "source": "AF:Borani banjan",
+      "name": "Borani banjan",
+      "ingredients": "bakłażan, pomidory, czosnek, jogurt, olej",
+      "preparation": "Upiecz lub usmaż bakłażana do miękkości, duś z pomidorami, podawaj z pasteryzowanym jogurtem czosnkowym."
+    },
+    "123": {
+      "source": "TM:Dogroma-inspired bread and lamb soup",
+      "name": "Zupa chlebowa z jagnięciną w stylu dogroma",
+      "ingredients": "jagnięcina, płaski chleb, cebula, bulion",
+      "preparation": "Gotuj jagnięcinę do miękkości i bezpiecznej gotowości, rozdrobnij mięso, połącz porwany chleb i cebulę z gorącym bulionem."
+    },
+    "124": {
+      "source": "KP:Pyongyang-style cold noodles",
+      "name": "Zimny makaron w stylu Pjongjangu",
+      "ingredients": "makaron gryczany, ugotowana wołowina, ogórek, schłodzony bulion",
+      "preparation": "Ugotuj makaron, opłucz zimną wodą pitną, dodaj odpowiednio schłodzony bulion i ugotowaną wołowinę, podawaj od razu."
+    },
+    "125": {
+      "source": "BY:Draniki",
+      "name": "Draniki",
+      "ingredients": "ziemniaki, cebula, jajko, mąka, olej",
+      "preparation": "Wymieszaj starte ziemniaki z cebulą, jajkiem i mąką; smaż cienkie placki do pełnej gotowości."
+    },
+    "126": {
+      "source": "RU:Buckwheat kasha",
+      "name": "Kasza gryczana",
+      "ingredients": "kasza gryczana, woda, masło",
+      "preparation": "Opłucz kaszę, gotuj w wodzie według opakowania do miękkości, dodaj masło według uznania."
+    },
+    "127": {
+      "source": "AD:Trinxat",
+      "name": "Trinxat",
+      "ingredients": "ziemniaki, kapusta, czosnek, boczek",
+      "preparation": "Ugotuj ziemniaki i kapustę, rozgnieć razem, smaż z czosnkiem i całkowicie ugotowanym boczkiem do zrumienienia."
+    },
+    "128": {
+      "source": "MC:Barbagiuan",
+      "name": "Barbagiuan",
+      "ingredients": "ciasto, boćwina, ricotta, cebula",
+      "preparation": "Ugotuj posiekaną boćwinę i cebulę, wymieszaj z ricottą, napełnij małe kieszonki ciasta i smaż do gotowości ciasta."
+    },
+    "129": {
+      "source": "SM:Piadina",
+      "name": "Piadina",
+      "ingredients": "mąka, woda, oliwa, sól",
+      "preparation": "Zagnieć miękkie ciasto, odstaw, rozwałkuj cienkie krążki i smaż na gorącej patelni do gotowości obu stron."
+    },
+    "130": {
+      "source": "LI:Käsknöpfle",
+      "name": "Käsknöpfle",
+      "ingredients": "mąka, jajka, woda, ser, cebula",
+      "preparation": "Przeciśnij gęste ciasto jajeczne przez przyrząd do szpecli do wrzątku; ugotuj, odcedź, wymieszaj z serem i smażoną cebulą."
+    },
+    "131": {
+      "source": "VA:Roman-style cacio e pepe",
+      "name": "Rzymskie cacio e pepe",
+      "ingredients": "makaron, ser pecorino, czarny pieprz",
+      "preparation": "Ugotuj makaron, poza ogniem wymieszaj z drobno startym serem, pieprzem i odrobiną wody z makaronu. Regionalne danie rzymskie, nie odrębna tradycja Watykanu."
+    },
+    "132": {
+      "source": "UY:Tortas fritas",
+      "name": "Tortas fritas",
+      "ingredients": "mąka, woda, sól, proszek do pieczenia, olej",
+      "preparation": "Zagnieć ciasto, uformuj cienkie krążki i smaż w oleju do zrumienienia i pełnej gotowości."
+    },
+    "133": {
+      "source": "VE:Cachapas",
+      "name": "Cachapas",
+      "ingredients": "słodka kukurydza, mleko, mąka kukurydziana, ser",
+      "preparation": "Zmiksuj kukurydzę z mlekiem i mąką, smaż grube placki na patelni do gotowości, złóż z serem w środku."
+    },
+    "134": {
+      "source": "GY:Cook-up rice",
+      "name": "Cook-up rice",
+      "ingredients": "ryż, ugotowana fasola czarne oczko, mleko kokosowe, cebula, tymianek",
+      "preparation": "Gotuj ryż z mlekiem kokosowym, cebulą, tymiankiem i ugotowaną fasolą do miękkości."
+    },
+    "135": {
+      "source": "SR:Nasi goreng",
+      "name": "Nasi goreng",
+      "ingredients": "ugotowany ryż, sos sojowy, cebula, czosnek, jajko",
+      "preparation": "Podsmaż cebulę i czosnek, całkowicie zetnij jajko, dodaj świeżo ugotowany lub bezpiecznie schłodzony ryż i sos sojowy, dobrze podgrzej."
+    },
+    "136": {
+      "source": "PA:Sancocho",
+      "name": "Sancocho",
+      "ingredients": "kurczak, jadalny pochrzyn, cebula, culantro, bulion",
+      "preparation": "Gotuj kurczaka i obrany pochrzyn z cebulą i ziołami, aż pochrzyn zmięknie, a kurczak osiągnie 74°C."
+    },
+    "137": {
+      "source": "NI:Güirilas",
+      "name": "Güirilas",
+      "ingredients": "świeża słodka kukurydza, sól, ser",
+      "preparation": "Zmiel kukurydzę na gęste ciasto, uformuj placki i smaż na patelni do pełnej gotowości; podawaj z serem."
+    },
+    "138": {
+      "source": "HN:Baleadas",
+      "name": "Baleadas",
+      "ingredients": "tortille pszenne, ugotowana fasola, ser, kwaśna śmietana",
+      "preparation": "Podgrzej tortille i rozgniecioną ugotowaną fasolę, napełnij fasolą, serem i pasteryzowaną śmietaną, złóż i podawaj."
+    },
+    "139": {
+      "source": "SV:Pupusas",
+      "name": "Pupusas",
+      "ingredients": "masa harina, woda, ser, ugotowana fasola",
+      "preparation": "Wymieszaj masa z wodą, uformuj krążki nadziewane serem lub ugotowaną fasolą, smaż na płycie do pełnego ugotowania ciasta."
+    },
+    "140": {
+      "source": "GT:Rellenitos de plátano",
+      "name": "Nadziewane plantany",
+      "ingredients": "dojrzałe plantany, ugotowana czarna fasola, cukier, olej",
+      "preparation": "Ugotuj obrane plantany, rozgnieć, napełnij rozgniecioną ugotowaną fasolą, uformuj i smaż do zrumienienia."
+    },
+    "141": {
+      "source": "BZ:Rice and beans",
+      "name": "Ryż z fasolą",
+      "ingredients": "ryż, ugotowana czerwona fasola, mleko kokosowe, cebula, tymianek",
+      "preparation": "Gotuj ryż z ugotowaną fasolą, mlekiem kokosowym i przyprawami do miękkości."
+    },
+    "142": {
+      "source": "HT:Soup joumou",
+      "name": "Zupa joumou",
+      "ingredients": "dynia, wołowina, marchew, kapusta, ziemniak, makaron",
+      "preparation": "Gotuj wołowinę do miękkości, dodaj purée z dyni i warzywa, ugotuj makaron w zupie."
+    },
+    "143": {
+      "source": "BS:Peas and rice",
+      "name": "Ryż z grochem gołębim",
+      "ingredients": "ryż, ugotowany groch gołębi, pomidory, cebula, tymianek",
+      "preparation": "Podsmaż cebulę i pomidory, dodaj ryż, ugotowany groch, tymianek i wodę; gotuj do miękkości ryżu."
+    },
+    "144": {
+      "source": "BB:Cou-cou",
+      "name": "Cou-cou",
+      "ingredients": "kasza kukurydziana, okra, woda, masło",
+      "preparation": "Gotuj pokrojoną okrę, stopniowo wmieszaj kaszę i gotuj, aż będzie gładka i całkowicie ugotowana."
+    },
+    "145": {
+      "source": "TT:Doubles-inspired chickpea flatbread",
+      "name": "Chleb z ciecierzycą w stylu doubles",
+      "ingredients": "mąka, drożdże, kurkuma, ugotowana ciecierzyca, curry w proszku",
+      "preparation": "Przygotuj małe drożdżowe placki i usmaż do gotowości; duś ciecierzycę z curry i podawaj między plackami."
+    },
+    "146": {
+      "source": "GD:Oil down-inspired vegetable stew",
+      "name": "Gulasz warzywny w stylu oil down",
+      "ingredients": "owoc chlebowca, dynia, mleko kokosowe, kurkuma, warzywa liściaste",
+      "preparation": "Gotuj obrany jadalny owoc chlebowca i dynię z mlekiem kokosowym i kurkumą, dodaj umyte liście i gotuj do miękkości. Wersja bezmięsna."
+    },
+    "147": {
+      "source": "LC:Green fig and saltfish",
+      "name": "Zielone banany i solony dorsz",
+      "ingredients": "zielone banany do gotowania, solony dorsz, cebula, pomidory",
+      "preparation": "Odsalaj rybę w lodówce zgodnie z opakowaniem, dokładnie ugotuj i rozdrobnij; podawaj z ugotowanymi obranymi bananami i podsmażonymi warzywami."
+    },
+    "148": {
+      "source": "VC:Roasted breadfruit and fish",
+      "name": "Pieczony owoc chlebowca z rybą",
+      "ingredients": "jadalny owoc chlebowca, ryba, limonka, olej",
+      "preparation": "Upiecz przygotowany owoc chlebowca do miękkości; ugotuj rybę do 63°C wewnątrz i podawaj z limonką."
+    },
+    "149": {
+      "source": "AG:Fungee",
+      "name": "Fungee",
+      "ingredients": "kasza kukurydziana, okra, woda",
+      "preparation": "Ugotuj pokrojoną okrę, stopniowo wmieszaj kaszę i gotuj do zgęstnienia i pełnej gotowości."
+    },
+    "150": {
+      "source": "DM:Callaloo-style soup",
+      "name": "Zupa w stylu callaloo",
+      "ingredients": "szpinak, mleko kokosowe, cebula, okra",
+      "preparation": "Gotuj umyty szpinak, cebulę i okrę z mlekiem kokosowym do miękkości; zmiksuj według uznania. Wersja ze szpinakiem."
+    },
+    "151": {
+      "source": "KN:Coconut dumplings",
+      "name": "Kluski kokosowe",
+      "ingredients": "mąka, starty kokos, woda, sól",
+      "preparation": "Wymieszaj składniki na zwarte ciasto, uformuj małe kluski i gotuj do pełnej gotowości."
+    },
+    "152": {
+      "source": "CM:Ndolé-inspired greens",
+      "name": "Warzywa liściaste w stylu ndolé",
+      "ingredients": "szpinak, mielone orzeszki ziemne, cebula, ugotowane krewetki",
+      "preparation": "Duś umyte liście z cebulą i orzeszkami do pełnej gotowości, dodaj ugotowane krewetki i dobrze podgrzej. Wersja ze szpinakiem."
+    },
+    "153": {
+      "source": "CI:Alloco",
+      "name": "Alloco",
+      "ingredients": "dojrzałe plantany, olej, sól",
+      "preparation": "Obierz i pokrój dojrzałe plantany, smaż na oleju do zrumienienia i miękkości, odsącz i dopraw."
+    },
+    "154": {
+      "source": "BJ:Amiwo",
+      "name": "Amiwo",
+      "ingredients": "mąka kukurydziana, pomidory, cebula, olej, bulion",
+      "preparation": "Podsmaż pomidory i cebulę na oleju, dodaj bulion i stopniowo wmieszaj mąkę; gotuj dokładnie do zgęstnienia."
+    },
+    "155": {
+      "source": "TG:Djenkoume",
+      "name": "Djenkoume",
+      "ingredients": "mąka kukurydziana, pomidory, cebula, bulion, olej",
+      "preparation": "Duś pomidory i cebulę z bulionem, wmieszaj mąkę i gotuj do uzyskania zwartej, ugotowanej masy."
+    },
+    "156": {
+      "source": "BF:Riz gras",
+      "name": "Riz gras",
+      "ingredients": "ryż, pomidory, cebula, papryka, kurczak",
+      "preparation": "Ugotuj kurczaka z warzywami do 74°C wewnątrz, dodaj ryż i bulion, gotuj do miękkości ryżu."
+    },
+    "157": {
+      "source": "ML:Tiguadege na",
+      "name": "Tiguadege na",
+      "ingredients": "wołowina, pasta z orzeszków ziemnych, pomidory, cebula, marchew",
+      "preparation": "Duś wołowinę z pomidorami i warzywami, wmieszaj pastę orzechową i gotuj do miękkości mięsa."
+    },
+    "158": {
+      "source": "NE:Dambou",
+      "name": "Dambou",
+      "ingredients": "kuskus z prosa, liście moringi, cebula, olej",
+      "preparation": "Przygotuj kuskus według instrukcji, dokładnie ugotuj spożywcze liście moringi i cebulę, wymieszaj i podawaj."
+    },
+    "159": {
+      "source": "TD:Daraba",
+      "name": "Daraba",
+      "ingredients": "okra, warzywa liściaste, batat, pomidory, pasta z orzeszków ziemnych",
+      "preparation": "Gotuj przygotowane warzywa do miękkości, wmieszaj pastę orzechową i dokładnie podgrzej."
+    },
+    "160": {
+      "source": "GN:Poulet yassa",
+      "name": "Kurczak yassa",
+      "ingredients": "kurczak, cebula, cytryna, musztarda, olej",
+      "preparation": "Marynuj kurczaka w lodówce z cytryną i musztardą, gotuj z cebulą do 74°C wewnątrz."
+    },
+    "161": {
+      "source": "SL:Groundnut stew",
+      "name": "Gulasz orzechowy",
+      "ingredients": "pasta z orzeszków ziemnych, kurczak, pomidory, cebula, papryka",
+      "preparation": "Duś kurczaka z warzywami i pastą orzechową, upewniając się, że mięso osiągnęło 74°C wewnątrz."
+    },
+    "162": {
+      "source": "LR:Palava sauce-inspired greens",
+      "name": "Warzywa liściaste w stylu palava",
+      "ingredients": "szpinak, cebula, pomidory, olej palmowy, ugotowana ryba",
+      "preparation": "Duś cebulę, pomidory i umyty szpinak do miękkości, dodaj ugotowaną rybę i dobrze podgrzej. Wersja uproszczona."
+    },
+    "163": {
+      "source": "GM:Domoda",
+      "name": "Domoda",
+      "ingredients": "pasta z orzeszków ziemnych, dynia, pomidory, cebula, kurczak",
+      "preparation": "Duś dynię, pomidory, cebulę i kurczaka z pastą orzechową, aż warzywa zmiękną, a kurczak osiągnie 74°C."
+    },
+    "164": {
+      "source": "GW:Caldo de mancarra",
+      "name": "Caldo de mancarra",
+      "ingredients": "pasta z mielonych orzeszków ziemnych, kurczak, cebula, pomidory, ryż",
+      "preparation": "Duś kurczaka z cebulą, pomidorami i pastą orzechową do 74°C wewnątrz; podawaj na ugotowanym ryżu."
+    },
+    "165": {
+      "source": "CV:Cachupa",
+      "name": "Cachupa",
+      "ingredients": "kukurydza hominy, ugotowana fasola, batat, cebula, ryba",
+      "preparation": "Ugotuj przygotowaną kukurydzę do miękkości, dodaj fasolę i warzywa, następnie ugotuj rybę do 63°C wewnątrz."
+    },
+    "166": {
+      "source": "MR:Fish and rice",
+      "name": "Ryba z ryżem",
+      "ingredients": "ryba, ryż, pomidory, marchew, cebula",
+      "preparation": "Gotuj ryż i warzywa w bulionie do miękkości; ugotuj rybę osobno do 63°C i podawaj razem."
+    },
+    "167": {
+      "source": "RW:Isombe-inspired greens",
+      "name": "Warzywa liściaste w stylu isombe",
+      "ingredients": "szpinak, pasta z orzeszków ziemnych, cebula, czosnek",
+      "preparation": "Ugotuj umyty szpinak z cebulą i czosnkiem, dodaj pastę orzechową i duś. Wersja bez liści manioku."
+    },
+    "168": {
+      "source": "BI:Ibiharage",
+      "name": "Ibiharage",
+      "ingredients": "ugotowana czerwona fasola, cebula, czosnek, pomidory, olej",
+      "preparation": "Podsmaż cebulę i czosnek, dodaj pomidory i całkowicie ugotowaną fasolę, duś do połączenia smaków."
+    },
+    "169": {
+      "source": "MW:Nsima",
+      "name": "Nsima",
+      "ingredients": "kasza kukurydziana, woda",
+      "preparation": "Stopniowo wsypuj kaszę do gorącej wody, gotuj, mieszając, do zgęstnienia i pełnej gotowości."
+    },
+    "170": {
+      "source": "AO:Funje",
+      "name": "Funje",
+      "ingredients": "komercyjna jadalna mąka z manioku, woda",
+      "preparation": "Użyj komercyjnie przetworzonej jadalnej mąki z manioku; gotuj w wodzie zgodnie z opakowaniem do zgęstnienia."
+    },
+    "171": {
+      "source": "MZ:Matapa-inspired spinach",
+      "name": "Szpinak w stylu matapa",
+      "ingredients": "szpinak, mleko kokosowe, orzeszki ziemne, czosnek",
+      "preparation": "Gotuj umyty szpinak z mlekiem kokosowym, mielonymi orzeszkami i czosnkiem do pełnej gotowości. Wersja zastępująca liście manioku."
+    },
+    "172": {
+      "source": "NA:Mahangu porridge",
+      "name": "Kasza mahangu",
+      "ingredients": "mąka z prosa perłowego, woda",
+      "preparation": "Wmieszaj mąkę do gorącej wody i gotuj według instrukcji na opakowaniu."
+    },
+    "173": {
+      "source": "BW:Seswaa",
+      "name": "Seswaa",
+      "ingredients": "wołowina, woda, sól",
+      "preparation": "Gotuj wołowinę do pełnej gotowości i dużej miękkości, usuń kości i rozdrobnij mięso."
+    },
+    "174": {
+      "source": "LS:Papa and moroho",
+      "name": "Papa i moroho",
+      "ingredients": "kasza kukurydziana, warzywa liściaste, cebula",
+      "preparation": "Ugotuj kaszę według opakowania; podsmaż umyte liście z cebulą do miękkości."
+    },
+    "175": {
+      "source": "SZ:Sishwala",
+      "name": "Sishwala",
+      "ingredients": "kasza kukurydziana, woda, ugotowana fasola",
+      "preparation": "Gotuj kaszę do zgęstnienia i pełnej gotowości; podawaj z gorącą ugotowaną fasolą."
+    },
+    "176": {
+      "source": "CD:Pondu-inspired spinach",
+      "name": "Szpinak w stylu pondu",
+      "ingredients": "szpinak, cebula, bakłażan, olej palmowy",
+      "preparation": "Duś umyty szpinak, cebulę i bakłażana na oleju do miękkości. Wersja zastępująca liście manioku."
+    },
+    "177": {
+      "source": "CG:Saka-saka-inspired stew",
+      "name": "Gulasz w stylu saka-saka",
+      "ingredients": "szpinak, cebula, pomidory, pasta z orzeszków ziemnych",
+      "preparation": "Ugotuj cebulę i pomidory, dodaj umyty szpinak i pastę orzechową, duś do miękkości. Wersja ze szpinakiem."
+    },
+    "178": {
+      "source": "GA:Poulet nyembwe",
+      "name": "Poulet nyembwe",
+      "ingredients": "kurczak, gotowy sos z owoców palmy, cebula, czosnek",
+      "preparation": "Duś kurczaka z cebulą, czosnkiem i sosem, aż kurczak osiągnie 74°C wewnątrz."
+    },
+    "179": {
+      "source": "GQ:Fish in peanut sauce",
+      "name": "Ryba w sosie orzechowym",
+      "ingredients": "ryba, pasta z orzeszków ziemnych, pomidory, cebula",
+      "preparation": "Duś cebulę i pomidory z pastą orzechową, dodaj rybę i ugotuj do 63°C wewnątrz."
+    },
+    "180": {
+      "source": "CF:Kanda",
+      "name": "Kanda",
+      "ingredients": "mielona wołowina, pestki dyni, cebula, pomidory",
+      "preparation": "Wymieszaj mięso z mielonymi pestkami i cebulą, uformuj kulki i duś w sosie pomidorowym do 71°C wewnątrz."
+    },
+    "181": {
+      "source": "ST:Calulu-inspired fish stew",
+      "name": "Gulasz rybny w stylu calulu",
+      "ingredients": "ryba, okra, pomidory, cebula, szpinak",
+      "preparation": "Gotuj umyte warzywa do miękkości, dodaj rybę i gotuj do 63°C wewnątrz. Wersja uproszczona."
+    },
+    "182": {
+      "source": "SS:Kisra-inspired flatbread",
+      "name": "Płaski chleb w stylu kisra",
+      "ingredients": "mąka sorgo, woda, proszek do pieczenia",
+      "preparation": "Wymieszaj ciasto, rozprowadź cienko na gorącej płycie i dokładnie usmaż. Wersja niefermentowana."
+    },
+    "183": {
+      "source": "ER:Shiro",
+      "name": "Shiro",
+      "ingredients": "mąka z ciecierzycy, cebula, pomidory, berbere",
+      "preparation": "Podsmaż cebulę, pomidory i przyprawy; wmieszaj mąkę i wodę, dokładnie ugotuj."
+    },
+    "184": {
+      "source": "DJ:Skoudehkaris",
+      "name": "Skoudehkaris",
+      "ingredients": "ryż, jagnięcina, cebula, pomidory, kardamon",
+      "preparation": "Duś jagnięcinę z warzywami i przyprawami do miękkości, dodaj ryż i bulion, gotuj do gotowości."
+    },
+    "185": {
+      "source": "SO:Bariis iskukaris",
+      "name": "Bariis iskukaris",
+      "ingredients": "ryż, cebula, pomidory, kmin rzymski, kardamon",
+      "preparation": "Podsmaż cebulę i przyprawy, dodaj pomidory, ryż i bulion, gotuj do miękkości ryżu."
+    },
+    "186": {
+      "source": "KM:Coconut fish curry",
+      "name": "Kokosowe curry rybne",
+      "ingredients": "ryba, mleko kokosowe, cebula, kurkuma, limonka",
+      "preparation": "Duś cebulę i przyprawy w mleku kokosowym, dodaj rybę i ugotuj do 63°C; dodaj limonkę."
+    },
+    "187": {
+      "source": "MU:Rougaille",
+      "name": "Rougaille",
+      "ingredients": "pomidory, cebula, czosnek, imbir, tymianek",
+      "preparation": "Podsmaż cebulę, czosnek i imbir, dodaj pomidory i tymianek, duś do uzyskania gęstego sosu."
+    },
+    "188": {
+      "source": "SC:Creole fish curry",
+      "name": "Kreolskie curry rybne",
+      "ingredients": "ryba, mleko kokosowe, przyprawy curry, cebula",
+      "preparation": "Gotuj cebulę i przyprawy z mlekiem kokosowym, dodaj rybę i duś do 63°C wewnątrz."
+    },
+    "189": {
+      "source": "KI:Fish with coconut and rice",
+      "name": "Ryba z kokosem i ryżem",
+      "ingredients": "ryba, mleko kokosowe, ryż, limonka",
+      "preparation": "Ugotuj ryż, duś rybę w mleku kokosowym do 63°C wewnątrz, dodaj limonkę."
+    },
+    "190": {
+      "source": "TV:Coconut breadfruit",
+      "name": "Owoc chlebowca z kokosem",
+      "ingredients": "jadalny owoc chlebowca, mleko kokosowe, woda",
+      "preparation": "Obierz owoc i usuń rdzeń, ugotuj do miękkości i duś z mlekiem kokosowym."
+    },
+    "191": {
+      "source": "NR:Grilled fish with coconut",
+      "name": "Grillowana ryba z kokosem",
+      "ingredients": "ryba, kokos, limonka, olej",
+      "preparation": "Grilluj rybę do 63°C wewnątrz i podawaj ze startym kokosem i limonką."
+    },
+    "192": {
+      "source": "PW:Taro with coconut milk",
+      "name": "Taro w mleku kokosowym",
+      "ingredients": "handlowe jadalne taro, mleko kokosowe, woda",
+      "preparation": "Obierz jadalne taro, dokładnie ugotuj do pełnej miękkości, wylej wodę i duś z mlekiem kokosowym. Nigdy nie jedz surowego taro."
+    },
+    "193": {
+      "source": "FM:Breadfruit and coconut mash",
+      "name": "Purée z chlebowca i kokosa",
+      "ingredients": "jadalny owoc chlebowca, mleko kokosowe, sól",
+      "preparation": "Obierz owoc i usuń rdzeń, ugotuj do miękkości, rozgnieć z ciepłym mlekiem kokosowym."
+    },
+    "194": {
+      "source": "MH:Fish and breadfruit",
+      "name": "Ryba z owocem chlebowca",
+      "ingredients": "ryba, jadalny owoc chlebowca, mleko kokosowe",
+      "preparation": "Ugotuj obrany owoc bez rdzenia do miękkości; duś rybę w mleku kokosowym do 63°C wewnątrz."
+    },
+    "195": {
+      "source": "UA:Varenyky with cherries",
+      "name": "Pierogi z wiśniami",
+      "ingredients": "mąka, woda, wiśnie bez pestek, cukier",
+      "preparation": "Zagnieć ciasto z mąki i wody, napełnij krążki wiśniami i cukrem, zlep i gotuj do ugotowania ciasta."
+    },
+    "196": {
+      "source": "UA:Holubtsi",
+      "name": "Gołąbki",
+      "ingredients": "kapusta, mielona wieprzowina lub wołowina, ryż, pomidory, cebula",
+      "preparation": "Zmiękcz liście kapusty, napełnij ugotowanym ryżem i mięsem mielonym, zwiń i duś w sosie pomidorowym do 71°C w nadzieniu."
+    },
+    "197": {
+      "source": "UA:Syrnyky",
+      "name": "Serniczki",
+      "ingredients": "twaróg, jajko, mąka, cukier, olej",
+      "preparation": "Wymieszaj twaróg, jajko, cukier i mąkę, uformuj małe placki i smaż na średnim ogniu do pełnej gotowości w środku."
+    },
+    "198": {
+      "source": "UA:Banosh",
+      "name": "Banosz",
+      "ingredients": "kasza kukurydziana, kwaśna śmietana, woda, bryndza",
+      "preparation": "Podgrzej śmietanę rozcieńczoną wodą, wmieszaj kaszę i gotuj łagodnie do miękkości; posyp serem."
+    },
+    "199": {
+      "source": "MD:Plăcinte with cheese",
+      "name": "Plăcinte z serem",
+      "ingredients": "mąka, woda, olej, twaróg, koperek",
+      "preparation": "Zagnieć miękkie ciasto, odstaw, cienko rozwałkuj, napełnij serem i koperkiem, złóż i smaż na patelni do pełnego ugotowania ciasta."
     }
   }
 };
