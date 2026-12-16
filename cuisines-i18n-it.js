@@ -1,4 +1,4 @@
-/* Italian translation: 620/1000; not yet enabled in the UI. */
+/* Italian translation: 720/1000; not yet enabled in the UI. */
 window.SUNLIGHT_CUISINES_IT={
   "labels": [
     "Cucine del mondo",
@@ -3732,6 +3732,606 @@ window.SUNLIGHT_CUISINES_IT={
       "name": "Pastel de choclo – sformato di mais",
       "ingredients": "mais, latte, manzo macinato, cipolla",
       "preparation": "Cuocere carne macinata e cipolla fino a 71 °C, coprire con purè di mais cotto e infornare finché è caldo e dorato."
+    },
+    "620": {
+      "source": "CL:Cazuela de ave",
+      "name": "Cazuela de ave – zuppa di pollo",
+      "ingredients": "pollo, patata, zucca, mais, riso",
+      "preparation": "Stufare il pollo con verdure e riso finché tutto è tenero e il pollo raggiunge 74 °C."
+    },
+    "621": {
+      "source": "CL:Sopaipillas",
+      "name": "Sopaipillas",
+      "ingredients": "farina, zucca cotta, burro, olio",
+      "preparation": "Impastare la zucca con la farina, ritagliare dischi e friggere fino a completa cottura."
+    },
+    "622": {
+      "source": "CL:Leche asada",
+      "name": "Leche asada – crema al latte al forno",
+      "ingredients": "latte, uova, zucchero, vaniglia",
+      "preparation": "Sbattere gli ingredienti e infornare in uno stampo fino a 71 °C al centro; raffreddare rapidamente."
+    },
+    "623": {
+      "source": "EC:Locro de papa",
+      "name": "Locro de papa – zuppa di patate",
+      "ingredients": "patata, latte, cipolla, formaggio, annatto",
+      "preparation": "Cuocere le patate con cipolla e annatto, schiacciarle parzialmente, aggiungere latte e formaggio e scaldare bene."
+    },
+    "624": {
+      "source": "EC:Encebollado",
+      "name": "Encebollado",
+      "ingredients": "tonno, manioca commestibile sbucciata commerciale, pomodori, cipolla, lime",
+      "preparation": "Preparare la manioca lavorata secondo la confezione; cuocere il tonno nel brodo di pomodoro fino a 63 °C, aggiungere manioca e guarnire con cipolla e lime."
+    },
+    "625": {
+      "source": "EC:Bolón de verde",
+      "name": "Bolón de verde",
+      "ingredients": "platani verdi da cottura, formaggio, olio",
+      "preparation": "Cuocere i platani sbucciati finché sono teneri, schiacciarli con formaggio, formare palline e friggere finché sono calde all'interno."
+    },
+    "626": {
+      "source": "EC:Arroz con menestra",
+      "name": "Arroz con menestra – riso con lenticchie",
+      "ingredients": "riso, lenticchie, pomodori, cipolla, cumino",
+      "preparation": "Stufare le lenticchie con le verdure finché sono tenere e servire con riso cotto."
+    },
+    "627": {
+      "source": "BO:Silpancho",
+      "name": "Silpancho",
+      "ingredients": "bistecca di manzo, pangrattato, riso, patata, uovo",
+      "preparation": "Impanare la bistecca intera, cuocerla fino a 63 °C al cuore e lasciarla riposare tre minuti; servire con riso, patate cotte e uovo completamente cotto."
+    },
+    "628": {
+      "source": "BO:Salteñas-inspired pastry",
+      "name": "Fagottini ispirati alle salteñas",
+      "ingredients": "pasta, manzo macinato, patata, piselli, cipolla",
+      "preparation": "Cuocere il ripieno di carne e verdure fino a 71 °C, raffreddarlo rapidamente, farcire la pasta e infornare fino a completa cottura."
+    },
+    "629": {
+      "source": "BO:Majadito",
+      "name": "Majadito",
+      "ingredients": "riso, manzo cotto, cipolla, pomodori, uovo",
+      "preparation": "Cuocere il riso con pomodori e cipolla, aggiungere manzo cotto sfilacciato e scaldare bene; servire con uovo cotto."
+    },
+    "630": {
+      "source": "BO:Humintas al horno",
+      "name": "Humintas al forno",
+      "ingredients": "mais fresco, formaggio, burro, anice",
+      "preparation": "Frullare il mais, mescolare con formaggio, burro e anice e infornare in piccoli stampi finché il composto si rassoda."
+    },
+    "631": {
+      "source": "PY:Chipa",
+      "name": "Chipa",
+      "ingredients": "amido di manioca alimentare commerciale, formaggio, uovo, burro",
+      "preparation": "Mescolare l'impasto, formare anelli e infornare fino a completa cottura."
+    },
+    "632": {
+      "source": "PY:Mbejú",
+      "name": "Mbejú",
+      "ingredients": "amido di manioca alimentare commerciale, formaggio, burro, latte",
+      "preparation": "Preparare un impasto granuloso, pressarlo in una padella e cuocere completamente su entrambi i lati."
+    },
+    "633": {
+      "source": "PY:Bori bori",
+      "name": "Bori bori",
+      "ingredients": "pollo, brodo, farina di mais, formaggio, verdure",
+      "preparation": "Cuocere pollo e verdure fino a 74 °C al cuore della carne, aggiungere piccole palline di mais e formaggio e cuocere completamente."
+    },
+    "634": {
+      "source": "PY:Chipa guasu",
+      "name": "Chipa guasu",
+      "ingredients": "mais fresco, latte, formaggio, uova, cipolla",
+      "preparation": "Frullare il mais con latte, aggiungere cipolla appassita, formaggio e uova e infornare fino a 71 °C al centro."
+    },
+    "635": {
+      "source": "AU:Lamingtons",
+      "name": "Lamingtons – dolcetti australiani",
+      "ingredients": "pan di Spagna, cacao, zucchero a velo, cocco grattugiato",
+      "preparation": "Tagliare il pan di Spagna cotto a cubetti, immergerli nella glassa al cacao e passarli nel cocco grattugiato."
+    },
+    "636": {
+      "source": "AU:Australian meat pie",
+      "name": "Tortino australiano di carne",
+      "ingredients": "pasta, manzo macinato, cipolla, salsa di carne",
+      "preparation": "Cuocere il manzo macinato con cipolla e salsa fino a 71 °C, farcire la pasta e infornare fino a completa cottura."
+    },
+    "637": {
+      "source": "AU:ANZAC biscuits",
+      "name": "Biscotti ANZAC",
+      "ingredients": "fiocchi d'avena, farina, cocco grattugiato, golden syrup, burro",
+      "preparation": "Mescolare gli ingredienti secchi con burro fuso e sciroppo, formare biscotti e infornare fino a completa cottura."
+    },
+    "638": {
+      "source": "AU:Pumpkin soup",
+      "name": "Zuppa di zucca",
+      "ingredients": "zucca, cipolla, brodo, panna",
+      "preparation": "Cuocere zucca e cipolla nel brodo finché sono tenere, frullare, aggiungere panna e scaldare bene."
+    },
+    "639": {
+      "source": "NZ:Hāngī-inspired oven meal",
+      "name": "Pasto al forno ispirato allo hāngī",
+      "ingredients": "pollo, patata dolce, zucca, cavolo",
+      "preparation": "Arrostire pollo e verdure in una teglia coperta finché le verdure sono tenere e il pollo raggiunge 74 °C. Variante al forno."
+    },
+    "640": {
+      "source": "NZ:Pavlova",
+      "name": "Pavlova",
+      "ingredients": "albumi, zucchero, amido di mais, panna, frutta",
+      "preparation": "Usare albumi pastorizzati, montarli con zucchero, cuocere la meringa finché è soda, raffreddare e decorare con panna montata e frutta lavata."
+    },
+    "641": {
+      "source": "NZ:Afghan biscuits",
+      "name": "Biscotti Afghan",
+      "ingredients": "farina, burro, cacao, fiocchi di mais, cioccolato",
+      "preparation": "Mescolare l'impasto con fiocchi di mais, infornare piccoli biscotti fino a cottura, raffreddarli e coprirli con glassa al cioccolato."
+    },
+    "642": {
+      "source": "NZ:Māori fry bread",
+      "name": "Pane fritto māori",
+      "ingredients": "farina, lievito di birra, acqua, sale, olio",
+      "preparation": "Lasciare lievitare l'impasto, formare piccoli pezzi e friggere fino a completa cottura interna."
+    },
+    "643": {
+      "source": "FJ:Fish lolo",
+      "name": "Fish lolo – pesce al cocco",
+      "ingredients": "pesce, latte di cocco, cipolla, pomodori",
+      "preparation": "Cuocere il pesce con verdure e latte di cocco fino a 63 °C al cuore."
+    },
+    "644": {
+      "source": "FJ:Fijian chicken curry",
+      "name": "Curry di pollo delle Figi",
+      "ingredients": "pollo, patata, cipolla, aglio, spezie al curry",
+      "preparation": "Stufare pollo e patate con spezie finché le patate sono tenere e la carne raggiunge 74 °C."
+    },
+    "645": {
+      "source": "FJ:Vakalolo-inspired coconut pudding",
+      "name": "Budino al cocco ispirato al vakalolo",
+      "ingredients": "farina di manioca alimentare commerciale, latte di cocco, zucchero",
+      "preparation": "Usare farina di manioca lavorata commercialmente e cuocere completamente con latte di cocco e zucchero secondo la confezione. Ricetta adattata."
+    },
+    "646": {
+      "source": "FJ:Lovo-inspired roasted vegetables",
+      "name": "Verdure arrosto ispirate al lovo",
+      "ingredients": "patata dolce, zucca, platano da cottura, latte di cocco",
+      "preparation": "Cuocere in forno le verdure sbucciate con latte di cocco in una teglia coperta finché sono tenere. Variante al forno."
+    },
+    "647": {
+      "source": "WS:Pani popo",
+      "name": "Pani popo – panini al cocco",
+      "ingredients": "farina, lievito di birra, acqua, latte di cocco, zucchero",
+      "preparation": "Formare panini con la pasta lievitata, versare intorno latte di cocco zuccherato e infornare fino a completa cottura."
+    },
+    "648": {
+      "source": "WS:Fa'alifu fa'i",
+      "name": "Fa'alifu fa'i – platani al cocco",
+      "ingredients": "platani verdi da cottura, latte di cocco, cipolla",
+      "preparation": "Lessare i platani sbucciati finché sono teneri, scolarli e stufarli con latte di cocco e cipolla."
+    },
+    "649": {
+      "source": "WS:Koko alaisa",
+      "name": "Koko alaisa – riso al cacao",
+      "ingredients": "riso, cacao, latte di cocco, zucchero",
+      "preparation": "Cuocere il riso finché è tenero, incorporare cacao, latte di cocco e zucchero e cuocere fino a ottenere una crema."
+    },
+    "650": {
+      "source": "WS:Palusami-inspired spinach",
+      "name": "Spinaci ispirati al palusami",
+      "ingredients": "spinaci, crema di cocco, cipolla",
+      "preparation": "Infornare spinaci lavati e cipolla con crema di cocco in una teglia coperta finché sono teneri. Variante con spinaci."
+    },
+    "651": {
+      "source": "TO:Lu pulu-inspired beef",
+      "name": "Manzo ispirato al lu pulu",
+      "ingredients": "manzo in scatola cotto, spinaci, latte di cocco, cipolla",
+      "preparation": "Infornare carne cotta, spinaci lavati e cipolla con latte di cocco finché tutto è ben caldo. Variante con spinaci."
+    },
+    "652": {
+      "source": "TO:'Otai",
+      "name": "'Ōtai – bevanda all'anguria",
+      "ingredients": "anguria, latte di cocco, lime",
+      "preparation": "Lavare la buccia dell'anguria prima di tagliarla, schiacciare la polpa con latte di cocco freddo e lime e servire subito."
+    },
+    "653": {
+      "source": "TO:Topai",
+      "name": "Topai – gnocchetti al cocco",
+      "ingredients": "farina, acqua, lievito istantaneo, latte di cocco",
+      "preparation": "Preparare l'impasto, lessare piccole palline fino a completa cottura e servire con latte di cocco caldo."
+    },
+    "654": {
+      "source": "TO:Faikakai mei",
+      "name": "Faikakai mei – frutto dell'albero del pane dolce",
+      "ingredients": "frutto dell'albero del pane commestibile, latte di cocco, zucchero",
+      "preparation": "Sbucciare il frutto, eliminare i semi, cuocerlo finché è tenero e servire con salsa di cocco e zucchero cotta dolcemente."
+    },
+    "655": {
+      "source": "PG:Kaukau with coconut",
+      "name": "Kaukau al cocco",
+      "ingredients": "patata dolce, latte di cocco, sale",
+      "preparation": "Cuocere la patata dolce sbucciata nel latte di cocco finché è tenera."
+    },
+    "656": {
+      "source": "PG:Saksak-inspired dumplings",
+      "name": "Gnocchetti ispirati al saksak",
+      "ingredients": "amido di sago commerciale, banana, latte di cocco",
+      "preparation": "Mescolare banana schiacciata con amido di sago, cuocere completamente al vapore piccole porzioni e servire con latte di cocco caldo."
+    },
+    "657": {
+      "source": "PG:Coconut fish stew",
+      "name": "Stufato di pesce al cocco",
+      "ingredients": "pesce, latte di cocco, pomodori, cipolla",
+      "preparation": "Cuocere le verdure nel latte di cocco, aggiungere il pesce e cuocere fino a 63 °C al cuore."
+    },
+    "658": {
+      "source": "PG:Pumpkin and greens",
+      "name": "Zucca con verdure a foglia",
+      "ingredients": "zucca, spinaci, latte di cocco",
+      "preparation": "Cuocere la zucca finché è tenera, aggiungere spinaci lavati e latte di cocco e cuocere completamente."
+    },
+    "659": {
+      "source": "VU:Tuluk-inspired parcels",
+      "name": "Fagottini ispirati al tuluk",
+      "ingredients": "farina di manioca alimentare commerciale, manzo macinato, cipolla, latte di cocco",
+      "preparation": "Preparare l'impasto di manioca secondo la confezione, farcire con manzo cotto e cipolla e cuocere al vapore fino a cottura della pasta e a 74 °C al cuore del ripieno."
+    },
+    "660": {
+      "source": "VU:Simboro-inspired rolls",
+      "name": "Involtini ispirati al simboro",
+      "ingredients": "patata dolce, foglie di cavolo, latte di cocco",
+      "preparation": "Avvolgere la patata dolce grattugiata in foglie di cavolo sbollentate e cuocere nel latte di cocco finché sono tenere."
+    },
+    "661": {
+      "source": "VU:Island fish parcels",
+      "name": "Fagottini isolani di pesce",
+      "ingredients": "pesce, latte di cocco, lime, foglie di banano per uso alimentare",
+      "preparation": "Avvolgere il pesce con latte di cocco in foglie pulite, cuocere al vapore fino a 63 °C al cuore e aggiungere lime."
+    },
+    "662": {
+      "source": "VU:Breadfruit with coconut",
+      "name": "Frutto dell'albero del pane al cocco",
+      "ingredients": "frutto dell'albero del pane commestibile, latte di cocco, sale",
+      "preparation": "Sbucciare il frutto ed eliminare i semi, cuocere finché è tenero, aggiungere latte di cocco e scaldare."
+    },
+    "663": {
+      "source": "SB:Coconut sweet potato mash",
+      "name": "Purè di patata dolce al cocco",
+      "ingredients": "patata dolce, crema di cocco, sale",
+      "preparation": "Lessare la patata dolce sbucciata, schiacciarla con crema di cocco e scaldare bene."
+    },
+    "664": {
+      "source": "SB:Baked plantains",
+      "name": "Platani al forno",
+      "ingredients": "platani maturi da cottura, latte di cocco",
+      "preparation": "Sbucciare e affettare i platani e infornare con latte di cocco finché sono teneri."
+    },
+    "665": {
+      "source": "SB:Tuna and pumpkin soup",
+      "name": "Zuppa di tonno e zucca",
+      "ingredients": "tonno, zucca, cipolla, latte di cocco",
+      "preparation": "Cuocere zucca e cipolla finché sono tenere, aggiungere tonno e latte di cocco e cuocere fino a 63 °C al cuore del pesce."
+    },
+    "666": {
+      "source": "SB:Island greens with coconut",
+      "name": "Verdure isolane al cocco",
+      "ingredients": "spinaci, cipolla, latte di cocco",
+      "preparation": "Cuocere spinaci lavati e cipolla nel latte di cocco finché sono teneri."
+    },
+    "667": {
+      "source": "BN:Nasi katok",
+      "name": "Nasi katok – riso con pollo",
+      "ingredients": "riso, pollo, peperoncino, cipolla",
+      "preparation": "Cuocere il riso, friggere o arrostire il pollo fino a 74 °C al cuore e servire con salsa cotta di peperoncino e cipolla."
+    },
+    "668": {
+      "source": "BN:Kelupis",
+      "name": "Kelupis – riso in foglie",
+      "ingredients": "riso glutinoso, latte di cocco, foglie di banano per uso alimentare",
+      "preparation": "Avvolgere il riso ammollato con latte di cocco in foglie pulite e cuocere al vapore finché è tenero."
+    },
+    "669": {
+      "source": "BN:Pulut panggang",
+      "name": "Pulut panggang – riso glutinoso ripieno",
+      "ingredients": "riso glutinoso, gamberi cotti, cocco, foglie di banano",
+      "preparation": "Farcire il riso glutinoso cotto con gamberi cotti e cocco, avvolgerlo in foglie pulite per uso alimentare e arrostire finché tutto è ben caldo."
+    },
+    "670": {
+      "source": "BN:Kuih cincin",
+      "name": "Kuih cincin – ciambelle di riso",
+      "ingredients": "farina di riso, zucchero di palma, acqua, olio",
+      "preparation": "Mescolare la farina con zucchero sciolto, formare piccoli anelli e friggere completamente."
+    },
+    "671": {
+      "source": "TL:Ikan sabuko-inspired fish",
+      "name": "Pesce ispirato all'ikan sabuko",
+      "ingredients": "pesce, tamarindo, peperoncino, aglio",
+      "preparation": "Condire il pesce con tamarindo e spezie e grigliare fino a 63 °C al cuore."
+    },
+    "672": {
+      "source": "TL:Feijoada",
+      "name": "Feijoada timorese",
+      "ingredients": "fagioli cotti, maiale, pomodori, cipolla",
+      "preparation": "Stufare il maiale con le verdure finché è tenero e ben cotto, aggiungere fagioli e scaldare bene."
+    },
+    "673": {
+      "source": "TL:Bibinka-inspired coconut cake",
+      "name": "Torta al cocco ispirata alla bibinka",
+      "ingredients": "farina di riso, latte di cocco, uovo, zucchero",
+      "preparation": "Sbattere l'impasto e infornare finché è completamente sodo e il centro raggiunge 71 °C."
+    },
+    "674": {
+      "source": "TL:Corn and pumpkin soup",
+      "name": "Zuppa di mais e zucca",
+      "ingredients": "mais, zucca, cipolla, brodo",
+      "preparation": "Cuocere le verdure nel brodo finché sono tenere."
+    },
+    "675": {
+      "source": "BT:Kewa datshi",
+      "name": "Kewa datshi – patate al formaggio",
+      "ingredients": "patate, formaggio, peperoncino, burro",
+      "preparation": "Cuocere le patate affettate con peperoncino finché sono tenere, aggiungere formaggio pastorizzato e lasciarlo sciogliere."
+    },
+    "676": {
+      "source": "BT:Shamu datshi",
+      "name": "Shamu datshi – funghi al formaggio",
+      "ingredients": "funghi coltivati, formaggio, peperoncino, cipolla",
+      "preparation": "Cuocere completamente i funghi con cipolla e peperoncino, aggiungere formaggio e lasciarlo sciogliere."
+    },
+    "677": {
+      "source": "BT:Jasha maru",
+      "name": "Jasha maru – pollo speziato",
+      "ingredients": "pollo, zenzero, pomodori, aglio, peperoncino",
+      "preparation": "Stufare il pollo a dadini con verdure e spezie finché la carne raggiunge 74 °C."
+    },
+    "678": {
+      "source": "BT:Hoentay-inspired dumplings",
+      "name": "Ravioli ispirati agli hoentay",
+      "ingredients": "farina di grano saraceno, foglie di rapa, formaggio, cipolla",
+      "preparation": "Farcire la pasta di grano saraceno con verdure a foglia commestibili cotte e formaggio e cuocere completamente al vapore."
+    },
+    "679": {
+      "source": "MV:Garudhiya",
+      "name": "Garudhiya – brodo di tonno",
+      "ingredients": "tonno, acqua, sale, lime, cipolla",
+      "preparation": "Cuocere il tonno fino a 63 °C al cuore e servire il brodo con lime e cipolla."
+    },
+    "680": {
+      "source": "MV:Mas riha",
+      "name": "Mas riha – curry di tonno",
+      "ingredients": "tonno, latte di cocco, spezie al curry, cipolla",
+      "preparation": "Cuocere cipolla e spezie nel latte di cocco, aggiungere tonno e cuocere fino a 63 °C."
+    },
+    "681": {
+      "source": "MV:Bajiya",
+      "name": "Bajiya – fagottini di tonno",
+      "ingredients": "pasta, tonno cotto, cipolla, spezie al curry",
+      "preparation": "Farcire la pasta con tonno cotto e cipolla, sigillare e friggere fino a completa cottura."
+    },
+    "682": {
+      "source": "MV:Saagu bondibai",
+      "name": "Saagu bondibai – budino di sago",
+      "ingredients": "sago alimentare, latte di cocco, zucchero, cardamomo",
+      "preparation": "Cuocere il sago secondo le istruzioni finché è trasparente, aggiungere latte di cocco e spezie e cuocere fino ad addensamento."
+    },
+    "683": {
+      "source": "AF:Kabuli palaw",
+      "name": "Kabuli palaw – riso afghano con agnello",
+      "ingredients": "riso, agnello, carote, uvetta, cumino",
+      "preparation": "Stufare l'agnello finché è tenero, cuocere il riso nel brodo e guarnire con carote e uvetta rosolate."
+    },
+    "684": {
+      "source": "AF:Bolani",
+      "name": "Bolani – pane afghano ripieno",
+      "ingredients": "farina, acqua, patata, cipollotti",
+      "preparation": "Farcire una sfoglia sottile con patate cotte schiacciate e cipollotti, ripiegare e cuocere completamente in padella."
+    },
+    "685": {
+      "source": "AF:Ashak",
+      "name": "Ashak – ravioli di porri",
+      "ingredients": "sfoglia per ravioli, porro, yogurt, manzo macinato",
+      "preparation": "Cuocere completamente i ravioli ripieni di porro e servire con yogurt e salsa di manzo cotta fino a 71 °C."
+    },
+    "686": {
+      "source": "AF:Firni",
+      "name": "Firni – crema di riso",
+      "ingredients": "latte, farina di riso, zucchero, cardamomo",
+      "preparation": "Incorporare la farina di riso al latte, cuocere fino ad addensamento e completa cottura e raffreddare rapidamente."
+    },
+    "687": {
+      "source": "TM:Palaw",
+      "name": "Palaw – riso turkmeno con agnello",
+      "ingredients": "riso, agnello, carota, cipolla",
+      "preparation": "Stufare agnello e verdure finché sono teneri, aggiungere riso e acqua e cuocere fino a quando il riso è tenero."
+    },
+    "688": {
+      "source": "TM:Ichlekli",
+      "name": "Ichlekli – torta di carne",
+      "ingredients": "farina, agnello macinato, cipolla, acqua",
+      "preparation": "Avvolgere la carne condita nella sfoglia sottile e infornare fino a 71 °C al cuore del ripieno."
+    },
+    "689": {
+      "source": "TM:Gutap with greens",
+      "name": "Gutap alle verdure a foglia",
+      "ingredients": "farina, acqua, spinaci, cipolla",
+      "preparation": "Farcire la sfoglia sottile con spinaci e cipolla cotti, ripiegare e cuocere completamente in padella."
+    },
+    "690": {
+      "source": "TM:Pishme",
+      "name": "Pishme – pasta fritta turkmena",
+      "ingredients": "farina, lievito di birra, latte, olio",
+      "preparation": "Lasciare lievitare l'impasto, tagliare piccoli pezzi e friggere fino a completa cottura interna."
+    },
+    "691": {
+      "source": "KP:Onban-inspired rice soup",
+      "name": "Zuppa di riso ispirata all'onban",
+      "ingredients": "riso, pollo, funghi, brodo",
+      "preparation": "Cuocere il pollo nel brodo fino a 74 °C, aggiungere funghi cotti e servire sul riso."
+    },
+    "692": {
+      "source": "KP:Nokdujeon",
+      "name": "Nokdujeon – frittelle di fagioli mung",
+      "ingredients": "fagioli mung, cipolla, kimchi, olio",
+      "preparation": "Ammollare i fagioli in frigorifero, frullarli, mescolare con verdure e cuocere completamente le frittelle."
+    },
+    "693": {
+      "source": "KP:Dubu bap-inspired tofu rice",
+      "name": "Riso con tofu ispirato al dubu bap",
+      "ingredients": "tofu sodo, riso, peperoncino, cipollotti",
+      "preparation": "Friggere le tasche di tofu finché sono calde, farcire con riso appena cotto e condire con peperoncino e cipollotti."
+    },
+    "694": {
+      "source": "KP:Songpyeon-inspired rice cakes",
+      "name": "Dolcetti di riso ispirati ai songpyeon",
+      "ingredients": "farina di riso, acqua, sesamo, zucchero",
+      "preparation": "Farcire l'impasto di riso con sesamo e zucchero, sigillare e cuocere completamente al vapore."
+    },
+    "695": {
+      "source": "BY:Machanka",
+      "name": "Machanka – stufato bielorusso di maiale",
+      "ingredients": "maiale, cipolla, farina, panna acida",
+      "preparation": "Stufare il maiale finché è tenero e ben cotto, addensare la salsa con farina e panna acida e cuocere completamente."
+    },
+    "696": {
+      "source": "BY:Kartofelnaya babka",
+      "name": "Kartofelnaya babka – sformato di patate",
+      "ingredients": "patata, cipolla, uovo, pancetta cotta",
+      "preparation": "Mescolare patate grattugiate con cipolla, uovo e pancetta e infornare finché le patate sono tenere e il centro raggiunge 71 °C."
+    },
+    "697": {
+      "source": "BY:Kolduny",
+      "name": "Kolduny – frittelle di patate ripiene",
+      "ingredients": "patate, maiale macinato, cipolla, amido",
+      "preparation": "Avvolgere il maiale condito nell'impasto di patate grattugiate e cuocere dolcemente fino a 71 °C al cuore del ripieno."
+    },
+    "698": {
+      "source": "BY:Krambambula-inspired spiced tea",
+      "name": "Tè speziato ispirato alla krambambula",
+      "ingredients": "tè, miele, cannella, chiodi di garofano",
+      "preparation": "Lasciare il tè in infusione con le spezie, filtrare e aggiungere miele. Variante analcolica."
+    },
+    "699": {
+      "source": "RU:Shchi",
+      "name": "Shchi – zuppa russa di cavolo",
+      "ingredients": "cavolo, patata, carota, cipolla, brodo",
+      "preparation": "Cuocere le verdure tagliate nel brodo finché sono tenere."
+    },
+    "700": {
+      "source": "RU:Pelmeni",
+      "name": "Pelmeni",
+      "ingredients": "farina, acqua, manzo e maiale macinati, cipolla",
+      "preparation": "Farcire dischi di pasta con carne, sigillare e lessare fino a 71 °C al cuore del ripieno."
+    },
+    "701": {
+      "source": "RU:Blini",
+      "name": "Blini – crêpes russe",
+      "ingredients": "farina, latte, uovo, burro",
+      "preparation": "Sbattere la pastella e cuocere crêpes sottili su entrambi i lati fino a cottura."
+    },
+    "702": {
+      "source": "RU:Rassolnik",
+      "name": "Rassolnik – zuppa di cetriolini",
+      "ingredients": "orzo, patate, cetriolini, carota, brodo",
+      "preparation": "Cuocere orzo e verdure finché sono teneri, aggiungere cetriolini e scaldare bene."
+    },
+    "703": {
+      "source": "AD:Escudella",
+      "name": "Escudella",
+      "ingredients": "manzo, pollo, ceci cotti, patata, cavolo",
+      "preparation": "Stufare il manzo finché è tenero, aggiungere pollo e verdure, cuocere il pollo fino a 74 °C, aggiungere ceci e scaldare."
+    },
+    "704": {
+      "source": "AD:Trout with almonds",
+      "name": "Trota alle mandorle",
+      "ingredients": "trota, mandorle, limone, burro",
+      "preparation": "Cuocere la trota fino a 63 °C al cuore e servire con mandorle tostate e limone."
+    },
+    "705": {
+      "source": "AD:Canelons",
+      "name": "Cannelloni",
+      "ingredients": "cannelloni, carne macinata cotta, latte, farina, formaggio",
+      "preparation": "Farcire la pasta con carne cotta, coprire con salsa di latte e formaggio e infornare finché la pasta è tenera e il ripieno raggiunge 74 °C."
+    },
+    "706": {
+      "source": "AD:Coca with apple",
+      "name": "Coca di mele",
+      "ingredients": "farina, lievito di birra, olio, mele, zucchero",
+      "preparation": "Stendere la pasta lievitata, coprire con mele affettate e zucchero e infornare fino a cottura."
+    },
+    "707": {
+      "source": "MC:Socca",
+      "name": "Socca – focaccia di ceci",
+      "ingredients": "farina di ceci, acqua, olio d'oliva, sale",
+      "preparation": "Preparare la pastella, stenderne uno strato sottile e infornare ad alta temperatura fino a completa cottura e croccantezza."
+    },
+    "708": {
+      "source": "MC:Pissaladière",
+      "name": "Pissaladière – focaccia di cipolle",
+      "ingredients": "pasta di pane, cipolle, acciughe, olive",
+      "preparation": "Coprire la pasta con cipolle appassite, acciughe pronte al consumo e olive e infornare fino a completa cottura."
+    },
+    "709": {
+      "source": "MC:Fougasse monégasque-inspired bread",
+      "name": "Pane ispirato alla fougasse monégasque",
+      "ingredients": "farina, lievito di birra, zucchero, anice, acqua di fiori d'arancio",
+      "preparation": "Impastare la pasta dolce con acqua di fiori d'arancio alimentare, lasciare lievitare e infornare completamente."
+    },
+    "710": {
+      "source": "MC:Mediterranean stuffed vegetables",
+      "name": "Verdure ripiene mediterranee",
+      "ingredients": "zucchina, pomodori, manzo macinato, cipolla, erbe aromatiche",
+      "preparation": "Svuotare le verdure, farcirle con carne condita e infornare fino a 71 °C al cuore del ripieno."
+    },
+    "711": {
+      "source": "SM:Torta tre monti-inspired wafers",
+      "name": "Cialde ispirate alla torta tre monti",
+      "ingredients": "cialde, crema di nocciole, cioccolato",
+      "preparation": "Sovrapporre cialde pronte con crema di nocciole e coprire i bordi con cioccolato fuso."
+    },
+    "712": {
+      "source": "SM:Passatelli in broth",
+      "name": "Passatelli in brodo",
+      "ingredients": "pangrattato, parmigiano, uova, brodo",
+      "preparation": "Mescolare pangrattato, formaggio e uovo, pressare formando corti filoncini e cuocere completamente nel brodo."
+    },
+    "713": {
+      "source": "SM:Strozzapreti with tomato",
+      "name": "Strozzapreti al pomodoro",
+      "ingredients": "farina, acqua, pomodori, aglio, olio d'oliva",
+      "preparation": "Attorcigliare le strisce di pasta, cuocerle completamente e servire con salsa di pomodoro ristretta."
+    },
+    "714": {
+      "source": "SM:Bustrengo-inspired cake",
+      "name": "Torta ispirata al bustrengo",
+      "ingredients": "farina di mais, farina di frumento, latte, mela, uvetta, uovo",
+      "preparation": "Mescolare l'impasto con la frutta e infornare completamente fino a 71 °C al centro."
+    },
+    "715": {
+      "source": "UA:Deruny",
+      "name": "Deruny – frittelle ucraine di patate",
+      "ingredients": "patate, cipolla, uovo, farina, olio",
+      "preparation": "Grattugiare patate e cipolla, eliminare il liquido in eccesso e mescolare con uovo e farina. Cuocere completamente piccole frittelle su entrambi i lati."
+    },
+    "716": {
+      "source": "UA:Kapusniak",
+      "name": "Kapusniak – zuppa di crauti",
+      "ingredients": "crauti, patate, miglio, cipolla, carota, brodo",
+      "preparation": "Cuocere patate e miglio sciacquato nel brodo, aggiungere verdure rosolate e crauti e cuocere finché sono teneri."
+    },
+    "717": {
+      "source": "MD:Colțunași with cheese",
+      "name": "Colțunași al formaggio",
+      "ingredients": "farina, acqua, uovo, formaggio fresco, sale",
+      "preparation": "Impastare, stendere sottilmente, farcire dischi con formaggio e sigillare. Lessare fino a completa cottura della pasta."
+    },
+    "718": {
+      "source": "GE:Ajapsandali",
+      "name": "Ajapsandali – stufato georgiano di verdure",
+      "ingredients": "melanzane, peperoni, pomodori, cipolla, aglio, basilico",
+      "preparation": "Rosolare separatamente le verdure a dadini, mescolare con pomodori e aglio, stufare finché sono tenere e aggiungere basilico."
+    },
+    "719": {
+      "source": "AM:Gata",
+      "name": "Gata – dolce armeno",
+      "ingredients": "farina, burro, zucchero, yogurt, uovo",
+      "preparation": "Preparare un impasto morbido allo yogurt, farcirlo con un composto granuloso di burro, farina e zucchero, sigillare e infornare a 180 °C fino a doratura e completa cottura."
     }
   }
 };
