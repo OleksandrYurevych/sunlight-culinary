@@ -1,4 +1,4 @@
-/* Partial translation: 700/1000. Not enabled until complete. */
+/* Partial translation: 800/1000. Not enabled until complete. */
 window.SUNLIGHT_CUISINES_FR={
   "labels": [
     "Cuisines du monde",
@@ -4212,6 +4212,606 @@ window.SUNLIGHT_CUISINES_FR={
       "name": "Chtchi – soupe au chou",
       "ingredients": "chou, pomme de terre, carotte, oignon, bouillon",
       "preparation": "Faire mijoter les légumes coupés dans le bouillon jusqu’à tendreté."
+    },
+    "700": {
+      "source": "RU:Pelmeni",
+      "name": "Pelmeni – raviolis à la viande",
+      "ingredients": "farine, eau, bœuf et porc hachés, oignon",
+      "preparation": "Garnir les disques de pâte de viande, fermer et cuire à l’eau jusqu’à 71 °C au centre."
+    },
+    "701": {
+      "source": "RU:Blini",
+      "name": "Blini – crêpes",
+      "ingredients": "farine, lait, œuf, beurre",
+      "preparation": "Fouetter la pâte et cuire de fines crêpes des deux côtés."
+    },
+    "702": {
+      "source": "RU:Rassolnik",
+      "name": "Rassolnik – soupe aux cornichons",
+      "ingredients": "orge, pommes de terre, cornichons, carotte, bouillon",
+      "preparation": "Faire mijoter l’orge et les légumes jusqu’à tendreté, ajouter les cornichons et bien réchauffer."
+    },
+    "703": {
+      "source": "AD:Escudella",
+      "name": "Escudella – pot-au-feu andorran",
+      "ingredients": "bœuf, poulet, pois chiches cuits, pomme de terre, chou",
+      "preparation": "Faire mijoter le bœuf jusqu’à tendreté, ajouter le poulet et les légumes, cuire le poulet jusqu’à 74 °C, ajouter les pois chiches et réchauffer."
+    },
+    "704": {
+      "source": "AD:Trout with almonds",
+      "name": "Truite aux amandes",
+      "ingredients": "truite, amandes, citron, beurre",
+      "preparation": "Cuire la truite jusqu’à 63 °C à cœur et servir avec les amandes grillées et le citron."
+    },
+    "705": {
+      "source": "AD:Canelons",
+      "name": "Canelons – cannellonis",
+      "ingredients": "tubes de pâtes, viande hachée cuite, lait, farine, fromage",
+      "preparation": "Garnir les pâtes de viande cuite, couvrir de sauce au lait et de fromage et cuire au four jusqu’à tendreté des pâtes et 74 °C au centre de la farce."
+    },
+    "706": {
+      "source": "AD:Coca with apple",
+      "name": "Coca aux pommes",
+      "ingredients": "farine, levure boulangère, huile, pommes, sucre",
+      "preparation": "Étaler la pâte levée, garnir de tranches de pommes et de sucre et cuire complètement au four."
+    },
+    "707": {
+      "source": "MC:Socca",
+      "name": "Socca",
+      "ingredients": "farine de pois chiches, eau, huile d’olive, sel",
+      "preparation": "Préparer la pâte, étaler finement et cuire au four chaud jusqu’à cuisson complète et texture croustillante."
+    },
+    "708": {
+      "source": "MC:Pissaladière",
+      "name": "Pissaladière",
+      "ingredients": "pâte à pain, oignons, anchois, olives",
+      "preparation": "Garnir la pâte d’oignons fondus, d’anchois prêts à consommer et d’olives, cuire complètement au four."
+    },
+    "709": {
+      "source": "MC:Fougasse monégasque-inspired bread",
+      "name": "Pain façon fougasse monégasque",
+      "ingredients": "farine, levure boulangère, sucre, anis, eau de fleur d’oranger",
+      "preparation": "Pétrir la pâte sucrée avec l’eau de fleur d’oranger alimentaire, laisser lever et cuire complètement au four."
+    },
+    "710": {
+      "source": "MC:Mediterranean stuffed vegetables",
+      "name": "Légumes farcis méditerranéens",
+      "ingredients": "courgettes, tomates, bœuf haché, oignon, herbes",
+      "preparation": "Évider les légumes, garnir de viande assaisonnée et enfourner jusqu’à 71 °C au centre de la farce."
+    },
+    "711": {
+      "source": "SM:Torta tre monti-inspired wafers",
+      "name": "Gaufrettes façon torta tre monti",
+      "ingredients": "feuilles de gaufrette, crème de noisettes, chocolat",
+      "preparation": "Superposer les gaufrettes prêtes à consommer avec la crème de noisettes et enrober les bords de chocolat fondu."
+    },
+    "712": {
+      "source": "SM:Passatelli in broth",
+      "name": "Passatelli au bouillon",
+      "ingredients": "chapelure, parmesan, œufs, bouillon",
+      "preparation": "Mélanger la chapelure, le fromage et l’œuf, presser en petits filaments et faire mijoter jusqu’à cuisson complète."
+    },
+    "713": {
+      "source": "SM:Strozzapreti with tomato",
+      "name": "Strozzapreti à la tomate",
+      "ingredients": "farine, eau, tomates, ail, huile d’olive",
+      "preparation": "Torsader les bandes de pâte, cuire à l’eau et servir avec la sauce tomate réduite."
+    },
+    "714": {
+      "source": "SM:Bustrengo-inspired cake",
+      "name": "Gâteau façon bustrengo",
+      "ingredients": "semoule de maïs, farine, lait, pomme, raisins secs, œuf",
+      "preparation": "Mélanger la pâte avec les fruits et cuire complètement au four jusqu’à 71 °C au centre."
+    },
+    "715": {
+      "source": "UA:Deruny",
+      "name": "Deruny – galettes ukrainiennes de pommes de terre",
+      "ingredients": "pommes de terre, oignon, œuf, farine, huile",
+      "preparation": "Râper les pommes de terre et l’oignon, presser pour retirer l’excès de liquide, mélanger avec l’œuf et la farine. Cuire complètement de petites galettes des deux côtés."
+    },
+    "716": {
+      "source": "UA:Kapusniak",
+      "name": "Kapusniak – soupe à la choucroute",
+      "ingredients": "choucroute, pommes de terre, millet, oignon, carotte, bouillon",
+      "preparation": "Faire mijoter les pommes de terre et le millet rincé dans le bouillon, ajouter les légumes revenus et la choucroute, cuire jusqu’à tendreté."
+    },
+    "717": {
+      "source": "MD:Colțunași with cheese",
+      "name": "Colțunași au fromage",
+      "ingredients": "farine, eau, œuf, fromage frais, sel",
+      "preparation": "Pétrir la pâte, étaler finement, garnir les disques de fromage et fermer. Cuire à l’eau jusqu’à cuisson complète de la pâte."
+    },
+    "718": {
+      "source": "GE:Ajapsandali",
+      "name": "Ajapsandali – ragoût géorgien de légumes",
+      "ingredients": "aubergines, poivrons, tomates, oignon, ail, basilic",
+      "preparation": "Faire revenir séparément les légumes en dés, mélanger avec les tomates et l’ail, mijoter jusqu’à tendreté et ajouter le basilic."
+    },
+    "719": {
+      "source": "AM:Gata",
+      "name": "Gata – pâtisserie arménienne",
+      "ingredients": "farine, beurre, sucre, yaourt, œuf",
+      "preparation": "Préparer une pâte souple au yaourt, garnir d’un mélange friable de beurre, farine et sucre, fermer et cuire à 180 °C jusqu’à cuisson complète et coloration dorée."
+    },
+    "720": {
+      "source": "PL:Żurek",
+      "name": "Żurek – soupe polonaise au seigle",
+      "ingredients": "levain de seigle, pommes de terre, marjolaine, bouillon, saucisse cuite",
+      "preparation": "Cuire les pommes de terre dans le bouillon, incorporer le levain et la marjolaine, mijoter et ajouter la saucisse cuite ; bien réchauffer."
+    },
+    "721": {
+      "source": "IT:Pasta alla Norma",
+      "name": "Pasta alla Norma",
+      "ingredients": "pâtes, aubergines, tomates, basilic, ricotta salée",
+      "preparation": "Faire frire ou rôtir les aubergines, mijoter la sauce tomate, mélanger aux pâtes cuites et garnir de basilic et de ricotta râpée."
+    },
+    "722": {
+      "source": "FR:Tarte Tatin",
+      "name": "Tarte Tatin",
+      "ingredients": "pommes, beurre, sucre, pâte",
+      "preparation": "Caraméliser les pommes avec le beurre et le sucre dans une poêle adaptée au four, couvrir de pâte et cuire jusqu’à coloration dorée. Laisser tiédir brièvement et démouler prudemment."
+    },
+    "723": {
+      "source": "GR:Briam",
+      "name": "Briam – légumes grecs au four",
+      "ingredients": "pommes de terre, courgettes, tomates, oignon, huile d’olive, origan",
+      "preparation": "Couper les légumes en tranches, mélanger à l’huile et à l’origan et enfourner à 190 °C jusqu’à tendreté."
+    },
+    "724": {
+      "source": "TR:Piyaz",
+      "name": "Piyaz – salade turque de haricots",
+      "ingredients": "haricots blancs cuits, oignon, persil, citron, huile d’olive",
+      "preparation": "Mélanger les haricots cuits égouttés avec l’oignon émincé et le persil. Assaisonner de citron et d’huile d’olive ; servir frais."
+    },
+    "725": {
+      "source": "JP:Kinpira gobo",
+      "name": "Kinpira gobo – bardane sautée",
+      "ingredients": "racine de bardane, carotte, sauce soja, mirin, huile de sésame",
+      "preparation": "Couper la racine de bardane alimentaire lavée et la carotte en fines lanières, faire sauter dans l’huile de sésame, ajouter la sauce soja et le mirin, cuire en gardant les légumes légèrement croquants."
+    },
+    "726": {
+      "source": "ES:Pan con tomate",
+      "name": "Pan con tomate – pain à la tomate",
+      "ingredients": "pain, tomate mûre, huile d’olive, ail, sel",
+      "preparation": "Griller le pain, frotter avec l’ail et la tomate coupée, arroser d’huile et assaisonner."
+    },
+    "727": {
+      "source": "PT:Migas",
+      "name": "Migas – pain émietté à l’ail",
+      "ingredients": "pain rassis, ail, huile d’olive, eau, sel",
+      "preparation": "Faire tremper le pain dans l’eau, faire revenir l’ail dans l’huile, ajouter le pain et remuer jusqu’à obtention d’une masse homogène et dorée."
+    },
+    "728": {
+      "source": "DE:Rote Grütze",
+      "name": "Rote Grütze – dessert de fruits rouges",
+      "ingredients": "fruits rouges, sucre, eau, fécule de maïs",
+      "preparation": "Faire mijoter les fruits avec le sucre, incorporer la fécule délayée dans l’eau froide, porter brièvement à ébullition jusqu’à épaississement et réfrigérer."
+    },
+    "729": {
+      "source": "AT:Käsespätzle",
+      "name": "Käsespätzle – spätzle au fromage",
+      "ingredients": "farine, œufs, eau, fromage, oignon",
+      "preparation": "Presser la pâte souple aux œufs dans l’eau bouillante, cuire, égoutter et disposer en couches avec le fromage et les oignons frits."
+    },
+    "730": {
+      "source": "RO:Salată de boeuf",
+      "name": "Salată de boeuf – salade roumaine au bœuf",
+      "ingredients": "bœuf cuit, pommes de terre cuites, carottes, cornichons, petits pois, mayonnaise",
+      "preparation": "Couper les ingrédients cuits et refroidis en dés, mélanger aux cornichons, petits pois et mayonnaise ; réfrigérer jusqu’au service."
+    },
+    "731": {
+      "source": "BG:Kavarma",
+      "name": "Kavarma – ragoût bulgare de porc",
+      "ingredients": "porc, oignon, poivron, champignons, tomates, paprika",
+      "preparation": "Faire revenir les dés de porc, ajouter les légumes et les épices et mijoter à couvert jusqu’à tendreté et au moins 63 °C à cœur de la viande ; laisser reposer trois minutes."
+    },
+    "732": {
+      "source": "HU:Rakott krumpli",
+      "name": "Rakott krumpli – gratin hongrois",
+      "ingredients": "pommes de terre cuites, œufs durs, saucisse cuite, crème aigre",
+      "preparation": "Couper les pommes de terre, les œufs et la saucisse en tranches, disposer en couches avec la crème aigre ; cuire à 180 °C jusqu’à ce que tout soit très chaud."
+    },
+    "733": {
+      "source": "CZ:Šopský salát",
+      "name": "Šopský salát – salade de légumes au fromage",
+      "ingredients": "tomates, concombre, poivron, oignon, fromage en saumure",
+      "preparation": "Couper les légumes lavés, mélanger avec l’huile et le vinaigre, garnir de fromage râpé. Variante tchèque de la salade balkanique."
+    },
+    "734": {
+      "source": "SK:Bryndzové pirohy",
+      "name": "Bryndzové pirohy – raviolis à la bryndza",
+      "ingredients": "farine, pommes de terre, bryndza, œuf, crème aigre",
+      "preparation": "Préparer la farce de pommes de terre et de bryndza, enfermer dans de fins disques de pâte, cuire complètement à l’eau et servir avec la crème aigre."
+    },
+    "735": {
+      "source": "RS:Sataraš",
+      "name": "Sataraš – légumes mijotés",
+      "ingredients": "poivrons, tomates, oignons, huile, sel",
+      "preparation": "Faire revenir les oignons et les poivrons émincés, ajouter les tomates et mijoter jusqu’à tendreté et réduction du liquide."
+    },
+    "736": {
+      "source": "IN:Poha",
+      "name": "Poha – flocons de riz épicés",
+      "ingredients": "flocons de riz, oignon, graines de moutarde, curcuma, petits pois, citron",
+      "preparation": "Rincer brièvement et égoutter les flocons. Faire griller les graines de moutarde dans l’huile, cuire l’oignon et les petits pois, ajouter le curcuma et le riz, chauffer à couvert à la vapeur et assaisonner de citron."
+    },
+    "737": {
+      "source": "CN:Di san xian",
+      "name": "Di san xian – trio de légumes sautés",
+      "ingredients": "pomme de terre, aubergine, poivron vert, ail, sauce soja, fécule",
+      "preparation": "Cuire les légumes coupés jusqu’à tendreté, puis les faire sauter dans une poêle chaude avec l’ail, la sauce soja et un peu de fécule délayée jusqu’à obtention d’un enrobage brillant."
+    },
+    "738": {
+      "source": "KR:Oi muchim",
+      "name": "Oi muchim – salade coréenne de concombre",
+      "ingredients": "concombre, ail, gochugaru, vinaigre, huile de sésame",
+      "preparation": "Couper le concombre lavé en tranches, mélanger avec l’ail, le piment, le vinaigre et l’huile de sésame, servir frais."
+    },
+    "739": {
+      "source": "TH:Som tam",
+      "name": "Som tam – salade de papaye verte",
+      "ingredients": "papaye verte, tomates, citron vert, piment, ail, sauce de poisson, cacahuètes",
+      "preparation": "Écraser légèrement l’ail et le piment, ajouter la papaye lavée et râpée et les tomates, assaisonner de citron vert et de sauce de poisson, garnir de cacahuètes."
+    },
+    "740": {
+      "source": "VN:Đậu hũ sốt cà chua",
+      "name": "Đậu hũ sốt cà chua – tofu à la tomate",
+      "ingredients": "tofu ferme, tomates, oignons nouveaux, ail, sauce soja",
+      "preparation": "Faire revenir les cubes de tofu, mijoter les tomates avec l’ail et la sauce soja, ajouter le tofu et bien réchauffer ; garnir d’oignons nouveaux."
+    },
+    "741": {
+      "source": "MX:Calabacitas",
+      "name": "Calabacitas – courgettes au maïs",
+      "ingredients": "courgette, maïs, tomates, oignon, piment, fromage",
+      "preparation": "Faire revenir l’oignon et la courgette, ajouter le maïs, les tomates et le piment, cuire jusqu’à tendreté et parsemer de fromage."
+    },
+    "742": {
+      "source": "BR:Beijinho",
+      "name": "Beijinho – bouchées à la noix de coco",
+      "ingredients": "lait concentré sucré, noix de coco râpée, beurre",
+      "preparation": "Remuer le lait concentré, la noix de coco et le beurre à feu doux jusqu’à épaississement. Refroidir, former des boules et rouler dans la noix de coco râpée."
+    },
+    "743": {
+      "source": "PE:Solterito",
+      "name": "Solterito – salade péruvienne",
+      "ingredients": "fèves cuites, maïs, tomates, oignon, fromage frais, olives",
+      "preparation": "Mélanger les fèves et le maïs cuits et refroidis avec les légumes en dés, le fromage et les olives ; assaisonner de vinaigre et d’huile."
+    },
+    "744": {
+      "source": "LB:Fattoush",
+      "name": "Fattoush – salade au pain pita",
+      "ingredients": "laitue, concombre, tomates, radis, pain pita, sumac, citron",
+      "preparation": "Griller les morceaux de pita, couper les légumes lavés et mélanger avec le citron, l’huile et le sumac ; ajouter le pain juste avant de servir."
+    },
+    "745": {
+      "source": "MA:Taktouka",
+      "name": "Taktouka – salade cuite de poivrons",
+      "ingredients": "poivrons verts, tomates, ail, paprika, huile d’olive",
+      "preparation": "Rôtir et peler les poivrons, hacher et mijoter avec les tomates, l’ail, l’huile et le paprika jusqu’à épaississement."
+    },
+    "746": {
+      "source": "EG:Dukkah",
+      "name": "Dukkah – mélange égyptien d’épices",
+      "ingredients": "noisettes, sésame, graines de coriandre, cumin, sel",
+      "preparation": "Faire griller séparément les fruits à coque et les épices, refroidir et concasser grossièrement. Servir comme condiment avec du pain et de l’huile d’olive."
+    },
+    "747": {
+      "source": "KE:Maharagwe",
+      "name": "Maharagwe – haricots au lait de coco",
+      "ingredients": "haricots rouges cuits, lait de coco, tomates, oignon, épices à curry",
+      "preparation": "Faire revenir l’oignon et les tomates, ajouter les haricots cuits, les épices et le lait de coco, mijoter jusqu’à ce que le mélange soit chaud et crémeux."
+    },
+    "748": {
+      "source": "ZA:Morogo",
+      "name": "Morogo – légumes-feuilles mijotés",
+      "ingredients": "légumes-feuilles comestibles, oignon, tomates, huile",
+      "preparation": "Laver soigneusement les feuilles comestibles, faire revenir l’oignon et les tomates, ajouter les feuilles hachées et cuire jusqu’à tendreté."
+    },
+    "749": {
+      "source": "US:Succotash",
+      "name": "Succotash – maïs et haricots de Lima",
+      "ingredients": "maïs, haricots de Lima cuits, oignon, poivron doux, beurre",
+      "preparation": "Faire revenir l’oignon et le poivron dans le beurre, ajouter le maïs et les haricots entièrement cuits et chauffer jusqu’à tendreté des légumes."
+    },
+    "750": {
+      "source": "CA:Nanaimo bars",
+      "name": "Barres Nanaimo",
+      "ingredients": "miettes de biscuits, cacao, noix de coco râpée, beurre, poudre à crème dessert, chocolat, sucre glace",
+      "preparation": "Presser dans un moule la base sans œufs composée de miettes, cacao, coco et beurre fondu. Réfrigérer, étaler la crème au beurre et à la poudre à crème dessert, couvrir de chocolat fondu et réfrigérer."
+    },
+    "751": {
+      "source": "AU:Pikelets",
+      "name": "Pikelets – petites crêpes australiennes",
+      "ingredients": "farine, lait, œuf, sucre, levure chimique",
+      "preparation": "Fouetter les ingrédients en pâte lisse, cuire de petites crêpes dans une poêle légèrement graissée jusqu’à coloration dorée des deux côtés et cuisson à cœur."
+    },
+    "752": {
+      "source": "UA:Kutia",
+      "name": "Kutia – blé sucré au pavot",
+      "ingredients": "grains de blé, graines de pavot, miel, noix",
+      "preparation": "Cuire le blé préalablement trempé jusqu’à tendreté. Mélanger avec le pavot moulu, le miel et les noix hachées."
+    },
+    "753": {
+      "source": "UA:Uzvar",
+      "name": "Uzvar – compote de fruits secs",
+      "ingredients": "pommes, poires et prunes séchées, eau",
+      "preparation": "Rincer les fruits secs, faire mijoter dans l’eau jusqu’à tendreté, couvrir et laisser infuser. Servir frais."
+    },
+    "754": {
+      "source": "UA:Pampushky with garlic",
+      "name": "Pampouchky à l’ail",
+      "ingredients": "farine, levure boulangère, eau, huile, ail, aneth",
+      "preparation": "Pétrir la pâte levée, laisser lever, former des petits pains et cuire à 190 °C jusqu’à cuisson complète. Badigeonner d’huile à l’ail et à l’aneth."
+    },
+    "755": {
+      "source": "MD:Învârtită with pumpkin",
+      "name": "Învârtită à la courge",
+      "ingredients": "farine, eau, huile, courge, sucre",
+      "preparation": "Étendre finement la pâte souple, répartir la courge râpée et le sucre, rouler en spirale et cuire à 180 °C jusqu’à cuisson complète."
+    },
+    "756": {
+      "source": "GE:Chvishtari",
+      "name": "Chvishtari – galettes géorgiennes au fromage",
+      "ingredients": "semoule de maïs, eau, sulguni, huile",
+      "preparation": "Mélanger la semoule de maïs avec l’eau et le fromage râpé, former des galettes et cuire à la poêle jusqu’à coloration dorée et cuisson complète."
+    },
+    "757": {
+      "source": "GE:Badrijani nigvzit",
+      "name": "Badrijani nigvzit – rouleaux d’aubergines aux noix",
+      "ingredients": "aubergines, noix, ail, coriandre, vinaigre",
+      "preparation": "Rôtir de fines tranches d’aubergine jusqu’à tendreté. Mixer les noix avec l’ail, les épices et le vinaigre, étaler sur les tranches et rouler."
+    },
+    "758": {
+      "source": "AM:Mshosh",
+      "name": "Mshosh – lentilles aux abricots",
+      "ingredients": "lentilles, abricots secs, noix, oignon",
+      "preparation": "Cuire les lentilles jusqu’à tendreté, ajouter l’oignon revenu, les abricots et les noix hachés, bien réchauffer."
+    },
+    "759": {
+      "source": "PL:Krupnik",
+      "name": "Krupnik – soupe polonaise à l’orge",
+      "ingredients": "orge, pommes de terre, carottes, oignon, bouillon",
+      "preparation": "Faire mijoter l’orge rincé dans le bouillon, ajouter les légumes en dés et cuire jusqu’à tendreté de l’orge et des pommes de terre."
+    },
+    "760": {
+      "source": "PL:Racuchy with apples",
+      "name": "Racuchy aux pommes",
+      "ingredients": "farine, lait, œuf, levure boulangère, pommes",
+      "preparation": "Préparer la pâte levée, laisser lever, incorporer les tranches de pomme et cuire complètement de petites crêpes à la poêle."
+    },
+    "761": {
+      "source": "IT:Panzanella",
+      "name": "Panzanella – salade toscane au pain",
+      "ingredients": "pain rassis, tomates, concombre, oignon rouge, basilic, huile d’olive",
+      "preparation": "Faire tremper brièvement le pain dans l’eau, presser et mélanger aux légumes coupés, au basilic, au vinaigre et à l’huile."
+    },
+    "762": {
+      "source": "IT:Pasta e ceci",
+      "name": "Pasta e ceci – pâtes aux pois chiches",
+      "ingredients": "pâtes, pois chiches cuits, ail, romarin, tomates",
+      "preparation": "Faire mijoter les pois chiches avec l’ail, le romarin et les tomates. Ajouter les pâtes et suffisamment d’eau, cuire jusqu’à tendreté."
+    },
+    "763": {
+      "source": "FR:Soupe à l’oignon",
+      "name": "Soupe à l’oignon",
+      "ingredients": "oignons, beurre, bouillon, pain, fromage",
+      "preparation": "Caraméliser lentement les oignons émincés, ajouter le bouillon et mijoter. Garnir de pain grillé et de fromage, faire gratiner sous le gril jusqu’à ce que le fromage fonde."
+    },
+    "764": {
+      "source": "FR:Clafoutis",
+      "name": "Clafoutis",
+      "ingredients": "cerises dénoyautées, lait, œufs, farine, sucre",
+      "preparation": "Placer les cerises dans un moule graissé, verser la pâte aux œufs et cuire à 180 °C jusqu’à prise et cuisson complètes."
+    },
+    "765": {
+      "source": "GR:Revithada",
+      "name": "Revithada – pois chiches mijotés",
+      "ingredients": "pois chiches, oignon, huile d’olive, citron",
+      "preparation": "Faire tremper les pois chiches, égoutter et cuire dans de l’eau fraîche avec l’oignon et l’huile jusqu’à complète tendreté. Assaisonner de citron."
+    },
+    "766": {
+      "source": "TR:Ezogelin soup",
+      "name": "Soupe ezogelin",
+      "ingredients": "lentilles corail, boulgour, riz, oignon, concentré de tomate, menthe",
+      "preparation": "Faire revenir l’oignon et le concentré de tomate, ajouter les lentilles rincées, le boulgour, le riz et l’eau, mijoter jusqu’à tendreté et assaisonner de menthe séchée."
+    },
+    "767": {
+      "source": "JP:Nasu dengaku",
+      "name": "Nasu dengaku – aubergines au miso",
+      "ingredients": "aubergines, miso, mirin, sucre, huile",
+      "preparation": "Couper les aubergines en deux, inciser la chair et rôtir jusqu’à tendreté. Badigeonner de glaçage au miso, mirin et sucre, faire dorer brièvement sous le gril."
+    },
+    "768": {
+      "source": "JP:Okayu",
+      "name": "Okayu – bouillie de riz",
+      "ingredients": "riz, eau, sel",
+      "preparation": "Rincer le riz et faire mijoter doucement dans beaucoup d’eau jusqu’à consistance très tendre et crémeuse. Assaisonner légèrement."
+    },
+    "769": {
+      "source": "IN:Besan chilla",
+      "name": "Besan chilla – crêpes de pois chiches",
+      "ingredients": "farine de pois chiches, eau, oignon, cumin, piment",
+      "preparation": "Fouetter la farine et l’eau avec l’oignon haché et les épices. Cuire de fines crêpes des deux côtés jusqu’à cuisson complète."
+    },
+    "770": {
+      "source": "IN:Lemon rice",
+      "name": "Riz au citron",
+      "ingredients": "riz cuit, citron, graines de moutarde, curcuma, cacahuètes",
+      "preparation": "Faire griller les graines de moutarde et les cacahuètes dans l’huile, ajouter le curcuma et le riz fraîchement cuit, mélanger et assaisonner de jus de citron."
+    },
+    "771": {
+      "source": "CN:Smashed cucumber salad",
+      "name": "Salade de concombre écrasé",
+      "ingredients": "concombre, ail, vinaigre de riz, sauce soja, huile de sésame",
+      "preparation": "Laver le concombre, l’écraser légèrement et couper en morceaux, mélanger avec l’ail, le vinaigre, la sauce soja et l’huile."
+    },
+    "772": {
+      "source": "KR:Hobak bokkeum",
+      "name": "Hobak bokkeum – courgettes sautées",
+      "ingredients": "courgette, ail, oignon nouveau, huile de sésame, sel",
+      "preparation": "Couper la courgette en tranches et faire sauter avec l’ail jusqu’à tendreté légèrement croquante, ajouter l’oignon nouveau et l’huile de sésame."
+    },
+    "773": {
+      "source": "TH:Kluai buat chi",
+      "name": "Kluai buat chi – bananes au lait de coco",
+      "ingredients": "bananes, lait de coco, sucre, sel",
+      "preparation": "Faire mijoter doucement les tranches de banane dans le lait de coco avec le sucre et une pincée de sel jusqu’à tendreté."
+    },
+    "774": {
+      "source": "VN:Rau muống xào tỏi",
+      "name": "Rau muống xào tỏi – liseron d’eau à l’ail",
+      "ingredients": "liseron d’eau cultivé, ail, huile, sel",
+      "preparation": "Laver soigneusement les feuilles cultivées, blanchir à l’eau bouillante puis faire sauter avec l’ail jusqu’à cuisson complète."
+    },
+    "775": {
+      "source": "MX:Sopa de tortilla",
+      "name": "Sopa de tortilla – soupe de tortillas",
+      "ingredients": "tortillas de maïs, tomates, bouillon, oignon, piment, avocat",
+      "preparation": "Griller les lanières de tortilla. Mixer les tomates et l’oignon cuits, mijoter avec le bouillon et le piment, servir avec les lanières de tortilla et l’avocat."
+    },
+    "776": {
+      "source": "BR:Cuscuz nordestino",
+      "name": "Cuscuz nordestino – couscous de maïs",
+      "ingredients": "flocons de semoule de maïs, eau, sel, beurre",
+      "preparation": "Humidifier la semoule avec l’eau salée, laisser reposer brièvement et cuire complètement à la vapeur. Servir avec du beurre."
+    },
+    "777": {
+      "source": "AR:Pastel de papa",
+      "name": "Pastel de papa – hachis parmentier argentin",
+      "ingredients": "pommes de terre, bœuf haché, oignon, paprika, beurre",
+      "preparation": "Cuire le bœuf haché avec l’oignon jusqu’à 71 °C. Couvrir de purée de pommes de terre et cuire au four jusqu’à ce que le plat soit très chaud et doré."
+    },
+    "778": {
+      "source": "PE:Arroz con leche peruano",
+      "name": "Arroz con leche peruano – riz au lait péruvien",
+      "ingredients": "riz, lait, lait concentré, cannelle, clous de girofle",
+      "preparation": "Cuire le riz avec l’eau et les épices jusqu’à tendreté, ajouter le lait et le lait concentré, remuer à feu doux jusqu’à consistance crémeuse."
+    },
+    "779": {
+      "source": "LB:Loubieh bi zeit",
+      "name": "Loubieh bi zeit – haricots verts à l’huile",
+      "ingredients": "haricots verts, tomates, oignon, ail, huile d’olive",
+      "preparation": "Faire revenir l’oignon et l’ail, ajouter les haricots nettoyés et les tomates et mijoter jusqu’à complète tendreté des haricots."
+    },
+    "780": {
+      "source": "EG:Bessara",
+      "name": "Bessara – purée de fèves",
+      "ingredients": "fèves cassées, oignon, ail, coriandre, herbes",
+      "preparation": "Cuire les fèves trempées avec l’oignon jusqu’à tendreté, mixer avec les herbes et les épices, bien réchauffer et garnir d’oignons frits."
+    },
+    "781": {
+      "source": "MA:Harcha",
+      "name": "Harcha – galettes de semoule",
+      "ingredients": "semoule, beurre, lait, levure chimique, sel",
+      "preparation": "Sabler le beurre avec la semoule, ajouter le lait pour former une pâte souple, façonner des disques et cuire complètement sur une plaque."
+    },
+    "782": {
+      "source": "ET:Fosolia",
+      "name": "Fosolia – haricots verts et carottes",
+      "ingredients": "haricots verts, carottes, oignon, ail, huile",
+      "preparation": "Faire revenir l’oignon et l’ail, ajouter les carottes coupées et les haricots nettoyés, couvrir et cuire jusqu’à tendreté."
+    },
+    "783": {
+      "source": "NG:Ewa agoyin",
+      "name": "Ewa agoyin – haricots à la sauce pimentée",
+      "ingredients": "cornilles, oignon, piment séché, huile",
+      "preparation": "Cuire les haricots trempés dans de l’eau fraîche jusqu’à grande tendreté et écraser. Pour la sauce, cuire séparément l’oignon et le piment hachés dans l’huile."
+    },
+    "784": {
+      "source": "US:Hush puppies",
+      "name": "Hush puppies – beignets de maïs",
+      "ingredients": "semoule de maïs, farine, œuf, lait, oignon, levure chimique",
+      "preparation": "Mélanger la pâte épaisse à l’oignon finement haché, frire de petites cuillerées jusqu’à coloration dorée et cuisson complète."
+    },
+    "785": {
+      "source": "CA:Toutons",
+      "name": "Toutons – pain frit",
+      "ingredients": "pâte à pain, huile, mélasse",
+      "preparation": "Aplatir de petites portions de pâte levée, cuire complètement à la poêle des deux côtés et servir avec la mélasse."
+    },
+    "786": {
+      "source": "NZ:Cheese scones",
+      "name": "Scones au fromage",
+      "ingredients": "farine, levure chimique, beurre, lait, fromage",
+      "preparation": "Sabler le beurre avec la farine et la levure chimique, incorporer le fromage et le lait, découper des portions et cuire à 200 °C jusqu’à cuisson complète."
+    },
+    "787": {
+      "source": "SE:Äppelkaka",
+      "name": "Äppelkaka – gâteau suédois aux pommes",
+      "ingredients": "pommes, farine, beurre, sucre, cannelle",
+      "preparation": "Couvrir les tranches de pommes de miettes de pâte au beurre et à la farine, enfourner à 180 °C jusqu’à tendreté."
+    },
+    "788": {
+      "source": "SE:Kladdkaka",
+      "name": "Kladdkaka – gâteau suédois au chocolat",
+      "ingredients": "beurre, cacao, farine, sucre, œufs",
+      "preparation": "Mélanger le beurre fondu aux autres ingrédients, cuire à 175 °C jusqu’à prise du gâteau et 71 °C au centre."
+    },
+    "789": {
+      "source": "NO:Tilslørte bondepiker",
+      "name": "Tilslørte bondepiker – dessert norvégien aux pommes",
+      "ingredients": "compote de pommes, chapelure, beurre, crème fouettée",
+      "preparation": "Faire griller la chapelure dans le beurre, refroidir et alterner les couches de compote et de crème. Réfrigérer."
+    },
+    "790": {
+      "source": "FI:Vispipuuro",
+      "name": "Vispipuuro – mousse de semoule aux airelles",
+      "ingredients": "airelles, eau, semoule, sucre",
+      "preparation": "Cuire les baies dans l’eau, incorporer la semoule et cuire jusqu’à épaississement. Refroidir et fouetter jusqu’à consistance mousseuse."
+    },
+    "791": {
+      "source": "DK:Koldskål",
+      "name": "Koldskål – dessert danois au babeurre",
+      "ingredients": "babeurre, yaourt, citron, vanille, sucre",
+      "preparation": "Fouetter les produits laitiers pasteurisés avec le citron, le sucre et la vanille, réfrigérer et servir avec des biscuits."
+    },
+    "792": {
+      "source": "IS:Hrísgrjónagrautur",
+      "name": "Hrísgrjónagrautur – riz au lait islandais",
+      "ingredients": "riz, lait, eau, cannelle, sel",
+      "preparation": "Faire mijoter le riz dans l’eau, ajouter le lait et cuire doucement jusqu’à consistance crémeuse. Saupoudrer de cannelle."
+    },
+    "793": {
+      "source": "NL:Wentelteefjes",
+      "name": "Wentelteefjes – pain perdu néerlandais",
+      "ingredients": "pain, lait, œufs, cannelle, beurre",
+      "preparation": "Tremper le pain dans les œufs battus avec le lait, cuire des deux côtés jusqu’à cuisson complète des œufs."
+    },
+    "794": {
+      "source": "BE:Speculoos",
+      "name": "Spéculoos",
+      "ingredients": "farine, beurre, cassonade, cannelle, épices",
+      "preparation": "Mélanger la pâte à biscuits épicée, réfrigérer, étaler finement et cuire à 175 °C jusqu’à texture croustillante."
+    },
+    "795": {
+      "source": "CH:Maluns",
+      "name": "Maluns – miettes de pommes de terre",
+      "ingredients": "pommes de terre cuites, farine, beurre, sel",
+      "preparation": "Râper les pommes de terre cuites et refroidies, sabler avec la farine et cuire dans le beurre en remuant jusqu’à obtention de miettes dorées."
+    },
+    "796": {
+      "source": "HR:Zagorski štrukli",
+      "name": "Zagorski štrukli – roulés au fromage",
+      "ingredients": "farine, eau, fromage frais, œuf, crème aigre",
+      "preparation": "Enrouler la pâte fine autour de la farce de fromage et d’œuf, couper en portions et cuire complètement au four avec la crème aigre."
+    },
+    "797": {
+      "source": "SI:Prežganka",
+      "name": "Prežganka – soupe à la farine grillée",
+      "ingredients": "farine, beurre, eau, carvi, œuf",
+      "preparation": "Faire griller la farine dans le beurre, incorporer l’eau et le carvi, mijoter et ajouter l’œuf battu en remuant jusqu’à cuisson complète."
+    },
+    "798": {
+      "source": "EE:Kissell",
+      "name": "Kissell – dessert estonien aux baies",
+      "ingredients": "baies, eau, sucre, fécule de pomme de terre",
+      "preparation": "Faire mijoter les baies, ajouter la fécule délayée dans l’eau froide, remuer jusqu’à épaississement et laisser refroidir."
+    },
+    "799": {
+      "source": "LV:Debesmanna",
+      "name": "Debesmanna – mousse lettone de canneberges",
+      "ingredients": "canneberges, semoule, eau, sucre",
+      "preparation": "Cuire les canneberges dans l’eau, filtrer si désiré, ajouter la semoule et cuire. Laisser refroidir et fouetter."
     }
   }
 };
