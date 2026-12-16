@@ -1,4 +1,4 @@
-/* Italian translation: 220/1000; not yet enabled in the UI. */
+/* Italian translation: 320/1000; not yet enabled in the UI. */
 window.SUNLIGHT_CUISINES_IT={
   "labels": [
     "Cucine del mondo",
@@ -1332,6 +1332,606 @@ window.SUNLIGHT_CUISINES_IT={
       "name": "Risotto ai funghi",
       "ingredients": "riso Arborio, funghi coltivati, cipolla, brodo, parmigiano",
       "preparation": "Rosolare funghi e cipolla, incorporare il riso e aggiungere gradualmente brodo caldo fino a cottura del riso, completare con parmigiano."
+    },
+    "220": {
+      "source": "IT:Minestrone",
+      "name": "Minestrone",
+      "ingredients": "carota, sedano, pomodori, zucchina, fagioli cotti, pasta",
+      "preparation": "Cuocere le verdure nel brodo, aggiungere fagioli cotti e pasta e cuocere finché sono teneri."
+    },
+    "221": {
+      "source": "IT:Caprese",
+      "name": "Insalata caprese",
+      "ingredients": "pomodori, mozzarella pastorizzata, basilico, olio d'oliva",
+      "preparation": "Lavare pomodori e basilico, affettare pomodori e mozzarella, disporli e irrorare con olio; servire appena preparata."
+    },
+    "222": {
+      "source": "IT:Focaccia",
+      "name": "Focaccia",
+      "ingredients": "farina, lievito di birra, acqua, olio d'oliva, rosmarino, sale",
+      "preparation": "Preparare l'impasto, lasciarlo lievitare, stenderlo in una teglia unta, formare fossette e condire con rosmarino; cuocere a 220 °C fino a completa cottura."
+    },
+    "223": {
+      "source": "FR:Quiche Lorraine",
+      "name": "Quiche Lorraine",
+      "ingredients": "pasta brisée, uova, panna, pancetta",
+      "preparation": "Foderare uno stampo con la pasta, aggiungere pancetta cotta e uova sbattute con panna, cuocere a 180 °C finché il ripieno raggiunge 71 °C."
+    },
+    "224": {
+      "source": "FR:Gratin dauphinois",
+      "name": "Gratin dauphinois – patate gratinate",
+      "ingredients": "patate, panna, aglio, noce moscata",
+      "preparation": "Disporre strati di patate affettate sottilmente con panna, aglio e noce moscata e cuocere a 170 °C finché le patate sono tenere."
+    },
+    "225": {
+      "source": "FR:Crêpes",
+      "name": "Crêpes",
+      "ingredients": "farina, latte, uova, burro",
+      "preparation": "Sbattere la pastella, farla riposare brevemente in frigorifero e cuocere crêpes sottili su entrambi i lati fino a quando sono rapprese."
+    },
+    "226": {
+      "source": "FR:Salade niçoise",
+      "name": "Insalata nizzarda",
+      "ingredients": "pomodori, olive, tonno in scatola, uova sode, olio d'oliva",
+      "preparation": "Disporre pomodori lavati, olive, tonno scolato e uova completamente cotte, condire con olio e servire subito."
+    },
+    "227": {
+      "source": "ES:Tortilla española",
+      "name": "Tortilla spagnola",
+      "ingredients": "patate, uova, cipolla, olio d'oliva",
+      "preparation": "Cuocere le patate affettate e la cipolla nell'olio finché sono tenere, mescolare con uova sbattute e cuocere su entrambi i lati fino a 71 °C al cuore."
+    },
+    "228": {
+      "source": "ES:Patatas bravas",
+      "name": "Patatas bravas",
+      "ingredients": "patate, pomodori, aglio, paprica affumicata, olio d'oliva",
+      "preparation": "Arrostire le patate a dadini finché sono tenere e croccanti; cuocere pomodoro, aglio e paprica fino a ottenere una salsa e servire insieme."
+    },
+    "229": {
+      "source": "ES:Pisto manchego",
+      "name": "Pisto manchego",
+      "ingredients": "zucchina, peperoni, pomodori, cipolla, olio d'oliva",
+      "preparation": "Rosolare cipolla e peperoni, aggiungere zucchina e pomodori e stufare finché sono teneri e il composto si addensa."
+    },
+    "230": {
+      "source": "ES:Arroz con leche",
+      "name": "Riso al latte",
+      "ingredients": "riso, latte, zucchero, cannella, scorza di limone",
+      "preparation": "Cuocere il riso nel latte con cannella e scorza di limone finché è tenero, dolcificare a piacere, servire caldo o refrigerare rapidamente."
+    },
+    "231": {
+      "source": "DE:Spätzle",
+      "name": "Spätzle – pasta tedesca",
+      "ingredients": "farina, uova, acqua, sale, burro",
+      "preparation": "Preparare una pastella densa, passarla attraverso una pressa per spätzle sopra acqua bollente, cuocere completamente e mescolare con burro."
+    },
+    "232": {
+      "source": "DE:Rotkohl",
+      "name": "Rotkohl – cavolo rosso stufato",
+      "ingredients": "cavolo rosso, mela, cipolla, aceto, olio",
+      "preparation": "Rosolare la cipolla, aggiungere cavolo affettato, mela e aceto e stufare coperto con poca acqua finché è tenero."
+    },
+    "233": {
+      "source": "DE:Kartoffelpuffer",
+      "name": "Kartoffelpuffer – frittelle tedesche di patate",
+      "ingredients": "patate, uovo, cipolla, farina, olio",
+      "preparation": "Mescolare patate grattugiate con uovo, cipolla e farina e cuocere completamente le frittelle sottili su entrambi i lati."
+    },
+    "234": {
+      "source": "DE:Apfelstrudel",
+      "name": "Apfelstrudel – strudel di mele",
+      "ingredients": "pasta per strudel, mele, uvetta, cannella, pangrattato",
+      "preparation": "Farcire la pasta sottile con mele affettate, uvetta, cannella e pangrattato, arrotolare e cuocere a 190 °C fino a cottura della pasta."
+    },
+    "235": {
+      "source": "GR:Fasolada",
+      "name": "Fasolada – zuppa greca di fagioli",
+      "ingredients": "fagioli bianchi cotti, carota, sedano, pomodori, olio d'oliva",
+      "preparation": "Cuocere le verdure con pomodori finché sono tenere, aggiungere fagioli cotti e olio e scaldare bene."
+    },
+    "236": {
+      "source": "GR:Spanakopita",
+      "name": "Spanakopita – torta greca di spinaci",
+      "ingredients": "pasta fillo, spinaci, feta, uovo, olio d'oliva",
+      "preparation": "Cuocere gli spinaci lavati finché appassiscono, scolarli e mescolarli con feta e uovo, disporli tra fogli di pasta fillo unti e cuocere a 180 °C finché il ripieno raggiunge 71 °C."
+    },
+    "237": {
+      "source": "GR:Tzatziki",
+      "name": "Tzatziki",
+      "ingredients": "yogurt greco, cetriolo, aglio, aneto, olio d'oliva",
+      "preparation": "Grattugiare il cetriolo lavato, strizzarlo e mescolarlo con yogurt, aglio, aneto e olio; conservare in frigorifero."
+    },
+    "238": {
+      "source": "GR:Gigantes plaki",
+      "name": "Gigantes plaki – fagioli giganti al forno",
+      "ingredients": "fagioli giganti cotti, pomodori, cipolla, carota, olio d'oliva",
+      "preparation": "Cuocere le verdure fino a ottenere una salsa di pomodoro, mescolarla con i fagioli completamente cotti e infornare finché sobbolle."
+    },
+    "239": {
+      "source": "TR:Menemen",
+      "name": "Menemen – uova turche al pomodoro",
+      "ingredients": "uova, pomodori, peperoni verdi, olio",
+      "preparation": "Rosolare i peperoni, aggiungere pomodori tritati e cuocere; incorporare le uova e lasciarle rapprendere completamente."
+    },
+    "240": {
+      "source": "TR:Kısır",
+      "name": "Kısır – insalata turca di bulgur",
+      "ingredients": "bulgur fine, concentrato di pomodoro, prezzemolo, limone, olio d'oliva",
+      "preparation": "Preparare il bulgur secondo la confezione, refrigerarlo rapidamente e mescolarlo con concentrato di pomodoro, erbe lavate, limone e olio."
+    },
+    "241": {
+      "source": "TR:İmam bayıldı",
+      "name": "İmam bayıldı – melanzane ripiene",
+      "ingredients": "melanzane, cipolla, pomodori, aglio, olio d'oliva",
+      "preparation": "Ammorbidire le melanzane in forno, farcirle con cipolla, aglio e pomodori rosolati e infornare finché sono tenere."
+    },
+    "242": {
+      "source": "TR:Cacık",
+      "name": "Cacık – yogurt al cetriolo",
+      "ingredients": "yogurt, cetriolo, aglio, menta, acqua",
+      "preparation": "Mescolare cetriolo lavato e tagliato con yogurt, aglio e menta, diluire con acqua potabile e refrigerare."
+    },
+    "243": {
+      "source": "IN:Aloo gobi",
+      "name": "Aloo gobi – patate e cavolfiore",
+      "ingredients": "patate, cavolfiore, pomodori, curcuma, cumino",
+      "preparation": "Rosolare le spezie, aggiungere le verdure e poca acqua, coprire e cuocere finché patate e cavolfiore sono teneri."
+    },
+    "244": {
+      "source": "IN:Palak paneer",
+      "name": "Palak paneer – spinaci con formaggio",
+      "ingredients": "spinaci, paneer, cipolla, zenzero, cumino",
+      "preparation": "Cuocere e frullare gli spinaci lavati, rosolare cipolla, zenzero e cumino, unire spinaci e paneer pastorizzato e scaldare bene."
+    },
+    "245": {
+      "source": "IN:Jeera rice",
+      "name": "Riso jeera",
+      "ingredients": "riso basmati, semi di cumino, ghee, acqua",
+      "preparation": "Tostare il cumino nel ghee, aggiungere riso sciacquato e acqua e cuocere finché è tenero."
+    },
+    "246": {
+      "source": "IN:Moong dal chilla",
+      "name": "Moong dal chilla – frittelle di fagioli mung",
+      "ingredients": "fagioli mung decorticati e spezzati, zenzero, cumino, acqua, olio",
+      "preparation": "Ammollare i fagioli in frigorifero, scolarli e frullarli con spezie e acqua; cuocere completamente le frittelle sottili su entrambi i lati."
+    },
+    "247": {
+      "source": "JP:Onigiri",
+      "name": "Onigiri",
+      "ingredients": "riso a chicco corto appena cotto, nori, tonno in scatola",
+      "preparation": "Modellare il riso tiepido attorno al tonno scolato con utensili puliti, avvolgere con nori e servire subito; refrigerare gli avanzi."
+    },
+    "248": {
+      "source": "JP:Tamagoyaki",
+      "name": "Tamagoyaki – frittata giapponese arrotolata",
+      "ingredients": "uova, dashi, zucchero, salsa di soia, olio",
+      "preparation": "Sbattere le uova con i condimenti, cuocere strati sottili in padella e arrotolarli uno dopo l'altro; cuocere completamente la frittata."
+    },
+    "249": {
+      "source": "JP:Yaki udon",
+      "name": "Yaki udon",
+      "ingredients": "noodles udon, cavolo, carota, cipolla, salsa di soia",
+      "preparation": "Preparare gli udon secondo le istruzioni, saltare le verdure finché sono tenere, aggiungere noodles e salsa di soia e scaldare bene."
+    },
+    "250": {
+      "source": "JP:Oyakodon",
+      "name": "Oyakodon – riso con pollo e uova",
+      "ingredients": "pollo, uova, cipolla, dashi, salsa di soia, riso",
+      "preparation": "Cuocere pollo e cipolla nel dashi condito fino a 74 °C al cuore del pollo; aggiungere le uova e lasciarle rapprendere, servire sul riso."
+    },
+    "251": {
+      "source": "KR:Japchae",
+      "name": "Japchae – noodles coreani",
+      "ingredients": "vermicelli di patata dolce, carota, spinaci, funghi, salsa di soia, olio di sesamo",
+      "preparation": "Cuocere i vermicelli, saltare separatamente verdure e funghi coltivati e mescolare con salsa di soia e olio di sesamo."
+    },
+    "252": {
+      "source": "KR:Pajeon",
+      "name": "Pajeon – frittella di cipollotti",
+      "ingredients": "farina, acqua, uovo, cipollotti, olio",
+      "preparation": "Mescolare la pastella con i cipollotti lavati e cuocere completamente una frittella sottile su entrambi i lati."
+    },
+    "253": {
+      "source": "KR:Doenjang jjigae",
+      "name": "Doenjang jjigae – stufato di soia",
+      "ingredients": "pasta di soia, tofu, zucchina, cipolla, funghi",
+      "preparation": "Sciogliere la pasta in acqua, aggiungere verdure e funghi coltivati e cuocere finché sono teneri, aggiungere tofu e scaldare bene."
+    },
+    "254": {
+      "source": "KR:Gyeran mari",
+      "name": "Gyeran mari – frittata coreana arrotolata",
+      "ingredients": "uova, carota, cipollotti, olio",
+      "preparation": "Sbattere le uova con le verdure tritate finemente, cuocere strati sottili e arrotolare finché il centro è completamente rappreso."
+    },
+    "255": {
+      "source": "CN:Mapo tofu",
+      "name": "Mapo tofu",
+      "ingredients": "tofu, maiale macinato, doubanjiang, pepe di Sichuan, aglio",
+      "preparation": "Cuocere il maiale macinato fino a 71 °C, aggiungere aglio e pasta di fagioli, stufare delicatamente il tofu nella salsa e condire."
+    },
+    "256": {
+      "source": "CN:Scallion pancakes",
+      "name": "Frittelle cinesi di cipollotti",
+      "ingredients": "farina, acqua, cipollotti, olio, sale",
+      "preparation": "Impastare, stendere con olio e cipollotti, arrotolare a spirale e appiattire; cuocere completamente su entrambi i lati."
+    },
+    "257": {
+      "source": "CN:Hot and sour soup",
+      "name": "Zuppa agropiccante",
+      "ingredients": "tofu, funghi coltivati, brodo, aceto, pepe bianco, uovo",
+      "preparation": "Cuocere funghi e tofu nel brodo, condire con aceto e pepe, versare a filo l'uovo sbattuto e lasciarlo rapprendere."
+    },
+    "258": {
+      "source": "CN:Egg fried rice",
+      "name": "Riso fritto con uova",
+      "ingredients": "riso cotto, uova, cipollotti, olio, salsa di soia",
+      "preparation": "Cuocere completamente le uova, aggiungere riso appena cotto o refrigerato correttamente e cipollotti, saltare finché è ben caldo e condire."
+    },
+    "259": {
+      "source": "MX:Chilaquiles rojos",
+      "name": "Chilaquiles rojos",
+      "ingredients": "tortillas di mais, pomodori, peperoncino, cipolla, formaggio",
+      "preparation": "Tostare pezzi di tortilla, cuocere pomodoro frullato, peperoncino e cipolla fino a ottenere una salsa, mescolare e guarnire con formaggio."
+    },
+    "260": {
+      "source": "MX:Frijoles de la olla",
+      "name": "Frijoles de la olla",
+      "ingredients": "fagioli pinto secchi, cipolla, aglio, acqua",
+      "preparation": "Ammollare i fagioli in frigorifero, eliminare l'acqua di ammollo, bollire vigorosamente in acqua nuova per almeno 30 minuti e poi cuocere finché sono completamente teneri; aggiungere cipolla e aglio."
+    },
+    "261": {
+      "source": "MX:Quesadilla",
+      "name": "Quesadilla",
+      "ingredients": "tortillas, formaggio, funghi cotti",
+      "preparation": "Farcire la tortilla con formaggio e funghi coltivati cotti, piegarla e scaldarla sulla piastra finché il formaggio si scioglie."
+    },
+    "262": {
+      "source": "MX:Pico de gallo",
+      "name": "Pico de gallo",
+      "ingredients": "pomodori, cipolla, peperoncino, coriandolo, lime",
+      "preparation": "Lavare gli ingredienti, tagliarli a dadini, mescolare con lime e servire subito o conservare in frigorifero."
+    },
+    "263": {
+      "source": "LB:Hummus",
+      "name": "Hummus",
+      "ingredients": "ceci cotti, tahina, limone, aglio, olio d'oliva",
+      "preparation": "Frullare i ceci cotti con tahina, limone e aglio, aggiungere acqua potabile fino alla consistenza desiderata e completare con olio; refrigerare."
+    },
+    "264": {
+      "source": "LB:Baba ghanouj",
+      "name": "Baba ganoush",
+      "ingredients": "melanzana, tahina, limone, aglio",
+      "preparation": "Arrostire la melanzana finché è tenera, sbucciarla e schiacciarla, mescolarla con tahina, limone e aglio; refrigerare rapidamente."
+    },
+    "265": {
+      "source": "LB:Mujaddara",
+      "name": "Mujaddara – riso con lenticchie",
+      "ingredients": "lenticchie, riso, cipolla, cumino, olio",
+      "preparation": "Cuocere lenticchie e riso finché sono teneri, guarnire con cipolla caramellata e cumino."
+    },
+    "266": {
+      "source": "LB:Batata harra",
+      "name": "Batata harra – patate piccanti",
+      "ingredients": "patate, aglio, coriandolo, peperoncino, limone",
+      "preparation": "Arrostire le patate a dadini finché sono tenere e dorate, mescolarle con aglio, peperoncino e coriandolo brevemente rosolati e condire con limone."
+    },
+    "267": {
+      "source": "EG:Koshari",
+      "name": "Koshari",
+      "ingredients": "riso, lenticchie, pasta, ceci cotti, pomodori, cipolla",
+      "preparation": "Cuocere riso, lenticchie e pasta separatamente; mescolare con ceci caldi, salsa di pomodoro e cipolla fritta."
+    },
+    "268": {
+      "source": "EG:Ta'ameya",
+      "name": "Ta'ameya – falafel egiziano",
+      "ingredients": "fave secche spezzate, cipolla, prezzemolo, coriandolo, cumino",
+      "preparation": "Ammollare le fave in frigorifero, scolarle e frullarle con le erbe, formare piccole frittelle e friggerle fino a completa cottura interna. Evitare le fave in caso di deficit di G6PD."
+    },
+    "269": {
+      "source": "EG:Roz bel laban",
+      "name": "Roz bel laban – riso al latte egiziano",
+      "ingredients": "riso, latte, zucchero, vaniglia",
+      "preparation": "Cuocere il riso nel latte finché è tenero, aggiungere zucchero e vaniglia, servire caldo o refrigerare rapidamente."
+    },
+    "270": {
+      "source": "EG:Basbousa",
+      "name": "Basbousa – torta di semolino",
+      "ingredients": "semolino, yogurt, burro, zucchero, sciroppo al limone",
+      "preparation": "Mescolare semolino, yogurt, burro e zucchero, cuocere a 180 °C finché è soda e dorata e bagnare con sciroppo al limone."
+    },
+    "271": {
+      "source": "BR:Feijão tropeiro",
+      "name": "Feijão tropeiro",
+      "ingredients": "fagioli cotti, farina di manioca tostata, pancetta, uova, cipolla",
+      "preparation": "Cuocere pancetta e cipolla, lasciare rapprendere completamente le uova, aggiungere fagioli cotti e farina di manioca tostata commerciale e scaldare bene."
+    },
+    "272": {
+      "source": "BR:Moqueca baiana",
+      "name": "Moqueca baiana – stufato brasiliano di pesce",
+      "ingredients": "pesce, pomodori, peperoni, cipolla, latte di cocco, olio di palma",
+      "preparation": "Cuocere le verdure con latte di cocco e olio, aggiungere il pesce e cuocere fino a 63 °C al cuore."
+    },
+    "273": {
+      "source": "BR:Brigadeiro",
+      "name": "Brigadeiro",
+      "ingredients": "latte condensato zuccherato, cacao, burro, codette di cioccolato",
+      "preparation": "Cuocere latte condensato, cacao e burro a fuoco basso mescolando fino ad addensamento, far raffreddare in sicurezza, formare palline e passarle nelle codette."
+    },
+    "274": {
+      "source": "BR:Farofa",
+      "name": "Farofa",
+      "ingredients": "farina di manioca tostata commerciale, burro, cipolla",
+      "preparation": "Rosolare la cipolla nel burro, incorporare farina di manioca tostata pronta al consumo e scaldare finché sprigiona il suo aroma."
+    },
+    "275": {
+      "source": "PT:Bacalhau à Brás",
+      "name": "Bacalhau à Brás",
+      "ingredients": "baccalà, patate, cipolla, uova, olive",
+      "preparation": "Dissalare il baccalà in frigorifero secondo la confezione, cuocerlo completamente e sfaldarlo. Mescolare con patate fritte a listarelle e cipolla, incorporare le uova e lasciarle rapprendere."
+    },
+    "276": {
+      "source": "PT:Açorda alentejana",
+      "name": "Açorda alentejana",
+      "ingredients": "pane, aglio, coriandolo, olio d'oliva, uova, brodo",
+      "preparation": "Pestare aglio e coriandolo lavato con olio, versare brodo caldo sul pane e servire con uova in camicia completamente cotte."
+    },
+    "277": {
+      "source": "PT:Arroz doce",
+      "name": "Arroz doce – riso al latte portoghese",
+      "ingredients": "riso, latte, zucchero, scorza di limone, cannella",
+      "preparation": "Cuocere il riso con latte e scorza di limone finché è tenero, dolcificare e cospargere di cannella; refrigerare rapidamente se si conserva."
+    },
+    "278": {
+      "source": "PT:Peixinhos da horta",
+      "name": "Peixinhos da horta",
+      "ingredients": "fagiolini, farina, uovo, acqua, olio",
+      "preparation": "Lessare i fagiolini finché sono teneri, scolarli, passarli nella pastella e friggerli finché sono croccanti e completamente cotti."
+    },
+    "279": {
+      "source": "AT:Wiener Schnitzel",
+      "name": "Cotoletta alla viennese",
+      "ingredients": "fettina di vitello, farina, uovo, pangrattato, olio",
+      "preparation": "Battere la carne, passarla in farina, uovo e pangrattato, friggere fino a doratura e almeno 63 °C al cuore, lasciare riposare tre minuti."
+    },
+    "280": {
+      "source": "AT:Marillenknödel",
+      "name": "Marillenknödel – gnocchi alle albicocche",
+      "ingredients": "formaggio fresco tipo quark, farina, uovo, albicocche, pangrattato",
+      "preparation": "Preparare l'impasto con formaggio fresco, avvolgere le albicocche denocciolate, cuocere completamente e passare nel pangrattato tostato."
+    },
+    "281": {
+      "source": "AT:Frittatensuppe",
+      "name": "Frittatensuppe – zuppa di crêpes",
+      "ingredients": "farina, latte, uovo, brodo, erba cipollina",
+      "preparation": "Cuocere completamente crêpes sottili, arrotolarle e tagliarle a strisce, coprire con brodo caldo e aggiungere erba cipollina."
+    },
+    "282": {
+      "source": "AT:Erdäpfelgulasch",
+      "name": "Erdäpfelgulasch – gulasch di patate",
+      "ingredients": "patate, cipolla, paprica, maggiorana, brodo",
+      "preparation": "Far appassire la cipolla, aggiungere paprica a fuoco spento, incorporare patate e brodo, cuocere finché sono tenere e condire con maggiorana."
+    },
+    "283": {
+      "source": "CH:Älplermagronen",
+      "name": "Älplermagronen – pasta alpina",
+      "ingredients": "pasta, patate, panna, formaggio, cipolla",
+      "preparation": "Cuocere pasta e patate finché sono tenere, scolare, mescolare con panna calda e formaggio e guarnire con cipolla fritta."
+    },
+    "284": {
+      "source": "CH:Bircher muesli",
+      "name": "Bircher muesli",
+      "ingredients": "fiocchi d'avena, mela, yogurt, limone, frutta a guscio",
+      "preparation": "Ammollare l'avena nello yogurt in frigorifero, aggiungere mela lavata e grattugiata, limone e frutta a guscio prima di servire."
+    },
+    "285": {
+      "source": "CH:Zürcher Geschnetzeltes",
+      "name": "Zürcher Geschnetzeltes – straccetti di vitello alla zurighese",
+      "ingredients": "straccetti di vitello, funghi coltivati, cipolla, panna, brodo",
+      "preparation": "Rosolare vitello, cipolla e funghi, aggiungere brodo e panna e stufare finché la carne è ben cotta e la salsa si addensa."
+    },
+    "286": {
+      "source": "CH:Zopf",
+      "name": "Zopf – pane intrecciato svizzero",
+      "ingredients": "farina, lievito di birra, latte, burro, uovo",
+      "preparation": "Preparare l'impasto arricchito, lasciarlo lievitare, intrecciarlo, spennellare con uovo e cuocere a 190 °C fino a completa cottura."
+    },
+    "287": {
+      "source": "CZ:Česnečka",
+      "name": "Česnečka – zuppa ceca all'aglio",
+      "ingredients": "patate, aglio, brodo, maggiorana, pane",
+      "preparation": "Cuocere le patate nel brodo finché sono tenere, aggiungere aglio schiacciato e maggiorana e servire con pane tostato."
+    },
+    "288": {
+      "source": "CZ:Ovocné knedlíky",
+      "name": "Ovocné knedlíky – gnocchi alla frutta",
+      "ingredients": "farina, formaggio fresco tipo quark, uovo, prugne, burro",
+      "preparation": "Preparare un impasto morbido con formaggio fresco, avvolgere prugne denocciolate, lessare fino a completa cottura e servire con burro."
+    },
+    "289": {
+      "source": "CZ:Kulajda",
+      "name": "Kulajda – zuppa ceca di funghi",
+      "ingredients": "patate, funghi coltivati, panna, aneto, aceto, uovo",
+      "preparation": "Cuocere patate e funghi finché sono teneri, aggiungere panna, aneto e aceto e servire con un uovo completamente cotto."
+    },
+    "290": {
+      "source": "CZ:Houskové knedlíky",
+      "name": "Houskové knedlíky – gnocchi di pane",
+      "ingredients": "farina, lievito di birra, latte, uovo, cubetti di pane",
+      "preparation": "Impastare con cubetti di pane, lasciare lievitare, formare piccoli pani e cuocere al vapore o in acqua fino a completa cottura al centro."
+    },
+    "291": {
+      "source": "SK:Kapustnica",
+      "name": "Kapustnica – zuppa slovacca di crauti",
+      "ingredients": "crauti, salume affumicato cotto, funghi coltivati, cipolla, paprica",
+      "preparation": "Cuocere crauti con cipolla e funghi finché sono teneri, aggiungere salume e paprica e scaldare bene."
+    },
+    "292": {
+      "source": "SK:Lokše",
+      "name": "Lokše – focaccine di patate",
+      "ingredients": "patate cotte, farina, sale, burro",
+      "preparation": "Schiacciare le patate, impastare con farina e sale, stendere focaccine sottili, cuocere completamente in padella asciutta e spennellare con burro."
+    },
+    "293": {
+      "source": "SK:Šúľance",
+      "name": "Šúľance – gnocchi di patate al papavero",
+      "ingredients": "patate cotte, farina, uovo, semi di papavero, burro",
+      "preparation": "Preparare un impasto di patate con uovo e farina, formare piccoli cilindri, lessarli fino a cottura e mescolare con burro e semi di papavero alimentari macinati."
+    },
+    "294": {
+      "source": "SK:Zemiaková polievka",
+      "name": "Zemiaková polievka – zuppa di patate",
+      "ingredients": "patate, carota, cipolla, aglio, maggiorana",
+      "preparation": "Cuocere patate, carote e cipolla a pezzetti finché sono tenere e condire con aglio e maggiorana."
+    },
+    "295": {
+      "source": "HU:Gulyás",
+      "name": "Gulyás – gulasch ungherese",
+      "ingredients": "manzo, patate, cipolla, paprica, carota",
+      "preparation": "Far appassire la cipolla, aggiungere paprica e manzo a fuoco spento, stufare in acqua finché è tenero, aggiungere verdure e cuocere completamente."
+    },
+    "296": {
+      "source": "HU:Paprikás csirke",
+      "name": "Paprikás csirke – pollo alla paprica",
+      "ingredients": "pollo, cipolla, paprica, panna acida, brodo",
+      "preparation": "Cuocere cipolla, paprica e pollo nel brodo finché la carne raggiunge 74 °C, incorporare panna acida e scaldare delicatamente."
+    },
+    "297": {
+      "source": "HU:Túrós csusza",
+      "name": "Túrós csusza – pasta con formaggio fresco",
+      "ingredients": "pasta, formaggio fresco tipo túró, panna acida, pancetta",
+      "preparation": "Cuocere e scolare la pasta, mescolarla con formaggio fresco pastorizzato e panna acida e guarnire con pancetta completamente cotta."
+    },
+    "298": {
+      "source": "HU:Lángos",
+      "name": "Lángos – pane fritto ungherese",
+      "ingredients": "farina, lievito di birra, acqua, olio, aglio, panna acida",
+      "preparation": "Preparare l'impasto lievitato, lasciarlo lievitare, stendere piccole focacce e friggere fino a completa cottura; condire con aglio e panna acida."
+    },
+    "299": {
+      "source": "BG:Banitsa",
+      "name": "Banitsa – torta bulgara al formaggio",
+      "ingredients": "pasta fillo, formaggio sirene, uova, yogurt, olio",
+      "preparation": "Farcire i fogli di pasta fillo con formaggio, uovo e yogurt, arrotolare e disporre in uno stampo; cuocere a 180 °C fino a doratura e 71 °C al cuore del ripieno."
+    },
+    "300": {
+      "source": "BG:Tarator",
+      "name": "Tarator – zuppa fredda bulgara",
+      "ingredients": "yogurt, cetriolo, aglio, aneto, noci, acqua",
+      "preparation": "Mescolare cetriolo lavato e tritato con yogurt, acqua potabile, aglio, aneto e noci e refrigerare prima di servire."
+    },
+    "301": {
+      "source": "BG:Mish-mash",
+      "name": "Mish-mash – uova strapazzate bulgare",
+      "ingredients": "uova, peperoni, pomodori, formaggio sirene, cipolla",
+      "preparation": "Far appassire le verdure finché sono tenere, aggiungere formaggio e uova sbattute e cuocere fino a quando le uova sono completamente rapprese."
+    },
+    "302": {
+      "source": "BG:Bob chorba",
+      "name": "Bob chorba – zuppa di fagioli",
+      "ingredients": "fagioli bianchi cotti, carota, cipolla, pomodori, menta",
+      "preparation": "Cuocere le verdure finché sono tenere, aggiungere fagioli cotti e menta, riportare a leggera ebollizione e scaldare bene."
+    },
+    "303": {
+      "source": "RS:Proja",
+      "name": "Proja – pane serbo di mais",
+      "ingredients": "farina di mais, yogurt, uova, olio, lievito istantaneo",
+      "preparation": "Mescolare gli ingredienti, versare in uno stampo unto e cuocere a 190 °C finché il centro è sodo."
+    },
+    "304": {
+      "source": "RS:Ajvar",
+      "name": "Ajvar – crema di peperoni",
+      "ingredients": "peperoni rossi, melanzane, aglio, olio, aceto",
+      "preparation": "Arrostire le verdure finché sono tenere, sbucciarle, frullarle e cuocerle con aglio, olio e aceto. Conservare in frigorifero; non è una ricetta per una conserva a temperatura ambiente."
+    },
+    "305": {
+      "source": "RS:Ćevapi",
+      "name": "Ćevapi – cilindri di carne alla griglia",
+      "ingredients": "manzo e agnello macinati, sale, pepe, cipolla",
+      "preparation": "Condire la carne, formare piccoli cilindri e grigliare fino a 71 °C al cuore; servire con cipolla."
+    },
+    "306": {
+      "source": "RS:Gibanica",
+      "name": "Gibanica – torta serba al formaggio",
+      "ingredients": "pasta fillo, formaggio fresco, uova, yogurt, olio",
+      "preparation": "Mescolare formaggio, uova e yogurt, disporre a strati con fogli di pasta fillo accartocciati in uno stampo unto e cuocere a 180 °C finché il ripieno raggiunge 71 °C."
+    },
+    "307": {
+      "source": "HR:Crni rižot",
+      "name": "Crni rižot – risotto nero",
+      "ingredients": "riso, seppia, nero di calamaro alimentare, cipolla, brodo",
+      "preparation": "Rosolare la seppia preparata e la cipolla, aggiungere riso e brodo gradualmente, incorporare il nero e cuocere finché la seppia è cotta e il riso tenero."
+    },
+    "308": {
+      "source": "HR:Soparnik",
+      "name": "Soparnik – torta croata di bietole",
+      "ingredients": "farina, acqua, bietole, cipolla, olio d'oliva, aglio",
+      "preparation": "Stendere due sfoglie sottili, farcire con bietole lavate e tritate e cipolla, sigillare e infornare fino a cottura di pasta e ripieno; spennellare con olio all'aglio."
+    },
+    "309": {
+      "source": "HR:Fritule",
+      "name": "Fritule – frittelle croate",
+      "ingredients": "farina, yogurt, uovo, zucchero, lievito istantaneo, uvetta",
+      "preparation": "Preparare una pastella densa, friggerne piccole cucchiaiate finché sono dorate e cotte all'interno, scolare e servire."
+    },
+    "310": {
+      "source": "HR:Maneštra",
+      "name": "Maneštra – zuppa croata di verdure",
+      "ingredients": "fagioli cotti, mais, patata, carota, cipolla",
+      "preparation": "Cuocere verdure tagliate e mais finché sono teneri, aggiungere fagioli cotti e scaldare bene."
+    },
+    "311": {
+      "source": "GB:Shepherd's pie",
+      "name": "Shepherd's pie – torta di agnello",
+      "ingredients": "agnello macinato, patate, carota, cipolla, piselli, brodo",
+      "preparation": "Cuocere l'agnello macinato con verdure e brodo fino a 71 °C, coprire con purè di patate e infornare finché tutto è ben caldo."
+    },
+    "312": {
+      "source": "GB:Yorkshire pudding",
+      "name": "Yorkshire pudding",
+      "ingredients": "farina, latte, uova, olio",
+      "preparation": "Sbattere la pastella, versarla con cautela in uno stampo da muffin unto e preriscaldato e cuocere a 220 °C finché si gonfia e si rassoda completamente."
+    },
+    "313": {
+      "source": "GB:Apple crumble",
+      "name": "Crumble di mele",
+      "ingredients": "mele, farina, burro, zucchero, cannella",
+      "preparation": "Disporre le mele affettate in una teglia, sbriciolare burro con farina e zucchero, distribuire sopra e cuocere a 180 °C finché le mele sono tenere e la copertura cotta."
+    },
+    "314": {
+      "source": "GB:Welsh rarebit",
+      "name": "Welsh rarebit – crostini gallesi al formaggio",
+      "ingredients": "pane, cheddar, latte, farina, senape",
+      "preparation": "Cuocere una salsa densa di latte e farina, incorporare formaggio e senape, spalmare sulle fette di pane tostato e gratinare finché la salsa sobbolle."
+    },
+    "315": {
+      "source": "IE:Irish stew",
+      "name": "Stufato irlandese",
+      "ingredients": "agnello, patate, carote, cipolle, brodo",
+      "preparation": "Cuocere l'agnello con cipolle e brodo finché è tenero, aggiungere patate e carote e cuocere completamente."
+    },
+    "316": {
+      "source": "IE:Soda bread",
+      "name": "Pane irlandese al bicarbonato",
+      "ingredients": "farina, latticello, bicarbonato, sale",
+      "preparation": "Mescolare gli ingredienti secchi con latticello fino a ottenere un impasto morbido, dare forma e cuocere a 200 °C fino a completa cottura."
+    },
+    "317": {
+      "source": "IE:Boxty",
+      "name": "Boxty – frittelle irlandesi di patate",
+      "ingredients": "patate crude, purè di patate, farina, latte, burro",
+      "preparation": "Mescolare patate crude grattugiate con purè, farina e latte; cuocere completamente piccole frittelle."
+    },
+    "318": {
+      "source": "IE:Champ",
+      "name": "Champ – purè ai cipollotti",
+      "ingredients": "patate, cipollotti, latte, burro",
+      "preparation": "Lessare e schiacciare le patate, scaldare i cipollotti tritati nel latte e incorporarli al purè con burro."
+    },
+    "319": {
+      "source": "NL:Erwtensoep",
+      "name": "Erwtensoep – zuppa olandese di piselli",
+      "ingredients": "piselli spezzati, porro, carota, sedano rapa, salume affumicato cotto",
+      "preparation": "Cuocere i piselli sciacquati con le verdure tagliate finché sono teneri e la zuppa si addensa, aggiungere il salume e scaldare bene."
     }
   }
 };
