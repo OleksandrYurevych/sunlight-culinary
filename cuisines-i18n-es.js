@@ -1,4 +1,4 @@
-/* Partial translation: 500/1000. Not enabled until complete. */
+/* Partial translation: 600/1000. Not enabled until complete. */
 window.SUNLIGHT_CUISINES_ES={
   "labels": [
     "Cocinas del mundo",
@@ -3012,6 +3012,606 @@ window.SUNLIGHT_CUISINES_ES={
       "name": "Ghormeh sabzi – guiso persa de hierbas",
       "ingredients": "ternera, perejil, cilantro, fenogreco, alubias rojas cocidas, lima seca",
       "preparation": "Sofreír las hierbas lavadas, guisar la ternera con hierbas y lima seca hasta que esté tierna, añadir alubias cocidas y calentar bien."
+    },
+    "500": {
+      "source": "IR:Fesenjan",
+      "name": "Fesenjan – pollo con nueces y granada",
+      "ingredients": "pollo, nueces molidas, sirope de granada, cebolla",
+      "preparation": "Guisar el pollo con cebolla, nueces molidas y sirope de granada hasta que la carne alcance 74 °C y la salsa espese."
+    },
+    "501": {
+      "source": "IR:Kuku sabzi",
+      "name": "Kuku sabzi – tortilla persa de hierbas",
+      "ingredients": "huevos, perejil, cilantro, eneldo, cebolletas",
+      "preparation": "Mezclar los huevos batidos con las hierbas lavadas y picadas, cocinar suavemente hasta que cuajen completamente y alcancen 71 °C en el centro."
+    },
+    "502": {
+      "source": "IR:Adas polo",
+      "name": "Adas polo – arroz con lentejas",
+      "ingredients": "arroz, lentejas, cebolla, pasas, azafrán",
+      "preparation": "Cocer arroz y lentejas hasta que estén tiernos y mezclar con cebolla sofrita, pasas y azafrán."
+    },
+    "503": {
+      "source": "IQ:Tashreeb",
+      "name": "Tashreeb – guiso de cordero con pan",
+      "ingredients": "cordero, pan plano, tomates, cebolla, garbanzos cocidos",
+      "preparation": "Guisar cordero y verduras hasta que estén tiernos, añadir garbanzos y servir el guiso caliente sobre pan troceado."
+    },
+    "504": {
+      "source": "IQ:Tepsi baytinijan",
+      "name": "Tepsi baytinijan – berenjenas al horno",
+      "ingredients": "berenjena, patata, tomates, cebolla, ternera picada",
+      "preparation": "Disponer verduras y pequeñas albóndigas de ternera en capas, añadir salsa de tomate y hornear hasta que las verduras estén tiernas y las albóndigas alcancen 71 °C."
+    },
+    "505": {
+      "source": "IQ:Kleicha with dates",
+      "name": "Kleicha de dátiles",
+      "ingredients": "harina, mantequilla, levadura de panadería, pasta de dátiles, cardamomo",
+      "preparation": "Preparar la masa, rellenar con pasta de dátiles y cardamomo, enrollar y hornear hasta que esté completamente hecha."
+    },
+    "506": {
+      "source": "IQ:Kubba hamuth-inspired soup",
+      "name": "Sopa al estilo kubba hamuth",
+      "ingredients": "bulgur fino, ternera picada, cebolla, tomates, limón",
+      "preparation": "Preparar la cubierta de bulgur según el envase, envolver la carne sazonada y cocer pequeñas bolas en caldo de tomate y limón hasta que el relleno alcance 71 °C."
+    },
+    "507": {
+      "source": "JO:Mansaf-inspired lamb rice",
+      "name": "Arroz con cordero al estilo mansaf",
+      "ingredients": "cordero, arroz, yogur pasteurizado, pan plano, almendras",
+      "preparation": "Guisar el cordero hasta que esté tierno, preparar arroz y salsa de yogur calentada suavemente, servir sobre pan con almendras. Variante de la salsa jameed con yogur."
+    },
+    "508": {
+      "source": "JO:Galayet bandora",
+      "name": "Galayet bandora – tomates guisados",
+      "ingredients": "tomates, ajo, aceite de oliva, chile",
+      "preparation": "Sofreír ajo y chile, añadir tomates picados y cocinar a fuego lento hasta que espesen."
+    },
+    "509": {
+      "source": "JO:Maqluba",
+      "name": "Maqluba – arroz invertido",
+      "ingredients": "arroz, pollo, berenjena, coliflor, caldo",
+      "preparation": "Cocinar el pollo hasta 74 °C y asar las verduras, disponer en capas con arroz y caldo, cocer hasta que el arroz esté tierno y volcar con cuidado."
+    },
+    "510": {
+      "source": "JO:Lentil and bulgur soup",
+      "name": "Sopa de lentejas y bulgur",
+      "ingredients": "lentejas rojas, bulgur, cebolla, comino, limón",
+      "preparation": "Cocer las lentejas y el bulgur enjuagados con cebolla y comino hasta que estén tiernos, aderezar con limón."
+    },
+    "511": {
+      "source": "OM:Omani harees",
+      "name": "Harees omaní",
+      "ingredients": "granos de trigo, pollo, agua, ghee",
+      "preparation": "Cocer trigo y pollo hasta que los granos estén muy tiernos y la carne alcance 74 °C, retirar huesos, desmenuzar y remover hasta obtener una mezcla cremosa."
+    },
+    "512": {
+      "source": "OM:Mashuai-inspired fish rice",
+      "name": "Arroz con pescado al estilo mashuai",
+      "ingredients": "pescado, arroz, limón, comino, ajo",
+      "preparation": "Sazonar el pescado con ajo y comino, hornear hasta 63 °C en el centro y servir con arroz cocido al limón."
+    },
+    "513": {
+      "source": "OM:Khubz ragag",
+      "name": "Khubz ragag – pan fino omaní",
+      "ingredients": "harina, agua, sal",
+      "preparation": "Preparar una masa líquida y lisa, extender una capa fina en una plancha caliente y cocinar hasta que esté crujiente y completamente hecha."
+    },
+    "514": {
+      "source": "OM:Omani halwa-inspired dessert",
+      "name": "Postre al estilo halwa omaní",
+      "ingredients": "almidón de maíz, azúcar, ghee, cardamomo, agua de rosas, frutos secos",
+      "preparation": "Disolver el almidón en agua, cocinar con azúcar removiendo, añadir ghee, agua de rosas de calidad alimentaria y especias, cocer hasta que espese y quede translúcido y decorar con frutos secos."
+    },
+    "515": {
+      "source": "SA:Jareesh",
+      "name": "Jareesh – trigo partido con pollo",
+      "ingredients": "trigo partido, pollo, cebolla, yogur",
+      "preparation": "Cocer trigo y pollo hasta que el grano esté tierno y la carne alcance 74 °C; desmenuzar la carne deshuesada e incorporar yogur."
+    },
+    "516": {
+      "source": "SA:Saleeg",
+      "name": "Saleeg – arroz cremoso con pollo",
+      "ingredients": "arroz, pollo, leche, caldo",
+      "preparation": "Cocer el pollo en caldo hasta 74 °C, cocinar el arroz en caldo y leche hasta que esté cremoso y servir juntos."
+    },
+    "517": {
+      "source": "SA:Mutabbaq",
+      "name": "Mutabbaq – masa rellena",
+      "ingredients": "masa fina, ternera picada, huevo, cebolletas",
+      "preparation": "Cocinar la ternera picada hasta 71 °C, mezclar con huevo y cebolletas, envolver en masa y freír hasta que el huevo y la masa estén hechos."
+    },
+    "518": {
+      "source": "SA:Maamoul with dates",
+      "name": "Maamoul de dátiles",
+      "ingredients": "sémola, harina, mantequilla, pasta de dátiles",
+      "preparation": "Preparar una masa blanda, envolver la pasta de dátiles en pequeñas porciones de masa y hornear completamente."
+    },
+    "519": {
+      "source": "AE:Thareed",
+      "name": "Thareed – guiso con pan",
+      "ingredients": "cordero, patatas, zanahorias, tomates, pan plano",
+      "preparation": "Guisar cordero y verduras hasta que estén tiernos y bien cocinados, servir sobre pan plano troceado."
+    },
+    "520": {
+      "source": "AE:Chebab",
+      "name": "Chebab – tortitas emiratíes",
+      "ingredients": "harina, levadura de panadería, leche, huevo, cardamomo",
+      "preparation": "Dejar levar la masa y cocinar completamente pequeñas tortitas por ambos lados."
+    },
+    "521": {
+      "source": "AE:Harees",
+      "name": "Harees – trigo con pollo",
+      "ingredients": "granos de trigo, pollo, agua, ghee",
+      "preparation": "Cocer trigo y pollo hasta que estén muy tiernos y el pollo alcance 74 °C; retirar huesos y triturar todo junto."
+    },
+    "522": {
+      "source": "AE:Khameer bread",
+      "name": "Pan khameer",
+      "ingredients": "harina, levadura de panadería, leche, cardamomo, sésamo",
+      "preparation": "Amasar, dejar levar, formar panes redondos, espolvorear sésamo y hornear completamente."
+    },
+    "523": {
+      "source": "QA:Chicken machboos",
+      "name": "Machboos de pollo",
+      "ingredients": "pollo, arroz, lima seca, tomates, especias",
+      "preparation": "Cocer el pollo con especias y tomates hasta alcanzar 74 °C en el centro, cocinar el arroz en el caldo especiado."
+    },
+    "524": {
+      "source": "QA:Madrouba",
+      "name": "Madrouba – arroz cremoso catarí",
+      "ingredients": "arroz, pollo, leche, cebolla, especias",
+      "preparation": "Cocer arroz y pollo hasta que el arroz esté muy tierno y la carne alcance 74 °C; desmenuzar la carne y triturar con leche."
+    },
+    "525": {
+      "source": "QA:Sago pudding",
+      "name": "Pudín de sagú",
+      "ingredients": "perlas de sagú de calidad alimentaria, azúcar, azafrán, agua de rosas",
+      "preparation": "Cocer el sagú según el envase hasta que esté tierno y transparente, añadir azúcar, azafrán y agua de rosas comestible."
+    },
+    "526": {
+      "source": "QA:Regag bread",
+      "name": "Pan regag",
+      "ingredients": "harina, agua, sal",
+      "preparation": "Extender una capa fina de masa líquida y lisa sobre una plancha caliente y cocinar hasta que esté crujiente y hecha."
+    },
+    "527": {
+      "source": "BH:Muhammar",
+      "name": "Muhammar – arroz dulce bahreiní",
+      "ingredients": "arroz, azúcar, cardamomo, azafrán, mantequilla",
+      "preparation": "Cocer el arroz hasta que esté tierno, aderezar con azúcar disuelto, especias y mantequilla, cocinar brevemente al vapor y servir."
+    },
+    "528": {
+      "source": "BH:Bahraini saloona",
+      "name": "Saloona bahreiní",
+      "ingredients": "pollo, patata, calabacín, tomates, especias",
+      "preparation": "Guisar pollo y verduras con especias hasta que las verduras estén tiernas y la carne alcance 74 °C."
+    },
+    "529": {
+      "source": "BH:Khanfaroosh",
+      "name": "Khanfaroosh – buñuelos bahreiníes",
+      "ingredients": "harina de arroz, harina de trigo, huevo, azúcar, cardamomo",
+      "preparation": "Preparar la masa y freír pequeñas porciones hasta que estén completamente hechas."
+    },
+    "530": {
+      "source": "BH:Balaleet",
+      "name": "Balaleet – fideos dulces con tortilla",
+      "ingredients": "fideos finos, huevos, azúcar, cardamomo",
+      "preparation": "Cocer los fideos con azúcar y cardamomo y decorar con una tortilla completamente cocinada."
+    },
+    "531": {
+      "source": "KW:Marag bamya",
+      "name": "Marag bamya – guiso de quimbombó",
+      "ingredients": "quimbombó, cordero, tomates, ajo, cebolla",
+      "preparation": "Guisar el cordero en salsa de tomate hasta que esté tierno, añadir quimbombó y cocinar completamente."
+    },
+    "532": {
+      "source": "KW:Chicken murabyan-inspired rice",
+      "name": "Arroz con pollo al estilo murabyan",
+      "ingredients": "arroz, pollo, cebolla, eneldo, especias",
+      "preparation": "Cocinar pollo con cebolla y especias hasta 74 °C, añadir arroz y caldo y cocer hasta que esté tierno. Variante con pollo del arroz con gambas."
+    },
+    "533": {
+      "source": "KW:Gers ogaily",
+      "name": "Gers ogaily – bizcocho kuwaití",
+      "ingredients": "harina, huevos, azúcar, cardamomo, azafrán, sésamo",
+      "preparation": "Batir huevos y azúcar, incorporar harina y especias y hornear completamente en un molde espolvoreado con sésamo."
+    },
+    "534": {
+      "source": "KW:Darabeel-inspired pastry",
+      "name": "Pastelitos al estilo darabeel",
+      "ingredients": "masa fina, mantequilla, azúcar, canela",
+      "preparation": "Untar la masa con mantequilla, espolvorear azúcar con canela, enrollar y hornear hasta que esté crujiente."
+    },
+    "535": {
+      "source": "YE:Saltah-inspired stew",
+      "name": "Guiso al estilo saltah",
+      "ingredients": "ternera, tomates, cebolla, patata, fenogreco",
+      "preparation": "Guisar la ternera con las verduras hasta que esté tierna, sazonar con una pequeña cantidad culinaria de fenogreco y servir caliente."
+    },
+    "536": {
+      "source": "YE:Chicken mandi",
+      "name": "Mandi de pollo",
+      "ingredients": "pollo, arroz, cardamomo, comino, caldo",
+      "preparation": "Hornear el pollo sazonado hasta alcanzar 74 °C en el centro, cocer el arroz en caldo especiado y servir juntos. Variante al horno."
+    },
+    "537": {
+      "source": "YE:Bint al-sahn",
+      "name": "Bint al-sahn – pan de capas y miel",
+      "ingredients": "harina, huevos, levadura de panadería, ghee, miel",
+      "preparation": "Superponer capas finas de masa fermentada con ghee, hornear completamente y rociar con miel."
+    },
+    "538": {
+      "source": "YE:Shafout",
+      "name": "Shafout – pan con yogur",
+      "ingredients": "pan plano, yogur, menta, cilantro, ajo",
+      "preparation": "Disponer capas de pan plano cocinado con yogur pasteurizado y hierbas lavadas y refrigerar hasta servir."
+    },
+    "539": {
+      "source": "SY:Muhammara",
+      "name": "Muhammara – crema de pimientos y nueces",
+      "ingredients": "pimientos rojos, nueces, pan rallado, sirope de granada",
+      "preparation": "Asar y pelar los pimientos, triturar con nueces, pan rallado y sirope de granada; refrigerar."
+    },
+    "540": {
+      "source": "SY:Kibbeh bil sanieh",
+      "name": "Kibbeh bil sanieh – kibbeh al horno",
+      "ingredients": "bulgur, ternera picada, cebolla, piñones",
+      "preparation": "Preparar el bulgur, mezclar con carne y disponer en capas con cebolla y piñones; hornear hasta que el centro alcance 71 °C."
+    },
+    "541": {
+      "source": "SY:Shish barak",
+      "name": "Shish barak – empanadillas en yogur",
+      "ingredients": "harina, ternera picada, cebolla, yogur",
+      "preparation": "Rellenar pequeños discos de masa con carne, cerrar y cocer en salsa de yogur calentada suavemente hasta que el relleno alcance 71 °C."
+    },
+    "542": {
+      "source": "SY:Harak osbao",
+      "name": "Harak osbao – lentejas con pasta",
+      "ingredients": "lentejas, pasta, cebolla, tamarindo, cilantro",
+      "preparation": "Cocer lentejas y pasta hasta que estén tiernas, sazonar con tamarindo y decorar con cebolla frita y hierbas."
+    },
+    "543": {
+      "source": "PS:Maftoul",
+      "name": "Maftoul – cuscús palestino con pollo",
+      "ingredients": "granos de maftoul, pollo, garbanzos cocidos, cebolla, caldo",
+      "preparation": "Cocer el pollo en caldo hasta 74 °C en el centro, preparar el maftoul según el envase y servir con garbanzos calientes y pollo."
+    },
+    "544": {
+      "source": "PS:Sumaghiyyeh-inspired stew",
+      "name": "Guiso al estilo sumaghiyyeh",
+      "ingredients": "ternera, acelgas, garbanzos cocidos, sumac, tahini",
+      "preparation": "Guisar la ternera hasta que esté tierna, añadir acelgas lavadas y garbanzos, sazonar con sumac y tahini y cocinar completamente."
+    },
+    "545": {
+      "source": "PS:Qidreh",
+      "name": "Qidreh – arroz con cordero y garbanzos",
+      "ingredients": "arroz, cordero, garbanzos cocidos, ajo, cúrcuma",
+      "preparation": "Guisar el cordero hasta que esté tierno, mezclar con arroz, garbanzos y caldo especiado y cocinar hasta que el arroz esté tierno."
+    },
+    "546": {
+      "source": "PS:Qatayef with walnuts",
+      "name": "Qatayef de nueces",
+      "ingredients": "harina, sémola, levadura de panadería, nueces, almíbar",
+      "preparation": "Cocinar pequeñas tortitas, rellenar con nueces, cerrar y hornear completamente; rociar con almíbar."
+    },
+    "547": {
+      "source": "DZ:Rechta",
+      "name": "Rechta – fideos argelinos",
+      "ingredients": "fideos, pollo, nabo, garbanzos cocidos, canela",
+      "preparation": "Cocer pollo y verduras hasta que la carne alcance 74 °C en el centro, añadir garbanzos y servir con fideos cocidos."
+    },
+    "548": {
+      "source": "DZ:Mhajeb",
+      "name": "Mhajeb – panes rellenos de tomate",
+      "ingredients": "sémola, harina, cebolla, tomates, aceite",
+      "preparation": "Preparar una masa blanda, estirar fina, rellenar con cebolla y tomates cocinados, doblar y cocinar completamente en una plancha."
+    },
+    "549": {
+      "source": "DZ:Tajine zitoune",
+      "name": "Tajine zitoune – pollo con aceitunas",
+      "ingredients": "pollo, aceitunas, zanahoria, cebolla, limón",
+      "preparation": "Guisar pollo y verduras hasta que la carne alcance 74 °C, añadir aceitunas y limón y calentar bien."
+    },
+    "550": {
+      "source": "DZ:Kalb el louz",
+      "name": "Kalb el louz – pastel de sémola",
+      "ingredients": "sémola gruesa, azúcar, mantequilla, almendras, agua de azahar",
+      "preparation": "Mezclar sémola con mantequilla y azúcar, hornear hasta que esté dorada y hecha, empapar con almíbar de agua de azahar comestible."
+    },
+    "551": {
+      "source": "LY:Bazeen",
+      "name": "Bazeen – masa de cebada con cordero",
+      "ingredients": "harina de cebada, agua, cordero, tomates, patata",
+      "preparation": "Cocer la harina de cebada en agua hasta que espese y esté completamente hecha; servir con cordero tierno y guiso de tomate y patata."
+    },
+    "552": {
+      "source": "LY:Shorba libiya",
+      "name": "Shorba libiya – sopa libia",
+      "ingredients": "cordero, tomates, pasta orzo, garbanzos cocidos, menta",
+      "preparation": "Guisar el cordero en caldo de tomate hasta que esté tierno, añadir orzo y garbanzos, cocinar la pasta hasta que esté tierna y sazonar con menta."
+    },
+    "553": {
+      "source": "LY:Mbakbaka",
+      "name": "Mbakbaka – pasta libia con pollo",
+      "ingredients": "pasta, pollo, tomates, cebolla, chile",
+      "preparation": "Guisar el pollo en salsa de tomate hasta alcanzar 74 °C en el centro, añadir pasta y agua y cocinar hasta que esté tierna."
+    },
+    "554": {
+      "source": "LY:Asida with date syrup",
+      "name": "Asida con sirope de dátiles",
+      "ingredients": "harina de trigo, agua, mantequilla, sirope de dátiles",
+      "preparation": "Incorporar harina al agua y cocer removiendo hasta que esté lisa y completamente hecha; servir con mantequilla y sirope de dátiles."
+    },
+    "555": {
+      "source": "SD:Ful sudani",
+      "name": "Ful sudani – habas sudanesas",
+      "ingredients": "habas cocidas, tomates, cebolla, limón, aceite de sésamo",
+      "preparation": "Calentar las habas, aplastar ligeramente y añadir verduras lavadas, limón y aceite. Evitar las habas en caso de déficit de G6PD."
+    },
+    "556": {
+      "source": "SD:Salata aswad",
+      "name": "Salata aswad – ensalada de berenjena",
+      "ingredients": "berenjena, mantequilla de cacahuete, tomates, ajo, limón",
+      "preparation": "Asar la berenjena hasta que esté tierna y aplastar con mantequilla de cacahuete, tomates lavados y picados, ajo y limón."
+    },
+    "557": {
+      "source": "SD:Bamia stew",
+      "name": "Guiso bamia",
+      "ingredients": "quimbombó, ternera, tomates, cebolla, ajo",
+      "preparation": "Guisar la ternera con cebolla y tomates hasta que esté tierna, añadir quimbombó y ajo y cocinar completamente."
+    },
+    "558": {
+      "source": "SD:Basbousa",
+      "name": "Basbousa – pastel de sémola",
+      "ingredients": "sémola, yogur, mantequilla, azúcar, almíbar",
+      "preparation": "Mezclar sémola con yogur, mantequilla y azúcar, hornear a 180 °C hasta que esté hecha y empapar con almíbar."
+    },
+    "559": {
+      "source": "KE:Githeri",
+      "name": "Githeri – maíz con alubias",
+      "ingredients": "maíz cocido, alubias cocidas, cebolla, tomates",
+      "preparation": "Sofreír cebolla y tomates, añadir maíz y alubias cocidos y guisar hasta que todo esté bien caliente."
+    },
+    "560": {
+      "source": "KE:Irio",
+      "name": "Irio – puré keniano",
+      "ingredients": "patatas, guisantes verdes, maíz, mantequilla",
+      "preparation": "Cocer patatas y guisantes hasta que estén tiernos, aplastar con mantequilla e incorporar maíz cocido."
+    },
+    "561": {
+      "source": "KE:Kachumbari",
+      "name": "Kachumbari – ensalada de tomate",
+      "ingredients": "tomates, cebolla, chile, limón, cilantro",
+      "preparation": "Lavar los ingredientes, picar tomates y cebolla pelada, mezclar con chile, cilantro y limón y servir recién preparada."
+    },
+    "562": {
+      "source": "KE:Mandazi",
+      "name": "Mandazi – buñuelos de África oriental",
+      "ingredients": "harina, levadura de panadería, leche de coco, azúcar, cardamomo",
+      "preparation": "Amasar, dejar levar, cortar triángulos y freír hasta que estén completamente hechos por dentro."
+    },
+    "563": {
+      "source": "TZ:Mchuzi wa samaki",
+      "name": "Mchuzi wa samaki – pescado en salsa de coco",
+      "ingredients": "pescado, leche de coco, tomates, cebolla, cúrcuma",
+      "preparation": "Cocer las verduras en leche de coco con cúrcuma, añadir pescado y cocinar hasta alcanzar 63 °C en el centro."
+    },
+    "564": {
+      "source": "TZ:Chipsi mayai",
+      "name": "Chipsi mayai – tortilla de patatas fritas",
+      "ingredients": "patatas, huevos, aceite, sal",
+      "preparation": "Freír los bastones de patata hasta que estén tiernos, verter huevos batidos y dejar que cuajen completamente."
+    },
+    "565": {
+      "source": "TZ:Maharage ya nazi",
+      "name": "Maharage ya nazi – alubias con coco",
+      "ingredients": "alubias cocidas, leche de coco, cebolla, tomates",
+      "preparation": "Sofreír cebolla y tomates, añadir alubias cocidas y leche de coco y cocinar hasta que espese."
+    },
+    "566": {
+      "source": "TZ:Vitumbua",
+      "name": "Vitumbua – pastelitos de arroz y coco",
+      "ingredients": "harina de arroz, leche de coco, levadura de panadería, azúcar, cardamomo",
+      "preparation": "Dejar levar la masa y cocinar en una sartén con pequeños huecos redondos, dando la vuelta hasta que estén completamente hechos."
+    },
+    "567": {
+      "source": "UG:Rolex",
+      "name": "Rolex – chapati con tortilla",
+      "ingredients": "chapati, huevos, col, tomates, cebolla",
+      "preparation": "Cocinar la tortilla con verduras lavadas y picadas hasta que cuaje completamente y enrollar en un chapati caliente."
+    },
+    "568": {
+      "source": "UG:Groundnut sauce",
+      "name": "Salsa de cacahuete",
+      "ingredients": "pasta de cacahuete, cebolla, tomates, agua",
+      "preparation": "Cocer cebolla y tomates, incorporar pasta de cacahuete y agua y cocinar hasta obtener una salsa lisa y espesa."
+    },
+    "569": {
+      "source": "UG:Posho",
+      "name": "Posho – gachas de maíz",
+      "ingredients": "harina de maíz, agua",
+      "preparation": "Incorporar gradualmente harina de maíz al agua caliente y cocinar según el envase hasta que espese y esté completamente hecha."
+    },
+    "570": {
+      "source": "UG:Luwombo-inspired chicken",
+      "name": "Pollo al estilo luwombo",
+      "ingredients": "pollo, pasta de cacahuete, tomates, cebolla, hojas de plátano",
+      "preparation": "Envolver pollo y salsa en hojas de plátano limpias aptas para uso alimentario y cocinar al vapor hasta que el pollo alcance 74 °C en todas sus partes."
+    },
+    "571": {
+      "source": "GH:Waakye",
+      "name": "Waakye – arroz con carillas",
+      "ingredients": "arroz, carillas cocidas, agua, sal",
+      "preparation": "Cocer el arroz con carillas cocidas hasta que esté tierno. Variante simplificada sin hojas de sorgo."
+    },
+    "572": {
+      "source": "GH:Kelewele",
+      "name": "Kelewele – plátanos fritos especiados",
+      "ingredients": "plátanos maduros de cocinar, jengibre, chile, aceite",
+      "preparation": "Pelar y cortar los plátanos en dados, sazonar con jengibre y chile y freír hasta que estén dorados y tiernos."
+    },
+    "573": {
+      "source": "GH:Kontomire-inspired stew",
+      "name": "Guiso al estilo kontomire",
+      "ingredients": "espinacas, tomates, cebolla, huevos cocidos, aceite de palma",
+      "preparation": "Cocinar espinacas lavadas con tomates y cebolla, añadir huevos cocidos y calentar bien. Variante con espinacas."
+    },
+    "574": {
+      "source": "GH:Nkatenkwan",
+      "name": "Nkatenkwan – sopa de pollo y cacahuete",
+      "ingredients": "pollo, pasta de cacahuete, tomates, cebolla, caldo",
+      "preparation": "Guisar pollo con verduras y pasta de cacahuete hasta que la carne alcance 74 °C y la sopa espese."
+    },
+    "575": {
+      "source": "SN:Ceebu jën-inspired fish rice",
+      "name": "Arroz con pescado al estilo ceebu jën",
+      "ingredients": "pescado, arroz, tomates, zanahoria, col",
+      "preparation": "Cocinar verduras y arroz en caldo de tomate, cocinar el pescado hasta 63 °C en el centro y servir juntos."
+    },
+    "576": {
+      "source": "SN:Mafé",
+      "name": "Mafé – guiso de ternera con cacahuete",
+      "ingredients": "ternera, pasta de cacahuete, tomates, boniato, cebolla",
+      "preparation": "Guisar la ternera con cebolla y tomates hasta que esté tierna, añadir boniato y pasta de cacahuete y cocinar completamente."
+    },
+    "577": {
+      "source": "SN:Pastels with fish",
+      "name": "Pastels de pescado",
+      "ingredients": "harina, agua, pescado cocido, cebolla, perejil",
+      "preparation": "Rellenar discos de masa con pescado cocido desmenuzado sin espinas y cebolla cocinada, cerrar y freír hasta que la masa esté hecha."
+    },
+    "578": {
+      "source": "SN:Thiakry",
+      "name": "Thiakry – postre de mijo con yogur",
+      "ingredients": "cuscús de mijo, yogur, azúcar, vainilla",
+      "preparation": "Cocinar el cuscús según el envase, enfriar rápidamente, mezclar con yogur pasteurizado y azúcar y refrigerar."
+    },
+    "579": {
+      "source": "ZA:Bobotie",
+      "name": "Bobotie – pastel sudafricano de carne",
+      "ingredients": "ternera picada, cebolla, curry en polvo, pan, leche, huevos",
+      "preparation": "Cocinar la carne con cebolla y especias hasta 71 °C, mezclar con pan remojado, cubrir con huevo y leche y hornear hasta que la capa superior alcance 71 °C."
+    },
+    "580": {
+      "source": "ZA:Bunny chow",
+      "name": "Bunny chow – pan relleno de curry",
+      "ingredients": "hogaza de pan, pollo, patata, tomates, especias de curry",
+      "preparation": "Guisar el curry de pollo hasta que las patatas estén tiernas y la carne alcance 74 °C, servir dentro del pan ahuecado."
+    },
+    "581": {
+      "source": "ZA:Melktert",
+      "name": "Melktert – tarta de leche",
+      "ingredients": "masa, leche, huevos, azúcar, harina, canela",
+      "preparation": "Rellenar la masa con crema de leche, hornear hasta que el centro alcance 71 °C, enfriar rápidamente y espolvorear canela."
+    },
+    "582": {
+      "source": "ZA:Malva pudding",
+      "name": "Malva pudding – pudín sudafricano",
+      "ingredients": "harina, huevo, azúcar, mermelada de albaricoque, nata, mantequilla",
+      "preparation": "Mezclar la masa con mermelada, hornear completamente y bañar con salsa caliente de nata y mantequilla."
+    },
+    "583": {
+      "source": "ZW:Muriwo une dovi",
+      "name": "Muriwo une dovi – verduras con cacahuete",
+      "ingredients": "verduras de hoja, mantequilla de cacahuete, cebolla, tomates",
+      "preparation": "Guisar las hojas lavadas con cebolla y tomates, añadir mantequilla de cacahuete y cocinar hasta que estén tiernas."
+    },
+    "584": {
+      "source": "ZW:Dovi chicken",
+      "name": "Pollo dovi",
+      "ingredients": "pollo, mantequilla de cacahuete, tomates, cebolla",
+      "preparation": "Guisar el pollo con tomates, cebolla y mantequilla de cacahuete hasta que la carne alcance 74 °C en el centro."
+    },
+    "585": {
+      "source": "ZW:Mupunga une dovi",
+      "name": "Mupunga une dovi – arroz con cacahuete",
+      "ingredients": "arroz, mantequilla de cacahuete, agua, sal",
+      "preparation": "Cocer el arroz hasta que esté tierno, incorporar mantequilla de cacahuete diluida y calentar bien."
+    },
+    "586": {
+      "source": "ZW:Mutakura",
+      "name": "Mutakura – mezcla de maíz y legumbres",
+      "ingredients": "maíz cocido, alubias cocidas, cacahuetes cocidos",
+      "preparation": "Mezclar maíz, alubias y cacahuetes completamente cocidos y guisar en agua hasta que todo esté muy caliente y tierno."
+    },
+    "587": {
+      "source": "ZM:Nshima",
+      "name": "Nshima – gachas de maíz",
+      "ingredients": "sémola de maíz, agua",
+      "preparation": "Incorporar la sémola al agua caliente y cocinar según el envase hasta que esté lisa y firme."
+    },
+    "588": {
+      "source": "ZM:Chikanda-inspired peanut loaf",
+      "name": "Pastel de cacahuete al estilo chikanda",
+      "ingredients": "cacahuetes molidos, almidón de patata, agua, chile",
+      "preparation": "Cocer la mezcla de cacahuete y almidón removiendo hasta que espese y esté completamente hecha y dejar enfriar en un molde. Variante sin tubérculos de orquídeas silvestres."
+    },
+    "589": {
+      "source": "ZM:Kapenta-style dried fish stew",
+      "name": "Guiso de pescado seco al estilo kapenta",
+      "ingredients": "pescados pequeños secos comerciales, tomates, cebolla, aceite",
+      "preparation": "Preparar el pescado según el envase y cocinar completamente con cebolla y tomates; comprobar que no tenga espinas duras."
+    },
+    "590": {
+      "source": "ZM:Chibwabwa with groundnuts",
+      "name": "Chibwabwa con cacahuetes",
+      "ingredients": "hojas de calabaza comestibles de calidad alimentaria, pasta de cacahuete, tomates, cebolla",
+      "preparation": "Lavar las hojas comestibles y retirar tallos duros, guisar con cebolla, tomates y pasta de cacahuete hasta que estén completamente tiernas."
+    },
+    "591": {
+      "source": "MG:Ravitoto-inspired greens",
+      "name": "Verduras al estilo ravitoto",
+      "ingredients": "espinacas, cerdo, ajo, cebolla",
+      "preparation": "Guisar el cerdo hasta que esté tierno y bien cocinado, añadir espinacas lavadas y picadas y ajo y cocinar completamente. Variante con espinacas en lugar de hojas de mandioca."
+    },
+    "592": {
+      "source": "MG:Akoho sy voanio",
+      "name": "Akoho sy voanio – pollo con coco",
+      "ingredients": "pollo, leche de coco, tomates, cebolla, jengibre",
+      "preparation": "Guisar el pollo con leche de coco, verduras y jengibre hasta que la carne alcance 74 °C en el centro."
+    },
+    "593": {
+      "source": "MG:Mofo gasy",
+      "name": "Mofo gasy – pastelitos de arroz malgaches",
+      "ingredients": "harina de arroz, levadura de panadería, azúcar, agua",
+      "preparation": "Dejar levar la masa, cocinar pequeñas porciones en una sartén con huecos redondos por ambos lados hasta que estén completamente hechas."
+    },
+    "594": {
+      "source": "MG:Lasary voatabia",
+      "name": "Lasary voatabia – ensalada de tomate",
+      "ingredients": "tomates, cebolla, lima, sal",
+      "preparation": "Lavar los tomates, picar con cebolla pelada, aderezar con lima y servir recién preparada."
+    },
+    "595": {
+      "source": "US:Mac and cheese",
+      "name": "Macarrones con queso",
+      "ingredients": "pasta, leche, harina, cheddar",
+      "preparation": "Cocer la pasta, preparar una salsa con leche y harina, fundir el queso en ella y mezclar con la pasta."
+    },
+    "596": {
+      "source": "US:Blueberry pancakes",
+      "name": "Tortitas de arándanos",
+      "ingredients": "harina, leche, huevo, arándanos, levadura química",
+      "preparation": "Preparar la masa, incorporar los arándanos lavados y cocinar completamente pequeñas tortitas."
+    },
+    "597": {
+      "source": "US:New England clam chowder",
+      "name": "Sopa de almejas de Nueva Inglaterra",
+      "ingredients": "almejas cocidas, patatas, cebolla, leche, nata",
+      "preparation": "Cocer patatas y cebolla hasta que estén tiernas, añadir leche, nata y almejas cocidas y calentar bien."
+    },
+    "598": {
+      "source": "US:Apple pie",
+      "name": "Tarta de manzana",
+      "ingredients": "masa para tarta, manzanas, azúcar, canela",
+      "preparation": "Rellenar la masa con rodajas de manzana y azúcar con canela, cubrir con masa y hornear completamente."
+    },
+    "599": {
+      "source": "CA:Tourtière",
+      "name": "Tourtière – pastel canadiense de carne",
+      "ingredients": "masa para tarta, carne de cerdo picada, cebolla, patata, especias",
+      "preparation": "Cocinar la carne picada con cebolla y patata hasta 71 °C, envolver en masa y hornear completamente."
     }
   }
 };
