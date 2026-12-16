@@ -5,7 +5,8 @@ if(window.sunlightMenuTapInstalled)return;
 window.sunlightMenuTapInstalled=true;
 const Audio=window.AudioContext||window.webkitAudioContext;
 if(!Audio)return;
-let ctx=null,pending=null,lastAt=-Infinity,lastControl=null;
+let ctx=null,pending=null;
+const last={gesture:{at:-Infinity,control:null},hover:{at:-Infinity,control:null}};
 const controls='button,a[href],summary,select,input[type="button"],input[type="submit"],input[type="reset"],input[type="checkbox"],input[type="radio"],[role="button"],[role="tab"],[role="menuitem"],[role="link"],[onclick]';
 function control(e){
  const b=e.target?.closest?.(controls);
@@ -30,11 +31,12 @@ function tone(a,t,start,end,duration,volume){
  o.connect(g);g.connect(a.destination);o.start(t);o.stop(t+duration+.015);
  o.onended=()=>{o.disconnect();g.disconnect();};
 }
-function play(b,a){
+function play(b,a,kind='gesture'){
  if(!a||a.state!=='running')return;
  const now=performance.now();
- if(now-lastAt<65||(b===lastControl&&now-lastAt<220))return;
- lastAt=now;lastControl=b;
+ const slot=last[kind];
+ if(now-slot.at<65||(b===slot.control&&now-slot.at<220))return;
+ slot.at=now;slot.control=b;
  try{const t=a.currentTime+.005;tone(a,t,520,290,.105,.055);tone(a,t+.035,870,490,.085,.023);}catch{}
 }
 function gesture(e){
@@ -58,11 +60,11 @@ document.addEventListener('pointerover',e=>{
  if(e.pointerType!=='mouse'&&e.pointerType!=='pen')return;
  const b=control(e);
  if(!b||b.contains(e.relatedTarget))return;
- if(ctx?.state==='running')play(b,ctx);
- else if(navigator.userActivation?.hasBeenActive)unlock().then(a=>play(b,a)).catch(()=>{});
+ if(ctx?.state==='running')play(b,ctx,'hover');
+ else if(navigator.userActivation?.hasBeenActive)unlock().then(a=>play(b,a,'hover')).catch(()=>{});
 },true);
 document.addEventListener('focusin',e=>{
  const b=control(e);
- if(b?.matches(':focus-visible')&&ctx?.state==='running')play(b,ctx);
+ if(b?.matches(':focus-visible')&&ctx?.state==='running')play(b,ctx,'hover');
 },true);
 })();
