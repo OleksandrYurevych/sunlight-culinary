@@ -1,4 +1,4 @@
-/* Partial translation: 450/1000. Not enabled until complete. */
+/* Partial translation: 500/1000. Not enabled until complete. */
 window.SUNLIGHT_CUISINES_PL={
   "labels": [
     "Kuchnie świata",
@@ -2712,6 +2712,306 @@ window.SUNLIGHT_CUISINES_PL={
       "name": "Soppa tal-armla – maltańska zupa warzywna",
       "ingredients": "ziemniak, kalafior, marchew, groszek, ser",
       "preparation": "Gotuj warzywa do miękkości, dodaj pasteryzowany ser i dokładnie podgrzej."
+    },
+    "450": {
+      "source": "MT:Imqaret",
+      "name": "Imqaret",
+      "ingredients": "ciasto, pasta daktylowa, cynamon, skórka pomarańczowa",
+      "preparation": "Napełnij cienkie ciasto pastą daktylową z przyprawami, zlep i smaż do pełnej gotowości."
+    },
+    "451": {
+      "source": "KZ:Baursak",
+      "name": "Baursak",
+      "ingredients": "mąka, drożdże, mleko, olej",
+      "preparation": "Zagnieć ciasto drożdżowe, odstaw do wyrośnięcia, pokrój na małe kawałki i smaż do pełnej gotowości w środku."
+    },
+    "452": {
+      "source": "KZ:Shelpek",
+      "name": "Shelpek",
+      "ingredients": "mąka, woda, sól, olej",
+      "preparation": "Zagnieć ciasto, rozwałkuj cienkie krążki i smaż z obu stron do pełnej gotowości."
+    },
+    "453": {
+      "source": "KZ:Kuyrdak with beef",
+      "name": "Kuyrdak z wołowiną",
+      "ingredients": "wołowina, cebula, ziemniaki, olej",
+      "preparation": "Zrumień wołowinę, dodaj cebulę i ziemniaki, duś, aż mięso będzie bezpiecznie ugotowane i miękkie."
+    },
+    "454": {
+      "source": "KZ:Nauryz kozhe-inspired soup",
+      "name": "Zupa inspirowana nauryz kozhe",
+      "ingredients": "wołowina, kasza jęczmienna, ryż, woda, kefir",
+      "preparation": "Gotuj wołowinę i zboża do miękkości, dodaj pasteryzowany kefir przy podawaniu. Wersja uproszczona."
+    },
+    "455": {
+      "source": "KG:Oromo",
+      "name": "Oromo",
+      "ingredients": "mąka, woda, dynia, cebula, olej",
+      "preparation": "Rozłóż pokrojoną dynię i cebulę na cienkim cieście, zwiń i gotuj na parze do pełnej gotowości."
+    },
+    "456": {
+      "source": "KG:Borsok",
+      "name": "Borsok",
+      "ingredients": "mąka, drożdże, woda, olej",
+      "preparation": "Odstaw ciasto drożdżowe do wyrośnięcia, pokrój na małe kwadraty i smaż do pełnej gotowości w środku."
+    },
+    "457": {
+      "source": "KG:Kesme",
+      "name": "Kesme",
+      "ingredients": "makaron, jagnięcina, marchew, cebula, bulion",
+      "preparation": "Gotuj jagnięcinę z warzywami do miękkości, dodaj makaron i gotuj do pełnej gotowości."
+    },
+    "458": {
+      "source": "KG:Manty with pumpkin",
+      "name": "Manty z dynią",
+      "ingredients": "mąka, woda, dynia, cebula, masło",
+      "preparation": "Napełnij cienkie kwadraty ciasta dynią i cebulą, zlep i gotuj na parze do pełnej gotowości."
+    },
+    "459": {
+      "source": "TJ:Oshi palav",
+      "name": "Oshi palav",
+      "ingredients": "ryż, jagnięcina, marchew, cebula, kmin rzymski",
+      "preparation": "Zrumień jagnięcinę, duś z warzywami do miękkości, dodaj ryż i wodę, gotuj do pełnej gotowości."
+    },
+    "460": {
+      "source": "TJ:Mastoba",
+      "name": "Mastoba",
+      "ingredients": "ryż, wołowina, marchew, pomidor, cebula",
+      "preparation": "Gotuj wołowinę z warzywami do miękkości, dodaj ryż i gotuj, aż zmięknie."
+    },
+    "461": {
+      "source": "TJ:Sambusa with greens",
+      "name": "Sambusa z zieleniną",
+      "ingredients": "ciasto, szpinak, cebula, olej",
+      "preparation": "Napełnij ciasto ugotowanym szpinakiem i cebulą, zlep i piecz do pełnego wypieczenia."
+    },
+    "462": {
+      "source": "TJ:Shirbirinj",
+      "name": "Shirbirinj – ryż na mleku",
+      "ingredients": "ryż, mleko, masło, cukier",
+      "preparation": "Gotuj ryż w mleku do miękkości, dodaj masło i cukier. Resztki szybko schłodź."
+    },
+    "463": {
+      "source": "MN:Buuz",
+      "name": "Buuz",
+      "ingredients": "mąka, woda, mielona jagnięcina, cebula",
+      "preparation": "Napełnij krążki ciasta mięsem i cebulą, uformuj fałdki i gotuj na parze, aż nadzienie osiągnie 71°C."
+    },
+    "464": {
+      "source": "MN:Khuushuur",
+      "name": "Khuushuur",
+      "ingredients": "mąka, woda, mielona wołowina, cebula, olej",
+      "preparation": "Napełnij krążki ciasta, zlep i smaż, aż mięso osiągnie 71°C wewnątrz."
+    },
+    "465": {
+      "source": "MN:Banshtai shol",
+      "name": "Banshtai shol – zupa z pierożkami",
+      "ingredients": "mąka, woda, mielona wołowina, cebula, bulion",
+      "preparation": "Uformuj małe pierożki mięsne i gotuj w bulionie, aż nadzienie osiągnie 71°C."
+    },
+    "466": {
+      "source": "MN:Boortsog",
+      "name": "Boortsog",
+      "ingredients": "mąka, mleko, masło, cukier, olej",
+      "preparation": "Zagnieć ciasto, wytnij małe kształty i smaż do pełnej gotowości."
+    },
+    "467": {
+      "source": "NP:Vegetable momo",
+      "name": "Momo warzywne",
+      "ingredients": "mąka, woda, kapusta, marchew, cebula",
+      "preparation": "Napełnij krążki ciasta podsmażonymi warzywami, zlep i gotuj na parze do pełnej gotowości ciasta."
+    },
+    "468": {
+      "source": "NP:Aloo tama",
+      "name": "Aloo tama",
+      "ingredients": "ziemniaki, kupne przygotowane pędy bambusa, ugotowana fasola, przyprawy",
+      "preparation": "Gotuj ziemniaki z przyprawami, dodaj ugotowaną fasolę i przygotowane pędy bambusa, dokładnie podgrzej."
+    },
+    "469": {
+      "source": "NP:Sel roti",
+      "name": "Sel roti",
+      "ingredients": "mąka ryżowa, cukier, mleko, olej",
+      "preparation": "Wymieszaj gęste ciasto, wlewaj na gorący olej, formując małe krążki, i smaż do pełnej gotowości."
+    },
+    "470": {
+      "source": "NP:Tarkari",
+      "name": "Tarkari",
+      "ingredients": "ziemniaki, kalafior, groszek, kurkuma, kmin rzymski",
+      "preparation": "Podsmaż przyprawy i duś warzywa z odrobiną wody do miękkości."
+    },
+    "471": {
+      "source": "BD:Shorshe maach",
+      "name": "Shorshe maach",
+      "ingredients": "ryba, pasta musztardowa, kurkuma, chili, olej",
+      "preparation": "Duś rybę w sosie musztardowym z przyprawami, aż osiągnie 63°C wewnątrz."
+    },
+    "472": {
+      "source": "BD:Aloo bhorta",
+      "name": "Aloo bhorta",
+      "ingredients": "ziemniaki, cebula, chili, spożywczy olej musztardowy",
+      "preparation": "Ugotuj ziemniaki, rozgnieć z posiekaną cebulą, chili i olejem spożywczym."
+    },
+    "473": {
+      "source": "BD:Dim bhuna",
+      "name": "Dim bhuna",
+      "ingredients": "jajka na twardo, cebula, pomidor, kurkuma, kmin rzymski",
+      "preparation": "Duś cebulę, pomidor i przyprawy na sos, dodaj obrane ugotowane jajka i dokładnie podgrzej."
+    },
+    "474": {
+      "source": "BD:Payesh",
+      "name": "Payesh",
+      "ingredients": "ryż, mleko, cukier, kardamon",
+      "preparation": "Gotuj ryż w mleku do kremowej konsystencji, dodaj cukier i kardamon. Jeśli przechowujesz potrawę, szybko schłodź ją w lodówce."
+    },
+    "475": {
+      "source": "LK:Pol sambol",
+      "name": "Pol sambol",
+      "ingredients": "kokos, cebula, chili, limonka",
+      "preparation": "Wymieszaj starty kokos z drobno posiekaną cebulą, chili i limonką. Podawaj świeże, resztki przechowuj w lodówce."
+    },
+    "476": {
+      "source": "LK:Kottu roti",
+      "name": "Kottu roti",
+      "ingredients": "płaski chleb, jajka, marchew, por, przyprawy curry",
+      "preparation": "Podsmaż warzywa i jajka do pełnej gotowości, dodaj posiekany upieczony chleb oraz przyprawy, dokładnie podgrzej."
+    },
+    "477": {
+      "source": "LK:Kiribath",
+      "name": "Kiribath",
+      "ingredients": "ryż, mleko kokosowe, sól",
+      "preparation": "Ugotuj ryż do miękkości, dodaj mleko kokosowe i gotuj do wchłonięcia płynu, ugnieć w naczyniu i pokrój na porcje."
+    },
+    "478": {
+      "source": "LK:Watalappam",
+      "name": "Watalappam",
+      "ingredients": "jajka, mleko kokosowe, cukier jaggery, kardamon",
+      "preparation": "Roztrzep jajka z mlekiem kokosowym, rozpuszczonym cukrem jaggery i kardamonem, gotuj na parze do osiągnięcia 71°C w środku deseru."
+    },
+    "479": {
+      "source": "MY:Roti canai",
+      "name": "Roti canai",
+      "ingredients": "mąka, woda, sól, olej",
+      "preparation": "Zagnieć miękkie ciasto, odstaw pod przykryciem, cienko rozciągnij z olejem, złóż i smaż na płycie do pełnej gotowości."
+    },
+    "480": {
+      "source": "MY:Mee goreng mamak",
+      "name": "Mee goreng mamak",
+      "ingredients": "makaron, tofu, jajko, kiełki fasoli, sos sojowy",
+      "preparation": "Podsmaż tofu, jajko i kiełki do pełnej gotowości, dodaj przygotowany makaron i sos, dokładnie podgrzej."
+    },
+    "481": {
+      "source": "MY:Ayam masak merah",
+      "name": "Ayam masak merah",
+      "ingredients": "kurczak, pomidor, cebula, chili, imbir",
+      "preparation": "Duś zrumienionego kurczaka ze zmiksowanymi warzywami i przyprawami, aż mięso osiągnie 74°C wewnątrz."
+    },
+    "482": {
+      "source": "MY:Bubur pulut hitam",
+      "name": "Bubur pulut hitam",
+      "ingredients": "czarny ryż kleisty, mleko kokosowe, cukier palmowy",
+      "preparation": "Gotuj namoczony ryż do miękkości, dosłodź i podawaj z podgrzanym mlekiem kokosowym."
+    },
+    "483": {
+      "source": "SG:Hainanese chicken rice",
+      "name": "Kurczak z ryżem po hajnańsku",
+      "ingredients": "kurczak, ryż, imbir, czosnek, ogórek",
+      "preparation": "Gotuj kurczaka z imbirem i czosnkiem do osiągnięcia 74°C wewnątrz mięsa, ugotuj ryż w bulionie i podawaj z umytym ogórkiem."
+    },
+    "484": {
+      "source": "SG:Char kway teow",
+      "name": "Char kway teow",
+      "ingredients": "płaski makaron ryżowy, jajka, krewetki, kiełki fasoli, sos sojowy",
+      "preparation": "Podsmaż krewetki, jajka i kiełki do pełnej gotowości, dodaj makaron i sos, dokładnie podgrzej."
+    },
+    "485": {
+      "source": "SG:Curry laksa",
+      "name": "Curry laksa",
+      "ingredients": "makaron ryżowy, mleko kokosowe, pasta laksa, ugotowane krewetki, tofu",
+      "preparation": "Gotuj pastę z mlekiem kokosowym, dodaj tofu i ugotowane krewetki, dokładnie podgrzej. Podawaj z przygotowanym makaronem."
+    },
+    "486": {
+      "source": "SG:Chwee kueh",
+      "name": "Chwee kueh",
+      "ingredients": "mąka ryżowa, woda, konserwowana rzodkiew, olej",
+      "preparation": "Gotuj ciasto ryżowe na parze w małych żaroodpornych naczyniach do zestalenia, na wierzch połóż podsmażoną posiekaną konserwowaną rzodkiew."
+    },
+    "487": {
+      "source": "KH:Amok-style fish curry",
+      "name": "Curry rybne w stylu amok",
+      "ingredients": "ryba, mleko kokosowe, jajko, trawa cytrynowa, kurkuma",
+      "preparation": "Zmiksuj aromatyczne składniki z mlekiem kokosowym i jajkiem, wymieszaj z rybą bez ości i gotuj na parze, aż całość osiągnie 71°C."
+    },
+    "488": {
+      "source": "KH:Lok lak",
+      "name": "Lok lak",
+      "ingredients": "paski wołowiny, czosnek, sos sojowy, limonka, czarny pieprz",
+      "preparation": "Podsmaż doprawioną wołowinę do bezpiecznej gotowości, podawaj z sosem z limonki i pieprzu."
+    },
+    "489": {
+      "source": "KH:Samlor machu",
+      "name": "Samlor machu",
+      "ingredients": "ryba, tamaryndowiec, ananas, pomidor, zioła",
+      "preparation": "Gotuj owoce i warzywa z tamaryndowcem, dodaj rybę i gotuj, aż osiągnie 63°C wewnątrz."
+    },
+    "490": {
+      "source": "KH:Num ansom chek",
+      "name": "Num ansom chek",
+      "ingredients": "ryż kleisty, banan, mleko kokosowe, liście bananowca",
+      "preparation": "Zawiń namoczony ryż i banana z mlekiem kokosowym w oczyszczone liście bananowca przeznaczone do kontaktu z żywnością, gotuj na parze do całkowitej miękkości ryżu."
+    },
+    "491": {
+      "source": "LA:Khao niao",
+      "name": "Khao niao",
+      "ingredients": "ryż kleisty, woda",
+      "preparation": "Namocz ryż w lodówce, odcedź i gotuj na parze do miękkości. Podawaj na ciepło."
+    },
+    "492": {
+      "source": "LA:Khao piak sen",
+      "name": "Khao piak sen",
+      "ingredients": "makaron ryżowy, kurczak, bulion, imbir, dymka",
+      "preparation": "Gotuj kurczaka w bulionie z imbirem do 74°C wewnątrz mięsa, rozdrobnij, dodaj makaron i gotuj do miękkości."
+    },
+    "493": {
+      "source": "LA:Mok pa",
+      "name": "Mok pa",
+      "ingredients": "ryba, koperek, trawa cytrynowa, szalotka, liście bananowca",
+      "preparation": "Dopraw rybę posiekanymi ziołami, zawiń w oczyszczone liście przeznaczone do kontaktu z żywnością i gotuj na parze do 63°C wewnątrz."
+    },
+    "494": {
+      "source": "LA:Jeow mak len",
+      "name": "Jeow mak len",
+      "ingredients": "pomidory, chili, czosnek, szalotka, limonka",
+      "preparation": "Upiecz warzywa do miękkości, rozgnieć z limonką i dopraw do smaku. Resztki przechowuj w lodówce."
+    },
+    "495": {
+      "source": "MM:Mohinga",
+      "name": "Mohinga",
+      "ingredients": "ryba, makaron ryżowy, trawa cytrynowa, cebula, mąka z ciecierzycy",
+      "preparation": "Gotuj rybę z aromatycznymi składnikami do pełnej gotowości, usuń ości, zagęść bulion mąką z ciecierzycy i dokładnie ugotuj. Podawaj z makaronem."
+    },
+    "496": {
+      "source": "MM:Ohn no khao swè",
+      "name": "Ohn no khao swè",
+      "ingredients": "kurczak, makaron pszenny, mleko kokosowe, cebula, mąka z ciecierzycy",
+      "preparation": "Gotuj kurczaka i cebulę w bulionie kokosowym do 74°C wewnątrz mięsa, wmieszaj mąkę z ciecierzycy i dokładnie ugotuj. Podawaj z makaronem."
+    },
+    "497": {
+      "source": "MM:Lahpet thoke",
+      "name": "Lahpet thoke",
+      "ingredients": "kupne fermentowane liście herbaty, kapusta, pomidor, prażone orzeszki ziemne, sezam",
+      "preparation": "Wymieszaj przygotowane jadalne fermentowane liście herbaty z umytymi i pokrojonymi warzywami, prażonymi orzeszkami i sezamem. Podawaj świeże."
+    },
+    "498": {
+      "source": "MM:Shan noodles",
+      "name": "Makaron Shan",
+      "ingredients": "makaron ryżowy, mielony kurczak, pomidor, czosnek, orzeszki ziemne",
+      "preparation": "Gotuj kurczaka z pomidorem i czosnkiem do 74°C, podawaj na ugotowanym makaronie z prażonymi orzeszkami."
+    },
+    "499": {
+      "source": "IR:Ghormeh sabzi",
+      "name": "Ghormeh sabzi",
+      "ingredients": "wołowina, pietruszka, kolendra, kozieradka, ugotowana czerwona fasola, suszona limonka",
+      "preparation": "Podsmaż umyte zioła, duś wołowinę z ziołami i suszoną limonką do miękkości, dodaj ugotowaną fasolę i dokładnie podgrzej."
     }
   }
 };
