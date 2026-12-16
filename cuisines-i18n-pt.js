@@ -1,4 +1,4 @@
-/* Portuguese translation: 100/1000; not yet enabled in the UI. */
+/* Portuguese translation: 200/1000; not yet enabled in the UI. */
 window.SUNLIGHT_CUISINES_PT={
   "labels": [
     "Cozinhas do mundo",
@@ -612,6 +612,606 @@ window.SUNLIGHT_CUISINES_PT={
       "name": "Estufado ao estilo romazava",
       "ingredients": "carne de vaca, folhas verdes comestíveis, tomates, gengibre",
       "preparation": "Cozinhar a carne com tomates e gengibre até ficar tenra; juntar as folhas comestíveis lavadas e cozinhar completamente."
+    },
+    "100": {
+      "source": "US:Cornbread",
+      "name": "Pão de milho",
+      "ingredients": "sêmola de milho, farinha, leite, ovo, fermento em pó",
+      "preparation": "Misturar os ingredientes secos e líquidos e assar a 200 °C até o centro ficar firme."
+    },
+    "101": {
+      "source": "CA:Poutine",
+      "name": "Poutine",
+      "ingredients": "batatas, coalhada de queijo, molho de carne",
+      "preparation": "Assar ou fritar as batatas em palitos e servir com coalhada de queijo pasteurizada e molho de carne quente."
+    },
+    "102": {
+      "source": "CU:Moros y cristianos",
+      "name": "Moros y cristianos – arroz com feijão preto",
+      "ingredients": "arroz, feijão preto cozido, cebola, cominhos",
+      "preparation": "Refogar cebola e cominhos, juntar arroz, feijão cozido e água e cozinhar até o arroz ficar tenro."
+    },
+    "103": {
+      "source": "JM:Rice and peas",
+      "name": "Arroz jamaicano com feijão",
+      "ingredients": "arroz, feijão vermelho cozido, leite de coco, tomilho",
+      "preparation": "Cozinhar o arroz com feijão cozido, leite de coco e tomilho até ficar tenro."
+    },
+    "104": {
+      "source": "DO:Mangú",
+      "name": "Mangú",
+      "ingredients": "bananas-pão verdes, cebola, óleo, vinagre",
+      "preparation": "Cozer as bananas descascadas, esmagar com um pouco da água da cozedura e servir com cebola refogada e vinagre."
+    },
+    "105": {
+      "source": "CR:Gallo pinto",
+      "name": "Gallo pinto",
+      "ingredients": "arroz cozido, feijão cozido, cebola, coentros",
+      "preparation": "Refogar cebola, juntar arroz acabado de cozer ou refrigerado em segurança e feijão, aquecer bem e juntar coentros."
+    },
+    "106": {
+      "source": "CL:Porotos granados",
+      "name": "Porotos granados",
+      "ingredients": "feijão cozido, milho, abóbora, manjericão",
+      "preparation": "Cozer a abóbora e o milho até ficarem tenros, juntar feijão cozido e manjericão e aquecer bem."
+    },
+    "107": {
+      "source": "EC:Llapingachos",
+      "name": "Llapingachos",
+      "ingredients": "batatas, queijo, cebola, óleo de urucum",
+      "preparation": "Esmagar as batatas cozidas com cebola cozinhada, formar pequenos discos recheados com queijo e dourar numa chapa até ficarem quentes por dentro."
+    },
+    "108": {
+      "source": "BO:Sopa de maní",
+      "name": "Sopa de maní – sopa de amendoim",
+      "ingredients": "amendoins moídos, batatas, cenoura, carne de vaca, caldo",
+      "preparation": "Cozinhar a carne e os legumes no caldo, juntar amendoins e cozinhar completamente todos os ingredientes."
+    },
+    "109": {
+      "source": "PY:Sopa paraguaya",
+      "name": "Sopa paraguaya – bolo salgado de milho",
+      "ingredients": "sêmola de milho, queijo, leite, ovos, cebola",
+      "preparation": "Misturar cebola refogada com sêmola, queijo, leite e ovos; assar a 180 °C até a mistura ficar firme."
+    },
+    "110": {
+      "source": "AU:Damper",
+      "name": "Damper – pão australiano",
+      "ingredients": "farinha, fermento em pó, leite, manteiga",
+      "preparation": "Esfarelar a manteiga com farinha e fermento, juntar leite, formar um pão e assar a 200 °C até estar cozido por dentro."
+    },
+    "111": {
+      "source": "NZ:Kūmara mash",
+      "name": "Puré de kūmara",
+      "ingredients": "batatas-doces, manteiga, leite",
+      "preparation": "Descascar e cozer as batatas-doces até ficarem tenras, escorrer e esmagar com manteiga e leite morno."
+    },
+    "112": {
+      "source": "FJ:Rourou-style spinach",
+      "name": "Espinafres ao estilo rourou",
+      "ingredients": "espinafres, leite de coco, cebola, alho",
+      "preparation": "Lavar os espinafres e cozinhar com cebola refogada, alho e leite de coco. Variante com espinafres em vez de folhas de taro."
+    },
+    "113": {
+      "source": "WS:Sapasui",
+      "name": "Sapasui – massa samoana",
+      "ingredients": "massa de vidro, frango, molho de soja, cebola, alho",
+      "preparation": "Cozinhar o frango com cebola e alho até atingir 74 °C no interior, juntar a massa preparada e molho de soja e aquecer bem."
+    },
+    "114": {
+      "source": "TO:Faikakai topai",
+      "name": "Faikakai topai",
+      "ingredients": "farinha, água, leite de coco, açúcar",
+      "preparation": "Misturar farinha e água, cozer completamente pequenas bolas de massa e servir com molho de caramelo de coco cozinhado em lume brando."
+    },
+    "115": {
+      "source": "PG:Mumu-inspired baked vegetables",
+      "name": "Legumes assados ao estilo mumu",
+      "ingredients": "batatas-doces, abóbora, bananas-pão, leite de coco",
+      "preparation": "Colocar os legumes descascados com leite de coco num recipiente tapado e assar até ficarem tenros. Variante de forno."
+    },
+    "116": {
+      "source": "VU:Laplap-inspired baked yam",
+      "name": "Inhame assado ao estilo laplap",
+      "ingredients": "inhame comestível, leite de coco, sal",
+      "preparation": "Ralar o inhame descascado, misturar com leite de coco e assar tapado até estar completamente cozido. Variante simplificada."
+    },
+    "117": {
+      "source": "SB:Fish with coconut milk",
+      "name": "Peixe com leite de coco",
+      "ingredients": "peixe, leite de coco, cebola, lima",
+      "preparation": "Cozinhar o peixe com leite de coco e cebola até atingir 63 °C no interior; temperar com lima."
+    },
+    "118": {
+      "source": "BN:Ambuyat",
+      "name": "Ambuyat",
+      "ingredients": "amido de sagu de qualidade alimentar, água, molho para acompanhar",
+      "preparation": "Preparar o amido com água segundo a embalagem até gelatinizar e estar cozido; servir com molho."
+    },
+    "119": {
+      "source": "TL:Batar daan",
+      "name": "Batar daan",
+      "ingredients": "milho, abóbora, feijão-mungo cozido, cebola",
+      "preparation": "Cozinhar milho e abóbora com cebola até ficarem tenros, juntar o feijão cozido e aquecer bem."
+    },
+    "120": {
+      "source": "BT:Ema datshi",
+      "name": "Ema datshi",
+      "ingredients": "malaguetas, queijo pasteurizado, cebola, manteiga",
+      "preparation": "Cozer as malaguetas e a cebola cortadas com pouca água, incorporar queijo e manteiga até derreterem."
+    },
+    "121": {
+      "source": "MV:Mas huni",
+      "name": "Mas huni",
+      "ingredients": "atum em conserva, coco ralado, cebola, lima",
+      "preparation": "Escorrer o atum, misturar com coco, cebola picada e lima; servir acabado de preparar com pão achatado."
+    },
+    "122": {
+      "source": "AF:Borani banjan",
+      "name": "Borani banjan",
+      "ingredients": "beringela, tomates, alho, iogurte, óleo",
+      "preparation": "Assar ou fritar as beringelas até ficarem tenras, estufar com tomate e servir com iogurte pasteurizado temperado com alho."
+    },
+    "123": {
+      "source": "TM:Dogroma-inspired bread and lamb soup",
+      "name": "Sopa de pão e borrego ao estilo dogroma",
+      "ingredients": "borrego, pão achatado, cebola, caldo",
+      "preparation": "Cozinhar bem o borrego até ficar tenro, desfiar e misturar com pão partido, cebola e caldo quente."
+    },
+    "124": {
+      "source": "KP:Pyongyang-style cold noodles",
+      "name": "Massa fria ao estilo Pyongyang",
+      "ingredients": "massa de trigo-sarraceno, carne de vaca cozida, pepino, caldo frio",
+      "preparation": "Cozer a massa, passar por água potável fria, juntar caldo bem refrigerado e carne cozida e servir imediatamente."
+    },
+    "125": {
+      "source": "BY:Draniki",
+      "name": "Draniki",
+      "ingredients": "batatas, cebola, ovo, farinha, óleo",
+      "preparation": "Misturar batatas raladas com cebola, ovo e farinha; cozinhar completamente pequenas panquecas finas de ambos os lados."
+    },
+    "126": {
+      "source": "RU:Buckwheat kasha",
+      "name": "Kasha de trigo-sarraceno",
+      "ingredients": "grãos de trigo-sarraceno, água, manteiga",
+      "preparation": "Lavar o trigo-sarraceno e cozer em água segundo a embalagem até ficar tenro; juntar manteiga se desejar."
+    },
+    "127": {
+      "source": "AD:Trinxat",
+      "name": "Trinxat",
+      "ingredients": "batatas, couve, alho, bacon",
+      "preparation": "Cozer batatas e couve, esmagar em conjunto e dourar com alho e bacon completamente cozinhado."
+    },
+    "128": {
+      "source": "MC:Barbagiuan",
+      "name": "Barbagiuan",
+      "ingredients": "massa, acelgas, ricota, cebola",
+      "preparation": "Cozinhar acelgas e cebola picadas, misturar com ricota, rechear pequenos pastéis e fritar até a massa estar cozida."
+    },
+    "129": {
+      "source": "SM:Piadina",
+      "name": "Piadina",
+      "ingredients": "farinha, água, azeite, sal",
+      "preparation": "Amassar até obter uma massa macia, deixar repousar, estender discos finos e cozinhar completamente de ambos os lados numa frigideira quente."
+    },
+    "130": {
+      "source": "LI:Käsknöpfle",
+      "name": "Käsknöpfle",
+      "ingredients": "farinha, ovos, água, queijo, cebola",
+      "preparation": "Passar a massa espessa de ovo por uma prensa para spätzle sobre água a ferver; cozer completamente, escorrer e misturar com queijo e cebola frita."
+    },
+    "131": {
+      "source": "VA:Roman-style cacio e pepe",
+      "name": "Cacio e pepe ao estilo romano",
+      "ingredients": "massa, pecorino, pimenta-preta",
+      "preparation": "Cozer a massa e misturar fora do lume com queijo ralado, pimenta e um pouco de água da cozedura. Prato regional romano, não uma tradição independente do Vaticano."
+    },
+    "132": {
+      "source": "UY:Tortas fritas",
+      "name": "Tortas fritas",
+      "ingredients": "farinha, água, sal, fermento em pó, óleo",
+      "preparation": "Amassar, formar discos finos e fritar em óleo até ficarem dourados e completamente cozidos."
+    },
+    "133": {
+      "source": "VE:Cachapas",
+      "name": "Cachapas",
+      "ingredients": "milho doce, leite, farinha de milho, queijo",
+      "preparation": "Triturar o milho com leite e farinha, cozinhar completamente panquecas grossas e dobrá-las em torno do queijo."
+    },
+    "134": {
+      "source": "GY:Cook-up rice",
+      "name": "Cook-up rice",
+      "ingredients": "arroz, feijão-frade cozido, leite de coco, cebola, tomilho",
+      "preparation": "Cozinhar o arroz com leite de coco, cebola, tomilho e feijão cozido até ficar tenro."
+    },
+    "135": {
+      "source": "SR:Nasi goreng",
+      "name": "Nasi goreng",
+      "ingredients": "arroz cozido, molho de soja, cebola, alho, ovo",
+      "preparation": "Refogar cebola e alho, cozinhar completamente o ovo, juntar arroz acabado de cozer ou refrigerado em segurança e molho de soja e aquecer bem."
+    },
+    "136": {
+      "source": "PA:Sancocho",
+      "name": "Sancocho panamiano",
+      "ingredients": "frango, inhame comestível, cebola, coentro-largo, caldo",
+      "preparation": "Cozer frango e inhame descascado com cebola e ervas até o inhame ficar tenro e o frango atingir 74 °C."
+    },
+    "137": {
+      "source": "NI:Güirilas",
+      "name": "Güirilas",
+      "ingredients": "milho doce fresco, sal, queijo",
+      "preparation": "Triturar o milho até obter uma massa espessa, formar tortilhas e cozinhar completamente numa frigideira; servir com queijo."
+    },
+    "138": {
+      "source": "HN:Baleadas",
+      "name": "Baleadas",
+      "ingredients": "tortilhas de trigo, feijão cozido, queijo, natas ácidas",
+      "preparation": "Aquecer as tortilhas e o feijão cozido esmagado, rechear com feijão, queijo e natas ácidas pasteurizadas, dobrar e servir."
+    },
+    "139": {
+      "source": "SV:Pupusas",
+      "name": "Pupusas",
+      "ingredients": "farinha de milho nixtamalizada, água, queijo, feijão cozido",
+      "preparation": "Misturar farinha de milho com água, formar discos recheados com queijo ou feijão cozido e cozinhar completamente numa chapa."
+    },
+    "140": {
+      "source": "GT:Rellenitos de plátano",
+      "name": "Rellenitos de banana-pão",
+      "ingredients": "bananas-pão maduras, feijão preto cozido, açúcar, óleo",
+      "preparation": "Cozer e esmagar as bananas descascadas, rechear com feijão cozido esmagado, formar porções e fritar até ficarem douradas."
+    },
+    "141": {
+      "source": "BZ:Rice and beans",
+      "name": "Arroz com feijão do Belize",
+      "ingredients": "arroz, feijão vermelho cozido, leite de coco, cebola, tomilho",
+      "preparation": "Cozinhar o arroz com feijão cozido, leite de coco e especiarias até ficar tenro."
+    },
+    "142": {
+      "source": "HT:Soup joumou",
+      "name": "Soup joumou",
+      "ingredients": "abóbora, carne de vaca, cenoura, couve, batata, massa",
+      "preparation": "Cozinhar a carne até ficar tenra, juntar puré de abóbora e legumes e cozer a massa na sopa."
+    },
+    "143": {
+      "source": "BS:Peas and rice",
+      "name": "Arroz com feijão-guandu",
+      "ingredients": "arroz, feijão-guandu cozido, tomates, cebola, tomilho",
+      "preparation": "Refogar cebola e tomates, juntar arroz, feijão-guandu cozido, tomilho e água; cozinhar até o arroz ficar tenro."
+    },
+    "144": {
+      "source": "BB:Cou-cou",
+      "name": "Cou-cou",
+      "ingredients": "sêmola de milho, quiabo, água, manteiga",
+      "preparation": "Cozer o quiabo cortado, incorporar gradualmente a sêmola e cozinhar até ficar homogénea e completamente cozida."
+    },
+    "145": {
+      "source": "TT:Doubles-inspired chickpea flatbread",
+      "name": "Pão com grão-de-bico ao estilo doubles",
+      "ingredients": "farinha, fermento de padeiro, curcuma, grão-de-bico cozido, caril em pó",
+      "preparation": "Formar pequenos pães de massa levedada e fritar até estarem cozidos; estufar o grão-de-bico com caril e servir entre os pães."
+    },
+    "146": {
+      "source": "GD:Oil down-inspired vegetable stew",
+      "name": "Estufado de legumes ao estilo oil down",
+      "ingredients": "fruta-pão, abóbora, leite de coco, curcuma, folhas verdes",
+      "preparation": "Cozinhar a fruta-pão comestível descascada e a abóbora com leite de coco e curcuma, juntar folhas lavadas e cozer até ficarem tenras. Variante sem carne."
+    },
+    "147": {
+      "source": "LC:Green fig and saltfish",
+      "name": "Bananas-pão verdes com bacalhau salgado",
+      "ingredients": "bananas-pão verdes, bacalhau salgado, cebola, tomates",
+      "preparation": "Demolhar o bacalhau no frigorífico segundo a embalagem, cozinhar completamente e desfiar; servir com bananas descascadas cozidas e legumes refogados."
+    },
+    "148": {
+      "source": "VC:Roasted breadfruit and fish",
+      "name": "Fruta-pão assada com peixe",
+      "ingredients": "fruta-pão comestível, peixe, lima, óleo",
+      "preparation": "Assar a fruta-pão preparada até ficar tenra; cozinhar o peixe até atingir 63 °C no interior e servir com lima."
+    },
+    "149": {
+      "source": "AG:Fungee",
+      "name": "Fungee",
+      "ingredients": "sêmola de milho, quiabo, água",
+      "preparation": "Cozer o quiabo cortado, incorporar gradualmente a sêmola e cozinhar até engrossar e estar completamente cozida."
+    },
+    "150": {
+      "source": "DM:Callaloo-style soup",
+      "name": "Sopa ao estilo callaloo",
+      "ingredients": "espinafres, leite de coco, cebola, quiabo",
+      "preparation": "Cozinhar espinafres lavados, cebola e quiabo com leite de coco até ficarem tenros; triturar se desejar. Variante com espinafres."
+    },
+    "151": {
+      "source": "KN:Coconut dumplings",
+      "name": "Bolinhas de massa com coco",
+      "ingredients": "farinha, coco ralado, água, sal",
+      "preparation": "Misturar os ingredientes até obter uma massa firme, formar pequenas bolas e cozer em água até estarem completamente cozidas."
+    },
+    "152": {
+      "source": "CM:Ndolé-inspired greens",
+      "name": "Legumes ao estilo ndolé",
+      "ingredients": "espinafres, amendoins moídos, cebola, camarão cozido",
+      "preparation": "Cozinhar as folhas lavadas com cebola e amendoins moídos até estarem cozidas, juntar camarão cozido e aquecer bem. Variante com espinafres."
+    },
+    "153": {
+      "source": "CI:Alloco",
+      "name": "Alloco",
+      "ingredients": "bananas-pão maduras, óleo, sal",
+      "preparation": "Descascar e cortar as bananas em rodelas, fritar até ficarem douradas e tenras, escorrer e temperar."
+    },
+    "154": {
+      "source": "BJ:Amiwo",
+      "name": "Amiwo",
+      "ingredients": "farinha de milho, tomates, cebola, óleo, caldo",
+      "preparation": "Cozinhar tomates e cebola em óleo, juntar caldo e incorporar gradualmente farinha de milho; cozinhar completamente até engrossar."
+    },
+    "155": {
+      "source": "TG:Djenkoume",
+      "name": "Djenkoume",
+      "ingredients": "farinha de milho, tomates, cebola, caldo, óleo",
+      "preparation": "Cozinhar tomates e cebola com caldo, incorporar farinha de milho e cozer até ficar firme e completamente cozida."
+    },
+    "156": {
+      "source": "BF:Riz gras",
+      "name": "Riz gras",
+      "ingredients": "arroz, tomates, cebola, pimento, frango",
+      "preparation": "Cozinhar o frango com legumes até atingir 74 °C no interior, juntar arroz e caldo e cozer até o arroz ficar tenro."
+    },
+    "157": {
+      "source": "ML:Tiguadege na",
+      "name": "Tiguadege na",
+      "ingredients": "carne de vaca, pasta de amendoim, tomates, cebola, cenoura",
+      "preparation": "Estufar a carne com tomates e legumes, incorporar pasta de amendoim e cozinhar até a carne ficar tenra."
+    },
+    "158": {
+      "source": "NE:Dambou",
+      "name": "Dambou",
+      "ingredients": "cuscuz de painço, folhas de moringa, cebola, óleo",
+      "preparation": "Preparar o cuscuz segundo as instruções, cozinhar completamente as folhas de moringa de qualidade alimentar e a cebola, misturar e servir."
+    },
+    "159": {
+      "source": "TD:Daraba",
+      "name": "Daraba",
+      "ingredients": "quiabo, folhas verdes, batata-doce, tomates, pasta de amendoim",
+      "preparation": "Cozer os legumes preparados até ficarem tenros, incorporar pasta de amendoim e aquecer bem."
+    },
+    "160": {
+      "source": "GN:Poulet yassa",
+      "name": "Poulet yassa",
+      "ingredients": "frango, cebola, limão, mostarda, óleo",
+      "preparation": "Marinar o frango com limão e mostarda no frigorífico e cozinhar com cebola até atingir 74 °C no interior."
+    },
+    "161": {
+      "source": "SL:Groundnut stew",
+      "name": "Estufado de amendoim",
+      "ingredients": "pasta de amendoim, frango, tomates, cebola, pimento",
+      "preparation": "Cozinhar o frango com legumes e pasta de amendoim até atingir 74 °C no interior."
+    },
+    "162": {
+      "source": "LR:Palava sauce-inspired greens",
+      "name": "Legumes ao estilo molho palava",
+      "ingredients": "espinafres, cebola, tomates, óleo de palma, peixe cozido",
+      "preparation": "Cozinhar cebola, tomates e espinafres lavados até ficarem tenros, juntar peixe cozido e aquecer bem. Variante simplificada."
+    },
+    "163": {
+      "source": "GM:Domoda",
+      "name": "Domoda",
+      "ingredients": "pasta de amendoim, abóbora, tomates, cebola, frango",
+      "preparation": "Cozinhar abóbora, tomates, cebola e frango com pasta de amendoim até os legumes ficarem tenros e o frango atingir 74 °C."
+    },
+    "164": {
+      "source": "GW:Caldo de mancarra",
+      "name": "Caldo de mancarra",
+      "ingredients": "pasta de amendoim moído, frango, cebola, tomates, arroz",
+      "preparation": "Cozinhar o frango com cebola, tomates e pasta de amendoim até atingir 74 °C no interior; servir sobre arroz cozido."
+    },
+    "165": {
+      "source": "CV:Cachupa",
+      "name": "Cachupa",
+      "ingredients": "milho nixtamalizado tipo hominy, feijão cozido, batata-doce, cebola, peixe",
+      "preparation": "Cozer o milho preparado até ficar tenro, juntar feijão e legumes e depois cozinhar o peixe até atingir 63 °C no interior."
+    },
+    "166": {
+      "source": "MR:Fish and rice",
+      "name": "Peixe com arroz",
+      "ingredients": "peixe, arroz, tomates, cenoura, cebola",
+      "preparation": "Cozinhar arroz e legumes no caldo até ficarem tenros; cozinhar o peixe separadamente até 63 °C e servir em conjunto."
+    },
+    "167": {
+      "source": "RW:Isombe-inspired greens",
+      "name": "Legumes ao estilo isombe",
+      "ingredients": "espinafres, pasta de amendoim, cebola, alho",
+      "preparation": "Cozinhar espinafres lavados com cebola e alho, juntar pasta de amendoim e estufar. Esta variante não utiliza folhas de mandioca."
+    },
+    "168": {
+      "source": "BI:Ibiharage",
+      "name": "Ibiharage",
+      "ingredients": "feijão vermelho cozido, cebola, alho, tomates, óleo",
+      "preparation": "Refogar cebola e alho, juntar tomates e feijão completamente cozido e estufar até os sabores se misturarem."
+    },
+    "169": {
+      "source": "MW:Nsima",
+      "name": "Nsima",
+      "ingredients": "sêmola de milho, água",
+      "preparation": "Incorporar gradualmente a sêmola na água quente e cozinhar mexendo até engrossar e estar completamente cozida."
+    },
+    "170": {
+      "source": "AO:Funje",
+      "name": "Funje",
+      "ingredients": "farinha de mandioca comestível comercial, água",
+      "preparation": "Utilizar farinha de mandioca alimentar processada comercialmente; cozer em água segundo a embalagem até engrossar."
+    },
+    "171": {
+      "source": "MZ:Matapa-inspired spinach",
+      "name": "Espinafres ao estilo matapa",
+      "ingredients": "espinafres, leite de coco, amendoins, alho",
+      "preparation": "Cozinhar completamente os espinafres lavados com leite de coco, amendoins moídos e alho. Variante com espinafres em vez de folhas de mandioca."
+    },
+    "172": {
+      "source": "NA:Mahangu porridge",
+      "name": "Papas de mahangu",
+      "ingredients": "farinha de milheto-pérola, água",
+      "preparation": "Incorporar a farinha na água quente e cozinhar segundo as instruções da embalagem."
+    },
+    "173": {
+      "source": "BW:Seswaa",
+      "name": "Seswaa",
+      "ingredients": "carne de vaca, água, sal",
+      "preparation": "Cozer a carne em lume brando até estar completamente cozinhada e muito tenra, retirar os ossos e desfiar."
+    },
+    "174": {
+      "source": "LS:Papa and moroho",
+      "name": "Papa com moroho",
+      "ingredients": "sêmola de milho, folhas verdes, cebola",
+      "preparation": "Cozer a sêmola segundo a embalagem; refogar as folhas lavadas com cebola até ficarem tenras."
+    },
+    "175": {
+      "source": "SZ:Sishwala",
+      "name": "Sishwala",
+      "ingredients": "sêmola de milho, água, feijão cozido",
+      "preparation": "Cozer as papas de milho até ficarem espessas e cozidas; servir com feijão cozido quente."
+    },
+    "176": {
+      "source": "CD:Pondu-inspired spinach",
+      "name": "Espinafres ao estilo pondu",
+      "ingredients": "espinafres, cebola, beringela, óleo de palma",
+      "preparation": "Estufar em óleo os espinafres lavados, cebola e beringela até ficarem tenros. Variante com espinafres em vez de folhas de mandioca."
+    },
+    "177": {
+      "source": "CG:Saka-saka-inspired stew",
+      "name": "Estufado ao estilo saka-saka",
+      "ingredients": "espinafres, cebola, tomates, pasta de amendoim",
+      "preparation": "Cozinhar cebola e tomates, juntar espinafres lavados e pasta de amendoim e cozer até ficarem tenros. Variante com espinafres."
+    },
+    "178": {
+      "source": "GA:Poulet nyembwe",
+      "name": "Poulet nyembwe",
+      "ingredients": "frango, molho preparado de noz de palma, cebola, alho",
+      "preparation": "Cozinhar o frango com cebola, alho e molho até a carne atingir 74 °C no interior."
+    },
+    "179": {
+      "source": "GQ:Fish in peanut sauce",
+      "name": "Peixe com molho de amendoim",
+      "ingredients": "peixe, pasta de amendoim, tomates, cebola",
+      "preparation": "Estufar cebola e tomates com pasta de amendoim, juntar peixe e cozinhar até atingir 63 °C no interior."
+    },
+    "180": {
+      "source": "CF:Kanda",
+      "name": "Kanda",
+      "ingredients": "carne de vaca picada, sementes de abóbora, cebola, tomates",
+      "preparation": "Misturar carne picada com sementes moídas e cebola, formar almôndegas e cozer em molho de tomate até atingirem 71 °C no interior."
+    },
+    "181": {
+      "source": "ST:Calulu-inspired fish stew",
+      "name": "Estufado de peixe ao estilo calulu",
+      "ingredients": "peixe, quiabo, tomates, cebola, espinafres",
+      "preparation": "Cozinhar os legumes lavados até ficarem tenros, juntar peixe e cozer até atingir 63 °C no interior. Variante simplificada."
+    },
+    "182": {
+      "source": "SS:Kisra-inspired flatbread",
+      "name": "Pão achatado ao estilo kisra",
+      "ingredients": "farinha de sorgo, água, fermento em pó",
+      "preparation": "Misturar a massa, estender uma camada fina sobre uma chapa quente e cozinhar completamente. Variante sem fermentação."
+    },
+    "183": {
+      "source": "ER:Shiro",
+      "name": "Shiro",
+      "ingredients": "farinha de grão-de-bico, cebola, tomates, berbere",
+      "preparation": "Refogar cebola, tomates e especiarias; incorporar farinha de grão-de-bico e água e cozinhar bem."
+    },
+    "184": {
+      "source": "DJ:Skoudehkaris",
+      "name": "Skoudehkaris",
+      "ingredients": "arroz, borrego, cebola, tomates, cardamomo",
+      "preparation": "Estufar o borrego com legumes e especiarias até ficar tenro, juntar arroz e caldo e cozinhar completamente."
+    },
+    "185": {
+      "source": "SO:Bariis iskukaris",
+      "name": "Bariis iskukaris",
+      "ingredients": "arroz, cebola, tomates, cominhos, cardamomo",
+      "preparation": "Refogar cebola e especiarias, juntar tomates, arroz e caldo e cozinhar até o arroz ficar tenro."
+    },
+    "186": {
+      "source": "KM:Coconut fish curry",
+      "name": "Caril de peixe com coco",
+      "ingredients": "peixe, leite de coco, cebola, curcuma, lima",
+      "preparation": "Cozinhar cebola e especiarias em leite de coco, juntar peixe e cozer até atingir 63 °C; temperar com lima."
+    },
+    "187": {
+      "source": "MU:Rougaille",
+      "name": "Rougaille",
+      "ingredients": "tomates, cebola, alho, gengibre, tomilho",
+      "preparation": "Refogar cebola, alho e gengibre, juntar tomates e tomilho e reduzir até obter um molho espesso."
+    },
+    "188": {
+      "source": "SC:Creole fish curry",
+      "name": "Caril crioulo de peixe",
+      "ingredients": "peixe, leite de coco, especiarias de caril, cebola",
+      "preparation": "Cozinhar cebola e especiarias com leite de coco, juntar peixe e cozer até atingir 63 °C no interior."
+    },
+    "189": {
+      "source": "KI:Fish with coconut and rice",
+      "name": "Peixe com coco e arroz",
+      "ingredients": "peixe, leite de coco, arroz, lima",
+      "preparation": "Cozer arroz, cozinhar peixe em leite de coco até atingir 63 °C no interior e temperar com lima."
+    },
+    "190": {
+      "source": "TV:Coconut breadfruit",
+      "name": "Fruta-pão com coco",
+      "ingredients": "fruta-pão comestível, leite de coco, água",
+      "preparation": "Descascar e retirar as sementes da fruta-pão, cozer até ficar tenra e estufar com leite de coco."
+    },
+    "191": {
+      "source": "NR:Grilled fish with coconut",
+      "name": "Peixe grelhado com coco",
+      "ingredients": "peixe, coco, lima, óleo",
+      "preparation": "Grelhar o peixe até atingir 63 °C no interior e servir com coco ralado e lima."
+    },
+    "192": {
+      "source": "PW:Taro with coconut milk",
+      "name": "Taro com leite de coco",
+      "ingredients": "taro comestível comercial, leite de coco, água",
+      "preparation": "Descascar o taro comestível, cozer até ficar completamente tenro, rejeitar a água da cozedura e estufar com leite de coco. Nunca consumir taro cru."
+    },
+    "193": {
+      "source": "FM:Breadfruit and coconut mash",
+      "name": "Puré de fruta-pão e coco",
+      "ingredients": "fruta-pão comestível, leite de coco, sal",
+      "preparation": "Descascar e retirar as sementes da fruta-pão, cozer até ficar tenra e esmagar com leite de coco quente."
+    },
+    "194": {
+      "source": "MH:Fish and breadfruit",
+      "name": "Peixe com fruta-pão",
+      "ingredients": "peixe, fruta-pão comestível, leite de coco",
+      "preparation": "Cozer a fruta-pão descascada e sem sementes até ficar tenra; cozinhar o peixe em leite de coco até atingir 63 °C no interior."
+    },
+    "195": {
+      "source": "UA:Varenyky with cherries",
+      "name": "Varenyky de cereja",
+      "ingredients": "farinha, água, cerejas descaroçadas, açúcar",
+      "preparation": "Amassar farinha e água, rechear discos de massa com cerejas e açúcar, fechar e cozer em água até a massa estar cozida."
+    },
+    "196": {
+      "source": "UA:Holubtsi",
+      "name": "Holubtsi",
+      "ingredients": "couve, carne picada de porco ou vaca, arroz, tomates, cebola",
+      "preparation": "Amolecer as folhas de couve, rechear com arroz cozido e carne picada, enrolar e estufar em molho de tomate até o recheio atingir 71 °C."
+    },
+    "197": {
+      "source": "UA:Syrnyky",
+      "name": "Syrnyky",
+      "ingredients": "queijo fresco tipo tvorog, ovo, farinha, açúcar, óleo",
+      "preparation": "Misturar queijo fresco, ovo, açúcar e farinha, formar pequenas panquecas e cozinhar em lume médio até ficarem completamente cozidas por dentro."
+    },
+    "198": {
+      "source": "UA:Banosh",
+      "name": "Banosh",
+      "ingredients": "sêmola de milho, natas ácidas, água, queijo de ovelha",
+      "preparation": "Aquecer as natas ácidas diluídas em água, incorporar a sêmola e cozinhar suavemente até ficar tenra; guarnecer com queijo."
+    },
+    "199": {
+      "source": "MD:Plăcinte with cheese",
+      "name": "Plăcinte de queijo",
+      "ingredients": "farinha, água, óleo, queijo fresco, endro",
+      "preparation": "Amassar até obter uma massa macia, deixar repousar, estender finamente, rechear com queijo fresco e endro, dobrar e cozinhar numa frigideira até a massa estar completamente cozida."
     }
   }
 };
