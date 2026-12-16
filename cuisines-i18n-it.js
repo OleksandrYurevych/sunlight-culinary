@@ -1,4 +1,4 @@
-/* Italian translation: 120/1000; not yet enabled in the UI. */
+/* Italian translation: 220/1000; not yet enabled in the UI. */
 window.SUNLIGHT_CUISINES_IT={
   "labels": [
     "Cucine del mondo",
@@ -732,6 +732,606 @@ window.SUNLIGHT_CUISINES_IT={
       "name": "Batar daan",
       "ingredients": "mais, zucca, fagioli mung cotti, cipolla",
       "preparation": "Cuocere mais e zucca con cipolla finché sono teneri, aggiungere i fagioli cotti e scaldare bene."
+    },
+    "120": {
+      "source": "BT:Ema datshi",
+      "name": "Ema datshi",
+      "ingredients": "peperoncini, formaggio pastorizzato, cipolla, burro",
+      "preparation": "Cuocere peperoncini e cipolla a pezzetti con poca acqua, incorporare formaggio e burro fino a farli sciogliere."
+    },
+    "121": {
+      "source": "MV:Mas huni",
+      "name": "Mas huni",
+      "ingredients": "tonno in scatola, cocco grattugiato, cipolla, lime",
+      "preparation": "Scolare il tonno, mescolarlo con cocco, cipolla tritata e lime; servire subito con pane piatto."
+    },
+    "122": {
+      "source": "AF:Borani banjan",
+      "name": "Borani banjan",
+      "ingredients": "melanzane, pomodori, aglio, yogurt, olio",
+      "preparation": "Arrostire o friggere le melanzane finché sono tenere, stufarle con pomodoro e servire con yogurt pastorizzato all'aglio."
+    },
+    "123": {
+      "source": "TM:Dogroma-inspired bread and lamb soup",
+      "name": "Zuppa di pane e agnello alla dogroma",
+      "ingredients": "agnello, pane piatto, cipolla, brodo",
+      "preparation": "Cuocere bene l'agnello finché è tenero, sfilacciarlo e mescolarlo con pane spezzettato, cipolla e brodo caldo."
+    },
+    "124": {
+      "source": "KP:Pyongyang-style cold noodles",
+      "name": "Tagliatelle fredde alla Pyongyang",
+      "ingredients": "tagliatelle di grano saraceno, manzo cotto, cetriolo, brodo freddo",
+      "preparation": "Cuocere le tagliatelle, sciacquarle con acqua potabile fredda, aggiungere brodo ben refrigerato e manzo cotto e servire subito."
+    },
+    "125": {
+      "source": "BY:Draniki",
+      "name": "Draniki",
+      "ingredients": "patate, cipolla, uovo, farina, olio",
+      "preparation": "Mescolare le patate grattugiate con cipolla, uovo e farina; cuocere completamente le frittelle sottili su entrambi i lati."
+    },
+    "126": {
+      "source": "RU:Buckwheat kasha",
+      "name": "Kasha di grano saraceno",
+      "ingredients": "chicchi di grano saraceno, acqua, burro",
+      "preparation": "Sciacquare il grano saraceno e cuocerlo in acqua secondo le indicazioni della confezione finché è tenero; aggiungere burro a piacere."
+    },
+    "127": {
+      "source": "AD:Trinxat",
+      "name": "Trinxat",
+      "ingredients": "patate, cavolo, aglio, pancetta",
+      "preparation": "Lessare patate e cavolo, schiacciarli insieme e dorarli con aglio e pancetta completamente cotta."
+    },
+    "128": {
+      "source": "MC:Barbagiuan",
+      "name": "Barbagiuan",
+      "ingredients": "pasta, bietole, ricotta, cipolla",
+      "preparation": "Cuocere bietole e cipolla tritate, mescolare con ricotta, farcire piccoli ravioli e friggere fino a cottura della pasta."
+    },
+    "129": {
+      "source": "SM:Piadina",
+      "name": "Piadina",
+      "ingredients": "farina, acqua, olio d'oliva, sale",
+      "preparation": "Impastare fino a ottenere un composto morbido, lasciarlo riposare, stendere dischi sottili e cuocerli completamente su entrambi i lati in una padella calda."
+    },
+    "130": {
+      "source": "LI:Käsknöpfle",
+      "name": "Käsknöpfle",
+      "ingredients": "farina, uova, acqua, formaggio, cipolla",
+      "preparation": "Passare la pastella densa all'uovo attraverso una pressa per spätzle sopra acqua bollente; cuocere completamente, scolare e mescolare con formaggio e cipolla fritta."
+    },
+    "131": {
+      "source": "VA:Roman-style cacio e pepe",
+      "name": "Cacio e pepe alla romana",
+      "ingredients": "pasta, pecorino, pepe nero",
+      "preparation": "Cuocere la pasta e mescolarla a fuoco spento con formaggio grattugiato, pepe e poca acqua di cottura. Piatto regionale romano, non una tradizione vaticana autonoma."
+    },
+    "132": {
+      "source": "UY:Tortas fritas",
+      "name": "Tortas fritas",
+      "ingredients": "farina, acqua, sale, lievito istantaneo, olio",
+      "preparation": "Impastare, formare dischi sottili e friggerli nell'olio finché sono dorati e completamente cotti."
+    },
+    "133": {
+      "source": "VE:Cachapas",
+      "name": "Cachapas",
+      "ingredients": "mais dolce, latte, farina di mais, formaggio",
+      "preparation": "Frullare il mais con latte e farina, cuocere completamente delle frittelle spesse e ripiegarle intorno al formaggio."
+    },
+    "134": {
+      "source": "GY:Cook-up rice",
+      "name": "Cook-up rice",
+      "ingredients": "riso, fagioli dall'occhio cotti, latte di cocco, cipolla, timo",
+      "preparation": "Cuocere il riso con latte di cocco, cipolla, timo e fagioli cotti finché è tenero."
+    },
+    "135": {
+      "source": "SR:Nasi goreng",
+      "name": "Nasi goreng",
+      "ingredients": "riso cotto, salsa di soia, cipolla, aglio, uovo",
+      "preparation": "Rosolare cipolla e aglio, cuocere completamente l'uovo, aggiungere riso appena cotto o correttamente refrigerato e salsa di soia e scaldare bene."
+    },
+    "136": {
+      "source": "PA:Sancocho",
+      "name": "Sancocho panamense",
+      "ingredients": "pollo, igname commestibile, cipolla, culantro, brodo",
+      "preparation": "Cuocere pollo e igname sbucciato con cipolla ed erbe finché l'igname è tenero e il pollo raggiunge 74 °C al cuore."
+    },
+    "137": {
+      "source": "NI:Güirilas",
+      "name": "Güirilas",
+      "ingredients": "mais dolce fresco, sale, formaggio",
+      "preparation": "Frullare il mais fino a ottenere un impasto denso, formare delle tortillas e cuocerle completamente in padella; servire con formaggio."
+    },
+    "138": {
+      "source": "HN:Baleadas",
+      "name": "Baleadas",
+      "ingredients": "tortillas di frumento, fagioli cotti, formaggio, panna acida",
+      "preparation": "Scaldare le tortillas e i fagioli cotti schiacciati, farcire con fagioli, formaggio e panna acida pastorizzata, ripiegare e servire."
+    },
+    "139": {
+      "source": "SV:Pupusas",
+      "name": "Pupusas",
+      "ingredients": "farina di mais nixtamalizzata, acqua, formaggio, fagioli cotti",
+      "preparation": "Mescolare la farina di mais con acqua, formare dischi ripieni di formaggio o fagioli cotti e cuocerli completamente sulla piastra."
+    },
+    "140": {
+      "source": "GT:Rellenitos de plátano",
+      "name": "Rellenitos di platano",
+      "ingredients": "platani maturi da cottura, fagioli neri cotti, zucchero, olio",
+      "preparation": "Lessare e schiacciare i platani sbucciati, farcire con fagioli cotti schiacciati, formare porzioni e friggere fino a doratura."
+    },
+    "141": {
+      "source": "BZ:Rice and beans",
+      "name": "Riso con fagioli del Belize",
+      "ingredients": "riso, fagioli rossi cotti, latte di cocco, cipolla, timo",
+      "preparation": "Cuocere il riso con fagioli cotti, latte di cocco e aromi finché è tenero."
+    },
+    "142": {
+      "source": "HT:Soup joumou",
+      "name": "Soup joumou",
+      "ingredients": "zucca, manzo, carota, cavolo, patata, pasta",
+      "preparation": "Cuocere il manzo finché è tenero, aggiungere purè di zucca e verdure e cuocere la pasta nella zuppa."
+    },
+    "143": {
+      "source": "BS:Peas and rice",
+      "name": "Riso con caiani",
+      "ingredients": "riso, caiani cotti, pomodori, cipolla, timo",
+      "preparation": "Rosolare cipolla e pomodori, aggiungere riso, caiani cotti, timo e acqua; cuocere finché il riso è tenero."
+    },
+    "144": {
+      "source": "BB:Cou-cou",
+      "name": "Cou-cou",
+      "ingredients": "farina di mais, gombo, acqua, burro",
+      "preparation": "Cuocere il gombo tagliato, incorporare gradualmente la farina di mais e cuocere fino a ottenere un composto omogeneo e completamente cotto."
+    },
+    "145": {
+      "source": "TT:Doubles-inspired chickpea flatbread",
+      "name": "Panini con ceci alla doubles",
+      "ingredients": "farina, lievito di birra, curcuma, ceci cotti, curry in polvere",
+      "preparation": "Formare piccoli pani di pasta lievitata e friggerli fino a cottura; stufare i ceci con curry e servirli tra i pani."
+    },
+    "146": {
+      "source": "GD:Oil down-inspired vegetable stew",
+      "name": "Stufato vegetale ispirato all'oil down",
+      "ingredients": "frutto dell'albero del pane, zucca, latte di cocco, curcuma, verdure a foglia",
+      "preparation": "Cuocere il frutto del pane commestibile sbucciato e la zucca con latte di cocco e curcuma, aggiungere le foglie lavate e cuocere finché sono tenere. Variante senza carne."
+    },
+    "147": {
+      "source": "LC:Green fig and saltfish",
+      "name": "Platani verdi con baccalà",
+      "ingredients": "platani verdi da cottura, baccalà, cipolla, pomodori",
+      "preparation": "Dissalare il pesce in frigorifero secondo le indicazioni della confezione, cuocerlo completamente e sfaldarlo; servire con platani sbucciati e lessati e verdure stufate."
+    },
+    "148": {
+      "source": "VC:Roasted breadfruit and fish",
+      "name": "Frutto del pane arrosto con pesce",
+      "ingredients": "frutto del pane commestibile, pesce, lime, olio",
+      "preparation": "Arrostire il frutto del pane preparato finché è tenero; cuocere il pesce fino a 63 °C al cuore e servire con lime."
+    },
+    "149": {
+      "source": "AG:Fungee",
+      "name": "Fungee",
+      "ingredients": "farina di mais, gombo, acqua",
+      "preparation": "Cuocere il gombo tagliato, incorporare gradualmente la farina di mais e cuocere fino ad addensamento e completa cottura."
+    },
+    "150": {
+      "source": "DM:Callaloo-style soup",
+      "name": "Zuppa ispirata al callaloo",
+      "ingredients": "spinaci, latte di cocco, cipolla, gombo",
+      "preparation": "Cuocere spinaci lavati, cipolla e gombo con latte di cocco finché sono teneri; frullare a piacere. Variante con spinaci."
+    },
+    "151": {
+      "source": "KN:Coconut dumplings",
+      "name": "Gnocchetti al cocco",
+      "ingredients": "farina, cocco grattugiato, acqua, sale",
+      "preparation": "Mescolare gli ingredienti fino a ottenere un impasto sodo, formare piccole palline e lessarle fino a completa cottura."
+    },
+    "152": {
+      "source": "CM:Ndolé-inspired greens",
+      "name": "Verdure ispirate al ndolé",
+      "ingredients": "spinaci, arachidi macinate, cipolla, gamberi cotti",
+      "preparation": "Cuocere le foglie lavate con cipolla e arachidi macinate fino a cottura, aggiungere gamberi cotti e scaldare bene. Variante con spinaci."
+    },
+    "153": {
+      "source": "CI:Alloco",
+      "name": "Alloco",
+      "ingredients": "platani maturi da cottura, olio, sale",
+      "preparation": "Sbucciare e affettare i platani, friggerli finché sono dorati e teneri, scolarli e condirli."
+    },
+    "154": {
+      "source": "BJ:Amiwo",
+      "name": "Amiwo",
+      "ingredients": "farina di mais, pomodori, cipolla, olio, brodo",
+      "preparation": "Cuocere pomodori e cipolla nell'olio, aggiungere brodo e incorporare gradualmente la farina di mais; cuocere completamente fino ad addensamento."
+    },
+    "155": {
+      "source": "TG:Djenkoume",
+      "name": "Djenkoume",
+      "ingredients": "farina di mais, pomodori, cipolla, brodo, olio",
+      "preparation": "Cuocere pomodori e cipolla con brodo, incorporare la farina di mais e cuocere finché il composto è sodo e completamente cotto."
+    },
+    "156": {
+      "source": "BF:Riz gras",
+      "name": "Riz gras",
+      "ingredients": "riso, pomodori, cipolla, peperone, pollo",
+      "preparation": "Cuocere il pollo con le verdure fino a 74 °C al cuore, aggiungere riso e brodo e cuocere finché il riso è tenero."
+    },
+    "157": {
+      "source": "ML:Tiguadege na",
+      "name": "Tiguadege na",
+      "ingredients": "manzo, pasta di arachidi, pomodori, cipolla, carota",
+      "preparation": "Stufare il manzo con pomodori e verdure, incorporare la pasta di arachidi e cuocere finché la carne è tenera."
+    },
+    "158": {
+      "source": "NE:Dambou",
+      "name": "Dambou",
+      "ingredients": "couscous di miglio, foglie di moringa, cipolla, olio",
+      "preparation": "Preparare il couscous secondo le istruzioni, cuocere completamente le foglie di moringa per uso alimentare e la cipolla, mescolare e servire."
+    },
+    "159": {
+      "source": "TD:Daraba",
+      "name": "Daraba",
+      "ingredients": "gombo, verdure a foglia, patata dolce, pomodori, pasta di arachidi",
+      "preparation": "Lessare le verdure preparate finché sono tenere, incorporare la pasta di arachidi e scaldare bene."
+    },
+    "160": {
+      "source": "GN:Poulet yassa",
+      "name": "Poulet yassa",
+      "ingredients": "pollo, cipolla, limone, senape, olio",
+      "preparation": "Marinare il pollo con limone e senape in frigorifero e cuocerlo con cipolla fino a 74 °C al cuore."
+    },
+    "161": {
+      "source": "SL:Groundnut stew",
+      "name": "Stufato alle arachidi",
+      "ingredients": "pasta di arachidi, pollo, pomodori, cipolla, peperone",
+      "preparation": "Cuocere il pollo con verdure e pasta di arachidi fino a raggiungere 74 °C al cuore."
+    },
+    "162": {
+      "source": "LR:Palava sauce-inspired greens",
+      "name": "Verdure ispirate alla salsa palava",
+      "ingredients": "spinaci, cipolla, pomodori, olio di palma, pesce cotto",
+      "preparation": "Cuocere cipolla, pomodori e spinaci lavati finché sono teneri, aggiungere pesce cotto e scaldare bene. Variante semplificata."
+    },
+    "163": {
+      "source": "GM:Domoda",
+      "name": "Domoda",
+      "ingredients": "pasta di arachidi, zucca, pomodori, cipolla, pollo",
+      "preparation": "Cuocere zucca, pomodori, cipolla e pollo con pasta di arachidi finché le verdure sono tenere e il pollo raggiunge 74 °C al cuore."
+    },
+    "164": {
+      "source": "GW:Caldo de mancarra",
+      "name": "Caldo de mancarra",
+      "ingredients": "pasta di arachidi macinate, pollo, cipolla, pomodori, riso",
+      "preparation": "Cuocere il pollo con cipolla, pomodori e pasta di arachidi fino a 74 °C al cuore; servire sul riso cotto."
+    },
+    "165": {
+      "source": "CV:Cachupa",
+      "name": "Cachupa",
+      "ingredients": "mais nixtamalizzato tipo hominy, fagioli cotti, patata dolce, cipolla, pesce",
+      "preparation": "Cuocere il mais preparato finché è tenero, aggiungere fagioli e verdure e poi cuocere il pesce fino a 63 °C al cuore."
+    },
+    "166": {
+      "source": "MR:Fish and rice",
+      "name": "Pesce con riso",
+      "ingredients": "pesce, riso, pomodori, carota, cipolla",
+      "preparation": "Cuocere riso e verdure nel brodo finché sono teneri; cuocere il pesce separatamente fino a 63 °C e servire insieme."
+    },
+    "167": {
+      "source": "RW:Isombe-inspired greens",
+      "name": "Verdure ispirate all'isombe",
+      "ingredients": "spinaci, pasta di arachidi, cipolla, aglio",
+      "preparation": "Cuocere gli spinaci lavati con cipolla e aglio, aggiungere la pasta di arachidi e stufare. Questa variante non usa foglie di manioca."
+    },
+    "168": {
+      "source": "BI:Ibiharage",
+      "name": "Ibiharage",
+      "ingredients": "fagioli rossi cotti, cipolla, aglio, pomodori, olio",
+      "preparation": "Rosolare cipolla e aglio, aggiungere pomodori e fagioli completamente cotti e stufare finché i sapori si amalgamano."
+    },
+    "169": {
+      "source": "MW:Nsima",
+      "name": "Nsima",
+      "ingredients": "farina di mais, acqua",
+      "preparation": "Incorporare gradualmente la farina di mais all'acqua calda e cuocere mescolando fino ad addensamento e completa cottura."
+    },
+    "170": {
+      "source": "AO:Funje",
+      "name": "Funje",
+      "ingredients": "farina di manioca commestibile commerciale, acqua",
+      "preparation": "Usare farina di manioca alimentare lavorata industrialmente; cuocere in acqua secondo la confezione fino ad addensamento."
+    },
+    "171": {
+      "source": "MZ:Matapa-inspired spinach",
+      "name": "Spinaci ispirati alla matapa",
+      "ingredients": "spinaci, latte di cocco, arachidi, aglio",
+      "preparation": "Cuocere completamente gli spinaci lavati con latte di cocco, arachidi macinate e aglio. Variante con spinaci al posto delle foglie di manioca."
+    },
+    "172": {
+      "source": "NA:Mahangu porridge",
+      "name": "Porridge di mahangu",
+      "ingredients": "farina di miglio perlato, acqua",
+      "preparation": "Incorporare la farina all'acqua calda e cuocere secondo le indicazioni della confezione."
+    },
+    "173": {
+      "source": "BW:Seswaa",
+      "name": "Seswaa",
+      "ingredients": "manzo, acqua, sale",
+      "preparation": "Cuocere il manzo a fuoco lento finché è completamente cotto e molto tenero, togliere le ossa e sfilacciarlo."
+    },
+    "174": {
+      "source": "LS:Papa and moroho",
+      "name": "Pap con moroho",
+      "ingredients": "farina di mais, verdure a foglia, cipolla",
+      "preparation": "Cuocere la farina di mais secondo le istruzioni; stufare le verdure a foglia lavate con cipolla finché sono tenere."
+    },
+    "175": {
+      "source": "SZ:Sishwala",
+      "name": "Sishwala",
+      "ingredients": "farina di mais, acqua, fagioli cotti",
+      "preparation": "Cuocere la polenta di mais finché è densa e cotta; servire con fagioli cotti caldi."
+    },
+    "176": {
+      "source": "CD:Pondu-inspired spinach",
+      "name": "Spinaci ispirati al pondu",
+      "ingredients": "spinaci, cipolla, melanzana, olio di palma",
+      "preparation": "Stufare nell'olio gli spinaci lavati, la cipolla e la melanzana finché sono teneri. Variante con spinaci al posto delle foglie di manioca."
+    },
+    "177": {
+      "source": "CG:Saka-saka-inspired stew",
+      "name": "Stufato ispirato al saka-saka",
+      "ingredients": "spinaci, cipolla, pomodori, pasta di arachidi",
+      "preparation": "Cuocere cipolla e pomodori, aggiungere spinaci lavati e pasta di arachidi e cuocere finché sono teneri. Variante con spinaci."
+    },
+    "178": {
+      "source": "GA:Poulet nyembwe",
+      "name": "Poulet nyembwe",
+      "ingredients": "pollo, salsa di noci di palma pronta, cipolla, aglio",
+      "preparation": "Cuocere il pollo con cipolla, aglio e salsa fino a raggiungere 74 °C al cuore."
+    },
+    "179": {
+      "source": "GQ:Fish in peanut sauce",
+      "name": "Pesce in salsa di arachidi",
+      "ingredients": "pesce, pasta di arachidi, pomodori, cipolla",
+      "preparation": "Stufare cipolla e pomodori con pasta di arachidi, aggiungere il pesce e cuocere fino a 63 °C al cuore."
+    },
+    "180": {
+      "source": "CF:Kanda",
+      "name": "Kanda",
+      "ingredients": "manzo macinato, semi di zucca, cipolla, pomodori",
+      "preparation": "Mescolare la carne macinata con semi macinati e cipolla, formare polpette e cuocerle nella salsa di pomodoro fino a 71 °C al cuore."
+    },
+    "181": {
+      "source": "ST:Calulu-inspired fish stew",
+      "name": "Stufato di pesce ispirato al calulu",
+      "ingredients": "pesce, gombo, pomodori, cipolla, spinaci",
+      "preparation": "Cuocere le verdure lavate finché sono tenere, aggiungere il pesce e cuocere fino a 63 °C al cuore. Variante semplificata."
+    },
+    "182": {
+      "source": "SS:Kisra-inspired flatbread",
+      "name": "Pane piatto ispirato alla kisra",
+      "ingredients": "farina di sorgo, acqua, lievito istantaneo",
+      "preparation": "Mescolare la pastella, stenderne uno strato sottile su una piastra calda e cuocere completamente. Variante non fermentata."
+    },
+    "183": {
+      "source": "ER:Shiro",
+      "name": "Shiro",
+      "ingredients": "farina di ceci, cipolla, pomodori, berberè",
+      "preparation": "Rosolare cipolla, pomodori e spezie; incorporare farina di ceci e acqua e cuocere bene."
+    },
+    "184": {
+      "source": "DJ:Skoudehkaris",
+      "name": "Skoudehkaris",
+      "ingredients": "riso, agnello, cipolla, pomodori, cardamomo",
+      "preparation": "Stufare l'agnello con verdure e spezie finché è tenero, aggiungere riso e brodo e cuocere completamente."
+    },
+    "185": {
+      "source": "SO:Bariis iskukaris",
+      "name": "Bariis iskukaris",
+      "ingredients": "riso, cipolla, pomodori, cumino, cardamomo",
+      "preparation": "Rosolare cipolla e spezie, aggiungere pomodori, riso e brodo e cuocere finché il riso è tenero."
+    },
+    "186": {
+      "source": "KM:Coconut fish curry",
+      "name": "Curry di pesce al cocco",
+      "ingredients": "pesce, latte di cocco, cipolla, curcuma, lime",
+      "preparation": "Cuocere cipolla e spezie nel latte di cocco, aggiungere il pesce e cuocere fino a 63 °C al cuore; condire con lime."
+    },
+    "187": {
+      "source": "MU:Rougaille",
+      "name": "Rougaille",
+      "ingredients": "pomodori, cipolla, aglio, zenzero, timo",
+      "preparation": "Rosolare cipolla, aglio e zenzero, aggiungere pomodori e timo e far restringere fino a ottenere una salsa densa."
+    },
+    "188": {
+      "source": "SC:Creole fish curry",
+      "name": "Curry creolo di pesce",
+      "ingredients": "pesce, latte di cocco, spezie al curry, cipolla",
+      "preparation": "Cuocere cipolla e spezie con latte di cocco, aggiungere il pesce e cuocere fino a 63 °C al cuore."
+    },
+    "189": {
+      "source": "KI:Fish with coconut and rice",
+      "name": "Pesce con cocco e riso",
+      "ingredients": "pesce, latte di cocco, riso, lime",
+      "preparation": "Cuocere il riso, cuocere il pesce nel latte di cocco fino a 63 °C al cuore e condire con lime."
+    },
+    "190": {
+      "source": "TV:Coconut breadfruit",
+      "name": "Frutto del pane al cocco",
+      "ingredients": "frutto del pane commestibile, latte di cocco, acqua",
+      "preparation": "Sbucciare e privare dei semi il frutto del pane, cuocerlo finché è tenero e stufarlo con latte di cocco."
+    },
+    "191": {
+      "source": "NR:Grilled fish with coconut",
+      "name": "Pesce alla griglia con cocco",
+      "ingredients": "pesce, cocco, lime, olio",
+      "preparation": "Grigliare il pesce fino a 63 °C al cuore e servire con cocco grattugiato e lime."
+    },
+    "192": {
+      "source": "PW:Taro with coconut milk",
+      "name": "Taro al latte di cocco",
+      "ingredients": "taro commestibile commerciale, latte di cocco, acqua",
+      "preparation": "Sbucciare il taro commestibile, lessarlo finché è completamente tenero, eliminare l'acqua di cottura e stufarlo con latte di cocco. Non consumare mai taro crudo."
+    },
+    "193": {
+      "source": "FM:Breadfruit and coconut mash",
+      "name": "Purè di frutto del pane e cocco",
+      "ingredients": "frutto del pane commestibile, latte di cocco, sale",
+      "preparation": "Sbucciare e privare dei semi il frutto del pane, cuocerlo finché è tenero e schiacciarlo con latte di cocco caldo."
+    },
+    "194": {
+      "source": "MH:Fish and breadfruit",
+      "name": "Pesce con frutto del pane",
+      "ingredients": "pesce, frutto del pane commestibile, latte di cocco",
+      "preparation": "Cuocere il frutto del pane sbucciato e privato dei semi finché è tenero; cuocere il pesce nel latte di cocco fino a 63 °C al cuore."
+    },
+    "195": {
+      "source": "UA:Varenyky with cherries",
+      "name": "Varenyky alle ciliegie",
+      "ingredients": "farina, acqua, ciliegie denocciolate, zucchero",
+      "preparation": "Impastare farina e acqua, farcire dischi di pasta con ciliegie e zucchero, sigillare e lessare fino a cottura della pasta."
+    },
+    "196": {
+      "source": "UA:Holubtsi",
+      "name": "Holubtsi",
+      "ingredients": "cavolo, carne macinata di maiale o manzo, riso, pomodori, cipolla",
+      "preparation": "Ammorbidire le foglie di cavolo, farcirle con riso cotto e carne macinata, arrotolarle e stufarle in salsa di pomodoro fino a 71 °C al cuore del ripieno."
+    },
+    "197": {
+      "source": "UA:Syrnyky",
+      "name": "Syrnyky",
+      "ingredients": "formaggio fresco tipo tvorog, uovo, farina, zucchero, olio",
+      "preparation": "Mescolare formaggio fresco, uovo, zucchero e farina, formare piccole frittelle e cuocerle a fuoco medio fino a completa cottura interna."
+    },
+    "198": {
+      "source": "UA:Banosh",
+      "name": "Banosh",
+      "ingredients": "farina di mais, panna acida, acqua, formaggio di pecora",
+      "preparation": "Scaldare la panna acida diluita con acqua, incorporare la farina di mais e cuocere dolcemente finché è tenera; guarnire con formaggio."
+    },
+    "199": {
+      "source": "MD:Plăcinte with cheese",
+      "name": "Plăcinte al formaggio",
+      "ingredients": "farina, acqua, olio, formaggio fresco, aneto",
+      "preparation": "Impastare fino a ottenere un composto morbido, farlo riposare, stenderlo sottile, farcire con formaggio fresco e aneto, ripiegare e cuocere in padella fino a completa cottura."
+    },
+    "200": {
+      "source": "MD:Zeamă",
+      "name": "Zeamă – zuppa moldava di pollo",
+      "ingredients": "pollo, tagliatelle, carota, cipolla, levistico, brodo acido di crusca",
+      "preparation": "Cuocere pollo e verdure finché la carne raggiunge 74 °C al cuore, aggiungere tagliatelle e brodo acido di crusca alimentare, cuocere finché la pasta è tenera e aggiungere levistico."
+    },
+    "201": {
+      "source": "MD:Ghiveci",
+      "name": "Ghiveci – stufato di verdure",
+      "ingredients": "melanzana, zucchina, pomodori, peperone, cipolla, olio",
+      "preparation": "Rosolare cipolla e verdure tagliate, aggiungere pomodori e stufare coperto finché sono tenere."
+    },
+    "202": {
+      "source": "MD:Sarmale",
+      "name": "Sarmale – involtini di cavolo ripieni",
+      "ingredients": "foglie di cavolo, carne macinata, riso, cipolla, pomodori",
+      "preparation": "Avvolgere riso cotto e carne macinata di maiale o manzo in foglie di cavolo ammorbidite e stufare in salsa di pomodoro fino a 71 °C al cuore."
+    },
+    "203": {
+      "source": "GE:Imeretian khachapuri",
+      "name": "Khachapuri imeretiano",
+      "ingredients": "farina, lievito di birra, acqua, formaggio imeretiano",
+      "preparation": "Preparare la pasta lievitata e farla lievitare, racchiudere il formaggio grattugiato in una porzione rotonda e piatta e cuocere a 200 °C finché è dorata e completamente cotta."
+    },
+    "204": {
+      "source": "GE:Khinkali",
+      "name": "Khinkali – ravioli georgiani",
+      "ingredients": "farina, acqua, manzo e maiale macinati, cipolla, pepe",
+      "preparation": "Preparare un impasto sodo, farcire i dischi con carne condita e acqua, chiudere formando pieghe e lessare fino a 71 °C al cuore della carne."
+    },
+    "205": {
+      "source": "GE:Pkhali with spinach",
+      "name": "Pkhali di spinaci",
+      "ingredients": "spinaci, noci, aglio, coriandolo, aceto",
+      "preparation": "Sbollentare gli spinaci lavati, scolarli e tritarli, mescolarli con noci macinate, aglio e spezie; refrigerare rapidamente."
+    },
+    "206": {
+      "source": "GE:Chakhokhbili",
+      "name": "Chakhokhbili – pollo stufato georgiano",
+      "ingredients": "pollo, pomodori, cipolla, aglio, coriandolo",
+      "preparation": "Rosolare il pollo, aggiungere cipolla e pomodori e cuocere fino a 74 °C al cuore; condire con aglio ed erbe."
+    },
+    "207": {
+      "source": "AM:Ghapama",
+      "name": "Ghapama – zucca ripiena",
+      "ingredients": "zucca, riso, albicocche secche, uvetta, burro",
+      "preparation": "Svuotare la zucca, farcirla con riso cotto, frutta secca e burro e cuocerla in forno a 180 °C finché è tenera."
+    },
+    "208": {
+      "source": "AM:Spas",
+      "name": "Spas – zuppa armena di yogurt",
+      "ingredients": "yogurt naturale, chicchi di frumento, uovo, farina, menta",
+      "preparation": "Cuocere il frumento finché è tenero, sbattere yogurt con uovo e farina, scaldare mescolando e unire al frumento; cuocere completamente il composto con l'uovo."
+    },
+    "209": {
+      "source": "AM:Harissa",
+      "name": "Harissa armena – crema di frumento e pollo",
+      "ingredients": "chicchi di frumento, pollo, acqua, burro",
+      "preparation": "Cuocere frumento e pollo finché il frumento è molto tenero e il pollo raggiunge 74 °C al cuore; eliminare le ossa, sfilacciare la carne e incorporarla alla crema."
+    },
+    "210": {
+      "source": "AM:Jingalov hats",
+      "name": "Jingalov hats – pane ripieno di erbe",
+      "ingredients": "farina, acqua, spinaci, prezzemolo, aneto, olio",
+      "preparation": "Formare dischi sottili di pasta, farcire con foglie commestibili lavate e tritate e olio, sigillare e cuocere sulla piastra fino a cottura di pasta e verdure."
+    },
+    "211": {
+      "source": "PL:Bigos",
+      "name": "Bigos – stufato polacco di cavolo",
+      "ingredients": "crauti, cavolo, maiale, salume, funghi",
+      "preparation": "Stufare il cavolo con maiale rosolato, salume cotto e funghi commestibili coltivati finché la carne è ben cotta e tenera."
+    },
+    "212": {
+      "source": "PL:Placki ziemniaczane",
+      "name": "Placki ziemniaczane – frittelle di patate",
+      "ingredients": "patate, cipolla, uovo, farina, olio",
+      "preparation": "Mescolare patate e cipolla grattugiate con uovo e farina e cuocere completamente le frittelle sottili su entrambi i lati."
+    },
+    "213": {
+      "source": "PL:Mizeria",
+      "name": "Mizeria – insalata di cetrioli",
+      "ingredients": "cetriolo, panna acida, aneto, limone",
+      "preparation": "Lavare e affettare sottilmente il cetriolo, mescolare con panna acida pastorizzata, aneto e limone; servire freddo."
+    },
+    "214": {
+      "source": "PL:Kopytka",
+      "name": "Kopytka – gnocchi polacchi",
+      "ingredients": "patate cotte, farina, uovo, burro",
+      "preparation": "Schiacciare le patate, impastare con farina e uovo, tagliare piccole porzioni e lessare fino a completa cottura; servire con burro."
+    },
+    "215": {
+      "source": "RO:Mămăligă cu brânză",
+      "name": "Mămăligă cu brânză – polenta al formaggio",
+      "ingredients": "farina di mais, acqua, formaggio, panna acida",
+      "preparation": "Cuocere la farina di mais secondo le istruzioni fino ad addensamento e servire calda con formaggio pastorizzato e panna acida."
+    },
+    "216": {
+      "source": "RO:Ciorbă de legume",
+      "name": "Ciorbă de legume – zuppa rumena di verdure",
+      "ingredients": "carota, sedano, patata, pomodori, cipolla, limone",
+      "preparation": "Cuocere le verdure tagliate finché sono tenere, aggiungere pomodoro e limone a piacere e servire caldo."
+    },
+    "217": {
+      "source": "RO:Papanași",
+      "name": "Papanași – ciambelle al formaggio fresco",
+      "ingredients": "formaggio fresco, uovo, farina, lievito istantaneo, panna acida, confettura",
+      "preparation": "Mescolare formaggio fresco, uovo, farina e lievito, formare piccoli anelli e friggerli fino a cottura interna; servire con panna acida e confettura."
+    },
+    "218": {
+      "source": "RO:Fasole bătută",
+      "name": "Fasole bătută – purè di fagioli",
+      "ingredients": "fagioli bianchi cotti, aglio, cipolla, olio, paprica",
+      "preparation": "Frullare i fagioli completamente cotti con aglio e olio, guarnire con cipolla appassita e paprica."
+    },
+    "219": {
+      "source": "IT:Risotto ai funghi",
+      "name": "Risotto ai funghi",
+      "ingredients": "riso Arborio, funghi coltivati, cipolla, brodo, parmigiano",
+      "preparation": "Rosolare funghi e cipolla, incorporare il riso e aggiungere gradualmente brodo caldo fino a cottura del riso, completare con parmigiano."
     }
   }
 };
