@@ -1,4 +1,4 @@
-/* Partial translation: 500/1000. Not enabled until complete. */
+/* Partial translation: 550/1000. Not enabled until complete. */
 window.SUNLIGHT_CUISINES_PL={
   "labels": [
     "Kuchnie świata",
@@ -3012,6 +3012,306 @@ window.SUNLIGHT_CUISINES_PL={
       "name": "Ghormeh sabzi",
       "ingredients": "wołowina, pietruszka, kolendra, kozieradka, ugotowana czerwona fasola, suszona limonka",
       "preparation": "Podsmaż umyte zioła, duś wołowinę z ziołami i suszoną limonką do miękkości, dodaj ugotowaną fasolę i dokładnie podgrzej."
+    },
+    "500": {
+      "source": "IR:Fesenjan",
+      "name": "Fesenjan",
+      "ingredients": "kurczak, mielone orzechy włoskie, melasa z granatów, cebula",
+      "preparation": "Duś kurczaka z cebulą, mielonymi orzechami i melasą z granatów, aż mięso osiągnie 74°C, a sos zgęstnieje."
+    },
+    "501": {
+      "source": "IR:Kuku sabzi",
+      "name": "Kuku sabzi",
+      "ingredients": "jajka, pietruszka, kolendra, koperek, dymka",
+      "preparation": "Wymieszaj roztrzepane jajka z umytymi, posiekanymi ziołami, smaż delikatnie do całkowitego ścięcia i osiągnięcia 71°C w środku."
+    },
+    "502": {
+      "source": "IR:Adas polo",
+      "name": "Adas polo",
+      "ingredients": "ryż, soczewica, cebula, rodzynki, szafran",
+      "preparation": "Ugotuj ryż i soczewicę do miękkości, połącz z podsmażoną cebulą, rodzynkami i szafranem."
+    },
+    "503": {
+      "source": "IQ:Tashreeb",
+      "name": "Tashreeb",
+      "ingredients": "jagnięcina, płaski chleb, pomidor, cebula, ugotowana ciecierzyca",
+      "preparation": "Duś jagnięcinę i warzywa do miękkości, dodaj ciecierzycę i podawaj gorący gulasz na kawałkach chleba."
+    },
+    "504": {
+      "source": "IQ:Tepsi baytinijan",
+      "name": "Tepsi baytinijan",
+      "ingredients": "bakłażan, ziemniak, pomidor, cebula, mielona wołowina",
+      "preparation": "Układaj warzywa warstwami z małymi kotlecikami wołowymi, dodaj sos pomidorowy i piecz do miękkości warzyw oraz osiągnięcia 71°C wewnątrz kotlecików."
+    },
+    "505": {
+      "source": "IQ:Kleicha with dates",
+      "name": "Kleicha z daktylami",
+      "ingredients": "mąka, masło, drożdże, pasta daktylowa, kardamon",
+      "preparation": "Przygotuj ciasto, napełnij pastą daktylową i kardamonem, zwiń i piecz do pełnego wypieczenia."
+    },
+    "506": {
+      "source": "IQ:Kubba hamuth-inspired soup",
+      "name": "Zupa inspirowana kubba hamuth",
+      "ingredients": "drobny bulgur, mielona wołowina, cebula, pomidor, cytryna",
+      "preparation": "Przygotuj otoczkę z bulguru zgodnie z instrukcją na opakowaniu, zamknij w niej doprawioną wołowinę, gotuj małe kluski w bulionie pomidorowo-cytrynowym do 71°C w nadzieniu."
+    },
+    "507": {
+      "source": "JO:Mansaf-inspired lamb rice",
+      "name": "Ryż z jagnięciną inspirowany mansafem",
+      "ingredients": "jagnięcina, ryż, jogurt pasteryzowany, płaski chleb, migdały",
+      "preparation": "Duś jagnięcinę do miękkości, przygotuj ryż i delikatnie podgrzany sos jogurtowy, podawaj na chlebie z migdałami. Wersja sosu jameed z jogurtem."
+    },
+    "508": {
+      "source": "JO:Galayet bandora",
+      "name": "Galayet bandora",
+      "ingredients": "pomidory, czosnek, oliwa, chili",
+      "preparation": "Podsmaż czosnek i chili, dodaj pokrojone pomidory i duś do zgęstnienia."
+    },
+    "509": {
+      "source": "JO:Maqluba",
+      "name": "Maqluba",
+      "ingredients": "ryż, kurczak, bakłażan, kalafior, bulion",
+      "preparation": "Ugotuj kurczaka do 74°C i upiecz warzywa, ułóż warstwami z ryżem i bulionem, gotuj do miękkości ryżu i ostrożnie odwróć naczynie."
+    },
+    "510": {
+      "source": "JO:Lentil and bulgur soup",
+      "name": "Zupa z soczewicy i bulguru",
+      "ingredients": "czerwona soczewica, bulgur, cebula, kmin rzymski, cytryna",
+      "preparation": "Gotuj opłukaną soczewicę i bulgur z cebulą i kminem do miękkości, na koniec dodaj cytrynę."
+    },
+    "511": {
+      "source": "OM:Omani harees",
+      "name": "Omański harees",
+      "ingredients": "ziarna pszenicy, kurczak, woda, ghee",
+      "preparation": "Gotuj pszenicę i kurczaka, aż ziarna będą bardzo miękkie, a mięso osiągnie 74°C. Usuń kości, rozdrobnij mięso i wymieszaj do kremowej konsystencji."
+    },
+    "512": {
+      "source": "OM:Mashuai-inspired fish rice",
+      "name": "Ryba z ryżem inspirowana mashuai",
+      "ingredients": "ryba, ryż, cytryna, kmin rzymski, czosnek",
+      "preparation": "Dopraw rybę czosnkiem i kminem, piecz do 63°C wewnątrz i podawaj z ugotowanym ryżem cytrynowym."
+    },
+    "513": {
+      "source": "OM:Khubz ragag",
+      "name": "Khubz ragag",
+      "ingredients": "mąka, woda, sól",
+      "preparation": "Wymieszaj gładkie, rzadkie ciasto, rozprowadź cienką warstwę na gorącej płycie i smaż do chrupkości i pełnej gotowości."
+    },
+    "514": {
+      "source": "OM:Omani halwa-inspired dessert",
+      "name": "Deser inspirowany omańską halwą",
+      "ingredients": "skrobia kukurydziana, cukier, ghee, kardamon, woda różana, orzechy",
+      "preparation": "Rozpuść skrobię w wodzie, gotuj z cukrem, mieszając. Dodaj ghee, spożywczą wodę różaną i przyprawy, gotuj do uzyskania gęstej, półprzezroczystej masy i udekoruj orzechami."
+    },
+    "515": {
+      "source": "SA:Jareesh",
+      "name": "Jareesh",
+      "ingredients": "łamana pszenica, kurczak, cebula, jogurt",
+      "preparation": "Gotuj pszenicę i kurczaka, aż ziarna zmiękną, a mięso osiągnie 74°C. Rozdrobnij mięso bez kości i wmieszaj jogurt."
+    },
+    "516": {
+      "source": "SA:Saleeg",
+      "name": "Saleeg",
+      "ingredients": "ryż, kurczak, mleko, bulion",
+      "preparation": "Ugotuj kurczaka w bulionie do 74°C, gotuj ryż w bulionie i mleku do kremowej konsystencji, podawaj razem."
+    },
+    "517": {
+      "source": "SA:Mutabbaq",
+      "name": "Mutabbaq",
+      "ingredients": "cienkie ciasto, mielona wołowina, jajko, dymka",
+      "preparation": "Usmaż wołowinę do 71°C, połącz z jajkiem i dymką, zawiń w ciasto i smaż, aż jajko i ciasto będą całkowicie ugotowane."
+    },
+    "518": {
+      "source": "SA:Maamoul with dates",
+      "name": "Maamoul z daktylami",
+      "ingredients": "semolina, mąka, masło, pasta daktylowa",
+      "preparation": "Przygotuj miękkie ciasto, zamknij pastę daktylową w małych porcjach ciasta i piecz do pełnego wypieczenia."
+    },
+    "519": {
+      "source": "AE:Thareed",
+      "name": "Thareed",
+      "ingredients": "jagnięcina, ziemniaki, marchew, pomidor, płaski chleb",
+      "preparation": "Duś jagnięcinę i warzywa do miękkości i bezpiecznej gotowości, podawaj gulasz na kawałkach płaskiego chleba."
+    },
+    "520": {
+      "source": "AE:Chebab",
+      "name": "Chebab",
+      "ingredients": "mąka, drożdże, mleko, jajko, kardamon",
+      "preparation": "Odstaw ciasto do wyrośnięcia, smaż małe placuszki z obu stron do całkowitego ścięcia."
+    },
+    "521": {
+      "source": "AE:Harees",
+      "name": "Harees",
+      "ingredients": "ziarna pszenicy, kurczak, woda, ghee",
+      "preparation": "Gotuj pszenicę i kurczaka do miękkości, aż mięso osiągnie 74°C. Usuń kości i rozgnieć składniki razem."
+    },
+    "522": {
+      "source": "AE:Khameer bread",
+      "name": "Chleb khameer",
+      "ingredients": "mąka, drożdże, mleko, kardamon, sezam",
+      "preparation": "Zagnieć ciasto, odstaw do wyrośnięcia, uformuj krążki, posyp sezamem i piecz do pełnego wypieczenia."
+    },
+    "523": {
+      "source": "QA:Chicken machboos",
+      "name": "Machboos z kurczakiem",
+      "ingredients": "kurczak, ryż, suszona limonka, pomidor, przyprawy",
+      "preparation": "Duś kurczaka z przyprawami i pomidorem do osiągnięcia 74°C wewnątrz mięsa, ugotuj ryż w doprawionym bulionie."
+    },
+    "524": {
+      "source": "QA:Madrouba",
+      "name": "Madrouba",
+      "ingredients": "ryż, kurczak, mleko, cebula, przyprawy",
+      "preparation": "Gotuj ryż i kurczaka, aż ryż będzie bardzo miękki, a mięso osiągnie 74°C. Rozdrobnij mięso i rozgnieć składniki z mlekiem."
+    },
+    "525": {
+      "source": "QA:Sago pudding",
+      "name": "Pudding z sago",
+      "ingredients": "spożywcze perełki sago, cukier, szafran, woda różana",
+      "preparation": "Gotuj sago zgodnie z instrukcją na opakowaniu do miękkości i przezroczystości, dodaj cukier, szafran i spożywczą wodę różaną."
+    },
+    "526": {
+      "source": "QA:Regag bread",
+      "name": "Chleb regag",
+      "ingredients": "mąka, woda, sól",
+      "preparation": "Rozprowadź cienką warstwę gładkiego ciasta na gorącej płycie i smaż do chrupkości i pełnej gotowości."
+    },
+    "527": {
+      "source": "BH:Muhammar",
+      "name": "Muhammar",
+      "ingredients": "ryż, cukier, kardamon, szafran, masło",
+      "preparation": "Ugotuj ryż do miękkości, dopraw rozpuszczonym cukrem, przyprawami i masłem, krótko gotuj na parze i podawaj."
+    },
+    "528": {
+      "source": "BH:Bahraini saloona",
+      "name": "Bahrajńska saloona",
+      "ingredients": "kurczak, ziemniak, cukinia, pomidor, przyprawy",
+      "preparation": "Duś kurczaka i warzywa z przyprawami do miękkości warzyw oraz osiągnięcia 74°C wewnątrz mięsa."
+    },
+    "529": {
+      "source": "BH:Khanfaroosh",
+      "name": "Khanfaroosh",
+      "ingredients": "mąka ryżowa, mąka pszenna, jajko, cukier, kardamon",
+      "preparation": "Wymieszaj składniki ciasta i smaż małe porcje do pełnej gotowości w środku."
+    },
+    "530": {
+      "source": "BH:Balaleet",
+      "name": "Balaleet",
+      "ingredients": "makaron vermicelli, jajka, cukier, kardamon",
+      "preparation": "Ugotuj makaron z cukrem i kardamonem, na wierzchu ułóż całkowicie usmażony omlet."
+    },
+    "531": {
+      "source": "KW:Marag bamya",
+      "name": "Marag bamya",
+      "ingredients": "okra, jagnięcina, pomidor, czosnek, cebula",
+      "preparation": "Duś jagnięcinę w sosie pomidorowym do miękkości, dodaj okrę i gotuj do pełnej gotowości."
+    },
+    "532": {
+      "source": "KW:Chicken murabyan-inspired rice",
+      "name": "Ryż z kurczakiem inspirowany murabyanem",
+      "ingredients": "ryż, kurczak, cebula, koperek, przyprawy",
+      "preparation": "Ugotuj kurczaka z cebulą i przyprawami do 74°C, dodaj ryż i bulion, gotuj do miękkości. Wersja ryżu z krewetkami zastąpionymi kurczakiem."
+    },
+    "533": {
+      "source": "KW:Gers ogaily",
+      "name": "Gers ogaily",
+      "ingredients": "mąka, jajka, cukier, kardamon, szafran, sezam",
+      "preparation": "Ubij jajka z cukrem, delikatnie wmieszaj mąkę i przyprawy, piecz w formie wyłożonej sezamem do pełnego wypieczenia."
+    },
+    "534": {
+      "source": "KW:Darabeel-inspired pastry",
+      "name": "Ciastka inspirowane darabeel",
+      "ingredients": "cienkie ciasto, masło, cukier, cynamon",
+      "preparation": "Posmaruj ciasto masłem, posyp cukrem cynamonowym, zwiń i piecz do chrupkości."
+    },
+    "535": {
+      "source": "YE:Saltah-inspired stew",
+      "name": "Gulasz inspirowany saltah",
+      "ingredients": "wołowina, pomidor, cebula, ziemniak, kozieradka",
+      "preparation": "Duś wołowinę z warzywami do miękkości, dopraw niewielką kulinarną ilością kozieradki i podawaj na gorąco."
+    },
+    "536": {
+      "source": "YE:Chicken mandi",
+      "name": "Mandi z kurczakiem",
+      "ingredients": "kurczak, ryż, kardamon, kmin rzymski, bulion",
+      "preparation": "Piecz doprawionego kurczaka do 74°C wewnątrz mięsa, ugotuj ryż w bulionie z przyprawami i podawaj razem. Wersja do piekarnika."
+    },
+    "537": {
+      "source": "YE:Bint al-sahn",
+      "name": "Bint al-sahn",
+      "ingredients": "mąka, jajka, drożdże, ghee, miód",
+      "preparation": "Układaj cienkie płaty wyrośniętego ciasta warstwami z ghee, piecz do pełnego wypieczenia i polej miodem."
+    },
+    "538": {
+      "source": "YE:Shafout",
+      "name": "Shafout",
+      "ingredients": "płaski chleb, jogurt, mięta, kolendra, czosnek",
+      "preparation": "Układaj upieczony płaski chleb warstwami z pasteryzowanym jogurtem i umytymi ziołami, przechowuj w lodówce do podania."
+    },
+    "539": {
+      "source": "SY:Muhammara",
+      "name": "Muhammara",
+      "ingredients": "czerwona papryka, orzechy włoskie, bułka tarta, melasa z granatów",
+      "preparation": "Upiecz paprykę, obierz i zmiksuj z orzechami, bułką tartą i melasą. Przechowuj w lodówce."
+    },
+    "540": {
+      "source": "SY:Kibbeh bil sanieh",
+      "name": "Kibbeh bil sanieh",
+      "ingredients": "bulgur, mielona wołowina, cebula, orzeszki piniowe",
+      "preparation": "Przygotuj bulgur, wymieszaj z mięsem i ułóż warstwami z cebulą i orzeszkami. Piecz, aż środek osiągnie 71°C."
+    },
+    "541": {
+      "source": "SY:Shish barak",
+      "name": "Shish barak",
+      "ingredients": "mąka, mielona wołowina, cebula, jogurt",
+      "preparation": "Napełnij małe krążki ciasta mięsem, zlep i gotuj w delikatnie podgrzanym sosie jogurtowym, aż nadzienie osiągnie 71°C."
+    },
+    "542": {
+      "source": "SY:Harak osbao",
+      "name": "Harak osbao",
+      "ingredients": "soczewica, makaron, cebula, tamaryndowiec, kolendra",
+      "preparation": "Ugotuj soczewicę i makaron do miękkości, dopraw tamaryndowcem i posyp smażoną cebulą oraz ziołami."
+    },
+    "543": {
+      "source": "PS:Maftoul",
+      "name": "Maftoul",
+      "ingredients": "kasza maftoul, kurczak, ugotowana ciecierzyca, cebula, bulion",
+      "preparation": "Ugotuj kurczaka w bulionie do 74°C wewnątrz mięsa, przygotuj maftoul według instrukcji na opakowaniu i podawaj z gorącą ciecierzycą i kurczakiem."
+    },
+    "544": {
+      "source": "PS:Sumaghiyyeh-inspired stew",
+      "name": "Gulasz inspirowany sumaghiyyeh",
+      "ingredients": "wołowina, boćwina, ugotowana ciecierzyca, sumak, tahini",
+      "preparation": "Duś wołowinę do miękkości, dodaj umytą boćwinę i ciecierzycę, dopraw sumakiem i tahini, gotuj do pełnej gotowości."
+    },
+    "545": {
+      "source": "PS:Qidreh",
+      "name": "Qidreh",
+      "ingredients": "ryż, jagnięcina, ugotowana ciecierzyca, czosnek, kurkuma",
+      "preparation": "Duś jagnięcinę do miękkości, połącz z ryżem, ciecierzycą i doprawionym bulionem, gotuj do miękkości ryżu."
+    },
+    "546": {
+      "source": "PS:Qatayef with walnuts",
+      "name": "Qatayef z orzechami włoskimi",
+      "ingredients": "mąka, semolina, drożdże, orzechy włoskie, syrop cukrowy",
+      "preparation": "Usmaż małe krążki ciasta, napełnij orzechami, zlep i piecz do pełnej gotowości. Polej syropem."
+    },
+    "547": {
+      "source": "DZ:Rechta",
+      "name": "Rechta",
+      "ingredients": "makaron, kurczak, rzepa, ugotowana ciecierzyca, cynamon",
+      "preparation": "Gotuj kurczaka i warzywa do 74°C wewnątrz mięsa, dodaj ciecierzycę i podawaj z ugotowanym makaronem."
+    },
+    "548": {
+      "source": "DZ:Mhajeb",
+      "name": "Mhajeb",
+      "ingredients": "semolina, mąka, cebula, pomidor, olej",
+      "preparation": "Przygotuj miękkie ciasto, cienko rozciągnij, napełnij ugotowaną cebulą i pomidorem, złóż i smaż na płycie do pełnej gotowości."
+    },
+    "549": {
+      "source": "DZ:Tajine zitoune",
+      "name": "Tajine zitoune",
+      "ingredients": "kurczak, oliwki, marchew, cebula, cytryna",
+      "preparation": "Duś kurczaka i warzywa, aż mięso osiągnie 74°C, dodaj oliwki i cytrynę, dokładnie podgrzej."
     }
   }
 };
