@@ -328,5 +328,335 @@ window.SUNLIGHT_HONEY_LOCALES = {
         "Es gibt keine universell festgelegte Zahl. Honig lässt sich nach überwiegender Blütenherkunft, Nektar- oder Honigtauherkunft, Region und Verarbeitung oder Konsistenz einteilen. Hunderte florale und regionale Bezeichnungen sind gebräuchlich. Ein Honig kann mehreren Kategorien angehören."
       ]
     }
+  },
+  "fr": {
+    "ui": [
+      "Miel",
+      "Découvrez les variétés de miel, les abeilles, les textures et une consommation sûre.",
+      "Ne donnez jamais de miel aux enfants de moins de douze mois. Le miel contient des sucres libres : consommez-le avec modération.",
+      "Tous",
+      "Variétés",
+      "Texture",
+      "Nutrition et qualité",
+      "Abeilles",
+      "Télécharger l’image",
+      "Partager",
+      "Copier",
+      "Copié",
+      "Impossible de terminer l’action",
+      "Sources",
+      "Articles en anglais — traduction en cours.",
+      "← Conserves maison"
+    ],
+    "articles": {
+      "acacia": [
+        "Miel d’acacia",
+        "Il provient généralement du robinier faux-acacia (Robinia pseudoacacia), plutôt que des véritables acacias. Clair et délicat, il reste souvent liquide plus longtemps grâce à sa composition en sucres. Convient au thé, aux vinaigrettes et aux desserts légers."
+      ],
+      "linden": [
+        "Miel de tilleul",
+        "Les abeilles visitent les fleurs parfumées du tilleul (Tilia). Le miel varie du jaune pâle à l’ambré, avec un arôme végétal caractéristique. Son goût dépend de la région et de la saison. À déguster avec des boissons et du fromage frais."
+      ],
+      "buckwheat": [
+        "Miel de sarrasin",
+        "Issu des fleurs du sarrasin (Fagopyrum esculentum). Généralement foncé, avec un goût malté ou terreux prononcé. Il convient au pain d’épices, aux marinades et aux préparations à base de céréales complètes. La couleur seule ne prouve pas sa pureté."
+      ],
+      "sunflower": [
+        "Miel de tournesol",
+        "Les abeilles récoltent le nectar du tournesol (Helianthus annuus). Souvent doré lorsqu’il est frais, il peut cristalliser assez rapidement en une masse claire et ferme. C’est une évolution physique normale, non une preuve de falsification. À tartiner ou à incorporer au porridge."
+      ],
+      "rapeseed": [
+        "Miel de colza",
+        "Issu des fleurs de colza (Brassica napus). Généralement clair et doux, il cristallise souvent rapidement en raison de ses proportions de sucres. Le miel de colza à grains fins est particulièrement facile à tartiner."
+      ],
+      "clover": [
+        "Miel de trèfle",
+        "Les trèfles (Trifolium) fournissent un nectar au goût généralement floral et doux. La couleur et la vitesse de cristallisation dépendent des plantes visitées. Un miel polyvalent pour le yaourt et la pâtisserie."
+      ],
+      "lavender": [
+        "Miel de lavande",
+        "Issu principalement du nectar de lavande (Lavandula). Souvent parfumé, avec des notes florales et parfois herbacées. Il se distingue du miel auquel un arôme de lavande a été ajouté. À servir avec des fruits ou des fromages à pâte molle."
+      ],
+      "chestnut": [
+        "Miel de châtaignier",
+        "Le miel de châtaignier (Castanea sativa) est souvent ambré foncé, au goût intense et parfois amer. Il accompagne les fromages affinés. Le châtaignier ne doit pas être confondu avec le marronnier d’Inde."
+      ],
+      "heather": [
+        "Miel de bruyère",
+        "La callune (Calluna vulgaris) produit un miel aromatique caractéristique pouvant présenter une texture gélifiée. Cette texture diffère de la cristallisation ordinaire. Son goût prononcé accompagne bien le pain noir et le fromage."
+      ],
+      "manuka": [
+        "Miel de mānuka",
+        "Issu du Leptospermum scoparium en Nouvelle-Zélande, avec une production apparentée en Australie. Le taux de méthylglyoxal peut être mesuré ; les systèmes de certification diffèrent. Le miel de mānuka alimentaire ne remplace ni un traitement médical ni les produits stériles médicaux destinés aux plaies."
+      ],
+      "wildflower": [
+        "Miel toutes fleurs",
+        "Miel polyfloral issu du nectar de plusieurs espèces végétales. Sa couleur, son arôme et sa texture varient selon le paysage et la saison. Une appellation florale indique l’origine prédominante, pas nécessairement une plante exclusive."
+      ],
+      "honeydew": [
+        "Miel de miellat",
+        "Au lieu du seul nectar floral, les abeilles récoltent des sécrétions végétales sucrées ou les excrétions d’insectes phytophages. Le miel de miellat forestier est souvent foncé et moins floral. Il s’agit d’une catégorie reconnue, non d’un produit falsifié."
+      ],
+      "crystallization": [
+        "Miel liquide, épais et cristallisé",
+        "Le glucose forme naturellement des cristaux dans de nombreux miels. Les proportions de sucres, l’humidité, la température et les germes de cristallisation influencent la vitesse et la texture. Un miel solide peut être authentique. Pour le ramollir, utilisez un bain d’eau tiède, sans le surchauffer ni laisser entrer d’eau dans le pot."
+      ],
+      "cream": [
+        "Miel crémeux",
+        "Une cristallisation fine et contrôlée produit une texture lisse, facile à tartiner. Le miel crémeux pur ne contient pas nécessairement de crème ni de produits laitiers. Vérifiez les ingrédients, certains produits contenant des fruits ou des arômes ajoutés."
+      ],
+      "comb": [
+        "Miel en rayon",
+        "Le miel est vendu dans des rayons comestibles de cire d’abeille. Il se consomme directement ou en pressant les alvéoles ; la cire peut être mâchée puis rejetée. Comme tout miel, il ne doit pas être donné aux nourrissons de moins de douze mois."
+      ],
+      "nutrition": [
+        "Valeur nutritionnelle et bienfaits possibles",
+        "Le miel est composé principalement de sucres et d’eau, avec de petites quantités d’autres composés. Il apporte de l’énergie, mais fait partie des sucres libres et doit être consommé avec modération. Il peut apaiser la toux chez les personnes de plus d’un an ; il ne guérit pas les infections et ne remplace pas les traitements."
+      ],
+      "storage": [
+        "Conservation sûre et qualité",
+        "Conservez le miel dans un récipient alimentaire propre et hermétiquement fermé, au sec, à l’abri de la chaleur et du soleil direct. Utilisez une cuillère propre et sèche. Une mousse persistante, une odeur aigre ou une fermentation inhabituelle peuvent indiquer un excès d’humidité ou une altération. Les tests domestiques à l’eau ou à la flamme ne permettent pas d’établir l’authenticité de façon fiable."
+      ],
+      "safety": [
+        "Qui doit éviter le miel ?",
+        "Ne donnez jamais de miel, même cuit, aux enfants de moins de douze mois en raison du risque de botulisme infantile. Les personnes allergiques au miel doivent l’éviter. Les personnes diabétiques doivent tenir compte de sa teneur en glucides : ce n’est pas une alternative sans sucre."
+      ],
+      "bees": [
+        "Quelles abeilles produisent du miel ?",
+        "L’abeille mellifère occidentale (Apis mellifera) est largement élevée en agriculture. Parmi les abeilles mellifères asiatiques figurent Apis cerana, A. dorsata et A. florea. Les abeilles sans aiguillon stockent aussi du miel. Les ouvrières récoltent et transforment le nectar ; la reine pond les œufs et les faux-bourdons sont les mâles. Toutes les espèces ne produisent pas de miel récoltable."
+      ],
+      "nectar": [
+        "Du nectar au miel",
+        "Les butineuses transportent le nectar à la ruche. Les abeilles ajoutent des enzymes, transmettent le nectar entre ouvrières, le déposent dans les alvéoles de cire et réduisent son humidité par évaporation et ventilation. Le miel mûr peut être operculé de cire. La colonie l’utilise comme réserve énergétique."
+      ],
+      "pollination": [
+        "Pollinisation et danse des abeilles",
+        "En butinant, les abeilles mellifères transfèrent le pollen entre les fleurs et favorisent la reproduction de nombreuses plantes. La danse frétillante peut indiquer la direction et la distance d’une source de nourriture. Plantez diverses fleurs locales, évitez les pesticides inutiles et protégez les habitats des abeilles sauvages ainsi que les colonies élevées."
+      ],
+      "varieties": [
+        "Combien existe-t-il de types de miel ?",
+        "Il n’existe pas de nombre universel fixe. Le miel peut être classé selon son origine florale prédominante, son origine nectar ou miellat, sa région et sa transformation ou sa texture. Des centaines d’appellations florales et régionales sont utilisées. Un même miel peut appartenir à plusieurs catégories."
+      ]
+    }
+  },
+  "es": {
+    "ui": [
+      "Miel",
+      "Descubre las variedades de miel, las abejas, las texturas y el consumo seguro.",
+      "No des miel a menores de doce meses. La miel contiene azúcares libres: consúmela con moderación.",
+      "Todos",
+      "Variedades",
+      "Textura",
+      "Nutrición y calidad",
+      "Abejas",
+      "Descargar imagen",
+      "Compartir",
+      "Copiar",
+      "Copiado",
+      "No se pudo completar la acción",
+      "Fuentes",
+      "Artículos en inglés — traducción en curso.",
+      "← Conservas caseras"
+    ],
+    "articles": {
+      "acacia": [
+        "Miel de acacia",
+        "Suele proceder de la falsa acacia (Robinia pseudoacacia), no de las verdaderas acacias. Clara y delicada, suele permanecer líquida más tiempo por su composición de azúcares. Adecuada para té, aliños y postres suaves."
+      ],
+      "linden": [
+        "Miel de tilo",
+        "Las abejas visitan las flores aromáticas del tilo (Tilia). La miel puede variar del amarillo pálido al ámbar, con un característico aroma herbal. El sabor depende de la región y la temporada. Combina con bebidas y queso fresco."
+      ],
+      "buckwheat": [
+        "Miel de trigo sarraceno",
+        "Procede de las flores del trigo sarraceno (Fagopyrum esculentum). Suele ser oscura, con un intenso sabor a malta o terroso. Combina con pan de especias, marinados y repostería integral. El color por sí solo no demuestra su pureza."
+      ],
+      "sunflower": [
+        "Miel de girasol",
+        "Las abejas recogen néctar de Helianthus annuus. A menudo dorada cuando está fresca, puede cristalizar con relativa rapidez hasta formar una masa clara y firme. Es un cambio físico normal, no una prueba de adulteración. Se puede untar en pan o añadir a las gachas."
+      ],
+      "rapeseed": [
+        "Miel de colza",
+        "Procede de las flores de colza (Brassica napus). Generalmente clara y suave, cristaliza a menudo con rapidez por su proporción de azúcares. La miel de colza de cristal fino resulta especialmente fácil de untar."
+      ],
+      "clover": [
+        "Miel de trébol",
+        "Las especies de trébol (Trifolium) aportan néctar de sabor generalmente floral y suave. El color y la velocidad de cristalización dependen de la mezcla de plantas visitadas. Una miel versátil para yogur y repostería."
+      ],
+      "lavender": [
+        "Miel de lavanda",
+        "Procede principalmente del néctar de lavanda (Lavandula). Suele ser aromática, con notas florales y a veces herbales. Es distinta de la miel con aroma de lavanda añadido. Sírvela con fruta o quesos blandos."
+      ],
+      "chestnut": [
+        "Miel de castaño",
+        "La miel de castaño comestible (Castanea sativa) suele tener un color ámbar oscuro y un sabor intenso, a veces amargo. Combina con quesos curados. No debe confundirse esta planta con el castaño de Indias."
+      ],
+      "heather": [
+        "Miel de brezo",
+        "El brezo común (Calluna vulgaris) produce una miel aromática característica que puede tener textura gelatinosa. Esta textura difiere de la cristalización habitual. Su sabor intenso combina con pan oscuro y queso."
+      ],
+      "manuka": [
+        "Miel de mānuka",
+        "Procede de Leptospermum scoparium en Nueva Zelanda, con producción relacionada en Australia. Se puede medir el contenido de metilglioxal; los sistemas de certificación difieren. La miel alimentaria de mānuka no sustituye los tratamientos médicos ni los productos médicos estériles para heridas."
+      ],
+      "wildflower": [
+        "Miel de flores silvestres",
+        "Miel multifloral elaborada con néctar de varias especies vegetales. Su color, aroma y textura varían según el paisaje y la estación. Una denominación floral indica el origen predominante, no necesariamente una única planta."
+      ],
+      "honeydew": [
+        "Miel de mielada",
+        "Las abejas recogen secreciones azucaradas de plantas o excreciones de insectos que se alimentan de ellas, y no solo néctar floral. La miel de mielada forestal suele ser oscura y menos floral. Es una categoría reconocida, no un producto falso."
+      ],
+      "crystallization": [
+        "Miel líquida, espesa y cristalizada",
+        "La glucosa forma cristales de manera natural en muchas mieles. La proporción de azúcares, la humedad, la temperatura y los núcleos de cristalización influyen en la velocidad y la textura. La miel sólida puede ser auténtica. Para ablandarla, utiliza un baño de agua templada, evitando el sobrecalentamiento y que entre agua en el tarro."
+      ],
+      "cream": [
+        "Miel cremosa",
+        "La cristalización fina controlada crea una textura suave y fácil de untar. La miel cremosa pura no tiene por qué contener nata ni lácteos. Comprueba los ingredientes, ya que algunos productos contienen frutas o aromas añadidos."
+      ],
+      "comb": [
+        "Miel en panal",
+        "Se vende dentro del panal comestible de cera de abeja. Se puede comer directamente o exprimir de las celdas; la cera se puede masticar y desechar. Como cualquier miel, no debe darse a menores de doce meses."
+      ],
+      "nutrition": [
+        "Valor nutricional y posibles beneficios",
+        "La miel se compone principalmente de azúcares y agua, con pequeñas cantidades de otros compuestos. Aporta energía, pero es un azúcar libre y debe consumirse con moderación. Puede aliviar la tos en mayores de un año; no cura infecciones ni sustituye el tratamiento."
+      ],
+      "storage": [
+        "Conservación segura y calidad",
+        "Guarda la miel en un recipiente alimentario limpio y bien cerrado, en un lugar seco, lejos del calor y de la luz solar directa. Utiliza una cuchara limpia y seca. La espuma persistente, el olor agrio o una fermentación inusual pueden indicar exceso de humedad o deterioro. Las pruebas caseras con agua o fuego no determinan de forma fiable su autenticidad."
+      ],
+      "safety": [
+        "¿Quién debe evitar la miel?",
+        "Nunca des miel, incluida la cocinada, a menores de doce meses por el riesgo de botulismo infantil. Las personas con alergia conocida a la miel deben evitarla. Quienes tienen diabetes deben tener en cuenta su contenido de carbohidratos: no es una alternativa sin azúcar."
+      ],
+      "bees": [
+        "¿Qué abejas producen miel?",
+        "La abeja melífera occidental (Apis mellifera) se cría ampliamente en la agricultura. Entre las abejas melíferas asiáticas están Apis cerana, A. dorsata y A. florea. Las abejas sin aguijón también almacenan miel. Las obreras recogen y procesan néctar; la reina pone huevos y los zánganos son machos. No todas las especies producen miel recolectable."
+      ],
+      "nectar": [
+        "Del néctar a la miel",
+        "Las recolectoras transportan néctar a la colmena. Las abejas añaden enzimas, transfieren el néctar entre obreras, lo depositan en celdas de cera y reducen su humedad mediante evaporación y ventilación. La miel madura puede sellarse con cera. La colonia la utiliza como reserva de energía."
+      ],
+      "pollination": [
+        "Polinización y danza de las abejas",
+        "Las abejas melíferas transfieren polen entre flores mientras buscan alimento, favoreciendo la reproducción de muchas plantas. La danza del meneo puede comunicar dirección y distancia de una fuente de alimento. Planta flores locales variadas, evita el uso innecesario de pesticidas y protege los hábitats de las abejas silvestres y las colonias gestionadas."
+      ],
+      "varieties": [
+        "¿Cuántos tipos de miel existen?",
+        "No existe un número universal fijo. La miel puede clasificarse por origen floral predominante, origen de néctar o mielada, región y procesamiento o textura. Se utilizan cientos de denominaciones florales y regionales. Una misma miel puede pertenecer a varias categorías."
+      ]
+    }
+  },
+  "it": {
+    "ui": [
+      "Miele",
+      "Scopri varietà di miele, api, consistenze e consumo sicuro.",
+      "Non dare miele ai bambini sotto i dodici mesi. Il miele contiene zuccheri liberi: consumalo con moderazione.",
+      "Tutti",
+      "Varietà",
+      "Consistenza",
+      "Nutrizione e qualità",
+      "Api",
+      "Scarica immagine",
+      "Condividi",
+      "Copia",
+      "Copiato",
+      "Impossibile completare l’azione",
+      "Fonti",
+      "Articoli in inglese — traduzione in corso.",
+      "← Conserve fatte in casa"
+    ],
+    "articles": {
+      "acacia": [
+        "Miele di acacia",
+        "Proviene solitamente dalla robinia (Robinia pseudoacacia), non dalle vere acacie. Chiaro e delicato, spesso rimane liquido più a lungo grazie alla composizione degli zuccheri. Adatto a tè, condimenti e dessert delicati."
+      ],
+      "linden": [
+        "Miele di tiglio",
+        "Le api visitano i fiori profumati del tiglio (Tilia). Il miele può variare dal giallo pallido all’ambrato, con un caratteristico aroma erbaceo. Il gusto dipende dalla regione e dalla stagione. Da gustare con bevande e formaggi freschi."
+      ],
+      "buckwheat": [
+        "Miele di grano saraceno",
+        "Proviene dai fiori del grano saraceno (Fagopyrum esculentum). Generalmente scuro, con un intenso sapore maltato o terroso. Adatto a pan di zenzero, marinature e prodotti da forno integrali. Il solo colore non dimostra la purezza."
+      ],
+      "sunflower": [
+        "Miele di girasole",
+        "Le api raccolgono il nettare del girasole (Helianthus annuus). Spesso dorato quando fresco, può cristallizzare abbastanza rapidamente formando una massa chiara e compatta. È un normale cambiamento fisico, non una prova di adulterazione. Da spalmare sul pane o aggiungere al porridge."
+      ],
+      "rapeseed": [
+        "Miele di colza",
+        "Proviene dai fiori della colza (Brassica napus). Generalmente chiaro e delicato, spesso cristallizza rapidamente per il rapporto tra gli zuccheri. Il miele di colza a cristalli fini è particolarmente comodo da spalmare."
+      ],
+      "clover": [
+        "Miele di trifoglio",
+        "Le specie di trifoglio (Trifolium) offrono nettare dal sapore generalmente floreale e delicato. Il colore e la velocità di cristallizzazione dipendono dalle piante visitate. Un miele versatile per yogurt e prodotti da forno."
+      ],
+      "lavender": [
+        "Miele di lavanda",
+        "Deriva prevalentemente dal nettare della lavanda (Lavandula). Spesso aromatico, con note floreali e talvolta erbacee. È diverso dal miele con aroma di lavanda aggiunto. Servire con frutta o formaggi morbidi."
+      ],
+      "chestnut": [
+        "Miele di castagno",
+        "Il miele di castagno (Castanea sativa) tende ad avere colore ambrato scuro e un gusto intenso, talvolta amaro. Si abbina ai formaggi stagionati. Il castagno non va confuso con l’ippocastano."
+      ],
+      "heather": [
+        "Miele di erica",
+        "Il brugo (Calluna vulgaris) produce un miele aromatico caratteristico che può avere una consistenza gelatinosa. Tale consistenza è diversa dalla normale cristallizzazione. Il sapore intenso si abbina al pane scuro e al formaggio."
+      ],
+      "manuka": [
+        "Miele di mānuka",
+        "Proviene da Leptospermum scoparium in Nuova Zelanda, con produzioni correlate in Australia. Il contenuto di metilgliossale è misurabile; i sistemi di certificazione differiscono. Il miele alimentare di mānuka non sostituisce cure mediche né prodotti sterili di grado medico per le ferite."
+      ],
+      "wildflower": [
+        "Miele millefiori",
+        "Miele ottenuto dal nettare di diverse specie vegetali. Colore, aroma e consistenza cambiano con il paesaggio e la stagione. Una denominazione floreale indica l’origine prevalente, non necessariamente una sola pianta esclusiva."
+      ],
+      "honeydew": [
+        "Miele di melata",
+        "Le api raccolgono secrezioni zuccherine delle piante o escrezioni degli insetti che se ne nutrono, non soltanto nettare floreale. Il miele di melata di bosco è spesso scuro e meno floreale. È una categoria riconosciuta, non un prodotto contraffatto."
+      ],
+      "crystallization": [
+        "Miele liquido, denso e cristallizzato",
+        "Il glucosio forma naturalmente cristalli in molti mieli. Rapporto tra zuccheri, umidità, temperatura e nuclei di cristallizzazione influenzano velocità e consistenza. Il miele solido può essere autentico. Per ammorbidirlo, usare un delicato bagnomaria tiepido, evitando il surriscaldamento e l’ingresso di acqua nel barattolo."
+      ],
+      "cream": [
+        "Miele cremoso",
+        "La cristallizzazione fine controllata produce una consistenza liscia e spalmabile. Il miele cremoso puro non deve necessariamente contenere panna o latticini. Controllare gli ingredienti: alcuni prodotti contengono frutta o aromi aggiunti."
+      ],
+      "comb": [
+        "Miele in favo",
+        "Il miele viene venduto all’interno del favo commestibile di cera d’api. Si può mangiare direttamente o spremere dalle celle; la cera può essere masticata e poi scartata. Come ogni miele, non va dato ai bambini sotto i dodici mesi."
+      ],
+      "nutrition": [
+        "Valore nutrizionale e possibili benefici",
+        "Il miele è composto principalmente da zuccheri e acqua, con piccole quantità di altre sostanze. Fornisce energia, ma rientra negli zuccheri liberi e va consumato con moderazione. Può alleviare la tosse nelle persone sopra un anno di età; non cura le infezioni né sostituisce le terapie."
+      ],
+      "storage": [
+        "Conservazione sicura e qualità",
+        "Conservare il miele in un contenitore alimentare pulito, ben chiuso, in un luogo asciutto, lontano dal calore e dal sole diretto. Usare un cucchiaio pulito e asciutto. Schiuma persistente, odore acido o fermentazione insolita possono indicare eccesso di umidità o deterioramento. I test domestici con acqua o fiamma non accertano in modo affidabile l’autenticità."
+      ],
+      "safety": [
+        "Chi dovrebbe evitare il miele?",
+        "Non dare mai miele, nemmeno cotto, ai bambini sotto i dodici mesi per il rischio di botulismo infantile. Chi ha un’allergia nota al miele deve evitarlo. Chi gestisce il diabete deve considerare il contenuto di carboidrati: il miele non è un’alternativa senza zuccheri."
+      ],
+      "bees": [
+        "Quali api producono miele?",
+        "L’ape mellifera occidentale (Apis mellifera) è ampiamente allevata in agricoltura. Le api mellifere asiatiche comprendono Apis cerana, A. dorsata e A. florea. Anche le api senza pungiglione immagazzinano miele. Le operaie raccolgono e trasformano il nettare; la regina depone le uova e i fuchi sono maschi. Non tutte le specie producono miele raccoglibile."
+      ],
+      "nectar": [
+        "Dal nettare al miele",
+        "Le bottinatrici trasportano il nettare nell’alveare. Le api aggiungono enzimi, trasferiscono il nettare tra operaie, lo depositano nelle celle di cera e ne riducono l’umidità tramite evaporazione e ventilazione. Il miele maturo può essere sigillato con cera. La colonia lo usa come riserva energetica."
+      ],
+      "pollination": [
+        "Impollinazione e danza delle api",
+        "Le api mellifere trasferiscono polline tra i fiori durante il bottinamento, favorendo la riproduzione di molte piante. La danza dell’addome può comunicare direzione e distanza del cibo. Piantare fiori locali diversi, evitare l’uso non necessario di pesticidi e proteggere gli habitat delle api selvatiche e le colonie allevate."
+      ],
+      "varieties": [
+        "Quanti tipi di miele esistono?",
+        "Non esiste un numero universale fisso. Il miele può essere classificato per origine floreale predominante, origine da nettare o melata, regione e lavorazione o consistenza. Si usano centinaia di denominazioni floreali e regionali. Uno stesso miele può appartenere a più categorie."
+      ]
+    }
   }
 };
