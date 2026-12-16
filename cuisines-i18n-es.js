@@ -1,4 +1,4 @@
-/* Partial translation: 200/1000. Not enabled until complete. */
+/* Partial translation: 300/1000. Not enabled until complete. */
 window.SUNLIGHT_CUISINES_ES={
   "labels": [
     "Cocinas del mundo",
@@ -1212,6 +1212,606 @@ window.SUNLIGHT_CUISINES_ES={
       "name": "Plăcinte de queso",
       "ingredients": "harina, agua, aceite, requesón, eneldo",
       "preparation": "Amasar hasta obtener una masa blanda, dejar reposar, estirar fina, rellenar con requesón y eneldo, doblar y cocinar en sartén hasta que la masa esté completamente hecha."
+    },
+    "200": {
+      "source": "MD:Zeamă",
+      "name": "Zeamă – sopa moldava de pollo",
+      "ingredients": "pollo, fideos, zanahoria, cebolla, levístico, caldo agrio de salvado",
+      "preparation": "Cocinar pollo y verduras hasta que la carne alcance 74 °C, añadir fideos y caldo agrio de salvado de calidad alimentaria, cocer hasta que los fideos estén tiernos y añadir levístico."
+    },
+    "201": {
+      "source": "MD:Ghiveci",
+      "name": "Ghiveci – guiso de verduras",
+      "ingredients": "berenjena, calabacín, tomates, pimiento, cebolla, aceite",
+      "preparation": "Sofreír cebolla y verduras cortadas, añadir tomates y guisar tapado hasta que estén tiernas."
+    },
+    "202": {
+      "source": "MD:Sarmale",
+      "name": "Sarmale – rollos de col rellenos",
+      "ingredients": "hojas de col, carne picada, arroz, cebolla, tomates",
+      "preparation": "Envolver arroz cocido y carne picada de cerdo o ternera en hojas de col ablandadas y guisar en salsa de tomate hasta alcanzar 71 °C en el centro."
+    },
+    "203": {
+      "source": "GE:Imeretian khachapuri",
+      "name": "Jachapuri imeretiano",
+      "ingredients": "harina, levadura de panadería, agua, queso de Imericia",
+      "preparation": "Preparar la masa fermentada y dejar levar, encerrar queso rallado en una porción redonda y plana y hornear a 200 °C hasta que esté dorada y completamente cocida."
+    },
+    "204": {
+      "source": "GE:Khinkali",
+      "name": "Khinkali – raviolis georgianos",
+      "ingredients": "harina, agua, carne picada de ternera y cerdo, cebolla, pimienta",
+      "preparation": "Amasar una masa firme, rellenar discos con carne sazonada y agua, cerrar formando pliegues y hervir hasta que la carne alcance 71 °C en el centro."
+    },
+    "205": {
+      "source": "GE:Pkhali with spinach",
+      "name": "Pkhali de espinacas",
+      "ingredients": "espinacas, nueces, ajo, cilantro, vinagre",
+      "preparation": "Escaldar las espinacas lavadas, escurrir y picar, mezclar con nueces molidas, ajo y especias; refrigerar rápidamente."
+    },
+    "206": {
+      "source": "GE:Chakhokhbili",
+      "name": "Chakhokhbili – pollo guisado georgiano",
+      "ingredients": "pollo, tomates, cebolla, ajo, cilantro",
+      "preparation": "Dorar el pollo, añadir cebolla y tomates y cocinar hasta alcanzar 74 °C en el centro; aderezar con ajo y hierbas."
+    },
+    "207": {
+      "source": "AM:Ghapama",
+      "name": "Ghapama – calabaza rellena",
+      "ingredients": "calabaza, arroz, albaricoques secos, pasas, mantequilla",
+      "preparation": "Vaciar la calabaza, rellenar con arroz cocido, fruta seca y mantequilla y hornear a 180 °C hasta que la calabaza esté tierna."
+    },
+    "208": {
+      "source": "AM:Spas",
+      "name": "Spas – sopa armenia de yogur",
+      "ingredients": "yogur natural, granos de trigo, huevo, harina, menta",
+      "preparation": "Cocer el trigo hasta que esté tierno, batir yogur con huevo y harina, calentar removiendo y mezclar con el trigo; cocinar completamente la mezcla de huevo."
+    },
+    "209": {
+      "source": "AM:Harissa",
+      "name": "Harissa armenia – gachas de trigo con pollo",
+      "ingredients": "granos de trigo, pollo, agua, mantequilla",
+      "preparation": "Cocinar trigo y pollo hasta que el trigo esté muy tierno y el pollo alcance 74 °C; retirar los huesos, desmenuzar la carne e incorporar a las gachas."
+    },
+    "210": {
+      "source": "AM:Jingalov hats",
+      "name": "Jingalov hats – pan relleno de hierbas",
+      "ingredients": "harina, agua, espinacas, perejil, eneldo, aceite",
+      "preparation": "Formar discos finos de masa, rellenar con hojas comestibles lavadas y picadas y aceite, cerrar y cocinar en una plancha hasta que la masa y las verduras estén hechas."
+    },
+    "211": {
+      "source": "PL:Bigos",
+      "name": "Bigos – guiso polaco de col",
+      "ingredients": "chucrut, col, cerdo, embutido, setas",
+      "preparation": "Guisar la col con cerdo dorado, embutido cocido y setas comestibles cultivadas hasta que la carne esté bien cocinada y tierna."
+    },
+    "212": {
+      "source": "PL:Placki ziemniaczane",
+      "name": "Placki ziemniaczane – tortitas de patata",
+      "ingredients": "patatas, cebolla, huevo, harina, aceite",
+      "preparation": "Mezclar patatas y cebolla ralladas con huevo y harina y cocinar completamente tortitas finas por ambos lados."
+    },
+    "213": {
+      "source": "PL:Mizeria",
+      "name": "Mizeria – ensalada de pepino",
+      "ingredients": "pepino, crema agria, eneldo, limón",
+      "preparation": "Lavar y cortar el pepino en rodajas finas, mezclar con crema agria pasteurizada, eneldo y limón; servir frío."
+    },
+    "214": {
+      "source": "PL:Kopytka",
+      "name": "Kopytka – ñoquis polacos",
+      "ingredients": "patatas cocidas, harina, huevo, mantequilla",
+      "preparation": "Aplastar las patatas, amasar con harina y huevo, cortar pequeñas porciones y hervir hasta que estén completamente cocidas; servir con mantequilla."
+    },
+    "215": {
+      "source": "RO:Mămăligă cu brânză",
+      "name": "Mămăligă cu brânză – polenta con queso",
+      "ingredients": "sémola de maíz, agua, queso, crema agria",
+      "preparation": "Cocer la sémola según las instrucciones del envase hasta que espese y servir caliente con queso pasteurizado y crema agria."
+    },
+    "216": {
+      "source": "RO:Ciorbă de legume",
+      "name": "Ciorbă de legume – sopa rumana de verduras",
+      "ingredients": "zanahoria, apio, patata, tomates, cebolla, limón",
+      "preparation": "Cocer las verduras cortadas hasta que estén tiernas, añadir tomate y limón al gusto y servir caliente."
+    },
+    "217": {
+      "source": "RO:Papanași",
+      "name": "Papanași – rosquillas de requesón",
+      "ingredients": "requesón, huevo, harina, levadura química, crema agria, mermelada",
+      "preparation": "Mezclar requesón, huevo, harina y levadura, formar pequeños aros y freír hasta que estén hechos por dentro; servir con crema agria y mermelada."
+    },
+    "218": {
+      "source": "RO:Fasole bătută",
+      "name": "Fasole bătută – puré de alubias",
+      "ingredients": "alubias blancas cocidas, ajo, cebolla, aceite, pimentón",
+      "preparation": "Triturar las alubias completamente cocidas con ajo y aceite, decorar con cebolla pochada y pimentón."
+    },
+    "219": {
+      "source": "IT:Risotto ai funghi",
+      "name": "Risotto de setas",
+      "ingredients": "arroz arborio, setas cultivadas, cebolla, caldo, parmesano",
+      "preparation": "Sofreír setas y cebolla, incorporar arroz y añadir caldo caliente poco a poco hasta que el arroz esté cocido, terminar con parmesano."
+    },
+    "220": {
+      "source": "IT:Minestrone",
+      "name": "Minestrone",
+      "ingredients": "zanahoria, apio, tomates, calabacín, alubias cocidas, pasta",
+      "preparation": "Cocinar las verduras en caldo, añadir alubias cocidas y pasta y cocer hasta que estén tiernas."
+    },
+    "221": {
+      "source": "IT:Caprese",
+      "name": "Ensalada caprese",
+      "ingredients": "tomates, mozzarella pasteurizada, albahaca, aceite de oliva",
+      "preparation": "Lavar tomates y albahaca, cortar tomates y mozzarella en rodajas, disponer y rociar con aceite; servir recién preparada."
+    },
+    "222": {
+      "source": "IT:Focaccia",
+      "name": "Focaccia",
+      "ingredients": "harina, levadura de panadería, agua, aceite de oliva, romero, sal",
+      "preparation": "Preparar la masa, dejar levar, extender en un molde aceitado, hacer hendiduras y sazonar con romero; hornear a 220 °C hasta que esté completamente cocida."
+    },
+    "223": {
+      "source": "FR:Quiche Lorraine",
+      "name": "Quiche Lorraine",
+      "ingredients": "masa quebrada, huevos, nata, tocino",
+      "preparation": "Forrar un molde con masa, añadir tocino cocinado y huevos batidos con nata, hornear a 180 °C hasta que el relleno alcance 71 °C."
+    },
+    "224": {
+      "source": "FR:Gratin dauphinois",
+      "name": "Gratin dauphinois – patatas gratinadas",
+      "ingredients": "patatas, nata, ajo, nuez moscada",
+      "preparation": "Disponer capas de patata en rodajas finas con nata, ajo y nuez moscada y hornear a 170 °C hasta que las patatas estén tiernas."
+    },
+    "225": {
+      "source": "FR:Crêpes",
+      "name": "Crepes",
+      "ingredients": "harina, leche, huevos, mantequilla",
+      "preparation": "Batir la masa, dejar reposar brevemente en el frigorífico y cocinar crepes finas por ambos lados hasta que cuajen."
+    },
+    "226": {
+      "source": "FR:Salade niçoise",
+      "name": "Ensalada nizarda",
+      "ingredients": "tomates, aceitunas, atún en conserva, huevos duros, aceite de oliva",
+      "preparation": "Disponer tomates lavados, aceitunas, atún escurrido y huevos completamente cocidos, aderezar con aceite y servir inmediatamente."
+    },
+    "227": {
+      "source": "ES:Tortilla española",
+      "name": "Tortilla española",
+      "ingredients": "patatas, huevos, cebolla, aceite de oliva",
+      "preparation": "Cocinar patatas en rodajas y cebolla en aceite hasta que estén tiernas, mezclar con huevos batidos y cocinar por ambos lados hasta alcanzar 71 °C en el centro."
+    },
+    "228": {
+      "source": "ES:Patatas bravas",
+      "name": "Patatas bravas",
+      "ingredients": "patatas, tomates, ajo, pimentón ahumado, aceite de oliva",
+      "preparation": "Asar los dados de patata hasta que estén tiernos y crujientes; cocinar tomate, ajo y pimentón hasta formar una salsa y servir juntos."
+    },
+    "229": {
+      "source": "ES:Pisto manchego",
+      "name": "Pisto manchego",
+      "ingredients": "calabacín, pimientos, tomates, cebolla, aceite de oliva",
+      "preparation": "Sofreír cebolla y pimientos, añadir calabacín y tomates y guisar hasta que estén tiernos y la mezcla espese."
+    },
+    "230": {
+      "source": "ES:Arroz con leche",
+      "name": "Arroz con leche",
+      "ingredients": "arroz, leche, azúcar, canela, piel de limón",
+      "preparation": "Cocer el arroz en leche con canela y piel de limón hasta que esté tierno, endulzar al gusto, servir caliente o refrigerar rápidamente."
+    },
+    "231": {
+      "source": "DE:Spätzle",
+      "name": "Spätzle – pasta alemana",
+      "ingredients": "harina, huevos, agua, sal, mantequilla",
+      "preparation": "Preparar una masa espesa, pasar por una prensa para spätzle sobre agua hirviendo, cocer completamente y mezclar con mantequilla."
+    },
+    "232": {
+      "source": "DE:Rotkohl",
+      "name": "Rotkohl – lombarda guisada",
+      "ingredients": "col lombarda, manzana, cebolla, vinagre, aceite",
+      "preparation": "Sofreír cebolla, añadir col cortada, manzana y vinagre y guisar tapado con poca agua hasta que esté tierna."
+    },
+    "233": {
+      "source": "DE:Kartoffelpuffer",
+      "name": "Kartoffelpuffer – tortitas alemanas de patata",
+      "ingredients": "patatas, huevo, cebolla, harina, aceite",
+      "preparation": "Mezclar patatas ralladas con huevo, cebolla y harina y cocinar completamente tortitas finas por ambos lados."
+    },
+    "234": {
+      "source": "DE:Apfelstrudel",
+      "name": "Apfelstrudel – estrudel de manzana",
+      "ingredients": "masa de estrudel, manzanas, pasas, canela, pan rallado",
+      "preparation": "Rellenar la masa fina con manzana en rodajas, pasas, canela y pan rallado, enrollar y hornear a 190 °C hasta que la masa esté cocida."
+    },
+    "235": {
+      "source": "GR:Fasolada",
+      "name": "Fasolada – sopa griega de alubias",
+      "ingredients": "alubias blancas cocidas, zanahoria, apio, tomates, aceite de oliva",
+      "preparation": "Cocer las verduras con tomates hasta que estén tiernas, añadir alubias cocidas y aceite y calentar bien."
+    },
+    "236": {
+      "source": "GR:Spanakopita",
+      "name": "Spanakopita – pastel griego de espinacas",
+      "ingredients": "masa filo, espinacas, feta, huevo, aceite de oliva",
+      "preparation": "Cocinar las espinacas lavadas hasta que reduzcan, escurrir y mezclar con feta y huevo, disponer entre hojas de masa filo aceitadas y hornear a 180 °C hasta que el relleno alcance 71 °C."
+    },
+    "237": {
+      "source": "GR:Tzatziki",
+      "name": "Tzatziki",
+      "ingredients": "yogur griego, pepino, ajo, eneldo, aceite de oliva",
+      "preparation": "Rallar el pepino lavado, exprimir el líquido y mezclar con yogur, ajo, eneldo y aceite; conservar refrigerado."
+    },
+    "238": {
+      "source": "GR:Gigantes plaki",
+      "name": "Gigantes plaki – judiones al horno",
+      "ingredients": "judiones cocidos, tomates, cebolla, zanahoria, aceite de oliva",
+      "preparation": "Cocinar las verduras hasta obtener una salsa de tomate, mezclar con judiones completamente cocidos y hornear hasta que burbujee."
+    },
+    "239": {
+      "source": "TR:Menemen",
+      "name": "Menemen – huevos turcos con tomate",
+      "ingredients": "huevos, tomates, pimientos verdes, aceite",
+      "preparation": "Sofreír pimientos, añadir tomates picados y cocinar; incorporar los huevos y dejar que cuajen completamente."
+    },
+    "240": {
+      "source": "TR:Kısır",
+      "name": "Kısır – ensalada turca de bulgur",
+      "ingredients": "bulgur fino, concentrado de tomate, perejil, limón, aceite de oliva",
+      "preparation": "Preparar el bulgur según el envase, refrigerar rápidamente y mezclar con concentrado de tomate, hierbas lavadas, limón y aceite."
+    },
+    "241": {
+      "source": "TR:İmam bayıldı",
+      "name": "İmam bayıldı – berenjenas rellenas",
+      "ingredients": "berenjenas, cebolla, tomates, ajo, aceite de oliva",
+      "preparation": "Ablandar las berenjenas en el horno, rellenar con cebolla, ajo y tomates sofritos y hornear hasta que estén tiernas."
+    },
+    "242": {
+      "source": "TR:Cacık",
+      "name": "Cacık – yogur con pepino",
+      "ingredients": "yogur, pepino, ajo, menta, agua",
+      "preparation": "Mezclar pepino lavado y cortado con yogur, ajo y menta, diluir con agua potable y refrigerar."
+    },
+    "243": {
+      "source": "IN:Aloo gobi",
+      "name": "Aloo gobi – patatas con coliflor",
+      "ingredients": "patatas, coliflor, tomates, cúrcuma, comino",
+      "preparation": "Sofreír las especias, añadir verduras y un poco de agua, tapar y cocinar hasta que las patatas y la coliflor estén tiernas."
+    },
+    "244": {
+      "source": "IN:Palak paneer",
+      "name": "Palak paneer – espinacas con queso",
+      "ingredients": "espinacas, paneer, cebolla, jengibre, comino",
+      "preparation": "Cocinar y triturar las espinacas lavadas, sofreír cebolla, jengibre y comino, mezclar con espinacas y paneer pasteurizado y calentar bien."
+    },
+    "245": {
+      "source": "IN:Jeera rice",
+      "name": "Arroz jeera",
+      "ingredients": "arroz basmati, semillas de comino, ghee, agua",
+      "preparation": "Tostar el comino en ghee, añadir arroz enjuagado y agua y cocer hasta que esté tierno."
+    },
+    "246": {
+      "source": "IN:Moong dal chilla",
+      "name": "Moong dal chilla – tortitas de judías mungo",
+      "ingredients": "judías mungo peladas y partidas, jengibre, comino, agua, aceite",
+      "preparation": "Remojar las judías en el frigorífico, escurrir y triturar con especias y agua; cocinar completamente tortitas finas por ambos lados."
+    },
+    "247": {
+      "source": "JP:Onigiri",
+      "name": "Onigiri",
+      "ingredients": "arroz de grano corto recién cocido, nori, atún en conserva",
+      "preparation": "Formar el arroz templado alrededor del atún escurrido con utensilios limpios, envolver con nori y servir pronto; refrigerar las sobras."
+    },
+    "248": {
+      "source": "JP:Tamagoyaki",
+      "name": "Tamagoyaki – tortilla japonesa enrollada",
+      "ingredients": "huevos, dashi, azúcar, salsa de soja, aceite",
+      "preparation": "Batir los huevos con los condimentos, cocinar capas finas en una sartén y enrollarlas sucesivamente; cocinar completamente la tortilla."
+    },
+    "249": {
+      "source": "JP:Yaki udon",
+      "name": "Yaki udon",
+      "ingredients": "fideos udon, col, zanahoria, cebolla, salsa de soja",
+      "preparation": "Preparar los fideos según las instrucciones, saltear las verduras hasta que estén tiernas, añadir fideos y salsa de soja y calentar bien."
+    },
+    "250": {
+      "source": "JP:Oyakodon",
+      "name": "Oyakodon – arroz con pollo y huevo",
+      "ingredients": "pollo, huevos, cebolla, dashi, salsa de soja, arroz",
+      "preparation": "Cocinar pollo y cebolla en dashi sazonado hasta que el pollo alcance 74 °C en el centro; añadir huevos y dejar cuajar, servir sobre arroz."
+    },
+    "251": {
+      "source": "KR:Japchae",
+      "name": "Japchae – fideos coreanos",
+      "ingredients": "fideos de boniato, zanahoria, espinacas, setas, salsa de soja, aceite de sésamo",
+      "preparation": "Cocer los fideos, saltear por separado verduras y setas cultivadas y mezclar con salsa de soja y aceite de sésamo."
+    },
+    "252": {
+      "source": "KR:Pajeon",
+      "name": "Pajeon – tortita de cebolleta",
+      "ingredients": "harina, agua, huevo, cebolletas, aceite",
+      "preparation": "Mezclar la masa con las cebolletas lavadas y cocinar completamente una tortita fina por ambos lados."
+    },
+    "253": {
+      "source": "KR:Doenjang jjigae",
+      "name": "Doenjang jjigae – guiso de soja",
+      "ingredients": "pasta de soja, tofu, calabacín, cebolla, setas",
+      "preparation": "Disolver la pasta en agua, añadir verduras y setas cultivadas y cocer hasta que estén tiernas, añadir tofu y calentar bien."
+    },
+    "254": {
+      "source": "KR:Gyeran mari",
+      "name": "Gyeran mari – tortilla coreana enrollada",
+      "ingredients": "huevos, zanahoria, cebolletas, aceite",
+      "preparation": "Batir huevos con verduras finamente picadas, cocinar capas finas y enrollar hasta que el centro esté completamente cuajado."
+    },
+    "255": {
+      "source": "CN:Mapo tofu",
+      "name": "Mapo tofu",
+      "ingredients": "tofu, carne picada de cerdo, doubanjiang, pimienta de Sichuan, ajo",
+      "preparation": "Cocinar el cerdo picado hasta 71 °C, añadir ajo y pasta de judías, guisar suavemente el tofu en la salsa y sazonar."
+    },
+    "256": {
+      "source": "CN:Scallion pancakes",
+      "name": "Tortitas chinas de cebolleta",
+      "ingredients": "harina, agua, cebolletas, aceite, sal",
+      "preparation": "Amasar, estirar con aceite y cebolletas, enrollar en espiral y aplanar; cocinar completamente por ambos lados."
+    },
+    "257": {
+      "source": "CN:Hot and sour soup",
+      "name": "Sopa agripicante",
+      "ingredients": "tofu, setas cultivadas, caldo, vinagre, pimienta blanca, huevo",
+      "preparation": "Cocer setas y tofu en caldo, aderezar con vinagre y pimienta, verter huevo batido en hilo y dejar cuajar."
+    },
+    "258": {
+      "source": "CN:Egg fried rice",
+      "name": "Arroz frito con huevo",
+      "ingredients": "arroz cocido, huevos, cebolletas, aceite, salsa de soja",
+      "preparation": "Cocinar completamente los huevos, añadir arroz recién cocido o refrigerado de forma segura y cebolletas, saltear hasta que esté muy caliente y sazonar."
+    },
+    "259": {
+      "source": "MX:Chilaquiles rojos",
+      "name": "Chilaquiles rojos",
+      "ingredients": "tortillas de maíz, tomates, chile, cebolla, queso",
+      "preparation": "Tostar trozos de tortilla, cocinar tomate triturado, chile y cebolla hasta formar una salsa, mezclar y decorar con queso."
+    },
+    "260": {
+      "source": "MX:Frijoles de la olla",
+      "name": "Frijoles de la olla",
+      "ingredients": "frijoles pintos secos, cebolla, ajo, agua",
+      "preparation": "Remojar los frijoles en el frigorífico, desechar el agua del remojo, hervir vigorosamente en agua nueva durante al menos 30 minutos y después cocer hasta que estén completamente tiernos; añadir cebolla y ajo."
+    },
+    "261": {
+      "source": "MX:Quesadilla",
+      "name": "Quesadilla",
+      "ingredients": "tortillas, queso, setas cocinadas",
+      "preparation": "Rellenar la tortilla con queso y setas cultivadas cocinadas, doblar y calentar en una plancha hasta que el queso se funda."
+    },
+    "262": {
+      "source": "MX:Pico de gallo",
+      "name": "Pico de gallo",
+      "ingredients": "tomates, cebolla, chile, cilantro, lima",
+      "preparation": "Lavar los ingredientes, cortar en dados pequeños, mezclar con lima y servir recién preparado o conservar refrigerado."
+    },
+    "263": {
+      "source": "LB:Hummus",
+      "name": "Hummus",
+      "ingredients": "garbanzos cocidos, tahini, limón, ajo, aceite de oliva",
+      "preparation": "Triturar garbanzos cocidos con tahini, limón y ajo, añadir agua potable hasta obtener la consistencia deseada y terminar con aceite; refrigerar."
+    },
+    "264": {
+      "source": "LB:Baba ghanouj",
+      "name": "Baba ganush",
+      "ingredients": "berenjena, tahini, limón, ajo",
+      "preparation": "Asar la berenjena hasta que esté tierna, pelar y aplastar, mezclar con tahini, limón y ajo; refrigerar rápidamente."
+    },
+    "265": {
+      "source": "LB:Mujaddara",
+      "name": "Mujaddara – arroz con lentejas",
+      "ingredients": "lentejas, arroz, cebolla, comino, aceite",
+      "preparation": "Cocer lentejas y arroz hasta que estén tiernos, decorar con cebolla caramelizada y comino."
+    },
+    "266": {
+      "source": "LB:Batata harra",
+      "name": "Batata harra – patatas picantes",
+      "ingredients": "patatas, ajo, cilantro, chile, limón",
+      "preparation": "Asar las patatas en dados hasta que estén tiernas y doradas, mezclar con ajo, chile y cilantro brevemente sofritos y aderezar con limón."
+    },
+    "267": {
+      "source": "EG:Koshari",
+      "name": "Koshari",
+      "ingredients": "arroz, lentejas, pasta, garbanzos cocidos, tomates, cebolla",
+      "preparation": "Cocer arroz, lentejas y pasta por separado; mezclar con garbanzos calientes, salsa de tomate y cebolla frita."
+    },
+    "268": {
+      "source": "EG:Ta'ameya",
+      "name": "Ta'ameya – falafel egipcio",
+      "ingredients": "habas secas partidas, cebolla, perejil, cilantro, comino",
+      "preparation": "Remojar las habas en el frigorífico, escurrir y triturar con hierbas, formar pequeñas tortitas y freír hasta que estén completamente hechas por dentro. Evitar las habas en caso de déficit de G6PD."
+    },
+    "269": {
+      "source": "EG:Roz bel laban",
+      "name": "Roz bel laban – arroz con leche egipcio",
+      "ingredients": "arroz, leche, azúcar, vainilla",
+      "preparation": "Cocer el arroz en leche hasta que esté tierno, añadir azúcar y vainilla, servir caliente o refrigerar rápidamente."
+    },
+    "270": {
+      "source": "EG:Basbousa",
+      "name": "Basbousa – pastel de sémola",
+      "ingredients": "sémola, yogur, mantequilla, azúcar, almíbar de limón",
+      "preparation": "Mezclar sémola, yogur, mantequilla y azúcar, hornear a 180 °C hasta que esté firme y dorado y bañar con almíbar de limón."
+    },
+    "271": {
+      "source": "BR:Feijão tropeiro",
+      "name": "Feijão tropeiro",
+      "ingredients": "alubias cocidas, harina de mandioca tostada, tocino, huevos, cebolla",
+      "preparation": "Cocinar tocino y cebolla, dejar que los huevos cuajen completamente, añadir alubias cocidas y harina de mandioca tostada comercial y calentar bien."
+    },
+    "272": {
+      "source": "BR:Moqueca baiana",
+      "name": "Moqueca baiana – guiso brasileño de pescado",
+      "ingredients": "pescado, tomates, pimientos, cebolla, leche de coco, aceite de palma",
+      "preparation": "Cocer las verduras con leche de coco y aceite, añadir pescado y cocinar hasta alcanzar 63 °C en el centro."
+    },
+    "273": {
+      "source": "BR:Brigadeiro",
+      "name": "Brigadeiro",
+      "ingredients": "leche condensada azucarada, cacao, mantequilla, fideos de chocolate",
+      "preparation": "Cocinar leche condensada, cacao y mantequilla a fuego bajo removiendo hasta que espese, dejar enfriar de forma segura, formar bolas y rebozar en fideos de chocolate."
+    },
+    "274": {
+      "source": "BR:Farofa",
+      "name": "Farofa",
+      "ingredients": "harina de mandioca tostada comercial, mantequilla, cebolla",
+      "preparation": "Sofreír cebolla en mantequilla, incorporar harina de mandioca tostada lista para consumir y calentar hasta que desprenda aroma."
+    },
+    "275": {
+      "source": "PT:Bacalhau à Brás",
+      "name": "Bacalhau à Brás",
+      "ingredients": "bacalao salado, patatas, cebolla, huevos, aceitunas",
+      "preparation": "Desalar el bacalao en el frigorífico según el envase, cocinar completamente y desmenuzar. Mezclar con patatas fritas en tiras y cebolla, incorporar huevos y dejar cuajar."
+    },
+    "276": {
+      "source": "PT:Açorda alentejana",
+      "name": "Açorda alentejana",
+      "ingredients": "pan, ajo, cilantro, aceite de oliva, huevos, caldo",
+      "preparation": "Machacar ajo y cilantro lavado con aceite, verter caldo caliente sobre el pan y servir con huevos escalfados completamente cocidos."
+    },
+    "277": {
+      "source": "PT:Arroz doce",
+      "name": "Arroz doce – arroz con leche portugués",
+      "ingredients": "arroz, leche, azúcar, piel de limón, canela",
+      "preparation": "Cocer arroz con leche y piel de limón hasta que esté tierno, endulzar y espolvorear canela; refrigerar rápidamente si se guarda."
+    },
+    "278": {
+      "source": "PT:Peixinhos da horta",
+      "name": "Peixinhos da horta",
+      "ingredients": "judías verdes, harina, huevo, agua, aceite",
+      "preparation": "Cocer las judías hasta que estén tiernas, escurrir, pasar por la masa y freír hasta que estén crujientes y completamente cocidas."
+    },
+    "279": {
+      "source": "AT:Wiener Schnitzel",
+      "name": "Escalope vienés",
+      "ingredients": "escalope de ternera, harina, huevo, pan rallado, aceite",
+      "preparation": "Aplanar la carne, pasar por harina, huevo y pan rallado, freír hasta que esté dorada y alcance al menos 63 °C en el centro, dejar reposar tres minutos."
+    },
+    "280": {
+      "source": "AT:Marillenknödel",
+      "name": "Marillenknödel – bolas de masa con albaricoque",
+      "ingredients": "requesón, harina, huevo, albaricoques, pan rallado",
+      "preparation": "Preparar masa de requesón, envolver albaricoques deshuesados, cocer completamente y rebozar en pan rallado tostado."
+    },
+    "281": {
+      "source": "AT:Frittatensuppe",
+      "name": "Frittatensuppe – sopa de crepes",
+      "ingredients": "harina, leche, huevo, caldo, cebollino",
+      "preparation": "Cocinar completamente crepes finas, enrollar y cortar en tiras, cubrir con caldo caliente y añadir cebollino."
+    },
+    "282": {
+      "source": "AT:Erdäpfelgulasch",
+      "name": "Erdäpfelgulasch – gulash de patata",
+      "ingredients": "patatas, cebolla, pimentón, mejorana, caldo",
+      "preparation": "Pochar cebolla, añadir pimentón fuera del fuego, incorporar patatas y caldo, cocer hasta que estén tiernas y sazonar con mejorana."
+    },
+    "283": {
+      "source": "CH:Älplermagronen",
+      "name": "Älplermagronen – pasta alpina",
+      "ingredients": "pasta, patatas, nata, queso, cebolla",
+      "preparation": "Cocer pasta y patatas hasta que estén tiernas, escurrir, mezclar con nata caliente y queso y decorar con cebolla frita."
+    },
+    "284": {
+      "source": "CH:Bircher muesli",
+      "name": "Muesli Bircher",
+      "ingredients": "copos de avena, manzana, yogur, limón, frutos secos",
+      "preparation": "Remojar la avena en yogur en el frigorífico, añadir manzana lavada y rallada, limón y frutos secos antes de servir."
+    },
+    "285": {
+      "source": "CH:Zürcher Geschnetzeltes",
+      "name": "Zürcher Geschnetzeltes – tiras de ternera a la zuriquesa",
+      "ingredients": "tiras de ternera, setas cultivadas, cebolla, nata, caldo",
+      "preparation": "Sofreír ternera, cebolla y setas, añadir caldo y nata y guisar hasta que la carne esté bien cocinada y la salsa espese."
+    },
+    "286": {
+      "source": "CH:Zopf",
+      "name": "Zopf – pan trenzado suizo",
+      "ingredients": "harina, levadura de panadería, leche, mantequilla, huevo",
+      "preparation": "Amasar la masa enriquecida, dejar levar, trenzar, pincelar con huevo y hornear a 190 °C hasta que esté completamente cocida."
+    },
+    "287": {
+      "source": "CZ:Česnečka",
+      "name": "Česnečka – sopa checa de ajo",
+      "ingredients": "patatas, ajo, caldo, mejorana, pan",
+      "preparation": "Cocer las patatas en caldo hasta que estén tiernas, añadir ajo machacado y mejorana y servir con pan tostado."
+    },
+    "288": {
+      "source": "CZ:Ovocné knedlíky",
+      "name": "Ovocné knedlíky – bolas de masa con fruta",
+      "ingredients": "harina, requesón, huevo, ciruelas, mantequilla",
+      "preparation": "Preparar una masa blanda de requesón, envolver ciruelas deshuesadas, hervir hasta que estén completamente cocidas y servir con mantequilla."
+    },
+    "289": {
+      "source": "CZ:Kulajda",
+      "name": "Kulajda – sopa checa de setas",
+      "ingredients": "patatas, setas cultivadas, nata, eneldo, vinagre, huevo",
+      "preparation": "Cocer patatas y setas hasta que estén tiernas, añadir nata, eneldo y vinagre y servir con un huevo completamente cocinado."
+    },
+    "290": {
+      "source": "CZ:Houskové knedlíky",
+      "name": "Houskové knedlíky – bolas de masa de pan",
+      "ingredients": "harina, levadura de panadería, leche, huevo, dados de pan",
+      "preparation": "Amasar la masa con dados de pan, dejar levar, formar pequeños panes y cocer al vapor o en agua hasta que el centro esté completamente hecho."
+    },
+    "291": {
+      "source": "SK:Kapustnica",
+      "name": "Kapustnica – sopa eslovaca de chucrut",
+      "ingredients": "chucrut, embutido ahumado cocido, setas cultivadas, cebolla, pimentón",
+      "preparation": "Cocer chucrut con cebolla y setas hasta que estén tiernos, añadir embutido y pimentón y calentar bien."
+    },
+    "292": {
+      "source": "SK:Lokše",
+      "name": "Lokše – panes planos de patata",
+      "ingredients": "patatas cocidas, harina, sal, mantequilla",
+      "preparation": "Aplastar patatas, amasar con harina y sal, estirar panes finos, cocinar completamente en sartén seca y untar con mantequilla."
+    },
+    "293": {
+      "source": "SK:Šúľance",
+      "name": "Šúľance – pasta de patata con amapola",
+      "ingredients": "patatas cocidas, harina, huevo, semillas de amapola, mantequilla",
+      "preparation": "Preparar masa de patata con huevo y harina, formar pequeños cilindros, hervir hasta que estén hechos y mezclar con mantequilla y amapola alimentaria molida."
+    },
+    "294": {
+      "source": "SK:Zemiaková polievka",
+      "name": "Zemiaková polievka – sopa de patata",
+      "ingredients": "patatas, zanahoria, cebolla, ajo, mejorana",
+      "preparation": "Cocer patatas, zanahorias y cebolla cortadas hasta que estén tiernas y sazonar con ajo y mejorana."
+    },
+    "295": {
+      "source": "HU:Gulyás",
+      "name": "Gulyás – gulash húngaro",
+      "ingredients": "ternera, patatas, cebolla, pimentón, zanahoria",
+      "preparation": "Pochar cebolla, añadir pimentón y ternera fuera del fuego, guisar en agua hasta que esté tierna, añadir verduras y cocinar completamente."
+    },
+    "296": {
+      "source": "HU:Paprikás csirke",
+      "name": "Paprikás csirke – pollo al pimentón",
+      "ingredients": "pollo, cebolla, pimentón, crema agria, caldo",
+      "preparation": "Cocinar cebolla, pimentón y pollo en caldo hasta que la carne alcance 74 °C, incorporar crema agria y calentar suavemente."
+    },
+    "297": {
+      "source": "HU:Túrós csusza",
+      "name": "Túrós csusza – pasta con requesón",
+      "ingredients": "pasta, requesón, crema agria, tocino",
+      "preparation": "Cocer y escurrir la pasta, mezclar con requesón pasteurizado y crema agria y decorar con tocino completamente cocinado."
+    },
+    "298": {
+      "source": "HU:Lángos",
+      "name": "Lángos – pan frito húngaro",
+      "ingredients": "harina, levadura de panadería, agua, aceite, ajo, crema agria",
+      "preparation": "Preparar la masa fermentada, dejar levar, estirar pequeñas tortas planas y freír hasta que estén completamente hechas; cubrir con ajo y crema agria."
+    },
+    "299": {
+      "source": "BG:Banitsa",
+      "name": "Banitsa – pastel búlgaro de queso",
+      "ingredients": "masa filo, queso sirene, huevos, yogur, aceite",
+      "preparation": "Rellenar las hojas de masa filo con queso, huevo y yogur, enrollar y colocar en un molde; hornear a 180 °C hasta que esté dorado y el relleno alcance 71 °C."
     }
   }
 };
