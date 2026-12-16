@@ -1,4 +1,4 @@
-/* Partial translation: 500/1000. Not enabled until complete. */
+/* Partial translation: 600/1000. Not enabled until complete. */
 window.SUNLIGHT_CUISINES_FR={
   "labels": [
     "Cuisines du monde",
@@ -3012,6 +3012,606 @@ window.SUNLIGHT_CUISINES_FR={
       "name": "Ghormeh sabzi – ragoût iranien aux herbes",
       "ingredients": "bœuf, persil, coriandre, fenugrec, haricots rouges cuits, citron vert séché",
       "preparation": "Faire revenir les herbes lavées, mijoter le bœuf avec les herbes et le citron vert séché jusqu’à tendreté, ajouter les haricots cuits et bien réchauffer."
+    },
+    "500": {
+      "source": "IR:Fesenjan",
+      "name": "Fesenjan – poulet aux noix et à la grenade",
+      "ingredients": "poulet, noix moulues, sirop de grenade, oignon",
+      "preparation": "Faire mijoter le poulet avec les oignons, les noix moulues et le sirop de grenade jusqu’à 74 °C à cœur et épaississement de la sauce."
+    },
+    "501": {
+      "source": "IR:Kuku sabzi",
+      "name": "Kuku sabzi – omelette aux herbes",
+      "ingredients": "œufs, persil, coriandre, aneth, oignons nouveaux",
+      "preparation": "Mélanger les œufs battus aux herbes lavées et hachées, cuire doucement jusqu’à prise complète et 71 °C à cœur."
+    },
+    "502": {
+      "source": "IR:Adas polo",
+      "name": "Adas polo – riz aux lentilles",
+      "ingredients": "riz, lentilles, oignon, raisins secs, safran",
+      "preparation": "Cuire le riz et les lentilles jusqu’à tendreté, mélanger avec l’oignon revenu, les raisins et le safran."
+    },
+    "503": {
+      "source": "IQ:Tashreeb",
+      "name": "Tashreeb – ragoût irakien sur pain",
+      "ingredients": "agneau, pain plat, tomates, oignon, pois chiches cuits",
+      "preparation": "Faire mijoter l’agneau et les légumes jusqu’à tendreté, ajouter les pois chiches et servir le ragoût chaud sur le pain déchiré."
+    },
+    "504": {
+      "source": "IQ:Tepsi baytinijan",
+      "name": "Tepsi baytinijan – gratin d’aubergines",
+      "ingredients": "aubergine, pomme de terre, tomates, oignon, bœuf haché",
+      "preparation": "Alterner les légumes et les petites boulettes de bœuf, ajouter la sauce tomate et enfourner jusqu’à tendreté des légumes et 71 °C au cœur des boulettes."
+    },
+    "505": {
+      "source": "IQ:Kleicha with dates",
+      "name": "Kleicha aux dattes",
+      "ingredients": "farine, beurre, levure boulangère, pâte de dattes, cardamome",
+      "preparation": "Préparer la pâte, garnir de dattes et de cardamome, rouler et cuire complètement au four."
+    },
+    "506": {
+      "source": "IQ:Kubba hamuth-inspired soup",
+      "name": "Soupe façon Kubba hamuth",
+      "ingredients": "boulgour fin, bœuf haché, oignon, tomates, citron",
+      "preparation": "Préparer l’enveloppe de boulgour selon les indications du paquet, enfermer le bœuf assaisonné et faire mijoter les petites boulettes dans un bouillon tomate-citron jusqu’à 71 °C au centre."
+    },
+    "507": {
+      "source": "JO:Mansaf-inspired lamb rice",
+      "name": "Riz à l’agneau façon mansaf",
+      "ingredients": "agneau, riz, yaourt pasteurisé, pain plat, amandes",
+      "preparation": "Faire mijoter l’agneau jusqu’à tendreté, préparer le riz et la sauce au yaourt chauffée doucement, servir sur le pain avec les amandes. Variante au yaourt de la sauce au jameed."
+    },
+    "508": {
+      "source": "JO:Galayet bandora",
+      "name": "Galayet bandora – tomates mijotées",
+      "ingredients": "tomates, ail, huile d’olive, piment",
+      "preparation": "Faire revenir l’ail et le piment, ajouter les tomates hachées et mijoter jusqu’à épaississement."
+    },
+    "509": {
+      "source": "JO:Maqluba",
+      "name": "Maqluba – riz renversé",
+      "ingredients": "riz, poulet, aubergine, chou-fleur, bouillon",
+      "preparation": "Cuire le poulet jusqu’à 74 °C à cœur et rôtir les légumes, disposer en couches avec le riz et le bouillon, mijoter jusqu’à tendreté du riz et démouler prudemment."
+    },
+    "510": {
+      "source": "JO:Lentil and bulgur soup",
+      "name": "Soupe de lentilles et de boulgour",
+      "ingredients": "lentilles corail, boulgour, oignon, cumin, citron",
+      "preparation": "Faire mijoter les lentilles rincées et le boulgour avec l’oignon et le cumin jusqu’à tendreté, assaisonner de citron."
+    },
+    "511": {
+      "source": "OM:Omani harees",
+      "name": "Harees omanais",
+      "ingredients": "grains de blé, poulet, eau, ghee",
+      "preparation": "Faire mijoter le blé et le poulet jusqu’à ce que les grains soient très tendres et la viande à 74 °C, retirer les os, effilocher et remuer jusqu’à consistance crémeuse."
+    },
+    "512": {
+      "source": "OM:Mashuai-inspired fish rice",
+      "name": "Riz au poisson façon mashuai",
+      "ingredients": "poisson, riz, citron, cumin, ail",
+      "preparation": "Assaisonner le poisson d’ail et de cumin, enfourner jusqu’à 63 °C à cœur et servir avec le riz au citron cuit."
+    },
+    "513": {
+      "source": "OM:Khubz ragag",
+      "name": "Khubz ragag – pain fin croustillant",
+      "ingredients": "farine, eau, sel",
+      "preparation": "Préparer une pâte fluide et lisse, étaler finement sur une plaque chaude et cuire jusqu’à ce qu’elle soit croustillante et entièrement cuite."
+    },
+    "514": {
+      "source": "OM:Omani halwa-inspired dessert",
+      "name": "Dessert façon halwa omanaise",
+      "ingredients": "fécule de maïs, sucre, ghee, cardamome, eau de rose, fruits à coque",
+      "preparation": "Dissoudre la fécule dans l’eau, faire mijoter avec le sucre en remuant, ajouter le ghee, l’eau de rose alimentaire et les épices, cuire jusqu’à épaississement et transparence, garnir de fruits à coque."
+    },
+    "515": {
+      "source": "SA:Jareesh",
+      "name": "Jareesh – blé concassé au poulet",
+      "ingredients": "blé concassé, poulet, oignon, yaourt",
+      "preparation": "Faire mijoter le blé et le poulet jusqu’à tendreté des grains et 74 °C à cœur de la viande ; désosser, effilocher et incorporer le yaourt."
+    },
+    "516": {
+      "source": "SA:Saleeg",
+      "name": "Saleeg – riz crémeux au poulet",
+      "ingredients": "riz, poulet, lait, bouillon",
+      "preparation": "Cuire le poulet dans le bouillon jusqu’à 74 °C à cœur, cuire le riz dans le bouillon et le lait jusqu’à consistance crémeuse, servir ensemble."
+    },
+    "517": {
+      "source": "SA:Mutabbaq",
+      "name": "Mutabbaq – crêpe farcie",
+      "ingredients": "pâte fine, bœuf haché, œuf, oignons nouveaux",
+      "preparation": "Cuire le bœuf haché jusqu’à 71 °C, mélanger avec l’œuf et les oignons, envelopper de pâte et cuire à la poêle jusqu’à cuisson de l’œuf et de la pâte."
+    },
+    "518": {
+      "source": "SA:Maamoul with dates",
+      "name": "Maamoul aux dattes",
+      "ingredients": "semoule, farine, beurre, pâte de dattes",
+      "preparation": "Préparer une pâte souple, enfermer la pâte de dattes dans de petites portions et cuire complètement au four."
+    },
+    "519": {
+      "source": "AE:Thareed",
+      "name": "Thareed – ragoût sur pain plat",
+      "ingredients": "agneau, pommes de terre, carottes, tomates, pain plat",
+      "preparation": "Faire mijoter l’agneau et les légumes jusqu’à tendreté et cuisson complète, servir sur le pain plat déchiré."
+    },
+    "520": {
+      "source": "AE:Chebab",
+      "name": "Chebab – crêpes émiraties",
+      "ingredients": "farine, levure boulangère, lait, œuf, cardamome",
+      "preparation": "Laisser lever la pâte et cuire complètement de petites crêpes des deux côtés."
+    },
+    "521": {
+      "source": "AE:Harees",
+      "name": "Harees",
+      "ingredients": "grains de blé, poulet, eau, ghee",
+      "preparation": "Faire mijoter le blé et le poulet jusqu’à grande tendreté et 74 °C à cœur du poulet ; retirer les os et écraser le tout."
+    },
+    "522": {
+      "source": "AE:Khameer bread",
+      "name": "Pain khameer",
+      "ingredients": "farine, levure boulangère, lait, cardamome, sésame",
+      "preparation": "Pétrir la pâte, laisser lever, former des galettes rondes, parsemer de sésame et cuire complètement."
+    },
+    "523": {
+      "source": "QA:Chicken machboos",
+      "name": "Machboos au poulet",
+      "ingredients": "poulet, riz, citron vert séché, tomates, épices",
+      "preparation": "Faire mijoter le poulet avec les épices et les tomates jusqu’à 74 °C à cœur, cuire le riz dans le bouillon épicé."
+    },
+    "524": {
+      "source": "QA:Madrouba",
+      "name": "Madrouba – riz au poulet écrasé",
+      "ingredients": "riz, poulet, lait, oignon, épices",
+      "preparation": "Faire mijoter le riz et le poulet jusqu’à ce que le riz soit très tendre et la viande à 74 °C ; effilocher la viande et écraser avec le lait."
+    },
+    "525": {
+      "source": "QA:Sago pudding",
+      "name": "Pudding de sagou",
+      "ingredients": "perles de sagou alimentaires, sucre, safran, eau de rose",
+      "preparation": "Cuire le sagou selon les indications du paquet jusqu’à tendreté et transparence, ajouter le sucre, le safran et l’eau de rose alimentaire."
+    },
+    "526": {
+      "source": "QA:Regag bread",
+      "name": "Pain regag",
+      "ingredients": "farine, eau, sel",
+      "preparation": "Étaler finement la pâte fluide et lisse sur une plaque chaude et cuire jusqu’à ce qu’elle soit croustillante et entièrement cuite."
+    },
+    "527": {
+      "source": "BH:Muhammar",
+      "name": "Muhammar – riz sucré",
+      "ingredients": "riz, sucre, cardamome, safran, beurre",
+      "preparation": "Cuire le riz jusqu’à tendreté, assaisonner avec le sucre dissous, les épices et le beurre, cuire brièvement à la vapeur et servir."
+    },
+    "528": {
+      "source": "BH:Bahraini saloona",
+      "name": "Saloona bahreïnienne",
+      "ingredients": "poulet, pomme de terre, courgette, tomates, épices",
+      "preparation": "Faire mijoter le poulet et les légumes avec les épices jusqu’à tendreté des légumes et 74 °C à cœur de la viande."
+    },
+    "529": {
+      "source": "BH:Khanfaroosh",
+      "name": "Khanfaroosh – beignets",
+      "ingredients": "farine de riz, farine de blé, œuf, sucre, cardamome",
+      "preparation": "Préparer la pâte et frire de petites portions jusqu’à cuisson complète."
+    },
+    "530": {
+      "source": "BH:Balaleet",
+      "name": "Balaleet – vermicelles sucrés à l’omelette",
+      "ingredients": "vermicelles, œufs, sucre, cardamome",
+      "preparation": "Cuire les vermicelles avec le sucre et la cardamome et garnir d’une omelette entièrement cuite."
+    },
+    "531": {
+      "source": "KW:Marag bamya",
+      "name": "Marag bamya – ragoût de gombos",
+      "ingredients": "gombos, agneau, tomates, ail, oignon",
+      "preparation": "Faire mijoter l’agneau dans la sauce tomate jusqu’à tendreté, ajouter les gombos et cuire complètement."
+    },
+    "532": {
+      "source": "KW:Chicken murabyan-inspired rice",
+      "name": "Riz au poulet façon murabyan",
+      "ingredients": "riz, poulet, oignon, aneth, épices",
+      "preparation": "Cuire le poulet avec l’oignon et les épices jusqu’à 74 °C, ajouter le riz et le bouillon et cuire jusqu’à tendreté. Variante au poulet du riz aux crevettes."
+    },
+    "533": {
+      "source": "KW:Gers ogaily",
+      "name": "Gers ogaily – gâteau au safran",
+      "ingredients": "farine, œufs, sucre, cardamome, safran, sésame",
+      "preparation": "Fouetter les œufs et le sucre, incorporer la farine et les épices et cuire dans un moule parsemé de sésame."
+    },
+    "534": {
+      "source": "KW:Darabeel-inspired pastry",
+      "name": "Pâtisserie façon darabeel",
+      "ingredients": "pâte fine, beurre, sucre, cannelle",
+      "preparation": "Badigeonner la pâte de beurre, saupoudrer de sucre à la cannelle, rouler et cuire jusqu’à ce qu’elle soit croustillante."
+    },
+    "535": {
+      "source": "YE:Saltah-inspired stew",
+      "name": "Ragoût façon saltah",
+      "ingredients": "bœuf, tomates, oignon, pomme de terre, fenugrec",
+      "preparation": "Faire mijoter le bœuf et les légumes jusqu’à tendreté, assaisonner d’une petite quantité culinaire de fenugrec et servir chaud."
+    },
+    "536": {
+      "source": "YE:Chicken mandi",
+      "name": "Mandi au poulet",
+      "ingredients": "poulet, riz, cardamome, cumin, bouillon",
+      "preparation": "Cuire le poulet assaisonné au four jusqu’à 74 °C à cœur, cuire le riz dans le bouillon épicé et servir ensemble. Variante au four."
+    },
+    "537": {
+      "source": "YE:Bint al-sahn",
+      "name": "Bint al-sahn – pain feuilleté au miel",
+      "ingredients": "farine, œufs, levure boulangère, ghee, miel",
+      "preparation": "Superposer de fines couches de pâte levée avec du ghee, cuire complètement au four et arroser de miel."
+    },
+    "538": {
+      "source": "YE:Shafout",
+      "name": "Shafout – pain au yaourt",
+      "ingredients": "pain plat, yaourt, menthe, coriandre, ail",
+      "preparation": "Alterner le pain plat cuit, le yaourt pasteurisé et les herbes lavées, réfrigérer jusqu’au service."
+    },
+    "539": {
+      "source": "SY:Muhammara",
+      "name": "Muhammara – tartinade de poivrons",
+      "ingredients": "poivrons rouges, noix, chapelure, sirop de grenade",
+      "preparation": "Rôtir et peler les poivrons, mixer avec les noix, la chapelure et le sirop de grenade ; réfrigérer."
+    },
+    "540": {
+      "source": "SY:Kibbeh bil sanieh",
+      "name": "Kibbeh bil sanieh – kibbeh au four",
+      "ingredients": "boulgour, bœuf haché, oignon, pignons de pin",
+      "preparation": "Préparer le boulgour, mélanger avec la viande et disposer en couches avec l’oignon et les pignons ; enfourner jusqu’à 71 °C au centre."
+    },
+    "541": {
+      "source": "SY:Shish barak",
+      "name": "Shish barak – raviolis au yaourt",
+      "ingredients": "farine, bœuf haché, oignon, yaourt",
+      "preparation": "Garnir de petits disques de pâte de viande, fermer et mijoter dans une sauce au yaourt chauffée doucement jusqu’à 71 °C au centre."
+    },
+    "542": {
+      "source": "SY:Harak osbao",
+      "name": "Harak osbao – lentilles aux pâtes",
+      "ingredients": "lentilles, pâtes, oignon, tamarin, coriandre",
+      "preparation": "Cuire les lentilles et les pâtes jusqu’à tendreté, assaisonner de tamarin et garnir d’oignons frits et d’herbes."
+    },
+    "543": {
+      "source": "PS:Maftoul",
+      "name": "Maftoul – couscous palestinien",
+      "ingredients": "grains de maftoul, poulet, pois chiches cuits, oignon, bouillon",
+      "preparation": "Cuire le poulet dans le bouillon jusqu’à 74 °C à cœur, préparer le maftoul selon les indications du paquet et servir avec les pois chiches chauds et le poulet."
+    },
+    "544": {
+      "source": "PS:Sumaghiyyeh-inspired stew",
+      "name": "Ragoût façon sumaghiyyeh",
+      "ingredients": "bœuf, blettes, pois chiches cuits, sumac, tahini",
+      "preparation": "Faire mijoter le bœuf jusqu’à tendreté, ajouter les blettes lavées et les pois chiches, assaisonner de sumac et de tahini et cuire complètement."
+    },
+    "545": {
+      "source": "PS:Qidreh",
+      "name": "Qidreh – riz à l’agneau",
+      "ingredients": "riz, agneau, pois chiches cuits, ail, curcuma",
+      "preparation": "Faire mijoter l’agneau jusqu’à tendreté, mélanger avec le riz, les pois chiches et le bouillon épicé, cuire jusqu’à tendreté du riz."
+    },
+    "546": {
+      "source": "PS:Qatayef with walnuts",
+      "name": "Qatayef aux noix",
+      "ingredients": "farine, semoule, levure boulangère, noix, sirop de sucre",
+      "preparation": "Cuire de petites crêpes, les garnir de noix, fermer et cuire complètement au four ; arroser de sirop."
+    },
+    "547": {
+      "source": "DZ:Rechta",
+      "name": "Rechta – nouilles algériennes",
+      "ingredients": "nouilles, poulet, navet, pois chiches cuits, cannelle",
+      "preparation": "Faire mijoter le poulet et les légumes jusqu’à 74 °C à cœur de la viande, ajouter les pois chiches et servir avec les nouilles cuites."
+    },
+    "548": {
+      "source": "DZ:Mhajeb",
+      "name": "Mhajeb – galettes farcies",
+      "ingredients": "semoule, farine, oignon, tomates, huile",
+      "preparation": "Préparer une pâte souple, l’étirer finement, garnir d’oignon et de tomates cuits, plier et cuire sur une plaque."
+    },
+    "549": {
+      "source": "DZ:Tajine zitoune",
+      "name": "Tajine zitoune – tajine aux olives",
+      "ingredients": "poulet, olives, carotte, oignon, citron",
+      "preparation": "Faire mijoter le poulet et les légumes jusqu’à 74 °C à cœur, ajouter les olives et le citron, bien réchauffer."
+    },
+    "550": {
+      "source": "DZ:Kalb el louz",
+      "name": "Kalb el louz – gâteau de semoule",
+      "ingredients": "semoule grosse, sucre, beurre, amandes, eau de fleur d’oranger",
+      "preparation": "Mélanger la semoule avec le beurre et le sucre, cuire jusqu’à coloration dorée et cuisson complète, imbiber de sirop à l’eau de fleur d’oranger alimentaire."
+    },
+    "551": {
+      "source": "LY:Bazeen",
+      "name": "Bazeen – pâte d’orge et ragoût",
+      "ingredients": "farine d’orge, eau, agneau, tomates, pomme de terre",
+      "preparation": "Cuire la farine d’orge dans l’eau jusqu’à épaississement et cuisson complète ; servir avec l’agneau tendre et le ragoût de tomates et de pommes de terre."
+    },
+    "552": {
+      "source": "LY:Shorba libiya",
+      "name": "Shorba libiya – soupe libyenne",
+      "ingredients": "agneau, tomates, pâtes orzo, pois chiches cuits, menthe",
+      "preparation": "Faire mijoter l’agneau dans le bouillon de tomates jusqu’à tendreté, ajouter l’orzo et les pois chiches, cuire les pâtes et assaisonner de menthe."
+    },
+    "553": {
+      "source": "LY:Mbakbaka",
+      "name": "Mbakbaka – pâtes libyennes",
+      "ingredients": "pâtes, poulet, tomates, oignon, piment",
+      "preparation": "Faire mijoter le poulet dans la sauce tomate jusqu’à 74 °C à cœur, ajouter les pâtes et l’eau, cuire jusqu’à tendreté."
+    },
+    "554": {
+      "source": "LY:Asida with date syrup",
+      "name": "Asida au sirop de dattes",
+      "ingredients": "farine de blé, eau, beurre, sirop de dattes",
+      "preparation": "Incorporer la farine à l’eau, cuire en remuant jusqu’à consistance lisse et cuisson complète ; servir avec le beurre et le sirop de dattes."
+    },
+    "555": {
+      "source": "SD:Ful sudani",
+      "name": "Ful sudani – fèves soudanaises",
+      "ingredients": "fèves cuites, tomates, oignon, citron, huile de sésame",
+      "preparation": "Réchauffer les fèves, les écraser légèrement, ajouter les légumes lavés, le citron et l’huile. Éviter les fèves en cas de déficit en G6PD."
+    },
+    "556": {
+      "source": "SD:Salata aswad",
+      "name": "Salata aswad – salade d’aubergines",
+      "ingredients": "aubergine, beurre de cacahuète, tomates, ail, citron",
+      "preparation": "Rôtir l’aubergine jusqu’à tendreté et l’écraser avec le beurre de cacahuète, les tomates lavées et hachées, l’ail et le citron."
+    },
+    "557": {
+      "source": "SD:Bamia stew",
+      "name": "Ragoût de bamia",
+      "ingredients": "gombos, bœuf, tomates, oignon, ail",
+      "preparation": "Faire mijoter le bœuf avec l’oignon et les tomates jusqu’à tendreté, ajouter les gombos et l’ail et cuire complètement."
+    },
+    "558": {
+      "source": "SD:Basbousa",
+      "name": "Basbousa – gâteau de semoule",
+      "ingredients": "semoule, yaourt, beurre, sucre, sirop",
+      "preparation": "Mélanger la semoule avec le yaourt, le beurre et le sucre, cuire à 180 °C jusqu’à cuisson complète et imbiber de sirop."
+    },
+    "559": {
+      "source": "KE:Githeri",
+      "name": "Githeri – maïs et haricots",
+      "ingredients": "maïs cuit, haricots cuits, oignon, tomates",
+      "preparation": "Faire revenir l’oignon et les tomates, ajouter le maïs et les haricots cuits et mijoter jusqu’à ce que l’ensemble soit bien chaud."
+    },
+    "560": {
+      "source": "KE:Irio",
+      "name": "Irio – purée kenyane",
+      "ingredients": "pommes de terre, petits pois, maïs, beurre",
+      "preparation": "Cuire les pommes de terre et les petits pois jusqu’à tendreté, écraser avec le beurre et incorporer le maïs cuit."
+    },
+    "561": {
+      "source": "KE:Kachumbari",
+      "name": "Kachumbari – salade de tomates",
+      "ingredients": "tomates, oignon, piment, citron, coriandre",
+      "preparation": "Laver les ingrédients, hacher les tomates et l’oignon pelé, mélanger avec le piment, la coriandre et le citron, servir frais."
+    },
+    "562": {
+      "source": "KE:Mandazi",
+      "name": "Mandazi – beignets d’Afrique de l’Est",
+      "ingredients": "farine, levure boulangère, lait de coco, sucre, cardamome",
+      "preparation": "Pétrir la pâte, laisser lever, découper des triangles et frire jusqu’à cuisson complète à cœur."
+    },
+    "563": {
+      "source": "TZ:Mchuzi wa samaki",
+      "name": "Mchuzi wa samaki – poisson en sauce",
+      "ingredients": "poisson, lait de coco, tomates, oignon, curcuma",
+      "preparation": "Faire mijoter les légumes dans le lait de coco avec le curcuma, ajouter le poisson et cuire jusqu’à 63 °C à cœur."
+    },
+    "564": {
+      "source": "TZ:Chipsi mayai",
+      "name": "Chipsi mayai – omelette aux frites",
+      "ingredients": "pommes de terre, œufs, huile, sel",
+      "preparation": "Frire les bâtonnets de pommes de terre jusqu’à tendreté, verser les œufs battus et cuire jusqu’à prise complète."
+    },
+    "565": {
+      "source": "TZ:Maharage ya nazi",
+      "name": "Maharage ya nazi – haricots au lait de coco",
+      "ingredients": "haricots cuits, lait de coco, oignon, tomates",
+      "preparation": "Faire revenir l’oignon et les tomates, ajouter les haricots cuits et le lait de coco et mijoter jusqu’à épaississement."
+    },
+    "566": {
+      "source": "TZ:Vitumbua",
+      "name": "Vitumbua – galettes de riz",
+      "ingredients": "farine de riz, lait de coco, levure boulangère, sucre, cardamome",
+      "preparation": "Laisser lever la pâte, cuire dans une poêle à petites alvéoles rondes en retournant jusqu’à cuisson complète."
+    },
+    "567": {
+      "source": "UG:Rolex",
+      "name": "Rolex – chapati roulé à l’omelette",
+      "ingredients": "chapati, œufs, chou, tomates, oignon",
+      "preparation": "Cuire l’omelette avec les légumes lavés et hachés jusqu’à prise complète et l’enrouler dans un chapati chaud."
+    },
+    "568": {
+      "source": "UG:Groundnut sauce",
+      "name": "Sauce aux cacahuètes",
+      "ingredients": "pâte de cacahuètes, oignon, tomates, eau",
+      "preparation": "Faire mijoter l’oignon et les tomates, incorporer la pâte de cacahuètes et l’eau, cuire jusqu’à consistance lisse et épaisse."
+    },
+    "569": {
+      "source": "UG:Posho",
+      "name": "Posho – pâte de maïs",
+      "ingredients": "farine de maïs, eau",
+      "preparation": "Incorporer progressivement la farine de maïs à l’eau chaude et cuire selon les indications du paquet jusqu’à épaississement et cuisson complète."
+    },
+    "570": {
+      "source": "UG:Luwombo-inspired chicken",
+      "name": "Poulet façon luwombo",
+      "ingredients": "poulet, pâte de cacahuètes, tomates, oignon, feuilles de bananier",
+      "preparation": "Envelopper le poulet et la sauce dans des feuilles de bananier nettoyées adaptées au contact alimentaire et cuire à la vapeur jusqu’à 74 °C dans toute la viande."
+    },
+    "571": {
+      "source": "GH:Waakye",
+      "name": "Waakye – riz aux cornilles",
+      "ingredients": "riz, cornilles cuites, eau, sel",
+      "preparation": "Faire mijoter le riz avec les cornilles cuites jusqu’à tendreté. Variante simplifiée sans feuilles de sorgho."
+    },
+    "572": {
+      "source": "GH:Kelewele",
+      "name": "Kelewele – bananes plantains épicées",
+      "ingredients": "bananes plantains mûres, gingembre, piment, huile",
+      "preparation": "Peler et couper les plantains en dés, assaisonner de gingembre et de piment, frire jusqu’à coloration dorée et tendreté."
+    },
+    "573": {
+      "source": "GH:Kontomire-inspired stew",
+      "name": "Ragoût façon kontomire",
+      "ingredients": "épinards, tomates, oignon, œufs cuits, huile de palme",
+      "preparation": "Cuire les épinards lavés avec les tomates et l’oignon, ajouter les œufs cuits et bien réchauffer. Variante aux épinards."
+    },
+    "574": {
+      "source": "GH:Nkatenkwan",
+      "name": "Nkatenkwan – soupe aux cacahuètes",
+      "ingredients": "poulet, pâte de cacahuètes, tomates, oignon, bouillon",
+      "preparation": "Faire mijoter le poulet avec les légumes et la pâte de cacahuètes jusqu’à 74 °C à cœur de la viande et épaississement de la soupe."
+    },
+    "575": {
+      "source": "SN:Ceebu jën-inspired fish rice",
+      "name": "Riz au poisson façon ceebu jën",
+      "ingredients": "poisson, riz, tomates, carotte, chou",
+      "preparation": "Cuire les légumes et le riz dans le bouillon de tomates, cuire le poisson jusqu’à 63 °C à cœur et servir ensemble."
+    },
+    "576": {
+      "source": "SN:Mafé",
+      "name": "Mafé – ragoût à la pâte d’arachide",
+      "ingredients": "bœuf, pâte de cacahuètes, tomates, patate douce, oignon",
+      "preparation": "Faire mijoter le bœuf avec l’oignon et les tomates jusqu’à tendreté, ajouter la patate douce et la pâte de cacahuètes et cuire complètement."
+    },
+    "577": {
+      "source": "SN:Pastels with fish",
+      "name": "Pastels au poisson",
+      "ingredients": "farine, eau, poisson cuit, oignon, persil",
+      "preparation": "Garnir les disques de pâte de poisson cuit émietté sans arêtes et d’oignon cuit, fermer et frire jusqu’à cuisson de la pâte."
+    },
+    "578": {
+      "source": "SN:Thiakry",
+      "name": "Thiakry – dessert de mil au yaourt",
+      "ingredients": "couscous de mil, yaourt, sucre, vanille",
+      "preparation": "Cuire le couscous de mil selon les indications du paquet, refroidir rapidement, mélanger avec le yaourt pasteurisé et le sucre, réfrigérer."
+    },
+    "579": {
+      "source": "ZA:Bobotie",
+      "name": "Bobotie – gratin de viande épicé",
+      "ingredients": "bœuf haché, oignon, curry en poudre, pain, lait, œufs",
+      "preparation": "Cuire le bœuf haché avec l’oignon et les épices jusqu’à 71 °C, mélanger au pain trempé, couvrir du mélange d’œufs et de lait et enfourner jusqu’à 71 °C dans la couche supérieure."
+    },
+    "580": {
+      "source": "ZA:Bunny chow",
+      "name": "Bunny chow – pain garni de curry",
+      "ingredients": "pain entier, poulet, pomme de terre, tomates, épices à curry",
+      "preparation": "Faire mijoter le curry de poulet jusqu’à tendreté des pommes de terre et 74 °C à cœur de la viande, servir dans le pain évidé."
+    },
+    "581": {
+      "source": "ZA:Melktert",
+      "name": "Melktert – tarte au lait",
+      "ingredients": "pâte, lait, œufs, sucre, farine, cannelle",
+      "preparation": "Garnir la pâte de crème au lait, enfourner jusqu’à 71 °C au centre, refroidir rapidement et saupoudrer de cannelle."
+    },
+    "582": {
+      "source": "ZA:Malva pudding",
+      "name": "Malva pudding – gâteau moelleux",
+      "ingredients": "farine, œuf, sucre, confiture d’abricots, crème, beurre",
+      "preparation": "Mélanger la pâte avec la confiture, cuire complètement au four et napper de sauce chaude à la crème et au beurre."
+    },
+    "583": {
+      "source": "ZW:Muriwo une dovi",
+      "name": "Muriwo une dovi – légumes verts aux arachides",
+      "ingredients": "légumes-feuilles, beurre de cacahuète, oignon, tomates",
+      "preparation": "Faire mijoter les légumes-feuilles lavés avec l’oignon et les tomates, ajouter le beurre de cacahuète et cuire jusqu’à tendreté."
+    },
+    "584": {
+      "source": "ZW:Dovi chicken",
+      "name": "Poulet dovi",
+      "ingredients": "poulet, beurre de cacahuète, tomates, oignon",
+      "preparation": "Faire mijoter le poulet avec les tomates, l’oignon et le beurre de cacahuète jusqu’à 74 °C à cœur."
+    },
+    "585": {
+      "source": "ZW:Mupunga une dovi",
+      "name": "Mupunga une dovi – riz aux cacahuètes",
+      "ingredients": "riz, beurre de cacahuète, eau, sel",
+      "preparation": "Cuire le riz jusqu’à tendreté, incorporer le beurre de cacahuète dilué et bien réchauffer."
+    },
+    "586": {
+      "source": "ZW:Mutakura",
+      "name": "Mutakura – maïs et légumineuses",
+      "ingredients": "maïs cuit, haricots cuits, cacahuètes cuites",
+      "preparation": "Mélanger le maïs, les haricots et les cacahuètes entièrement cuits, mijoter dans l’eau jusqu’à ce que le tout soit très chaud et tendre."
+    },
+    "587": {
+      "source": "ZM:Nshima",
+      "name": "Nshima – pâte de maïs",
+      "ingredients": "semoule de maïs, eau",
+      "preparation": "Incorporer la semoule de maïs à l’eau chaude et cuire selon les indications du paquet jusqu’à consistance lisse et ferme."
+    },
+    "588": {
+      "source": "ZM:Chikanda-inspired peanut loaf",
+      "name": "Pain aux cacahuètes façon chikanda",
+      "ingredients": "cacahuètes moulues, fécule de pomme de terre, eau, piment",
+      "preparation": "Cuire le mélange de cacahuètes et de fécule en remuant jusqu’à épaississement et cuisson complète, laisser refroidir dans un moule. Variante sans tubercules d’orchidées sauvages."
+    },
+    "589": {
+      "source": "ZM:Kapenta-style dried fish stew",
+      "name": "Ragoût de poisson séché façon kapenta",
+      "ingredients": "petits poissons séchés du commerce, tomates, oignon, huile",
+      "preparation": "Préparer le poisson selon les indications du paquet et le faire mijoter avec l’oignon et les tomates jusqu’à cuisson complète ; vérifier l’absence d’arêtes dures."
+    },
+    "590": {
+      "source": "ZM:Chibwabwa with groundnuts",
+      "name": "Chibwabwa aux arachides",
+      "ingredients": "feuilles de courge comestibles de qualité alimentaire, pâte de cacahuètes, tomates, oignon",
+      "preparation": "Laver les feuilles comestibles et retirer les tiges dures, faire mijoter avec l’oignon, les tomates et la pâte de cacahuètes jusqu’à complète tendreté."
+    },
+    "591": {
+      "source": "MG:Ravitoto-inspired greens",
+      "name": "Légumes verts façon ravitoto",
+      "ingredients": "épinards, porc, ail, oignon",
+      "preparation": "Faire mijoter le porc jusqu’à tendreté et cuisson sûre, ajouter les épinards lavés et hachés et l’ail, cuire complètement. Variante aux épinards à la place des feuilles de manioc."
+    },
+    "592": {
+      "source": "MG:Akoho sy voanio",
+      "name": "Akoho sy voanio – poulet au lait de coco",
+      "ingredients": "poulet, lait de coco, tomates, oignon, gingembre",
+      "preparation": "Faire mijoter le poulet avec le lait de coco, les légumes et le gingembre jusqu’à 74 °C à cœur."
+    },
+    "593": {
+      "source": "MG:Mofo gasy",
+      "name": "Mofo gasy – galettes malgaches de riz",
+      "ingredients": "farine de riz, levure boulangère, sucre, eau",
+      "preparation": "Laisser lever la pâte, cuire de petites portions dans une poêle à alvéoles rondes jusqu’à cuisson complète des deux côtés."
+    },
+    "594": {
+      "source": "MG:Lasary voatabia",
+      "name": "Lasary voatabia – salade de tomates",
+      "ingredients": "tomates, oignon, citron vert, sel",
+      "preparation": "Laver les tomates, hacher avec l’oignon pelé, assaisonner de citron vert et servir frais."
+    },
+    "595": {
+      "source": "US:Mac and cheese",
+      "name": "Mac and cheese – macaronis au fromage",
+      "ingredients": "pâtes, lait, farine, cheddar",
+      "preparation": "Cuire les pâtes, préparer une sauce au lait et à la farine, y faire fondre le fromage et mélanger aux pâtes."
+    },
+    "596": {
+      "source": "US:Blueberry pancakes",
+      "name": "Pancakes aux myrtilles",
+      "ingredients": "farine, lait, œuf, myrtilles, levure chimique",
+      "preparation": "Préparer la pâte, incorporer les baies lavées et cuire complètement de petites crêpes à la poêle."
+    },
+    "597": {
+      "source": "US:New England clam chowder",
+      "name": "Chaudrée de palourdes de Nouvelle-Angleterre",
+      "ingredients": "palourdes cuites, pommes de terre, oignon, lait, crème",
+      "preparation": "Faire mijoter les pommes de terre et l’oignon jusqu’à tendreté, ajouter le lait, la crème et les palourdes cuites, bien réchauffer."
+    },
+    "598": {
+      "source": "US:Apple pie",
+      "name": "Apple pie – tourte aux pommes",
+      "ingredients": "pâte à tarte, pommes, sucre, cannelle",
+      "preparation": "Garnir la pâte de tranches de pommes et de sucre à la cannelle, couvrir de pâte et cuire complètement au four."
+    },
+    "599": {
+      "source": "CA:Tourtière",
+      "name": "Tourtière – tourte à la viande",
+      "ingredients": "pâte à tarte, porc haché, oignon, pomme de terre, épices",
+      "preparation": "Cuire la viande hachée avec l’oignon et la pomme de terre jusqu’à 71 °C, enfermer dans la pâte et enfourner jusqu’à cuisson complète."
     }
   }
 };
