@@ -1,4 +1,4 @@
-/* Italian translation: 720/1000; not yet enabled in the UI. */
+/* Italian translation: 820/1000; not yet enabled in the UI. */
 window.SUNLIGHT_CUISINES_IT={
   "labels": [
     "Cucine del mondo",
@@ -4332,6 +4332,606 @@ window.SUNLIGHT_CUISINES_IT={
       "name": "Gata – dolce armeno",
       "ingredients": "farina, burro, zucchero, yogurt, uovo",
       "preparation": "Preparare un impasto morbido allo yogurt, farcirlo con un composto granuloso di burro, farina e zucchero, sigillare e infornare a 180 °C fino a doratura e completa cottura."
+    },
+    "720": {
+      "source": "PL:Żurek",
+      "name": "Żurek – zuppa polacca di segale",
+      "ingredients": "lievito madre di segale, patate, maggiorana, brodo, salume cotto",
+      "preparation": "Cuocere le patate nel brodo, incorporare il lievito madre di segale e la maggiorana, far sobbollire e aggiungere il salume cotto; scaldare bene."
+    },
+    "721": {
+      "source": "IT:Pasta alla Norma",
+      "name": "Pasta alla Norma",
+      "ingredients": "pasta, melanzane, pomodori, basilico, ricotta salata",
+      "preparation": "Friggere o arrostire le melanzane, cuocere il sugo di pomodoro, mescolare con la pasta cotta e guarnire con basilico e ricotta grattugiata."
+    },
+    "722": {
+      "source": "FR:Tarte Tatin",
+      "name": "Tarte Tatin",
+      "ingredients": "mele, burro, zucchero, pasta",
+      "preparation": "Caramellare le mele con burro e zucchero in una padella adatta al forno, coprire con la pasta e infornare fino a doratura. Lasciare intiepidire e capovolgere con cautela."
+    },
+    "723": {
+      "source": "GR:Briam",
+      "name": "Briam – verdure greche al forno",
+      "ingredients": "patate, zucchine, pomodori, cipolla, olio d'oliva, origano",
+      "preparation": "Affettare le verdure, mescolare con olio e origano e cuocere a 190 °C finché sono tenere."
+    },
+    "724": {
+      "source": "TR:Piyaz",
+      "name": "Piyaz – insalata turca di fagioli",
+      "ingredients": "fagioli bianchi cotti, cipolla, prezzemolo, limone, olio d'oliva",
+      "preparation": "Mescolare i fagioli cotti e scolati con cipolla affettata e prezzemolo. Condire con limone e olio d'oliva; servire fredda."
+    },
+    "725": {
+      "source": "JP:Kinpira gobo",
+      "name": "Kinpira gobo",
+      "ingredients": "radice di bardana, carota, salsa di soia, mirin, olio di sesamo",
+      "preparation": "Tagliare la radice di bardana commestibile lavata e la carota a julienne, saltarle nell'olio di sesamo, aggiungere soia e mirin e cuocere finché sono tenere ma croccanti."
+    },
+    "726": {
+      "source": "ES:Pan con tomate",
+      "name": "Pane al pomodoro",
+      "ingredients": "pane, pomodoro maturo, olio d'oliva, aglio, sale",
+      "preparation": "Tostare il pane, strofinarlo con aglio e pomodoro tagliato, irrorare con olio e condire."
+    },
+    "727": {
+      "source": "PT:Migas",
+      "name": "Migas portoghesi",
+      "ingredients": "pane del giorno prima, aglio, olio d'oliva, acqua, sale",
+      "preparation": "Ammollare il pane in acqua, rosolare l'aglio nell'olio, aggiungere il pane e mescolare fino a ottenere un composto compatto e dorato."
+    },
+    "728": {
+      "source": "DE:Rote Grütze",
+      "name": "Rote Grütze – composta tedesca di frutti rossi",
+      "ingredients": "frutti rossi, zucchero, acqua, amido di mais",
+      "preparation": "Cuocere i frutti con zucchero, incorporare l'amido sciolto in acqua fredda, bollire brevemente fino ad addensamento e refrigerare."
+    },
+    "729": {
+      "source": "AT:Käsespätzle",
+      "name": "Käsespätzle – spätzle al formaggio",
+      "ingredients": "farina, uova, acqua, formaggio, cipolla",
+      "preparation": "Premere la pastella morbida all'uovo attraverso l'apposito attrezzo sopra acqua bollente, cuocere completamente, scolare e disporre a strati con formaggio e cipolla fritta."
+    },
+    "730": {
+      "source": "RO:Salată de boeuf",
+      "name": "Salată de boeuf – insalata rumena",
+      "ingredients": "manzo cotto, patate cotte, carote, cetriolini, piselli, maionese",
+      "preparation": "Tagliare a dadini gli ingredienti cotti e raffreddati, mescolare con cetriolini, piselli e maionese; conservare in frigorifero fino al servizio."
+    },
+    "731": {
+      "source": "BG:Kavarma",
+      "name": "Kavarma – stufato bulgaro di maiale",
+      "ingredients": "maiale, cipolla, peperoni, funghi, pomodori, paprica",
+      "preparation": "Rosolare il maiale a dadini, aggiungere verdure e spezie e stufare coperto finché è tenero e la carne raggiunge almeno 63 °C; lasciare riposare tre minuti."
+    },
+    "732": {
+      "source": "HU:Rakott krumpli",
+      "name": "Rakott krumpli – gratin ungherese di patate",
+      "ingredients": "patate cotte, uova sode, salume cotto, panna acida",
+      "preparation": "Affettare patate, uova e salume, disporre a strati con panna acida e infornare a 180 °C finché tutto è ben caldo."
+    },
+    "733": {
+      "source": "CZ:Šopský salát",
+      "name": "Šopský salát – insalata shopska ceca",
+      "ingredients": "pomodori, cetriolo, peperone, cipolla, formaggio in salamoia",
+      "preparation": "Tagliare le verdure lavate, mescolare con olio e aceto e guarnire con formaggio grattugiato; variante ceca dell'insalata balcanica."
+    },
+    "734": {
+      "source": "SK:Bryndzové pirohy",
+      "name": "Bryndzové pirohy – ravioli al formaggio",
+      "ingredients": "farina, patate, bryndza, uovo, panna acida",
+      "preparation": "Preparare il ripieno di patate e bryndza, racchiuderlo in dischi di pasta sottile, lessare completamente e servire con panna acida."
+    },
+    "735": {
+      "source": "RS:Sataraš",
+      "name": "Sataraš – stufato di peperoni",
+      "ingredients": "peperoni, pomodori, cipolle, olio, sale",
+      "preparation": "Rosolare cipolle e peperoni tagliati, aggiungere pomodori e cuocere finché le verdure sono tenere e il liquido si riduce."
+    },
+    "736": {
+      "source": "IN:Poha",
+      "name": "Poha – fiocchi di riso speziati",
+      "ingredients": "fiocchi di riso, cipolla, semi di senape, curcuma, piselli, limone",
+      "preparation": "Sciacquare brevemente i fiocchi e scolarli. Tostare i semi di senape nell'olio, cuocere cipolla e piselli, aggiungere curcuma e riso, cuocere coperto al vapore finché è caldo e condire con limone."
+    },
+    "737": {
+      "source": "CN:Di san xian",
+      "name": "Di san xian – verdure cinesi saltate",
+      "ingredients": "patata, melanzana, peperone verde, aglio, salsa di soia, amido",
+      "preparation": "Cuocere le verdure tagliate finché sono tenere e saltarle in una padella calda con aglio, soia e poco amido sciolto finché diventano lucide."
+    },
+    "738": {
+      "source": "KR:Oi muchim",
+      "name": "Oi muchim – insalata coreana di cetrioli",
+      "ingredients": "cetriolo, aglio, gochugaru, aceto, olio di sesamo",
+      "preparation": "Affettare il cetriolo lavato, mescolare con aglio, peperoncino, aceto e olio di sesamo e servire freddo."
+    },
+    "739": {
+      "source": "TH:Som tam",
+      "name": "Som tam – insalata di papaya verde",
+      "ingredients": "papaya verde, pomodori, lime, peperoncino, aglio, salsa di pesce, arachidi",
+      "preparation": "Pestare leggermente aglio e peperoncino, aggiungere papaya lavata e grattugiata e pomodori, condire con lime e salsa di pesce e guarnire con arachidi."
+    },
+    "740": {
+      "source": "VN:Đậu hũ sốt cà chua",
+      "name": "Đậu hũ sốt cà chua – tofu al pomodoro",
+      "ingredients": "tofu sodo, pomodori, cipollotti, aglio, salsa di soia",
+      "preparation": "Rosolare il tofu a dadini, cuocere i pomodori con aglio e soia, aggiungere tofu e scaldare bene; guarnire con cipollotti."
+    },
+    "741": {
+      "source": "MX:Calabacitas",
+      "name": "Calabacitas – zucchine con mais",
+      "ingredients": "zucchine, mais, pomodori, cipolla, peperoncino, formaggio",
+      "preparation": "Rosolare cipolla e zucchine, aggiungere mais, pomodori e peperoncino, cuocere finché sono teneri e cospargere con formaggio."
+    },
+    "742": {
+      "source": "BR:Beijinho",
+      "name": "Beijinho – dolcetti al cocco",
+      "ingredients": "latte condensato zuccherato, cocco grattugiato, burro",
+      "preparation": "Mescolare latte condensato, cocco e burro a fuoco basso fino ad addensamento. Lasciare raffreddare, formare palline e passarle nel cocco grattugiato."
+    },
+    "743": {
+      "source": "PE:Solterito",
+      "name": "Solterito",
+      "ingredients": "fave cotte, mais, pomodori, cipolla, formaggio fresco, olive",
+      "preparation": "Mescolare fave cotte raffreddate e mais con verdure a dadini, formaggio e olive; condire con aceto e olio."
+    },
+    "744": {
+      "source": "LB:Fattoush",
+      "name": "Fattoush",
+      "ingredients": "lattuga, cetriolo, pomodori, ravanelli, pane pita, sommacco, limone",
+      "preparation": "Tostare pezzi di pita, tagliare le verdure lavate e mescolare con limone, olio e sommacco; aggiungere il pane appena prima di servire."
+    },
+    "745": {
+      "source": "MA:Taktouka",
+      "name": "Taktouka – insalata marocchina di peperoni",
+      "ingredients": "peperoni verdi, pomodori, aglio, paprica, olio d'oliva",
+      "preparation": "Arrostire e sbucciare i peperoni, tritarli e cuocerli con pomodori, aglio, olio e paprica fino ad addensamento."
+    },
+    "746": {
+      "source": "EG:Dukkah",
+      "name": "Dukkah – miscela egiziana di spezie",
+      "ingredients": "nocciole, sesamo, semi di coriandolo, cumino, sale",
+      "preparation": "Tostare separatamente frutta a guscio e spezie, raffreddare e pestare grossolanamente. Servire come condimento con pane e olio d'oliva."
+    },
+    "747": {
+      "source": "KE:Maharagwe",
+      "name": "Maharagwe – fagioli al cocco",
+      "ingredients": "fagioli rossi cotti, latte di cocco, pomodori, cipolla, spezie al curry",
+      "preparation": "Rosolare cipolla e pomodori, aggiungere fagioli cotti, spezie e latte di cocco e stufare finché il composto è caldo e cremoso."
+    },
+    "748": {
+      "source": "ZA:Morogo",
+      "name": "Morogo – verdure a foglia",
+      "ingredients": "verdure a foglia commestibili, cipolla, pomodori, olio",
+      "preparation": "Lavare bene le foglie commestibili, rosolare cipolla e pomodori, aggiungere le foglie tritate e cuocere finché sono tenere."
+    },
+    "749": {
+      "source": "US:Succotash",
+      "name": "Succotash – mais e fagioli di Lima",
+      "ingredients": "mais, fagioli di Lima cotti, cipolla, peperone dolce, burro",
+      "preparation": "Rosolare cipolla e peperone nel burro, aggiungere mais e fagioli completamente cotti e scaldare finché le verdure sono tenere."
+    },
+    "750": {
+      "source": "CA:Nanaimo bars",
+      "name": "Barrette Nanaimo",
+      "ingredients": "briciole di biscotti, cacao, cocco grattugiato, burro, preparato per crema pasticcera, cioccolato, zucchero a velo",
+      "preparation": "Pressare in uno stampo la base senza uova di briciole, cacao, cocco e burro fuso. Refrigerare, spalmare la crema al burro con il preparato per crema pasticcera, coprire con cioccolato fuso e refrigerare."
+    },
+    "751": {
+      "source": "AU:Pikelets",
+      "name": "Pikelets – frittelle australiane",
+      "ingredients": "farina, latte, uovo, zucchero, lievito istantaneo",
+      "preparation": "Sbattere gli ingredienti fino a ottenere una pastella liscia e cuocere piccole frittelle in una padella leggermente unta finché sono dorate su entrambi i lati e cotte all'interno."
+    },
+    "752": {
+      "source": "UA:Kutia",
+      "name": "Kutia – frumento dolce ucraino",
+      "ingredients": "chicchi di frumento, semi di papavero, miele, noci",
+      "preparation": "Cuocere il frumento ammollato finché è tenero. Mescolare con semi di papavero macinati, miele e noci tritate."
+    },
+    "753": {
+      "source": "UA:Uzvar",
+      "name": "Uzvar – composta di frutta essiccata",
+      "ingredients": "mele, pere e prugne essiccate, acqua",
+      "preparation": "Sciacquare la frutta essiccata, cuocerla in acqua finché è tenera, coprire e lasciare in infusione. Servire fredda."
+    },
+    "754": {
+      "source": "UA:Pampushky with garlic",
+      "name": "Pampushky all'aglio",
+      "ingredients": "farina, lievito di birra, acqua, olio, aglio, aneto",
+      "preparation": "Impastare, lasciare lievitare, formare panini e cuocere a 190 °C fino a cottura. Spennellare con olio all'aglio e aneto."
+    },
+    "755": {
+      "source": "MD:Învârtită with pumpkin",
+      "name": "Învârtită alla zucca",
+      "ingredients": "farina, acqua, olio, zucca, zucchero",
+      "preparation": "Stendere l'impasto morbido in uno strato sottile, distribuire zucca grattugiata e zucchero, arrotolare a spirale e cuocere a 180 °C fino a cottura."
+    },
+    "756": {
+      "source": "GE:Chvishtari",
+      "name": "Chvishtari – focaccine di mais e formaggio",
+      "ingredients": "farina di mais, acqua, sulguni, olio",
+      "preparation": "Mescolare farina di mais con acqua e formaggio grattugiato, formare focaccine e dorarle in padella fino a completa cottura."
+    },
+    "757": {
+      "source": "GE:Badrijani nigvzit",
+      "name": "Badrijani nigvzit – involtini di melanzane e noci",
+      "ingredients": "melanzane, noci, aglio, coriandolo, aceto",
+      "preparation": "Arrostire fette sottili di melanzane finché sono tenere. Frullare le noci con aglio, spezie e aceto, spalmare sulle fette e arrotolare."
+    },
+    "758": {
+      "source": "AM:Mshosh",
+      "name": "Mshosh – lenticchie armene",
+      "ingredients": "lenticchie, albicocche secche, noci, cipolla",
+      "preparation": "Cuocere le lenticchie finché sono tenere, aggiungere cipolla rosolata, albicocche tritate e noci e scaldare bene."
+    },
+    "759": {
+      "source": "PL:Krupnik",
+      "name": "Krupnik – zuppa polacca d'orzo",
+      "ingredients": "orzo, patate, carote, cipolla, brodo",
+      "preparation": "Cuocere l'orzo sciacquato nel brodo, aggiungere verdure a dadini e cuocere finché orzo e patate sono teneri."
+    },
+    "760": {
+      "source": "PL:Racuchy with apples",
+      "name": "Racuchy alle mele",
+      "ingredients": "farina, latte, uovo, lievito di birra, mele",
+      "preparation": "Preparare la pastella lievitata, lasciarla lievitare, incorporare fette di mela e cuocere completamente piccole frittelle."
+    },
+    "761": {
+      "source": "IT:Panzanella",
+      "name": "Panzanella",
+      "ingredients": "pane del giorno prima, pomodori, cetriolo, cipolla rossa, basilico, olio d'oliva",
+      "preparation": "Ammollare brevemente il pane in acqua, scolarlo e mescolarlo con verdure tagliate, basilico, aceto e olio."
+    },
+    "762": {
+      "source": "IT:Pasta e ceci",
+      "name": "Pasta e ceci",
+      "ingredients": "pasta, ceci cotti, aglio, rosmarino, pomodori",
+      "preparation": "Stufare i ceci con aglio, rosmarino e pomodori. Aggiungere pasta e acqua sufficiente e cuocere finché è tenera."
+    },
+    "763": {
+      "source": "FR:Soupe à l’oignon",
+      "name": "Zuppa francese di cipolle",
+      "ingredients": "cipolle, burro, brodo, pane, formaggio",
+      "preparation": "Caramellare lentamente le cipolle affettate, aggiungere brodo e cuocere. Coprire con pane tostato e formaggio e gratinare finché il formaggio si scioglie."
+    },
+    "764": {
+      "source": "FR:Clafoutis",
+      "name": "Clafoutis alle ciliegie",
+      "ingredients": "ciliegie denocciolate, latte, uova, farina, zucchero",
+      "preparation": "Disporre le ciliegie in uno stampo unto, versare la pastella all'uovo e cuocere a 180 °C finché è completamente soda e cotta."
+    },
+    "765": {
+      "source": "GR:Revithada",
+      "name": "Revithada – ceci alla greca",
+      "ingredients": "ceci, cipolla, olio d'oliva, limone",
+      "preparation": "Ammollare i ceci, scolarli e cuocerli in acqua nuova con cipolla e olio finché sono completamente teneri. Condire con limone."
+    },
+    "766": {
+      "source": "TR:Ezogelin soup",
+      "name": "Zuppa ezogelin",
+      "ingredients": "lenticchie rosse, bulgur, riso, cipolla, concentrato di pomodoro, menta",
+      "preparation": "Rosolare cipolla e concentrato di pomodoro, aggiungere lenticchie sciacquate, bulgur, riso e acqua, cuocere finché sono teneri e condire con menta secca."
+    },
+    "767": {
+      "source": "JP:Nasu dengaku",
+      "name": "Nasu dengaku – melanzane al miso",
+      "ingredients": "melanzane, miso, mirin, zucchero, olio",
+      "preparation": "Tagliare le melanzane a metà, incidere la polpa e arrostirle finché sono tenere. Spalmare con glassa di miso, mirin e zucchero e gratinare brevemente."
+    },
+    "768": {
+      "source": "JP:Okayu",
+      "name": "Okayu – crema di riso giapponese",
+      "ingredients": "riso, acqua, sale",
+      "preparation": "Sciacquare il riso e cuocerlo dolcemente in abbondante acqua finché è molto tenero e cremoso. Condire leggermente."
+    },
+    "769": {
+      "source": "IN:Besan chilla",
+      "name": "Besan chilla – crêpes di ceci",
+      "ingredients": "farina di ceci, acqua, cipolla, cumino, peperoncino",
+      "preparation": "Sbattere farina e acqua con cipolla tritata e spezie. Cuocere completamente crêpes sottili su entrambi i lati."
+    },
+    "770": {
+      "source": "IN:Lemon rice",
+      "name": "Riso al limone",
+      "ingredients": "riso cotto, limone, semi di senape, curcuma, arachidi",
+      "preparation": "Tostare semi di senape e arachidi nell'olio, aggiungere curcuma e riso appena cotto, mescolare e condire con succo di limone."
+    },
+    "771": {
+      "source": "CN:Smashed cucumber salad",
+      "name": "Insalata di cetrioli schiacciati",
+      "ingredients": "cetriolo, aglio, aceto di riso, salsa di soia, olio di sesamo",
+      "preparation": "Lavare il cetriolo, schiacciarlo leggermente e tagliarlo a pezzi, mescolare con aglio, aceto, soia e olio."
+    },
+    "772": {
+      "source": "KR:Hobak bokkeum",
+      "name": "Hobak bokkeum – zucchine saltate",
+      "ingredients": "zucchina, aglio, cipollotto, olio di sesamo, sale",
+      "preparation": "Affettare la zucchina e saltarla con aglio finché è tenera ma soda, aggiungere cipollotto e olio di sesamo."
+    },
+    "773": {
+      "source": "TH:Kluai buat chi",
+      "name": "Kluai buat chi – banane al cocco",
+      "ingredients": "banane, latte di cocco, zucchero, sale",
+      "preparation": "Cuocere dolcemente fette di banana nel latte di cocco con zucchero e un pizzico di sale finché sono tenere."
+    },
+    "774": {
+      "source": "VN:Rau muống xào tỏi",
+      "name": "Rau muống xào tỏi – spinacio d'acqua all'aglio",
+      "ingredients": "spinacio d'acqua coltivato, aglio, olio, sale",
+      "preparation": "Lavare bene le foglie coltivate, sbollentarle in acqua bollente e poi saltarle con aglio fino a completa cottura."
+    },
+    "775": {
+      "source": "MX:Sopa de tortilla",
+      "name": "Zuppa di tortilla",
+      "ingredients": "tortillas di mais, pomodori, brodo, cipolla, peperoncino, avocado",
+      "preparation": "Tostare strisce di tortilla. Frullare pomodori e cipolla cotti, bollire con brodo e peperoncino e servire con strisce di tortilla e avocado."
+    },
+    "776": {
+      "source": "BR:Cuscuz nordestino",
+      "name": "Cuscuz nordestino",
+      "ingredients": "fiocchi di semola di mais, acqua, sale, burro",
+      "preparation": "Inumidire i fiocchi con acqua salata, lasciare riposare brevemente e cuocere completamente al vapore. Servire con burro."
+    },
+    "777": {
+      "source": "AR:Pastel de papa",
+      "name": "Pastel de papa – sformato di patate",
+      "ingredients": "patate, manzo macinato, cipolla, paprica, burro",
+      "preparation": "Cuocere il manzo macinato con cipolla fino a 71 °C. Coprire con purè di patate e infornare finché è ben caldo e dorato."
+    },
+    "778": {
+      "source": "PE:Arroz con leche peruano",
+      "name": "Riso al latte peruviano",
+      "ingredients": "riso, latte, latte condensato, cannella, chiodi di garofano",
+      "preparation": "Cuocere il riso con acqua e spezie finché è tenero, aggiungere latte e latte condensato e mescolare a fuoco basso finché è cremoso."
+    },
+    "779": {
+      "source": "LB:Loubieh bi zeit",
+      "name": "Loubieh bi zeit – fagiolini all'olio",
+      "ingredients": "fagiolini, pomodori, cipolla, aglio, olio d'oliva",
+      "preparation": "Rosolare cipolla e aglio, aggiungere fagiolini puliti e pomodori e cuocere finché i fagiolini sono completamente teneri."
+    },
+    "780": {
+      "source": "EG:Bessara",
+      "name": "Bessara – purè egiziano di fave",
+      "ingredients": "fave spezzate, cipolla, aglio, coriandolo, erbe aromatiche",
+      "preparation": "Cuocere le fave ammollate con cipolla finché sono tenere, frullare con erbe e spezie, scaldare bene e guarnire con cipolla fritta."
+    },
+    "781": {
+      "source": "MA:Harcha",
+      "name": "Harcha – focaccine marocchine di semola",
+      "ingredients": "semola, burro, latte, lievito istantaneo, sale",
+      "preparation": "Sbriciolare il burro nella semola, aggiungere latte per ottenere un impasto morbido, formare dischi e cuocere completamente sulla piastra."
+    },
+    "782": {
+      "source": "ET:Fosolia",
+      "name": "Fosolia – fagiolini etiopi",
+      "ingredients": "fagiolini, carote, cipolla, aglio, olio",
+      "preparation": "Rosolare cipolla e aglio, aggiungere carote affettate e fagiolini puliti, coprire e cuocere finché sono teneri."
+    },
+    "783": {
+      "source": "NG:Ewa agoyin",
+      "name": "Ewa agoyin – purè di fagioli dall'occhio",
+      "ingredients": "fagioli dall'occhio, cipolla, peperoncino secco, olio",
+      "preparation": "Cuocere i fagioli ammollati in acqua nuova finché sono molto teneri e schiacciarli. Per la salsa, cuocere separatamente cipolla tritata e peperoncino nell'olio."
+    },
+    "784": {
+      "source": "US:Hush puppies",
+      "name": "Hush puppies – frittelle di mais",
+      "ingredients": "farina di mais, farina di frumento, uovo, latte, cipolla, lievito istantaneo",
+      "preparation": "Mescolare la pastella densa con cipolla tritata finemente e friggerne piccole cucchiaiate nell'olio fino a doratura e completa cottura."
+    },
+    "785": {
+      "source": "CA:Toutons",
+      "name": "Toutons – pane fritto canadese",
+      "ingredients": "pasta di pane, olio, melassa",
+      "preparation": "Appiattire piccole porzioni di pasta lievitata, cuocere completamente su entrambi i lati e servire con melassa."
+    },
+    "786": {
+      "source": "NZ:Cheese scones",
+      "name": "Scones al formaggio",
+      "ingredients": "farina, lievito istantaneo, burro, latte, formaggio",
+      "preparation": "Sbriciolare il burro con farina e lievito, mescolare con formaggio e latte, ritagliare porzioni e cuocere a 200 °C fino a cottura."
+    },
+    "787": {
+      "source": "SE:Äppelkaka",
+      "name": "Äppelkaka – torta di mele svedese",
+      "ingredients": "mele, farina, burro, zucchero, cannella",
+      "preparation": "Coprire le mele affettate con briciole di burro e farina e cuocere a 180 °C finché sono tenere."
+    },
+    "788": {
+      "source": "SE:Kladdkaka",
+      "name": "Kladdkaka – torta svedese al cioccolato",
+      "ingredients": "burro, cacao, farina, zucchero, uova",
+      "preparation": "Mescolare burro fuso con gli altri ingredienti e cuocere a 175 °C finché la torta è soda e il centro raggiunge 71 °C."
+    },
+    "789": {
+      "source": "NO:Tilslørte bondepiker",
+      "name": "Tilslørte bondepiker – dessert norvegese alle mele",
+      "ingredients": "composta di mele, pangrattato, burro, panna montata",
+      "preparation": "Tostare le briciole nel burro, raffreddarle e disporle a strati con composta e panna. Refrigerare."
+    },
+    "790": {
+      "source": "FI:Vispipuuro",
+      "name": "Vispipuuro – mousse finlandese di semolino",
+      "ingredients": "mirtilli rossi, acqua, semolino, zucchero",
+      "preparation": "Cuocere i frutti in acqua, incorporare il semolino e cuocere fino ad addensamento. Lasciare raffreddare e montare fino a ottenere una consistenza spumosa."
+    },
+    "791": {
+      "source": "DK:Koldskål",
+      "name": "Koldskål – dessert danese al latticello",
+      "ingredients": "latticello, yogurt, limone, vaniglia, zucchero",
+      "preparation": "Sbattere i latticini pastorizzati con limone, zucchero e vaniglia, refrigerare e servire con biscotti."
+    },
+    "792": {
+      "source": "IS:Hrísgrjónagrautur",
+      "name": "Hrísgrjónagrautur – riso al latte islandese",
+      "ingredients": "riso, latte, acqua, cannella, sale",
+      "preparation": "Cuocere il riso in acqua, aggiungere latte e cuocere dolcemente fino a ottenere una crema. Cospargere di cannella."
+    },
+    "793": {
+      "source": "NL:Wentelteefjes",
+      "name": "Wentelteefjes – pane dorato olandese",
+      "ingredients": "pane, latte, uova, cannella, burro",
+      "preparation": "Immergere il pane nell'uovo sbattuto con latte e friggere su entrambi i lati fino a completa cottura dell'uovo."
+    },
+    "794": {
+      "source": "BE:Speculoos",
+      "name": "Speculoos – biscotti speziati",
+      "ingredients": "farina, burro, zucchero di canna, cannella, spezie",
+      "preparation": "Preparare l'impasto per biscotti, refrigerare, stendere sottilmente e cuocere a 175 °C fino a croccantezza."
+    },
+    "795": {
+      "source": "CH:Maluns",
+      "name": "Maluns – briciole svizzere di patate",
+      "ingredients": "patate cotte, farina, burro, sale",
+      "preparation": "Grattugiare le patate cotte e raffreddate, mescolare con farina e friggere nel burro mescolando fino a formare briciole dorate."
+    },
+    "796": {
+      "source": "HR:Zagorski štrukli",
+      "name": "Zagorski štrukli – rotoli croati al formaggio",
+      "ingredients": "farina, acqua, formaggio fresco, uovo, panna acida",
+      "preparation": "Arrotolare la sfoglia sottile attorno al ripieno di formaggio e uovo, tagliare in porzioni e cuocere completamente al forno con panna acida."
+    },
+    "797": {
+      "source": "SI:Prežganka",
+      "name": "Prežganka – zuppa slovena di farina tostata",
+      "ingredients": "farina, burro, acqua, carvi, uovo",
+      "preparation": "Tostare la farina nel burro, incorporare acqua e carvi, cuocere e aggiungere l'uovo sbattuto mescolando fino a cottura."
+    },
+    "798": {
+      "source": "EE:Kissell",
+      "name": "Kissell – crema di frutti rossi",
+      "ingredients": "frutti rossi, acqua, zucchero, fecola di patate",
+      "preparation": "Cuocere i frutti, aggiungere fecola sciolta in acqua fredda, mescolare fino ad addensamento e lasciare raffreddare."
+    },
+    "799": {
+      "source": "LV:Debesmanna",
+      "name": "Debesmanna – mousse lettone di mirtilli rossi",
+      "ingredients": "mirtilli rossi, semolino, acqua, zucchero",
+      "preparation": "Cuocere i mirtilli rossi in acqua, filtrare a piacere, aggiungere semolino e cuocere. Lasciare raffreddare e montare."
+    },
+    "800": {
+      "source": "LT:Kepta duona",
+      "name": "Kepta duona – pane di segale fritto",
+      "ingredients": "pane di segale, olio, aglio, sale",
+      "preparation": "Tagliare il pane a strisce, friggere fino a croccantezza e strofinare con aglio. Condire leggermente."
+    },
+    "801": {
+      "source": "GB:Pease pudding",
+      "name": "Pease pudding – purè di piselli spezzati",
+      "ingredients": "piselli gialli spezzati, cipolla, burro, sale",
+      "preparation": "Cuocere i piselli sciacquati con cipolla finché sono molto teneri, eliminare l'acqua in eccesso e schiacciare con burro."
+    },
+    "802": {
+      "source": "IE:Barmbrack",
+      "name": "Barmbrack – dolce irlandese all'uvetta",
+      "ingredients": "farina, uvetta, tè, zucchero, uovo, lievito istantaneo",
+      "preparation": "Ammollare l'uvetta nel tè, mescolare con farina, uovo e lievito istantaneo e cuocere a 170 °C fino a completa cottura."
+    },
+    "803": {
+      "source": "ID:Perkedel kentang",
+      "name": "Perkedel kentang – crocchette di patate",
+      "ingredients": "patate, scalogni, aglio, uovo, olio",
+      "preparation": "Schiacciare le patate cotte con scalogni e aglio rosolati, formare crocchette, passarle nell'uovo e friggere fino a cottura."
+    },
+    "804": {
+      "source": "PH:Ginataang kalabasa",
+      "name": "Ginataang kalabasa – zucca al cocco",
+      "ingredients": "zucca, latte di cocco, aglio, cipolla, fagiolini",
+      "preparation": "Rosolare cipolla e aglio, aggiungere zucca e latte di cocco e cuocere con i fagiolini finché tutte le verdure sono tenere."
+    },
+    "805": {
+      "source": "MY:Kuih ketayap",
+      "name": "Kuih ketayap – crêpes al pandan",
+      "ingredients": "farina, uovo, latte di cocco, pandan, cocco grattugiato, zucchero di palma",
+      "preparation": "Cuocere crêpes sottili al pandan. Cuocere cocco grattugiato con zucchero, farcire le crêpes e arrotolarle."
+    },
+    "806": {
+      "source": "SG:Tau suan",
+      "name": "Tau suan – dessert di fagioli mung",
+      "ingredients": "fagioli mung spezzati, acqua, zucchero, amido, pandan",
+      "preparation": "Cuocere i fagioli ammollati finché sono teneri, aggiungere sciroppo al pandan e addensare con amido sciolto."
+    },
+    "807": {
+      "source": "PK:Aloo palak",
+      "name": "Aloo palak – patate con spinaci",
+      "ingredients": "patate, spinaci, cipolla, aglio, cumino, curcuma",
+      "preparation": "Rosolare cipolla e spezie, aggiungere patate e acqua, cuocere finché sono tenere, incorporare spinaci e cuocere."
+    },
+    "808": {
+      "source": "BD:Begun bhaja",
+      "name": "Begun bhaja – melanzana fritta",
+      "ingredients": "melanzana, curcuma, sale, olio",
+      "preparation": "Affettare la melanzana, condire con curcuma e sale e friggere su entrambi i lati finché è tenera."
+    },
+    "809": {
+      "source": "LK:Seeni sambol",
+      "name": "Seeni sambol – cipolle caramellate",
+      "ingredients": "cipolle, peperoncino, tamarindo, zucchero, olio",
+      "preparation": "Cuocere lentamente le cipolle affettate con peperoncino e olio, aggiungere tamarindo e zucchero e lasciare caramellare."
+    },
+    "810": {
+      "source": "NP:Aloo achar",
+      "name": "Aloo achar – insalata di patate al sesamo",
+      "ingredients": "patate cotte, sesamo, limone, peperoncino, curcuma",
+      "preparation": "Mescolare patate cotte a dadini con sesamo tostato e macinato, limone e spezie scaldate nell'olio."
+    },
+    "811": {
+      "source": "IR:Shirazi salad",
+      "name": "Insalata shirazi",
+      "ingredients": "cetriolo, pomodori, cipolla, menta secca, limone",
+      "preparation": "Tagliare le verdure lavate a dadini fini e mescolare con succo di limone, menta secca e sale."
+    },
+    "812": {
+      "source": "IQ:Timman bagilla",
+      "name": "Timman bagilla – riso con fave",
+      "ingredients": "riso, fave, aneto, olio, sale",
+      "preparation": "Cuocere le fave finché sono tenere, mescolarle con riso e aneto e cuocere al vapore fino a completa cottura del riso."
+    },
+    "813": {
+      "source": "JO:Rummaniyeh-style lentils",
+      "name": "Lenticchie ispirate alla rummaniyeh",
+      "ingredients": "lenticchie, melanzana, aglio, sciroppo di melagrana, cumino",
+      "preparation": "Cuocere lenticchie e melanzana a dadini finché sono tenere, condire con aglio, cumino e sciroppo di melagrana. Variante levantina."
+    },
+    "814": {
+      "source": "TN:Slata tounsia",
+      "name": "Slata tounsia – insalata tunisina",
+      "ingredients": "cetriolo, pomodori, cipolla, menta, limone, olio d'oliva",
+      "preparation": "Tagliare le verdure lavate a dadini, mescolare con menta, limone e olio e servire appena preparata."
+    },
+    "815": {
+      "source": "GH:Oto",
+      "name": "Oto – purè di igname",
+      "ingredients": "igname, olio di palma, cipolla, uovo sodo",
+      "preparation": "Sbucciare l'igname commestibile e cuocerlo finché è tenero, schiacciarlo con cipolla cotta e olio e servire con uovo sodo."
+    },
+    "816": {
+      "source": "SN:Ngalakh",
+      "name": "Ngalakh – dessert di miglio e baobab",
+      "ingredients": "couscous di miglio, burro di arachidi, polvere di baobab, zucchero, acqua",
+      "preparation": "Cuocere il couscous al vapore, raffreddarlo e mescolarlo con burro di arachidi, polvere di baobab per uso alimentare e acqua. Refrigerare."
+    },
+    "817": {
+      "source": "TZ:Mchicha",
+      "name": "Mchicha – amaranto al cocco",
+      "ingredients": "foglie di amaranto coltivato, cipolla, pomodori, latte di cocco",
+      "preparation": "Lavare le foglie commestibili, rosolare cipolla e pomodori, aggiungere le foglie e il latte di cocco e cuocere finché sono tenere."
+    },
+    "818": {
+      "source": "UG:Kabalagala",
+      "name": "Kabalagala – frittelle di banana",
+      "ingredients": "banane mature, farina di manioca lavorata commercialmente, olio",
+      "preparation": "Schiacciare le banane con farina di manioca commestibile, formare piccoli dischi e friggere fino a completa cottura."
+    },
+    "819": {
+      "source": "CO:Hogao",
+      "name": "Hogao",
+      "ingredients": "pomodori, cipollotti, aglio, cumino, olio",
+      "preparation": "Rosolare cipollotti e aglio, aggiungere pomodori a dadini e cumino e cuocere fino ad addensamento."
     }
   }
 };
