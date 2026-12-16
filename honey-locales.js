@@ -2198,5 +2198,225 @@ window.SUNLIGHT_HONEY_LOCALES = {
         "Ümumi sabit say yoxdur. Bal üstünlük təşkil edən çiçək mənşəyinə, nektar və ya şirə mənşəyinə, bölgəyə, emal üsuluna və ya teksturaya görə təsnif edilə bilər. Yüzlərlə çiçək və bölgə adı istifadə olunur. Bir bal eyni vaxtda bir neçə kateqoriyaya aid ola bilər."
       ]
     }
+  },
+  "kk": {
+    "ui": [
+      "Бал",
+      "Бал түрлерімен, аралармен, құрылымымен және қауіпсіз тұтынумен танысыңыз.",
+      "12 айға толмаған сәбилерге бал бермеңіз. Балдың құрамында бос қанттар бар: мөлшермен тұтыныңыз.",
+      "Барлығы",
+      "Түрлері",
+      "Құрылымы",
+      "Тағамдық құндылығы мен сапасы",
+      "Аралар",
+      "Суретті жүктеу",
+      "Бөлісу",
+      "Көшіру",
+      "Көшірілді",
+      "Әрекет аяқталмады",
+      "Дереккөздер",
+      "Мақалалар ағылшын тілінде — аударылуда.",
+      "← Үйде дайындалған консервілер"
+    ],
+    "articles": {
+      "acacia": [
+        "Акация балы",
+        "Әдетте нағыз акациядан емес, ақ қарағаннан (Robinia pseudoacacia) алынады. Түсі ашық, дәмі нәзік, қанттардың құрамына байланысты көбіне ұзақ уақыт сұйық күйінде қалады. Шайға, салат тұздықтарына және жеңіл десерттерге жарайды."
+      ],
+      "linden": [
+        "Жөке балы",
+        "Аралар жөке ағашының (Tilia) хош иісті гүлдеріне қонады. Балдың түсі ашық сарыдан кәріптас түске дейін өзгеруі мүмкін, өзіне тән өсімдік хош иісі бар. Дәмі өңір мен маусымға байланысты. Сусындармен және балғын ірімшікпен жақсы үйлеседі."
+      ],
+      "buckwheat": [
+        "Қарақұмық балы",
+        "Қарақұмықтың (Fagopyrum esculentum) гүлдерінен алынады. Әдетте түсі қою, уыт немесе жер дәмін еске салатын қанық дәмі бар. Тәтті күлшелерге, маринадтарға және тұтас дәнді ұннан жасалған өнімдерге жарайды. Түсінің өзі тазалығын дәлелдемейді."
+      ],
+      "sunflower": [
+        "Күнбағыс балы",
+        "Аралар күнбағыстың (Helianthus annuus) шірнесін жинайды. Жаңа бал көбіне алтын түсті болады, салыстырмалы түрде тез кристалданып, ашық түсті қатты массаға айналуы мүмкін. Бұл қалыпты физикалық өзгеріс, жалған өнімнің белгісі емес. Нанға жағыңыз немесе ботқаға қосыңыз."
+      ],
+      "rapeseed": [
+        "Рапс балы",
+        "Рапстың (Brassica napus) гүлдерінен алынады. Әдетте түсі ашық, дәмі жұмсақ, қанттардың арақатынасына байланысты жиі тез кристалданады. Ұсақ кристалды рапс балын нанға жағу өте ыңғайлы."
+      ],
+      "clover": [
+        "Беде балы",
+        "Беде түрлері (Trifolium) әдетте нәзік гүл дәмі бар шірне береді. Түсі мен кристалдану жылдамдығы аралар барған өсімдіктердің қоспасына байланысты. Йогурт пен пісірмелерге арналған күнделікті әмбебап бал."
+      ],
+      "lavender": [
+        "Лаванда балы",
+        "Негізінен лаванданың (Lavandula) шірнесінен алынады. Көбіне хош иісті, гүл және кейде шөп реңктері болады. Лаванда хош иістендіргіші қосылған балдан ерекшеленеді. Жемістермен немесе жұмсақ ірімшіктермен ұсыныңыз."
+      ],
+      "chestnut": [
+        "Талшын балы",
+        "Жеуге жарамды талшынның (Castanea sativa) балы көбіне қою кәріптас түсті, қанық, кейде ащылау дәмді болады. Жетілдірілген ірімшіктермен үйлеседі. Жеуге жарамды талшын мен атталшын бір өсімдік емес."
+      ],
+      "heather": [
+        "Вереск балы",
+        "Кәдімгі вереск (Calluna vulgaris) өзіне тән хош иісті, кейде қоймалжың гель тәрізді бал береді. Мұндай құрылым қалыпты кристалданудан ерекшеленеді. Қанық дәмі қара нан мен ірімшікке жарасады."
+      ],
+      "manuka": [
+        "Манука балы",
+        "Жаңа Зеландиядағы Leptospermum scoparium өсімдігінен алынады; Австралияда да ұқсас өндіріс бар. Метилглиоксаль мөлшерін өлшеуге болады, сертификаттау жүйелері әртүрлі. Тағамдық манука балы медициналық емді немесе жараларға арналған стерильді медициналық өнімдерді алмастырмайды."
+      ],
+      "wildflower": [
+        "Дала гүлдерінің балы",
+        "Бірнеше өсімдік түрінің шірнесінен алынатын көпгүлді бал. Түсі, хош иісі мен құрылымы жергілікті табиғат пен маусымға байланысты өзгереді. Гүл атауы міндетті түрде жалғыз өсімдікті емес, басым көзді білдіреді."
+      ],
+      "honeydew": [
+        "Шіре балы",
+        "Аралар гүл шірнесімен қатар өсімдіктердің тәтті бөлінділерін немесе өсімдікпен қоректенетін жәндіктердің бөлінділерін жинайды. Орман шіре балы көбіне қою түсті, гүл хош иісі әлсіздеу болады. Бұл жалған өнім емес, балдың танылған санаты."
+      ],
+      "crystallization": [
+        "Сұйық, қою және кристалданған бал",
+        "Глюкоза балдың көптеген түрлерінде табиғи түрде кристалдар түзеді. Қанттардың арақатынасы, ылғалдылық, температура және кристалдану орталықтары үдерістің жылдамдығы мен құрылымына әсер етеді. Қатты бал да табиғи болуы мүмкін. Жұмсарту үшін жылы су моншасын қолданыңыз, шамадан тыс қыздырмаңыз және құтыға су кіргізбеңіз."
+      ],
+      "cream": [
+        "Крем-бал",
+        "Бақыланатын ұсақ кристалдану біркелкі, жағуға ыңғайлы құрылым түзеді. Таза крем-балда кілегей немесе сүт өнімдері міндетті түрде болмайды. Кейбір өнімдерге жеміс немесе хош иістендіргіш қосылатындықтан, құрамын тексеріңіз."
+      ],
+      "comb": [
+        "Кәрездегі бал",
+        "Бал жеуге жарамды ара балауызынан жасалған кәрез ішінде сатылады. Оны тікелей жеуге немесе ұяшықтардан сығып алуға болады; балауызды шайнап, кейін тастауға болады. Басқа бал сияқты, оны 12 айға толмаған сәбилерге беруге болмайды."
+      ],
+      "nutrition": [
+        "Тағамдық құндылығы және ықтимал пайдасы",
+        "Бал негізінен қанттар мен судан, аз мөлшердегі басқа қосылыстардан тұрады. Энергия береді, бірақ бос қанттарға жатады, сондықтан мөлшермен тұтыну қажет. Бір жастан асқан адамдардың жөтелін жеңілдетуі мүмкін; инфекцияны емдемейді және емнің орнын баспайды."
+      ],
+      "storage": [
+        "Қауіпсіз сақтау және сапа",
+        "Балды таза, тығыз жабылған тағамдық ыдыста, құрғақ жерде, ыстықтан және тікелей күн сәулесінен алыс сақтаңыз. Таза, құрғақ қасық қолданыңыз. Тұрақты көбік, қышқыл иіс немесе әдеттен тыс ашу артық ылғалдың не бұзылудың белгісі болуы мүмкін. Үйдегі сумен немесе отпен сынау балдың түпнұсқалығын сенімді анықтамайды."
+      ],
+      "safety": [
+        "Кімдер балдан бас тартуы керек?",
+        "Нәресте ботулизмінің қаупіне байланысты 12 айға толмаған сәбилерге ешқашан бал бермеңіз, тіпті қыздырылған балды да. Балға аллергиясы бар адамдар одан бас тартуы керек. Қант диабеті бар адамдар көмірсу мөлшерін есепке алуы қажет: бал қантсыз балама емес."
+      ],
+      "bees": [
+        "Қандай аралар бал өндіреді?",
+        "Батыс бал арасы (Apis mellifera) ауыл шаруашылығында кеңінен өсіріледі. Азия бал араларына Apis cerana, A. dorsata және A. florea жатады. Шаншары жоқ аралар да бал жинайды. Жұмысшы аралар шірне жинап өңдейді; аналық ара жұмыртқа салады, ал аталық аралар — еркек даралар. Аралардың барлық түрі жинап алуға болатын бал өндірмейді."
+      ],
+      "nectar": [
+        "Шірнеден балға дейін",
+        "Жинаушы аралар шірнені ұяға әкеледі. Аралар ферменттер қосып, шірнені жұмысшы аралар арасында тасымалдайды, балауыз ұяшықтарына орналастырады, булану мен желдету арқылы ылғалын азайтады. Піскен бал балауызбен жабылуы мүмкін. Ара отбасы оны энергия қоры ретінде пайдаланады."
+      ],
+      "pollination": [
+        "Тозаңдану және аралардың биі",
+        "Бал аралары қорек жинағанда гүлдер арасында тозаң тасымалдап, көптеген өсімдіктердің көбеюіне көмектеседі. Тербелмелі би қорек көзінің бағыты мен қашықтығы туралы ақпарат бере алады. Әртүрлі жергілікті гүлдерді отырғызыңыз, пестицидтерді қажетсіз қолданбаңыз, жабайы аралардың мекендерін және өсірілетін ара отбасыларын қорғаңыз."
+      ],
+      "varieties": [
+        "Балдың қанша түрі бар?",
+        "Жалпыға ортақ тұрақты саны жоқ. Балды басым гүл көзі, шірне немесе шіре текті болуы, өңірі, өңдеу тәсілі не құрылымы бойынша жіктеуге болады. Жүздеген гүлдік және өңірлік атау қолданылады. Бір бал бір мезгілде бірнеше санатқа жатуы мүмкін."
+      ]
+    }
+  },
+  "uz": {
+    "ui": [
+      "Asal",
+      "Asal turlari, asalarilar, tuzilishi va xavfsiz iste'mol bilan tanishing.",
+      "12 oylikdan kichik chaqaloqlarga asal bermang. Asalda erkin shakarlar bor: me'yorida iste'mol qiling.",
+      "Barchasi",
+      "Turlari",
+      "Tuzilishi",
+      "Ozuqaviy qiymat va sifat",
+      "Asalarilar",
+      "Rasmni yuklab olish",
+      "Ulashish",
+      "Nusxalash",
+      "Nusxalandi",
+      "Amalni bajarib bo'lmadi",
+      "Manbalar",
+      "Maqolalar ingliz tilida — tarjima davom etmoqda.",
+      "← Uy konservalari"
+    ],
+    "articles": {
+      "acacia": [
+        "Akatsiya asali",
+        "Odatda haqiqiy akatsiyadan emas, soxta akatsiyadan (Robinia pseudoacacia) olinadi. Och rangli va nozik ta'mli bu asal shakarlar tarkibi tufayli ko'pincha uzoqroq suyuq qoladi. Choy, salat souslari va yengil desertlarga mos."
+      ],
+      "linden": [
+        "Jo'ka asali",
+        "Asalarilar jo'kaning (Tilia) xushbo'y gullariga qo'nadi. Asal och sariqdan qahrabo rangigacha bo'lishi, o'ziga xos o'simlik iforiga ega bo'lishi mumkin. Ta'mi hudud va mavsumga bog'liq. Ichimliklar va yangi pishloq bilan yaxshi mos keladi."
+      ],
+      "buckwheat": [
+        "Grechixa asali",
+        "Grechixa (Fagopyrum esculentum) gullaridan olinadi. Odatda to'q rangli, solod yoki tuproqni eslatuvchi kuchli ta'mga ega. Ziravorli kulchalar, marinadlar va butun donli pishiriqlarga mos. Rangning o'zi soflikni isbotlamaydi."
+      ],
+      "sunflower": [
+        "Kungaboqar asali",
+        "Asalarilar kungaboqardan (Helianthus annuus) nektar yig'adi. Yangi asal ko'pincha tillarang bo'lib, nisbatan tez kristallanib och rangli qattiq massaga aylanishi mumkin. Bu tabiiy fizik o'zgarish, soxtalashtirish dalili emas. Nonga surting yoki bo'tqaga qo'shing."
+      ],
+      "rapeseed": [
+        "Raps asali",
+        "Raps (Brassica napus) gullaridan olinadi. Odatda och rangli va yumshoq ta'mli, shakarlar nisbati sabab ko'pincha tez kristallanadi. Mayda kristalli raps asalini nonga surtish ayniqsa qulay."
+      ],
+      "clover": [
+        "Sebarga asali",
+        "Sebarga turlari (Trifolium) odatda mayin gul ta'mli nektar beradi. Rang va kristallanish tezligi asalarilar tashrif buyurgan o'simliklar aralashmasiga bog'liq. Yogurt va pishiriqlar uchun kundalik universal asal."
+      ],
+      "lavender": [
+        "Lavanda asali",
+        "Asosan lavanda (Lavandula) nektaridan olinadi. Ko'pincha xushbo'y, gul va ba'zan o'tsimon iforlarga ega. Lavanda aromatizatori qo'shilgan asaldan farq qiladi. Meva yoki yumshoq pishloqlar bilan torting."
+      ],
+      "chestnut": [
+        "Kashtan asali",
+        "Yeyiladigan kashtan (Castanea sativa) asali ko'pincha to'q qahrabo rangli, boy va ba'zan taxir ta'mli bo'ladi. Yetiltirilgan pishloqlar bilan mos keladi. Yeyiladigan kashtan va ot kashtani bir xil o'simlik emas."
+      ],
+      "heather": [
+        "Veresk asali",
+        "Oddiy veresk (Calluna vulgaris) o'ziga xos xushbo'y, ba'zan jelesimon tuzilishga ega asal beradi. Bu tuzilish odatiy kristallanishdan farq qiladi. Kuchli ta'mi qora non va pishloqqa mos."
+      ],
+      "manuka": [
+        "Manuka asali",
+        "Yangi Zelandiyadagi Leptospermum scoparium o'simligidan olinadi; Avstraliyada ham shunga yaqin ishlab chiqarish mavjud. Metilglioksal miqdorini o'lchash mumkin, sertifikatlash tizimlari farq qiladi. Oziq-ovqat uchun mo'ljallangan manuka asali tibbiy davolash yoki yaralar uchun steril tibbiy mahsulotlar o'rnini bosmaydi."
+      ],
+      "wildflower": [
+        "Yovvoyi gullar asali",
+        "Bir nechta o'simlik turi nektaridan tayyorlangan ko'p gulli asal. Rangi, ifori va tuzilishi mahalliy landshaft va mavsumga qarab o'zgaradi. Gul nomi albatta yagona o'simlikni emas, ustun manbani bildiradi."
+      ],
+      "honeydew": [
+        "Shira asali",
+        "Asalarilar faqat gul nektarini emas, balki o'simliklarning shirin ajratmalarini yoki o'simlik bilan oziqlanadigan hasharotlarning ajratmalarini ham yig'adi. O'rmon shira asali ko'pincha to'q rangli va gul ifori kamroq seziladi. Bu tan olingan asal toifasi, soxta mahsulot emas."
+      ],
+      "crystallization": [
+        "Suyuq, quyuq va kristallangan asal",
+        "Glyukoza ko'plab asal turlarida tabiiy ravishda kristallar hosil qiladi. Shakarlar nisbati, namlik, harorat va kristallanish markazlari tezlik va tuzilishga ta'sir qiladi. Qattiq asal ham tabiiy bo'lishi mumkin. Yumshatish uchun iliq suvli vannadan foydalaning, ortiqcha qizdirmang va idishga suv kirishiga yo'l qo'ymang."
+      ],
+      "cream": [
+        "Krem-asal",
+        "Nazoratli mayda kristallanish silliq, surtish uchun qulay tuzilma hosil qiladi. Sof krem-asal tarkibida qaymoq yoki sut mahsulotlari bo'lishi shart emas. Ayrim mahsulotlarga meva yoki aromatizator qo'shilishi sababli tarkibini tekshiring."
+      ],
+      "comb": [
+        "Mumkatakdagi asal",
+        "Asal yeyish mumkin bo'lgan asalari mumi kataklarida sotiladi. Uni bevosita iste'mol qilish yoki kataklardan siqib olish mumkin; mumni chaynab, keyin tashlash mumkin. Boshqa asal kabi, uni 12 oylikdan kichik chaqaloqlarga berish mumkin emas."
+      ],
+      "nutrition": [
+        "Ozuqaviy qiymat va ehtimoliy foydalar",
+        "Asal asosan shakarlar va suvdan, oz miqdordagi boshqa birikmalardan iborat. Energiya beradi, ammo erkin shakarlar toifasiga kiradi va me'yorida iste'mol qilinishi kerak. Bir yoshdan katta odamlarda yo'talni yengillashtirishi mumkin; infeksiyani davolamaydi va davolash o'rnini bosmaydi."
+      ],
+      "storage": [
+        "Xavfsiz saqlash va sifat",
+        "Asalni oziq-ovqat uchun mos, toza, mahkam yopilgan idishda, quruq joyda, issiqlik va bevosita quyosh nuridan uzoqda saqlang. Toza, quruq qoshiq ishlating. Uzoq saqlanadigan ko'pik, nordon hid yoki noodatiy achish ortiqcha namlik yoki buzilish belgisi bo'lishi mumkin. Uyda suv yoki olov bilan sinash asalning haqiqiyligini ishonchli aniqlamaydi."
+      ],
+      "safety": [
+        "Kimlar asaldan saqlanishi kerak?",
+        "Chaqaloqlar botulizmi xavfi tufayli 12 oylikdan kichik bolalarga hech qachon, hatto pishirilgan asal ham bermang. Asalga allergiyasi ma'lum bo'lganlar undan saqlanishi kerak. Diabeti bor odamlar uglevod miqdorini hisobga olishlari lozim: asal shakarsiz muqobil emas."
+      ],
+      "bees": [
+        "Qaysi asalarilar asal ishlab chiqaradi?",
+        "G'arbiy asalari (Apis mellifera) qishloq xo'jaligida keng boqiladi. Osiyo asalarilari orasida Apis cerana, A. dorsata va A. florea bor. Nishsiz asalarilar ham asal zaxiralaydi. Ishchi asalarilar nektarni yig'ib qayta ishlaydi; ona ari tuxum qo'yadi, erkak arilar esa erkak jinsli bo'ladi. Asalarilarning barcha turlari yig'ib olish mumkin bo'lgan asal ishlab chiqarmaydi."
+      ],
+      "nectar": [
+        "Nektardan asalgacha",
+        "Yig'uvchi asalarilar nektarni uyaga olib keladi. Asalarilar ferment qo'shadi, nektarni ishchi arilar o'rtasida uzatadi, mum kataklariga joylaydi va bug'lanish hamda shamollatish orqali namligini kamaytiradi. Yetilgan asal mum bilan yopilishi mumkin. Ari oilasi uni energiya zaxirasi sifatida ishlatadi."
+      ],
+      "pollination": [
+        "Changlatish va asalarilar raqsi",
+        "Asalarilar ozuqa yig'ayotganda gullar orasida chang ko'chirib, ko'plab o'simliklarning ko'payishiga yordam beradi. Tebranish raqsi ozuqaning yo'nalishi va masofasi haqida axborot bera oladi. Turli mahalliy gullarni eking, pestitsidlardan keraksiz foydalanmang, yovvoyi asalarilar yashash joylarini va boqiladigan ari oilalarini asrang."
+      ],
+      "varieties": [
+        "Asalning nechta turi mavjud?",
+        "Umumiy qat'iy son mavjud emas. Asalni ustun gul manbasi, nektar yoki shira kelib chiqishi, hudud, ishlov berish usuli yoki tuzilishiga qarab tasniflash mumkin. Yuzlab gul va hudud nomlari ishlatiladi. Bitta asal bir vaqtning o'zida bir nechta toifaga kirishi mumkin."
+      ]
+    }
   }
 };
