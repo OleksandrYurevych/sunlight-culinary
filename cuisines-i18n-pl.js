@@ -1,4 +1,4 @@
-/* Partial translation: 550/1000. Not enabled until complete. */
+/* Partial translation: 600/1000. Not enabled until complete. */
 window.SUNLIGHT_CUISINES_PL={
   "labels": [
     "Kuchnie świata",
@@ -3312,6 +3312,306 @@ window.SUNLIGHT_CUISINES_PL={
       "name": "Tajine zitoune",
       "ingredients": "kurczak, oliwki, marchew, cebula, cytryna",
       "preparation": "Duś kurczaka i warzywa, aż mięso osiągnie 74°C, dodaj oliwki i cytrynę, dokładnie podgrzej."
+    },
+    "550": {
+      "source": "DZ:Kalb el louz",
+      "name": "Kalb el louz",
+      "ingredients": "gruba semolina, cukier, masło, migdały, woda z kwiatów pomarańczy",
+      "preparation": "Wymieszaj semolinę z masłem i cukrem, piecz do pełnego wypieczenia i zrumienienia, nasącz syropem aromatyzowanym spożywczą wodą z kwiatów pomarańczy."
+    },
+    "551": {
+      "source": "LY:Bazeen",
+      "name": "Bazeen",
+      "ingredients": "mąka jęczmienna, woda, jagnięcina, pomidor, ziemniak",
+      "preparation": "Gotuj mąkę jęczmienną w wodzie do pełnej gotowości i zgęstnienia. Podawaj z miękką jagnięciną i gulaszem pomidorowo-ziemniaczanym."
+    },
+    "552": {
+      "source": "LY:Shorba libiya",
+      "name": "Shorba libiya",
+      "ingredients": "jagnięcina, pomidor, makaron orzo, ugotowana ciecierzyca, mięta",
+      "preparation": "Duś jagnięcinę w bulionie pomidorowym do miękkości, dodaj orzo i ciecierzycę, gotuj do miękkości makaronu i dopraw miętą."
+    },
+    "553": {
+      "source": "LY:Mbakbaka",
+      "name": "Mbakbaka",
+      "ingredients": "makaron, kurczak, pomidor, cebula, chili",
+      "preparation": "Duś kurczaka w sosie pomidorowym do osiągnięcia 74°C wewnątrz mięsa, dodaj makaron i wodę, gotuj do miękkości."
+    },
+    "554": {
+      "source": "LY:Asida with date syrup",
+      "name": "Asida z syropem daktylowym",
+      "ingredients": "mąka pszenna, woda, masło, syrop daktylowy",
+      "preparation": "Roztrzep mąkę w wodzie i gotuj, mieszając, do pełnej gotowości i gładkiej konsystencji. Podawaj z masłem i syropem daktylowym."
+    },
+    "555": {
+      "source": "SD:Ful sudani",
+      "name": "Ful sudani",
+      "ingredients": "ugotowany bób, pomidor, cebula, cytryna, olej sezamowy",
+      "preparation": "Podgrzej bób, lekko rozgnieć i dodaj umyte warzywa, cytrynę i olej. Przy niedoborze G6PD unikaj bobu."
+    },
+    "556": {
+      "source": "SD:Salata aswad",
+      "name": "Salata aswad",
+      "ingredients": "bakłażan, masło orzechowe, pomidor, czosnek, cytryna",
+      "preparation": "Upiecz bakłażana do miękkości, rozgnieć z masłem orzechowym, umytym i posiekanym pomidorem, czosnkiem i cytryną."
+    },
+    "557": {
+      "source": "SD:Bamia stew",
+      "name": "Gulasz bamia",
+      "ingredients": "okra, wołowina, pomidor, cebula, czosnek",
+      "preparation": "Duś wołowinę z cebulą i pomidorem do miękkości, dodaj okrę i czosnek, gotuj do pełnej gotowości."
+    },
+    "558": {
+      "source": "SD:Basbousa",
+      "name": "Basbousa",
+      "ingredients": "semolina, jogurt, masło, cukier, syrop",
+      "preparation": "Wymieszaj semolinę z jogurtem, masłem i cukrem, piecz w 180°C do pełnego wypieczenia i nasącz syropem."
+    },
+    "559": {
+      "source": "KE:Githeri",
+      "name": "Githeri",
+      "ingredients": "ugotowana kukurydza, ugotowana fasola, cebula, pomidor",
+      "preparation": "Podsmaż cebulę i pomidor, dodaj ugotowaną kukurydzę i fasolę, gotuj, aż całość będzie gorąca."
+    },
+    "560": {
+      "source": "KE:Irio",
+      "name": "Irio",
+      "ingredients": "ziemniaki, zielony groszek, kukurydza, masło",
+      "preparation": "Ugotuj ziemniaki i groszek do miękkości, rozgnieć z masłem, wmieszaj ugotowaną kukurydzę."
+    },
+    "561": {
+      "source": "KE:Kachumbari",
+      "name": "Kachumbari",
+      "ingredients": "pomidory, cebula, chili, cytryna, kolendra",
+      "preparation": "Umyj warzywa i zioła, posiekaj pomidory i obraną cebulę, połącz z chili, kolendrą i cytryną, podawaj świeże."
+    },
+    "562": {
+      "source": "KE:Mandazi",
+      "name": "Mandazi",
+      "ingredients": "mąka, drożdże, mleko kokosowe, cukier, kardamon",
+      "preparation": "Zagnieć ciasto, odstaw do wyrośnięcia, pokrój w trójkąty i smaż do pełnej gotowości w środku."
+    },
+    "563": {
+      "source": "TZ:Mchuzi wa samaki",
+      "name": "Mchuzi wa samaki",
+      "ingredients": "ryba, mleko kokosowe, pomidor, cebula, kurkuma",
+      "preparation": "Duś warzywa w mleku kokosowym z kurkumą, dodaj rybę i gotuj do osiągnięcia 63°C wewnątrz."
+    },
+    "564": {
+      "source": "TZ:Chipsi mayai",
+      "name": "Chipsi mayai",
+      "ingredients": "ziemniaki, jajka, olej, sól",
+      "preparation": "Usmaż paski ziemniaków do miękkości, zalej roztrzepanymi jajkami i smaż do całkowitego ścięcia."
+    },
+    "565": {
+      "source": "TZ:Maharage ya nazi",
+      "name": "Maharage ya nazi",
+      "ingredients": "ugotowana fasola, mleko kokosowe, cebula, pomidor",
+      "preparation": "Podsmaż cebulę i pomidor, dodaj ugotowaną fasolę i mleko kokosowe, duś do zgęstnienia."
+    },
+    "566": {
+      "source": "TZ:Vitumbua",
+      "name": "Vitumbua",
+      "ingredients": "mąka ryżowa, mleko kokosowe, drożdże, cukier, kardamon",
+      "preparation": "Odstaw ciasto do wyrośnięcia, smaż na patelni z małymi okrągłymi zagłębieniami, obracając do pełnej gotowości."
+    },
+    "567": {
+      "source": "UG:Rolex",
+      "name": "Rolex",
+      "ingredients": "chapati, jajka, kapusta, pomidor, cebula",
+      "preparation": "Usmaż omlet z umytymi i posiekanymi warzywami do całkowitego ścięcia, zwiń w ciepły placek chapati."
+    },
+    "568": {
+      "source": "UG:Groundnut sauce",
+      "name": "Sos z orzeszków ziemnych",
+      "ingredients": "pasta z orzeszków ziemnych, cebula, pomidor, woda",
+      "preparation": "Duś cebulę i pomidor, wmieszaj pastę orzechową i wodę, gotuj do uzyskania gładkiej, gęstej konsystencji."
+    },
+    "569": {
+      "source": "UG:Posho",
+      "name": "Posho",
+      "ingredients": "mąka kukurydziana, woda",
+      "preparation": "Stopniowo wsypuj mąkę kukurydzianą do gorącej wody, mieszając, i gotuj zgodnie z instrukcją na opakowaniu do zgęstnienia i pełnej gotowości."
+    },
+    "570": {
+      "source": "UG:Luwombo-inspired chicken",
+      "name": "Kurczak inspirowany luwombo",
+      "ingredients": "kurczak, pasta z orzeszków ziemnych, pomidor, cebula, liście bananowca",
+      "preparation": "Zawiń kurczaka z sosem w oczyszczone liście bananowca przeznaczone do kontaktu z żywnością i gotuj na parze do osiągnięcia 74°C w całym mięsie."
+    },
+    "571": {
+      "source": "GH:Waakye",
+      "name": "Waakye",
+      "ingredients": "ryż, ugotowana fasola czarne oczko, woda, sól",
+      "preparation": "Gotuj ryż z ugotowaną fasolą do miękkości. Wersja uproszczona bez liści sorgo."
+    },
+    "572": {
+      "source": "GH:Kelewele",
+      "name": "Kelewele",
+      "ingredients": "dojrzałe plantany, imbir, chili, olej",
+      "preparation": "Obierz plantany, pokrój w kostkę, dopraw imbirem i chili, smaż do zrumienienia i miękkości."
+    },
+    "573": {
+      "source": "GH:Kontomire-inspired stew",
+      "name": "Gulasz inspirowany kontomire",
+      "ingredients": "szpinak, pomidor, cebula, ugotowane jajka, olej palmowy",
+      "preparation": "Gotuj umyty szpinak z pomidorem i cebulą, dodaj ugotowane jajka i dokładnie podgrzej. Wersja ze szpinakiem."
+    },
+    "574": {
+      "source": "GH:Nkatenkwan",
+      "name": "Nkatenkwan",
+      "ingredients": "kurczak, pasta z orzeszków ziemnych, pomidor, cebula, bulion",
+      "preparation": "Duś kurczaka z warzywami i pastą orzechową, aż mięso osiągnie 74°C, a zupa zgęstnieje."
+    },
+    "575": {
+      "source": "SN:Ceebu jën-inspired fish rice",
+      "name": "Ryż z rybą inspirowany ceebu jën",
+      "ingredients": "ryba, ryż, pomidor, marchew, kapusta",
+      "preparation": "Ugotuj warzywa i ryż w bulionie pomidorowym, ugotuj rybę do 63°C wewnątrz i podawaj razem."
+    },
+    "576": {
+      "source": "SN:Mafé",
+      "name": "Mafé",
+      "ingredients": "wołowina, pasta z orzeszków ziemnych, pomidor, batat, cebula",
+      "preparation": "Duś wołowinę z cebulą i pomidorem do miękkości, dodaj batata i pastę orzechową, gotuj do pełnej gotowości."
+    },
+    "577": {
+      "source": "SN:Pastels with fish",
+      "name": "Pastels z rybą",
+      "ingredients": "mąka, woda, ugotowana ryba, cebula, pietruszka",
+      "preparation": "Napełnij krążki ciasta rozdrobnioną ugotowaną rybą bez ości i ugotowaną cebulą, zlep i smaż do pełnej gotowości ciasta."
+    },
+    "578": {
+      "source": "SN:Thiakry",
+      "name": "Thiakry",
+      "ingredients": "kuskus z prosa, jogurt, cukier, wanilia",
+      "preparation": "Ugotuj kuskus z prosa zgodnie z instrukcją na opakowaniu, szybko ostudź, wymieszaj z pasteryzowanym jogurtem i cukrem, schłodź."
+    },
+    "579": {
+      "source": "ZA:Bobotie",
+      "name": "Bobotie",
+      "ingredients": "mielona wołowina, cebula, curry w proszku, chleb, mleko, jajka",
+      "preparation": "Usmaż mięso z cebulą i przyprawami do 71°C, wymieszaj z namoczonym chlebem, zalej jajkami z mlekiem i piecz, aż wierzchnia warstwa osiągnie 71°C."
+    },
+    "580": {
+      "source": "ZA:Bunny chow",
+      "name": "Bunny chow",
+      "ingredients": "bochenek chleba, kurczak, ziemniak, pomidor, przyprawy curry",
+      "preparation": "Duś curry z kurczakiem, aż ziemniaki zmiękną, a mięso osiągnie 74°C. Podawaj w wydrążonym chlebie."
+    },
+    "581": {
+      "source": "ZA:Melktert",
+      "name": "Melktert – tarta mleczna",
+      "ingredients": "ciasto, mleko, jajka, cukier, mąka, cynamon",
+      "preparation": "Napełnij ciasto kremem mlecznym, piecz do osiągnięcia 71°C w środku, szybko ostudź i posyp cynamonem."
+    },
+    "582": {
+      "source": "ZA:Malva pudding",
+      "name": "Malva pudding",
+      "ingredients": "mąka, jajko, cukier, dżem morelowy, śmietanka, masło",
+      "preparation": "Wymieszaj ciasto z dżemem, piecz do pełnego wypieczenia, polej ciepłym sosem ze śmietanki i masła."
+    },
+    "583": {
+      "source": "ZW:Muriwo une dovi",
+      "name": "Muriwo une dovi",
+      "ingredients": "zielone warzywa liściaste, masło orzechowe, cebula, pomidor",
+      "preparation": "Duś umyte liście z cebulą i pomidorem, dodaj masło orzechowe i gotuj do miękkości."
+    },
+    "584": {
+      "source": "ZW:Dovi chicken",
+      "name": "Kurczak dovi",
+      "ingredients": "kurczak, masło orzechowe, pomidor, cebula",
+      "preparation": "Duś kurczaka z pomidorem, cebulą i masłem orzechowym, aż mięso osiągnie 74°C wewnątrz."
+    },
+    "585": {
+      "source": "ZW:Mupunga une dovi",
+      "name": "Mupunga une dovi",
+      "ingredients": "ryż, masło orzechowe, woda, sól",
+      "preparation": "Ugotuj ryż do miękkości, wmieszaj rozcieńczone masło orzechowe i dokładnie podgrzej."
+    },
+    "586": {
+      "source": "ZW:Mutakura",
+      "name": "Mutakura",
+      "ingredients": "ugotowana kukurydza, ugotowana fasola, ugotowane orzeszki ziemne",
+      "preparation": "Połącz całkowicie ugotowaną kukurydzę, fasolę i orzeszki ziemne, gotuj w wodzie, aż całość będzie bardzo gorąca i miękka."
+    },
+    "587": {
+      "source": "ZM:Nshima",
+      "name": "Nshima",
+      "ingredients": "kasza kukurydziana, woda",
+      "preparation": "Wsypuj kaszę do gorącej wody, mieszając, i gotuj zgodnie z instrukcją na opakowaniu do uzyskania gładkiej, zwartej masy."
+    },
+    "588": {
+      "source": "ZM:Chikanda-inspired peanut loaf",
+      "name": "Blok orzechowy inspirowany chikandą",
+      "ingredients": "mielone orzeszki ziemne, skrobia ziemniaczana, woda, chili",
+      "preparation": "Gotuj mieszankę orzechów i skrobi, mieszając, do pełnej gotowości i zgęstnienia, ostudź w naczyniu. Wersja bez bulw dzikich storczyków."
+    },
+    "589": {
+      "source": "ZM:Kapenta-style dried fish stew",
+      "name": "Gulasz z suszonych ryb w stylu kapenta",
+      "ingredients": "kupne suszone małe ryby, pomidor, cebula, olej",
+      "preparation": "Przygotuj ryby zgodnie z instrukcją na opakowaniu, duś z cebulą i pomidorem do pełnej gotowości. Sprawdź, czy nie ma twardych ości."
+    },
+    "590": {
+      "source": "ZM:Chibwabwa with groundnuts",
+      "name": "Chibwabwa z orzeszkami ziemnymi",
+      "ingredients": "jadalne liście dyni przeznaczone do spożycia, pasta z orzeszków ziemnych, pomidor, cebula",
+      "preparation": "Umyj jadalne liście i usuń twarde łodygi, duś z cebulą, pomidorem i pastą orzechową do całkowitej miękkości."
+    },
+    "591": {
+      "source": "MG:Ravitoto-inspired greens",
+      "name": "Zielenina inspirowana ravitoto",
+      "ingredients": "szpinak, wieprzowina, czosnek, cebula",
+      "preparation": "Duś wieprzowinę, aż będzie miękka i bezpiecznie ugotowana, dodaj umyty posiekany szpinak i czosnek, gotuj do pełnej gotowości. Wersja zastępująca liście manioku szpinakiem."
+    },
+    "592": {
+      "source": "MG:Akoho sy voanio",
+      "name": "Akoho sy voanio",
+      "ingredients": "kurczak, mleko kokosowe, pomidor, cebula, imbir",
+      "preparation": "Duś kurczaka z mlekiem kokosowym, warzywami i imbirem, aż mięso osiągnie 74°C wewnątrz."
+    },
+    "593": {
+      "source": "MG:Mofo gasy",
+      "name": "Mofo gasy",
+      "ingredients": "mąka ryżowa, drożdże, cukier, woda",
+      "preparation": "Odstaw ciasto do wyrośnięcia, smaż małe porcje na patelni z okrągłymi zagłębieniami do pełnej gotowości z obu stron."
+    },
+    "594": {
+      "source": "MG:Lasary voatabia",
+      "name": "Lasary voatabia",
+      "ingredients": "pomidory, cebula, limonka, sól",
+      "preparation": "Umyj pomidory, posiekaj z obraną cebulą, dopraw limonką i podawaj świeże."
+    },
+    "595": {
+      "source": "US:Mac and cheese",
+      "name": "Mac and cheese – makaron z serem",
+      "ingredients": "makaron, mleko, mąka, cheddar",
+      "preparation": "Ugotuj makaron, przygotuj sos z mleka i mąki, rozpuść w nim ser i połącz z makaronem."
+    },
+    "596": {
+      "source": "US:Blueberry pancakes",
+      "name": "Placuszki z borówkami",
+      "ingredients": "mąka, mleko, jajko, borówki, proszek do pieczenia",
+      "preparation": "Wymieszaj ciasto, delikatnie dodaj umyte borówki i smaż małe placuszki do pełnej gotowości."
+    },
+    "597": {
+      "source": "US:New England clam chowder",
+      "name": "New England clam chowder – zupa z małżami",
+      "ingredients": "ugotowane małże, ziemniaki, cebula, mleko, śmietanka",
+      "preparation": "Gotuj ziemniaki i cebulę do miękkości, dodaj mleko, śmietankę i ugotowane małże, dokładnie podgrzej."
+    },
+    "598": {
+      "source": "US:Apple pie",
+      "name": "Szarlotka amerykańska",
+      "ingredients": "ciasto na tartę, jabłka, cukier, cynamon",
+      "preparation": "Napełnij ciasto pokrojonymi jabłkami i cukrem cynamonowym, przykryj ciastem i piecz do pełnego wypieczenia."
+    },
+    "599": {
+      "source": "CA:Tourtière",
+      "name": "Tourtière – kanadyjski placek mięsny",
+      "ingredients": "ciasto na tartę, mielona wieprzowina, cebula, ziemniak, przyprawy",
+      "preparation": "Usmaż mięso z cebulą i ziemniakiem do osiągnięcia 71°C w mięsie, zamknij nadzienie w cieście i piecz do pełnego wypieczenia."
     }
   }
 };
