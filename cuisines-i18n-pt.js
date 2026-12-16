@@ -1,4 +1,4 @@
-/* Portuguese translation: 520/1000; not yet enabled in the UI. */
+/* Portuguese translation: 640/1000; not yet enabled in the UI. */
 window.SUNLIGHT_CUISINES_PT={
   "labels": [
     "Cozinhas do mundo",
@@ -3132,6 +3132,726 @@ window.SUNLIGHT_CUISINES_PT={
       "name": "Thareed – estufado com pão",
       "ingredients": "borrego, batatas, cenouras, tomates, pão achatado",
       "preparation": "Estufar borrego e legumes até ficarem tenros e bem cozinhados, servir sobre pão achatado partido."
+    },
+    "520": {
+      "source": "AE:Chebab",
+      "name": "Chebab – panquecas emiradenses",
+      "ingredients": "farinha, fermento de padeiro, leite, ovo, cardamomo",
+      "preparation": "Deixar a massa levedar e cozinhar completamente pequenas panquecas de ambos os lados."
+    },
+    "521": {
+      "source": "AE:Harees",
+      "name": "Harees – trigo com frango",
+      "ingredients": "grãos de trigo, frango, água, ghee",
+      "preparation": "Cozer trigo e frango até ficarem muito tenros e o frango atingir 74 °C; retirar os ossos e triturar tudo em conjunto."
+    },
+    "522": {
+      "source": "AE:Khameer bread",
+      "name": "Pão khameer",
+      "ingredients": "farinha, fermento de padeiro, leite, cardamomo, sésamo",
+      "preparation": "Amassar, deixar levedar, formar pães redondos, polvilhar com sésamo e assar completamente."
+    },
+    "523": {
+      "source": "QA:Chicken machboos",
+      "name": "Machboos de frango",
+      "ingredients": "frango, arroz, lima seca, tomates, especiarias",
+      "preparation": "Cozer o frango com especiarias e tomates até atingir 74 °C no interior, cozinhar o arroz no caldo temperado."
+    },
+    "524": {
+      "source": "QA:Madrouba",
+      "name": "Madrouba – arroz cremoso do Catar",
+      "ingredients": "arroz, frango, leite, cebola, especiarias",
+      "preparation": "Cozer arroz e frango até o arroz ficar muito tenro e a carne atingir 74 °C; desfiar a carne e triturar com leite."
+    },
+    "525": {
+      "source": "QA:Sago pudding",
+      "name": "Pudim de sagu",
+      "ingredients": "pérolas de sagu de qualidade alimentar, açúcar, açafrão, água de rosas",
+      "preparation": "Cozer o sagu segundo a embalagem até ficar tenro e transparente, juntar açúcar, açafrão e água de rosas comestível."
+    },
+    "526": {
+      "source": "QA:Regag bread",
+      "name": "Pão regag",
+      "ingredients": "farinha, água, sal",
+      "preparation": "Espalhar uma camada fina de massa líquida e lisa numa chapa quente e cozinhar até ficar crocante e cozida."
+    },
+    "527": {
+      "source": "BH:Muhammar",
+      "name": "Muhammar – arroz doce do Barém",
+      "ingredients": "arroz, açúcar, cardamomo, açafrão, manteiga",
+      "preparation": "Cozer o arroz até ficar tenro, temperar com açúcar dissolvido, especiarias e manteiga, cozinhar brevemente a vapor e servir."
+    },
+    "528": {
+      "source": "BH:Bahraini saloona",
+      "name": "Saloona do Barém",
+      "ingredients": "frango, batata, curgete, tomates, especiarias",
+      "preparation": "Estufar frango e legumes com especiarias até os legumes ficarem tenros e a carne atingir 74 °C."
+    },
+    "529": {
+      "source": "BH:Khanfaroosh",
+      "name": "Khanfaroosh – sonhos do Barém",
+      "ingredients": "farinha de arroz, farinha de trigo, ovo, açúcar, cardamomo",
+      "preparation": "Preparar a massa e fritar pequenas porções até estarem completamente cozidas."
+    },
+    "530": {
+      "source": "BH:Balaleet",
+      "name": "Balaleet – aletria doce com omelete",
+      "ingredients": "massa fina, ovos, açúcar, cardamomo",
+      "preparation": "Cozer a massa com açúcar e cardamomo e guarnecer com uma omelete completamente cozinhada."
+    },
+    "531": {
+      "source": "KW:Marag bamya",
+      "name": "Marag bamya – estufado de quiabo",
+      "ingredients": "quiabo, borrego, tomates, alho, cebola",
+      "preparation": "Estufar o borrego em molho de tomate até ficar tenro, juntar quiabo e cozinhar completamente."
+    },
+    "532": {
+      "source": "KW:Chicken murabyan-inspired rice",
+      "name": "Arroz com frango ao estilo murabyan",
+      "ingredients": "arroz, frango, cebola, endro, especiarias",
+      "preparation": "Cozinhar o frango com cebola e especiarias até 74 °C, juntar arroz e caldo e cozer até ficar tenro. Variante com frango do arroz com camarão."
+    },
+    "533": {
+      "source": "KW:Gers ogaily",
+      "name": "Gers ogaily – bolo do Kuwait",
+      "ingredients": "farinha, ovos, açúcar, cardamomo, açafrão, sésamo",
+      "preparation": "Bater ovos e açúcar, incorporar farinha e especiarias e assar completamente numa forma polvilhada com sésamo."
+    },
+    "534": {
+      "source": "KW:Darabeel-inspired pastry",
+      "name": "Pastéis ao estilo darabeel",
+      "ingredients": "massa fina, manteiga, açúcar, canela",
+      "preparation": "Barrar a massa com manteiga, polvilhar com açúcar e canela, enrolar e assar até ficar crocante."
+    },
+    "535": {
+      "source": "YE:Saltah-inspired stew",
+      "name": "Estufado ao estilo saltah",
+      "ingredients": "carne de vaca, tomates, cebola, batata, feno-grego",
+      "preparation": "Estufar a carne com os legumes até ficar tenra, temperar com uma pequena quantidade culinária de feno-grego e servir quente."
+    },
+    "536": {
+      "source": "YE:Chicken mandi",
+      "name": "Mandi de frango",
+      "ingredients": "frango, arroz, cardamomo, cominhos, caldo",
+      "preparation": "Assar o frango temperado até atingir 74 °C no interior, cozer o arroz no caldo com especiarias e servir em conjunto. Variante de forno."
+    },
+    "537": {
+      "source": "YE:Bint al-sahn",
+      "name": "Bint al-sahn – pão em camadas com mel",
+      "ingredients": "farinha, ovos, fermento de padeiro, ghee, mel",
+      "preparation": "Sobrepor camadas finas de massa levedada com ghee, assar completamente e regar com mel."
+    },
+    "538": {
+      "source": "YE:Shafout",
+      "name": "Shafout – pão com iogurte",
+      "ingredients": "pão achatado, iogurte, hortelã, coentros, alho",
+      "preparation": "Dispor camadas de pão achatado cozido com iogurte pasteurizado e ervas lavadas e refrigerar até servir."
+    },
+    "539": {
+      "source": "SY:Muhammara",
+      "name": "Muhammara – pasta de pimentos e nozes",
+      "ingredients": "pimentos vermelhos, nozes, pão ralado, xarope de romã",
+      "preparation": "Assar e descascar os pimentos, triturar com nozes, pão ralado e xarope de romã; refrigerar."
+    },
+    "540": {
+      "source": "SY:Kibbeh bil sanieh",
+      "name": "Kibbeh bil sanieh – kibbeh no forno",
+      "ingredients": "bulgur, carne de vaca picada, cebola, pinhões",
+      "preparation": "Preparar o bulgur, misturar com carne e dispor em camadas com cebola e pinhões; assar até o centro atingir 71 °C."
+    },
+    "541": {
+      "source": "SY:Shish barak",
+      "name": "Shish barak – pastéis com iogurte",
+      "ingredients": "farinha, carne de vaca picada, cebola, iogurte",
+      "preparation": "Rechear pequenos discos de massa com carne, fechar e cozer em molho de iogurte aquecido suavemente até o recheio atingir 71 °C."
+    },
+    "542": {
+      "source": "SY:Harak osbao",
+      "name": "Harak osbao – lentilhas com massa",
+      "ingredients": "lentilhas, massa, cebola, tamarindo, coentros",
+      "preparation": "Cozer lentilhas e massa até ficarem tenras, temperar com tamarindo e guarnecer com cebola frita e ervas."
+    },
+    "543": {
+      "source": "PS:Maftoul",
+      "name": "Maftoul – cuscuz palestiniano com frango",
+      "ingredients": "grãos de maftoul, frango, grão-de-bico cozido, cebola, caldo",
+      "preparation": "Cozer o frango em caldo até atingir 74 °C no interior, preparar o maftoul segundo a embalagem e servir com grão-de-bico quente e frango."
+    },
+    "544": {
+      "source": "PS:Sumaghiyyeh-inspired stew",
+      "name": "Estufado ao estilo sumaghiyyeh",
+      "ingredients": "carne de vaca, acelgas, grão-de-bico cozido, sumagre, tahini",
+      "preparation": "Estufar a carne até ficar tenra, juntar acelgas lavadas e grão-de-bico, temperar com sumagre e tahini e cozinhar completamente."
+    },
+    "545": {
+      "source": "PS:Qidreh",
+      "name": "Qidreh – arroz com borrego e grão-de-bico",
+      "ingredients": "arroz, borrego, grão-de-bico cozido, alho, curcuma",
+      "preparation": "Estufar o borrego até ficar tenro, misturar com arroz, grão-de-bico e caldo temperado e cozinhar até o arroz ficar tenro."
+    },
+    "546": {
+      "source": "PS:Qatayef with walnuts",
+      "name": "Qatayef de nozes",
+      "ingredients": "farinha, sêmola, fermento de padeiro, nozes, calda de açúcar",
+      "preparation": "Cozinhar pequenas panquecas, rechear com nozes, fechar e assar completamente; regar com calda."
+    },
+    "547": {
+      "source": "DZ:Rechta",
+      "name": "Rechta – massa argelina",
+      "ingredients": "massa, frango, nabo, grão-de-bico cozido, canela",
+      "preparation": "Cozer frango e legumes até a carne atingir 74 °C no interior, juntar grão-de-bico e servir com massa cozida."
+    },
+    "548": {
+      "source": "DZ:Mhajeb",
+      "name": "Mhajeb – pão recheado com tomate",
+      "ingredients": "sêmola, farinha, cebola, tomates, óleo",
+      "preparation": "Preparar uma massa macia, estender finamente, rechear com cebola e tomates cozinhados, dobrar e cozinhar completamente numa chapa."
+    },
+    "549": {
+      "source": "DZ:Tajine zitoune",
+      "name": "Tajine zitoune – frango com azeitonas",
+      "ingredients": "frango, azeitonas, cenoura, cebola, limão",
+      "preparation": "Estufar frango e legumes até a carne atingir 74 °C, juntar azeitonas e limão e aquecer bem."
+    },
+    "550": {
+      "source": "DZ:Kalb el louz",
+      "name": "Kalb el louz – bolo de sêmola",
+      "ingredients": "sêmola grossa, açúcar, manteiga, amêndoas, água de flor de laranjeira",
+      "preparation": "Misturar sêmola com manteiga e açúcar, assar até ficar dourada e cozida, embeber em calda de água de flor de laranjeira comestível."
+    },
+    "551": {
+      "source": "LY:Bazeen",
+      "name": "Bazeen – massa de cevada com borrego",
+      "ingredients": "farinha de cevada, água, borrego, tomates, batata",
+      "preparation": "Cozer a farinha de cevada em água até engrossar e estar completamente cozida; servir com borrego tenro e estufado de tomate e batata."
+    },
+    "552": {
+      "source": "LY:Shorba libiya",
+      "name": "Shorba libiya – sopa líbia",
+      "ingredients": "borrego, tomates, massa orzo, grão-de-bico cozido, hortelã",
+      "preparation": "Estufar o borrego em caldo de tomate até ficar tenro, juntar orzo e grão-de-bico, cozer a massa até ficar tenra e temperar com hortelã."
+    },
+    "553": {
+      "source": "LY:Mbakbaka",
+      "name": "Mbakbaka – massa líbia com frango",
+      "ingredients": "massa, frango, tomates, cebola, malagueta",
+      "preparation": "Estufar o frango em molho de tomate até atingir 74 °C no interior, juntar massa e água e cozinhar até ficar tenra."
+    },
+    "554": {
+      "source": "LY:Asida with date syrup",
+      "name": "Asida com xarope de tâmaras",
+      "ingredients": "farinha de trigo, água, manteiga, xarope de tâmaras",
+      "preparation": "Incorporar farinha na água e cozer mexendo até ficar lisa e completamente cozida; servir com manteiga e xarope de tâmaras."
+    },
+    "555": {
+      "source": "SD:Ful sudani",
+      "name": "Ful sudani – favas sudanesas",
+      "ingredients": "favas cozidas, tomates, cebola, limão, óleo de sésamo",
+      "preparation": "Aquecer as favas, esmagar ligeiramente e juntar legumes lavados, limão e óleo. Evitar favas em caso de deficiência de G6PD."
+    },
+    "556": {
+      "source": "SD:Salata aswad",
+      "name": "Salata aswad – salada de beringela",
+      "ingredients": "beringela, manteiga de amendoim, tomates, alho, limão",
+      "preparation": "Assar a beringela até ficar tenra e esmagar com manteiga de amendoim, tomates lavados e picados, alho e limão."
+    },
+    "557": {
+      "source": "SD:Bamia stew",
+      "name": "Estufado bamia",
+      "ingredients": "quiabo, carne de vaca, tomates, cebola, alho",
+      "preparation": "Estufar a carne com cebola e tomates até ficar tenra, juntar quiabo e alho e cozinhar completamente."
+    },
+    "558": {
+      "source": "SD:Basbousa",
+      "name": "Basbousa – bolo de sêmola",
+      "ingredients": "sêmola, iogurte, manteiga, açúcar, calda de açúcar",
+      "preparation": "Misturar sêmola com iogurte, manteiga e açúcar, assar a 180 °C até estar cozida e embeber com calda."
+    },
+    "559": {
+      "source": "KE:Githeri",
+      "name": "Githeri – milho com feijão",
+      "ingredients": "milho cozido, feijão cozido, cebola, tomates",
+      "preparation": "Refogar cebola e tomates, juntar milho e feijão cozidos e estufar até tudo estar bem quente."
+    },
+    "560": {
+      "source": "KE:Irio",
+      "name": "Irio – puré queniano",
+      "ingredients": "batatas, ervilhas verdes, milho, manteiga",
+      "preparation": "Cozer batatas e ervilhas até ficarem tenras, esmagar com manteiga e incorporar milho cozido."
+    },
+    "561": {
+      "source": "KE:Kachumbari",
+      "name": "Kachumbari – salada de tomate",
+      "ingredients": "tomates, cebola, malagueta, limão, coentros",
+      "preparation": "Lavar os ingredientes, picar tomates e cebola descascada, misturar com malagueta, coentros e limão e servir acabada de preparar."
+    },
+    "562": {
+      "source": "KE:Mandazi",
+      "name": "Mandazi – sonhos da África Oriental",
+      "ingredients": "farinha, fermento de padeiro, leite de coco, açúcar, cardamomo",
+      "preparation": "Amassar, deixar levedar, cortar triângulos e fritar até estarem completamente cozidos por dentro."
+    },
+    "563": {
+      "source": "TZ:Mchuzi wa samaki",
+      "name": "Mchuzi wa samaki – peixe em molho de coco",
+      "ingredients": "peixe, leite de coco, tomates, cebola, curcuma",
+      "preparation": "Cozer os legumes em leite de coco com curcuma, juntar peixe e cozinhar até atingir 63 °C no interior."
+    },
+    "564": {
+      "source": "TZ:Chipsi mayai",
+      "name": "Chipsi mayai – omelete de batatas fritas",
+      "ingredients": "batatas, ovos, óleo, sal",
+      "preparation": "Fritar as batatas em palitos até ficarem tenras, verter ovos batidos e deixar solidificar completamente."
+    },
+    "565": {
+      "source": "TZ:Maharage ya nazi",
+      "name": "Maharage ya nazi – feijão com coco",
+      "ingredients": "feijão cozido, leite de coco, cebola, tomates",
+      "preparation": "Refogar cebola e tomates, juntar feijão cozido e leite de coco e cozinhar até engrossar."
+    },
+    "566": {
+      "source": "TZ:Vitumbua",
+      "name": "Vitumbua – bolinhos de arroz e coco",
+      "ingredients": "farinha de arroz, leite de coco, fermento de padeiro, açúcar, cardamomo",
+      "preparation": "Deixar a massa levedar e cozinhar numa frigideira com pequenas cavidades redondas, virando até estarem completamente cozidos."
+    },
+    "567": {
+      "source": "UG:Rolex",
+      "name": "Rolex – chapati com omelete",
+      "ingredients": "chapati, ovos, couve, tomates, cebola",
+      "preparation": "Cozinhar a omelete com legumes lavados e picados até solidificar completamente e enrolar num chapati quente."
+    },
+    "568": {
+      "source": "UG:Groundnut sauce",
+      "name": "Molho de amendoim",
+      "ingredients": "pasta de amendoim, cebola, tomates, água",
+      "preparation": "Cozer cebola e tomates, incorporar pasta de amendoim e água e cozinhar até obter um molho liso e espesso."
+    },
+    "569": {
+      "source": "UG:Posho",
+      "name": "Posho – papas de milho",
+      "ingredients": "farinha de milho, água",
+      "preparation": "Incorporar gradualmente farinha de milho na água quente e cozinhar segundo a embalagem até engrossar e estar completamente cozida."
+    },
+    "570": {
+      "source": "UG:Luwombo-inspired chicken",
+      "name": "Frango ao estilo luwombo",
+      "ingredients": "frango, pasta de amendoim, tomates, cebola, folhas de bananeira",
+      "preparation": "Envolver frango e molho em folhas de bananeira limpas e próprias para uso alimentar e cozinhar a vapor até o frango atingir 74 °C em todas as partes."
+    },
+    "571": {
+      "source": "GH:Waakye",
+      "name": "Waakye – arroz com feijão-frade",
+      "ingredients": "arroz, feijão-frade cozido, água, sal",
+      "preparation": "Cozer o arroz com feijão-frade cozido até ficar tenro. Variante simplificada sem folhas de sorgo."
+    },
+    "572": {
+      "source": "GH:Kelewele",
+      "name": "Kelewele – bananas-pão fritas com especiarias",
+      "ingredients": "bananas-pão maduras, gengibre, malagueta, óleo",
+      "preparation": "Descascar e cortar as bananas em cubos, temperar com gengibre e malagueta e fritar até ficarem douradas e tenras."
+    },
+    "573": {
+      "source": "GH:Kontomire-inspired stew",
+      "name": "Estufado ao estilo kontomire",
+      "ingredients": "espinafres, tomates, cebola, ovos cozidos, óleo de palma",
+      "preparation": "Cozinhar espinafres lavados com tomates e cebola, juntar ovos cozidos e aquecer bem. Variante com espinafres."
+    },
+    "574": {
+      "source": "GH:Nkatenkwan",
+      "name": "Nkatenkwan – sopa de frango e amendoim",
+      "ingredients": "frango, pasta de amendoim, tomates, cebola, caldo",
+      "preparation": "Estufar frango com legumes e pasta de amendoim até a carne atingir 74 °C e a sopa engrossar."
+    },
+    "575": {
+      "source": "SN:Ceebu jën-inspired fish rice",
+      "name": "Arroz com peixe ao estilo ceebu jën",
+      "ingredients": "peixe, arroz, tomates, cenoura, couve",
+      "preparation": "Cozinhar legumes e arroz em caldo de tomate, cozinhar o peixe até atingir 63 °C no interior e servir em conjunto."
+    },
+    "576": {
+      "source": "SN:Mafé",
+      "name": "Mafé – estufado de vaca com amendoim",
+      "ingredients": "carne de vaca, pasta de amendoim, tomates, batata-doce, cebola",
+      "preparation": "Estufar a carne com cebola e tomates até ficar tenra, juntar batata-doce e pasta de amendoim e cozinhar completamente."
+    },
+    "577": {
+      "source": "SN:Pastels with fish",
+      "name": "Pastéis de peixe",
+      "ingredients": "farinha, água, peixe cozido, cebola, salsa",
+      "preparation": "Rechear discos de massa com peixe cozido desfiado e sem espinhas e cebola cozinhada, fechar e fritar até a massa estar cozida."
+    },
+    "578": {
+      "source": "SN:Thiakry",
+      "name": "Thiakry – sobremesa de painço com iogurte",
+      "ingredients": "cuscuz de painço, iogurte, açúcar, baunilha",
+      "preparation": "Cozinhar o cuscuz segundo a embalagem, arrefecer rapidamente, misturar com iogurte pasteurizado e açúcar e refrigerar."
+    },
+    "579": {
+      "source": "ZA:Bobotie",
+      "name": "Bobotie – empadão sul-africano de carne",
+      "ingredients": "carne de vaca picada, cebola, caril em pó, pão, leite, ovos",
+      "preparation": "Cozinhar carne com cebola e especiarias até 71 °C, misturar com pão demolhado, cobrir com ovo e leite e assar até a camada superior atingir 71 °C."
+    },
+    "580": {
+      "source": "ZA:Bunny chow",
+      "name": "Bunny chow – pão recheado com caril",
+      "ingredients": "pão inteiro, frango, batata, tomates, especiarias de caril",
+      "preparation": "Estufar o caril de frango até as batatas ficarem tenras e a carne atingir 74 °C, servir dentro do pão sem miolo."
+    },
+    "581": {
+      "source": "ZA:Melktert",
+      "name": "Melktert – tarte de leite",
+      "ingredients": "massa, leite, ovos, açúcar, farinha, canela",
+      "preparation": "Rechear a massa com creme de leite, assar até o centro atingir 71 °C, arrefecer rapidamente e polvilhar com canela."
+    },
+    "582": {
+      "source": "ZA:Malva pudding",
+      "name": "Malva pudding – pudim sul-africano",
+      "ingredients": "farinha, ovo, açúcar, doce de alperce, natas, manteiga",
+      "preparation": "Misturar a massa com doce, assar completamente e regar com molho quente de natas e manteiga."
+    },
+    "583": {
+      "source": "ZW:Muriwo une dovi",
+      "name": "Muriwo une dovi – legumes com amendoim",
+      "ingredients": "folhas verdes, manteiga de amendoim, cebola, tomates",
+      "preparation": "Estufar as folhas lavadas com cebola e tomates, juntar manteiga de amendoim e cozinhar até ficarem tenras."
+    },
+    "584": {
+      "source": "ZW:Dovi chicken",
+      "name": "Frango dovi",
+      "ingredients": "frango, manteiga de amendoim, tomates, cebola",
+      "preparation": "Estufar o frango com tomates, cebola e manteiga de amendoim até a carne atingir 74 °C no interior."
+    },
+    "585": {
+      "source": "ZW:Mupunga une dovi",
+      "name": "Mupunga une dovi – arroz com amendoim",
+      "ingredients": "arroz, manteiga de amendoim, água, sal",
+      "preparation": "Cozer o arroz até ficar tenro, incorporar manteiga de amendoim diluída e aquecer bem."
+    },
+    "586": {
+      "source": "ZW:Mutakura",
+      "name": "Mutakura – mistura de milho e leguminosas",
+      "ingredients": "milho cozido, feijão cozido, amendoins cozidos",
+      "preparation": "Misturar milho, feijão e amendoins completamente cozidos e estufar em água até tudo estar bem quente e tenro."
+    },
+    "587": {
+      "source": "ZM:Nshima",
+      "name": "Nshima – papas de milho",
+      "ingredients": "sêmola de milho, água",
+      "preparation": "Incorporar a sêmola na água quente e cozinhar segundo a embalagem até ficar lisa e firme."
+    },
+    "588": {
+      "source": "ZM:Chikanda-inspired peanut loaf",
+      "name": "Bolo de amendoim ao estilo chikanda",
+      "ingredients": "amendoins moídos, fécula de batata, água, malagueta",
+      "preparation": "Cozer a mistura de amendoim e fécula mexendo até engrossar e estar completamente cozida e deixar arrefecer numa forma. Variante sem tubérculos de orquídeas silvestres."
+    },
+    "589": {
+      "source": "ZM:Kapenta-style dried fish stew",
+      "name": "Estufado de peixe seco ao estilo kapenta",
+      "ingredients": "peixes pequenos secos comerciais, tomates, cebola, óleo",
+      "preparation": "Preparar o peixe segundo a embalagem e cozinhar completamente com cebola e tomates; verificar se não tem espinhas duras."
+    },
+    "590": {
+      "source": "ZM:Chibwabwa with groundnuts",
+      "name": "Chibwabwa com amendoim",
+      "ingredients": "folhas de abóbora comestíveis de qualidade alimentar, pasta de amendoim, tomates, cebola",
+      "preparation": "Lavar as folhas comestíveis e retirar os talos duros, estufar com cebola, tomates e pasta de amendoim até ficarem completamente tenras."
+    },
+    "591": {
+      "source": "MG:Ravitoto-inspired greens",
+      "name": "Legumes ao estilo ravitoto",
+      "ingredients": "espinafres, carne de porco, alho, cebola",
+      "preparation": "Estufar a carne até ficar tenra e bem cozinhada, juntar espinafres lavados e picados e alho e cozinhar completamente. Variante com espinafres em vez de folhas de mandioca."
+    },
+    "592": {
+      "source": "MG:Akoho sy voanio",
+      "name": "Akoho sy voanio – frango com coco",
+      "ingredients": "frango, leite de coco, tomates, cebola, gengibre",
+      "preparation": "Estufar o frango com leite de coco, legumes e gengibre até a carne atingir 74 °C no interior."
+    },
+    "593": {
+      "source": "MG:Mofo gasy",
+      "name": "Mofo gasy – bolinhos malgaxes de arroz",
+      "ingredients": "farinha de arroz, fermento de padeiro, açúcar, água",
+      "preparation": "Deixar a massa levedar, cozinhar pequenas porções numa frigideira com cavidades redondas de ambos os lados até estarem completamente cozidas."
+    },
+    "594": {
+      "source": "MG:Lasary voatabia",
+      "name": "Lasary voatabia – salada de tomate",
+      "ingredients": "tomates, cebola, lima, sal",
+      "preparation": "Lavar os tomates, picar com cebola descascada, temperar com lima e servir acabada de preparar."
+    },
+    "595": {
+      "source": "US:Mac and cheese",
+      "name": "Macarrão com queijo",
+      "ingredients": "massa, leite, farinha, cheddar",
+      "preparation": "Cozer a massa, preparar um molho com leite e farinha, derreter o queijo no molho e misturar com a massa."
+    },
+    "596": {
+      "source": "US:Blueberry pancakes",
+      "name": "Panquecas de mirtilos",
+      "ingredients": "farinha, leite, ovo, mirtilos, fermento em pó",
+      "preparation": "Preparar a massa, incorporar mirtilos lavados e cozinhar completamente pequenas panquecas."
+    },
+    "597": {
+      "source": "US:New England clam chowder",
+      "name": "Sopa de amêijoas da Nova Inglaterra",
+      "ingredients": "amêijoas cozidas, batatas, cebola, leite, natas",
+      "preparation": "Cozer batatas e cebola até ficarem tenras, juntar leite, natas e amêijoas cozidas e aquecer bem."
+    },
+    "598": {
+      "source": "US:Apple pie",
+      "name": "Tarte de maçã",
+      "ingredients": "massa para tarte, maçãs, açúcar, canela",
+      "preparation": "Rechear a massa com maçãs em fatias e açúcar com canela, cobrir com massa e assar completamente."
+    },
+    "599": {
+      "source": "CA:Tourtière",
+      "name": "Tourtière – empada canadiana de carne",
+      "ingredients": "massa para tarte, carne de porco picada, cebola, batata, especiarias",
+      "preparation": "Cozinhar carne picada com cebola e batata até 71 °C, envolver em massa e assar completamente."
+    },
+    "600": {
+      "source": "CA:Butter tarts",
+      "name": "Butter tarts – tartes pequenas de manteiga",
+      "ingredients": "massa, manteiga, açúcar mascavado, ovo",
+      "preparation": "Rechear as formas de massa com uma mistura de manteiga, açúcar e ovo; assar até o recheio atingir 71 °C."
+    },
+    "601": {
+      "source": "CA:Split pea soup",
+      "name": "Sopa de ervilhas partidas",
+      "ingredients": "ervilhas partidas, cenoura, cebola, fiambre",
+      "preparation": "Cozer as ervilhas e os legumes até ficarem tenros, juntar fiambre e aquecer bem."
+    },
+    "602": {
+      "source": "CA:Maple baked beans",
+      "name": "Feijão no forno com xarope de ácer",
+      "ingredients": "feijão branco pequeno cozido, xarope de ácer, cebola, mostarda",
+      "preparation": "Misturar o feijão cozido com cebola, xarope e mostarda e assar tapado até a mistura borbulhar."
+    },
+    "603": {
+      "source": "CU:Ropa vieja",
+      "name": "Ropa vieja",
+      "ingredients": "carne de vaca, tomates, pimentos, cebola, cominhos",
+      "preparation": "Estufar a carne até ficar tenra, desfiar e cozinhar com tomates, pimentos e cebola."
+    },
+    "604": {
+      "source": "CU:Picadillo",
+      "name": "Picadillo cubano",
+      "ingredients": "carne de vaca picada, tomates, cebola, azeitonas, passas",
+      "preparation": "Cozinhar carne picada até 71 °C, juntar tomates, cebola, azeitonas e passas e estufar em lume brando."
+    },
+    "605": {
+      "source": "CU:Tostones",
+      "name": "Tostones",
+      "ingredients": "bananas-pão verdes, óleo, sal",
+      "preparation": "Fritar os pedaços de banana descascada até ficarem tenros, esmagar e fritar novamente até ficarem crocantes."
+    },
+    "606": {
+      "source": "CU:Flan cubano",
+      "name": "Pudim cubano",
+      "ingredients": "ovos, leite condensado, leite, açúcar",
+      "preparation": "Verter a mistura de ovos e leite sobre caramelo numa forma, assar em banho-maria até atingir 71 °C no centro e arrefecer rapidamente."
+    },
+    "607": {
+      "source": "JM:Jerk chicken",
+      "name": "Frango jerk jamaicano",
+      "ingredients": "frango, pimenta-da-jamaica, tomilho, malagueta, cebolinhas",
+      "preparation": "Marinar o frango com especiarias no frigorífico e assar no forno ou grelhar até atingir 74 °C no interior."
+    },
+    "608": {
+      "source": "JM:Jamaican beef patty",
+      "name": "Pastel jamaicano de carne de vaca",
+      "ingredients": "massa, carne de vaca picada, cebola, especiarias de caril",
+      "preparation": "Cozinhar carne picada com especiarias até 71 °C, rechear discos de massa e assar completamente."
+    },
+    "609": {
+      "source": "JM:Festival",
+      "name": "Festival – sonhos jamaicanos",
+      "ingredients": "farinha, sêmola de milho, açúcar, fermento em pó, água",
+      "preparation": "Preparar a massa, formar pequenos pedaços alongados e fritar até estarem cozidos por dentro."
+    },
+    "610": {
+      "source": "JM:Callaloo-style greens",
+      "name": "Legumes ao estilo callaloo",
+      "ingredients": "espinafres, tomates, cebola, tomilho",
+      "preparation": "Estufar os espinafres lavados com cebola, tomates e tomilho até ficarem tenros. Variante com espinafres."
+    },
+    "611": {
+      "source": "DO:Sancocho dominicano",
+      "name": "Sancocho dominicano",
+      "ingredients": "frango, carne de vaca, abóbora, banana-pão, batata",
+      "preparation": "Estufar a carne de vaca até ficar tenra, juntar frango e legumes e cozinhar até o frango atingir 74 °C e os legumes ficarem tenros."
+    },
+    "612": {
+      "source": "DO:Habichuelas guisadas",
+      "name": "Habichuelas guisadas – feijão estufado",
+      "ingredients": "feijão cozido, tomates, cebola, alho, orégãos",
+      "preparation": "Estufar o feijão cozido com cebola e alho refogados, orégãos e tomates até engrossar."
+    },
+    "613": {
+      "source": "DO:Pollo guisado",
+      "name": "Pollo guisado – frango estufado",
+      "ingredients": "frango, tomates, pimentos, cebola, orégãos",
+      "preparation": "Dourar o frango, juntar os legumes e estufar até a carne atingir 74 °C."
+    },
+    "614": {
+      "source": "DO:Habichuelas con dulce",
+      "name": "Habichuelas con dulce – feijão doce",
+      "ingredients": "feijão vermelho cozido, leite, leite de coco, açúcar, canela",
+      "preparation": "Triturar o feijão cozido com leite e cozinhar com leite de coco, açúcar e canela até ficar cremoso."
+    },
+    "615": {
+      "source": "CR:Olla de carne",
+      "name": "Olla de carne",
+      "ingredients": "carne de vaca, milho, batata, cenoura, abóbora",
+      "preparation": "Estufar a carne até ficar tenra, juntar legumes e cozinhar até ficarem tenros."
+    },
+    "616": {
+      "source": "CR:Chorreadas",
+      "name": "Chorreadas",
+      "ingredients": "milho fresco, farinha, leite, óleo",
+      "preparation": "Triturar milho com farinha e leite e cozinhar completamente pequenas panquecas."
+    },
+    "617": {
+      "source": "CR:Picadillo de chayote",
+      "name": "Picadillo de chuchu",
+      "ingredients": "chuchu, cebola, carne de vaca picada, alho",
+      "preparation": "Cozinhar a carne picada até 71 °C, juntar chuchu descascado e cortado em cubos e cebola e estufar até ficar tenro."
+    },
+    "618": {
+      "source": "CR:Arroz con pollo",
+      "name": "Arroz com frango",
+      "ingredients": "arroz, frango, cenoura, pimentos, ervilhas",
+      "preparation": "Cozinhar o frango até 74 °C, desfiar e misturar com arroz cozido em caldo e legumes."
+    },
+    "619": {
+      "source": "CL:Pastel de choclo",
+      "name": "Pastel de choclo – empadão de milho",
+      "ingredients": "milho, leite, carne de vaca picada, cebola",
+      "preparation": "Cozinhar carne picada e cebola até 71 °C, cobrir com puré de milho cozido e assar até ficar quente e dourado."
+    },
+    "620": {
+      "source": "CL:Cazuela de ave",
+      "name": "Cazuela de ave – sopa de frango",
+      "ingredients": "frango, batata, abóbora, milho, arroz",
+      "preparation": "Estufar frango com legumes e arroz até tudo ficar tenro e o frango atingir 74 °C."
+    },
+    "621": {
+      "source": "CL:Sopaipillas",
+      "name": "Sopaipillas",
+      "ingredients": "farinha, abóbora cozida, manteiga, óleo",
+      "preparation": "Amassar a abóbora com farinha, cortar discos e fritar até estarem completamente cozidos."
+    },
+    "622": {
+      "source": "CL:Leche asada",
+      "name": "Leche asada – leite assado",
+      "ingredients": "leite, ovos, açúcar, baunilha",
+      "preparation": "Bater os ingredientes e assar numa forma até atingir 71 °C no centro; arrefecer rapidamente."
+    },
+    "623": {
+      "source": "EC:Locro de papa",
+      "name": "Locro de papa – sopa de batata",
+      "ingredients": "batata, leite, cebola, queijo, urucum",
+      "preparation": "Cozer batatas com cebola e urucum, esmagar parcialmente, juntar leite e queijo e aquecer bem."
+    },
+    "624": {
+      "source": "EC:Encebollado",
+      "name": "Encebollado",
+      "ingredients": "atum, mandioca comestível descascada comercial, tomates, cebola, lima",
+      "preparation": "Preparar a mandioca processada segundo a embalagem; cozer atum em caldo de tomate até 63 °C, juntar mandioca e guarnecer com cebola e lima."
+    },
+    "625": {
+      "source": "EC:Bolón de verde",
+      "name": "Bolón de verde",
+      "ingredients": "bananas-pão verdes, queijo, óleo",
+      "preparation": "Cozinhar as bananas descascadas até ficarem tenras, esmagar com queijo, formar bolas e fritar até ficarem quentes por dentro."
+    },
+    "626": {
+      "source": "EC:Arroz con menestra",
+      "name": "Arroz con menestra – arroz com lentilhas",
+      "ingredients": "arroz, lentilhas, tomates, cebola, cominhos",
+      "preparation": "Estufar as lentilhas com legumes até ficarem tenras e servir com arroz cozido."
+    },
+    "627": {
+      "source": "BO:Silpancho",
+      "name": "Silpancho",
+      "ingredients": "bife de vaca, pão ralado, arroz, batata, ovo",
+      "preparation": "Panar o bife inteiro, cozinhar até atingir 63 °C no interior e deixar repousar três minutos; servir com arroz, batatas cozidas e ovo completamente cozinhado."
+    },
+    "628": {
+      "source": "BO:Salteñas-inspired pastry",
+      "name": "Pastéis ao estilo salteñas",
+      "ingredients": "massa, carne de vaca picada, batata, ervilhas, cebola",
+      "preparation": "Cozinhar o recheio de carne e legumes até 71 °C, arrefecer rapidamente, rechear a massa e assar completamente."
+    },
+    "629": {
+      "source": "BO:Majadito",
+      "name": "Majadito",
+      "ingredients": "arroz, carne de vaca cozida, cebola, tomates, ovo",
+      "preparation": "Cozinhar arroz com tomates e cebola, juntar carne cozida desfiada e aquecer bem; servir com ovo cozinhado."
+    },
+    "630": {
+      "source": "BO:Humintas al horno",
+      "name": "Humintas de forno",
+      "ingredients": "milho fresco, queijo, manteiga, anis",
+      "preparation": "Triturar o milho, misturar com queijo, manteiga e anis e assar em pequenas formas até solidificar."
+    },
+    "631": {
+      "source": "PY:Chipa",
+      "name": "Chipa",
+      "ingredients": "amido de mandioca comestível comercial, queijo, ovo, manteiga",
+      "preparation": "Misturar a massa, formar anéis e assar até estarem completamente cozidos."
+    },
+    "632": {
+      "source": "PY:Mbejú",
+      "name": "Mbejú",
+      "ingredients": "amido de mandioca comestível comercial, queijo, manteiga, leite",
+      "preparation": "Preparar uma massa granulada, prensar numa frigideira e cozinhar completamente de ambos os lados."
+    },
+    "633": {
+      "source": "PY:Bori bori",
+      "name": "Bori bori",
+      "ingredients": "frango, caldo, sêmola de milho, queijo, legumes",
+      "preparation": "Cozer frango e legumes até a carne atingir 74 °C no interior, juntar pequenas bolas de milho e queijo e cozinhar completamente."
+    },
+    "634": {
+      "source": "PY:Chipa guasu",
+      "name": "Chipa guasu",
+      "ingredients": "milho fresco, leite, queijo, ovos, cebola",
+      "preparation": "Triturar milho com leite, juntar cebola refogada, queijo e ovos e assar até atingir 71 °C no centro."
+    },
+    "635": {
+      "source": "AU:Lamingtons",
+      "name": "Lamingtons – bolos australianos",
+      "ingredients": "pão de ló, cacau, açúcar em pó, coco ralado",
+      "preparation": "Cortar o pão de ló cozido em cubos, mergulhar em cobertura de cacau e passar por coco ralado."
+    },
+    "636": {
+      "source": "AU:Australian meat pie",
+      "name": "Empada australiana de carne",
+      "ingredients": "massa, carne de vaca picada, cebola, molho de carne",
+      "preparation": "Cozinhar carne picada com cebola e molho até 71 °C, rechear a massa e assar completamente."
+    },
+    "637": {
+      "source": "AU:ANZAC biscuits",
+      "name": "Bolachas ANZAC",
+      "ingredients": "flocos de aveia, farinha, coco ralado, xarope dourado, manteiga",
+      "preparation": "Misturar ingredientes secos com manteiga derretida e xarope, formar bolachas e assar completamente."
+    },
+    "638": {
+      "source": "AU:Pumpkin soup",
+      "name": "Sopa de abóbora",
+      "ingredients": "abóbora, cebola, caldo, natas",
+      "preparation": "Cozer abóbora e cebola no caldo até ficarem tenras, triturar, juntar natas e aquecer bem."
+    },
+    "639": {
+      "source": "NZ:Hāngī-inspired oven meal",
+      "name": "Refeição de forno ao estilo hāngī",
+      "ingredients": "frango, batata-doce, abóbora, couve",
+      "preparation": "Assar frango e legumes numa travessa tapada até os legumes ficarem tenros e o frango atingir 74 °C. Variante de forno."
     }
   }
 };
