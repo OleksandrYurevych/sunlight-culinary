@@ -1,4 +1,4 @@
-/* Italian translation: 520/1000; not yet enabled in the UI. */
+/* Italian translation: 620/1000; not yet enabled in the UI. */
 window.SUNLIGHT_CUISINES_IT={
   "labels": [
     "Cucine del mondo",
@@ -3132,6 +3132,606 @@ window.SUNLIGHT_CUISINES_IT={
       "name": "Thareed – stufato con pane",
       "ingredients": "agnello, patate, carote, pomodori, pane piatto",
       "preparation": "Stufare agnello e verdure finché sono teneri e ben cotti, servire sul pane piatto spezzettato."
+    },
+    "520": {
+      "source": "AE:Chebab",
+      "name": "Chebab – frittelle emiratine",
+      "ingredients": "farina, lievito di birra, latte, uovo, cardamomo",
+      "preparation": "Lasciare lievitare la pastella e cuocere completamente piccole frittelle su entrambi i lati."
+    },
+    "521": {
+      "source": "AE:Harees",
+      "name": "Harees – frumento con pollo",
+      "ingredients": "chicchi di frumento, pollo, acqua, ghee",
+      "preparation": "Cuocere frumento e pollo finché sono molto teneri e il pollo raggiunge 74 °C; eliminare le ossa e frullare tutto insieme."
+    },
+    "522": {
+      "source": "AE:Khameer bread",
+      "name": "Pane khameer",
+      "ingredients": "farina, lievito di birra, latte, cardamomo, sesamo",
+      "preparation": "Impastare, lasciare lievitare, formare pani rotondi, cospargere con sesamo e infornare fino a completa cottura."
+    },
+    "523": {
+      "source": "QA:Chicken machboos",
+      "name": "Machboos di pollo",
+      "ingredients": "pollo, riso, lime essiccato, pomodori, spezie",
+      "preparation": "Cuocere il pollo con spezie e pomodori fino a 74 °C al cuore, cuocere il riso nel brodo speziato."
+    },
+    "524": {
+      "source": "QA:Madrouba",
+      "name": "Madrouba – riso cremoso del Qatar",
+      "ingredients": "riso, pollo, latte, cipolla, spezie",
+      "preparation": "Cuocere riso e pollo finché il riso è molto tenero e la carne raggiunge 74 °C; sfilacciare la carne e frullare con latte."
+    },
+    "525": {
+      "source": "QA:Sago pudding",
+      "name": "Budino di sago",
+      "ingredients": "perle di sago alimentari, zucchero, zafferano, acqua di rose",
+      "preparation": "Cuocere il sago secondo la confezione finché è tenero e trasparente, aggiungere zucchero, zafferano e acqua di rose alimentare."
+    },
+    "526": {
+      "source": "QA:Regag bread",
+      "name": "Pane regag",
+      "ingredients": "farina, acqua, sale",
+      "preparation": "Stendere uno strato sottile di pastella fluida e liscia su una piastra calda e cuocere finché è croccante e cotta."
+    },
+    "527": {
+      "source": "BH:Muhammar",
+      "name": "Muhammar – riso dolce del Bahrein",
+      "ingredients": "riso, zucchero, cardamomo, zafferano, burro",
+      "preparation": "Cuocere il riso finché è tenero, condire con zucchero sciolto, spezie e burro, cuocere brevemente al vapore e servire."
+    },
+    "528": {
+      "source": "BH:Bahraini saloona",
+      "name": "Saloona del Bahrein",
+      "ingredients": "pollo, patata, zucchina, pomodori, spezie",
+      "preparation": "Stufare pollo e verdure con spezie finché le verdure sono tenere e la carne raggiunge 74 °C."
+    },
+    "529": {
+      "source": "BH:Khanfaroosh",
+      "name": "Khanfaroosh – frittelle del Bahrein",
+      "ingredients": "farina di riso, farina di frumento, uovo, zucchero, cardamomo",
+      "preparation": "Preparare la pastella e friggerne piccole porzioni fino a completa cottura."
+    },
+    "530": {
+      "source": "BH:Balaleet",
+      "name": "Balaleet – vermicelli dolci con frittata",
+      "ingredients": "vermicelli sottili, uova, zucchero, cardamomo",
+      "preparation": "Cuocere i vermicelli con zucchero e cardamomo e guarnire con una frittata completamente cotta."
+    },
+    "531": {
+      "source": "KW:Marag bamya",
+      "name": "Marag bamya – stufato di gombo",
+      "ingredients": "gombo, agnello, pomodori, aglio, cipolla",
+      "preparation": "Stufare l'agnello nella salsa di pomodoro finché è tenero, aggiungere gombo e cuocere completamente."
+    },
+    "532": {
+      "source": "KW:Chicken murabyan-inspired rice",
+      "name": "Riso con pollo ispirato al murabyan",
+      "ingredients": "riso, pollo, cipolla, aneto, spezie",
+      "preparation": "Cuocere il pollo con cipolla e spezie fino a 74 °C, aggiungere riso e brodo e cuocere finché è tenero. Variante con pollo del riso ai gamberi."
+    },
+    "533": {
+      "source": "KW:Gers ogaily",
+      "name": "Gers ogaily – torta kuwaitiana",
+      "ingredients": "farina, uova, zucchero, cardamomo, zafferano, sesamo",
+      "preparation": "Sbattere uova e zucchero, incorporare farina e spezie e infornare fino a completa cottura in uno stampo cosparso di sesamo."
+    },
+    "534": {
+      "source": "KW:Darabeel-inspired pastry",
+      "name": "Dolcetti ispirati ai darabeel",
+      "ingredients": "sfoglia sottile, burro, zucchero, cannella",
+      "preparation": "Spalmare la sfoglia con burro, cospargere di zucchero e cannella, arrotolare e infornare finché è croccante."
+    },
+    "535": {
+      "source": "YE:Saltah-inspired stew",
+      "name": "Stufato ispirato alla saltah",
+      "ingredients": "manzo, pomodori, cipolla, patata, fieno greco",
+      "preparation": "Stufare il manzo con le verdure finché è tenero, condire con una piccola quantità di fieno greco per uso culinario e servire caldo."
+    },
+    "536": {
+      "source": "YE:Chicken mandi",
+      "name": "Mandi di pollo",
+      "ingredients": "pollo, riso, cardamomo, cumino, brodo",
+      "preparation": "Infornare il pollo condito fino a 74 °C al cuore, cuocere il riso nel brodo speziato e servire insieme. Variante al forno."
+    },
+    "537": {
+      "source": "YE:Bint al-sahn",
+      "name": "Bint al-sahn – pane a strati con miele",
+      "ingredients": "farina, uova, lievito di birra, ghee, miele",
+      "preparation": "Sovrapporre strati sottili di pasta lievitata con ghee, infornare fino a completa cottura e irrorare con miele."
+    },
+    "538": {
+      "source": "YE:Shafout",
+      "name": "Shafout – pane con yogurt",
+      "ingredients": "pane piatto, yogurt, menta, coriandolo, aglio",
+      "preparation": "Disporre strati di pane piatto cotto con yogurt pastorizzato ed erbe lavate e refrigerare fino al momento di servire."
+    },
+    "539": {
+      "source": "SY:Muhammara",
+      "name": "Muhammara – crema di peperoni e noci",
+      "ingredients": "peperoni rossi, noci, pangrattato, sciroppo di melagrana",
+      "preparation": "Arrostire e sbucciare i peperoni, frullarli con noci, pangrattato e sciroppo di melagrana; refrigerare."
+    },
+    "540": {
+      "source": "SY:Kibbeh bil sanieh",
+      "name": "Kibbeh bil sanieh – kibbeh al forno",
+      "ingredients": "bulgur, manzo macinato, cipolla, pinoli",
+      "preparation": "Preparare il bulgur, mescolarlo con la carne e disporre a strati con cipolla e pinoli; infornare fino a 71 °C al cuore."
+    },
+    "541": {
+      "source": "SY:Shish barak",
+      "name": "Shish barak – ravioli allo yogurt",
+      "ingredients": "farina, manzo macinato, cipolla, yogurt",
+      "preparation": "Farcire piccoli dischi di pasta con carne, sigillare e cuocere nella salsa di yogurt scaldata dolcemente fino a 71 °C al cuore del ripieno."
+    },
+    "542": {
+      "source": "SY:Harak osbao",
+      "name": "Harak osbao – lenticchie con pasta",
+      "ingredients": "lenticchie, pasta, cipolla, tamarindo, coriandolo",
+      "preparation": "Cuocere lenticchie e pasta finché sono tenere, condire con tamarindo e guarnire con cipolla fritta ed erbe aromatiche."
+    },
+    "543": {
+      "source": "PS:Maftoul",
+      "name": "Maftoul – couscous palestinese con pollo",
+      "ingredients": "grani di maftoul, pollo, ceci cotti, cipolla, brodo",
+      "preparation": "Cuocere il pollo nel brodo fino a 74 °C al cuore, preparare il maftoul secondo la confezione e servire con ceci caldi e pollo."
+    },
+    "544": {
+      "source": "PS:Sumaghiyyeh-inspired stew",
+      "name": "Stufato ispirato alla sumaghiyyeh",
+      "ingredients": "manzo, bietole, ceci cotti, sommacco, tahina",
+      "preparation": "Stufare il manzo finché è tenero, aggiungere bietole lavate e ceci, condire con sommacco e tahina e cuocere completamente."
+    },
+    "545": {
+      "source": "PS:Qidreh",
+      "name": "Qidreh – riso con agnello e ceci",
+      "ingredients": "riso, agnello, ceci cotti, aglio, curcuma",
+      "preparation": "Stufare l'agnello finché è tenero, mescolare con riso, ceci e brodo speziato e cuocere finché il riso è tenero."
+    },
+    "546": {
+      "source": "PS:Qatayef with walnuts",
+      "name": "Qatayef alle noci",
+      "ingredients": "farina, semolino, lievito di birra, noci, sciroppo",
+      "preparation": "Cuocere piccole frittelle, farcirle con noci, sigillare e infornare fino a completa cottura; irrorare con sciroppo."
+    },
+    "547": {
+      "source": "DZ:Rechta",
+      "name": "Rechta – noodles algerini",
+      "ingredients": "noodles, pollo, rapa, ceci cotti, cannella",
+      "preparation": "Cuocere pollo e verdure fino a 74 °C al cuore della carne, aggiungere ceci e servire con noodles cotti."
+    },
+    "548": {
+      "source": "DZ:Mhajeb",
+      "name": "Mhajeb – focacce ripiene di pomodoro",
+      "ingredients": "semola, farina, cipolla, pomodori, olio",
+      "preparation": "Preparare un impasto morbido, stenderlo sottilmente, farcire con cipolla e pomodori cotti, ripiegare e cuocere completamente sulla piastra."
+    },
+    "549": {
+      "source": "DZ:Tajine zitoune",
+      "name": "Tajine zitoune – pollo con olive",
+      "ingredients": "pollo, olive, carota, cipolla, limone",
+      "preparation": "Stufare pollo e verdure finché la carne raggiunge 74 °C, aggiungere olive e limone e scaldare bene."
+    },
+    "550": {
+      "source": "DZ:Kalb el louz",
+      "name": "Kalb el louz – torta di semolino",
+      "ingredients": "semolino grosso, zucchero, burro, mandorle, acqua di fiori d'arancio",
+      "preparation": "Mescolare semolino con burro e zucchero, infornare fino a doratura e completa cottura, bagnare con sciroppo di acqua di fiori d'arancio alimentare."
+    },
+    "551": {
+      "source": "LY:Bazeen",
+      "name": "Bazeen – impasto d'orzo con agnello",
+      "ingredients": "farina d'orzo, acqua, agnello, pomodori, patata",
+      "preparation": "Cuocere la farina d'orzo in acqua fino ad addensamento e completa cottura; servire con agnello tenero e stufato di pomodoro e patata."
+    },
+    "552": {
+      "source": "LY:Shorba libiya",
+      "name": "Shorba libiya – zuppa libica",
+      "ingredients": "agnello, pomodori, pasta tipo risoni, ceci cotti, menta",
+      "preparation": "Stufare l'agnello nel brodo di pomodoro finché è tenero, aggiungere risoni e ceci, cuocere la pasta finché è tenera e condire con menta."
+    },
+    "553": {
+      "source": "LY:Mbakbaka",
+      "name": "Mbakbaka – pasta libica con pollo",
+      "ingredients": "pasta, pollo, pomodori, cipolla, peperoncino",
+      "preparation": "Stufare il pollo nella salsa di pomodoro fino a 74 °C al cuore, aggiungere pasta e acqua e cuocere finché è tenera."
+    },
+    "554": {
+      "source": "LY:Asida with date syrup",
+      "name": "Asida con sciroppo di datteri",
+      "ingredients": "farina di frumento, acqua, burro, sciroppo di datteri",
+      "preparation": "Incorporare la farina all'acqua e cuocere mescolando fino a ottenere un composto liscio e completamente cotto; servire con burro e sciroppo di datteri."
+    },
+    "555": {
+      "source": "SD:Ful sudani",
+      "name": "Ful sudani – fave sudanesi",
+      "ingredients": "fave cotte, pomodori, cipolla, limone, olio di sesamo",
+      "preparation": "Scaldare le fave, schiacciarle leggermente e aggiungere verdure lavate, limone e olio. Evitare le fave in caso di deficit di G6PD."
+    },
+    "556": {
+      "source": "SD:Salata aswad",
+      "name": "Salata aswad – insalata di melanzane",
+      "ingredients": "melanzana, burro di arachidi, pomodori, aglio, limone",
+      "preparation": "Arrostire la melanzana finché è tenera e schiacciarla con burro di arachidi, pomodori lavati e tritati, aglio e limone."
+    },
+    "557": {
+      "source": "SD:Bamia stew",
+      "name": "Stufato bamia",
+      "ingredients": "gombo, manzo, pomodori, cipolla, aglio",
+      "preparation": "Stufare il manzo con cipolla e pomodori finché è tenero, aggiungere gombo e aglio e cuocere completamente."
+    },
+    "558": {
+      "source": "SD:Basbousa",
+      "name": "Basbousa – torta di semolino",
+      "ingredients": "semolino, yogurt, burro, zucchero, sciroppo",
+      "preparation": "Mescolare semolino con yogurt, burro e zucchero, cuocere a 180 °C fino a cottura e bagnare con sciroppo."
+    },
+    "559": {
+      "source": "KE:Githeri",
+      "name": "Githeri – mais e fagioli",
+      "ingredients": "mais cotto, fagioli cotti, cipolla, pomodori",
+      "preparation": "Rosolare cipolla e pomodori, aggiungere mais e fagioli cotti e stufare finché tutto è ben caldo."
+    },
+    "560": {
+      "source": "KE:Irio",
+      "name": "Irio – purè keniota",
+      "ingredients": "patate, piselli verdi, mais, burro",
+      "preparation": "Lessare patate e piselli finché sono teneri, schiacciare con burro e incorporare mais cotto."
+    },
+    "561": {
+      "source": "KE:Kachumbari",
+      "name": "Kachumbari – insalata di pomodori",
+      "ingredients": "pomodori, cipolla, peperoncino, limone, coriandolo",
+      "preparation": "Lavare gli ingredienti, tritare pomodori e cipolla sbucciata, mescolare con peperoncino, coriandolo e limone e servire appena preparata."
+    },
+    "562": {
+      "source": "KE:Mandazi",
+      "name": "Mandazi – frittelle dell'Africa orientale",
+      "ingredients": "farina, lievito di birra, latte di cocco, zucchero, cardamomo",
+      "preparation": "Impastare, lasciare lievitare, tagliare triangoli e friggere fino a completa cottura interna."
+    },
+    "563": {
+      "source": "TZ:Mchuzi wa samaki",
+      "name": "Mchuzi wa samaki – pesce in salsa di cocco",
+      "ingredients": "pesce, latte di cocco, pomodori, cipolla, curcuma",
+      "preparation": "Cuocere le verdure nel latte di cocco con curcuma, aggiungere pesce e cuocere fino a 63 °C al cuore."
+    },
+    "564": {
+      "source": "TZ:Chipsi mayai",
+      "name": "Chipsi mayai – frittata di patatine fritte",
+      "ingredients": "patate, uova, olio, sale",
+      "preparation": "Friggere i bastoncini di patata finché sono teneri, versare le uova sbattute e lasciarle rapprendere completamente."
+    },
+    "565": {
+      "source": "TZ:Maharage ya nazi",
+      "name": "Maharage ya nazi – fagioli al cocco",
+      "ingredients": "fagioli cotti, latte di cocco, cipolla, pomodori",
+      "preparation": "Rosolare cipolla e pomodori, aggiungere fagioli cotti e latte di cocco e cuocere fino ad addensamento."
+    },
+    "566": {
+      "source": "TZ:Vitumbua",
+      "name": "Vitumbua – tortine di riso e cocco",
+      "ingredients": "farina di riso, latte di cocco, lievito di birra, zucchero, cardamomo",
+      "preparation": "Lasciare lievitare la pastella e cuocere in una padella con piccole cavità rotonde, girando fino a completa cottura."
+    },
+    "567": {
+      "source": "UG:Rolex",
+      "name": "Rolex – chapati con frittata",
+      "ingredients": "chapati, uova, cavolo, pomodori, cipolla",
+      "preparation": "Cuocere la frittata con verdure lavate e tritate finché è completamente rappresa e arrotolarla in un chapati caldo."
+    },
+    "568": {
+      "source": "UG:Groundnut sauce",
+      "name": "Salsa di arachidi",
+      "ingredients": "pasta di arachidi, cipolla, pomodori, acqua",
+      "preparation": "Cuocere cipolla e pomodori, incorporare pasta di arachidi e acqua e cuocere fino a ottenere una salsa liscia e densa."
+    },
+    "569": {
+      "source": "UG:Posho",
+      "name": "Posho – polenta di mais",
+      "ingredients": "farina di mais, acqua",
+      "preparation": "Incorporare gradualmente farina di mais all'acqua calda e cuocere secondo la confezione fino ad addensamento e completa cottura."
+    },
+    "570": {
+      "source": "UG:Luwombo-inspired chicken",
+      "name": "Pollo ispirato al luwombo",
+      "ingredients": "pollo, pasta di arachidi, pomodori, cipolla, foglie di banano",
+      "preparation": "Avvolgere pollo e salsa in foglie di banano pulite per uso alimentare e cuocere al vapore finché il pollo raggiunge 74 °C in tutte le parti."
+    },
+    "571": {
+      "source": "GH:Waakye",
+      "name": "Waakye – riso con fagioli dall'occhio",
+      "ingredients": "riso, fagioli dall'occhio cotti, acqua, sale",
+      "preparation": "Cuocere il riso con i fagioli cotti finché è tenero. Variante semplificata senza foglie di sorgo."
+    },
+    "572": {
+      "source": "GH:Kelewele",
+      "name": "Kelewele – platani fritti speziati",
+      "ingredients": "platani maturi da cottura, zenzero, peperoncino, olio",
+      "preparation": "Sbucciare e tagliare i platani a dadini, condire con zenzero e peperoncino e friggere finché sono dorati e teneri."
+    },
+    "573": {
+      "source": "GH:Kontomire-inspired stew",
+      "name": "Stufato ispirato al kontomire",
+      "ingredients": "spinaci, pomodori, cipolla, uova sode, olio di palma",
+      "preparation": "Cuocere spinaci lavati con pomodori e cipolla, aggiungere uova sode e scaldare bene. Variante con spinaci."
+    },
+    "574": {
+      "source": "GH:Nkatenkwan",
+      "name": "Nkatenkwan – zuppa di pollo e arachidi",
+      "ingredients": "pollo, pasta di arachidi, pomodori, cipolla, brodo",
+      "preparation": "Stufare pollo con verdure e pasta di arachidi finché la carne raggiunge 74 °C e la zuppa si addensa."
+    },
+    "575": {
+      "source": "SN:Ceebu jën-inspired fish rice",
+      "name": "Riso con pesce ispirato al ceebu jën",
+      "ingredients": "pesce, riso, pomodori, carota, cavolo",
+      "preparation": "Cuocere verdure e riso nel brodo di pomodoro, cuocere il pesce fino a 63 °C al cuore e servire insieme."
+    },
+    "576": {
+      "source": "SN:Mafé",
+      "name": "Mafé – stufato di manzo alle arachidi",
+      "ingredients": "manzo, pasta di arachidi, pomodori, patata dolce, cipolla",
+      "preparation": "Stufare il manzo con cipolla e pomodori finché è tenero, aggiungere patata dolce e pasta di arachidi e cuocere completamente."
+    },
+    "577": {
+      "source": "SN:Pastels with fish",
+      "name": "Pastels di pesce",
+      "ingredients": "farina, acqua, pesce cotto, cipolla, prezzemolo",
+      "preparation": "Farcire dischi di pasta con pesce cotto sfaldato e senza lische e cipolla cotta, sigillare e friggere fino a cottura della pasta."
+    },
+    "578": {
+      "source": "SN:Thiakry",
+      "name": "Thiakry – dessert di miglio con yogurt",
+      "ingredients": "couscous di miglio, yogurt, zucchero, vaniglia",
+      "preparation": "Cuocere il couscous secondo la confezione, raffreddare rapidamente, mescolare con yogurt pastorizzato e zucchero e refrigerare."
+    },
+    "579": {
+      "source": "ZA:Bobotie",
+      "name": "Bobotie – sformato sudafricano di carne",
+      "ingredients": "manzo macinato, cipolla, curry in polvere, pane, latte, uova",
+      "preparation": "Cuocere la carne con cipolla e spezie fino a 71 °C, mescolare con pane ammollato, coprire con uovo e latte e infornare finché lo strato superiore raggiunge 71 °C."
+    },
+    "580": {
+      "source": "ZA:Bunny chow",
+      "name": "Bunny chow – pane ripieno di curry",
+      "ingredients": "pagnotta, pollo, patata, pomodori, spezie al curry",
+      "preparation": "Stufare il curry di pollo finché le patate sono tenere e la carne raggiunge 74 °C, servire nella pagnotta svuotata."
+    },
+    "581": {
+      "source": "ZA:Melktert",
+      "name": "Melktert – torta al latte",
+      "ingredients": "pasta, latte, uova, zucchero, farina, cannella",
+      "preparation": "Farcire la pasta con crema al latte, infornare fino a 71 °C al centro, raffreddare rapidamente e cospargere di cannella."
+    },
+    "582": {
+      "source": "ZA:Malva pudding",
+      "name": "Malva pudding – dolce sudafricano",
+      "ingredients": "farina, uovo, zucchero, confettura di albicocche, panna, burro",
+      "preparation": "Mescolare l'impasto con confettura, infornare fino a completa cottura e bagnare con salsa calda di panna e burro."
+    },
+    "583": {
+      "source": "ZW:Muriwo une dovi",
+      "name": "Muriwo une dovi – verdure alle arachidi",
+      "ingredients": "verdure a foglia, burro di arachidi, cipolla, pomodori",
+      "preparation": "Stufare le foglie lavate con cipolla e pomodori, aggiungere burro di arachidi e cuocere finché sono tenere."
+    },
+    "584": {
+      "source": "ZW:Dovi chicken",
+      "name": "Pollo dovi",
+      "ingredients": "pollo, burro di arachidi, pomodori, cipolla",
+      "preparation": "Stufare il pollo con pomodori, cipolla e burro di arachidi fino a 74 °C al cuore."
+    },
+    "585": {
+      "source": "ZW:Mupunga une dovi",
+      "name": "Mupunga une dovi – riso alle arachidi",
+      "ingredients": "riso, burro di arachidi, acqua, sale",
+      "preparation": "Cuocere il riso finché è tenero, incorporare burro di arachidi diluito e scaldare bene."
+    },
+    "586": {
+      "source": "ZW:Mutakura",
+      "name": "Mutakura – misto di mais e legumi",
+      "ingredients": "mais cotto, fagioli cotti, arachidi cotte",
+      "preparation": "Mescolare mais, fagioli e arachidi completamente cotti e stufare in acqua finché tutto è ben caldo e tenero."
+    },
+    "587": {
+      "source": "ZM:Nshima",
+      "name": "Nshima – polenta di mais",
+      "ingredients": "farina di mais, acqua",
+      "preparation": "Incorporare la farina di mais all'acqua calda e cuocere secondo la confezione fino a ottenere un composto liscio e sodo."
+    },
+    "588": {
+      "source": "ZM:Chikanda-inspired peanut loaf",
+      "name": "Sformato di arachidi ispirato al chikanda",
+      "ingredients": "arachidi macinate, fecola di patate, acqua, peperoncino",
+      "preparation": "Cuocere il composto di arachidi e fecola mescolando fino ad addensamento e completa cottura e lasciar raffreddare in uno stampo. Variante senza tuberi di orchidee selvatiche."
+    },
+    "589": {
+      "source": "ZM:Kapenta-style dried fish stew",
+      "name": "Stufato di pesce essiccato ispirato al kapenta",
+      "ingredients": "pesciolini essiccati commerciali, pomodori, cipolla, olio",
+      "preparation": "Preparare il pesce secondo la confezione e cuocerlo completamente con cipolla e pomodori; controllare che non vi siano lische dure."
+    },
+    "590": {
+      "source": "ZM:Chibwabwa with groundnuts",
+      "name": "Chibwabwa alle arachidi",
+      "ingredients": "foglie di zucca commestibili per uso alimentare, pasta di arachidi, pomodori, cipolla",
+      "preparation": "Lavare le foglie commestibili ed eliminare i gambi duri, stufare con cipolla, pomodori e pasta di arachidi finché sono completamente tenere."
+    },
+    "591": {
+      "source": "MG:Ravitoto-inspired greens",
+      "name": "Verdure ispirate al ravitoto",
+      "ingredients": "spinaci, maiale, aglio, cipolla",
+      "preparation": "Stufare il maiale finché è tenero e ben cotto, aggiungere spinaci lavati e tritati e aglio e cuocere completamente. Variante con spinaci al posto delle foglie di manioca."
+    },
+    "592": {
+      "source": "MG:Akoho sy voanio",
+      "name": "Akoho sy voanio – pollo al cocco",
+      "ingredients": "pollo, latte di cocco, pomodori, cipolla, zenzero",
+      "preparation": "Stufare il pollo con latte di cocco, verdure e zenzero fino a 74 °C al cuore."
+    },
+    "593": {
+      "source": "MG:Mofo gasy",
+      "name": "Mofo gasy – tortine di riso malgasce",
+      "ingredients": "farina di riso, lievito di birra, zucchero, acqua",
+      "preparation": "Lasciare lievitare la pastella, cuocerne piccole porzioni in una padella con cavità rotonde su entrambi i lati fino a completa cottura."
+    },
+    "594": {
+      "source": "MG:Lasary voatabia",
+      "name": "Lasary voatabia – insalata di pomodori",
+      "ingredients": "pomodori, cipolla, lime, sale",
+      "preparation": "Lavare i pomodori, tritarli con cipolla sbucciata, condire con lime e servire appena preparata."
+    },
+    "595": {
+      "source": "US:Mac and cheese",
+      "name": "Maccheroni al formaggio",
+      "ingredients": "pasta, latte, farina, cheddar",
+      "preparation": "Cuocere la pasta, preparare una salsa con latte e farina, sciogliervi il formaggio e mescolare con la pasta."
+    },
+    "596": {
+      "source": "US:Blueberry pancakes",
+      "name": "Pancake ai mirtilli",
+      "ingredients": "farina, latte, uovo, mirtilli, lievito istantaneo",
+      "preparation": "Preparare la pastella, incorporare i mirtilli lavati e cuocere completamente piccole frittelle."
+    },
+    "597": {
+      "source": "US:New England clam chowder",
+      "name": "Zuppa di vongole del New England",
+      "ingredients": "vongole cotte, patate, cipolla, latte, panna",
+      "preparation": "Cuocere patate e cipolla finché sono tenere, aggiungere latte, panna e vongole cotte e scaldare bene."
+    },
+    "598": {
+      "source": "US:Apple pie",
+      "name": "Torta di mele",
+      "ingredients": "pasta per torta, mele, zucchero, cannella",
+      "preparation": "Farcire la pasta con mele affettate e zucchero alla cannella, coprire con altra pasta e infornare fino a completa cottura."
+    },
+    "599": {
+      "source": "CA:Tourtière",
+      "name": "Tourtière – torta canadese di carne",
+      "ingredients": "pasta per torta, maiale macinato, cipolla, patata, spezie",
+      "preparation": "Cuocere la carne macinata con cipolla e patata fino a 71 °C, racchiudere nella pasta e infornare completamente."
+    },
+    "600": {
+      "source": "CA:Butter tarts",
+      "name": "Butter tarts – tortine al burro",
+      "ingredients": "pasta, burro, zucchero di canna, uovo",
+      "preparation": "Farcire i gusci di pasta con un composto di burro, zucchero e uovo; infornare fino a 71 °C al cuore del ripieno."
+    },
+    "601": {
+      "source": "CA:Split pea soup",
+      "name": "Zuppa di piselli spezzati",
+      "ingredients": "piselli spezzati, carota, cipolla, prosciutto cotto",
+      "preparation": "Cuocere piselli e verdure finché sono teneri, aggiungere prosciutto e scaldare bene."
+    },
+    "602": {
+      "source": "CA:Maple baked beans",
+      "name": "Fagioli al forno con sciroppo d'acero",
+      "ingredients": "fagioli bianchi piccoli cotti, sciroppo d'acero, cipolla, senape",
+      "preparation": "Mescolare i fagioli cotti con cipolla, sciroppo e senape e infornare coperto finché il composto sobbolle."
+    },
+    "603": {
+      "source": "CU:Ropa vieja",
+      "name": "Ropa vieja",
+      "ingredients": "manzo, pomodori, peperoni, cipolla, cumino",
+      "preparation": "Stufare il manzo finché è tenero, sfilacciarlo e cuocerlo con pomodori, peperoni e cipolla."
+    },
+    "604": {
+      "source": "CU:Picadillo",
+      "name": "Picadillo cubano",
+      "ingredients": "manzo macinato, pomodori, cipolla, olive, uvetta",
+      "preparation": "Cuocere la carne macinata fino a 71 °C, aggiungere pomodori, cipolla, olive e uvetta e stufare a fuoco lento."
+    },
+    "605": {
+      "source": "CU:Tostones",
+      "name": "Tostones",
+      "ingredients": "platani verdi da cottura, olio, sale",
+      "preparation": "Friggere i pezzi di platano sbucciato finché sono teneri, schiacciarli e friggerli nuovamente finché sono croccanti."
+    },
+    "606": {
+      "source": "CU:Flan cubano",
+      "name": "Flan cubano",
+      "ingredients": "uova, latte condensato, latte, zucchero",
+      "preparation": "Versare il composto di uova e latte sul caramello in uno stampo, cuocere a bagnomaria fino a 71 °C al centro e raffreddare rapidamente."
+    },
+    "607": {
+      "source": "JM:Jerk chicken",
+      "name": "Pollo jerk giamaicano",
+      "ingredients": "pollo, pimento, timo, peperoncino, cipollotti",
+      "preparation": "Marinare il pollo con le spezie in frigorifero e arrostire al forno o alla griglia fino a 74 °C al cuore."
+    },
+    "608": {
+      "source": "JM:Jamaican beef patty",
+      "name": "Fagottino giamaicano di manzo",
+      "ingredients": "pasta, manzo macinato, cipolla, spezie al curry",
+      "preparation": "Cuocere la carne macinata con spezie fino a 71 °C, farcire dischi di pasta e infornare fino a completa cottura."
+    },
+    "609": {
+      "source": "JM:Festival",
+      "name": "Festival – frittelle giamaicane",
+      "ingredients": "farina, farina di mais, zucchero, lievito istantaneo, acqua",
+      "preparation": "Preparare l'impasto, formare piccoli pezzi allungati e friggere fino a cottura interna."
+    },
+    "610": {
+      "source": "JM:Callaloo-style greens",
+      "name": "Verdure ispirate al callaloo",
+      "ingredients": "spinaci, pomodori, cipolla, timo",
+      "preparation": "Stufare gli spinaci lavati con cipolla, pomodori e timo finché sono teneri. Variante con spinaci."
+    },
+    "611": {
+      "source": "DO:Sancocho dominicano",
+      "name": "Sancocho dominicano",
+      "ingredients": "pollo, manzo, zucca, platano da cottura, patata",
+      "preparation": "Stufare il manzo finché è tenero, aggiungere pollo e verdure e cuocere finché il pollo raggiunge 74 °C e le verdure sono tenere."
+    },
+    "612": {
+      "source": "DO:Habichuelas guisadas",
+      "name": "Habichuelas guisadas – fagioli stufati",
+      "ingredients": "fagioli cotti, pomodori, cipolla, aglio, origano",
+      "preparation": "Stufare i fagioli cotti con cipolla e aglio rosolati, origano e pomodori fino ad addensamento."
+    },
+    "613": {
+      "source": "DO:Pollo guisado",
+      "name": "Pollo guisado – pollo stufato",
+      "ingredients": "pollo, pomodori, peperoni, cipolla, origano",
+      "preparation": "Rosolare il pollo, aggiungere le verdure e stufare finché la carne raggiunge 74 °C."
+    },
+    "614": {
+      "source": "DO:Habichuelas con dulce",
+      "name": "Habichuelas con dulce – fagioli dolci",
+      "ingredients": "fagioli rossi cotti, latte, latte di cocco, zucchero, cannella",
+      "preparation": "Frullare i fagioli cotti con latte e cuocere con latte di cocco, zucchero e cannella fino a ottenere una crema."
+    },
+    "615": {
+      "source": "CR:Olla de carne",
+      "name": "Olla de carne",
+      "ingredients": "manzo, mais, patata, carota, zucca",
+      "preparation": "Stufare il manzo finché è tenero, aggiungere le verdure e cuocere finché sono tenere."
+    },
+    "616": {
+      "source": "CR:Chorreadas",
+      "name": "Chorreadas",
+      "ingredients": "mais fresco, farina, latte, olio",
+      "preparation": "Frullare il mais con farina e latte e cuocere completamente piccole frittelle."
+    },
+    "617": {
+      "source": "CR:Picadillo de chayote",
+      "name": "Picadillo di chayote",
+      "ingredients": "chayote, cipolla, manzo macinato, aglio",
+      "preparation": "Cuocere la carne macinata fino a 71 °C, aggiungere chayote sbucciato e tagliato a dadini e cipolla e stufare finché è tenero."
+    },
+    "618": {
+      "source": "CR:Arroz con pollo",
+      "name": "Arroz con pollo – riso con pollo",
+      "ingredients": "riso, pollo, carota, peperoni, piselli",
+      "preparation": "Cuocere il pollo fino a 74 °C, sfilacciarlo e mescolare con riso cotto nel brodo e verdure."
+    },
+    "619": {
+      "source": "CL:Pastel de choclo",
+      "name": "Pastel de choclo – sformato di mais",
+      "ingredients": "mais, latte, manzo macinato, cipolla",
+      "preparation": "Cuocere carne macinata e cipolla fino a 71 °C, coprire con purè di mais cotto e infornare finché è caldo e dorato."
     }
   }
 };
