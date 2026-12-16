@@ -1,4 +1,4 @@
-/* Partial translation: 600/1000. Not enabled until complete. */
+/* Partial translation: 700/1000. Not enabled until complete. */
 window.SUNLIGHT_CUISINES_ES={
   "labels": [
     "Cocinas del mundo",
@@ -3612,6 +3612,606 @@ window.SUNLIGHT_CUISINES_ES={
       "name": "Tourtière – pastel canadiense de carne",
       "ingredients": "masa para tarta, carne de cerdo picada, cebolla, patata, especias",
       "preparation": "Cocinar la carne picada con cebolla y patata hasta 71 °C, envolver en masa y hornear completamente."
+    },
+    "600": {
+      "source": "CA:Butter tarts",
+      "name": "Butter tarts – tartaletas de mantequilla",
+      "ingredients": "masa, mantequilla, azúcar moreno, huevo",
+      "preparation": "Rellenar los moldes de masa con una mezcla de mantequilla, azúcar y huevo; hornear hasta que el relleno alcance 71 °C."
+    },
+    "601": {
+      "source": "CA:Split pea soup",
+      "name": "Sopa de guisantes partidos",
+      "ingredients": "guisantes partidos, zanahoria, cebolla, jamón cocido",
+      "preparation": "Cocer los guisantes y las verduras hasta que estén tiernos, añadir jamón y calentar bien."
+    },
+    "602": {
+      "source": "CA:Maple baked beans",
+      "name": "Alubias al horno con sirope de arce",
+      "ingredients": "alubias blancas pequeñas cocidas, sirope de arce, cebolla, mostaza",
+      "preparation": "Mezclar las alubias cocidas con cebolla, sirope y mostaza y hornear tapado hasta que la mezcla burbujee."
+    },
+    "603": {
+      "source": "CU:Ropa vieja",
+      "name": "Ropa vieja",
+      "ingredients": "ternera, tomates, pimientos, cebolla, comino",
+      "preparation": "Guisar la ternera hasta que esté tierna, deshebrar y cocinar con tomates, pimientos y cebolla."
+    },
+    "604": {
+      "source": "CU:Picadillo",
+      "name": "Picadillo cubano",
+      "ingredients": "ternera picada, tomates, cebolla, aceitunas, pasas",
+      "preparation": "Cocinar la carne picada hasta 71 °C, añadir tomates, cebolla, aceitunas y pasas y guisar a fuego lento."
+    },
+    "605": {
+      "source": "CU:Tostones",
+      "name": "Tostones",
+      "ingredients": "plátanos verdes de cocinar, aceite, sal",
+      "preparation": "Freír los trozos de plátano pelado hasta que estén tiernos, aplastar y freír de nuevo hasta que estén crujientes."
+    },
+    "606": {
+      "source": "CU:Flan cubano",
+      "name": "Flan cubano",
+      "ingredients": "huevos, leche condensada, leche, azúcar",
+      "preparation": "Verter la mezcla de huevos y leche sobre el caramelo en un molde, hornear al baño maría hasta alcanzar 71 °C en el centro y enfriar rápidamente."
+    },
+    "607": {
+      "source": "JM:Jerk chicken",
+      "name": "Pollo jerk jamaicano",
+      "ingredients": "pollo, pimienta de Jamaica, tomillo, chile, cebolletas",
+      "preparation": "Marinar el pollo con las especias en el frigorífico y asar al horno o a la parrilla hasta alcanzar 74 °C en el centro."
+    },
+    "608": {
+      "source": "JM:Jamaican beef patty",
+      "name": "Empanadilla jamaicana de ternera",
+      "ingredients": "masa, ternera picada, cebolla, especias de curry",
+      "preparation": "Cocinar la carne picada con especias hasta 71 °C, rellenar discos de masa y hornear completamente."
+    },
+    "609": {
+      "source": "JM:Festival",
+      "name": "Festival – buñuelos jamaicanos",
+      "ingredients": "harina, sémola de maíz, azúcar, levadura química, agua",
+      "preparation": "Preparar la masa, formar pequeñas piezas alargadas y freír hasta que estén hechas por dentro."
+    },
+    "610": {
+      "source": "JM:Callaloo-style greens",
+      "name": "Verduras al estilo callaloo",
+      "ingredients": "espinacas, tomates, cebolla, tomillo",
+      "preparation": "Guisar las espinacas lavadas con cebolla, tomates y tomillo hasta que estén tiernas. Variante con espinacas."
+    },
+    "611": {
+      "source": "DO:Sancocho dominicano",
+      "name": "Sancocho dominicano",
+      "ingredients": "pollo, ternera, calabaza, plátano de cocinar, patata",
+      "preparation": "Guisar la ternera hasta que esté tierna, añadir pollo y verduras y cocinar hasta que el pollo alcance 74 °C y las verduras estén tiernas."
+    },
+    "612": {
+      "source": "DO:Habichuelas guisadas",
+      "name": "Habichuelas guisadas",
+      "ingredients": "habichuelas cocidas, tomates, cebolla, ajo, orégano",
+      "preparation": "Guisar las habichuelas cocidas con cebolla y ajo sofritos, orégano y tomates hasta que espesen."
+    },
+    "613": {
+      "source": "DO:Pollo guisado",
+      "name": "Pollo guisado",
+      "ingredients": "pollo, tomates, pimientos, cebolla, orégano",
+      "preparation": "Dorar el pollo, añadir las verduras y guisar hasta que la carne alcance 74 °C."
+    },
+    "614": {
+      "source": "DO:Habichuelas con dulce",
+      "name": "Habichuelas con dulce",
+      "ingredients": "habichuelas rojas cocidas, leche, leche de coco, azúcar, canela",
+      "preparation": "Triturar las habichuelas cocidas con leche y cocinar con leche de coco, azúcar y canela hasta que estén cremosas."
+    },
+    "615": {
+      "source": "CR:Olla de carne",
+      "name": "Olla de carne",
+      "ingredients": "ternera, maíz, patata, zanahoria, calabaza",
+      "preparation": "Guisar la ternera hasta que esté tierna, añadir verduras y cocinar hasta que estén tiernas."
+    },
+    "616": {
+      "source": "CR:Chorreadas",
+      "name": "Chorreadas",
+      "ingredients": "maíz fresco, harina, leche, aceite",
+      "preparation": "Triturar maíz con harina y leche y cocinar completamente pequeñas tortitas."
+    },
+    "617": {
+      "source": "CR:Picadillo de chayote",
+      "name": "Picadillo de chayote",
+      "ingredients": "chayote, cebolla, ternera picada, ajo",
+      "preparation": "Cocinar la carne picada hasta 71 °C, añadir chayote pelado y cortado en dados y cebolla y guisar hasta que esté tierno."
+    },
+    "618": {
+      "source": "CR:Arroz con pollo",
+      "name": "Arroz con pollo",
+      "ingredients": "arroz, pollo, zanahoria, pimientos, guisantes",
+      "preparation": "Cocinar el pollo hasta 74 °C, desmenuzar y mezclar con arroz cocido en caldo y verduras."
+    },
+    "619": {
+      "source": "CL:Pastel de choclo",
+      "name": "Pastel de choclo",
+      "ingredients": "maíz, leche, ternera picada, cebolla",
+      "preparation": "Cocinar la carne picada y cebolla hasta 71 °C, cubrir con puré de maíz cocido y hornear hasta que esté caliente y dorado."
+    },
+    "620": {
+      "source": "CL:Cazuela de ave",
+      "name": "Cazuela de ave",
+      "ingredients": "pollo, patata, calabaza, maíz, arroz",
+      "preparation": "Guisar pollo con verduras y arroz hasta que todo esté tierno y el pollo alcance 74 °C."
+    },
+    "621": {
+      "source": "CL:Sopaipillas",
+      "name": "Sopaipillas",
+      "ingredients": "harina, calabaza cocida, mantequilla, aceite",
+      "preparation": "Amasar la calabaza con harina, cortar discos y freír hasta que estén completamente hechos."
+    },
+    "622": {
+      "source": "CL:Leche asada",
+      "name": "Leche asada",
+      "ingredients": "leche, huevos, azúcar, vainilla",
+      "preparation": "Batir los ingredientes y hornear en un molde hasta alcanzar 71 °C en el centro; enfriar rápidamente."
+    },
+    "623": {
+      "source": "EC:Locro de papa",
+      "name": "Locro de papa",
+      "ingredients": "patata, leche, cebolla, queso, achiote",
+      "preparation": "Cocer patatas con cebolla y achiote, aplastar parcialmente, añadir leche y queso y calentar bien."
+    },
+    "624": {
+      "source": "EC:Encebollado",
+      "name": "Encebollado",
+      "ingredients": "atún, yuca comestible pelada comercial, tomates, cebolla, lima",
+      "preparation": "Preparar la yuca procesada según el envase; cocer el atún en caldo de tomate hasta 63 °C, añadir yuca y guarnición de cebolla y lima."
+    },
+    "625": {
+      "source": "EC:Bolón de verde",
+      "name": "Bolón de verde",
+      "ingredients": "plátanos verdes de cocinar, queso, aceite",
+      "preparation": "Cocinar los plátanos pelados hasta que estén tiernos, aplastar con queso, formar bolas y freír hasta que estén calientes por dentro."
+    },
+    "626": {
+      "source": "EC:Arroz con menestra",
+      "name": "Arroz con menestra",
+      "ingredients": "arroz, lentejas, tomates, cebolla, comino",
+      "preparation": "Guisar las lentejas con verduras hasta que estén tiernas y servir con arroz cocido."
+    },
+    "627": {
+      "source": "BO:Silpancho",
+      "name": "Silpancho",
+      "ingredients": "filete de ternera, pan rallado, arroz, patata, huevo",
+      "preparation": "Empanar el filete entero, cocinar hasta alcanzar 63 °C en el centro y dejar reposar tres minutos; servir con arroz, patatas cocidas y huevo completamente cocinado."
+    },
+    "628": {
+      "source": "BO:Salteñas-inspired pastry",
+      "name": "Empanadillas al estilo salteñas",
+      "ingredients": "masa, ternera picada, patata, guisantes, cebolla",
+      "preparation": "Cocinar el relleno de carne y verduras hasta 71 °C, enfriar rápidamente, rellenar la masa y hornear completamente."
+    },
+    "629": {
+      "source": "BO:Majadito",
+      "name": "Majadito",
+      "ingredients": "arroz, ternera cocida, cebolla, tomates, huevo",
+      "preparation": "Cocinar arroz con tomates y cebolla, añadir ternera cocida desmenuzada y calentar bien; servir con huevo cocinado."
+    },
+    "630": {
+      "source": "BO:Humintas al horno",
+      "name": "Humintas al horno",
+      "ingredients": "maíz fresco, queso, mantequilla, anís",
+      "preparation": "Triturar el maíz, mezclar con queso, mantequilla y anís y hornear en moldes pequeños hasta que cuajen."
+    },
+    "631": {
+      "source": "PY:Chipa",
+      "name": "Chipa",
+      "ingredients": "almidón de yuca comestible comercial, queso, huevo, mantequilla",
+      "preparation": "Mezclar la masa, formar aros y hornear hasta que estén completamente hechos."
+    },
+    "632": {
+      "source": "PY:Mbejú",
+      "name": "Mbejú",
+      "ingredients": "almidón de yuca comestible comercial, queso, mantequilla, leche",
+      "preparation": "Preparar una masa granulada, prensar en una sartén y cocinar completamente por ambos lados."
+    },
+    "633": {
+      "source": "PY:Bori bori",
+      "name": "Bori bori",
+      "ingredients": "pollo, caldo, sémola de maíz, queso, verduras",
+      "preparation": "Cocer pollo y verduras hasta que la carne alcance 74 °C en el centro, añadir pequeñas bolas de maíz y queso y cocinar completamente."
+    },
+    "634": {
+      "source": "PY:Chipa guasu",
+      "name": "Chipa guasu",
+      "ingredients": "maíz fresco, leche, queso, huevos, cebolla",
+      "preparation": "Triturar maíz con leche, añadir cebolla pochada, queso y huevos y hornear hasta alcanzar 71 °C en el centro."
+    },
+    "635": {
+      "source": "AU:Lamingtons",
+      "name": "Lamingtons – bizcochos australianos",
+      "ingredients": "bizcocho, cacao, azúcar glas, coco rallado",
+      "preparation": "Cortar el bizcocho horneado en dados, sumergir en glaseado de cacao y rebozar en coco rallado."
+    },
+    "636": {
+      "source": "AU:Australian meat pie",
+      "name": "Pastel australiano de carne",
+      "ingredients": "masa, ternera picada, cebolla, salsa de carne",
+      "preparation": "Cocinar la carne picada con cebolla y salsa hasta 71 °C, rellenar la masa y hornear completamente."
+    },
+    "637": {
+      "source": "AU:ANZAC biscuits",
+      "name": "Galletas ANZAC",
+      "ingredients": "copos de avena, harina, coco rallado, sirope dorado, mantequilla",
+      "preparation": "Mezclar los ingredientes secos con mantequilla derretida y sirope, formar galletas y hornear completamente."
+    },
+    "638": {
+      "source": "AU:Pumpkin soup",
+      "name": "Sopa de calabaza",
+      "ingredients": "calabaza, cebolla, caldo, nata",
+      "preparation": "Cocer la calabaza y cebolla en caldo hasta que estén tiernas, triturar, añadir nata y calentar bien."
+    },
+    "639": {
+      "source": "NZ:Hāngī-inspired oven meal",
+      "name": "Comida al horno al estilo hāngī",
+      "ingredients": "pollo, boniato, calabaza, col",
+      "preparation": "Asar pollo y verduras en una fuente tapada hasta que las verduras estén tiernas y el pollo alcance 74 °C. Variante al horno."
+    },
+    "640": {
+      "source": "NZ:Pavlova",
+      "name": "Pavlova",
+      "ingredients": "claras de huevo, azúcar, almidón de maíz, nata, fruta",
+      "preparation": "Utilizar claras pasteurizadas, batir con azúcar, hornear el merengue hasta que esté firme, enfriar y decorar con nata montada y fruta lavada."
+    },
+    "641": {
+      "source": "NZ:Afghan biscuits",
+      "name": "Galletas afghan",
+      "ingredients": "harina, mantequilla, cacao, copos de maíz, chocolate",
+      "preparation": "Mezclar la masa con copos de maíz, hornear pequeñas galletas hasta que estén hechas, enfriar y cubrir con glaseado de chocolate."
+    },
+    "642": {
+      "source": "NZ:Māori fry bread",
+      "name": "Pan frito maorí",
+      "ingredients": "harina, levadura de panadería, agua, sal, aceite",
+      "preparation": "Dejar levar la masa, formar pequeñas piezas y freír hasta que estén completamente hechas por dentro."
+    },
+    "643": {
+      "source": "FJ:Fish lolo",
+      "name": "Fish lolo – pescado con coco",
+      "ingredients": "pescado, leche de coco, cebolla, tomates",
+      "preparation": "Cocinar el pescado con verduras y leche de coco hasta alcanzar 63 °C en el centro."
+    },
+    "644": {
+      "source": "FJ:Fijian chicken curry",
+      "name": "Curry de pollo de Fiyi",
+      "ingredients": "pollo, patata, cebolla, ajo, especias de curry",
+      "preparation": "Guisar pollo y patatas con especias hasta que las patatas estén tiernas y la carne alcance 74 °C."
+    },
+    "645": {
+      "source": "FJ:Vakalolo-inspired coconut pudding",
+      "name": "Pudín de coco al estilo vakalolo",
+      "ingredients": "harina de yuca comestible comercial, leche de coco, azúcar",
+      "preparation": "Utilizar harina de yuca procesada comercialmente y cocinar completamente con leche de coco y azúcar según el envase. Receta adaptada."
+    },
+    "646": {
+      "source": "FJ:Lovo-inspired roasted vegetables",
+      "name": "Verduras asadas al estilo lovo",
+      "ingredients": "boniato, calabaza, plátano de cocinar, leche de coco",
+      "preparation": "Hornear las verduras peladas con leche de coco en una fuente tapada hasta que estén tiernas. Variante al horno."
+    },
+    "647": {
+      "source": "WS:Pani popo",
+      "name": "Pani popo – bollos con coco",
+      "ingredients": "harina, levadura de panadería, agua, leche de coco, azúcar",
+      "preparation": "Formar bollos con la masa fermentada, verter leche de coco azucarada alrededor y hornear completamente."
+    },
+    "648": {
+      "source": "WS:Fa'alifu fa'i",
+      "name": "Fa'alifu fa'i – plátanos con coco",
+      "ingredients": "plátanos verdes de cocinar, leche de coco, cebolla",
+      "preparation": "Cocer los plátanos pelados hasta que estén tiernos, escurrir y guisar con leche de coco y cebolla."
+    },
+    "649": {
+      "source": "WS:Koko alaisa",
+      "name": "Koko alaisa – arroz con cacao",
+      "ingredients": "arroz, cacao, leche de coco, azúcar",
+      "preparation": "Cocer el arroz hasta que esté tierno, incorporar cacao, leche de coco y azúcar y cocinar hasta que esté cremoso."
+    },
+    "650": {
+      "source": "WS:Palusami-inspired spinach",
+      "name": "Espinacas al estilo palusami",
+      "ingredients": "espinacas, crema de coco, cebolla",
+      "preparation": "Hornear espinacas lavadas y cebolla con crema de coco en una fuente tapada hasta que estén tiernas. Variante con espinacas."
+    },
+    "651": {
+      "source": "TO:Lu pulu-inspired beef",
+      "name": "Ternera al estilo lu pulu",
+      "ingredients": "carne de res en conserva cocida, espinacas, leche de coco, cebolla",
+      "preparation": "Hornear la carne cocida, espinacas lavadas y cebolla con leche de coco hasta que todo esté bien caliente. Variante con espinacas."
+    },
+    "652": {
+      "source": "TO:'Otai",
+      "name": "'Ōtai – bebida de sandía",
+      "ingredients": "sandía, leche de coco, lima",
+      "preparation": "Lavar la corteza de la sandía antes de cortarla, aplastar la pulpa con leche de coco fría y lima y servir inmediatamente."
+    },
+    "653": {
+      "source": "TO:Topai",
+      "name": "Topai – bolas de masa con coco",
+      "ingredients": "harina, agua, levadura química, leche de coco",
+      "preparation": "Preparar la masa, cocer pequeñas bolas hasta que estén completamente hechas y servir con leche de coco caliente."
+    },
+    "654": {
+      "source": "TO:Faikakai mei",
+      "name": "Faikakai mei – fruta del pan dulce",
+      "ingredients": "fruta del pan comestible, leche de coco, azúcar",
+      "preparation": "Pelar y retirar las semillas de la fruta del pan, cocer hasta que esté tierna y servir con salsa de coco y azúcar cocinada suavemente."
+    },
+    "655": {
+      "source": "PG:Kaukau with coconut",
+      "name": "Kaukau con coco",
+      "ingredients": "boniato, leche de coco, sal",
+      "preparation": "Cocer el boniato pelado en leche de coco hasta que esté tierno."
+    },
+    "656": {
+      "source": "PG:Saksak-inspired dumplings",
+      "name": "Bolas de masa al estilo saksak",
+      "ingredients": "almidón de sagú comercial, plátano, leche de coco",
+      "preparation": "Mezclar plátano aplastado con almidón de sagú, cocinar completamente pequeñas porciones al vapor y servir con leche de coco caliente."
+    },
+    "657": {
+      "source": "PG:Coconut fish stew",
+      "name": "Guiso de pescado con coco",
+      "ingredients": "pescado, leche de coco, tomates, cebolla",
+      "preparation": "Cocer las verduras en leche de coco, añadir pescado y cocinar hasta alcanzar 63 °C en el centro."
+    },
+    "658": {
+      "source": "PG:Pumpkin and greens",
+      "name": "Calabaza con verduras de hoja",
+      "ingredients": "calabaza, espinacas, leche de coco",
+      "preparation": "Cocer la calabaza hasta que esté tierna, añadir espinacas lavadas y leche de coco y cocinar completamente."
+    },
+    "659": {
+      "source": "VU:Tuluk-inspired parcels",
+      "name": "Paquetes al estilo tuluk",
+      "ingredients": "harina de yuca comestible comercial, ternera picada, cebolla, leche de coco",
+      "preparation": "Preparar la masa de yuca según el envase, rellenar con ternera cocida y cebolla y cocinar al vapor hasta que la masa esté hecha y el relleno alcance 74 °C."
+    },
+    "660": {
+      "source": "VU:Simboro-inspired rolls",
+      "name": "Rollos al estilo simboro",
+      "ingredients": "boniato, hojas de col, leche de coco",
+      "preparation": "Envolver boniato rallado en hojas de col escaldadas y cocer en leche de coco hasta que estén tiernos."
+    },
+    "661": {
+      "source": "VU:Island fish parcels",
+      "name": "Paquetes isleños de pescado",
+      "ingredients": "pescado, leche de coco, lima, hojas de plátano aptas para alimentos",
+      "preparation": "Envolver el pescado con leche de coco en hojas limpias, cocinar al vapor hasta alcanzar 63 °C en el centro y añadir lima."
+    },
+    "662": {
+      "source": "VU:Breadfruit with coconut",
+      "name": "Fruta del pan con coco",
+      "ingredients": "fruta del pan comestible, leche de coco, sal",
+      "preparation": "Pelar y retirar las semillas de la fruta del pan, cocer hasta que esté tierna, añadir leche de coco y calentar."
+    },
+    "663": {
+      "source": "SB:Coconut sweet potato mash",
+      "name": "Puré de boniato con coco",
+      "ingredients": "boniato, crema de coco, sal",
+      "preparation": "Cocer el boniato pelado, aplastar con crema de coco y calentar bien."
+    },
+    "664": {
+      "source": "SB:Baked plantains",
+      "name": "Plátanos al horno",
+      "ingredients": "plátanos maduros de cocinar, leche de coco",
+      "preparation": "Pelar y cortar los plátanos en rodajas y hornear con leche de coco hasta que estén tiernos."
+    },
+    "665": {
+      "source": "SB:Tuna and pumpkin soup",
+      "name": "Sopa de atún y calabaza",
+      "ingredients": "atún, calabaza, cebolla, leche de coco",
+      "preparation": "Cocer calabaza y cebolla hasta que estén tiernas, añadir atún y leche de coco y cocinar hasta que el pescado alcance 63 °C en el centro."
+    },
+    "666": {
+      "source": "SB:Island greens with coconut",
+      "name": "Verduras isleñas con coco",
+      "ingredients": "espinacas, cebolla, leche de coco",
+      "preparation": "Cocer espinacas lavadas y cebolla en leche de coco hasta que estén tiernas."
+    },
+    "667": {
+      "source": "BN:Nasi katok",
+      "name": "Nasi katok – arroz con pollo",
+      "ingredients": "arroz, pollo, chile, cebolla",
+      "preparation": "Cocer el arroz, freír o asar el pollo hasta alcanzar 74 °C en el centro y servir con salsa cocida de chile y cebolla."
+    },
+    "668": {
+      "source": "BN:Kelupis",
+      "name": "Kelupis – arroz en hojas",
+      "ingredients": "arroz glutinoso, leche de coco, hojas de plátano aptas para alimentos",
+      "preparation": "Envolver el arroz remojado con leche de coco en hojas limpias y cocinar al vapor hasta que esté tierno."
+    },
+    "669": {
+      "source": "BN:Pulut panggang",
+      "name": "Pulut panggang – arroz glutinoso relleno",
+      "ingredients": "arroz glutinoso, gambas cocidas, coco, hojas de plátano",
+      "preparation": "Rellenar el arroz glutinoso cocido con gambas cocidas y coco, envolver en hojas limpias aptas para alimentos y asar hasta que todo esté bien caliente."
+    },
+    "670": {
+      "source": "BN:Kuih cincin",
+      "name": "Kuih cincin – rosquillas de arroz",
+      "ingredients": "harina de arroz, azúcar de palma, agua, aceite",
+      "preparation": "Mezclar harina con azúcar disuelto, formar pequeños aros y freír completamente."
+    },
+    "671": {
+      "source": "TL:Ikan sabuko-inspired fish",
+      "name": "Pescado al estilo ikan sabuko",
+      "ingredients": "pescado, tamarindo, chile, ajo",
+      "preparation": "Sazonar el pescado con tamarindo y especias y asar a la parrilla hasta alcanzar 63 °C en el centro."
+    },
+    "672": {
+      "source": "TL:Feijoada",
+      "name": "Feijoada timorense",
+      "ingredients": "alubias cocidas, cerdo, tomates, cebolla",
+      "preparation": "Guisar el cerdo con verduras hasta que esté tierno y bien cocinado, añadir alubias y calentar bien."
+    },
+    "673": {
+      "source": "TL:Bibinka-inspired coconut cake",
+      "name": "Pastel de coco al estilo bibinka",
+      "ingredients": "harina de arroz, leche de coco, huevo, azúcar",
+      "preparation": "Batir la masa y hornear hasta que esté completamente firme y el centro alcance 71 °C."
+    },
+    "674": {
+      "source": "TL:Corn and pumpkin soup",
+      "name": "Sopa de maíz y calabaza",
+      "ingredients": "maíz, calabaza, cebolla, caldo",
+      "preparation": "Cocer las verduras en caldo hasta que estén tiernas."
+    },
+    "675": {
+      "source": "BT:Kewa datshi",
+      "name": "Kewa datshi – patatas con queso",
+      "ingredients": "patatas, queso, chile, mantequilla",
+      "preparation": "Cocer las rodajas de patata con chile hasta que estén tiernas, añadir queso pasteurizado y dejar que se funda."
+    },
+    "676": {
+      "source": "BT:Shamu datshi",
+      "name": "Shamu datshi – setas con queso",
+      "ingredients": "setas cultivadas, queso, chile, cebolla",
+      "preparation": "Cocinar completamente las setas con cebolla y chile, añadir queso y dejar que se funda."
+    },
+    "677": {
+      "source": "BT:Jasha maru",
+      "name": "Jasha maru – pollo especiado",
+      "ingredients": "pollo, jengibre, tomates, ajo, chile",
+      "preparation": "Guisar el pollo en dados con verduras y especias hasta que la carne alcance 74 °C."
+    },
+    "678": {
+      "source": "BT:Hoentay-inspired dumplings",
+      "name": "Empanadillas al estilo hoentay",
+      "ingredients": "harina de trigo sarraceno, hojas de nabo, queso, cebolla",
+      "preparation": "Rellenar la masa de trigo sarraceno con verduras de hoja comestibles cocidas y queso y cocinar completamente al vapor."
+    },
+    "679": {
+      "source": "MV:Garudhiya",
+      "name": "Garudhiya – caldo de atún",
+      "ingredients": "atún, agua, sal, lima, cebolla",
+      "preparation": "Cocer el atún hasta alcanzar 63 °C en el centro y servir el caldo con lima y cebolla."
+    },
+    "680": {
+      "source": "MV:Mas riha",
+      "name": "Mas riha – curry de atún",
+      "ingredients": "atún, leche de coco, especias de curry, cebolla",
+      "preparation": "Cocer cebolla y especias en leche de coco, añadir atún y cocinar hasta 63 °C."
+    },
+    "681": {
+      "source": "MV:Bajiya",
+      "name": "Bajiya – empanadillas de atún",
+      "ingredients": "masa, atún cocido, cebolla, especias de curry",
+      "preparation": "Rellenar la masa con atún cocido y cebolla, cerrar y freír hasta que esté completamente hecha."
+    },
+    "682": {
+      "source": "MV:Saagu bondibai",
+      "name": "Saagu bondibai – pudín de sagú",
+      "ingredients": "sagú de calidad alimentaria, leche de coco, azúcar, cardamomo",
+      "preparation": "Cocer el sagú según las instrucciones hasta que esté transparente, añadir leche de coco y especias y cocinar hasta que espese."
+    },
+    "683": {
+      "source": "AF:Kabuli palaw",
+      "name": "Kabuli palaw – arroz afgano con cordero",
+      "ingredients": "arroz, cordero, zanahorias, pasas, comino",
+      "preparation": "Guisar el cordero hasta que esté tierno, cocinar arroz en el caldo y decorar con zanahorias y pasas sofritas."
+    },
+    "684": {
+      "source": "AF:Bolani",
+      "name": "Bolani – pan afgano relleno",
+      "ingredients": "harina, agua, patata, cebolletas",
+      "preparation": "Rellenar masa fina con patatas cocidas aplastadas y cebolletas, doblar y cocinar completamente en una sartén."
+    },
+    "685": {
+      "source": "AF:Ashak",
+      "name": "Ashak – empanadillas de puerro",
+      "ingredients": "masa de empanadillas, puerro, yogur, ternera picada",
+      "preparation": "Cocer completamente las empanadillas rellenas de puerro y servir con yogur y salsa de ternera cocinada hasta 71 °C."
+    },
+    "686": {
+      "source": "AF:Firni",
+      "name": "Firni – crema de arroz",
+      "ingredients": "leche, harina de arroz, azúcar, cardamomo",
+      "preparation": "Incorporar harina de arroz a la leche, cocer hasta que espese y esté completamente hecha y enfriar rápidamente."
+    },
+    "687": {
+      "source": "TM:Palaw",
+      "name": "Palaw – arroz turcomano con cordero",
+      "ingredients": "arroz, cordero, zanahoria, cebolla",
+      "preparation": "Guisar cordero y verduras hasta que estén tiernos, añadir arroz y agua y cocinar hasta que estén tiernos."
+    },
+    "688": {
+      "source": "TM:Ichlekli",
+      "name": "Ichlekli – pastel de carne",
+      "ingredients": "harina, cordero picado, cebolla, agua",
+      "preparation": "Envolver carne sazonada en masa fina y hornear hasta que el relleno alcance 71 °C."
+    },
+    "689": {
+      "source": "TM:Gutap with greens",
+      "name": "Gutap de verduras de hoja",
+      "ingredients": "harina, agua, espinacas, cebolla",
+      "preparation": "Rellenar masa fina con espinacas y cebolla cocidas, doblar y cocinar completamente en una sartén."
+    },
+    "690": {
+      "source": "TM:Pishme",
+      "name": "Pishme – masa frita turcomana",
+      "ingredients": "harina, levadura de panadería, leche, aceite",
+      "preparation": "Dejar levar la masa, cortar pequeñas piezas y freír hasta que estén completamente hechas por dentro."
+    },
+    "691": {
+      "source": "KP:Onban-inspired rice soup",
+      "name": "Sopa de arroz al estilo onban",
+      "ingredients": "arroz, pollo, setas, caldo",
+      "preparation": "Cocer el pollo en caldo hasta 74 °C, añadir setas cocidas y servir sobre arroz."
+    },
+    "692": {
+      "source": "KP:Nokdujeon",
+      "name": "Nokdujeon – tortitas de judías mungo",
+      "ingredients": "judías mungo, cebolla, kimchi, aceite",
+      "preparation": "Remojar las judías en el frigorífico, triturar, mezclar con verduras y cocinar completamente las tortitas."
+    },
+    "693": {
+      "source": "KP:Dubu bap-inspired tofu rice",
+      "name": "Arroz con tofu al estilo dubu bap",
+      "ingredients": "tofu firme, arroz, chile, cebolletas",
+      "preparation": "Freír las bolsas de tofu hasta que estén calientes, rellenar con arroz recién cocido y sazonar con chile y cebolletas."
+    },
+    "694": {
+      "source": "KP:Songpyeon-inspired rice cakes",
+      "name": "Pastelitos de arroz al estilo songpyeon",
+      "ingredients": "harina de arroz, agua, sésamo, azúcar",
+      "preparation": "Rellenar la masa de arroz con sésamo y azúcar, cerrar y cocinar completamente al vapor."
+    },
+    "695": {
+      "source": "BY:Machanka",
+      "name": "Machanka – guiso bielorruso de cerdo",
+      "ingredients": "cerdo, cebolla, harina, crema agria",
+      "preparation": "Guisar el cerdo hasta que esté tierno y bien cocinado, espesar la salsa con harina y crema agria y cocinar completamente."
+    },
+    "696": {
+      "source": "BY:Kartofelnaya babka",
+      "name": "Kartofelnaya babka – pastel de patata",
+      "ingredients": "patata, cebolla, huevo, tocino cocinado",
+      "preparation": "Mezclar patatas ralladas con cebolla, huevo y tocino y hornear hasta que las patatas estén tiernas y el centro alcance 71 °C."
+    },
+    "697": {
+      "source": "BY:Kolduny",
+      "name": "Kolduny – tortitas de patata rellenas",
+      "ingredients": "patatas, cerdo picado, cebolla, almidón",
+      "preparation": "Envolver la carne de cerdo sazonada en masa de patata rallada y cocinar suavemente hasta que el relleno alcance 71 °C."
+    },
+    "698": {
+      "source": "BY:Krambambula-inspired spiced tea",
+      "name": "Té especiado al estilo krambambula",
+      "ingredients": "té, miel, canela, clavo",
+      "preparation": "Infusionar el té con especias, colar y añadir miel. Variante sin alcohol."
+    },
+    "699": {
+      "source": "RU:Shchi",
+      "name": "Shchi – sopa rusa de col",
+      "ingredients": "col, patata, zanahoria, cebolla, caldo",
+      "preparation": "Cocer las verduras cortadas en caldo hasta que estén tiernas."
     }
   }
 };
