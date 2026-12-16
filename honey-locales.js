@@ -4068,5 +4068,555 @@ window.SUNLIGHT_HONEY_LOCALES = {
         "Der findes ikke et universelt fast antal. Honning kan klassificeres efter den dominerende blomsterkilde, nektar- eller honningdugoprindelse, geografi og forarbejdning eller konsistens. Hundredvis af blomster- og regionsnavne anvendes. En honning kan tilhøre flere kategorier på én gang."
       ]
     }
+  },
+  "nb": {
+    "ui": [
+      "Honning",
+      "Utforsk honningtyper, bier, konsistens og trygg bruk.",
+      "Gi aldri honning til barn under 12 måneder. Honning regnes som fritt sukker; bruk den med måte.",
+      "Alle",
+      "Varianter",
+      "Konsistens",
+      "Ernæring og kvalitet",
+      "Bier",
+      "Last ned bilde",
+      "Del",
+      "Kopier",
+      "Kopiert",
+      "Handlingen kunne ikke fullføres",
+      "Kilder",
+      "Engelske artikler – oversettelse pågår.",
+      "← Hjemmelagde konserver"
+    ],
+    "articles": {
+      "acacia": [
+        "Akasiehonning",
+        "Lages vanligvis av nektar fra robinia (Robinia pseudoacacia), ikke ekte akasietrær. Den er lys og mild og holder seg ofte flytende lenge på grunn av sukkersammensetningen. Passer til te, dressinger og milde desserter."
+      ],
+      "linden": [
+        "Lindehonning",
+        "Biene besøker duftende lindeblomster (Tilia). Honningen varierer fra lysegul til ravfarget og har en karakteristisk urteaktig aroma. Smaken varierer etter region og årstid. Passer til drikke og fersk ost."
+      ],
+      "buckwheat": [
+        "Bokhvetehonning",
+        "Fra blomster av bokhvete (Fagopyrum esculentum). Vanligvis mørk, med kraftig maltaktig eller jordaktig smak. Passer til pepperkaker, marinader og fullkornsbakst. Fargen alene beviser ikke renhet."
+      ],
+      "sunflower": [
+        "Solsikkehonning",
+        "Biene samler nektar fra Helianthus annuus. Fersk honning er ofte gyllen og kan raskt krystallisere til en lys, fast masse. Dette er en naturlig fysisk endring, ikke bevis på forfalskning. Bruk på brød eller i grøt."
+      ],
+      "rapeseed": [
+        "Rapshonning",
+        "Fra oljeraps (Brassica napus). Vanligvis lys og mild, og krystalliserer ofte raskt på grunn av sukkerbalansen. Finkornet rapshonning er særlig lett å smøre."
+      ],
+      "clover": [
+        "Kløverhonning",
+        "Kløverarter (Trifolium) gir nektar med vanligvis mild blomstersmak. Farge og krystalliseringshastighet avhenger av hvilke planter biene besøker. En allsidig honning til yoghurt og bakst."
+      ],
+      "lavender": [
+        "Lavendelhonning",
+        "Kommer hovedsakelig fra lavendelnektar (Lavandula). Ofte aromatisk, med blomsterpreg og noen ganger urtepreg. Den er forskjellig fra honning tilsatt lavendelaroma. Server med frukt eller myke oster."
+      ],
+      "chestnut": [
+        "Kastanjehonning",
+        "Honning fra ekte kastanje (Castanea sativa) har ofte kraftig, tidvis bitter smak og mørk ravfarge. Passer til lagret ost. Ekte kastanje er ikke det samme som hestekastanje."
+      ],
+      "heather": [
+        "Lynghonning",
+        "Røsslyng (Calluna vulgaris) gir en aromatisk honning som kan ha geléaktig konsistens. Denne skiller seg fra vanlig krystallisering. Den særegne smaken passer til mørkt brød og ost."
+      ],
+      "manuka": [
+        "Mānuka-honning",
+        "Fra Leptospermum scoparium på New Zealand, med beslektet produksjon i Australia. Metylglyoksalinnholdet kan måles; sertifiseringssystemene varierer. Mānuka-honning til matbruk erstatter ikke medisinsk behandling eller sterile sårprodukter av medisinsk kvalitet."
+      ],
+      "wildflower": [
+        "Blomsterhonning",
+        "En flerblomsthonning fra nektar samlet fra flere plantearter. Farge, aroma og konsistens varierer med landskap og årstid. Et blomsternavn angir hovedopprinnelse, ikke nødvendigvis én eneste planteart."
+      ],
+      "honeydew": [
+        "Honningdugghonning",
+        "Biene samler sukkerholdige planteutsondringer eller utskillelser fra plantesugende insekter, ikke bare blomsternektar. Skogshonningdugghonning er ofte mørk og mindre blomsterpreget. Det er en anerkjent honningkategori, ikke et falskt produkt."
+      ],
+      "crystallization": [
+        "Flytende, tykk og krystallisert honning",
+        "Glukose danner naturlig krystaller i mange honninger. Sukkerforhold, fuktighet, temperatur og krystallkjerner påvirker hastighet og konsistens. Fast honning kan være ekte. Mykgjør glasset forsiktig i varmt vann uten overoppheting eller vanninntrenging."
+      ],
+      "cream": [
+        "Kremet honning",
+        "Kontrollert, finkornet krystallisering gir en glatt, smørbar konsistens. Ren kremet honning trenger ikke inneholde fløte eller meieriprodukter. Sjekk ingredienslisten, siden noen produkter inneholder frukt eller smakstilsetninger."
+      ],
+      "comb": [
+        "Tavlehonning",
+        "Honning selges i spiselige bivokstavler. Den spises direkte eller presses ut av cellene; voksen kan tygges og kastes. Som annen honning må den ikke gis til barn under 12 måneder."
+      ],
+      "nutrition": [
+        "Ernæring og mulige fordeler",
+        "Honning består hovedsakelig av sukker og vann, med små mengder andre stoffer. Den gir energi, men er fritt sukker og bør brukes med måte. Den kan lindre hoste hos personer over ett år, men kurerer ikke infeksjoner eller erstatter behandling."
+      ],
+      "storage": [
+        "Trygg oppbevaring og kvalitet",
+        "Oppbevar honning i et rent, tett lukket matgodkjent glass, tørt og beskyttet mot varme og direkte sol. Bruk en ren, tørr skje. Vedvarende skum, sur lukt eller uvanlig gjæring kan tyde på for mye fuktighet eller bedervelse. Hjemmetester med vann eller flamme kan ikke pålitelig fastslå ekthet."
+      ],
+      "safety": [
+        "Hvem bør unngå honning?",
+        "Gi aldri honning, heller ikke varmebehandlet, til barn under 12 måneder på grunn av risiko for spedbarnsbotulisme. Personer med kjent honningallergi bør unngå den. Ved diabetes må karbohydratinnholdet regnes med; honning er ikke et sukkerfritt alternativ."
+      ],
+      "bees": [
+        "Hvilke bier lager honning?",
+        "Den vestlige honningbien (Apis mellifera) holdes mye i landbruket. Asiatiske honningbier omfatter Apis cerana, A. dorsata og A. florea. Broddløse bier lagrer også honning. Arbeiderne samler og bearbeider nektar; dronningen legger egg og dronene er hanner. Ikke alle biearter produserer honning som kan høstes."
+      ],
+      "nectar": [
+        "Fra nektar til honning",
+        "Sankebier frakter nektar til kuben. Biene tilsetter enzymer, overfører nektaren mellom arbeiderne, plasserer den i voksceller og reduserer fuktigheten ved fordamping og ventilasjon. Moden honning kan forsegles med voks. Kolonien bruker honning som energilager."
+      ],
+      "pollination": [
+        "Pollinering og bienes dans",
+        "Honningbier overfører pollen mellom blomster mens de sanker mat og støtter dermed mange planters formering. Vippedansen kan formidle retning og avstand til matkilden. Plant ulike stedegne blomster, unngå unødvendig bruk av plantevernmidler og beskytt både ville biers leveområder og holdte kolonier."
+      ],
+      "varieties": [
+        "Hvor mange honningtyper finnes?",
+        "Det finnes ikke et universelt fast antall. Honning kan klassifiseres etter dominerende blomsteropprinnelse, nektar eller honningdugg, geografi og bearbeiding eller konsistens. Hundrevis av blomster- og regionnavn brukes. Én honning kan tilhøre flere kategorier samtidig."
+      ]
+    }
+  },
+  "fi": {
+    "ui": [
+      "Hunaja",
+      "Tutustu hunajalajeihin, mehiläisiin, koostumuksiin ja turvalliseen käyttöön.",
+      "Älä koskaan anna hunajaa alle 12 kuukauden ikäisille lapsille. Hunaja on vapaata sokeria; käytä kohtuudella.",
+      "Kaikki",
+      "Lajit",
+      "Koostumus",
+      "Ravitsemus ja laatu",
+      "Mehiläiset",
+      "Lataa kuva",
+      "Jaa",
+      "Kopioi",
+      "Kopioitu",
+      "Toimintoa ei voitu suorittaa",
+      "Lähteet",
+      "Englanninkieliset artikkelit – käännös kesken.",
+      "← Kotisäilykkeet"
+    ],
+    "articles": {
+      "acacia": [
+        "Akaasiahunaja",
+        "Valmistuu yleensä valeakaasian (Robinia pseudoacacia) eikä varsinaisten akaasioiden medestä. Vaalea ja mieto hunaja pysyy usein pitkään juoksevana sokerikoostumuksensa ansiosta. Sopii teehen, kastikkeisiin ja mietoihin jälkiruokiin."
+      ],
+      "linden": [
+        "Lehmushunaja",
+        "Mehiläiset käyvät tuoksuvissa lehmuksen (Tilia) kukissa. Hunaja voi olla vaaleankeltaista tai meripihkanväristä, ja sillä on ominainen yrttinen aromi. Maku vaihtelee alueen ja vuodenajan mukaan. Sopii juomiin ja tuorejuustojen kanssa."
+      ],
+      "buckwheat": [
+        "Tattarihunaja",
+        "Peräisin tattarin (Fagopyrum esculentum) kukista. Yleensä tummaa, voimakkaan maltaisen tai maanläheisen makuista. Sopii piparkakkuihin, marinadeihin ja täysjyväleivontaan. Pelkkä väri ei todista puhtautta."
+      ],
+      "sunflower": [
+        "Auringonkukkahunaja",
+        "Mehiläiset keräävät mettä auringonkukasta (Helianthus annuus). Tuoreena usein kirkkaan kullanvärinen hunaja voi kiteytyä melko nopeasti vaaleaksi, kiinteäksi massaksi. Tämä on normaali fysikaalinen muutos, ei osoitus väärentämisestä. Levitä leivälle tai sekoita puuroon."
+      ],
+      "rapeseed": [
+        "Rapsihunaja",
+        "Peräisin rapsin (Brassica napus) kukista. Yleensä vaaleaa ja mietoa, ja kiteytyy usein nopeasti sokerien suhteiden vuoksi. Hienokiteinen rapsihunaja sopii erityisen hyvin levitteeksi."
+      ],
+      "clover": [
+        "Apilahunaja",
+        "Apilalajien (Trifolium) mesi antaa yleensä miedon kukkaisen maun. Väri ja kiteytymisnopeus riippuvat mehiläisten käyttämistä kasveista. Monikäyttöinen arkihunaja jogurttiin ja leivontaan."
+      ],
+      "lavender": [
+        "Laventelihunaja",
+        "Pääosin laventelin (Lavandula) medestä. Usein aromaattista, kukkaista ja joskus yrttistä. Se eroaa hunajasta, johon on lisätty laventelin aromia. Tarjoa hedelmien tai pehmeiden juustojen kanssa."
+      ],
+      "chestnut": [
+        "Kastanjahunaja",
+        "Jalokastanjan (Castanea sativa) hunaja on usein voimakkaan, joskus karvaan makuista ja tumman meripihkanväristä. Sopii kypsytetyn juuston kanssa. Jalokastanja ei ole sama kasvi kuin hevoskastanja."
+      ],
+      "heather": [
+        "Kanervahunaja",
+        "Kanerva (Calluna vulgaris) tuottaa tunnusomaisen aromaattista hunajaa, jonka rakenne voi olla geelimäinen. Rakenne eroaa tavallisesta kiteytymisestä. Ominainen maku sopii tumman leivän ja juuston kanssa."
+      ],
+      "manuka": [
+        "Mānukahunaja",
+        "Peräisin Uuden-Seelannin Leptospermum scoparium -kasvista; vastaavaa tuotantoa on Australiassa. Metyyliglyoksaalin pitoisuutta voidaan mitata, ja sertifiointijärjestelmät vaihtelevat. Elintarvikekäyttöön tarkoitettu mānukahunaja ei korvaa hoitoa tai steriilejä lääkinnällisiä haavatuotteita."
+      ],
+      "wildflower": [
+        "Luonnonkukkahunaja",
+        "Monikukkahunaja, jonka mesi on kerätty useista kasvilajeista. Väri, aromi ja rakenne vaihtelevat paikallisen maiseman ja vuodenajan mukaan. Kukan nimi ilmaisee pääasiallisen alkuperän, ei välttämättä yhtä ainoaa kasvia."
+      ],
+      "honeydew": [
+        "Mesikastehunaja",
+        "Mehiläiset keräävät kukkien meden lisäksi sokeripitoisia kasvien eritteitä tai kasveja imevien hyönteisten eritteitä. Metsän mesikastehunaja on usein tummaa ja vähemmän kukkaisen makuista. Kyseessä on tunnustettu hunajalaji, ei väärennös."
+      ],
+      "crystallization": [
+        "Juokseva, paksu ja kiteytynyt hunaja",
+        "Glukoosi muodostaa luonnostaan kiteitä monissa hunajissa. Sokerien suhteet, kosteus, lämpötila ja kiteytymisytimet vaikuttavat nopeuteen ja rakenteeseen. Kiinteä hunaja voi olla aitoa. Pehmennä purkkia hellästi lämpimässä vesihauteessa, vältä ylikuumentamista ja veden pääsyä purkkiin."
+      ],
+      "cream": [
+        "Vaivattu hunaja",
+        "Hallittu hienokiteytyminen tekee rakenteesta sileän ja helposti levittyvän. Puhdas vaivattu hunaja ei tarvitse kermaa tai maitotuotteita. Tarkista ainesosaluettelo, sillä joissakin tuotteissa on lisättyjä hedelmiä tai aromeja."
+      ],
+      "comb": [
+        "Kennohunaja",
+        "Hunaja myydään syötävän mehiläisvahakennon sisällä. Hunajaa syödään suoraan tai puristetaan kennoista; vahaa voi pureskella ja heittää pois. Muiden hunajien tavoin sitä ei saa antaa alle 12 kuukauden ikäisille."
+      ],
+      "nutrition": [
+        "Ravitsemus ja mahdolliset hyödyt",
+        "Hunaja koostuu pääasiassa sokereista ja vedestä sekä pienistä määristä muita yhdisteitä. Se antaa energiaa, mutta on vapaata sokeria ja sitä tulee käyttää kohtuudella. Hunaja voi lievittää yskää yli vuoden ikäisillä, mutta ei paranna infektiota eikä korvaa hoitoa."
+      ],
+      "storage": [
+        "Turvallinen säilytys ja laatu",
+        "Säilytä hunaja puhtaassa, tiiviisti suljetussa elintarvikekelpoisessa purkissa kuivassa paikassa suojassa kuumuudelta ja suoralta auringolta. Käytä puhdasta, kuivaa lusikkaa. Jatkuva vaahtoaminen, hapan haju tai poikkeava käyminen voi viitata liialliseen kosteuteen tai pilaantumiseen. Kotitestit vedellä tai liekillä eivät luotettavasti osoita aitoutta."
+      ],
+      "safety": [
+        "Kenen tulisi välttää hunajaa?",
+        "Älä koskaan anna hunajaa, edes kypsennettynä, alle 12 kuukauden ikäisille imeväisbotulismin riskin vuoksi. Hunajalle allergisten tulee välttää sitä. Diabetesta hoidettaessa on huomioitava hiilihydraattimäärä; hunaja ei ole sokeriton vaihtoehto."
+      ],
+      "bees": [
+        "Mitkä mehiläiset tuottavat hunajaa?",
+        "Tarhamehiläistä (Apis mellifera) pidetään laajalti maataloudessa. Aasian hunajamehiläisiä ovat Apis cerana, A. dorsata ja A. florea. Myös pistimettömät mehiläiset varastoivat hunajaa. Työläiset keräävät ja käsittelevät mettä, kuningatar munii ja kuhnurit ovat koiraita. Kaikki mehiläislajit eivät tuota kerättävää hunajaa."
+      ],
+      "nectar": [
+        "Medestä hunajaksi",
+        "Kerääjämehiläiset kuljettavat meden pesään. Mehiläiset lisäävät entsyymejä, siirtävät mettä työläiseltä toiselle, sijoittavat sen vahakennoihin ja vähentävät kosteutta haihduttamalla ja tuulettamalla. Kypsä hunaja voidaan peittää vahalla. Yhdyskunta käyttää hunajaa energiavarastona."
+      ],
+      "pollination": [
+        "Pölytys ja mehiläisten tanssi",
+        "Hunajamehiläiset siirtävät siitepölyä kukkien välillä ravintoa kerätessään ja edistävät monien kasvien lisääntymistä. Värähtelytanssi voi välittää tietoa ravinnon suunnasta ja etäisyydestä. Istuta monipuolisia paikallisia kukkia, vältä tarpeetonta torjunta-aineiden käyttöä ja suojele luonnonvaraisten mehiläisten elinympäristöjä sekä tarhattuja yhdyskuntia."
+      ],
+      "varieties": [
+        "Kuinka monta hunajalajia on olemassa?",
+        "Yleispätevää kiinteää lukumäärää ei ole. Hunajaa voidaan luokitella pääasiallisen kukka-alkuperän, mesi- tai mesikastealkuperän, maantieteen sekä käsittelyn tai rakenteen mukaan. Käytössä on satoja kukka- ja aluenimiä. Sama hunaja voi kuulua useaan luokkaan."
+      ]
+    }
+  },
+  "et": {
+    "ui": [
+      "Mesi",
+      "Tutvu meesortide, mesilaste, konsistentsi ja ohutu tarvitamisega.",
+      "Ära anna mett alla 12 kuu vanustele lastele. Mesi kuulub vabade suhkrute hulka; tarbi mõõdukalt.",
+      "Kõik",
+      "Sordid",
+      "Konsistents",
+      "Toiteväärtus ja kvaliteet",
+      "Mesilased",
+      "Laadi pilt alla",
+      "Jaga",
+      "Kopeeri",
+      "Kopeeritud",
+      "Toiming ebaõnnestus",
+      "Allikad",
+      "Ingliskeelsed artiklid – tõlkimine pooleli.",
+      "← Kodused hoidised"
+    ],
+    "articles": {
+      "acacia": [
+        "Akaatsiamesi",
+        "Valmistatakse tavaliselt hariliku robiinia (Robinia pseudoacacia), mitte päris akaatsiate nektarist. Hele ja mahe mesi püsib suhkrute koostise tõttu sageli kaua vedel. Sobib tee, kastmete ja mahedate magustoitude juurde."
+      ],
+      "linden": [
+        "Pärnamesi",
+        "Mesilased külastavad lõhnavaid pärna (Tilia) õisi. Mesi võib olla kahvatukollasest merevaigukollaseni ja iseloomuliku ürdise aroomiga. Maitse sõltub piirkonnast ja aastaajast. Sobib jookide ja värske juustuga."
+      ],
+      "buckwheat": [
+        "Tatramesi",
+        "Pärineb tatra (Fagopyrum esculentum) õitest. Tavaliselt tume, tugeva linnaselise või maalähedase maitsega. Sobib piparkookidesse, marinaadidesse ja täisteraküpsetistesse. Värv üksi ei tõenda puhtust."
+      ],
+      "sunflower": [
+        "Päevalillemesi",
+        "Mesilased koguvad nektarit päevalillelt (Helianthus annuus). Värskena sageli kuldkollane mesi võib üsna kiiresti kristalliseeruda heledaks tahkeks massiks. See on loomulik füüsikaline muutus, mitte tõend võltsimisest. Määri leivale või lisa pudrule."
+      ],
+      "rapeseed": [
+        "Rapsimesi",
+        "Pärineb rapsi (Brassica napus) õitest. Tavaliselt hele ja mahe, kristalliseerub suhkrute vahekorra tõttu sageli kiiresti. Peeneteraline rapsimesi sobib eriti hästi määrdeks."
+      ],
+      "clover": [
+        "Ristikumesi",
+        "Ristiku liigid (Trifolium) annavad tavaliselt maheda lillelise maitsega nektarit. Värv ja kristalliseerumiskiirus sõltuvad külastatud taimede kooslusest. Mitmekülgne igapäevamesi jogurtisse ja küpsetamiseks."
+      ],
+      "lavender": [
+        "Lavendlimesi",
+        "Pärineb peamiselt lavendli (Lavandula) nektarist. Sageli aromaatne, lilleliste ja vahel ürdiste nootidega. Erineb meest, millele on lisatud lavendliaroomi. Serveeri puuviljade või pehmete juustudega."
+      ],
+      "chestnut": [
+        "Kastanimesi",
+        "Hariliku kastani (Castanea sativa) mesi on sageli rikkaliku, mõnikord mõrkja maitse ja tumeda merevaigutooniga. Sobib laagerdunud juustuga. Harilik kastan ei ole sama taim mis hobukastan."
+      ],
+      "heather": [
+        "Kanarbikumesi",
+        "Harilik kanarbik (Calluna vulgaris) annab iseloomuliku aromaatse mee, mille konsistents võib olla geeljas. See erineb tavalisest kristalliseerumisest. Omapärane maitse sobib tumeda leiva ja juustuga."
+      ],
+      "manuka": [
+        "Mānukamesi",
+        "Pärineb Uus-Meremaa taimest Leptospermum scoparium; sarnast mett toodetakse ka Austraalias. Metüülglüoksaali sisaldust saab mõõta, sertifitseerimissüsteemid erinevad. Toiduks mõeldud mānukamesi ei asenda meditsiinilist ravi ega steriilseid meditsiinilisi haavahooldustooteid."
+      ],
+      "wildflower": [
+        "Õiemesi",
+        "Mitmeõiemesi, mis on valmistatud eri taimeliikidelt kogutud nektarist. Värv, aroom ja konsistents sõltuvad kohalikust maastikust ja aastaajast. Õie nimetus näitab valdavat päritolu, mitte tingimata ühtainsat taime."
+      ],
+      "honeydew": [
+        "Lehemesi",
+        "Mesilased koguvad lisaks õienektarile taimede suhkrurikkaid eritisi või taimedest toituvate putukate eritisi. Metsade lehemesi on sageli tume ja vähem lillelise maitsega. See on tunnustatud mee liik, mitte võltsing."
+      ],
+      "crystallization": [
+        "Vedel, paks ja kristalliseerunud mesi",
+        "Glükoos moodustab paljudes metes loomulikult kristalle. Suhkrute vahekord, niiskus, temperatuur ja kristallituumad mõjutavad kiirust ja konsistentsi. Tahke mesi võib olla ehtne. Pehmenda purki õrnalt soojas veevannis, vältides ülekuumenemist ja vee sattumist purki."
+      ],
+      "cream": [
+        "Kreemjas mesi",
+        "Kontrollitud peenkristalliseerumine annab sileda ja määritava konsistentsi. Puhas kreemjas mesi ei pea sisaldama koort ega piimatooteid. Vaata koostisosade loetelu, sest mõnes tootes on lisatud puuvilju või lõhna- ja maitseaineid."
+      ],
+      "comb": [
+        "Kärjemesi",
+        "Mett müüakse söödavas mesilasvahast kärjes. Mett süüakse otse või pressitakse kärjekannudest välja; vaha võib närida ja ära visata. Nagu muud mett, ei tohi seda anda alla 12 kuu vanustele lastele."
+      ],
+      "nutrition": [
+        "Toiteväärtus ja võimalik kasu",
+        "Mesi koosneb peamiselt suhkrutest ja veest ning vähesel määral muudest ühenditest. See annab energiat, kuid kuulub vabade suhkrute hulka ja seda tuleb tarbida mõõdukalt. Mesi võib leevendada köha üle üheaastastel inimestel, kuid ei ravi nakkust ega asenda ravi."
+      ],
+      "storage": [
+        "Ohutu säilitamine ja kvaliteet",
+        "Hoia mett puhtas, tihedalt suletud toidukõlblikus purgis, kuivas, kuumuse ja otsese päikese eest kaitstud kohas. Kasuta puhast kuiva lusikat. Püsiv vahutamine, hapu lõhn või ebatavaline käärimine võib viidata liigsele niiskusele või riknemisele. Kodused vee- või leegikatsed ei tõenda ehtsust usaldusväärselt."
+      ],
+      "safety": [
+        "Kes peaks mett vältima?",
+        "Ära anna kunagi mett, ka kuumtöödeldud mett, alla 12 kuu vanustele lastele imikubotulismi ohu tõttu. Teadaoleva meeallergiaga inimesed peaksid mett vältima. Diabeedi korral tuleb arvestada süsivesikute sisaldusega; mesi ei ole suhkruvaba alternatiiv."
+      ],
+      "bees": [
+        "Millised mesilased toodavad mett?",
+        "Lääne meemesilast (Apis mellifera) peetakse põllumajanduses laialdaselt. Aasia meemesilaste hulka kuuluvad Apis cerana, A. dorsata ja A. florea. Ka astlata mesilased varuvad mett. Töömesilased koguvad ja töötlevad nektarit; ema muneb ning lesed on isased. Kõik mesilaseliigid ei tooda korjatavat mett."
+      ],
+      "nectar": [
+        "Nektarist meeni",
+        "Korjemesilased toovad nektari tarusse. Mesilased lisavad ensüüme, annavad nektarit töömesilaste vahel edasi, paigutavad selle vahakannudesse ja vähendavad niiskust aurustumise ning tuulutamise abil. Küps mesi võidakse vahaga kaanetada. Mesilaspere kasutab mett energiavaruna."
+      ],
+      "pollination": [
+        "Tolmeldamine ja mesilaste tants",
+        "Meemesilased kannavad toitu kogudes õietolmu õite vahel ja toetavad paljude taimede paljunemist. Vibutustants võib edastada teavet toidu suuna ja kauguse kohta. Istuta erinevaid kohalikke õistaimi, väldi tarbetut taimekaitsevahendite kasutamist ning kaitse nii looduslike mesilaste elupaiku kui ka peetavaid mesilasperesid."
+      ],
+      "varieties": [
+        "Mitu liiki mett on olemas?",
+        "Üldkehtivat kindlat arvu ei ole. Mett saab liigitada valdava õiepäritolu, nektari- või lehemee päritolu, geograafia ning töötlemise või konsistentsi järgi. Kasutusel on sadu õie- ja piirkonnanimesid. Üks mesi võib kuuluda korraga mitmesse kategooriasse."
+      ]
+    }
+  },
+  "lv": {
+    "ui": [
+      "Medus",
+      "Iepazīsti medus šķirnes, bites, konsistenci un drošu lietošanu.",
+      "Nekad nedod medu bērniem līdz 12 mēnešu vecumam. Medus ir brīvais cukurs; lieto mēreni.",
+      "Visi",
+      "Šķirnes",
+      "Konsistence",
+      "Uzturvērtība un kvalitāte",
+      "Bites",
+      "Lejupielādēt attēlu",
+      "Dalīties",
+      "Kopēt",
+      "Nokopēts",
+      "Darbību neizdevās pabeigt",
+      "Avoti",
+      "Raksti angļu valodā — tulkošana turpinās.",
+      "← Mājas konservējumi"
+    ],
+    "articles": {
+      "acacia": [
+        "Akāciju medus",
+        "Parasti iegūts no baltās robīnijas (Robinia pseudoacacia), nevis īstajām akācijām. Gaišs un maigs medus cukuru sastāva dēļ bieži ilgi paliek šķidrs. Piemērots tējai, mērcēm un maigiem desertiem."
+      ],
+      "linden": [
+        "Liepu medus",
+        "Bites apmeklē smaržīgos liepu (Tilia) ziedus. Medus var būt no gaiši dzeltena līdz dzintarkrāsas, ar raksturīgu zālaugu aromātu. Garša atšķiras atkarībā no reģiona un sezonas. Piemērots dzērieniem un svaigam sieram."
+      ],
+      "buckwheat": [
+        "Griķu medus",
+        "Iegūts no griķu (Fagopyrum esculentum) ziediem. Parasti tumšs, ar izteiktu iesala vai zemes garšas noti. Labi iederas piparkūkās, marinādēs un pilngraudu cepumos. Krāsa vien nepierāda tīrību."
+      ],
+      "sunflower": [
+        "Saulespuķu medus",
+        "Bites vāc nektāru no saulespuķēm (Helianthus annuus). Svaigs medus bieži ir spilgti zeltains un var samērā ātri kristalizēties gaišā, stingrā masā. Tā ir normāla fizikāla pārmaiņa, nevis viltojuma pierādījums. Uzzied uz maizes vai iemaisi putrā."
+      ],
+      "rapeseed": [
+        "Rapšu medus",
+        "Iegūts no rapša (Brassica napus) ziediem. Parasti gaišs un maigs, cukuru attiecības dēļ bieži ātri kristalizējas. Smalkgraudains rapšu medus ir īpaši ērti ziežams."
+      ],
+      "clover": [
+        "Āboliņa medus",
+        "Āboliņa sugu (Trifolium) nektāram parasti piemīt maiga ziedu garša. Krāsa un kristalizēšanās ātrums atkarīgs no bišu apmeklētajiem augiem. Daudzpusīgs ikdienas medus jogurtam un cepšanai."
+      ],
+      "lavender": [
+        "Lavandas medus",
+        "Iegūts galvenokārt no lavandas (Lavandula) nektāra. Bieži aromātisks, ar ziedu un reizēm zālaugu notīm. Atšķiras no medus, kam pievienots lavandas aromatizētājs. Pasniedz ar augļiem vai mīkstiem sieriem."
+      ],
+      "chestnut": [
+        "Kastaņu medus",
+        "Ēdamās kastaņas (Castanea sativa) medum bieži piemīt bagātīga, reizēm rūgtena garša un tumša dzintarkrāsa. Sader ar nogatavinātu sieru. Ēdamā kastaņa nav tas pats augs, kas zirgkastaņa."
+      ],
+      "heather": [
+        "Viršu medus",
+        "Parastais virsis (Calluna vulgaris) dod raksturīgi aromātisku medu, kam var būt želejveida konsistence. Tā atšķiras no parastas kristalizācijas. Izteiktā garša sader ar tumšu maizi un sieru."
+      ],
+      "manuka": [
+        "Mānukas medus",
+        "Iegūts no Leptospermum scoparium Jaunzēlandē; līdzīga ražošana notiek Austrālijā. Metilglioksāla daudzumu var izmērīt, sertifikācijas sistēmas atšķiras. Pārtikas mānukas medus neaizstāj ārstēšanu vai sterilus medicīniskus brūču kopšanas līdzekļus."
+      ],
+      "wildflower": [
+        "Pļavu ziedu medus",
+        "Daudzziedu medus, kas iegūts no vairāku augu sugu nektāra. Krāsa, aromāts un konsistence mainās atkarībā no vietējās ainavas un sezonas. Zieda nosaukums norāda dominējošo izcelsmi, nevis obligāti vienu vienīgu augu."
+      ],
+      "honeydew": [
+        "Izsvīdumu medus",
+        "Bites ievāc ne tikai ziedu nektāru, bet arī cukurotus augu izdalījumus vai augu sūcēju kukaiņu izdalījumus. Meža izsvīdumu medus bieži ir tumšs un ar mazāk izteiktu ziedu garšu. Tā ir atzīta medus kategorija, nevis viltojums."
+      ],
+      "crystallization": [
+        "Šķidrs, biezs un kristalizēts medus",
+        "Glikoze daudzos medus veidos dabiski veido kristālus. Cukuru attiecība, mitrums, temperatūra un kristalizācijas kodoli ietekmē ātrumu un konsistenci. Ciets medus var būt īsts. Mīkstini burciņu saudzīgā silta ūdens peldē, nepieļaujot pārkaršanu un ūdens iekļūšanu."
+      ],
+      "cream": [
+        "Krēmveida medus",
+        "Kontrolēta smalkā kristalizācija rada gludu, ziežamu konsistenci. Tīram krēmveida medum nav obligāti jāsatur krējums vai piena produkti. Pārbaudi sastāvdaļu sarakstu, jo dažiem produktiem pievienoti augļi vai aromatizētāji."
+      ],
+      "comb": [
+        "Šūnu medus",
+        "Medu pārdod ēdamās bišu vaska šūnās. Medu ēd tieši vai izspiež no šūnām; vasku var košļāt un izmest. Tāpat kā citu medu, to nedrīkst dot bērniem līdz 12 mēnešu vecumam."
+      ],
+      "nutrition": [
+        "Uzturvērtība un iespējamie ieguvumi",
+        "Medus sastāv galvenokārt no cukuriem un ūdens, kā arī neliela citu savienojumu daudzuma. Tas dod enerģiju, bet ir brīvais cukurs un lietojams mēreni. Medus var mazināt klepu cilvēkiem, kas vecāki par vienu gadu, bet neizārstē infekciju un neaizstāj ārstēšanu."
+      ],
+      "storage": [
+        "Droša uzglabāšana un kvalitāte",
+        "Glabā medu tīrā, cieši noslēgtā pārtikai piemērotā burkā, sausā vietā, prom no karstuma un tiešiem saules stariem. Lieto tīru, sausu karoti. Ilgstoša putošana, skāba smarža vai neparasta rūgšana var norādīt uz pārmērīgu mitrumu vai bojāšanos. Mājas testi ar ūdeni vai liesmu nevar droši noteikt īstumu."
+      ],
+      "safety": [
+        "Kam vajadzētu izvairīties no medus?",
+        "Nekad nedod medu, arī termiski apstrādātu, bērniem līdz 12 mēnešu vecumam zīdaiņu botulisma riska dēļ. Cilvēkiem ar zināmu medus alerģiju no tā jāizvairās. Cukura diabēta gadījumā jāņem vērā ogļhidrātu daudzums; medus nav bezcukura alternatīva."
+      ],
+      "bees": [
+        "Kuras bites ražo medu?",
+        "Rietumu medus bite (Apis mellifera) ir plaši audzēta lauksaimniecībā. Āzijas medus bišu vidū ir Apis cerana, A. dorsata un A. florea. Arī bezdzeloņa bites uzkrāj medu. Darba bites vāc un pārstrādā nektāru; māte dēj olas, bet trani ir tēviņi. Ne visas bišu sugas ražo ievācamu medu."
+      ],
+      "nectar": [
+        "No nektāra līdz medum",
+        "Vācējbites nogādā nektāru stropā. Bites pievieno fermentus, nodod nektāru no vienas darba bites citai, ievieto to vaska šūnās un samazina mitrumu ar iztvaikošanu un ventilāciju. Nobriedušu medu var aizvākot ar vasku. Saime izmanto medu kā enerģijas rezervi."
+      ],
+      "pollination": [
+        "Apputeksnēšana un bišu deja",
+        "Vācot barību, medus bites pārnes ziedputekšņus starp ziediem un veicina daudzu augu vairošanos. Vēzienu deja var sniegt informāciju par barības virzienu un attālumu. Stādi dažādus vietējos ziedaugus, izvairies no nevajadzīgas pesticīdu lietošanas un aizsargā gan savvaļas bišu dzīvotnes, gan turētās saimes."
+      ],
+      "varieties": [
+        "Cik medus veidu pastāv?",
+        "Nav vispārēja noteikta skaita. Medu var klasificēt pēc dominējošās ziedu izcelsmes, nektāra vai izsvīdumu izcelsmes, ģeogrāfijas un apstrādes vai konsistences. Izmanto simtiem ziedu un reģionu nosaukumu. Viens medus var vienlaikus piederēt vairākām kategorijām."
+      ]
+    }
+  },
+  "lt": {
+    "ui": [
+      "Medus",
+      "Susipažink su medaus rūšimis, bitėmis, konsistencija ir saugiu vartojimu.",
+      "Niekada neduok medaus jaunesniems nei 12 mėnesių vaikams. Medus priskiriamas laisviesiems cukrams; vartok saikingai.",
+      "Visi",
+      "Rūšys",
+      "Konsistencija",
+      "Maistinė vertė ir kokybė",
+      "Bitės",
+      "Atsisiųsti paveikslėlį",
+      "Bendrinti",
+      "Kopijuoti",
+      "Nukopijuota",
+      "Nepavyko atlikti veiksmo",
+      "Šaltiniai",
+      "Straipsniai anglų kalba – verčiama.",
+      "← Naminiai konservai"
+    ],
+    "articles": {
+      "acacia": [
+        "Akacijų medus",
+        "Paprastai gaunamas iš baltažiedžių robinijų (Robinia pseudoacacia), o ne tikrųjų akacijų nektaro. Šviesus, švelnus, dėl cukrų sudėties dažnai ilgai išlieka skystas. Tinka arbatai, padažams ir švelniems desertams."
+      ],
+      "linden": [
+        "Liepų medus",
+        "Bitės lanko kvapnius liepų (Tilia) žiedus. Medus gali būti nuo šviesiai geltono iki gintarinio, būdingo žolelių aromato. Skonis priklauso nuo regiono ir sezono. Tinka gėrimams ir šviežiam sūriui."
+      ],
+      "buckwheat": [
+        "Grikių medus",
+        "Gaunamas iš grikių (Fagopyrum esculentum) žiedų. Paprastai tamsus, ryškaus salyklo ar žemiško skonio. Tinka meduoliams, marinatams ir viso grūdo kepiniams. Vien spalva neįrodo grynumo."
+      ],
+      "sunflower": [
+        "Saulėgrąžų medus",
+        "Bitės renka nektarą iš saulėgrąžų (Helianthus annuus). Šviežias medus dažnai ryškiai auksinis ir gali gana greitai susikristalizuoti į šviesią, kietą masę. Tai normalus fizikinis pokytis, o ne klastojimo įrodymas. Tepk ant duonos arba įmaišyk į košę."
+      ],
+      "rapeseed": [
+        "Rapsų medus",
+        "Gaunamas iš rapsų (Brassica napus) žiedų. Paprastai šviesus ir švelnus, dėl cukrų santykio dažnai greitai kristalizuojasi. Smulkiagrūdis rapsų medus ypač patogus tepti."
+      ],
+      "clover": [
+        "Dobilų medus",
+        "Dobilų rūšių (Trifolium) nektaras paprastai suteikia švelnų gėlių skonį. Spalva ir kristalizacijos greitis priklauso nuo bičių lankomų augalų įvairovės. Universalus kasdienis medus jogurtui ir kepiniams."
+      ],
+      "lavender": [
+        "Levandų medus",
+        "Gaunamas daugiausia iš levandų (Lavandula) nektaro. Dažnai aromatingas, su gėlių ir kartais žolelių natomis. Skiriasi nuo medaus, į kurį pridėta levandų kvapiųjų medžiagų. Patiekiamas su vaisiais ar minkštais sūriais."
+      ],
+      "chestnut": [
+        "Kaštainių medus",
+        "Valgomųjų kaštainių (Castanea sativa) medus dažnai sodraus, kartais kartoko skonio ir tamsios gintaro spalvos. Dera su brandintu sūriu. Valgomasis kaštainis nėra tas pats augalas kaip paprastasis kaštonas."
+      ],
+      "heather": [
+        "Viržių medus",
+        "Šiliniai viržiai (Calluna vulgaris) suteikia būdingo aromato medų, kurio konsistencija gali būti gelio pavidalo. Ši struktūra skiriasi nuo įprastos kristalizacijos. Savitas skonis dera su tamsia duona ir sūriu."
+      ],
+      "manuka": [
+        "Mānukos medus",
+        "Gaunamas iš Leptospermum scoparium Naujojoje Zelandijoje; panaši gamyba vyksta Australijoje. Metilglioksalio kiekį galima išmatuoti, sertifikavimo sistemos skiriasi. Maistinis mānukos medus nepakeičia medicininio gydymo ar sterilių medicininių žaizdų priežiūros priemonių."
+      ],
+      "wildflower": [
+        "Įvairių žiedų medus",
+        "Daugiažiedis medus, pagamintas iš kelių augalų rūšių nektaro. Spalva, aromatas ir konsistencija priklauso nuo vietos kraštovaizdžio ir sezono. Žiedo pavadinimas nurodo vyraujančią kilmę, nebūtinai vienintelį augalą."
+      ],
+      "honeydew": [
+        "Lipčiaus medus",
+        "Bitės renka ne vien žiedų nektarą, bet ir cukringas augalų išskyras arba augalais mintančių vabzdžių išskyras. Miško lipčiaus medus dažnai tamsus ir ne tokio ryškaus gėlių skonio. Tai pripažinta medaus kategorija, o ne klastotė."
+      ],
+      "crystallization": [
+        "Skystas, tirštas ir susikristalizavęs medus",
+        "Gliukozė daugelyje medaus rūšių natūraliai sudaro kristalus. Cukrų santykis, drėgmė, temperatūra ir kristalizacijos branduoliai lemia greitį bei konsistenciją. Kietas medus gali būti tikras. Stiklainį švelniai pašildyk šilto vandens vonelėje, venk perkaitinimo ir vandens patekimo į vidų."
+      ],
+      "cream": [
+        "Kreminis medus",
+        "Kontroliuojama smulki kristalizacija sukuria glotnią, lengvai tepamą konsistenciją. Gryname kreminiame meduje nebūtinai yra grietinėlės ar pieno produktų. Patikrink sudedamųjų dalių sąrašą, nes kai kuriuose produktuose yra pridėtų vaisių ar kvapiųjų medžiagų."
+      ],
+      "comb": [
+        "Korių medus",
+        "Medus parduodamas valgomame bičių vaško koryje. Medus valgomas tiesiogiai arba išspaudžiamas iš akelių; vašką galima sukramtyti ir išmesti. Kaip ir kito medaus, jo negalima duoti jaunesniems nei 12 mėnesių vaikams."
+      ],
+      "nutrition": [
+        "Maistinė vertė ir galima nauda",
+        "Medų daugiausia sudaro cukrūs ir vanduo, taip pat nedideli kitų junginių kiekiai. Jis suteikia energijos, tačiau priskiriamas laisviesiems cukrams ir vartotinas saikingai. Medus gali palengvinti kosulį vyresniems nei vienų metų žmonėms, bet neišgydo infekcijos ir nepakeičia gydymo."
+      ],
+      "storage": [
+        "Saugus laikymas ir kokybė",
+        "Laikyk medų švariame, sandariai uždarytame maistui tinkamame stiklainyje, sausoje vietoje, saugok nuo karščio ir tiesioginės saulės. Naudok švarų, sausą šaukštą. Nuolatinis putojimas, rūgštus kvapas ar neįprastas rūgimas gali rodyti drėgmės perteklių ar gedimą. Buitiniai bandymai su vandeniu ar liepsna negali patikimai nustatyti autentiškumo."
+      ],
+      "safety": [
+        "Kas turėtų vengti medaus?",
+        "Dėl kūdikių botulizmo rizikos niekada neduok medaus, net termiškai apdoroto, jaunesniems nei 12 mėnesių vaikams. Žmonės, kuriems nustatyta alergija medui, turėtų jo vengti. Sergant diabetu būtina įvertinti angliavandenių kiekį; medus nėra alternatyva be cukraus."
+      ],
+      "bees": [
+        "Kurios bitės gamina medų?",
+        "Vakarinės medunešės bitės (Apis mellifera) plačiai laikomos žemės ūkyje. Azijos medunešėms bitėms priklauso Apis cerana, A. dorsata ir A. florea. Begeluonės bitės taip pat kaupia medų. Darbininkės renka ir apdoroja nektarą; motinėlė deda kiaušinėlius, tranai yra patinai. Ne visos bičių rūšys gamina medų, kurį galima rinkti."
+      ],
+      "nectar": [
+        "Nuo nektaro iki medaus",
+        "Bitės rinkėjos atneša nektarą į avilį. Bitės prideda fermentų, perduoda nektarą viena kitai, sudeda į vaško akeles ir garindamos bei vėdindamos mažina drėgmę. Subrendęs medus gali būti uždengiamas vašku. Bičių šeima naudoja medų kaip energijos atsargą."
+      ],
+      "pollination": [
+        "Apdulkinimas ir bičių šokis",
+        "Rinkdamos maistą medunešės bitės perneša žiedadulkes tarp žiedų ir padeda daugeliui augalų daugintis. Vinguriuojamasis šokis gali perteikti informaciją apie maisto kryptį ir atstumą. Sodink įvairius vietinius žydinčius augalus, venk nereikalingo pesticidų naudojimo ir saugok tiek laukinių bičių buveines, tiek laikomas šeimas."
+      ],
+      "varieties": [
+        "Kiek yra medaus rūšių?",
+        "Vieno visuotinio nustatyto skaičiaus nėra. Medų galima klasifikuoti pagal vyraujančią žiedų kilmę, nektaro ar lipčiaus kilmę, geografiją ir apdorojimą ar konsistenciją. Vartojami šimtai žiedų ir regionų pavadinimų. Tas pats medus vienu metu gali priklausyti kelioms kategorijoms."
+      ]
+    }
   }
 };
