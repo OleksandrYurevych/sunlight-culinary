@@ -1,4 +1,4 @@
-/* Partial translation: 200/1000. Not enabled until complete. */
+/* Partial translation: 260/1000. Not enabled until complete. */
 window.SUNLIGHT_CUISINES_PL={
   "labels": [
     "Kuchnie świata",
@@ -1212,6 +1212,366 @@ window.SUNLIGHT_CUISINES_PL={
       "name": "Plăcinte z serem",
       "ingredients": "mąka, woda, olej, twaróg, koperek",
       "preparation": "Zagnieć miękkie ciasto, odstaw, cienko rozwałkuj, napełnij serem i koperkiem, złóż i smaż na patelni do pełnego ugotowania ciasta."
+    },
+    "200": {
+      "source": "MD:Zeamă",
+      "name": "Zeamă – mołdawska zupa",
+      "ingredients": "kurczak, makaron, marchew, cebula, lubczyk, kwaśny płyn z otrąb",
+      "preparation": "Gotuj kurczaka i warzywa, aż mięso osiągnie 74°C. Dodaj makaron i spożywczy kwaśny płyn z otrąb, gotuj do miękkości makaronu i dodaj lubczyk."
+    },
+    "201": {
+      "source": "MD:Ghiveci",
+      "name": "Ghiwecz",
+      "ingredients": "bakłażan, cukinia, pomidor, papryka, cebula, olej",
+      "preparation": "Podsmaż cebulę i pokrojone warzywa, dodaj pomidor i duś pod przykryciem do miękkości."
+    },
+    "202": {
+      "source": "MD:Sarmale",
+      "name": "Sarmale",
+      "ingredients": "liście kapusty, mięso mielone, ryż, cebula, pomidor",
+      "preparation": "Zawiń ugotowany ryż i mieloną wieprzowinę lub wołowinę w zmiękczone liście kapusty. Duś w sosie pomidorowym do 71°C wewnątrz nadzienia."
+    },
+    "203": {
+      "source": "GE:Imeretian khachapuri",
+      "name": "Chaczapuri imeretyńskie",
+      "ingredients": "mąka, drożdże, woda, ser imeretyński",
+      "preparation": "Przygotuj ciasto drożdżowe, odstaw do wyrośnięcia, zamknij starty ser w płaskim krążku ciasta i piecz w 200°C do zrumienienia i pełnego wypieczenia."
+    },
+    "204": {
+      "source": "GE:Khinkali",
+      "name": "Chinkali",
+      "ingredients": "mąka, woda, mielona wołowina i wieprzowina, cebula, pieprz",
+      "preparation": "Zagnieć zwarte ciasto, napełnij krążki doprawionym mięsem z wodą, uformuj fałdki i gotuj, aż mięso osiągnie 71°C."
+    },
+    "205": {
+      "source": "GE:Pkhali with spinach",
+      "name": "Pchali ze szpinaku",
+      "ingredients": "szpinak, orzechy włoskie, czosnek, kolendra, ocet",
+      "preparation": "Zblanszuj umyty szpinak, odciśnij, posiekaj i połącz z mielonymi orzechami, czosnkiem i przyprawami. Szybko schłodź."
+    },
+    "206": {
+      "source": "GE:Chakhokhbili",
+      "name": "Czachochbili",
+      "ingredients": "kurczak, pomidor, cebula, czosnek, kolendra",
+      "preparation": "Zrumień kurczaka, dodaj cebulę i pomidory, duś do 74°C wewnątrz mięsa, na koniec dodaj czosnek i zioła."
+    },
+    "207": {
+      "source": "AM:Ghapama",
+      "name": "Ghapama",
+      "ingredients": "dynia, ryż, suszone morele, rodzynki, masło",
+      "preparation": "Wydrąż dynię, napełnij ugotowanym ryżem, suszonymi owocami i masłem. Piecz w 180°C do miękkości dyni."
+    },
+    "208": {
+      "source": "AM:Spas",
+      "name": "Spas",
+      "ingredients": "jogurt naturalny, ziarna pszenicy, jajko, mąka, mięta",
+      "preparation": "Ugotuj pszenicę do miękkości. Roztrzep jogurt z jajkiem i mąką, podgrzewaj mieszając, połącz z pszenicą i dokładnie ugotuj mieszaninę jajeczną."
+    },
+    "209": {
+      "source": "AM:Harissa",
+      "name": "Harissa ormiańska",
+      "ingredients": "ziarna pszenicy, kurczak, woda, masło",
+      "preparation": "Gotuj pszenicę z kurczakiem, aż ziarna będą bardzo miękkie, a mięso osiągnie 74°C. Usuń kości, rozdrobnij mięso i wmieszaj do kaszy."
+    },
+    "210": {
+      "source": "AM:Jingalov hats",
+      "name": "Dżingiałow hac",
+      "ingredients": "mąka, woda, szpinak, pietruszka, koperek, olej",
+      "preparation": "Rozwałkuj cienkie krążki ciasta, napełnij umytymi i posiekanymi jadalnymi ziołami z olejem, zlep i smaż na płycie do pełnego ugotowania ciasta i zieleniny."
+    },
+    "211": {
+      "source": "PL:Bigos",
+      "name": "Bigos",
+      "ingredients": "kapusta kiszona, świeża kapusta, wieprzowina, kiełbasa, grzyby",
+      "preparation": "Duś kapustę ze zrumienioną wieprzowiną, ugotowaną kiełbasą i jadalnymi grzybami hodowlanymi, aż mięso będzie bezpiecznie ugotowane i miękkie."
+    },
+    "212": {
+      "source": "PL:Placki ziemniaczane",
+      "name": "Placki ziemniaczane",
+      "ingredients": "ziemniaki, cebula, jajko, mąka, olej",
+      "preparation": "Wymieszaj starte ziemniaki i cebulę z jajkiem i mąką. Smaż cienkie placki z obu stron do pełnej gotowości."
+    },
+    "213": {
+      "source": "PL:Mizeria",
+      "name": "Mizeria",
+      "ingredients": "ogórek, kwaśna śmietana, koperek, cytryna",
+      "preparation": "Umyj ogórek i pokrój w cienkie plasterki, wymieszaj z pasteryzowaną śmietaną, koperkiem i cytryną. Podawaj schłodzone."
+    },
+    "214": {
+      "source": "PL:Kopytka",
+      "name": "Kopytka",
+      "ingredients": "ugotowane ziemniaki, mąka, jajko, masło",
+      "preparation": "Rozgnieć ziemniaki, zagnieć z mąką i jajkiem, pokrój na małe kluski i gotuj do pełnej gotowości. Podawaj z masłem."
+    },
+    "215": {
+      "source": "RO:Mămăligă cu brânză",
+      "name": "Mamałyga z serem",
+      "ingredients": "kasza kukurydziana, woda, ser, kwaśna śmietana",
+      "preparation": "Gotuj kaszę zgodnie z instrukcją na opakowaniu do zgęstnienia. Podawaj na gorąco z pasteryzowanym serem i śmietaną."
+    },
+    "216": {
+      "source": "RO:Ciorbă de legume",
+      "name": "Ciorbă warzywna",
+      "ingredients": "marchew, seler, ziemniak, pomidor, cebula, cytryna",
+      "preparation": "Gotuj pokrojone warzywa do miękkości, dodaj pomidor i cytrynę do smaku. Podawaj na gorąco."
+    },
+    "217": {
+      "source": "RO:Papanași",
+      "name": "Papanași – rumuńskie pączki serowe",
+      "ingredients": "twaróg, jajko, mąka, proszek do pieczenia, kwaśna śmietana, dżem",
+      "preparation": "Wymieszaj twaróg, jajko, mąkę i proszek do pieczenia, uformuj małe krążki i smaż do pełnej gotowości w środku. Podawaj ze śmietaną i dżemem."
+    },
+    "218": {
+      "source": "RO:Fasole bătută",
+      "name": "Fasole bătută – pasta fasolowa",
+      "ingredients": "ugotowana biała fasola, czosnek, cebula, olej, papryka mielona",
+      "preparation": "Zmiksuj całkowicie ugotowaną fasolę z czosnkiem i olejem. Na wierzch połóż zmiękczoną cebulę z papryką."
+    },
+    "219": {
+      "source": "IT:Risotto ai funghi",
+      "name": "Risotto z grzybami",
+      "ingredients": "ryż arborio, grzyby hodowlane, cebula, bulion, parmezan",
+      "preparation": "Podsmaż grzyby i cebulę, wsyp ryż, stopniowo dolewaj gorący bulion do miękkości ryżu. Dodaj parmezan."
+    },
+    "220": {
+      "source": "IT:Minestrone",
+      "name": "Minestrone",
+      "ingredients": "marchew, seler, pomidor, cukinia, ugotowana fasola, makaron",
+      "preparation": "Gotuj warzywa w bulionie, dodaj ugotowaną fasolę i makaron, gotuj do miękkości."
+    },
+    "221": {
+      "source": "IT:Caprese",
+      "name": "Caprese",
+      "ingredients": "pomidory, pasteryzowana mozzarella, bazylia, oliwa",
+      "preparation": "Umyj pomidory i bazylię, pokrój pomidory i mozzarellę, ułóż i skrop oliwą. Podawaj świeże."
+    },
+    "222": {
+      "source": "IT:Focaccia",
+      "name": "Focaccia",
+      "ingredients": "mąka, drożdże, woda, oliwa, rozmaryn, sól",
+      "preparation": "Zagnieć ciasto drożdżowe, pozostaw do wyrośnięcia, rozciągnij na natłuszczonej blasze, zrób wgłębienia i dopraw rozmarynem. Piecz w 220°C do pełnego wypieczenia."
+    },
+    "223": {
+      "source": "FR:Quiche Lorraine",
+      "name": "Quiche lorraine",
+      "ingredients": "kruche ciasto, jajka, śmietanka, boczek",
+      "preparation": "Wyłóż formę ciastem, dodaj ugotowany lub usmażony boczek oraz roztrzepane jajka ze śmietanką. Piecz w 180°C, aż nadzienie osiągnie 71°C."
+    },
+    "224": {
+      "source": "FR:Gratin dauphinois",
+      "name": "Gratin dauphinois",
+      "ingredients": "ziemniaki, śmietanka, czosnek, gałka muszkatołowa",
+      "preparation": "Układaj cienkie plastry ziemniaków warstwami ze śmietanką, czosnkiem i gałką. Piecz w 170°C do miękkości ziemniaków."
+    },
+    "225": {
+      "source": "FR:Crêpes",
+      "name": "Naleśniki francuskie",
+      "ingredients": "mąka, mleko, jajka, masło",
+      "preparation": "Roztrzep składniki ciasta, odstaw na krótko do lodówki, smaż cienkie naleśniki z obu stron do ścięcia."
+    },
+    "226": {
+      "source": "FR:Salade niçoise",
+      "name": "Sałatka nicejska",
+      "ingredients": "pomidor, oliwki, tuńczyk z puszki, jajka na twardo, oliwa",
+      "preparation": "Ułóż umyte pomidory, oliwki, odsączonego tuńczyka i całkowicie ugotowane jajka. Polej oliwą i podawaj od razu."
+    },
+    "227": {
+      "source": "ES:Tortilla española",
+      "name": "Tortilla hiszpańska",
+      "ingredients": "ziemniaki, jajka, cebula, oliwa",
+      "preparation": "Smaż plasterki ziemniaków i cebulę na oliwie do miękkości, połącz z roztrzepanymi jajkami i smaż z obu stron, aż środek osiągnie 71°C."
+    },
+    "228": {
+      "source": "ES:Patatas bravas",
+      "name": "Patatas bravas",
+      "ingredients": "ziemniaki, pomidor, czosnek, wędzona papryka, oliwa",
+      "preparation": "Piecz kostki ziemniaków do miękkości i chrupkości. Duś pomidor, czosnek i paprykę na sos i podawaj razem."
+    },
+    "229": {
+      "source": "ES:Pisto manchego",
+      "name": "Pisto manchego",
+      "ingredients": "cukinia, papryka, pomidor, cebula, oliwa",
+      "preparation": "Podsmaż cebulę i paprykę, dodaj cukinię i pomidory. Duś do miękkości i zgęstnienia."
+    },
+    "230": {
+      "source": "ES:Arroz con leche",
+      "name": "Ryż na mleku po hiszpańsku",
+      "ingredients": "ryż, mleko, cukier, cynamon, skórka cytrynowa",
+      "preparation": "Gotuj ryż w mleku z cynamonem i skórką cytrynową do miękkości. Dosłodź do smaku, podawaj na ciepło lub szybko schłodź w lodówce."
+    },
+    "231": {
+      "source": "DE:Spätzle",
+      "name": "Szpecle",
+      "ingredients": "mąka, jajka, woda, sól, masło",
+      "preparation": "Wymieszaj gęste ciasto, przeciskaj do wrzątku przez praskę do szpecli, ugotuj dokładnie i wymieszaj z masłem."
+    },
+    "232": {
+      "source": "DE:Rotkohl",
+      "name": "Modra kapusta",
+      "ingredients": "czerwona kapusta, jabłko, cebula, ocet, olej",
+      "preparation": "Podsmaż cebulę, dodaj pokrojoną kapustę, jabłko i ocet. Duś pod przykryciem z odrobiną wody do miękkości."
+    },
+    "233": {
+      "source": "DE:Kartoffelpuffer",
+      "name": "Niemieckie placki ziemniaczane",
+      "ingredients": "ziemniaki, jajko, cebula, mąka, olej",
+      "preparation": "Wymieszaj starte ziemniaki z jajkiem, cebulą i mąką, smaż cienkie placki z obu stron do pełnej gotowości."
+    },
+    "234": {
+      "source": "DE:Apfelstrudel",
+      "name": "Strudel jabłkowy",
+      "ingredients": "ciasto na strudel, jabłka, rodzynki, cynamon, bułka tarta",
+      "preparation": "Napełnij cienkie ciasto pokrojonymi jabłkami, rodzynkami, cynamonem i bułką tartą. Zwiń i piecz w 190°C do pełnego wypieczenia ciasta."
+    },
+    "235": {
+      "source": "GR:Fasolada",
+      "name": "Fasolada",
+      "ingredients": "ugotowana biała fasola, marchew, seler, pomidor, oliwa",
+      "preparation": "Gotuj warzywa z pomidorem do miękkości, dodaj ugotowaną fasolę i oliwę, dokładnie podgrzej."
+    },
+    "236": {
+      "source": "GR:Spanakopita",
+      "name": "Spanakopita",
+      "ingredients": "ciasto filo, szpinak, feta, jajko, oliwa",
+      "preparation": "Podduś umyty szpinak, odcedź i wymieszaj z fetą i jajkiem. Przełóż warstwami natłuszczonego filo i piecz w 180°C, aż nadzienie osiągnie 71°C."
+    },
+    "237": {
+      "source": "GR:Tzatziki",
+      "name": "Tzatziki",
+      "ingredients": "jogurt grecki, ogórek, czosnek, koperek, oliwa",
+      "preparation": "Zetrzyj umyty ogórek, odciśnij wodę, wymieszaj z jogurtem, czosnkiem, koperkiem i oliwą. Przechowuj w chłodzie."
+    },
+    "238": {
+      "source": "GR:Gigantes plaki",
+      "name": "Gigantes plaki",
+      "ingredients": "ugotowana duża fasola, pomidor, cebula, marchew, oliwa",
+      "preparation": "Duś warzywa na sos pomidorowy, połącz z całkowicie ugotowaną fasolą i zapiekaj, aż sos zacznie bulgotać."
+    },
+    "239": {
+      "source": "TR:Menemen",
+      "name": "Menemen",
+      "ingredients": "jajka, pomidor, zielona papryka, olej",
+      "preparation": "Podsmaż paprykę, dodaj pokrojony pomidor i duś. Wmieszaj jajka i smaż do całkowitego ścięcia."
+    },
+    "240": {
+      "source": "TR:Kısır",
+      "name": "Kısır",
+      "ingredients": "drobny bulgur, koncentrat pomidorowy, pietruszka, cytryna, oliwa",
+      "preparation": "Przygotuj bulgur zgodnie z opakowaniem, szybko schłodź, wymieszaj z koncentratem, umytymi ziołami, cytryną i oliwą."
+    },
+    "241": {
+      "source": "TR:İmam bayıldı",
+      "name": "İmam bayıldı",
+      "ingredients": "bakłażan, cebula, pomidor, czosnek, oliwa",
+      "preparation": "Zmiękcz bakłażana w piekarniku, napełnij podsmażoną cebulą, czosnkiem i pomidorami, piecz do miękkości."
+    },
+    "242": {
+      "source": "TR:Cacık",
+      "name": "Cacık",
+      "ingredients": "jogurt, ogórek, czosnek, mięta, woda",
+      "preparation": "Wymieszaj umyty, pokrojony ogórek z jogurtem, czosnkiem i miętą, rozcieńcz wodą pitną i schłodź."
+    },
+    "243": {
+      "source": "IN:Aloo gobi",
+      "name": "Aloo gobi",
+      "ingredients": "ziemniaki, kalafior, pomidor, kurkuma, kmin rzymski",
+      "preparation": "Podsmaż przyprawy, dodaj warzywa i odrobinę wody, przykryj i gotuj do miękkości ziemniaków i kalafiora."
+    },
+    "244": {
+      "source": "IN:Palak paneer",
+      "name": "Palak paneer",
+      "ingredients": "szpinak, ser paneer, cebula, imbir, kmin rzymski",
+      "preparation": "Ugotuj umyty szpinak i zmiksuj. Podsmaż cebulę, imbir i kmin, połącz ze szpinakiem i pasteryzowanym paneerem, dokładnie podgrzej."
+    },
+    "245": {
+      "source": "IN:Jeera rice",
+      "name": "Ryż jeera",
+      "ingredients": "ryż basmati, nasiona kminu rzymskiego, ghee, woda",
+      "preparation": "Upraż kmin na ghee, dodaj opłukany ryż i wodę, gotuj na małym ogniu do miękkości."
+    },
+    "246": {
+      "source": "IN:Moong dal chilla",
+      "name": "Moong dal chilla",
+      "ingredients": "łuskana połówkowana fasola mung, imbir, kmin rzymski, woda, olej",
+      "preparation": "Namocz fasolę w lodówce, odcedź i zmiksuj z przyprawami i wodą. Smaż cienkie placki z obu stron do pełnej gotowości."
+    },
+    "247": {
+      "source": "JP:Onigiri",
+      "name": "Onigiri",
+      "ingredients": "świeżo ugotowany ryż krótkoziarnisty, nori, tuńczyk z puszki",
+      "preparation": "Czystymi przyborami uformuj ciepły ryż wokół odsączonego tuńczyka, owiń nori i podawaj od razu. Resztki przechowuj w lodówce."
+    },
+    "248": {
+      "source": "JP:Tamagoyaki",
+      "name": "Tamagoyaki",
+      "ingredients": "jajka, dashi, cukier, sos sojowy, olej",
+      "preparation": "Roztrzep jajka z przyprawami, smaż na patelni cienkie warstwy, zwijając każdą z nich. Dokładnie dosmaż gotowy omlet."
+    },
+    "249": {
+      "source": "JP:Yaki udon",
+      "name": "Yaki udon",
+      "ingredients": "makaron udon, kapusta, marchew, cebula, sos sojowy",
+      "preparation": "Przygotuj makaron według instrukcji, smaż warzywa do miękkości, dodaj makaron i sos sojowy, dokładnie podgrzej."
+    },
+    "250": {
+      "source": "JP:Oyakodon",
+      "name": "Oyakodon",
+      "ingredients": "kurczak, jajka, cebula, dashi, sos sojowy, ryż",
+      "preparation": "Duś kurczaka i cebulę w doprawionym dashi do 74°C wewnątrz mięsa. Dodaj jajka, gotuj do ścięcia i podawaj na ryżu."
+    },
+    "251": {
+      "source": "KR:Japchae",
+      "name": "Japchae",
+      "ingredients": "makaron ze skrobi batatowej, marchew, szpinak, grzyby, sos sojowy, olej sezamowy",
+      "preparation": "Ugotuj makaron, osobno podsmaż warzywa i grzyby hodowlane, wymieszaj z sosem sojowym i olejem sezamowym."
+    },
+    "252": {
+      "source": "KR:Pajeon",
+      "name": "Pajeon",
+      "ingredients": "mąka, woda, jajko, dymka, olej",
+      "preparation": "Wymieszaj ciasto z umytą dymką, smaż cienki placek z obu stron do pełnej gotowości."
+    },
+    "253": {
+      "source": "KR:Doenjang jjigae",
+      "name": "Doenjang jjigae",
+      "ingredients": "pasta sojowa, tofu, cukinia, cebula, grzyby",
+      "preparation": "Rozpuść pastę w wodzie, dodaj warzywa i grzyby hodowlane, gotuj do miękkości, dodaj tofu i dokładnie podgrzej."
+    },
+    "254": {
+      "source": "KR:Gyeran mari",
+      "name": "Gyeran mari",
+      "ingredients": "jajka, marchew, dymka, olej",
+      "preparation": "Roztrzep jajka z drobno posiekanymi warzywami, smaż cienkie warstwy i zwijaj, upewniając się, że środek jest całkowicie ścięty."
+    },
+    "255": {
+      "source": "CN:Mapo tofu",
+      "name": "Mapo tofu",
+      "ingredients": "tofu, mielona wieprzowina, doubanjiang, pieprz syczuański, czosnek",
+      "preparation": "Usmaż mieloną wieprzowinę do 71°C, dodaj czosnek i pastę fasolową, delikatnie duś tofu w sosie i dopraw."
+    },
+    "256": {
+      "source": "CN:Scallion pancakes",
+      "name": "Chińskie placki z dymką",
+      "ingredients": "mąka, woda, dymka, olej, sól",
+      "preparation": "Zagnieć ciasto, rozwałkuj z olejem i dymką, zwiń w spiralę i spłaszcz. Smaż z obu stron do pełnego wypieczenia ciasta."
+    },
+    "257": {
+      "source": "CN:Hot and sour soup",
+      "name": "Zupa ostro-kwaśna",
+      "ingredients": "tofu, grzyby hodowlane, bulion, ocet, biały pieprz, jajko",
+      "preparation": "Gotuj grzyby i tofu w bulionie, dopraw octem i pieprzem, wlej cienkim strumieniem roztrzepane jajko i gotuj do ścięcia."
+    },
+    "258": {
+      "source": "CN:Egg fried rice",
+      "name": "Ryż smażony z jajkiem",
+      "ingredients": "ugotowany ryż, jajka, dymka, olej, sos sojowy",
+      "preparation": "Usmaż jajka do pełnej gotowości, dodaj świeżo ugotowany lub bezpiecznie schłodzony ryż i dymkę, smaż do bardzo wysokiej temperatury całej potrawy i dopraw."
+    },
+    "259": {
+      "source": "MX:Chilaquiles rojos",
+      "name": "Chilaquiles rojos",
+      "ingredients": "tortille kukurydziane, pomidor, chili, cebula, ser",
+      "preparation": "Podpiecz kawałki tortilli, duś zmiksowany pomidor z chili i cebulą na sos, wymieszaj z tortillą i posyp serem."
     }
   }
 };
