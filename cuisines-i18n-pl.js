@@ -1,4 +1,4 @@
-/* Partial translation: 800/1000. Not enabled until complete. */
+/* Partial translation: 900/1000. Not enabled until complete. */
 window.SUNLIGHT_CUISINES_PL={
   "labels": [
     "Kuchnie świata",
@@ -4812,6 +4812,606 @@ window.SUNLIGHT_CUISINES_PL={
       "name": "Debesmanna – mus żurawinowy",
       "ingredients": "żurawina, kasza manna, woda, cukier",
       "preparation": "Ugotuj żurawinę w wodzie, w razie potrzeby przecedź, dodaj kaszę mannę i ugotuj. Ostudź i ubij."
+    },
+    "800": {
+      "source": "LT:Kepta duona",
+      "name": "Kepta duona – smażony chleb",
+      "ingredients": "chleb żytni, olej, czosnek, sól",
+      "preparation": "Pokrój chleb w paski, smaż do chrupkości i natrzyj czosnkiem. Lekko dopraw."
+    },
+    "801": {
+      "source": "GB:Pease pudding",
+      "name": "Pease pudding – purée z grochu",
+      "ingredients": "żółty groch łuskany, cebula, masło, sól",
+      "preparation": "Gotuj wypłukany groch z cebulą do bardzo dużej miękkości, odlej nadmiar wody i rozgnieć z masłem."
+    },
+    "802": {
+      "source": "IE:Barmbrack",
+      "name": "Barmbrack – irlandzkie ciasto z rodzynkami",
+      "ingredients": "mąka, rodzynki, herbata, cukier, jajko, proszek do pieczenia",
+      "preparation": "Namocz rodzynki w herbacie, wymieszaj z mąką, jajkiem i proszkiem do pieczenia, piecz w 170°C do pełnego wypieczenia."
+    },
+    "803": {
+      "source": "ID:Perkedel kentang",
+      "name": "Perkedel kentang – kotleciki ziemniaczane",
+      "ingredients": "ziemniaki, szalotka, czosnek, jajko, olej",
+      "preparation": "Rozgnieć ugotowane ziemniaki ze smażoną szalotką i czosnkiem, uformuj kotleciki, zanurz w jajku i smaż do pełnej gotowości."
+    },
+    "804": {
+      "source": "PH:Ginataang kalabasa",
+      "name": "Ginataang kalabasa – dynia w mleku kokosowym",
+      "ingredients": "dynia, mleko kokosowe, czosnek, cebula, fasolka szparagowa",
+      "preparation": "Podsmaż cebulę i czosnek, dodaj dynię oraz mleko kokosowe, duś z fasolką, aż wszystkie warzywa zmiękną."
+    },
+    "805": {
+      "source": "MY:Kuih ketayap",
+      "name": "Kuih ketayap – naleśniki pandanowe",
+      "ingredients": "mąka, jajko, mleko kokosowe, pandan, wiórki kokosowe, cukier palmowy",
+      "preparation": "Usmaż cienkie naleśniki z pandanem. Gotuj kokos z cukrem na małym ogniu, napełnij naleśniki i zwiń."
+    },
+    "806": {
+      "source": "SG:Tau suan",
+      "name": "Tau suan – deser z fasoli mung",
+      "ingredients": "łuskana fasola mung w połówkach, woda, cukier, skrobia, pandan",
+      "preparation": "Ugotuj namoczoną fasolę do miękkości, dodaj syrop pandanowy i zagęść skrobią rozprowadzoną w wodzie."
+    },
+    "807": {
+      "source": "PK:Aloo palak",
+      "name": "Aloo palak – ziemniaki ze szpinakiem",
+      "ingredients": "ziemniaki, szpinak, cebula, czosnek, kmin rzymski, kurkuma",
+      "preparation": "Podsmaż cebulę i przyprawy, dodaj ziemniaki i wodę, duś do miękkości, dodaj szpinak i ugotuj."
+    },
+    "808": {
+      "source": "BD:Begun bhaja",
+      "name": "Begun bhaja – smażony bakłażan",
+      "ingredients": "bakłażan, kurkuma, sól, olej",
+      "preparation": "Pokrój bakłażana w plastry, dopraw kurkumą i solą, smaż z obu stron do miękkości."
+    },
+    "809": {
+      "source": "LK:Seeni sambol",
+      "name": "Seeni sambol – karmelizowana cebula",
+      "ingredients": "cebula, chili, tamaryndowiec, cukier, olej",
+      "preparation": "Powoli smaż pokrojoną cebulę z chili na oleju, dodaj tamaryndowiec i cukier, odparuj do skarmelizowania."
+    },
+    "810": {
+      "source": "NP:Aloo achar",
+      "name": "Aloo achar – sałatka ziemniaczana",
+      "ingredients": "gotowane ziemniaki, sezam, cytryna, chili, kurkuma",
+      "preparation": "Wymieszaj pokrojone ugotowane ziemniaki z prażonym mielonym sezamem, cytryną i przyprawami podgrzanymi na oleju."
+    },
+    "811": {
+      "source": "IR:Shirazi salad",
+      "name": "Sałatka shirazi",
+      "ingredients": "ogórek, pomidory, cebula, suszona mięta, cytryna",
+      "preparation": "Pokrój umyte warzywa w drobną kostkę, wymieszaj z sokiem z cytryny, suszoną miętą i solą."
+    },
+    "812": {
+      "source": "IQ:Timman bagilla",
+      "name": "Timman bagilla – ryż z bobem",
+      "ingredients": "ryż, bób, koperek, olej, sól",
+      "preparation": "Ugotuj bób do miękkości, połącz z ryżem i koperkiem, gotuj pod przykryciem do pełnej gotowości ryżu."
+    },
+    "813": {
+      "source": "JO:Rummaniyeh-style lentils",
+      "name": "Soczewica w stylu rummaniyeh",
+      "ingredients": "soczewica, bakłażan, czosnek, melasa z granatów, kmin rzymski",
+      "preparation": "Ugotuj soczewicę i pokrojonego bakłażana do miękkości; dopraw czosnkiem, kminem i melasą z granatów. Wersja lewantyńska."
+    },
+    "814": {
+      "source": "TN:Slata tounsia",
+      "name": "Slata tounsia – sałatka tunezyjska",
+      "ingredients": "ogórek, pomidory, cebula, mięta, cytryna, oliwa",
+      "preparation": "Pokrój umyte warzywa w kostkę, wymieszaj z miętą, cytryną i oliwą, podawaj od razu."
+    },
+    "815": {
+      "source": "GH:Oto",
+      "name": "Oto – purée z pochrzynu",
+      "ingredients": "pochrzyn jadalny, olej palmowy, cebula, gotowane jajko",
+      "preparation": "Obierz i ugotuj jadalny pochrzyn do miękkości, rozgnieć z ugotowaną cebulą i olejem, podawaj z jajkiem na twardo."
+    },
+    "816": {
+      "source": "SN:Ngalakh",
+      "name": "Ngalakh – deser jaglany",
+      "ingredients": "kuskus z prosa, masło orzechowe, proszek z baobabu, cukier, woda",
+      "preparation": "Ugotuj kuskus z prosa na parze, ostudź i wymieszaj z masłem orzechowym, spożywczym proszkiem z baobabu oraz wodą. Przechowuj w lodówce."
+    },
+    "817": {
+      "source": "TZ:Mchicha",
+      "name": "Mchicha – liście amarantusa w kokosie",
+      "ingredients": "uprawne liście amarantusa, cebula, pomidory, mleko kokosowe",
+      "preparation": "Umyj jadalne liście, podsmaż cebulę i pomidory, dodaj liście i mleko kokosowe, gotuj do miękkości."
+    },
+    "818": {
+      "source": "UG:Kabalagala",
+      "name": "Kabalagala – bananowe placki",
+      "ingredients": "dojrzałe banany, przemysłowo przetworzona mąka z manioku, olej",
+      "preparation": "Rozgnieć banany ze spożywczą mąką z manioku, uformuj małe krążki i smaż do pełnej gotowości w środku."
+    },
+    "819": {
+      "source": "CO:Hogao",
+      "name": "Hogao – kolumbijski sos pomidorowy",
+      "ingredients": "pomidory, dymka, czosnek, kmin rzymski, olej",
+      "preparation": "Podsmaż dymkę i czosnek, dodaj pokrojone pomidory i kmin, duś do zgęstnienia."
+    },
+    "820": {
+      "source": "CL:Ensalada chilena",
+      "name": "Ensalada chilena – sałatka chilijska",
+      "ingredients": "pomidory, cebula, kolendra, olej, sól",
+      "preparation": "Pokrój umyte pomidory i cebulę, opłucz cebulę, aby złagodzić jej smak, wymieszaj z kolendrą i olejem."
+    },
+    "821": {
+      "source": "EC:Mote pillo",
+      "name": "Mote pillo – kukurydza z jajkami",
+      "ingredients": "ugotowane ziarna kukurydzy hominy, jajka, dymka, mleko, olej z annato",
+      "preparation": "Podsmaż dymkę na oleju z annato, dodaj ugotowaną kukurydzę i roztrzepane jajka z mlekiem, mieszaj do całkowitego ścięcia jajek."
+    },
+    "822": {
+      "source": "CU:Yuca con mojo",
+      "name": "Yuca con mojo – maniok z sosem czosnkowym",
+      "ingredients": "handlowy mrożony słodki maniok, czosnek, limonka, olej",
+      "preparation": "Ugotuj przygotowany maniok według instrukcji na opakowaniu do miękkości, wylej wodę i usuń włóknisty rdzeń, dopraw czosnkiem, limonką i olejem."
+    },
+    "823": {
+      "source": "JM:Coconut drops",
+      "name": "Kokosowe ciasteczka jamajskie",
+      "ingredients": "pokrojony kokos, brązowy cukier, imbir, woda",
+      "preparation": "Gotuj kokos z cukrem, imbirem i wodą, aż syrop zgęstnieje, nakładaj łyżką na papier do pieczenia i ostudź."
+    },
+    "824": {
+      "source": "DO:Arepitas de maíz",
+      "name": "Arepitas de maíz – placki kukurydziane",
+      "ingredients": "kasza kukurydziana, jajko, mleko, anyż, cukier, olej",
+      "preparation": "Wymieszaj gęste ciasto i smaż małe porcje do zrumienienia i pełnej gotowości w środku."
+    },
+    "825": {
+      "source": "CR:Enyucados",
+      "name": "Enyucados – kotleciki z manioku",
+      "ingredients": "handlowy ugotowany słodki maniok, ser, olej",
+      "preparation": "Rozgnieć całkowicie ugotowany maniok, uformuj wokół sera i smaż do zrumienienia oraz pełnego podgrzania."
+    },
+    "826": {
+      "source": "BO:Api morado",
+      "name": "Api morado – napój z fioletowej kukurydzy",
+      "ingredients": "mąka z fioletowej kukurydzy, woda, cynamon, goździki, cukier",
+      "preparation": "Roztrzep mąkę w wodzie, gotuj z przyprawami i cukrem do zgęstnienia i pełnego ugotowania mąki."
+    },
+    "827": {
+      "source": "PY:Kivevé",
+      "name": "Kivevé – krem z dyni",
+      "ingredients": "dynia, kasza kukurydziana, mleko, ser, cukier",
+      "preparation": "Ugotuj dynię i rozgnieć, stopniowo dodaj mleko i kaszę, mieszaj do pełnego ugotowania, dodaj ser."
+    },
+    "828": {
+      "source": "IT:Caponata",
+      "name": "Caponata",
+      "ingredients": "bakłażan, seler naciowy, pomidory, oliwki, kapary, ocet",
+      "preparation": "Podsmaż bakłażana i seler, dodaj pomidory, oliwki i kapary, duś i dopraw octem."
+    },
+    "829": {
+      "source": "IT:Polenta",
+      "name": "Polenta",
+      "ingredients": "kasza kukurydziana, woda, sól, masło",
+      "preparation": "Wsypuj kaszę do wrzącej osolonej wody, mieszając trzepaczką, gotuj na małym ogniu do pełnej gotowości. Dodaj masło."
+    },
+    "830": {
+      "source": "IT:Ribollita",
+      "name": "Ribollita – toskańska zupa",
+      "ingredients": "ugotowana biała fasola, jarmuż, marchew, pomidory, czerstwy chleb",
+      "preparation": "Gotuj warzywa i fasolę do miękkości, dodaj chleb i podgrzewaj do zgęstnienia."
+    },
+    "831": {
+      "source": "FR:Aligot",
+      "name": "Aligot – purée ziemniaczane z serem",
+      "ingredients": "ziemniaki, ser, śmietanka, czosnek",
+      "preparation": "Rozgnieć ugotowane ziemniaki z ciepłą śmietanką i czosnkiem, dodaj starty dobrze topiący się ser i mieszaj do uzyskania gładkiej, ciągnącej masy."
+    },
+    "832": {
+      "source": "FR:Gougères",
+      "name": "Gougères – ptysie serowe",
+      "ingredients": "mąka, masło, woda, jajka, ser",
+      "preparation": "Zagotuj wodę z masłem, wmieszaj mąkę, lekko ostudź i wmieszaj jajka oraz ser. Piecz małe porcje w 190°C do wypieczenia."
+    },
+    "833": {
+      "source": "ES:Salmorejo",
+      "name": "Salmorejo – chłodnik pomidorowy",
+      "ingredients": "pomidory, chleb, czosnek, oliwa, gotowane jajko",
+      "preparation": "Zmiksuj umyte pomidory z chlebem, czosnkiem i oliwą na gładko. Schłodź i podawaj z jajkiem na twardo."
+    },
+    "834": {
+      "source": "ES:Escalivada",
+      "name": "Escalivada – pieczone warzywa",
+      "ingredients": "bakłażan, czerwona papryka, cebula, oliwa",
+      "preparation": "Piecz warzywa do miękkości, obierz paprykę i bakłażana, pokrój i skrop oliwą."
+    },
+    "835": {
+      "source": "PT:Bolo de arroz",
+      "name": "Bolo de arroz – babeczki ryżowe",
+      "ingredients": "mąka ryżowa, mąka pszenna, masło, jajka, cukier, mleko",
+      "preparation": "Utrzyj masło z cukrem, dodaj jajka, obie mąki i mleko, piecz w foremkach do babeczek w 180°C do wypieczenia."
+    },
+    "836": {
+      "source": "GR:Prasorizo",
+      "name": "Prasorizo – ryż z porem",
+      "ingredients": "pory, ryż, oliwa, cytryna, koperek",
+      "preparation": "Podsmaż pokrojone pory, dodaj ryż i wodę, duś do miękkości, dopraw cytryną i koperkiem."
+    },
+    "837": {
+      "source": "TR:Mercimek köftesi",
+      "name": "Mercimek köftesi – kotleciki z soczewicy",
+      "ingredients": "czerwona soczewica, drobny bulgur, cebula, koncentrat pomidorowy, pietruszka",
+      "preparation": "Ugotuj soczewicę do miękkości, dodaj bulgur i pozostaw do pełnego nasiąknięcia. Wymieszaj z ugotowaną cebulą i ziołami, uformuj porcje."
+    },
+    "838": {
+      "source": "UA:Hrechanyky",
+      "name": "Hreczanyky – kotlety z kaszą gryczaną",
+      "ingredients": "ugotowana kasza gryczana, mielona wołowina, cebula, jajko",
+      "preparation": "Wymieszaj ostudzoną kaszę z wołowiną, cebulą i jajkiem, uformuj kotlety i smaż do osiągnięcia 71°C w środku."
+    },
+    "839": {
+      "source": "UA:Lazy varenyky",
+      "name": "Leniwe warenyky",
+      "ingredients": "świeży twaróg, mąka, jajko, sól",
+      "preparation": "Wymieszaj twaróg, jajko i mąkę na miękkie ciasto, pokrój na małe kawałki i gotuj do pełnej gotowości."
+    },
+    "840": {
+      "source": "MD:Plăcintă with cabbage",
+      "name": "Plăcintă z kapustą",
+      "ingredients": "mąka, woda, olej, kapusta, cebula",
+      "preparation": "Duś poszatkowaną kapustę z cebulą, ostudź, zawiń w cienkie ciasto i smaż na patelni do pełnej gotowości ciasta z obu stron."
+    },
+    "841": {
+      "source": "GE:Mchadi",
+      "name": "Mchadi – gruzińskie placki kukurydziane",
+      "ingredients": "kasza kukurydziana, woda, sól, olej",
+      "preparation": "Wymieszaj kaszę z ciepłą wodą, uformuj płaskie placki i smaż lub piecz do pełnej gotowości w środku."
+    },
+    "842": {
+      "source": "AM:Topik",
+      "name": "Topik",
+      "ingredients": "ugotowana ciecierzyca, ziemniaki, tahini, cebula, rodzynki",
+      "preparation": "Rozgnieć ciecierzycę i ugotowane ziemniaki, uformuj wokół karmelizowanej cebuli z tahini i rodzynkami, schłodź."
+    },
+    "843": {
+      "source": "JP:Yaki onigiri",
+      "name": "Yaki onigiri – grillowane trójkąty ryżowe",
+      "ingredients": "świeżo ugotowany ryż, sos sojowy, olej",
+      "preparation": "Uformuj ciepły ryż w trójkąty, grilluj z obu stron, posmaruj sosem sojowym i ponownie krótko grilluj."
+    },
+    "844": {
+      "source": "JP:Kabocha no nimono",
+      "name": "Kabocha no nimono – duszona dynia",
+      "ingredients": "dynia kabocha, dashi, sos sojowy, mirin",
+      "preparation": "Duś kawałki dyni w doprawionym dashi do miękkości, nie dopuszczając do ich rozpadu."
+    },
+    "845": {
+      "source": "IN:Vegetable upma",
+      "name": "Upma z warzywami",
+      "ingredients": "semolina, cebula, marchew, groszek, gorczyca",
+      "preparation": "Upraż semolinę, podsmaż warzywa i przyprawy, dodaj wodę i semolinę, mieszaj do ugotowania i zgęstnienia."
+    },
+    "846": {
+      "source": "IN:Aloo jeera",
+      "name": "Aloo jeera – ziemniaki z kminem rzymskim",
+      "ingredients": "ziemniaki, kmin rzymski, kurkuma, olej, kolendra",
+      "preparation": "Ugotuj ziemniaki, pokrój w kostkę i podsmaż z kminem i kurkumą do zrumienienia. Dodaj kolendrę."
+    },
+    "847": {
+      "source": "CN:Dry-fried green beans",
+      "name": "Smażona fasolka szparagowa",
+      "ingredients": "fasolka szparagowa, czosnek, imbir, chili, olej",
+      "preparation": "Ugotuj oczyszczoną fasolkę do całkowitej miękkości, odcedź, następnie podsmaż z czosnkiem, imbirem i chili."
+    },
+    "848": {
+      "source": "KR:Kongnamul muchim",
+      "name": "Kongnamul muchim – kiełki soi",
+      "ingredients": "kiełki soi, czosnek, olej sezamowy, dymka, sól",
+      "preparation": "Dokładnie ugotuj kiełki, odcedź i dopraw czosnkiem, olejem i dymką."
+    },
+    "849": {
+      "source": "TH:Khao tom",
+      "name": "Khao tom – zupa ryżowa",
+      "ingredients": "ryż, bulion, imbir, czosnek, dymka",
+      "preparation": "Gotuj ryż w bulionie z imbirem do miękkości, udekoruj ugotowanym czosnkiem i dymką."
+    },
+    "850": {
+      "source": "VN:Bánh chuối nướng",
+      "name": "Bánh chuối nướng – pieczony deser bananowy",
+      "ingredients": "banany, chleb, mleko kokosowe, cukier",
+      "preparation": "Namocz chleb w mleku kokosowym, układaj warstwami z pokrojonymi bananami i piecz w 175°C do ścięcia i zrumienienia."
+    },
+    "851": {
+      "source": "MX:Esquites",
+      "name": "Esquites – meksykańska kukurydza",
+      "ingredients": "ziarna kukurydzy, limonka, chili, ser, majonez",
+      "preparation": "Ugotuj kukurydzę do miękkości, odcedź i wymieszaj z limonką, chili, serem i majonezem tuż przed podaniem."
+    },
+    "852": {
+      "source": "BR:Romeu e Julieta",
+      "name": "Romeu e Julieta",
+      "ingredients": "pasta z gujawy, świeży pasteryzowany ser",
+      "preparation": "Pokrój pastę z gujawy i ser, połącz kawałki jednakowej wielkości i podawaj schłodzone."
+    },
+    "853": {
+      "source": "AR:Fainá",
+      "name": "Fainá – placek z ciecierzycy",
+      "ingredients": "mąka z ciecierzycy, woda, oliwa, sól",
+      "preparation": "Roztrzep mąkę z wodą i oliwą, odstaw ciasto, wlej do rozgrzanej natłuszczonej formy i piecz do całkowitego ścięcia."
+    },
+    "854": {
+      "source": "PE:Choclo con queso",
+      "name": "Choclo con queso – kukurydza z serem",
+      "ingredients": "kukurydza o dużych ziarnach, świeży ser",
+      "preparation": "Ugotuj kukurydzę do miękkości i podawaj na ciepło ze świeżym pasteryzowanym serem."
+    },
+    "855": {
+      "source": "US:Buttermilk biscuits",
+      "name": "Bułeczki na maślance",
+      "ingredients": "mąka, maślanka, masło, proszek do pieczenia",
+      "preparation": "Rozetrzyj zimne masło z mąką i proszkiem do pieczenia, dodaj maślankę, wytnij krążki i piecz w 220°C do wypieczenia."
+    },
+    "856": {
+      "source": "CA:Pouding chômeur",
+      "name": "Pouding chômeur – ciasto w syropie klonowym",
+      "ingredients": "mąka, mleko, masło, proszek do pieczenia, syrop klonowy",
+      "preparation": "Przygotuj ciasto, wlej wokół niego ciepły sos z syropu klonowego i piecz w 180°C do pełnego wypieczenia."
+    },
+    "857": {
+      "source": "AU:Fairy bread",
+      "name": "Fairy bread – chleb z kolorową posypką",
+      "ingredients": "biały chleb, masło, kolorowa posypka cukrowa",
+      "preparation": "Posmaruj chleb masłem, pokryj posypką cukrową i pokrój w trójkąty."
+    },
+    "858": {
+      "source": "NZ:Lolly cake",
+      "name": "Lolly cake – deser z cukierkami",
+      "ingredients": "herbatniki słodowe, masło, mleko skondensowane, miękkie cukierki, wiórki kokosowe",
+      "preparation": "Wymieszaj pokruszone herbatniki z roztopionym masłem i mlekiem skondensowanym, dodaj cukierki, uformuj wałek, obtocz w kokosie i schłodź do stężenia."
+    },
+    "859": {
+      "source": "PL:Kluski śląskie",
+      "name": "Kluski śląskie",
+      "ingredients": "ziemniaki, skrobia ziemniaczana, sól",
+      "preparation": "Wymieszaj rozgniecione ugotowane ziemniaki ze skrobią, uformuj kulki z wgłębieniem i gotuj do pełnej gotowości."
+    },
+    "860": {
+      "source": "PL:Zupa ogórkowa",
+      "name": "Zupa ogórkowa",
+      "ingredients": "ogórki kiszone, ziemniaki, marchew, bulion, kwaśna śmietana",
+      "preparation": "Ugotuj pokrojone ziemniaki i marchew w bulionie, dodaj starte ogórki, gotuj na małym ogniu i zabiel śmietaną."
+    },
+    "861": {
+      "source": "RO:Dovlecei pane",
+      "name": "Dovlecei pane – panierowana cukinia",
+      "ingredients": "cukinia, mąka, jajko, bułka tarta, olej",
+      "preparation": "Obtocz plastry cukinii w mące, jajku i bułce tartej, smaż do miękkości i zrumienienia."
+    },
+    "862": {
+      "source": "RO:Ciorbă de fasole",
+      "name": "Ciorbă de fasole – zupa fasolowa",
+      "ingredients": "ugotowana biała fasola, cebula, marchew, seler, pomidory",
+      "preparation": "Gotuj warzywa w wodzie do miękkości, dodaj ugotowaną fasolę i pomidory, dokładnie podgrzej."
+    },
+    "863": {
+      "source": "DE:Bratkartoffeln",
+      "name": "Bratkartoffeln – smażone ziemniaki",
+      "ingredients": "ugotowane ziemniaki, cebula, olej, sól",
+      "preparation": "Pokrój ostudzone ziemniaki i smaż z cebulą do chrupkości i pełnego podgrzania."
+    },
+    "864": {
+      "source": "DE:Grießbrei",
+      "name": "Grießbrei – kasza manna na mleku",
+      "ingredients": "mleko, kasza manna, cukier, wanilia",
+      "preparation": "Wsyp kaszę do gorącego mleka, mieszając trzepaczką, gotuj do zgęstnienia, dodaj cukier i wanilię."
+    },
+    "865": {
+      "source": "AT:Topfenknödel",
+      "name": "Topfenknödel – knedle twarogowe",
+      "ingredients": "świeży twaróg, jajko, kasza manna, masło, bułka tarta",
+      "preparation": "Wymieszaj twaróg z jajkiem i kaszą manną, odstaw w lodówce, uformuj knedle i gotuj do pełnej gotowości. Obtocz w prażonej bułce tartej."
+    },
+    "866": {
+      "source": "CZ:Květákové placičky",
+      "name": "Květákové placičky – kotleciki kalafiorowe",
+      "ingredients": "kalafior, jajko, mąka, bułka tarta, olej",
+      "preparation": "Ugotuj kalafior, rozgnieć i wymieszaj z jajkiem i mąką, uformuj kotleciki i smaż do pełnej gotowości."
+    },
+    "867": {
+      "source": "SK:Demikát",
+      "name": "Demikát – zupa z bryndzą",
+      "ingredients": "bryndza, ziemniaki, cebula, woda, papryka mielona",
+      "preparation": "Ugotuj ziemniaki i cebulę do miękkości, lekko rozgnieć, dodaj bryndzę i paprykę, delikatnie podgrzej."
+    },
+    "868": {
+      "source": "HU:Káposztás tészta",
+      "name": "Káposztás tészta – makaron z kapustą",
+      "ingredients": "makaron, kapusta, olej, sól, czarny pieprz",
+      "preparation": "Powoli smaż poszatkowaną kapustę do zrumienienia i miękkości, wymieszaj z ugotowanym makaronem i pieprzem."
+    },
+    "869": {
+      "source": "BG:Sirene po shopski",
+      "name": "Sirene po shopski – ser zapiekany po szopsku",
+      "ingredients": "ser solankowy, pomidory, jajko, masło, papryka mielona",
+      "preparation": "Zapiekaj ser i pomidory w małym naczyniu, dodaj jajko i piecz dalej do całkowitego ścięcia jajka."
+    },
+    "870": {
+      "source": "RS:Popara",
+      "name": "Popara",
+      "ingredients": "czerstwy chleb, woda, masło, ser",
+      "preparation": "Gotuj kawałki chleba w wodzie do zmiękczenia, dodaj masło i pokruszony ser, wymieszaj."
+    },
+    "871": {
+      "source": "AZ:Badambura",
+      "name": "Badambura – ciastka migdałowe",
+      "ingredients": "mąka, masło, mleko, migdały, cukier, kardamon",
+      "preparation": "Przełóż cienkie warstwy ciasta masłem, napełnij porcje mielonymi migdałami i cukrem, piecz do wypieczenia."
+    },
+    "872": {
+      "source": "UZ:Tuxum barak",
+      "name": "Tuxum barak – pierożki jajeczne",
+      "ingredients": "mąka, woda, jajka, mleko, olej",
+      "preparation": "Przygotuj kieszonki z cienkiego ciasta, napełnij roztrzepanymi jajkami z mlekiem, zlep i gotuj do pełnej gotowości ciasta i nadzienia."
+    },
+    "873": {
+      "source": "KZ:Irimshik",
+      "name": "Irimshik – ser mleczny",
+      "ingredients": "pasteryzowane mleko, mleko fermentowane",
+      "preparation": "Podgrzej mleko i dodaj mleko fermentowane, aby oddzielić skrzep; odcedź przez czystą tkaninę, szybko schłodź i przechowuj w lodówce."
+    },
+    "874": {
+      "source": "KG:Kattama",
+      "name": "Kattama – warstwowy placek cebulowy",
+      "ingredients": "mąka, woda, olej, cebula, sól",
+      "preparation": "Zwiń cienkie ciasto z olejem i drobno posiekaną cebulą, uformuj spiralę, spłaszcz i smaż na patelni do pełnej gotowości."
+    },
+    "875": {
+      "source": "TJ:Non",
+      "name": "Non – tadżycki chleb",
+      "ingredients": "mąka, woda, drożdże, sól",
+      "preparation": "Zagnieć ciasto drożdżowe, pozostaw do wyrośnięcia, uformuj okrągły placek, nakłuj środek i piecz w 220°C do wypieczenia."
+    },
+    "876": {
+      "source": "MN:Bantan",
+      "name": "Bantan – mongolska zupa",
+      "ingredients": "mielona wołowina, mąka, cebula, woda, sól",
+      "preparation": "Gotuj wołowinę z cebulą w wodzie do 71°C w mięsie, rozetrzyj mąkę z odrobiną wody na okruchy i gotuj do pełnej gotowości."
+    },
+    "877": {
+      "source": "IR:Kashk-e bademjan",
+      "name": "Kashk-e bademjan – bakłażan z kashkiem",
+      "ingredients": "bakłażan, cebula, czosnek, mięta, pasteryzowany kashk",
+      "preparation": "Upiecz bakłażana, rozgnieć ze smażoną cebulą i czosnkiem, dodaj kashk według instrukcji na opakowaniu i udekoruj miętą."
+    },
+    "878": {
+      "source": "IR:Shole zard",
+      "name": "Shole zard – szafranowy deser ryżowy",
+      "ingredients": "ryż, szafran, cukier, woda różana, migdały",
+      "preparation": "Gotuj ryż w dużej ilości wody do bardzo dużej miękkości, dodaj szafran i cukier, gotuj do zgęstnienia, dopraw wodą różaną."
+    },
+    "879": {
+      "source": "AF:Sabzi chalaw",
+      "name": "Sabzi chalaw – ryż ze szpinakiem",
+      "ingredients": "ryż, szpinak, cebula, czosnek, koperek",
+      "preparation": "Ugotuj ryż osobno, podsmaż cebulę i czosnek, dodaj szpinak i koperek, duś do miękkości. Podawaj razem."
+    },
+    "880": {
+      "source": "PK:Sooji halwa",
+      "name": "Sooji halwa – chałwa z kaszy manny",
+      "ingredients": "kasza manna, ghee, cukier, woda, kardamon",
+      "preparation": "Upraż kaszę na ghee, ostrożnie dodaj gorący syrop cukrowy i mieszaj do pełnego ugotowania i zgęstnienia."
+    },
+    "881": {
+      "source": "BD:Cholar dal",
+      "name": "Cholar dal",
+      "ingredients": "łuskana ciecierzyca w połówkach, kokos, imbir, kmin rzymski, kurkuma",
+      "preparation": "Ugotuj namoczoną ciecierzycę do miękkości, dodaj prażony kokos i przyprawy podgrzane na oleju."
+    },
+    "882": {
+      "source": "NP:Gundruk soup",
+      "name": "Zupa gundruk",
+      "ingredients": "handlowy gundruk, pomidory, cebula, czosnek, woda",
+      "preparation": "Użyj przemysłowo przygotowanych fermentowanych liści, opłucz zgodnie z instrukcją, gotuj z podsmażoną cebulą, pomidorami i czosnkiem do miękkości."
+    },
+    "883": {
+      "source": "LK:Wambatu moju",
+      "name": "Wambatu moju – marynowany bakłażan",
+      "ingredients": "bakłażan, cebula, ocet, gorczyca, cukier, olej",
+      "preparation": "Usmaż bakłażana do miękkości, ugotuj cebulę z octem i przyprawami, połącz i przechowuj w lodówce. Nie jest to przetwór trwały w temperaturze pokojowej."
+    },
+    "884": {
+      "source": "ID:Bubur sumsum",
+      "name": "Bubur sumsum – pudding ryżowo-kokosowy",
+      "ingredients": "mąka ryżowa, mleko kokosowe, pandan, cukier palmowy",
+      "preparation": "Roztrzep mąkę w mleku kokosowym i gotuj, mieszając, do zgęstnienia i pełnej gotowości. Podawaj z syropem z cukru palmowego."
+    },
+    "885": {
+      "source": "PH:Pandesal",
+      "name": "Pandesal – filipińskie bułeczki",
+      "ingredients": "mąka, drożdże, mleko, cukier, olej, bułka tarta",
+      "preparation": "Zagnieć miękkie ciasto drożdżowe, pozostaw do wyrośnięcia, uformuj bułeczki, obtocz w bułce tartej i piecz w 180°C do wypieczenia."
+    },
+    "886": {
+      "source": "MY:Kuih sago",
+      "name": "Kuih sago – deser z sago",
+      "ingredients": "małe perełki sago, cukier, woda, wiórki kokosowe",
+      "preparation": "Gotuj sago w wodzie do przezroczystości i miękkości, posłodź, ostudź w naczyniu i obtocz porcje w kokosie."
+    },
+    "887": {
+      "source": "SG:Red bean soup",
+      "name": "Słodka zupa z czerwonej fasoli",
+      "ingredients": "fasola adzuki, woda, cukier, pandan",
+      "preparation": "Namocz fasolę adzuki, odcedź i ugotuj w świeżej wodzie do całkowitej miękkości, dodaj cukier i pandan."
+    },
+    "888": {
+      "source": "KH:Num krok",
+      "name": "Num krok – kokosowe placuszki",
+      "ingredients": "mąka ryżowa, mleko kokosowe, dymka, olej",
+      "preparation": "Wymieszaj ciasto i smaż małe placuszki na natłuszczonej patelni z okrągłymi wgłębieniami do całkowitego ścięcia środka."
+    },
+    "889": {
+      "source": "LA:Khao nom kok",
+      "name": "Khao nom kok – placuszki ryżowe",
+      "ingredients": "mąka ryżowa, mleko kokosowe, cukier, dymka",
+      "preparation": "Roztrzep składniki ciasta, wlej na natłuszczoną patelnię z wgłębieniami, posyp dymką i smaż do ścięcia."
+    },
+    "890": {
+      "source": "MM:Mont lone yay paw",
+      "name": "Mont lone yay paw – kulki ryżowe",
+      "ingredients": "mąka z ryżu kleistego, cukier palmowy, kokos, woda",
+      "preparation": "Zawiń małe kawałki cukru w ciasto ryżowe, gotuj do pełnej gotowości i podawaj z kokosem."
+    },
+    "891": {
+      "source": "SA:Areeka",
+      "name": "Areeka – deser daktylowy",
+      "ingredients": "mąka pełnoziarnista pszenna, woda, daktyle, ghee, miód",
+      "preparation": "Dokładnie upiecz placek pszenny, porwij na kawałki i rozgnieć ze zmiękczonymi daktylami, podawaj z ghee i miodem."
+    },
+    "892": {
+      "source": "AE:Khabeesa",
+      "name": "Khabeesa – słodka kasza",
+      "ingredients": "kasza manna, ghee, cukier, woda, kardamon, szafran",
+      "preparation": "Upraż kaszę, ostrożnie wmieszaj gorący syrop z przyprawami i gotuj do uzyskania gęstej, gładkiej masy."
+    },
+    "893": {
+      "source": "OM:Omani date porridge",
+      "name": "Omańska kasza daktylowa",
+      "ingredients": "daktyle, mąka pełnoziarnista pszenna, woda, ghee, kardamon",
+      "preparation": "Gotuj daktyle bez pestek do miękkości, wmieszaj mąkę trzepaczką i dokładnie ugotuj, dodaj ghee i kardamon."
+    },
+    "894": {
+      "source": "SY:Yalanji",
+      "name": "Yalanji – faszerowane liście winorośli",
+      "ingredients": "liście winorośli, ryż, pomidory, pietruszka, cytryna, oliwa",
+      "preparation": "Luźno zawiń ryż i zioła w przygotowane liście winorośli, duś pod przykryciem z wodą i cytryną do miękkości ryżu."
+    },
+    "895": {
+      "source": "PS:Rummaniyeh",
+      "name": "Rummaniyeh – soczewica z bakłażanem",
+      "ingredients": "soczewica, bakłażan, czosnek, melasa z granatów, oliwa",
+      "preparation": "Gotuj soczewicę z pokrojonym bakłażanem do miękkości, dopraw smażonym czosnkiem i melasą z granatów."
+    },
+    "896": {
+      "source": "IL:Malabi",
+      "name": "Malabi – pudding mleczny",
+      "ingredients": "mleko, skrobia kukurydziana, cukier, woda różana, pistacje",
+      "preparation": "Roztrzep skrobię w zimnym mleku, podgrzewaj, mieszając, do zgęstnienia, dodaj wodę różaną, schłodź i udekoruj orzechami."
+    },
+    "897": {
+      "source": "LB:Mouhalabieh",
+      "name": "Mouhalabieh – mleczny deser ryżowy",
+      "ingredients": "mleko, mąka ryżowa, cukier, woda z kwiatów pomarańczy",
+      "preparation": "Gotuj mleko z mąką ryżową, mieszając, do zgęstnienia i pełnego ugotowania mąki, dodaj wodę kwiatową i schłodź."
+    },
+    "898": {
+      "source": "MA:Batbout",
+      "name": "Batbout – marokańskie chlebki",
+      "ingredients": "mąka, semolina, drożdże, woda, sól",
+      "preparation": "Zagnieć ciasto drożdżowe, pozostaw do wyrośnięcia, rozwałkuj i wytnij krążki, ponownie pozostaw do wyrośnięcia i smaż na gorącej suchej patelni do pełnej gotowości."
+    },
+    "899": {
+      "source": "TN:Bsissa",
+      "name": "Bsissa",
+      "ingredients": "handlowa mieszanka mąk z prażonych zbóż i roślin strączkowych, oliwa, miód",
+      "preparation": "Użyj gotowej do spożycia mąki bsissa, wymieszaj z oliwą i miodem na gęstą pastę, podawaj od razu."
     }
   }
 };
