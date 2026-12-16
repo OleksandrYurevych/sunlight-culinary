@@ -1,4 +1,4 @@
-/* Partial translation: 500/1000. Not enabled until complete. */
+/* Partial translation: 600/1000. Not enabled until complete. */
 window.SUNLIGHT_CUISINES_DE={
   "labels": [
     "Küchen der Welt",
@@ -3012,6 +3012,606 @@ window.SUNLIGHT_CUISINES_DE={
       "name": "Ghormeh sabzi – persischer Kräutereintopf",
       "ingredients": "Rindfleisch, Petersilie, Koriander, Bockshornklee, gekochte Kidneybohnen, getrocknete Limette",
       "preparation": "Gewaschene Kräuter anschwitzen, Rindfleisch mit Kräutern und getrockneter Limette weich köcheln, gekochte Bohnen hinzufügen und gründlich erhitzen."
+    },
+    "500": {
+      "source": "IR:Fesenjan",
+      "name": "Fesenjan – Hähnchen mit Walnüssen und Granatapfel",
+      "ingredients": "Hähnchen, gemahlene Walnüsse, Granatapfelsirup, Zwiebel",
+      "preparation": "Hähnchen mit Zwiebeln, gemahlenen Walnüssen und Granatapfelsirup köcheln, bis das Fleisch 74 °C erreicht und die Sauce eindickt."
+    },
+    "501": {
+      "source": "IR:Kuku sabzi",
+      "name": "Kuku sabzi – Kräuteromelett",
+      "ingredients": "Eier, Petersilie, Koriander, Dill, Frühlingszwiebeln",
+      "preparation": "Verquirlte Eier mit gewaschenen, gehackten Kräutern vermengen und sanft garen, bis die Masse vollständig gestockt ist und innen 71 °C erreicht."
+    },
+    "502": {
+      "source": "IR:Adas polo",
+      "name": "Adas polo – Linsenreis",
+      "ingredients": "Reis, Linsen, Zwiebel, Rosinen, Safran",
+      "preparation": "Reis und Linsen weich kochen und mit angeschwitzter Zwiebel, Rosinen und Safran vermengen."
+    },
+    "503": {
+      "source": "IQ:Tashreeb",
+      "name": "Tashreeb – Lammeintopf mit Brot",
+      "ingredients": "Lamm, Fladenbrot, Tomaten, Zwiebel, gekochte Kichererbsen",
+      "preparation": "Lamm und Gemüse weich köcheln, Kichererbsen hinzufügen und den heißen Eintopf über zerrissenem Brot servieren."
+    },
+    "504": {
+      "source": "IQ:Tepsi baytinijan",
+      "name": "Tepsi baytinijan – Auberginenauflauf",
+      "ingredients": "Aubergine, Kartoffel, Tomaten, Zwiebel, Rinderhackfleisch",
+      "preparation": "Gemüse mit kleinen Rinderhackfrikadellen schichten, Tomatensauce hinzufügen und backen, bis das Gemüse weich ist und die Frikadellen 71 °C erreichen."
+    },
+    "505": {
+      "source": "IQ:Kleicha with dates",
+      "name": "Kleicha mit Datteln",
+      "ingredients": "Mehl, Butter, Hefe, Dattelpaste, Kardamom",
+      "preparation": "Teig zubereiten, mit Dattelpaste und Kardamom füllen, aufrollen und vollständig gar backen."
+    },
+    "506": {
+      "source": "IQ:Kubba hamuth-inspired soup",
+      "name": "Suppe nach Kubba-hamuth-Art",
+      "ingredients": "feiner Bulgur, Rinderhackfleisch, Zwiebel, Tomaten, Zitrone",
+      "preparation": "Bulgurhülle nach Packungsanweisung vorbereiten, gewürztes Rinderhackfleisch darin einschließen und kleine Klöße in Tomaten-Zitronen-Brühe köcheln, bis die Füllung 71 °C erreicht."
+    },
+    "507": {
+      "source": "JO:Mansaf-inspired lamb rice",
+      "name": "Lammreis nach Mansaf-Art",
+      "ingredients": "Lamm, Reis, pasteurisierter Joghurt, Fladenbrot, Mandeln",
+      "preparation": "Lamm weich köcheln, Reis und sanft erwärmte Joghurtsauce zubereiten, auf Brot mit Mandeln servieren. Joghurtvariante der Jameed-Sauce."
+    },
+    "508": {
+      "source": "JO:Galayet bandora",
+      "name": "Galayet bandora – geschmorte Tomaten",
+      "ingredients": "Tomaten, Knoblauch, Olivenöl, Chili",
+      "preparation": "Knoblauch und Chili anschwitzen, gehackte Tomaten hinzufügen und dicklich köcheln."
+    },
+    "509": {
+      "source": "JO:Maqluba",
+      "name": "Maqluba",
+      "ingredients": "Reis, Hähnchen, Aubergine, Blumenkohl, Brühe",
+      "preparation": "Hähnchen bis 74 °C garen und Gemüse rösten, mit Reis und Brühe schichten, köcheln, bis der Reis weich ist, und vorsichtig stürzen."
+    },
+    "510": {
+      "source": "JO:Lentil and bulgur soup",
+      "name": "Linsen-Bulgur-Suppe",
+      "ingredients": "rote Linsen, Bulgur, Zwiebel, Kreuzkümmel, Zitrone",
+      "preparation": "Abgespülte Linsen und Bulgur mit Zwiebel und Kreuzkümmel weich köcheln und mit Zitrone abschmecken."
+    },
+    "511": {
+      "source": "OM:Omani harees",
+      "name": "Omanisches Harees",
+      "ingredients": "Weizenkörner, Hähnchen, Wasser, Ghee",
+      "preparation": "Weizen und Hähnchen köcheln, bis die Körner sehr weich sind und das Fleisch 74 °C erreicht, Knochen entfernen, Fleisch zerkleinern und cremig rühren."
+    },
+    "512": {
+      "source": "OM:Mashuai-inspired fish rice",
+      "name": "Fisch mit Reis nach Mashuai-Art",
+      "ingredients": "Fisch, Reis, Zitrone, Kreuzkümmel, Knoblauch",
+      "preparation": "Fisch mit Knoblauch und Kreuzkümmel würzen, bis 63 °C Kerntemperatur im Ofen garen und mit gekochtem Zitronenreis servieren."
+    },
+    "513": {
+      "source": "OM:Khubz ragag",
+      "name": "Khubz ragag – dünnes Fladenbrot",
+      "ingredients": "Mehl, Wasser, Salz",
+      "preparation": "Glattflüssigen Teig anrühren, dünn auf einer heißen Grillplatte verteilen und knusprig und vollständig gar backen."
+    },
+    "514": {
+      "source": "OM:Omani halwa-inspired dessert",
+      "name": "Dessert nach omanischer Halwa-Art",
+      "ingredients": "Maisstärke, Zucker, Ghee, Kardamom, Rosenwasser, Nüsse",
+      "preparation": "Stärke in Wasser auflösen, mit Zucker unter Rühren köcheln, Ghee, Rosenwasser in Lebensmittelqualität und Gewürze hinzufügen, dicklich und durchscheinend kochen und mit Nüssen garnieren."
+    },
+    "515": {
+      "source": "SA:Jareesh",
+      "name": "Jareesh – Weizenbrei mit Hähnchen",
+      "ingredients": "Weizenschrot, Hähnchen, Zwiebel, Joghurt",
+      "preparation": "Weizen und Hähnchen köcheln, bis die Körner weich sind und das Fleisch 74 °C erreicht; entbeintes Fleisch zerkleinern und Joghurt einrühren."
+    },
+    "516": {
+      "source": "SA:Saleeg",
+      "name": "Saleeg – cremiger Hähnchenreis",
+      "ingredients": "Reis, Hähnchen, Milch, Brühe",
+      "preparation": "Hähnchen in Brühe bis 74 °C garen, Reis in Brühe und Milch cremig kochen und zusammen servieren."
+    },
+    "517": {
+      "source": "SA:Mutabbaq",
+      "name": "Mutabbaq – gefüllte Teigtaschen",
+      "ingredients": "dünner Teig, Rinderhackfleisch, Ei, Frühlingszwiebeln",
+      "preparation": "Rinderhackfleisch bis 71 °C garen, mit Ei und Frühlingszwiebeln vermengen, in Teig einschlagen und braten, bis Ei und Teig gar sind."
+    },
+    "518": {
+      "source": "SA:Maamoul with dates",
+      "name": "Maamoul mit Datteln",
+      "ingredients": "Grieß, Mehl, Butter, Dattelpaste",
+      "preparation": "Weichen Teig zubereiten, Dattelpaste in kleinen Teigportionen einschließen und vollständig gar backen."
+    },
+    "519": {
+      "source": "AE:Thareed",
+      "name": "Thareed – Lammeintopf auf Brot",
+      "ingredients": "Lamm, Kartoffeln, Karotten, Tomaten, Fladenbrot",
+      "preparation": "Lamm und Gemüse köcheln, bis sie weich und sicher gegart sind, Eintopf über zerrissenem Fladenbrot servieren."
+    },
+    "520": {
+      "source": "AE:Chebab",
+      "name": "Chebab – emiratische Pfannkuchen",
+      "ingredients": "Mehl, Hefe, Milch, Ei, Kardamom",
+      "preparation": "Teig gehen lassen und kleine Pfannkuchen beidseitig vollständig gar backen."
+    },
+    "521": {
+      "source": "AE:Harees",
+      "name": "Harees",
+      "ingredients": "Weizenkörner, Hähnchen, Wasser, Ghee",
+      "preparation": "Weizen und Hähnchen sehr weich köcheln, bis das Hähnchen 74 °C erreicht; Knochen entfernen und alles zusammen zerstampfen."
+    },
+    "522": {
+      "source": "AE:Khameer bread",
+      "name": "Khameer-Brot",
+      "ingredients": "Mehl, Hefe, Milch, Kardamom, Sesam",
+      "preparation": "Teig kneten, gehen lassen, runde Fladen formen, mit Sesam bestreuen und gar backen."
+    },
+    "523": {
+      "source": "QA:Chicken machboos",
+      "name": "Machboos mit Hähnchen",
+      "ingredients": "Hähnchen, Reis, getrocknete Limette, Tomaten, Gewürze",
+      "preparation": "Hähnchen mit Gewürzen und Tomaten bis 74 °C Kerntemperatur köcheln, Reis in der gewürzten Brühe garen."
+    },
+    "524": {
+      "source": "QA:Madrouba",
+      "name": "Madrouba",
+      "ingredients": "Reis, Hähnchen, Milch, Zwiebel, Gewürze",
+      "preparation": "Reis und Hähnchen köcheln, bis der Reis sehr weich ist und das Fleisch 74 °C erreicht; Fleisch zerkleinern und mit Milch zerstampfen."
+    },
+    "525": {
+      "source": "QA:Sago pudding",
+      "name": "Sagopudding",
+      "ingredients": "Sagoperlen in Lebensmittelqualität, Zucker, Safran, Rosenwasser",
+      "preparation": "Sago nach Packungsanweisung weich und durchsichtig kochen, Zucker, Safran und essbares Rosenwasser hinzufügen."
+    },
+    "526": {
+      "source": "QA:Regag bread",
+      "name": "Regag-Fladenbrot",
+      "ingredients": "Mehl, Wasser, Salz",
+      "preparation": "Glattflüssigen Teig dünn auf einer heißen Grillplatte verteilen und knusprig und gar backen."
+    },
+    "527": {
+      "source": "BH:Muhammar",
+      "name": "Muhammar – süßer Reis",
+      "ingredients": "Reis, Zucker, Kardamom, Safran, Butter",
+      "preparation": "Reis weich kochen, mit aufgelöstem Zucker, Gewürzen und Butter abschmecken, kurz dämpfen und servieren."
+    },
+    "528": {
+      "source": "BH:Bahraini saloona",
+      "name": "Bahrainisches Saloona",
+      "ingredients": "Hähnchen, Kartoffel, Zucchini, Tomaten, Gewürze",
+      "preparation": "Hähnchen und Gemüse mit Gewürzen köcheln, bis das Gemüse weich ist und das Fleisch 74 °C erreicht."
+    },
+    "529": {
+      "source": "BH:Khanfaroosh",
+      "name": "Khanfaroosh – Reismehlkrapfen",
+      "ingredients": "Reismehl, Weizenmehl, Ei, Zucker, Kardamom",
+      "preparation": "Teig anrühren und kleine Portionen vollständig gar frittieren."
+    },
+    "530": {
+      "source": "BH:Balaleet",
+      "name": "Balaleet – süße Fadennudeln",
+      "ingredients": "Fadennudeln, Eier, Zucker, Kardamom",
+      "preparation": "Fadennudeln mit Zucker und Kardamom kochen und mit vollständig gegartem Omelett garnieren."
+    },
+    "531": {
+      "source": "KW:Marag bamya",
+      "name": "Marag bamya – Okraeintopf",
+      "ingredients": "Okra, Lamm, Tomaten, Knoblauch, Zwiebel",
+      "preparation": "Lamm in Tomatensauce weich köcheln, Okra hinzufügen und vollständig garen."
+    },
+    "532": {
+      "source": "KW:Chicken murabyan-inspired rice",
+      "name": "Hähnchenreis nach Murabyan-Art",
+      "ingredients": "Reis, Hähnchen, Zwiebel, Dill, Gewürze",
+      "preparation": "Hähnchen mit Zwiebel und Gewürzen bis 74 °C garen, Reis und Brühe hinzufügen und weich kochen. Hähnchenvariante des Garnelenreises."
+    },
+    "533": {
+      "source": "KW:Gers ogaily",
+      "name": "Gers ogaily – Gewürzkuchen",
+      "ingredients": "Mehl, Eier, Zucker, Kardamom, Safran, Sesam",
+      "preparation": "Eier und Zucker verquirlen, Mehl und Gewürze unterheben und in einer mit Sesam ausgestreuten Form gar backen."
+    },
+    "534": {
+      "source": "KW:Darabeel-inspired pastry",
+      "name": "Gebäck nach Darabeel-Art",
+      "ingredients": "dünner Teig, Butter, Zucker, Zimt",
+      "preparation": "Teig mit Butter bestreichen, mit Zimtzucker bestreuen, aufrollen und knusprig backen."
+    },
+    "535": {
+      "source": "YE:Saltah-inspired stew",
+      "name": "Eintopf nach Saltah-Art",
+      "ingredients": "Rindfleisch, Tomaten, Zwiebel, Kartoffel, Bockshornklee",
+      "preparation": "Rindfleisch mit Gemüse weich köcheln, mit einer kleinen küchenüblichen Menge Bockshornklee würzen und heiß servieren."
+    },
+    "536": {
+      "source": "YE:Chicken mandi",
+      "name": "Mandi mit Hähnchen",
+      "ingredients": "Hähnchen, Reis, Kardamom, Kreuzkümmel, Brühe",
+      "preparation": "Gewürztes Hähnchen bis 74 °C Kerntemperatur im Ofen garen, Reis in gewürzter Brühe kochen und zusammen servieren. Ofenvariante."
+    },
+    "537": {
+      "source": "YE:Bint al-sahn",
+      "name": "Bint al-sahn – Honiggebäck",
+      "ingredients": "Mehl, Eier, Hefe, Ghee, Honig",
+      "preparation": "Dünne Schichten des gegangenen Teigs mit Ghee schichten, vollständig gar backen und mit Honig beträufeln."
+    },
+    "538": {
+      "source": "YE:Shafout",
+      "name": "Shafout",
+      "ingredients": "Fladenbrot, Joghurt, Minze, Koriander, Knoblauch",
+      "preparation": "Gegartes Fladenbrot mit pasteurisiertem Joghurt und gewaschenen Kräutern schichten und bis zum Servieren kühlen."
+    },
+    "539": {
+      "source": "SY:Muhammara",
+      "name": "Muhammara – Paprika-Walnuss-Dip",
+      "ingredients": "rote Paprika, Walnüsse, Semmelbrösel, Granatapfelsirup",
+      "preparation": "Paprika rösten, schälen und mit Walnüssen, Semmelbröseln und Granatapfelsirup pürieren; kühlen."
+    },
+    "540": {
+      "source": "SY:Kibbeh bil sanieh",
+      "name": "Kibbeh bil sanieh – Bulgur-Hackfleisch-Auflauf",
+      "ingredients": "Bulgur, Rinderhackfleisch, Zwiebel, Pinienkerne",
+      "preparation": "Bulgur vorbereiten, mit Fleisch vermengen und mit Zwiebel und Pinienkernen schichten; backen, bis die Mitte 71 °C erreicht."
+    },
+    "541": {
+      "source": "SY:Shish barak",
+      "name": "Shish barak – Teigtaschen in Joghurtsauce",
+      "ingredients": "Mehl, Rinderhackfleisch, Zwiebel, Joghurt",
+      "preparation": "Kleine Teigkreise mit Fleisch füllen, verschließen und in sanft erhitzter Joghurtsauce köcheln, bis die Füllung 71 °C erreicht."
+    },
+    "542": {
+      "source": "SY:Harak osbao",
+      "name": "Harak osbao",
+      "ingredients": "Linsen, Nudeln, Zwiebel, Tamarinde, Koriander",
+      "preparation": "Linsen und Nudeln weich kochen, mit Tamarinde würzen und mit Röstzwiebeln und Kräutern garnieren."
+    },
+    "543": {
+      "source": "PS:Maftoul",
+      "name": "Maftoul",
+      "ingredients": "Maftoul-Körner, Hähnchen, gekochte Kichererbsen, Zwiebel, Brühe",
+      "preparation": "Hähnchen in Brühe bis 74 °C Kerntemperatur garen, Maftoul nach Packungsanweisung zubereiten und mit heißen Kichererbsen und Hähnchen servieren."
+    },
+    "544": {
+      "source": "PS:Sumaghiyyeh-inspired stew",
+      "name": "Eintopf nach Sumaghiyyeh-Art",
+      "ingredients": "Rindfleisch, Mangold, gekochte Kichererbsen, Sumach, Tahini",
+      "preparation": "Rindfleisch weich köcheln, gewaschenen Mangold und Kichererbsen hinzufügen, mit Sumach und Tahini würzen und vollständig garen."
+    },
+    "545": {
+      "source": "PS:Qidreh",
+      "name": "Qidreh",
+      "ingredients": "Reis, Lamm, gekochte Kichererbsen, Knoblauch, Kurkuma",
+      "preparation": "Lamm weich köcheln, mit Reis, Kichererbsen und gewürzter Brühe vermengen und garen, bis der Reis weich ist."
+    },
+    "546": {
+      "source": "PS:Qatayef with walnuts",
+      "name": "Qatayef mit Walnüssen",
+      "ingredients": "Mehl, Grieß, Hefe, Walnüsse, Zuckersirup",
+      "preparation": "Kleine Teigfladen backen, mit Walnüssen füllen, verschließen und vollständig gar backen; mit Sirup beträufeln."
+    },
+    "547": {
+      "source": "DZ:Rechta",
+      "name": "Rechta – algerische Nudeln",
+      "ingredients": "Nudeln, Hähnchen, Speiserübe, gekochte Kichererbsen, Zimt",
+      "preparation": "Hähnchen und Gemüse köcheln, bis das Fleisch innen 74 °C erreicht, Kichererbsen hinzufügen und mit gekochten Nudeln servieren."
+    },
+    "548": {
+      "source": "DZ:Mhajeb",
+      "name": "Mhajeb – gefüllte Grießfladen",
+      "ingredients": "Grieß, Mehl, Zwiebel, Tomaten, Öl",
+      "preparation": "Weichen Teig zubereiten, dünn ausziehen, mit gegarter Zwiebel und Tomaten füllen, falten und auf einer Grillplatte gar backen."
+    },
+    "549": {
+      "source": "DZ:Tajine zitoune",
+      "name": "Tajine zitoune – Hähnchen mit Oliven",
+      "ingredients": "Hähnchen, Oliven, Karotte, Zwiebel, Zitrone",
+      "preparation": "Hähnchen und Gemüse köcheln, bis das Fleisch 74 °C erreicht, Oliven und Zitrone hinzufügen und gründlich erhitzen."
+    },
+    "550": {
+      "source": "DZ:Kalb el louz",
+      "name": "Kalb el louz – Grießkuchen",
+      "ingredients": "grober Grieß, Zucker, Butter, Mandeln, Orangenblütenwasser",
+      "preparation": "Grieß mit Butter und Zucker vermengen, goldbraun und gar backen, mit Sirup aus essbarem Orangenblütenwasser tränken."
+    },
+    "551": {
+      "source": "LY:Bazeen",
+      "name": "Bazeen",
+      "ingredients": "Gerstenmehl, Wasser, Lamm, Tomaten, Kartoffel",
+      "preparation": "Gerstenmehl in Wasser dick und vollständig gar kochen; mit zartem Lamm und Tomaten-Kartoffel-Eintopf servieren."
+    },
+    "552": {
+      "source": "LY:Shorba libiya",
+      "name": "Shorba libiya – libysche Suppe",
+      "ingredients": "Lamm, Tomaten, Orzo-Nudeln, gekochte Kichererbsen, Minze",
+      "preparation": "Lamm in Tomatenbrühe weich köcheln, Orzo und Kichererbsen hinzufügen, Nudeln weich garen und mit Minze würzen."
+    },
+    "553": {
+      "source": "LY:Mbakbaka",
+      "name": "Mbakbaka",
+      "ingredients": "Nudeln, Hähnchen, Tomaten, Zwiebel, Chili",
+      "preparation": "Hähnchen in Tomatensauce bis 74 °C Kerntemperatur köcheln, Nudeln und Wasser hinzufügen und weich garen."
+    },
+    "554": {
+      "source": "LY:Asida with date syrup",
+      "name": "Asida mit Dattelsirup",
+      "ingredients": "Weizenmehl, Wasser, Butter, Dattelsirup",
+      "preparation": "Mehl in Wasser einrühren und unter Rühren glatt und vollständig gar kochen; mit Butter und Dattelsirup servieren."
+    },
+    "555": {
+      "source": "SD:Ful sudani",
+      "name": "Ful sudani",
+      "ingredients": "gekochte Ackerbohnen, Tomaten, Zwiebel, Zitrone, Sesamöl",
+      "preparation": "Bohnen erwärmen, leicht zerdrücken und gewaschenes Gemüse, Zitrone und Öl hinzufügen. Bei G6PD-Mangel Ackerbohnen meiden."
+    },
+    "556": {
+      "source": "SD:Salata aswad",
+      "name": "Salata aswad – Auberginensalat",
+      "ingredients": "Aubergine, Erdnussbutter, Tomaten, Knoblauch, Zitrone",
+      "preparation": "Aubergine weich rösten und mit Erdnussbutter, gewaschenen gehackten Tomaten, Knoblauch und Zitrone zerdrücken."
+    },
+    "557": {
+      "source": "SD:Bamia stew",
+      "name": "Bamia-Eintopf",
+      "ingredients": "Okra, Rindfleisch, Tomaten, Zwiebel, Knoblauch",
+      "preparation": "Rindfleisch mit Zwiebel und Tomaten weich köcheln, Okra und Knoblauch hinzufügen und vollständig garen."
+    },
+    "558": {
+      "source": "SD:Basbousa",
+      "name": "Basbousa – Grießkuchen",
+      "ingredients": "Grieß, Joghurt, Butter, Zucker, Sirup",
+      "preparation": "Grieß mit Joghurt, Butter und Zucker vermengen, bei 180 °C gar backen und mit Sirup tränken."
+    },
+    "559": {
+      "source": "KE:Githeri",
+      "name": "Githeri – Mais-Bohnen-Eintopf",
+      "ingredients": "gekochter Mais, gekochte Bohnen, Zwiebel, Tomaten",
+      "preparation": "Zwiebel und Tomaten anschwitzen, gekochten Mais und Bohnen hinzufügen und köcheln, bis alles durchgehend heiß ist."
+    },
+    "560": {
+      "source": "KE:Irio",
+      "name": "Irio – Kartoffel-Erbsen-Püree",
+      "ingredients": "Kartoffeln, grüne Erbsen, Mais, Butter",
+      "preparation": "Kartoffeln und Erbsen weich kochen, mit Butter zerstampfen und gekochten Mais unterheben."
+    },
+    "561": {
+      "source": "KE:Kachumbari",
+      "name": "Kachumbari – Tomatensalat",
+      "ingredients": "Tomaten, Zwiebel, Chili, Zitrone, Koriander",
+      "preparation": "Zutaten waschen, Tomaten und geschälte Zwiebel hacken, mit Chili, Koriander und Zitrone vermengen und frisch servieren."
+    },
+    "562": {
+      "source": "KE:Mandazi",
+      "name": "Mandazi – ostafrikanische Krapfen",
+      "ingredients": "Mehl, Hefe, Kokosmilch, Zucker, Kardamom",
+      "preparation": "Teig kneten, gehen lassen, Dreiecke schneiden und innen vollständig gar frittieren."
+    },
+    "563": {
+      "source": "TZ:Mchuzi wa samaki",
+      "name": "Mchuzi wa samaki – Fisch in Kokosmilch",
+      "ingredients": "Fisch, Kokosmilch, Tomaten, Zwiebel, Kurkuma",
+      "preparation": "Gemüse in Kokosmilch mit Kurkuma köcheln, Fisch hinzufügen und bis 63 °C Kerntemperatur garen."
+    },
+    "564": {
+      "source": "TZ:Chipsi mayai",
+      "name": "Chipsi mayai – Pommes-Omelett",
+      "ingredients": "Kartoffeln, Eier, Öl, Salz",
+      "preparation": "Kartoffelstreifen weich frittieren, verquirlte Eier darübergeben und vollständig stocken lassen."
+    },
+    "565": {
+      "source": "TZ:Maharage ya nazi",
+      "name": "Maharage ya nazi – Kokosbohnen",
+      "ingredients": "gekochte Bohnen, Kokosmilch, Zwiebel, Tomaten",
+      "preparation": "Zwiebel und Tomaten anschwitzen, gekochte Bohnen und Kokosmilch hinzufügen und dicklich köcheln."
+    },
+    "566": {
+      "source": "TZ:Vitumbua",
+      "name": "Vitumbua – Reisküchlein",
+      "ingredients": "Reismehl, Kokosmilch, Hefe, Zucker, Kardamom",
+      "preparation": "Teig gehen lassen, in einer Pfanne mit kleinen runden Mulden unter Wenden vollständig gar backen."
+    },
+    "567": {
+      "source": "UG:Rolex",
+      "name": "Rolex – Omelett im Chapati",
+      "ingredients": "Chapati, Eier, Kohl, Tomaten, Zwiebel",
+      "preparation": "Omelett mit gewaschenem gehacktem Gemüse vollständig stocken lassen und in ein warmes Chapati einrollen."
+    },
+    "568": {
+      "source": "UG:Groundnut sauce",
+      "name": "Erdnusssauce",
+      "ingredients": "Erdnusspaste, Zwiebel, Tomaten, Wasser",
+      "preparation": "Zwiebel und Tomaten köcheln, Erdnusspaste und Wasser einrühren und glatt und dicklich kochen."
+    },
+    "569": {
+      "source": "UG:Posho",
+      "name": "Posho – Maisbrei",
+      "ingredients": "Maismehl, Wasser",
+      "preparation": "Maismehl nach und nach in heißes Wasser einrühren und nach Packungsanweisung dick und vollständig gar kochen."
+    },
+    "570": {
+      "source": "UG:Luwombo-inspired chicken",
+      "name": "Hähnchen nach Luwombo-Art",
+      "ingredients": "Hähnchen, Erdnusspaste, Tomaten, Zwiebel, Bananenblätter",
+      "preparation": "Hähnchen und Sauce in gereinigte lebensmittelgeeignete Bananenblätter wickeln und dämpfen, bis das Hähnchen überall 74 °C erreicht."
+    },
+    "571": {
+      "source": "GH:Waakye",
+      "name": "Waakye – Reis mit Augenbohnen",
+      "ingredients": "Reis, gekochte Augenbohnen, Wasser, Salz",
+      "preparation": "Reis mit gekochten Augenbohnen weich köcheln. Vereinfachte Variante ohne Sorghumblätter."
+    },
+    "572": {
+      "source": "GH:Kelewele",
+      "name": "Kelewele – gewürzte Kochbananen",
+      "ingredients": "reife Kochbananen, Ingwer, Chili, Öl",
+      "preparation": "Kochbananen schälen und würfeln, mit Ingwer und Chili würzen und goldbraun und weich frittieren."
+    },
+    "573": {
+      "source": "GH:Kontomire-inspired stew",
+      "name": "Eintopf nach Kontomire-Art",
+      "ingredients": "Spinat, Tomaten, Zwiebel, gekochte Eier, Palmöl",
+      "preparation": "Gewaschenen Spinat mit Tomaten und Zwiebel garen, gekochte Eier hinzufügen und gründlich erhitzen. Variante mit Spinat."
+    },
+    "574": {
+      "source": "GH:Nkatenkwan",
+      "name": "Nkatenkwan – Hähnchen-Erdnuss-Suppe",
+      "ingredients": "Hähnchen, Erdnusspaste, Tomaten, Zwiebel, Brühe",
+      "preparation": "Hähnchen mit Gemüse und Erdnusspaste köcheln, bis das Fleisch 74 °C erreicht und die Suppe eindickt."
+    },
+    "575": {
+      "source": "SN:Ceebu jën-inspired fish rice",
+      "name": "Fischreis nach Ceebu-jën-Art",
+      "ingredients": "Fisch, Reis, Tomaten, Karotte, Kohl",
+      "preparation": "Gemüse und Reis in Tomatenbrühe garen, Fisch bis 63 °C Kerntemperatur garen und zusammen servieren."
+    },
+    "576": {
+      "source": "SN:Mafé",
+      "name": "Mafé – Rindfleischeintopf mit Erdnüssen",
+      "ingredients": "Rindfleisch, Erdnusspaste, Tomaten, Süßkartoffel, Zwiebel",
+      "preparation": "Rindfleisch mit Zwiebel und Tomaten weich köcheln, Süßkartoffel und Erdnusspaste hinzufügen und vollständig garen."
+    },
+    "577": {
+      "source": "SN:Pastels with fish",
+      "name": "Pastels mit Fisch",
+      "ingredients": "Mehl, Wasser, gegarter Fisch, Zwiebel, Petersilie",
+      "preparation": "Teigkreise mit zerpflücktem gegartem grätenfreiem Fisch und gegarter Zwiebel füllen, verschließen und frittieren, bis der Teig gar ist."
+    },
+    "578": {
+      "source": "SN:Thiakry",
+      "name": "Thiakry – Hirse-Joghurt-Dessert",
+      "ingredients": "Hirse-Couscous, Joghurt, Zucker, Vanille",
+      "preparation": "Hirse-Couscous nach Packungsanweisung garen, zügig abkühlen, mit pasteurisiertem Joghurt und Zucker vermengen und kühlen."
+    },
+    "579": {
+      "source": "ZA:Bobotie",
+      "name": "Bobotie – südafrikanischer Hackfleischauflauf",
+      "ingredients": "Rinderhackfleisch, Zwiebel, Currypulver, Brot, Milch, Eier",
+      "preparation": "Hackfleisch mit Zwiebel und Gewürzen bis 71 °C garen, mit eingeweichtem Brot vermengen, mit Ei und Milch bedecken und backen, bis die obere Schicht 71 °C erreicht."
+    },
+    "580": {
+      "source": "ZA:Bunny chow",
+      "name": "Bunny Chow",
+      "ingredients": "Brotlaib, Hähnchen, Kartoffel, Tomaten, Currygewürze",
+      "preparation": "Hähnchencurry köcheln, bis die Kartoffeln weich sind und das Fleisch 74 °C erreicht, in ausgehöhltem Brot servieren."
+    },
+    "581": {
+      "source": "ZA:Melktert",
+      "name": "Melktert – südafrikanische Milchtarte",
+      "ingredients": "Teig, Milch, Eier, Zucker, Mehl, Zimt",
+      "preparation": "Teig mit Milchcreme füllen, backen, bis die Mitte 71 °C erreicht, zügig abkühlen und mit Zimt bestreuen."
+    },
+    "582": {
+      "source": "ZA:Malva pudding",
+      "name": "Malva Pudding",
+      "ingredients": "Mehl, Ei, Zucker, Aprikosenkonfitüre, Sahne, Butter",
+      "preparation": "Teig mit Konfitüre vermengen, vollständig gar backen und mit warmer Sahne-Butter-Sauce übergießen."
+    },
+    "583": {
+      "source": "ZW:Muriwo une dovi",
+      "name": "Muriwo une dovi – Blattgemüse mit Erdnüssen",
+      "ingredients": "Blattgemüse, Erdnussbutter, Zwiebel, Tomaten",
+      "preparation": "Gewaschenes Blattgemüse mit Zwiebel und Tomaten köcheln, Erdnussbutter hinzufügen und weich garen."
+    },
+    "584": {
+      "source": "ZW:Dovi chicken",
+      "name": "Dovi-Hähnchen",
+      "ingredients": "Hähnchen, Erdnussbutter, Tomaten, Zwiebel",
+      "preparation": "Hähnchen mit Tomaten, Zwiebel und Erdnussbutter köcheln, bis das Fleisch innen 74 °C erreicht."
+    },
+    "585": {
+      "source": "ZW:Mupunga une dovi",
+      "name": "Mupunga une dovi – Erdnussreis",
+      "ingredients": "Reis, Erdnussbutter, Wasser, Salz",
+      "preparation": "Reis weich kochen, verdünnte Erdnussbutter einrühren und gründlich erhitzen."
+    },
+    "586": {
+      "source": "ZW:Mutakura",
+      "name": "Mutakura",
+      "ingredients": "gekochter Mais, gekochte Bohnen, gekochte Erdnüsse",
+      "preparation": "Vollständig gegarten Mais, Bohnen und Erdnüsse vermengen und in Wasser köcheln, bis alles sehr heiß und weich ist."
+    },
+    "587": {
+      "source": "ZM:Nshima",
+      "name": "Nshima – Maisbrei",
+      "ingredients": "Maisgrieß, Wasser",
+      "preparation": "Maisgrieß in heißes Wasser einrühren und nach Packungsanweisung glatt und fest kochen."
+    },
+    "588": {
+      "source": "ZM:Chikanda-inspired peanut loaf",
+      "name": "Erdnusslaib nach Chikanda-Art",
+      "ingredients": "gemahlene Erdnüsse, Kartoffelstärke, Wasser, Chili",
+      "preparation": "Erdnuss-Stärke-Mischung unter Rühren dick und vollständig gar kochen und in einer Form abkühlen lassen. Variante ohne wilde Orchideenknollen."
+    },
+    "589": {
+      "source": "ZM:Kapenta-style dried fish stew",
+      "name": "Trockenfischeintopf nach Kapenta-Art",
+      "ingredients": "handelsübliche getrocknete Kleinfische, Tomaten, Zwiebel, Öl",
+      "preparation": "Fisch nach Packungsanweisung vorbereiten und mit Zwiebel und Tomaten vollständig gar köcheln; auf harte Gräten prüfen."
+    },
+    "590": {
+      "source": "ZM:Chibwabwa with groundnuts",
+      "name": "Chibwabwa mit Erdnüssen",
+      "ingredients": "essbare Kürbisblätter in Lebensmittelqualität, Erdnusspaste, Tomaten, Zwiebel",
+      "preparation": "Essbare Blätter waschen und harte Stiele entfernen, mit Zwiebel, Tomaten und Erdnusspaste vollständig weich köcheln."
+    },
+    "591": {
+      "source": "MG:Ravitoto-inspired greens",
+      "name": "Blattgemüse nach Ravitoto-Art",
+      "ingredients": "Spinat, Schweinefleisch, Knoblauch, Zwiebel",
+      "preparation": "Schweinefleisch weich und sicher gar köcheln, gewaschenen gehackten Spinat und Knoblauch hinzufügen und vollständig garen. Variante mit Spinat statt Maniokblättern."
+    },
+    "592": {
+      "source": "MG:Akoho sy voanio",
+      "name": "Akoho sy voanio – Hähnchen mit Kokosmilch",
+      "ingredients": "Hähnchen, Kokosmilch, Tomaten, Zwiebel, Ingwer",
+      "preparation": "Hähnchen mit Kokosmilch, Gemüse und Ingwer köcheln, bis das Fleisch innen 74 °C erreicht."
+    },
+    "593": {
+      "source": "MG:Mofo gasy",
+      "name": "Mofo gasy – madagassische Reisküchlein",
+      "ingredients": "Reismehl, Hefe, Zucker, Wasser",
+      "preparation": "Teig gehen lassen, kleine Portionen in einer Pfanne mit runden Mulden beidseitig vollständig gar backen."
+    },
+    "594": {
+      "source": "MG:Lasary voatabia",
+      "name": "Lasary voatabia – madagassischer Tomatensalat",
+      "ingredients": "Tomaten, Zwiebel, Limette, Salz",
+      "preparation": "Tomaten waschen, mit geschälter Zwiebel hacken, mit Limette abschmecken und frisch servieren."
+    },
+    "595": {
+      "source": "US:Mac and cheese",
+      "name": "Mac and Cheese – Käsemakkaroni",
+      "ingredients": "Nudeln, Milch, Mehl, Cheddar",
+      "preparation": "Nudeln kochen, eine Sauce aus Milch und Mehl zubereiten, Käse darin schmelzen und mit den Nudeln vermengen."
+    },
+    "596": {
+      "source": "US:Blueberry pancakes",
+      "name": "Heidelbeerpfannkuchen",
+      "ingredients": "Mehl, Milch, Ei, Heidelbeeren, Backpulver",
+      "preparation": "Teig anrühren, gewaschene Beeren unterheben und kleine Pfannkuchen vollständig gar braten."
+    },
+    "597": {
+      "source": "US:New England clam chowder",
+      "name": "New England Clam Chowder – Muschelsuppe",
+      "ingredients": "gegarte Venusmuscheln, Kartoffeln, Zwiebel, Milch, Sahne",
+      "preparation": "Kartoffeln und Zwiebel weich köcheln, Milch, Sahne und gegarte Muscheln hinzufügen und gründlich erhitzen."
+    },
+    "598": {
+      "source": "US:Apple pie",
+      "name": "Apple Pie – gedeckter Apfelkuchen",
+      "ingredients": "Pastetenteig, Äpfel, Zucker, Zimt",
+      "preparation": "Teig mit Apfelscheiben und Zimtzucker füllen, mit Teig bedecken und gar backen."
+    },
+    "599": {
+      "source": "CA:Tourtière",
+      "name": "Tourtière – kanadische Fleischpastete",
+      "ingredients": "Pastetenteig, Schweinehackfleisch, Zwiebel, Kartoffel, Gewürze",
+      "preparation": "Hackfleisch mit Zwiebel und Kartoffel bis 71 °C garen, in Teig einschließen und gar backen."
     }
   }
 };
