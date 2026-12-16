@@ -1,4 +1,4 @@
-/* Partial translation: 600/1000. Not enabled until complete. */
+/* Partial translation: 700/1000. Not enabled until complete. */
 window.SUNLIGHT_CUISINES_FR={
   "labels": [
     "Cuisines du monde",
@@ -3612,6 +3612,606 @@ window.SUNLIGHT_CUISINES_FR={
       "name": "Tourtière – tourte à la viande",
       "ingredients": "pâte à tarte, porc haché, oignon, pomme de terre, épices",
       "preparation": "Cuire la viande hachée avec l’oignon et la pomme de terre jusqu’à 71 °C, enfermer dans la pâte et enfourner jusqu’à cuisson complète."
+    },
+    "600": {
+      "source": "CA:Butter tarts",
+      "name": "Tartelettes au beurre",
+      "ingredients": "pâte, beurre, cassonade, œuf",
+      "preparation": "Garnir les fonds de pâte d’un mélange de beurre, sucre et œuf ; cuire jusqu’à 71 °C au centre."
+    },
+    "601": {
+      "source": "CA:Split pea soup",
+      "name": "Soupe de pois cassés",
+      "ingredients": "pois cassés, carotte, oignon, jambon cuit",
+      "preparation": "Faire mijoter les pois et les légumes jusqu’à tendreté, ajouter le jambon et bien réchauffer."
+    },
+    "602": {
+      "source": "CA:Maple baked beans",
+      "name": "Haricots au four à l’érable",
+      "ingredients": "petits haricots blancs cuits, sirop d’érable, oignon, moutarde",
+      "preparation": "Mélanger les haricots cuits avec l’oignon, le sirop et la moutarde, cuire à couvert au four jusqu’à frémissement."
+    },
+    "603": {
+      "source": "CU:Ropa vieja",
+      "name": "Ropa vieja – bœuf effiloché",
+      "ingredients": "bœuf, tomates, poivron, oignon, cumin",
+      "preparation": "Faire mijoter le bœuf jusqu’à tendreté, l’effilocher et le faire mijoter avec les tomates, le poivron et l’oignon."
+    },
+    "604": {
+      "source": "CU:Picadillo",
+      "name": "Picadillo – hachis cubain",
+      "ingredients": "bœuf haché, tomates, oignon, olives, raisins secs",
+      "preparation": "Cuire le bœuf haché jusqu’à 71 °C, ajouter les tomates, l’oignon, les olives et les raisins secs, puis mijoter."
+    },
+    "605": {
+      "source": "CU:Tostones",
+      "name": "Tostones – plantains frits",
+      "ingredients": "bananes plantains vertes, huile, sel",
+      "preparation": "Frire les morceaux de plantain pelé jusqu’à tendreté, les aplatir et les frire à nouveau jusqu’à ce qu’ils soient croustillants."
+    },
+    "606": {
+      "source": "CU:Flan cubano",
+      "name": "Flan cubano – flan cubain",
+      "ingredients": "œufs, lait concentré, lait, sucre",
+      "preparation": "Verser le mélange d’œufs et de lait sur le caramel dans un moule, cuire au bain-marie jusqu’à 71 °C au centre et refroidir rapidement."
+    },
+    "607": {
+      "source": "JM:Jerk chicken",
+      "name": "Poulet jerk",
+      "ingredients": "poulet, piment de la Jamaïque, thym, piment, oignons nouveaux",
+      "preparation": "Faire mariner le poulet avec les épices au réfrigérateur et cuire au four ou au gril jusqu’à 74 °C à cœur."
+    },
+    "608": {
+      "source": "JM:Jamaican beef patty",
+      "name": "Chausson jamaïcain au bœuf",
+      "ingredients": "pâte, bœuf haché, oignon, épices à curry",
+      "preparation": "Cuire la viande hachée assaisonnée jusqu’à 71 °C, garnir les disques de pâte et cuire complètement au four."
+    },
+    "609": {
+      "source": "JM:Festival",
+      "name": "Festival – beignets jamaïcains",
+      "ingredients": "farine, semoule de maïs, sucre, levure chimique, eau",
+      "preparation": "Préparer la pâte, former de petites portions allongées et frire jusqu’à cuisson à cœur."
+    },
+    "610": {
+      "source": "JM:Callaloo-style greens",
+      "name": "Légumes verts façon callaloo",
+      "ingredients": "épinards, tomates, oignon, thym",
+      "preparation": "Faire étuver les épinards lavés avec l’oignon, les tomates et le thym jusqu’à tendreté. Variante aux épinards."
+    },
+    "611": {
+      "source": "DO:Sancocho dominicano",
+      "name": "Sancocho dominicano – ragoût dominicain",
+      "ingredients": "poulet, bœuf, courge, banane plantain, pomme de terre",
+      "preparation": "Faire mijoter le bœuf jusqu’à tendreté, ajouter le poulet et les légumes, cuire jusqu’à 74 °C à cœur du poulet et tendreté des légumes."
+    },
+    "612": {
+      "source": "DO:Habichuelas guisadas",
+      "name": "Habichuelas guisadas – haricots mijotés",
+      "ingredients": "haricots cuits, tomates, oignon, ail, origan",
+      "preparation": "Faire mijoter les haricots cuits avec l’oignon revenu, l’ail, l’origan et les tomates jusqu’à épaississement."
+    },
+    "613": {
+      "source": "DO:Pollo guisado",
+      "name": "Pollo guisado – poulet mijoté",
+      "ingredients": "poulet, tomates, poivron, oignon, origan",
+      "preparation": "Faire revenir le poulet, ajouter les légumes et mijoter jusqu’à 74 °C à cœur."
+    },
+    "614": {
+      "source": "DO:Habichuelas con dulce",
+      "name": "Habichuelas con dulce – crème sucrée de haricots",
+      "ingredients": "haricots rouges cuits, lait, lait de coco, sucre, cannelle",
+      "preparation": "Mixer les haricots cuits avec le lait, puis mijoter avec le lait de coco, le sucre et la cannelle jusqu’à consistance crémeuse."
+    },
+    "615": {
+      "source": "CR:Olla de carne",
+      "name": "Olla de carne – pot-au-feu costaricien",
+      "ingredients": "bœuf, maïs, pomme de terre, carotte, courge",
+      "preparation": "Faire mijoter le bœuf jusqu’à tendreté, ajouter les légumes et cuire jusqu’à tendreté."
+    },
+    "616": {
+      "source": "CR:Chorreadas",
+      "name": "Chorreadas – crêpes de maïs",
+      "ingredients": "maïs frais, farine, lait, huile",
+      "preparation": "Mixer le maïs avec la farine et le lait, puis cuire complètement de petites crêpes à la poêle."
+    },
+    "617": {
+      "source": "CR:Picadillo de chayote",
+      "name": "Picadillo de chayote – chayote au bœuf",
+      "ingredients": "chayote, oignon, bœuf haché, ail",
+      "preparation": "Cuire le bœuf haché jusqu’à 71 °C, ajouter la chayote pelée et coupée en dés et l’oignon, mijoter jusqu’à tendreté."
+    },
+    "618": {
+      "source": "CR:Arroz con pollo",
+      "name": "Arroz con pollo – riz au poulet",
+      "ingredients": "riz, poulet, carotte, poivron, petits pois",
+      "preparation": "Cuire le poulet jusqu’à 74 °C, l’effilocher et le mélanger au riz et aux légumes cuits dans le bouillon."
+    },
+    "619": {
+      "source": "CL:Pastel de choclo",
+      "name": "Pastel de choclo – gratin de maïs",
+      "ingredients": "maïs, lait, bœuf haché, oignon",
+      "preparation": "Cuire le bœuf haché et l’oignon jusqu’à 71 °C, couvrir de purée de maïs cuite et enfourner jusqu’à ce que le plat soit chaud et doré."
+    },
+    "620": {
+      "source": "CL:Cazuela de ave",
+      "name": "Cazuela de ave – soupe chilienne au poulet",
+      "ingredients": "poulet, pomme de terre, courge, maïs, riz",
+      "preparation": "Faire mijoter le poulet avec les légumes et le riz jusqu’à tendreté de l’ensemble et 74 °C à cœur du poulet."
+    },
+    "621": {
+      "source": "CL:Sopaipillas",
+      "name": "Sopaipillas – galettes frites à la courge",
+      "ingredients": "farine, courge cuite, beurre, huile",
+      "preparation": "Pétrir la pâte de courge et de farine, découper des disques et frire jusqu’à cuisson complète."
+    },
+    "622": {
+      "source": "CL:Leche asada",
+      "name": "Leche asada – crème au lait cuite au four",
+      "ingredients": "lait, œufs, sucre, vanille",
+      "preparation": "Fouetter les ingrédients et cuire dans un moule jusqu’à 71 °C au centre ; refroidir rapidement."
+    },
+    "623": {
+      "source": "EC:Locro de papa",
+      "name": "Locro de papa – soupe de pommes de terre",
+      "ingredients": "pomme de terre, lait, oignon, fromage, roucou",
+      "preparation": "Faire mijoter les pommes de terre avec l’oignon et le roucou, écraser partiellement, ajouter le lait et le fromage et bien réchauffer."
+    },
+    "624": {
+      "source": "EC:Encebollado",
+      "name": "Encebollado – soupe équatorienne au thon",
+      "ingredients": "thon, manioc alimentaire pelé du commerce, tomates, oignon, citron vert",
+      "preparation": "Préparer le manioc transformé du commerce selon les indications ; faire mijoter le thon dans le bouillon de tomates jusqu’à 63 °C, ajouter le manioc et la garniture d’oignon au citron vert."
+    },
+    "625": {
+      "source": "EC:Bolón de verde",
+      "name": "Bolón de verde – boulettes de plantain",
+      "ingredients": "bananes plantains vertes, fromage, huile",
+      "preparation": "Cuire les plantains pelés jusqu’à tendreté, écraser avec le fromage, former des boules et faire dorer jusqu’à ce qu’elles soient bien chaudes."
+    },
+    "626": {
+      "source": "EC:Arroz con menestra",
+      "name": "Arroz con menestra – riz aux lentilles",
+      "ingredients": "riz, lentilles, tomates, oignon, cumin",
+      "preparation": "Faire mijoter les lentilles avec les légumes jusqu’à tendreté et servir avec le riz cuit."
+    },
+    "627": {
+      "source": "BO:Silpancho",
+      "name": "Silpancho – escalope bolivienne",
+      "ingredients": "escalope de bœuf, chapelure, riz, pomme de terre, œuf",
+      "preparation": "Paner l’escalope entière, cuire jusqu’à 63 °C à cœur et laisser reposer trois minutes ; servir avec le riz, les pommes de terre et l’œuf entièrement cuit."
+    },
+    "628": {
+      "source": "BO:Salteñas-inspired pastry",
+      "name": "Chaussons façon salteñas",
+      "ingredients": "pâte, bœuf haché, pomme de terre, petits pois, oignon",
+      "preparation": "Cuire la farce de viande et de légumes jusqu’à 71 °C, refroidir rapidement, garnir la pâte et cuire complètement au four."
+    },
+    "629": {
+      "source": "BO:Majadito",
+      "name": "Majadito – riz bolivien au bœuf",
+      "ingredients": "riz, bœuf cuit, oignon, tomates, œuf",
+      "preparation": "Cuire le riz avec les tomates et l’oignon, ajouter le bœuf cuit effiloché et bien réchauffer ; servir avec l’œuf cuit."
+    },
+    "630": {
+      "source": "BO:Humintas al horno",
+      "name": "Humintas al horno – gâteau de maïs au four",
+      "ingredients": "maïs frais, fromage, beurre, anis",
+      "preparation": "Broyer le maïs, mélanger avec le fromage, le beurre et l’anis, cuire dans de petits moules jusqu’à prise."
+    },
+    "631": {
+      "source": "PY:Chipa",
+      "name": "Chipa – pains au fromage",
+      "ingredients": "fécule de manioc alimentaire du commerce, fromage, œuf, beurre",
+      "preparation": "Mélanger la pâte, façonner des anneaux et cuire complètement au four."
+    },
+    "632": {
+      "source": "PY:Mbejú",
+      "name": "Mbejú – galette de manioc",
+      "ingredients": "fécule de manioc alimentaire du commerce, fromage, beurre, lait",
+      "preparation": "Mélanger en pâte friable, presser dans une poêle et cuire complètement des deux côtés."
+    },
+    "633": {
+      "source": "PY:Bori bori",
+      "name": "Bori bori – soupe aux boulettes de maïs",
+      "ingredients": "poulet, bouillon, semoule de maïs, fromage, légumes",
+      "preparation": "Faire mijoter le poulet et les légumes jusqu’à 74 °C à cœur de la viande, ajouter de petites boulettes de maïs et de fromage et cuire complètement."
+    },
+    "634": {
+      "source": "PY:Chipa guasu",
+      "name": "Chipa guasu – gratin de maïs",
+      "ingredients": "maïs frais, lait, fromage, œufs, oignon",
+      "preparation": "Mixer le maïs avec le lait, ajouter l’oignon revenu jusqu’à tendreté, le fromage et les œufs et cuire jusqu’à 71 °C à cœur."
+    },
+    "635": {
+      "source": "AU:Lamingtons",
+      "name": "Lamingtons – gâteaux à la noix de coco",
+      "ingredients": "génoise, cacao, sucre glace, noix de coco râpée",
+      "preparation": "Couper la génoise cuite en cubes, tremper dans le glaçage au cacao et rouler dans la noix de coco râpée."
+    },
+    "636": {
+      "source": "AU:Australian meat pie",
+      "name": "Tourte australienne à la viande",
+      "ingredients": "pâte, bœuf haché, oignon, sauce au jus de viande",
+      "preparation": "Cuire le bœuf haché avec l’oignon et la sauce jusqu’à 71 °C, garnir la pâte et cuire complètement au four."
+    },
+    "637": {
+      "source": "AU:ANZAC biscuits",
+      "name": "Biscuits ANZAC",
+      "ingredients": "flocons d’avoine, farine, noix de coco râpée, sirop doré, beurre",
+      "preparation": "Mélanger les ingrédients secs au beurre fondu et au sirop, former des biscuits et cuire au four."
+    },
+    "638": {
+      "source": "AU:Pumpkin soup",
+      "name": "Soupe de courge",
+      "ingredients": "courge, oignon, bouillon, crème",
+      "preparation": "Faire mijoter la courge et l’oignon dans le bouillon jusqu’à tendreté, mixer, ajouter la crème et bien réchauffer."
+    },
+    "639": {
+      "source": "NZ:Hāngī-inspired oven meal",
+      "name": "Plat au four façon hāngī",
+      "ingredients": "poulet, patate douce, courge, chou",
+      "preparation": "Rôtir le poulet et les légumes dans un plat couvert jusqu’à tendreté des légumes et 74 °C à cœur du poulet. Variante au four."
+    },
+    "640": {
+      "source": "NZ:Pavlova",
+      "name": "Pavlova",
+      "ingredients": "blancs d’œufs, sucre, fécule de maïs, crème, fruits",
+      "preparation": "Utiliser des blancs pasteurisés, monter avec le sucre, cuire la meringue jusqu’à prise, refroidir et garnir de crème fouettée et de fruits lavés."
+    },
+    "641": {
+      "source": "NZ:Afghan biscuits",
+      "name": "Biscuits Afghan",
+      "ingredients": "farine, beurre, cacao, corn flakes, chocolat",
+      "preparation": "Mélanger la pâte aux corn flakes, cuire de petits biscuits au four, refroidir et recouvrir de glaçage au chocolat."
+    },
+    "642": {
+      "source": "NZ:Māori fry bread",
+      "name": "Pain frit māori",
+      "ingredients": "farine, levure boulangère, eau, sel, huile",
+      "preparation": "Laisser lever la pâte, former de petites portions et frire jusqu’à cuisson complète à cœur."
+    },
+    "643": {
+      "source": "FJ:Fish lolo",
+      "name": "Fish lolo – poisson au lait de coco",
+      "ingredients": "poisson, lait de coco, oignon, tomates",
+      "preparation": "Faire mijoter le poisson avec les légumes et le lait de coco jusqu’à 63 °C à cœur."
+    },
+    "644": {
+      "source": "FJ:Fijian chicken curry",
+      "name": "Curry de poulet fidjien",
+      "ingredients": "poulet, pomme de terre, oignon, ail, épices à curry",
+      "preparation": "Faire mijoter le poulet et les pommes de terre avec les épices jusqu’à tendreté des pommes de terre et 74 °C à cœur de la viande."
+    },
+    "645": {
+      "source": "FJ:Vakalolo-inspired coconut pudding",
+      "name": "Pudding de coco façon vakalolo",
+      "ingredients": "farine de manioc alimentaire du commerce, lait de coco, sucre",
+      "preparation": "Utiliser la farine de manioc transformée du commerce et cuire complètement avec le lait de coco et le sucre selon les indications du paquet. Recette adaptée."
+    },
+    "646": {
+      "source": "FJ:Lovo-inspired roasted vegetables",
+      "name": "Légumes rôtis façon lovo",
+      "ingredients": "patate douce, courge, banane plantain, lait de coco",
+      "preparation": "Cuire les légumes pelés avec le lait de coco dans un plat couvert jusqu’à tendreté. Variante au four."
+    },
+    "647": {
+      "source": "WS:Pani popo",
+      "name": "Pani popo – brioches au lait de coco",
+      "ingredients": "farine, levure boulangère, eau, lait de coco, sucre",
+      "preparation": "Former des petits pains avec la pâte levée, verser le lait de coco sucré autour et cuire complètement au four."
+    },
+    "648": {
+      "source": "WS:Fa'alifu fa'i",
+      "name": "Fa’alifu fa’i – plantains au lait de coco",
+      "ingredients": "bananes plantains vertes, lait de coco, oignon",
+      "preparation": "Cuire les bananes pelées jusqu’à tendreté, égoutter et mijoter avec le lait de coco et l’oignon."
+    },
+    "649": {
+      "source": "WS:Koko alaisa",
+      "name": "Koko alaisa – riz au cacao",
+      "ingredients": "riz, cacao, lait de coco, sucre",
+      "preparation": "Cuire le riz jusqu’à tendreté, incorporer le cacao, le lait de coco et le sucre, mijoter jusqu’à consistance crémeuse."
+    },
+    "650": {
+      "source": "WS:Palusami-inspired spinach",
+      "name": "Épinards façon palusami",
+      "ingredients": "épinards, crème de coco, oignon",
+      "preparation": "Cuire les épinards lavés et l’oignon avec la crème de coco dans un plat couvert jusqu’à tendreté. Variante aux épinards."
+    },
+    "651": {
+      "source": "TO:Lu pulu-inspired beef",
+      "name": "Bœuf façon lu pulu",
+      "ingredients": "corned-beef cuit, épinards, lait de coco, oignon",
+      "preparation": "Enfourner le bœuf cuit, les épinards lavés et l’oignon avec le lait de coco jusqu’à ce que l’ensemble soit très chaud. Variante aux épinards."
+    },
+    "652": {
+      "source": "TO:'Otai",
+      "name": "’Otai – boisson à la pastèque",
+      "ingredients": "pastèque, lait de coco, citron vert",
+      "preparation": "Laver l’écorce avant de couper, écraser la chair avec le lait de coco froid et le citron vert, servir immédiatement."
+    },
+    "653": {
+      "source": "TO:Topai",
+      "name": "Topai – boulettes au lait de coco",
+      "ingredients": "farine, eau, levure chimique, lait de coco",
+      "preparation": "Préparer la pâte, cuire complètement de petites boulettes à l’eau et servir avec le lait de coco réchauffé."
+    },
+    "654": {
+      "source": "TO:Faikakai mei",
+      "name": "Faikakai mei – fruit à pain sucré",
+      "ingredients": "fruit à pain comestible, lait de coco, sucre",
+      "preparation": "Peler et épépiner le fruit à pain, cuire jusqu’à tendreté et servir avec la sauce de coco et de sucre doucement cuite."
+    },
+    "655": {
+      "source": "PG:Kaukau with coconut",
+      "name": "Kaukau au lait de coco",
+      "ingredients": "patate douce, lait de coco, sel",
+      "preparation": "Faire mijoter la patate douce pelée dans le lait de coco jusqu’à tendreté."
+    },
+    "656": {
+      "source": "PG:Saksak-inspired dumplings",
+      "name": "Boulettes façon saksak",
+      "ingredients": "fécule de sagou du commerce, banane, lait de coco",
+      "preparation": "Mélanger la banane écrasée à la fécule de sagou, cuire complètement de petites portions à la vapeur et servir avec le lait de coco chaud."
+    },
+    "657": {
+      "source": "PG:Coconut fish stew",
+      "name": "Ragoût de poisson au lait de coco",
+      "ingredients": "poisson, lait de coco, tomates, oignon",
+      "preparation": "Faire mijoter les légumes dans le lait de coco, ajouter le poisson et cuire jusqu’à 63 °C à cœur."
+    },
+    "658": {
+      "source": "PG:Pumpkin and greens",
+      "name": "Courge et légumes verts",
+      "ingredients": "courge, épinards, lait de coco",
+      "preparation": "Faire mijoter la courge jusqu’à tendreté, ajouter les épinards lavés et le lait de coco, cuire complètement."
+    },
+    "659": {
+      "source": "VU:Tuluk-inspired parcels",
+      "name": "Papillotes façon tuluk",
+      "ingredients": "farine de manioc alimentaire du commerce, bœuf haché, oignon, lait de coco",
+      "preparation": "Préparer la pâte de manioc selon les indications du paquet, garnir de bœuf cuit et d’oignon, cuire à la vapeur jusqu’à cuisson de la pâte et 74 °C au centre."
+    },
+    "660": {
+      "source": "VU:Simboro-inspired rolls",
+      "name": "Rouleaux façon simboro",
+      "ingredients": "patate douce, feuilles de chou, lait de coco",
+      "preparation": "Envelopper la patate douce râpée dans les feuilles de chou blanchies et mijoter dans le lait de coco jusqu’à tendreté."
+    },
+    "661": {
+      "source": "VU:Island fish parcels",
+      "name": "Papillotes de poisson des îles",
+      "ingredients": "poisson, lait de coco, citron vert, feuilles de bananier adaptées au contact alimentaire",
+      "preparation": "Envelopper le poisson et le lait de coco dans les feuilles nettoyées, cuire à la vapeur jusqu’à 63 °C à cœur et ajouter le citron vert."
+    },
+    "662": {
+      "source": "VU:Breadfruit with coconut",
+      "name": "Fruit à pain au lait de coco",
+      "ingredients": "fruit à pain comestible, lait de coco, sel",
+      "preparation": "Peler et épépiner le fruit à pain, cuire jusqu’à tendreté, ajouter le lait de coco et réchauffer."
+    },
+    "663": {
+      "source": "SB:Coconut sweet potato mash",
+      "name": "Purée de patates douces à la noix de coco",
+      "ingredients": "patate douce, crème de coco, sel",
+      "preparation": "Cuire la patate douce pelée, écraser avec la crème de coco et bien réchauffer."
+    },
+    "664": {
+      "source": "SB:Baked plantains",
+      "name": "Plantains au four",
+      "ingredients": "bananes plantains mûres, lait de coco",
+      "preparation": "Peler et couper les plantains en tranches, cuire avec le lait de coco au four jusqu’à tendreté."
+    },
+    "665": {
+      "source": "SB:Tuna and pumpkin soup",
+      "name": "Soupe de thon et de courge",
+      "ingredients": "thon, courge, oignon, lait de coco",
+      "preparation": "Faire mijoter la courge et l’oignon jusqu’à tendreté, ajouter le thon et le lait de coco, cuire le poisson jusqu’à 63 °C à cœur."
+    },
+    "666": {
+      "source": "SB:Island greens with coconut",
+      "name": "Légumes verts des îles au lait de coco",
+      "ingredients": "épinards, oignon, lait de coco",
+      "preparation": "Faire mijoter les épinards lavés et l’oignon dans le lait de coco jusqu’à tendreté."
+    },
+    "667": {
+      "source": "BN:Nasi katok",
+      "name": "Nasi katok – riz au poulet",
+      "ingredients": "riz, poulet, piment, oignon",
+      "preparation": "Cuire le riz, frire ou rôtir le poulet jusqu’à 74 °C à cœur et servir avec une sauce cuite au piment et à l’oignon."
+    },
+    "668": {
+      "source": "BN:Kelupis",
+      "name": "Kelupis – riz gluant en papillote",
+      "ingredients": "riz gluant, lait de coco, feuilles de bananier adaptées au contact alimentaire",
+      "preparation": "Envelopper le riz trempé et le lait de coco dans les feuilles nettoyées, cuire à la vapeur jusqu’à tendreté."
+    },
+    "669": {
+      "source": "BN:Pulut panggang",
+      "name": "Pulut panggang – riz gluant grillé",
+      "ingredients": "riz gluant, crevettes cuites, noix de coco, feuilles de bananier",
+      "preparation": "Garnir le riz gluant cuit de crevettes cuites et de noix de coco, envelopper dans des feuilles nettoyées adaptées au contact alimentaire et griller jusqu’à ce que tout soit très chaud."
+    },
+    "670": {
+      "source": "BN:Kuih cincin",
+      "name": "Kuih cincin – anneaux frits",
+      "ingredients": "farine de riz, sucre de palme, eau, huile",
+      "preparation": "Mélanger la farine et le sucre dissous, former de petits anneaux et frire jusqu’à cuisson complète."
+    },
+    "671": {
+      "source": "TL:Ikan sabuko-inspired fish",
+      "name": "Poisson façon ikan sabuko",
+      "ingredients": "poisson, tamarin, piment, ail",
+      "preparation": "Assaisonner le poisson avec le tamarin et les épices, griller jusqu’à 63 °C à cœur."
+    },
+    "672": {
+      "source": "TL:Feijoada",
+      "name": "Feijoada – ragoût de haricots",
+      "ingredients": "haricots cuits, porc, tomates, oignon",
+      "preparation": "Faire mijoter le porc avec les légumes jusqu’à tendreté et cuisson sûre, ajouter les haricots et bien réchauffer."
+    },
+    "673": {
+      "source": "TL:Bibinka-inspired coconut cake",
+      "name": "Gâteau de coco façon bibinka",
+      "ingredients": "farine de riz, lait de coco, œuf, sucre",
+      "preparation": "Fouetter la pâte et cuire au four jusqu’à prise complète et 71 °C au centre."
+    },
+    "674": {
+      "source": "TL:Corn and pumpkin soup",
+      "name": "Soupe de maïs et de courge",
+      "ingredients": "maïs, courge, oignon, bouillon",
+      "preparation": "Faire mijoter les légumes dans le bouillon jusqu’à tendreté."
+    },
+    "675": {
+      "source": "BT:Kewa datshi",
+      "name": "Kewa datshi – pommes de terre au fromage",
+      "ingredients": "pommes de terre, fromage, piment, beurre",
+      "preparation": "Faire mijoter les pommes de terre en tranches avec le piment jusqu’à tendreté, ajouter le fromage pasteurisé et laisser fondre."
+    },
+    "676": {
+      "source": "BT:Shamu datshi",
+      "name": "Shamu datshi – champignons au fromage",
+      "ingredients": "champignons cultivés, fromage, piment, oignon",
+      "preparation": "Cuire complètement les champignons avec l’oignon et le piment, ajouter le fromage et laisser fondre."
+    },
+    "677": {
+      "source": "BT:Jasha maru",
+      "name": "Jasha maru – poulet épicé",
+      "ingredients": "poulet, gingembre, tomates, ail, piment",
+      "preparation": "Faire mijoter le poulet en dés avec les légumes et les épices jusqu’à 74 °C à cœur."
+    },
+    "678": {
+      "source": "BT:Hoentay-inspired dumplings",
+      "name": "Raviolis façon hoentay",
+      "ingredients": "farine de sarrasin, feuilles de navet, fromage, oignon",
+      "preparation": "Garnir la pâte de sarrasin de légumes-feuilles comestibles cuits et de fromage, cuire complètement à la vapeur."
+    },
+    "679": {
+      "source": "MV:Garudhiya",
+      "name": "Garudhiya – bouillon de thon",
+      "ingredients": "thon, eau, sel, citron vert, oignon",
+      "preparation": "Faire mijoter le thon jusqu’à 63 °C à cœur, servir le bouillon avec le citron vert et l’oignon."
+    },
+    "680": {
+      "source": "MV:Mas riha",
+      "name": "Mas riha – curry de thon",
+      "ingredients": "thon, lait de coco, épices à curry, oignon",
+      "preparation": "Faire mijoter l’oignon et les épices dans le lait de coco, ajouter le thon et cuire jusqu’à 63 °C."
+    },
+    "681": {
+      "source": "MV:Bajiya",
+      "name": "Bajiya – chaussons au thon",
+      "ingredients": "pâte, thon cuit, oignon, épices à curry",
+      "preparation": "Garnir la pâte de thon cuit et d’oignon, fermer et frire jusqu’à cuisson complète."
+    },
+    "682": {
+      "source": "MV:Saagu bondibai",
+      "name": "Saagu bondibai – dessert de sagou",
+      "ingredients": "sagou alimentaire, lait de coco, sucre, cardamome",
+      "preparation": "Cuire le sagou selon les indications jusqu’à transparence, ajouter le lait de coco et les épices, mijoter jusqu’à épaississement."
+    },
+    "683": {
+      "source": "AF:Kabuli palaw",
+      "name": "Kabuli palaw – pilaf afghan",
+      "ingredients": "riz, agneau, carottes, raisins secs, cumin",
+      "preparation": "Faire mijoter l’agneau jusqu’à tendreté, cuire le riz dans le bouillon, garnir de carottes et de raisins revenus."
+    },
+    "684": {
+      "source": "AF:Bolani",
+      "name": "Bolani – galettes farcies",
+      "ingredients": "farine, eau, pomme de terre, oignons nouveaux",
+      "preparation": "Garnir la pâte fine de pommes de terre cuites et écrasées et d’oignons nouveaux, plier et cuire à la poêle."
+    },
+    "685": {
+      "source": "AF:Ashak",
+      "name": "Ashak – raviolis aux poireaux",
+      "ingredients": "pâte à raviolis, poireau, yaourt, bœuf haché",
+      "preparation": "Cuire à l’eau les raviolis farcis de poireau et servir avec du yaourt et une sauce au bœuf cuite jusqu’à 71 °C."
+    },
+    "686": {
+      "source": "AF:Firni",
+      "name": "Firni – crème de riz",
+      "ingredients": "lait, farine de riz, sucre, cardamome",
+      "preparation": "Incorporer la farine de riz au lait, mijoter jusqu’à épaississement et cuisson complète, refroidir rapidement."
+    },
+    "687": {
+      "source": "TM:Palaw",
+      "name": "Palaw – pilaf turkmène",
+      "ingredients": "riz, agneau, carotte, oignon",
+      "preparation": "Faire mijoter l’agneau et les légumes jusqu’à tendreté, ajouter le riz et l’eau, cuire jusqu’à tendreté."
+    },
+    "688": {
+      "source": "TM:Ichlekli",
+      "name": "Ichlekli – tourte à l’agneau",
+      "ingredients": "farine, agneau haché, oignon, eau",
+      "preparation": "Enfermer la viande assaisonnée dans une pâte fine et enfourner jusqu’à 71 °C au centre."
+    },
+    "689": {
+      "source": "TM:Gutap with greens",
+      "name": "Gutap aux légumes verts",
+      "ingredients": "farine, eau, épinards, oignon",
+      "preparation": "Garnir la pâte fine d’épinards et d’oignon cuits, plier et cuire à la poêle."
+    },
+    "690": {
+      "source": "TM:Pishme",
+      "name": "Pishme – beignets turkmènes",
+      "ingredients": "farine, levure boulangère, lait, huile",
+      "preparation": "Laisser lever la pâte, découper de petites portions et frire jusqu’à cuisson complète à cœur."
+    },
+    "691": {
+      "source": "KP:Onban-inspired rice soup",
+      "name": "Soupe de riz façon onban",
+      "ingredients": "riz, poulet, champignons, bouillon",
+      "preparation": "Cuire le poulet dans le bouillon jusqu’à 74 °C, ajouter les champignons cuits et servir sur le riz."
+    },
+    "692": {
+      "source": "KP:Nokdujeon",
+      "name": "Nokdujeon – galettes de haricots mungo",
+      "ingredients": "haricots mungo, oignon, kimchi, huile",
+      "preparation": "Faire tremper les haricots mungo au réfrigérateur, broyer, mélanger aux légumes et cuire complètement les galettes à la poêle."
+    },
+    "693": {
+      "source": "KP:Dubu bap-inspired tofu rice",
+      "name": "Tofu au riz façon dubu bap",
+      "ingredients": "tofu ferme, riz, piment, oignons nouveaux",
+      "preparation": "Faire revenir les poches de tofu jusqu’à ce qu’elles soient bien chaudes, garnir de riz fraîchement cuit, assaisonner de piment et d’oignons nouveaux."
+    },
+    "694": {
+      "source": "KP:Songpyeon-inspired rice cakes",
+      "name": "Gâteaux de riz façon songpyeon",
+      "ingredients": "farine de riz, eau, sésame, sucre",
+      "preparation": "Garnir la pâte de riz de sésame et de sucre, fermer et cuire complètement à la vapeur."
+    },
+    "695": {
+      "source": "BY:Machanka",
+      "name": "Machanka – porc en sauce",
+      "ingredients": "porc, oignon, farine, crème aigre",
+      "preparation": "Faire mijoter le porc jusqu’à tendreté et cuisson sûre, lier la sauce avec la farine et la crème aigre, bien cuire."
+    },
+    "696": {
+      "source": "BY:Kartofelnaya babka",
+      "name": "Kartofelnaya babka – gratin de pommes de terre",
+      "ingredients": "pomme de terre, oignon, œuf, lard cuit",
+      "preparation": "Mélanger les pommes de terre râpées avec l’oignon, l’œuf et le lard, enfourner jusqu’à tendreté des pommes de terre et 71 °C au centre."
+    },
+    "697": {
+      "source": "BY:Kolduny",
+      "name": "Kolduny – galettes farcies au porc",
+      "ingredients": "pommes de terre, porc haché, oignon, fécule",
+      "preparation": "Enfermer le porc haché assaisonné dans la préparation de pommes de terre râpées et cuire doucement à la poêle jusqu’à 71 °C au centre."
+    },
+    "698": {
+      "source": "BY:Krambambula-inspired spiced tea",
+      "name": "Thé épicé façon krambambula",
+      "ingredients": "thé, miel, cannelle, clous de girofle",
+      "preparation": "Infuser le thé avec les épices, filtrer et ajouter le miel. Variante sans alcool."
+    },
+    "699": {
+      "source": "RU:Shchi",
+      "name": "Chtchi – soupe au chou",
+      "ingredients": "chou, pomme de terre, carotte, oignon, bouillon",
+      "preparation": "Faire mijoter les légumes coupés dans le bouillon jusqu’à tendreté."
     }
   }
 };
