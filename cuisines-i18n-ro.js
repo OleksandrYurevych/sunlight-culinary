@@ -1,4 +1,4 @@
-/* Partial translation: 100/1000. Not enabled until complete. */
+/* Partial translation: 200/1000. Not enabled until complete. */
 window.SUNLIGHT_CUISINES_RO={
   "labels": [
     "Bucătăriile lumii",
@@ -612,6 +612,606 @@ window.SUNLIGHT_CUISINES_RO={
       "name": "Tocană în stil romazava",
       "ingredients": "vită, verdețuri comestibile, roșii, ghimbir",
       "preparation": "Fierbe vita cu roșii și ghimbir până se înmoaie; adaugă verdețurile comestibile spălate și gătește complet."
+    },
+    "100": {
+      "source": "US:Cornbread",
+      "name": "Pâine de porumb",
+      "ingredients": "mălai, făină, lapte, ou, praf de copt",
+      "preparation": "Combină ingredientele uscate și umede, coace la 200°C până se încheagă centrul."
+    },
+    "101": {
+      "source": "CA:Poutine",
+      "name": "Poutine",
+      "ingredients": "cartofi, caș de brânză, sos de carne",
+      "preparation": "Coace sau prăjește cartofii tăiați bastonașe, adaugă caș pasteurizat și sos fierbinte."
+    },
+    "102": {
+      "source": "CU:Moros y cristianos",
+      "name": "Moros y cristianos",
+      "ingredients": "orez, fasole neagră fiartă, ceapă, chimion",
+      "preparation": "Călește ceapa și chimionul, adaugă orezul, fasolea fiartă și apă, fierbe până se înmoaie orezul."
+    },
+    "103": {
+      "source": "JM:Rice and peas",
+      "name": "Orez cu fasole",
+      "ingredients": "orez, fasole roșie fiartă, lapte de cocos, cimbru",
+      "preparation": "Fierbe orezul cu fasolea fiartă, laptele de cocos și cimbrul până se înmoaie."
+    },
+    "104": {
+      "source": "DO:Mangú",
+      "name": "Mangú",
+      "ingredients": "banane plantain verzi, ceapă, ulei, oțet",
+      "preparation": "Fierbe plantainul curățat, zdrobește cu puțină apă de la fiert, adaugă ceapă călită și oțet."
+    },
+    "105": {
+      "source": "CR:Gallo pinto",
+      "name": "Gallo pinto",
+      "ingredients": "orez fiert, fasole fiartă, ceapă, coriandru",
+      "preparation": "Călește ceapa, adaugă orezul proaspăt fiert sau răcit în siguranță și fasolea, încălzește bine și adaugă coriandru."
+    },
+    "106": {
+      "source": "CL:Porotos granados",
+      "name": "Porotos granados",
+      "ingredients": "fasole fiartă, porumb, dovleac, busuioc",
+      "preparation": "Fierbe dovleacul și porumbul până se înmoaie, adaugă fasolea fiartă și busuiocul, încălzește bine."
+    },
+    "107": {
+      "source": "EC:Llapingachos",
+      "name": "Llapingachos",
+      "ingredients": "cartofi, brânză, ceapă, ulei de annatto",
+      "preparation": "Zdrobește cartofii fierți cu ceapa gătită, formează turte umplute cu brânză și gătește pe plită până sunt fierbinți în interior."
+    },
+    "108": {
+      "source": "BO:Sopa de maní",
+      "name": "Supă de arahide",
+      "ingredients": "arahide măcinate, cartofi, morcov, vită, supă",
+      "preparation": "Fierbe vita și legumele în supă, adaugă arahidele și gătește bine toate ingredientele."
+    },
+    "109": {
+      "source": "PY:Sopa paraguaya",
+      "name": "Sopa paraguaya",
+      "ingredients": "mălai, brânză, lapte, ouă, ceapă",
+      "preparation": "Amestecă ceapa călită cu mălaiul, brânza, laptele și ouăle; coace la 180°C până se încheagă."
+    },
+    "110": {
+      "source": "AU:Damper",
+      "name": "Damper",
+      "ingredients": "făină, praf de copt, lapte, unt",
+      "preparation": "Freacă untul cu făina și praful de copt, adaugă lapte, formează o pâine și coace la 200°C până se gătește în interior."
+    },
+    "111": {
+      "source": "NZ:Kūmara mash",
+      "name": "Piure de cartofi dulci",
+      "ingredients": "cartofi dulci, unt, lapte",
+      "preparation": "Curăță și fierbe cartofii dulci până se înmoaie, scurge și zdrobește cu unt și lapte cald."
+    },
+    "112": {
+      "source": "FJ:Rourou-style spinach",
+      "name": "Spanac în stil rourou",
+      "ingredients": "spanac, lapte de cocos, ceapă, usturoi",
+      "preparation": "Spală spanacul și fierbe-l cu ceapa călită, usturoiul și laptele de cocos. Această adaptare folosește spanac în loc de frunze de taro."
+    },
+    "113": {
+      "source": "WS:Sapasui",
+      "name": "Sapasui",
+      "ingredients": "tăiței de sticlă, pui, sos de soia, ceapă, usturoi",
+      "preparation": "Gătește puiul cu ceapă și usturoi până atinge 74°C în interior, adaugă tăițeii preparați și sosul de soia, încălzește bine."
+    },
+    "114": {
+      "source": "TO:Faikakai topai",
+      "name": "Faikakai topai",
+      "ingredients": "făină, apă, lapte de cocos, zahăr",
+      "preparation": "Amestecă făina și apa în aluat, fierbe găluște mici până sunt gătite în interior, servește cu sos de caramel cu cocos gătit la foc mic."
+    },
+    "115": {
+      "source": "PG:Mumu-inspired baked vegetables",
+      "name": "Legume coapte în stil mumu",
+      "ingredients": "cartofi dulci, dovleac, banane pentru gătit, lapte de cocos",
+      "preparation": "Pune legumele curățate cu laptele de cocos într-un vas acoperit și coace până se înmoaie. Adaptare la cuptor."
+    },
+    "116": {
+      "source": "VU:Laplap-inspired baked yam",
+      "name": "Ignamă coaptă în stil laplap",
+      "ingredients": "ignamă comestibilă, lapte de cocos, sare",
+      "preparation": "Rade ignama curățată, combină cu lapte de cocos, coace acoperit până este complet gătită. Adaptare simplificată la cuptor."
+    },
+    "117": {
+      "source": "SB:Fish with coconut milk",
+      "name": "Pește cu lapte de cocos",
+      "ingredients": "pește, lapte de cocos, ceapă, limetă",
+      "preparation": "Fierbe peștele cu lapte de cocos și ceapă până atinge 63°C în interior, adaugă limetă."
+    },
+    "118": {
+      "source": "BN:Ambuyat",
+      "name": "Ambuyat",
+      "ingredients": "amidon de sago alimentar, apă, sos pentru înmuiat",
+      "preparation": "Prepară amidonul cu apă conform ambalajului până se gelatinizează și este gătit; servește cu sos."
+    },
+    "119": {
+      "source": "TL:Batar daan",
+      "name": "Batar daan",
+      "ingredients": "porumb, dovleac, fasole mung fiartă, ceapă",
+      "preparation": "Fierbe porumbul și dovleacul cu ceapă până se înmoaie, adaugă fasolea mung fiartă și încălzește bine."
+    },
+    "120": {
+      "source": "BT:Ema datshi",
+      "name": "Ema datshi",
+      "ingredients": "ardei iuți, brânză pasteurizată, ceapă, unt",
+      "preparation": "Fierbe ardeii feliați și ceapa cu puțină apă, încorporează brânza și untul până se topesc."
+    },
+    "121": {
+      "source": "MV:Mas huni",
+      "name": "Mas huni",
+      "ingredients": "ton conservat, cocos ras, ceapă, limetă",
+      "preparation": "Scurge tonul, amestecă-l cu cocos, ceapă tocată și limetă; servește proaspăt cu lipie."
+    },
+    "122": {
+      "source": "AF:Borani banjan",
+      "name": "Borani banjan",
+      "ingredients": "vinete, roșii, usturoi, iaurt, ulei",
+      "preparation": "Coace sau prăjește vinetele până se înmoaie, fierbe cu roșii, servește cu iaurt pasteurizat cu usturoi."
+    },
+    "123": {
+      "source": "TM:Dogroma-inspired bread and lamb soup",
+      "name": "Supă cu pâine și miel în stil dogroma",
+      "ingredients": "miel, lipie, ceapă, supă",
+      "preparation": "Fierbe mielul până este fraged și gătit în siguranță, desfă carnea, combină lipia ruptă și ceapa cu supă fierbinte."
+    },
+    "124": {
+      "source": "KP:Pyongyang-style cold noodles",
+      "name": "Tăiței reci în stil Phenian",
+      "ingredients": "tăiței de hrișcă, vită gătită, castravete, supă răcită",
+      "preparation": "Fierbe tăițeii, clătește cu apă potabilă rece, adaugă supă răcită corespunzător și vită gătită, servește imediat."
+    },
+    "125": {
+      "source": "BY:Draniki",
+      "name": "Clătite de cartofi draniki",
+      "ingredients": "cartofi, ceapă, ou, făină, ulei",
+      "preparation": "Amestecă cartofii rași cu ceapă, ou și făină; prăjește clătite subțiri până sunt complet gătite."
+    },
+    "126": {
+      "source": "RU:Buckwheat kasha",
+      "name": "Terci de hrișcă",
+      "ingredients": "boabe de hrișcă, apă, unt",
+      "preparation": "Clătește hrișca, fierbe în apă conform ambalajului până se înmoaie, adaugă unt dacă dorești."
+    },
+    "127": {
+      "source": "AD:Trinxat",
+      "name": "Trinxat",
+      "ingredients": "cartofi, varză, usturoi, bacon",
+      "preparation": "Fierbe cartofii și varza, zdrobește împreună, prăjește cu usturoi și bacon complet gătit până se rumenește."
+    },
+    "128": {
+      "source": "MC:Barbagiuan",
+      "name": "Barbagiuan",
+      "ingredients": "aluat de patiserie, mangold, ricotta, ceapă",
+      "preparation": "Gătește mangoldul tocat și ceapa, amestecă cu ricotta, umple mici buzunare de aluat și prăjește până se gătește aluatul."
+    },
+    "129": {
+      "source": "SM:Piadina",
+      "name": "Piadina",
+      "ingredients": "făină, apă, ulei de măsline, sare",
+      "preparation": "Frământă un aluat moale, lasă-l să se odihnească, întinde foi rotunde subțiri și gătește în tigaie fierbinte pe ambele părți."
+    },
+    "130": {
+      "source": "LI:Käsknöpfle",
+      "name": "Käsknöpfle",
+      "ingredients": "făină, ouă, apă, brânză, ceapă",
+      "preparation": "Presează aluatul gros cu ou printr-un dispozitiv pentru spaetzle în apă clocotită; fierbe complet, scurge și amestecă cu brânză și ceapă prăjită."
+    },
+    "131": {
+      "source": "VA:Roman-style cacio e pepe",
+      "name": "Cacio e pepe în stil roman",
+      "ingredients": "paste, brânză pecorino, piper negru",
+      "preparation": "Fierbe pastele, amestecă după ce iei de pe foc cu brânză rasă fin, piper și puțină apă de la paste. Preparat regional roman, nu o tradiție distinctă a Vaticanului."
+    },
+    "132": {
+      "source": "UY:Tortas fritas",
+      "name": "Tortas fritas",
+      "ingredients": "făină, apă, sare, praf de copt, ulei",
+      "preparation": "Frământă aluatul, formează discuri subțiri și prăjește în ulei până sunt aurii și complet gătite."
+    },
+    "133": {
+      "source": "VE:Cachapas",
+      "name": "Cachapas",
+      "ingredients": "porumb dulce, lapte, făină de porumb, brânză",
+      "preparation": "Mixează porumbul cu lapte și făină, gătește clătite groase în tigaie până sunt gata, împăturește cu brânză în interior."
+    },
+    "134": {
+      "source": "GY:Cook-up rice",
+      "name": "Orez cook-up",
+      "ingredients": "orez, fasole cu ochi negru fiartă, lapte de cocos, ceapă, cimbru",
+      "preparation": "Fierbe orezul cu lapte de cocos, ceapă, cimbru și fasole fiartă până se înmoaie."
+    },
+    "135": {
+      "source": "SR:Nasi goreng",
+      "name": "Nasi goreng",
+      "ingredients": "orez fiert, sos de soia, ceapă, usturoi, ou",
+      "preparation": "Prăjește ceapa și usturoiul, gătește complet oul, adaugă orez proaspăt fiert sau răcit în siguranță și sos de soia, încălzește bine."
+    },
+    "136": {
+      "source": "PA:Sancocho",
+      "name": "Sancocho",
+      "ingredients": "pui, ignamă comestibilă, ceapă, culantro, supă",
+      "preparation": "Fierbe puiul și ignama curățată cu ceapă și verdețuri până ignama se înmoaie și puiul atinge 74°C."
+    },
+    "137": {
+      "source": "NI:Güirilas",
+      "name": "Güirilas",
+      "ingredients": "porumb dulce proaspăt, sare, brânză",
+      "preparation": "Macina porumbul într-un aluat gros, formează clătite și gătește-le în tigaie până sunt complet făcute; servește cu brânză."
+    },
+    "138": {
+      "source": "HN:Baleadas",
+      "name": "Baleadas",
+      "ingredients": "tortilla de făină, fasole fiartă, brânză, smântână",
+      "preparation": "Încălzește tortilla și fasolea fiartă zdrobită, umple cu fasole, brânză și smântână pasteurizată, împăturește și servește."
+    },
+    "139": {
+      "source": "SV:Pupusas",
+      "name": "Pupusas",
+      "ingredients": "masa harina, apă, brânză, fasole fiartă",
+      "preparation": "Amestecă masa cu apă, formează discuri umplute cu brânză sau fasole fiartă, gătește pe plită până aluatul este complet făcut."
+    },
+    "140": {
+      "source": "GT:Rellenitos de plátano",
+      "name": "Rellenitos de plátano",
+      "ingredients": "plantain copt, fasole neagră fiartă, zahăr, ulei",
+      "preparation": "Fierbe plantainul curățat, zdrobește, umple cu fasole fiartă zdrobită, modelează și prăjește până devine auriu."
+    },
+    "141": {
+      "source": "BZ:Rice and beans",
+      "name": "Orez cu fasole",
+      "ingredients": "orez, fasole roșie fiartă, lapte de cocos, ceapă, cimbru",
+      "preparation": "Fierbe orezul cu fasolea fiartă, laptele de cocos și condimentele până se înmoaie."
+    },
+    "142": {
+      "source": "HT:Soup joumou",
+      "name": "Supă joumou",
+      "ingredients": "dovleac, vită, morcov, varză, cartof, paste",
+      "preparation": "Fierbe vita până se înmoaie, adaugă piureul de dovleac și legumele, gătește pastele în supă până sunt gata."
+    },
+    "143": {
+      "source": "BS:Peas and rice",
+      "name": "Orez cu mazăre de porumbel",
+      "ingredients": "orez, mazăre de porumbel fiartă, roșii, ceapă, cimbru",
+      "preparation": "Călește ceapa și roșiile, adaugă orezul, mazărea fiartă, cimbrul și apa; fierbe până orezul se înmoaie."
+    },
+    "144": {
+      "source": "BB:Cou-cou",
+      "name": "Cou-cou",
+      "ingredients": "mălai, bame, apă, unt",
+      "preparation": "Fierbe bamele feliate, încorporează treptat mălaiul și gătește până devine omogen și complet gătit."
+    },
+    "145": {
+      "source": "TT:Doubles-inspired chickpea flatbread",
+      "name": "Lipie cu năut în stil doubles",
+      "ingredients": "făină, drojdie, turmeric, năut fiert, pudră de curry",
+      "preparation": "Prepară lipii mici dospite și prăjește până sunt gătite; fierbe năutul cu curry și servește între lipii."
+    },
+    "146": {
+      "source": "GD:Oil down-inspired vegetable stew",
+      "name": "Tocană de legume în stil oil down",
+      "ingredients": "fruct de arbore de pâine, dovleac, lapte de cocos, turmeric, verdețuri",
+      "preparation": "Fierbe fructul de arbore de pâine comestibil și dovleacul curățate cu lapte de cocos și turmeric, adaugă verdețuri spălate și gătește până se înmoaie. Adaptare fără carne."
+    },
+    "147": {
+      "source": "LC:Green fig and saltfish",
+      "name": "Banane verzi și cod sărat",
+      "ingredients": "banane verzi pentru gătit, cod sărat, ceapă, roșii",
+      "preparation": "Desărează peștele la frigider conform ambalajului, gătește bine și desfă-l; servește cu banane curățate fierte și legume călite."
+    },
+    "148": {
+      "source": "VC:Roasted breadfruit and fish",
+      "name": "Fruct de arbore de pâine copt cu pește",
+      "ingredients": "fruct de arbore de pâine comestibil, pește, limetă, ulei",
+      "preparation": "Coace fructul de arbore de pâine pregătit până se înmoaie; gătește peștele la 63°C în interior și servește cu limetă."
+    },
+    "149": {
+      "source": "AG:Fungee",
+      "name": "Fungee",
+      "ingredients": "mălai, bame, apă",
+      "preparation": "Fierbe bamele feliate, încorporează treptat mălaiul și gătește până se îngroașă și este complet făcut."
+    },
+    "150": {
+      "source": "DM:Callaloo-style soup",
+      "name": "Supă în stil callaloo",
+      "ingredients": "spanac, lapte de cocos, ceapă, bame",
+      "preparation": "Fierbe spanacul spălat, ceapa și bamele cu lapte de cocos până se înmoaie; mixează dacă dorești. Adaptare cu spanac."
+    },
+    "151": {
+      "source": "KN:Coconut dumplings",
+      "name": "Găluște cu cocos",
+      "ingredients": "făină, cocos ras, apă, sare",
+      "preparation": "Amestecă ingredientele într-un aluat ferm, formează găluște mici și fierbe până sunt complet gătite."
+    },
+    "152": {
+      "source": "CM:Ndolé-inspired greens",
+      "name": "Verdețuri în stil ndolé",
+      "ingredients": "spanac, arahide măcinate, ceapă, creveți gătiți",
+      "preparation": "Fierbe verdețurile spălate cu ceapă și arahide până sunt complet gătite, adaugă creveții gătiți și încălzește bine. Adaptare cu spanac."
+    },
+    "153": {
+      "source": "CI:Alloco",
+      "name": "Alloco",
+      "ingredients": "plantain copt, ulei, sare",
+      "preparation": "Curăță și feliază plantainul copt, prăjește în ulei până devine auriu și moale, scurge și asezonează."
+    },
+    "154": {
+      "source": "BJ:Amiwo",
+      "name": "Amiwo",
+      "ingredients": "făină de porumb, roșii, ceapă, ulei, supă",
+      "preparation": "Gătește roșiile și ceapa în ulei, adaugă supă și încorporează treptat făina; gătește bine până se îngroașă."
+    },
+    "155": {
+      "source": "TG:Djenkoume",
+      "name": "Djenkoume",
+      "ingredients": "făină de porumb, roșii, ceapă, supă, ulei",
+      "preparation": "Fierbe roșiile și ceapa cu supă, încorporează făina cu telul și gătește până devine fermă și este gata."
+    },
+    "156": {
+      "source": "BF:Riz gras",
+      "name": "Riz gras",
+      "ingredients": "orez, roșii, ceapă, ardei, pui",
+      "preparation": "Gătește puiul cu legumele la 74°C în interior, adaugă orez și supă, fierbe până orezul se înmoaie."
+    },
+    "157": {
+      "source": "ML:Tiguadege na",
+      "name": "Tiguadege na",
+      "ingredients": "vită, pastă de arahide, roșii, ceapă, morcov",
+      "preparation": "Fierbe vita cu roșii și legume, încorporează pasta de arahide și gătește până carnea devine fragedă."
+    },
+    "158": {
+      "source": "NE:Dambou",
+      "name": "Dambou",
+      "ingredients": "cușcuș de mei, frunze de moringa, ceapă, ulei",
+      "preparation": "Prepară cușcușul conform instrucțiunilor, gătește bine frunzele de moringa de calitate alimentară și ceapa, amestecă și servește."
+    },
+    "159": {
+      "source": "TD:Daraba",
+      "name": "Daraba",
+      "ingredients": "bame, verdețuri, cartof dulce, roșii, pastă de arahide",
+      "preparation": "Fierbe legumele pregătite până se înmoaie, încorporează pasta de arahide și încălzește bine."
+    },
+    "160": {
+      "source": "GN:Poulet yassa",
+      "name": "Pui yassa",
+      "ingredients": "pui, ceapă, lămâie, muștar, ulei",
+      "preparation": "Marinează puiul la frigider cu lămâie și muștar, gătește cu ceapă până atinge 74°C în interior."
+    },
+    "161": {
+      "source": "SL:Groundnut stew",
+      "name": "Tocană cu arahide",
+      "ingredients": "pastă de arahide, pui, roșii, ceapă, ardei",
+      "preparation": "Fierbe puiul cu legume și pastă de arahide, asigurându-te că puiul atinge 74°C în interior."
+    },
+    "162": {
+      "source": "LR:Palava sauce-inspired greens",
+      "name": "Verdețuri în stil sos palava",
+      "ingredients": "spanac, ceapă, roșii, ulei de palmier, pește gătit",
+      "preparation": "Fierbe ceapa, roșiile și spanacul spălat până se înmoaie, adaugă peștele gătit și încălzește bine. Adaptare simplificată."
+    },
+    "163": {
+      "source": "GM:Domoda",
+      "name": "Domoda",
+      "ingredients": "pastă de arahide, dovleac, roșii, ceapă, pui",
+      "preparation": "Fierbe dovleacul, roșiile, ceapa și puiul cu pastă de arahide până legumele se înmoaie și puiul atinge 74°C."
+    },
+    "164": {
+      "source": "GW:Caldo de mancarra",
+      "name": "Caldo de mancarra",
+      "ingredients": "pastă de arahide măcinate, pui, ceapă, roșii, orez",
+      "preparation": "Fierbe puiul cu ceapă, roșii și pastă de arahide până atinge 74°C în interior; servește peste orez fiert."
+    },
+    "165": {
+      "source": "CV:Cachupa",
+      "name": "Cachupa",
+      "ingredients": "porumb hominy, fasole fiartă, cartof dulce, ceapă, pește",
+      "preparation": "Fierbe porumbul pregătit până se înmoaie, adaugă fasolea și legumele, apoi gătește peștele la 63°C în interior."
+    },
+    "166": {
+      "source": "MR:Fish and rice",
+      "name": "Pește cu orez",
+      "ingredients": "pește, orez, roșii, morcov, ceapă",
+      "preparation": "Fierbe orezul și legumele în supă până se înmoaie; gătește peștele separat la 63°C și servește împreună."
+    },
+    "167": {
+      "source": "RW:Isombe-inspired greens",
+      "name": "Verdețuri în stil isombe",
+      "ingredients": "spanac, pastă de arahide, ceapă, usturoi",
+      "preparation": "Gătește spanacul spălat cu ceapă și usturoi, adaugă pasta de arahide și fierbe la foc mic. Adaptare fără frunze de manioc."
+    },
+    "168": {
+      "source": "BI:Ibiharage",
+      "name": "Ibiharage",
+      "ingredients": "fasole roșie fiartă, ceapă, usturoi, roșii, ulei",
+      "preparation": "Călește ceapa și usturoiul, adaugă roșiile și fasolea complet fiartă, gătește până se combină aromele."
+    },
+    "169": {
+      "source": "MW:Nsima",
+      "name": "Nsima",
+      "ingredients": "mălai, apă",
+      "preparation": "Încorporează treptat mălaiul în apă fierbinte și gătește amestecând până se îngroașă și este complet făcut."
+    },
+    "170": {
+      "source": "AO:Funje",
+      "name": "Funje",
+      "ingredients": "făină comestibilă de manioc procesată comercial, apă",
+      "preparation": "Folosește făină comestibilă de manioc procesată comercial; fierbe în apă conform ambalajului până se îngroașă."
+    },
+    "171": {
+      "source": "MZ:Matapa-inspired spinach",
+      "name": "Spanac în stil matapa",
+      "ingredients": "spanac, lapte de cocos, arahide, usturoi",
+      "preparation": "Fierbe spanacul spălat cu lapte de cocos, arahide măcinate și usturoi până este complet gătit. Adaptare înlocuind frunzele de manioc."
+    },
+    "172": {
+      "source": "NA:Mahangu porridge",
+      "name": "Terci mahangu",
+      "ingredients": "făină de mei perlat, apă",
+      "preparation": "Încorporează făina în apă fierbinte și gătește conform ambalajului."
+    },
+    "173": {
+      "source": "BW:Seswaa",
+      "name": "Seswaa",
+      "ingredients": "vită, apă, sare",
+      "preparation": "Fierbe vita până este complet gătită și foarte fragedă, îndepărtează oasele și desfă carnea."
+    },
+    "174": {
+      "source": "LS:Papa and moroho",
+      "name": "Papa și moroho",
+      "ingredients": "mălai, verdețuri, ceapă",
+      "preparation": "Gătește mălaiul conform ambalajului; călește verdețurile spălate cu ceapă până se înmoaie."
+    },
+    "175": {
+      "source": "SZ:Sishwala",
+      "name": "Sishwala",
+      "ingredients": "mălai, apă, fasole fiartă",
+      "preparation": "Fierbe terciul de porumb până se îngroașă și este complet gătit; servește cu fasole fiartă fierbinte."
+    },
+    "176": {
+      "source": "CD:Pondu-inspired spinach",
+      "name": "Spanac în stil pondu",
+      "ingredients": "spanac, ceapă, vinete, ulei de palmier",
+      "preparation": "Fierbe spanacul spălat, ceapa și vinetele în ulei până se înmoaie. Adaptare înlocuind frunzele de manioc."
+    },
+    "177": {
+      "source": "CG:Saka-saka-inspired stew",
+      "name": "Tocană în stil saka-saka",
+      "ingredients": "spanac, ceapă, roșii, pastă de arahide",
+      "preparation": "Gătește ceapa și roșiile, adaugă spanacul spălat și pasta de arahide, fierbe până se înmoaie. Adaptare cu spanac."
+    },
+    "178": {
+      "source": "GA:Poulet nyembwe",
+      "name": "Pui nyembwe",
+      "ingredients": "pui, sos preparat din fructe de palmier, ceapă, usturoi",
+      "preparation": "Fierbe puiul cu ceapă, usturoi și sos până atinge 74°C în interior."
+    },
+    "179": {
+      "source": "GQ:Fish in peanut sauce",
+      "name": "Pește în sos de arahide",
+      "ingredients": "pește, pastă de arahide, roșii, ceapă",
+      "preparation": "Fierbe ceapa și roșiile cu pasta de arahide, adaugă peștele și gătește la 63°C în interior."
+    },
+    "180": {
+      "source": "CF:Kanda",
+      "name": "Kanda",
+      "ingredients": "carne tocată de vită, semințe de dovleac, ceapă, roșii",
+      "preparation": "Amestecă vita cu semințe măcinate și ceapă, formează bile și fierbe în sos de roșii până ating 71°C în interior."
+    },
+    "181": {
+      "source": "ST:Calulu-inspired fish stew",
+      "name": "Tocană de pește în stil calulu",
+      "ingredients": "pește, bame, roșii, ceapă, spanac",
+      "preparation": "Fierbe legumele spălate până se înmoaie, adaugă peștele și gătește la 63°C în interior. Versiune simplificată."
+    },
+    "182": {
+      "source": "SS:Kisra-inspired flatbread",
+      "name": "Lipie în stil kisra",
+      "ingredients": "făină de sorg, apă, praf de copt",
+      "preparation": "Amestecă aluatul, întinde un strat subțire pe plita fierbinte și gătește bine. Adaptare nefermentată."
+    },
+    "183": {
+      "source": "ER:Shiro",
+      "name": "Shiro",
+      "ingredients": "făină de năut, ceapă, roșii, berbere",
+      "preparation": "Călește ceapa, roșiile și condimentele; încorporează făina de năut și apa cu telul și gătește bine."
+    },
+    "184": {
+      "source": "DJ:Skoudehkaris",
+      "name": "Skoudehkaris",
+      "ingredients": "orez, miel, ceapă, roșii, cardamom",
+      "preparation": "Fierbe mielul cu legume și condimente până se înmoaie, adaugă orez și supă și gătește până este gata."
+    },
+    "185": {
+      "source": "SO:Bariis iskukaris",
+      "name": "Bariis iskukaris",
+      "ingredients": "orez, ceapă, roșii, chimion, cardamom",
+      "preparation": "Călește ceapa și condimentele, adaugă roșii, orez și supă, fierbe până orezul se înmoaie."
+    },
+    "186": {
+      "source": "KM:Coconut fish curry",
+      "name": "Curry de pește cu cocos",
+      "ingredients": "pește, lapte de cocos, ceapă, turmeric, limetă",
+      "preparation": "Fierbe ceapa și condimentele în lapte de cocos, adaugă peștele și gătește la 63°C; adaugă limetă."
+    },
+    "187": {
+      "source": "MU:Rougaille",
+      "name": "Rougaille",
+      "ingredients": "roșii, ceapă, usturoi, ghimbir, cimbru",
+      "preparation": "Călește ceapa, usturoiul și ghimbirul, adaugă roșiile și cimbrul, fierbe până obții un sos gros."
+    },
+    "188": {
+      "source": "SC:Creole fish curry",
+      "name": "Curry creol de pește",
+      "ingredients": "pește, lapte de cocos, condimente curry, ceapă",
+      "preparation": "Gătește ceapa și condimentele cu lapte de cocos, adaugă peștele și fierbe până atinge 63°C în interior."
+    },
+    "189": {
+      "source": "KI:Fish with coconut and rice",
+      "name": "Pește cu cocos și orez",
+      "ingredients": "pește, lapte de cocos, orez, limetă",
+      "preparation": "Fierbe orezul, gătește peștele în lapte de cocos până atinge 63°C în interior, adaugă limetă."
+    },
+    "190": {
+      "source": "TV:Coconut breadfruit",
+      "name": "Fruct de arbore de pâine cu cocos",
+      "ingredients": "fruct de arbore de pâine comestibil, lapte de cocos, apă",
+      "preparation": "Curăță fructul și îndepărtează miezul central, fierbe până se înmoaie și gătește cu lapte de cocos."
+    },
+    "191": {
+      "source": "NR:Grilled fish with coconut",
+      "name": "Pește la grătar cu cocos",
+      "ingredients": "pește, cocos, limetă, ulei",
+      "preparation": "Frige peștele până atinge 63°C în interior și servește cu cocos ras și limetă."
+    },
+    "192": {
+      "source": "PW:Taro with coconut milk",
+      "name": "Taro cu lapte de cocos",
+      "ingredients": "taro comestibil din comerț, lapte de cocos, apă",
+      "preparation": "Curăță taro comestibil, fierbe bine până este complet moale, aruncă apa și gătește cu lapte de cocos. Nu mânca niciodată taro crud."
+    },
+    "193": {
+      "source": "FM:Breadfruit and coconut mash",
+      "name": "Piure de fruct de arbore de pâine cu cocos",
+      "ingredients": "fruct de arbore de pâine comestibil, lapte de cocos, sare",
+      "preparation": "Curăță fructul și îndepărtează miezul central, fierbe până se înmoaie, zdrobește cu lapte de cocos cald."
+    },
+    "194": {
+      "source": "MH:Fish and breadfruit",
+      "name": "Pește cu fruct de arbore de pâine",
+      "ingredients": "pește, fruct de arbore de pâine comestibil, lapte de cocos",
+      "preparation": "Fierbe fructul curățat și fără miezul central până se înmoaie; gătește peștele în lapte de cocos la 63°C în interior."
+    },
+    "195": {
+      "source": "UA:Varenyky with cherries",
+      "name": "Colțunași cu vișine",
+      "ingredients": "făină, apă, vișine fără sâmburi, zahăr",
+      "preparation": "Frământă făina cu apa, umple cercuri de aluat cu vișine și zahăr, sigilează și fierbe până se gătește aluatul."
+    },
+    "196": {
+      "source": "UA:Holubtsi",
+      "name": "Sarmale ucrainene",
+      "ingredients": "varză, carne tocată de porc sau vită, orez, roșii, ceapă",
+      "preparation": "Înmoaie frunzele de varză, umple cu orez fiert și carne tocată, rulează și fierbe în sos de roșii până umplutura atinge 71°C."
+    },
+    "197": {
+      "source": "UA:Syrnyky",
+      "name": "Papanași la tigaie",
+      "ingredients": "brânză proaspătă de vaci, ou, făină, zahăr, ulei",
+      "preparation": "Amestecă brânza, oul, zahărul și făina, formează turte mici și prăjește la foc mediu până sunt complet gătite în interior."
+    },
+    "198": {
+      "source": "UA:Banosh",
+      "name": "Banoș",
+      "ingredients": "mălai, smântână, apă, brânză bryndza",
+      "preparation": "Încălzește smântâna diluată cu apă, încorporează mălaiul și fierbe ușor până se înmoaie; adaugă brânză."
+    },
+    "199": {
+      "source": "MD:Plăcinte with cheese",
+      "name": "Plăcinte cu brânză",
+      "ingredients": "făină, apă, ulei, brânză proaspătă de vaci, mărar",
+      "preparation": "Frământă un aluat moale, lasă să se odihnească, întinde subțire, umple cu brânză și mărar, împăturește și prăjește în tigaie până aluatul este complet gătit."
     }
   }
 };
