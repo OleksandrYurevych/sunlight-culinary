@@ -1318,5 +1318,335 @@ window.SUNLIGHT_HONEY_LOCALES = {
         "Няма универсален фиксиран брой. Медът може да се класифицира по преобладаващ цветен произход, произход от нектар или мана, регион и обработка или консистенция. Използват се стотици цветни и регионални наименования. Един мед може да принадлежи към няколко категории едновременно."
       ]
     }
+  },
+  "sr": {
+    "ui": [
+      "Med",
+      "Upoznajte vrste meda, pčele, teksture i bezbednu upotrebu.",
+      "Ne dajte med bebama mlađim od 12 meseci. Med sadrži slobodne šećere: jedite umereno.",
+      "Sve",
+      "Vrste",
+      "Tekstura",
+      "Ishrana i kvalitet",
+      "Pčele",
+      "Preuzmi sliku",
+      "Podeli",
+      "Kopiraj",
+      "Kopirano",
+      "Radnja nije uspela",
+      "Izvori",
+      "Članci na engleskom — prevod je u toku.",
+      "← Domaća zimnica"
+    ],
+    "articles": {
+      "acacia": [
+        "Bagremov med",
+        "Najčešće potiče od bagrema (Robinia pseudoacacia), a ne od pravih akacija. Svetao i blagog ukusa, zbog sastava šećera često duže ostaje tečan. Pogodan je za čaj, prelive i lagane deserte."
+      ],
+      "linden": [
+        "Lipov med",
+        "Pčele posećuju mirisne cvetove lipe (Tilia). Med može biti svetložut do ćilibarski, sa karakterističnom biljnom aromom. Ukus zavisi od kraja i sezone. Dobro se slaže sa napicima i svežim sirom."
+      ],
+      "buckwheat": [
+        "Heljdin med",
+        "Potiče od cvetova heljde (Fagopyrum esculentum). Obično je taman, izraženog sladnog ili zemljastog ukusa. Pogodan je za medenjake, marinade i integralna peciva. Sama boja ne dokazuje čistoću."
+      ],
+      "sunflower": [
+        "Suncokretov med",
+        "Pčele sakupljaju nektar suncokreta (Helianthus annuus). Svež med je često zlatan i može relativno brzo kristalisati u svetlu, čvrstu masu. To je normalna fizička promena, a ne dokaz falsifikovanja. Namažite ga na hleb ili dodajte u kašu."
+      ],
+      "rapeseed": [
+        "Med od uljane repice",
+        "Potiče od cvetova uljane repice (Brassica napus). Obično je svetao i blag, a zbog odnosa šećera često brzo kristališe. Sitnozrnasti med od repice posebno je pogodan za mazanje."
+      ],
+      "clover": [
+        "Med od deteline",
+        "Vrste deteline (Trifolium) daju nektar uglavnom blagog cvetnog ukusa. Boja i brzina kristalizacije zavise od mešavine posećenih biljaka. Svestran svakodnevni med za jogurt i peciva."
+      ],
+      "lavender": [
+        "Med od lavande",
+        "Potiče pretežno od nektara lavande (Lavandula). Često je aromatičan, sa cvetnim i ponekad biljnim notama. Razlikuje se od meda sa dodatom aromom lavande. Poslužite uz voće ili meke sireve."
+      ],
+      "chestnut": [
+        "Kestenov med",
+        "Med pitomog kestena (Castanea sativa) često je tamnoćilibarske boje, bogatog, ponekad gorkastog ukusa. Prija uz zrele sireve. Pitomi kesten nije isto što i divlji kesten."
+      ],
+      "heather": [
+        "Med od vresa",
+        "Obični vres (Calluna vulgaris) daje karakterističan aromatičan med koji može imati želatinastu teksturu. Ona se razlikuje od obične kristalizacije. Izražen ukus odgovara tamnom hlebu i siru."
+      ],
+      "manuka": [
+        "Manuka med",
+        "Potiče od Leptospermum scoparium na Novom Zelandu, a srodna proizvodnja postoji u Australiji. Sadržaj metilglioksala se može meriti; sistemi sertifikacije se razlikuju. Prehrambeni manuka med nije zamena za medicinsko lečenje niti sterilne medicinske proizvode za rane."
+      ],
+      "wildflower": [
+        "Livadski med",
+        "Višecvetni med nastao od nektara više biljnih vrsta. Boja, aroma i tekstura zavise od lokalnog predela i sezone. Cvetni naziv označava pretežno, ne nužno jedino biljno poreklo."
+      ],
+      "honeydew": [
+        "Medljikovac",
+        "Pčele sakupljaju slatke biljne izlučevine ili izlučevine insekata koji se hrane biljkama, a ne samo cvetni nektar. Šumski medljikovac često je taman i manje cvetnog mirisa. To je priznata kategorija meda, ne falsifikat."
+      ],
+      "crystallization": [
+        "Tečan, gust i kristalisan med",
+        "Glukoza prirodno stvara kristale u mnogim vrstama meda. Odnos šećera, vlažnost, temperatura i klice kristalizacije utiču na brzinu i teksturu. Čvrst med može biti prirodan. Za omekšavanje koristite blago toplo vodeno kupatilo, bez pregrevanja i ulaska vode u teglu."
+      ],
+      "cream": [
+        "Kremasti med",
+        "Kontrolisana sitna kristalizacija daje glatku teksturu pogodnu za mazanje. Čist kremasti med ne mora sadržati pavlaku ili mlečne proizvode. Proverite sastojke jer neki proizvodi sadrže dodato voće ili arome."
+      ],
+      "comb": [
+        "Med u saću",
+        "Med se prodaje unutar jestivog saća od pčelinjeg voska. Jede se neposredno ili istiskuje iz ćelija; vosak se može žvakati i ispljunuti. Kao ni drugi med, ne sme se davati bebama mlađim od 12 meseci."
+      ],
+      "nutrition": [
+        "Hranljiva vrednost i moguće koristi",
+        "Med se uglavnom sastoji od šećera i vode, uz male količine drugih jedinjenja. Daje energiju, ali spada u slobodne šećere i treba ga jesti umereno. Može ublažiti kašalj kod osoba starijih od godinu dana; ne leči infekcije niti zamenjuje terapiju."
+      ],
+      "storage": [
+        "Bezbedno čuvanje i kvalitet",
+        "Čuvajte med u čistoj, dobro zatvorenoj posudi za hranu, na suvom mestu, dalje od toplote i direktnog sunca. Koristite čistu, suvu kašiku. Trajna pena, kiseo miris ili neobično vrenje mogu ukazivati na višak vlage ili kvarenje. Kućni testovi vodom ili plamenom ne utvrđuju pouzdano autentičnost."
+      ],
+      "safety": [
+        "Ko treba da izbegava med?",
+        "Nikada ne dajte med, ni termički obrađen, bebama mlađim od 12 meseci zbog rizika od botulizma odojčadi. Osobe sa poznatom alergijom na med treba da ga izbegavaju. Osobe sa dijabetesom moraju uračunati ugljene hidrate: med nije alternativa bez šećera."
+      ],
+      "bees": [
+        "Koje pčele proizvode med?",
+        "Zapadna medonosna pčela (Apis mellifera) široko se gaji u poljoprivredi. Azijske medonosne pčele obuhvataju Apis cerana, A. dorsata i A. florea. I pčele bez žaoke skladište med. Radilice sakupljaju i prerađuju nektar; matica polaže jaja, a trutovi su mužjaci. Ne proizvode sve vrste pčela med pogodan za sakupljanje."
+      ],
+      "nectar": [
+        "Od nektara do meda",
+        "Pčele sakupljačice donose nektar u košnicu. Pčele dodaju enzime, prenose nektar među radilicama, odlažu ga u voštane ćelije i smanjuju vlagu isparavanjem i ventilacijom. Zreo med mogu zatvoriti voskom. Pčelinja zajednica koristi ga kao rezervu energije."
+      ],
+      "pollination": [
+        "Oprašivanje i ples pčela",
+        "Medonosne pčele prenose polen između cvetova dok traže hranu, pomažući razmnožavanju mnogih biljaka. Ples geganja može preneti smer i udaljenost izvora hrane. Sadite raznovrsno lokalno cveće, izbegavajte nepotrebnu upotrebu pesticida i štitite staništa divljih pčela i gajene zajednice."
+      ],
+      "varieties": [
+        "Koliko vrsta meda postoji?",
+        "Ne postoji univerzalni fiksni broj. Med se može klasifikovati prema pretežnom cvetnom poreklu, poreklu od nektara ili medljike, regionu i obradi ili teksturi. Koriste se stotine cvetnih i regionalnih naziva. Jedan med može istovremeno pripadati više kategorija."
+      ]
+    }
+  },
+  "hr": {
+    "ui": [
+      "Med",
+      "Otkrijte vrste meda, pčele, teksture i sigurnu uporabu.",
+      "Ne dajte med dojenčadi mlađoj od 12 mjeseci. Med sadrži slobodne šećere: konzumirajte umjereno.",
+      "Sve",
+      "Vrste",
+      "Tekstura",
+      "Prehrana i kvaliteta",
+      "Pčele",
+      "Preuzmi sliku",
+      "Podijeli",
+      "Kopiraj",
+      "Kopirano",
+      "Radnju nije bilo moguće dovršiti",
+      "Izvori",
+      "Članci na engleskom — prijevod je u tijeku.",
+      "← Domaća zimnica"
+    ],
+    "articles": {
+      "acacia": [
+        "Bagremov med",
+        "Najčešće potječe od bagrema (Robinia pseudoacacia), a ne od pravih akacija. Svijetao i nježan, zbog sastava šećera često dulje ostaje tekuć. Prikladan je za čaj, preljeve i blage deserte."
+      ],
+      "linden": [
+        "Lipov med",
+        "Pčele posjećuju mirisne cvjetove lipe (Tilia). Med može biti blijedožut do jantarni, s prepoznatljivom biljnom aromom. Okus ovisi o području i sezoni. Dobro se slaže s napitcima i svježim sirom."
+      ],
+      "buckwheat": [
+        "Heljdin med",
+        "Potječe od cvjetova heljde (Fagopyrum esculentum). Obično je taman, izraženog sladnog ili zemljastog okusa. Prikladan je za medenjake, marinade i cjelovita peciva. Sama boja ne dokazuje čistoću."
+      ],
+      "sunflower": [
+        "Suncokretov med",
+        "Pčele skupljaju nektar suncokreta (Helianthus annuus). Svjež je često zlatan i može razmjerno brzo kristalizirati u svijetlu, čvrstu masu. To je normalna fizikalna promjena, a ne dokaz krivotvorenja. Namažite ga na kruh ili umiješajte u kašu."
+      ],
+      "rapeseed": [
+        "Med od uljane repice",
+        "Potječe od cvjetova uljane repice (Brassica napus). Obično je svijetao i blag, često brzo kristalizira zbog omjera šećera. Sitnozrnati med od repice osobito je pogodan za mazanje."
+      ],
+      "clover": [
+        "Med od djeteline",
+        "Vrste djeteline (Trifolium) daju nektar uglavnom blagog cvjetnog okusa. Boja i brzina kristalizacije ovise o kombinaciji posjećenih biljaka. Svestran svakodnevni med za jogurt i peciva."
+      ],
+      "lavender": [
+        "Med od lavande",
+        "Potječe pretežno od nektara lavande (Lavandula). Često je aromatičan, s cvjetnim i povremeno biljnim notama. Razlikuje se od meda s dodanom aromom lavande. Poslužite s voćem ili mekim sirevima."
+      ],
+      "chestnut": [
+        "Kestenov med",
+        "Med pitomog kestena (Castanea sativa) često je tamnojantarne boje, bogatog, ponekad gorkastog okusa. Pristaje uz zrele sireve. Pitomi kesten nije ista biljka kao divlji kesten."
+      ],
+      "heather": [
+        "Med od vrijeska",
+        "Vrijesak (Calluna vulgaris) daje karakterističan aromatičan med koji može imati želatinoznu teksturu. Ta se tekstura razlikuje od uobičajene kristalizacije. Izražen okus odgovara tamnom kruhu i siru."
+      ],
+      "manuka": [
+        "Manuka med",
+        "Potječe od biljke Leptospermum scoparium na Novom Zelandu, a srodna proizvodnja postoji u Australiji. Razina metilglioksala može se mjeriti; sustavi certificiranja razlikuju se. Prehrambeni manuka med ne zamjenjuje liječenje ni sterilne medicinske proizvode za rane."
+      ],
+      "wildflower": [
+        "Cvjetni med",
+        "Višecvjetni med od nektara više biljnih vrsta. Boja, aroma i tekstura mijenjaju se ovisno o krajoliku i sezoni. Cvjetni naziv označava pretežno, ne nužno isključivo podrijetlo od jedne biljke."
+      ],
+      "honeydew": [
+        "Medljikovac",
+        "Pčele skupljaju slatke biljne izlučevine ili izlučevine kukaca koji se hrane biljkama, a ne samo cvjetni nektar. Šumski medljikovac često je taman i manje cvjetnog mirisa. To je priznata kategorija meda, ne krivotvorina."
+      ],
+      "crystallization": [
+        "Tekući, gusti i kristalizirani med",
+        "Glukoza prirodno stvara kristale u mnogim vrstama meda. Omjer šećera, vlažnost, temperatura i kristalizacijske jezgre utječu na brzinu i teksturu. Čvrsti med može biti autentičan. Za omekšavanje primijenite blagu toplu vodenu kupelj, izbjegavajući pregrijavanje i ulazak vode u staklenku."
+      ],
+      "cream": [
+        "Kremasti med",
+        "Kontrolirana fina kristalizacija stvara glatku teksturu pogodnu za mazanje. Čisti kremasti med ne mora sadržavati vrhnje ili mliječne proizvode. Provjerite sastojke jer neki proizvodi sadrže dodano voće ili arome."
+      ],
+      "comb": [
+        "Med u saću",
+        "Med se prodaje u jestivom saću od pčelinjeg voska. Jede se izravno ili se istisne iz stanica; vosak se može žvakati pa ispljunuti. Kao ni drugi med, ne smije se davati dojenčadi mlađoj od 12 mjeseci."
+      ],
+      "nutrition": [
+        "Hranjiva vrijednost i moguće koristi",
+        "Med se uglavnom sastoji od šećera i vode, s malim količinama drugih spojeva. Daje energiju, ali pripada slobodnim šećerima pa ga treba konzumirati umjereno. Može ublažiti kašalj u osoba starijih od godinu dana; ne liječi infekciju niti zamjenjuje liječenje."
+      ],
+      "storage": [
+        "Sigurno čuvanje i kvaliteta",
+        "Čuvajte med u čistoj, dobro zatvorenoj posudi za hranu, na suhom mjestu, dalje od topline i izravnog sunca. Upotrebljavajte čistu, suhu žlicu. Trajna pjena, kiseli miris ili neuobičajeno vrenje mogu ukazivati na višak vlage ili kvarenje. Kućni testovi vodom ili plamenom ne mogu pouzdano utvrditi autentičnost."
+      ],
+      "safety": [
+        "Tko treba izbjegavati med?",
+        "Nikad ne dajte med, ni termički obrađen, dojenčadi mlađoj od 12 mjeseci zbog rizika od dojenačkog botulizma. Osobe s poznatom alergijom na med trebaju ga izbjegavati. Osobe s dijabetesom moraju uzeti u obzir ugljikohidrate: med nije zamjena bez šećera."
+      ],
+      "bees": [
+        "Koje pčele proizvode med?",
+        "Zapadna medonosna pčela (Apis mellifera) široko se uzgaja u poljoprivredi. Azijske medonosne pčele obuhvaćaju Apis cerana, A. dorsata i A. florea. Pčele bez žalca također pohranjuju med. Radilice skupljaju i prerađuju nektar; matica polaže jaja, a trutovi su mužjaci. Ne proizvode sve vrste pčela med pogodan za sakupljanje."
+      ],
+      "nectar": [
+        "Od nektara do meda",
+        "Pčele sakupljačice donose nektar u košnicu. Pčele dodaju enzime, prenose nektar među radilicama, odlažu ga u voštane stanice i smanjuju vlažnost isparavanjem i ventilacijom. Zreli med može biti zatvoren voskom. Zajednica ga upotrebljava kao zalihu energije."
+      ],
+      "pollination": [
+        "Oprašivanje i ples pčela",
+        "Medonosne pčele tijekom traženja hrane prenose pelud između cvjetova i podupiru razmnožavanje mnogih biljaka. Ples zatkom može prenijeti smjer i udaljenost izvora hrane. Sadite raznoliko lokalno cvijeće, izbjegavajte nepotrebnu uporabu pesticida i štitite staništa divljih pčela kao i uzgajane zajednice."
+      ],
+      "varieties": [
+        "Koliko vrsta meda postoji?",
+        "Ne postoji univerzalan fiksni broj. Med se može razvrstati prema pretežnom cvjetnom podrijetlu, nektarnom ili medljikovom podrijetlu, regiji i obradi ili teksturi. Upotrebljavaju se stotine cvjetnih i regionalnih naziva. Jedan med može pripadati više kategorija istodobno."
+      ]
+    }
+  },
+  "sl": {
+    "ui": [
+      "Med",
+      "Spoznajte vrste medu, čebele, teksture in varno uporabo.",
+      "Medu ne dajajte dojenčkom, mlajšim od 12 mesecev. Med vsebuje proste sladkorje: uživajte zmerno.",
+      "Vse",
+      "Vrste",
+      "Tekstura",
+      "Prehrana in kakovost",
+      "Čebele",
+      "Prenesi sliko",
+      "Deli",
+      "Kopiraj",
+      "Kopirano",
+      "Dejanja ni bilo mogoče dokončati",
+      "Viri",
+      "Članki v angleščini — prevajanje poteka.",
+      "← Domače ozimnice"
+    ],
+    "articles": {
+      "acacia": [
+        "Akacijev med",
+        "Običajno izvira iz robinije (Robinia pseudoacacia), ne iz pravih akacij. Je svetel in nežen ter zaradi sestave sladkorjev pogosto dlje ostane tekoč. Primeren je za čaj, prelive in blage sladice."
+      ],
+      "linden": [
+        "Lipov med",
+        "Čebele obiskujejo dišeče cvetove lipe (Tilia). Med je lahko svetlo rumen do jantarne barve, z značilno zeliščno aromo. Okus je odvisen od območja in sezone. Prilega se napitkom in svežemu siru."
+      ],
+      "buckwheat": [
+        "Ajdov med",
+        "Izvira iz cvetov ajde (Fagopyrum esculentum). Navadno je temen, z izrazitim sladnim ali zemeljskim okusom. Primeren je za medenjake, marinade in polnozrnato pecivo. Barva sama ne dokazuje čistosti."
+      ],
+      "sunflower": [
+        "Sončnični med",
+        "Čebele nabirajo nektar sončnice (Helianthus annuus). Svež med je pogosto zlato rumen in lahko razmeroma hitro kristalizira v svetlo, čvrsto maso. To je običajna fizikalna sprememba, ne dokaz ponarejanja. Namažite ga na kruh ali vmešajte v kašo."
+      ],
+      "rapeseed": [
+        "Med oljne ogrščice",
+        "Izvira iz cvetov oljne ogrščice (Brassica napus). Navadno je svetel in blag, zaradi razmerja sladkorjev pogosto hitro kristalizira. Drobnozrnat med oljne ogrščice je posebej primeren za mazanje."
+      ],
+      "clover": [
+        "Deteljin med",
+        "Vrste detelje (Trifolium) dajejo nektar večinoma blagega cvetličnega okusa. Barva in hitrost kristalizacije sta odvisni od kombinacije obiskanih rastlin. Vsestranski med za jogurt in peko."
+      ],
+      "lavender": [
+        "Sivkin med",
+        "Izvira predvsem iz nektarja sivke (Lavandula). Pogosto je aromatičen, s cvetličnimi in včasih zeliščnimi notami. Razlikuje se od medu z dodano aromo sivke. Postrezite s sadjem ali mehkimi siri."
+      ],
+      "chestnut": [
+        "Kostanjev med",
+        "Med pravega kostanja (Castanea sativa) ima pogosto temno jantarno barvo ter izrazit, včasih grenak okus. Dobro se ujema z zorenimi siri. Pravi kostanj ni ista rastlina kot divji kostanj."
+      ],
+      "heather": [
+        "Med iz jesenske vrese",
+        "Jesenska vresa (Calluna vulgaris) daje značilen aromatičen med, ki je lahko želatinaste teksture. Ta se razlikuje od običajne kristalizacije. Izrazit okus se ujema s temnim kruhom in sirom."
+      ],
+      "manuka": [
+        "Med mānuka",
+        "Izvira iz rastline Leptospermum scoparium na Novi Zelandiji, sorodna proizvodnja obstaja v Avstraliji. Vsebnost metilglioksala je mogoče meriti; sistemi certificiranja se razlikujejo. Prehranski med mānuka ne nadomešča zdravljenja ali sterilnih medicinskih izdelkov za rane."
+      ],
+      "wildflower": [
+        "Cvetlični med",
+        "Večcvetni med iz nektarja več rastlinskih vrst. Barva, aroma in tekstura se spreminjajo glede na pokrajino in sezono. Cvetlično ime označuje prevladujoči izvor, ne nujno ene same rastline."
+      ],
+      "honeydew": [
+        "Manin med",
+        "Čebele ne nabirajo le cvetličnega nektarja, temveč tudi sladke rastlinske izločke ali izločke žuželk, ki se hranijo z rastlinami. Gozdni manin med je pogosto temen in manj izrazito cvetličen. To je priznana kategorija medu, ne ponaredek."
+      ],
+      "crystallization": [
+        "Tekoči, gosti in kristalizirani med",
+        "Glukoza v številnih vrstah medu naravno tvori kristale. Razmerje sladkorjev, vlaga, temperatura in kristalizacijska jedra vplivajo na hitrost in teksturo. Trden med je lahko pristen. Za mehčanje uporabite nežno kopel v topli vodi, preprečite pregrevanje in vdor vode v kozarec."
+      ],
+      "cream": [
+        "Kremni med",
+        "Nadzorovana drobna kristalizacija ustvari gladko mazljivo teksturo. Čisti kremni med ne potrebuje smetane ali mlečnih izdelkov. Preverite sestavine, saj nekateri izdelki vsebujejo dodano sadje ali arome."
+      ],
+      "comb": [
+        "Med v satju",
+        "Med se prodaja v užitnem satju iz čebeljega voska. Lahko ga zaužijemo neposredno ali iztisnemo iz celic; vosek lahko žvečimo in nato izpljunemo. Tako kot drugega medu ga ne smemo dajati dojenčkom, mlajšim od 12 mesecev."
+      ],
+      "nutrition": [
+        "Hranilna vrednost in možne koristi",
+        "Med sestavljajo predvsem sladkorji in voda ter majhne količine drugih spojin. Daje energijo, vendar spada med proste sladkorje, zato ga uživajte zmerno. Pri osebah, starejših od enega leta, lahko blaži kašelj; ne zdravi okužb in ne nadomešča zdravljenja."
+      ],
+      "storage": [
+        "Varno shranjevanje in kakovost",
+        "Med hranite v čisti, tesno zaprti posodi za živila, na suhem, stran od toplote in neposrednega sonca. Uporabljajte čisto, suho žlico. Vztrajna pena, kisel vonj ali nenavadno vrenje lahko kažejo na presežek vlage ali kvarjenje. Domači preizkusi z vodo ali ognjem ne morejo zanesljivo določiti pristnosti."
+      ],
+      "safety": [
+        "Kdo naj se medu izogiba?",
+        "Dojenčkom, mlajšim od 12 mesecev, nikoli ne dajajte medu, niti toplotno obdelanega, zaradi tveganja botulizma dojenčkov. Osebe z znano alergijo na med naj se mu izogibajo. Osebe s sladkorno boleznijo morajo upoštevati vsebnost ogljikovih hidratov: med ni alternativa brez sladkorja."
+      ],
+      "bees": [
+        "Katere čebele proizvajajo med?",
+        "Zahodno medonosno čebelo (Apis mellifera) pogosto gojijo v kmetijstvu. Med azijske medonosne čebele sodijo Apis cerana, A. dorsata in A. florea. Med shranjujejo tudi čebele brez žela. Delavke nabirajo in predelujejo nektar; matica odlaga jajčeca, troti so samci. Vse vrste čebel ne proizvajajo medu, primernega za pridobivanje."
+      ],
+      "nectar": [
+        "Od nektarja do medu",
+        "Nabiralke prinašajo nektar v panj. Čebele dodajo encime, predajajo nektar med delavkami, ga odložijo v voščene celice ter z izhlapevanjem in prezračevanjem zmanjšajo vlago. Zrel med lahko pokrijejo z voskom. Čebelja družina ga uporablja kot zalogo energije."
+      ],
+      "pollination": [
+        "Opraševanje in čebelji ples",
+        "Medonosne čebele med iskanjem hrane prenašajo cvetni prah med cvetovi in pomagajo pri razmnoževanju številnih rastlin. Z zibajočim plesom lahko sporočajo smer in razdaljo do hrane. Sadite raznolike lokalne cvetlice, izogibajte se nepotrebni uporabi pesticidov in varujte življenjske prostore divjih čebel ter gojene družine."
+      ],
+      "varieties": [
+        "Koliko vrst medu obstaja?",
+        "Univerzalnega stalnega števila ni. Med lahko razvrstimo po prevladujočem cvetličnem izvoru, izvoru iz nektarja ali mane, regiji in predelavi ali teksturi. Uporablja se na stotine cvetličnih in regionalnih imen. En med lahko hkrati spada v več kategorij."
+      ]
+    }
   }
 };
