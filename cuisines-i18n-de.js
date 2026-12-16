@@ -1,4 +1,4 @@
-/* Partial translation: 100/1000. Not enabled until complete. */
+/* Partial translation: 200/1000. Not enabled until complete. */
 window.SUNLIGHT_CUISINES_DE={
   "labels": [
     "Küchen der Welt",
@@ -612,6 +612,606 @@ window.SUNLIGHT_CUISINES_DE={
       "name": "Eintopf nach Romazava-Art",
       "ingredients": "Rindfleisch, essbares Blattgemüse, Tomaten, Ingwer",
       "preparation": "Rindfleisch mit Tomaten und Ingwer weich köcheln; gewaschenes essbares Blattgemüse hinzufügen und vollständig garen."
+    },
+    "100": {
+      "source": "US:Cornbread",
+      "name": "Maisbrot",
+      "ingredients": "Maisgrieß, Mehl, Milch, Ei, Backpulver",
+      "preparation": "Trockene und flüssige Zutaten vermischen und bei 200 °C backen, bis die Mitte fest ist."
+    },
+    "101": {
+      "source": "CA:Poutine",
+      "name": "Poutine",
+      "ingredients": "Kartoffeln, Käsebruch, Bratensauce",
+      "preparation": "Kartoffelstreifen backen oder frittieren, mit pasteurisiertem Käsebruch und heißer Bratensauce anrichten."
+    },
+    "102": {
+      "source": "CU:Moros y cristianos",
+      "name": "Moros y cristianos – Reis mit schwarzen Bohnen",
+      "ingredients": "Reis, gekochte schwarze Bohnen, Zwiebel, Kreuzkümmel",
+      "preparation": "Zwiebel und Kreuzkümmel anschwitzen, Reis, gekochte Bohnen und Wasser hinzufügen und köcheln, bis der Reis weich ist."
+    },
+    "103": {
+      "source": "JM:Rice and peas",
+      "name": "Rice and peas – jamaikanischer Bohnenreis",
+      "ingredients": "Reis, gekochte Kidneybohnen, Kokosmilch, Thymian",
+      "preparation": "Reis mit gekochten Bohnen, Kokosmilch und Thymian weich köcheln."
+    },
+    "104": {
+      "source": "DO:Mangú",
+      "name": "Mangú – Kochbananenpüree",
+      "ingredients": "grüne Kochbananen, Zwiebel, Öl, Essig",
+      "preparation": "Geschälte Kochbananen kochen, mit etwas Kochwasser zerstampfen und mit weich gedünsteten Zwiebeln und Essig anrichten."
+    },
+    "105": {
+      "source": "CR:Gallo pinto",
+      "name": "Gallo pinto",
+      "ingredients": "gekochter Reis, gekochte Bohnen, Zwiebel, Koriander",
+      "preparation": "Zwiebel anschwitzen, frisch gekochten oder sicher gekühlten Reis und Bohnen hinzufügen, gründlich erhitzen und Koriander dazugeben."
+    },
+    "106": {
+      "source": "CL:Porotos granados",
+      "name": "Porotos granados",
+      "ingredients": "gekochte Bohnen, Mais, Kürbis, Basilikum",
+      "preparation": "Kürbis und Mais weich köcheln, gekochte Bohnen und Basilikum hinzufügen und gründlich erhitzen."
+    },
+    "107": {
+      "source": "EC:Llapingachos",
+      "name": "Llapingachos – gefüllte Kartoffelpuffer",
+      "ingredients": "Kartoffeln, Käse, Zwiebel, Achiote-Öl",
+      "preparation": "Gekochte Kartoffeln mit gegarter Zwiebel zerstampfen, mit Käse gefüllte Puffer formen und auf einer Grillplatte durchgehend heiß braten."
+    },
+    "108": {
+      "source": "BO:Sopa de maní",
+      "name": "Sopa de maní – Erdnusssuppe",
+      "ingredients": "gemahlene Erdnüsse, Kartoffeln, Karotte, Rindfleisch, Brühe",
+      "preparation": "Rindfleisch und Gemüse in Brühe köcheln lassen, Erdnüsse hinzufügen und alle Zutaten vollständig garen."
+    },
+    "109": {
+      "source": "PY:Sopa paraguaya",
+      "name": "Sopa paraguaya – Mais-Käse-Auflauf",
+      "ingredients": "Maisgrieß, Käse, Milch, Eier, Zwiebel",
+      "preparation": "Weich gedünstete Zwiebel mit Maisgrieß, Käse, Milch und Eiern vermischen; bei 180 °C backen, bis die Masse fest ist."
+    },
+    "110": {
+      "source": "AU:Damper",
+      "name": "Damper – australisches Brot",
+      "ingredients": "Mehl, Backpulver, Milch, Butter",
+      "preparation": "Butter mit Mehl und Backpulver verreiben, Milch hinzufügen, einen Laib formen und bei 200 °C backen, bis er innen gar ist."
+    },
+    "111": {
+      "source": "NZ:Kūmara mash",
+      "name": "Kūmara-Püree",
+      "ingredients": "Süßkartoffeln, Butter, Milch",
+      "preparation": "Süßkartoffeln schälen und weich kochen, abgießen und mit Butter und warmer Milch zerstampfen."
+    },
+    "112": {
+      "source": "FJ:Rourou-style spinach",
+      "name": "Spinat nach Rourou-Art",
+      "ingredients": "Spinat, Kokosmilch, Zwiebel, Knoblauch",
+      "preparation": "Spinat waschen und mit weich gedünsteter Zwiebel, Knoblauch und Kokosmilch köcheln. Diese Variante verwendet Spinat statt Taroblättern."
+    },
+    "113": {
+      "source": "WS:Sapasui",
+      "name": "Sapasui",
+      "ingredients": "Glasnudeln, Hähnchen, Sojasauce, Zwiebel, Knoblauch",
+      "preparation": "Hähnchen mit Zwiebel und Knoblauch bis 74 °C Kerntemperatur garen, vorbereitete Nudeln und Sojasauce hinzufügen und gründlich erhitzen."
+    },
+    "114": {
+      "source": "TO:Faikakai topai",
+      "name": "Faikakai topai – Klöße mit Kokoskaramell",
+      "ingredients": "Mehl, Wasser, Kokosmilch, Zucker",
+      "preparation": "Mehl und Wasser zu Kloßteig vermengen, kleine Klöße vollständig gar kochen und mit sanft gekochter Kokoskaramellsauce servieren."
+    },
+    "115": {
+      "source": "PG:Mumu-inspired baked vegetables",
+      "name": "Ofengemüse nach Mumu-Art",
+      "ingredients": "Süßkartoffeln, Kürbis, Kochbananen, Kokosmilch",
+      "preparation": "Geschältes Gemüse mit Kokosmilch in eine abgedeckte Auflaufform geben und weich backen. Variante für den Backofen."
+    },
+    "116": {
+      "source": "VU:Laplap-inspired baked yam",
+      "name": "Gebackene Yamswurzel nach Laplap-Art",
+      "ingredients": "essbare Yamswurzel, Kokosmilch, Salz",
+      "preparation": "Geschälte Speiseyamswurzel reiben, mit Kokosmilch vermengen und zugedeckt vollständig gar backen. Vereinfachte Ofenvariante."
+    },
+    "117": {
+      "source": "SB:Fish with coconut milk",
+      "name": "Fisch mit Kokosmilch",
+      "ingredients": "Fisch, Kokosmilch, Zwiebel, Limette",
+      "preparation": "Fisch mit Kokosmilch und Zwiebel köcheln lassen, bis er innen 63 °C erreicht, mit Limette abschmecken."
+    },
+    "118": {
+      "source": "BN:Ambuyat",
+      "name": "Ambuyat",
+      "ingredients": "Sagostärke in Lebensmittelqualität, Wasser, Dipsauce",
+      "preparation": "Sagostärke nach Packungsanweisung mit Wasser zubereiten, bis sie verkleistert und gar ist; mit Dipsauce servieren."
+    },
+    "119": {
+      "source": "TL:Batar daan",
+      "name": "Batar daan",
+      "ingredients": "Mais, Kürbis, gekochte Mungbohnen, Zwiebel",
+      "preparation": "Mais und Kürbis mit Zwiebel weich köcheln, gekochte Mungbohnen hinzufügen und gründlich erhitzen."
+    },
+    "120": {
+      "source": "BT:Ema datshi",
+      "name": "Ema datshi",
+      "ingredients": "Chilischoten, pasteurisierter Käse, Zwiebel, Butter",
+      "preparation": "Geschnittene Chilischoten und Zwiebel mit wenig Wasser köcheln, Käse und Butter einrühren, bis sie geschmolzen sind."
+    },
+    "121": {
+      "source": "MV:Mas huni",
+      "name": "Mas huni",
+      "ingredients": "Dosenthunfisch, geriebene Kokosnuss, Zwiebel, Limette",
+      "preparation": "Thunfisch abtropfen lassen, mit Kokosnuss, gehackter Zwiebel und Limette vermengen; frisch mit Fladenbrot servieren."
+    },
+    "122": {
+      "source": "AF:Borani banjan",
+      "name": "Borani banjan",
+      "ingredients": "Aubergine, Tomaten, Knoblauch, Joghurt, Öl",
+      "preparation": "Auberginen weich rösten oder braten, mit Tomaten köcheln lassen und mit pasteurisiertem Knoblauchjoghurt servieren."
+    },
+    "123": {
+      "source": "TM:Dogroma-inspired bread and lamb soup",
+      "name": "Brot-Lammsuppe nach Dogroma-Art",
+      "ingredients": "Lamm, Fladenbrot, Zwiebel, Brühe",
+      "preparation": "Lamm sicher und weich garen, Fleisch zerkleinern und zerrissenes Brot und Zwiebel mit heißer Brühe vermengen."
+    },
+    "124": {
+      "source": "KP:Pyongyang-style cold noodles",
+      "name": "Kalte Nudeln nach Pjöngjang-Art",
+      "ingredients": "Buchweizennudeln, gegartes Rindfleisch, Gurke, gekühlte Brühe",
+      "preparation": "Nudeln kochen, mit kaltem Trinkwasser abspülen, ausreichend gekühlte Brühe und gegartes Rindfleisch hinzufügen und sofort servieren."
+    },
+    "125": {
+      "source": "BY:Draniki",
+      "name": "Draniki – Kartoffelpuffer",
+      "ingredients": "Kartoffeln, Zwiebel, Ei, Mehl, Öl",
+      "preparation": "Geriebene Kartoffeln mit Zwiebel, Ei und Mehl vermengen; dünne Puffer vollständig durchbraten."
+    },
+    "126": {
+      "source": "RU:Buckwheat kasha",
+      "name": "Buchweizenbrei",
+      "ingredients": "Buchweizengrütze, Wasser, Butter",
+      "preparation": "Buchweizen abspülen und nach Packungsanweisung in Wasser weich köcheln, nach Wunsch Butter hinzufügen."
+    },
+    "127": {
+      "source": "AD:Trinxat",
+      "name": "Trinxat",
+      "ingredients": "Kartoffeln, Kohl, Knoblauch, Speck",
+      "preparation": "Kartoffeln und Kohl kochen und zusammen zerstampfen, mit Knoblauch und vollständig gegartem Speck goldbraun braten."
+    },
+    "128": {
+      "source": "MC:Barbagiuan",
+      "name": "Barbagiuan – gefüllte Teigtaschen",
+      "ingredients": "Teig, Mangold, Ricotta, Zwiebel",
+      "preparation": "Gehackten Mangold und Zwiebel garen, mit Ricotta vermischen, kleine Teigtaschen füllen und frittieren, bis der Teig gar ist."
+    },
+    "129": {
+      "source": "SM:Piadina",
+      "name": "Piadina",
+      "ingredients": "Mehl, Wasser, Olivenöl, Salz",
+      "preparation": "Weichen Teig kneten, ruhen lassen, dünne runde Fladen ausrollen und in einer heißen Pfanne beidseitig fertig garen."
+    },
+    "130": {
+      "source": "LI:Käsknöpfle",
+      "name": "Käsknöpfle",
+      "ingredients": "Mehl, Eier, Wasser, Käse, Zwiebel",
+      "preparation": "Dicken Eierteig durch eine Spätzlepresse in kochendes Wasser drücken; vollständig garen, abgießen und mit Käse und Röstzwiebeln vermengen."
+    },
+    "131": {
+      "source": "VA:Roman-style cacio e pepe",
+      "name": "Cacio e pepe nach römischer Art",
+      "ingredients": "Nudeln, Pecorino, schwarzer Pfeffer",
+      "preparation": "Nudeln kochen und abseits der Hitze mit fein geriebenem Käse, Pfeffer und etwas Nudelwasser vermengen. Römisches Regionalgericht, keine eigenständige vatikanische Tradition."
+    },
+    "132": {
+      "source": "UY:Tortas fritas",
+      "name": "Tortas fritas",
+      "ingredients": "Mehl, Wasser, Salz, Backpulver, Öl",
+      "preparation": "Teig kneten, dünne Scheiben formen und in Öl goldbraun und vollständig gar frittieren."
+    },
+    "133": {
+      "source": "VE:Cachapas",
+      "name": "Cachapas – Maispfannkuchen",
+      "ingredients": "Zuckermais, Milch, Maismehl, Käse",
+      "preparation": "Mais mit Milch und Mehl pürieren, dicke Pfannkuchen in einer Pfanne vollständig garen und um den Käse zusammenklappen."
+    },
+    "134": {
+      "source": "GY:Cook-up rice",
+      "name": "Cook-up rice – Reis mit Augenbohnen",
+      "ingredients": "Reis, gekochte Augenbohnen, Kokosmilch, Zwiebel, Thymian",
+      "preparation": "Reis mit Kokosmilch, Zwiebel, Thymian und gekochten Bohnen weich köcheln."
+    },
+    "135": {
+      "source": "SR:Nasi goreng",
+      "name": "Nasi goreng",
+      "ingredients": "gekochter Reis, Sojasauce, Zwiebel, Knoblauch, Ei",
+      "preparation": "Zwiebel und Knoblauch anbraten, Ei vollständig garen, frisch gekochten oder sicher gekühlten Reis und Sojasauce hinzufügen und gründlich erhitzen."
+    },
+    "136": {
+      "source": "PA:Sancocho",
+      "name": "Sancocho – Hühnersuppe",
+      "ingredients": "Hähnchen, Speiseyamswurzel, Zwiebel, Culantro, Brühe",
+      "preparation": "Hähnchen und geschälte Yamswurzel mit Zwiebel und Kräutern köcheln, bis die Yamswurzel weich ist und das Hähnchen 74 °C erreicht."
+    },
+    "137": {
+      "source": "NI:Güirilas",
+      "name": "Güirilas – Maisfladen",
+      "ingredients": "frischer Zuckermais, Salz, Käse",
+      "preparation": "Mais zu dickem Teig zerkleinern, Fladen formen und in einer Pfanne vollständig garen; mit Käse servieren."
+    },
+    "138": {
+      "source": "HN:Baleadas",
+      "name": "Baleadas",
+      "ingredients": "Weizentortillas, gekochte Bohnen, Käse, Sauerrahm",
+      "preparation": "Tortillas und zerdrückte gekochte Bohnen erhitzen, mit Bohnen, Käse und pasteurisiertem Sauerrahm füllen, zusammenklappen und servieren."
+    },
+    "139": {
+      "source": "SV:Pupusas",
+      "name": "Pupusas",
+      "ingredients": "Masa Harina, Wasser, Käse, gekochte Bohnen",
+      "preparation": "Maismehl mit Wasser vermengen, mit Käse oder gekochten Bohnen gefüllte Scheiben formen und auf einer Grillplatte vollständig garen."
+    },
+    "140": {
+      "source": "GT:Rellenitos de plátano",
+      "name": "Rellenitos de plátano",
+      "ingredients": "reife Kochbananen, gekochte schwarze Bohnen, Zucker, Öl",
+      "preparation": "Geschälte Kochbananen kochen, zerstampfen, mit zerdrückten gekochten Bohnen füllen, formen und goldbraun frittieren."
+    },
+    "141": {
+      "source": "BZ:Rice and beans",
+      "name": "Rice and beans – Reis mit Bohnen",
+      "ingredients": "Reis, gekochte Kidneybohnen, Kokosmilch, Zwiebel, Thymian",
+      "preparation": "Reis mit gekochten Bohnen, Kokosmilch und Gewürzen weich köcheln."
+    },
+    "142": {
+      "source": "HT:Soup joumou",
+      "name": "Soup joumou – Kürbissuppe",
+      "ingredients": "Kürbis, Rindfleisch, Karotte, Kohl, Kartoffel, Nudeln",
+      "preparation": "Rindfleisch weich köcheln, Kürbispüree und Gemüse hinzufügen, Nudeln in der Suppe gar kochen."
+    },
+    "143": {
+      "source": "BS:Peas and rice",
+      "name": "Peas and rice",
+      "ingredients": "Reis, gekochte Straucherbsen, Tomaten, Zwiebel, Thymian",
+      "preparation": "Zwiebel und Tomaten anschwitzen, Reis, gekochte Erbsen, Thymian und Wasser hinzufügen; köcheln, bis der Reis weich ist."
+    },
+    "144": {
+      "source": "BB:Cou-cou",
+      "name": "Cou-cou",
+      "ingredients": "Maisgrieß, Okra, Wasser, Butter",
+      "preparation": "Geschnittene Okra köcheln, Maisgrieß nach und nach einrühren und glatt und vollständig gar kochen."
+    },
+    "145": {
+      "source": "TT:Doubles-inspired chickpea flatbread",
+      "name": "Kichererbsenfladen nach Doubles-Art",
+      "ingredients": "Mehl, Hefe, Kurkuma, gekochte Kichererbsen, Currypulver",
+      "preparation": "Kleine Hefefladen formen und vollständig gar frittieren; Kichererbsen mit Curry köcheln lassen und zwischen den Fladen servieren."
+    },
+    "146": {
+      "source": "GD:Oil down-inspired vegetable stew",
+      "name": "Gemüseeintopf nach Oil-down-Art",
+      "ingredients": "Brotfrucht, Kürbis, Kokosmilch, Kurkuma, Blattgemüse",
+      "preparation": "Geschälte essbare Brotfrucht und Kürbis mit Kokosmilch und Kurkuma köcheln, gewaschenes Blattgemüse hinzufügen und weich garen. Fleischlose Variante."
+    },
+    "147": {
+      "source": "LC:Green fig and saltfish",
+      "name": "Grüne Kochbananen mit Salzfisch",
+      "ingredients": "grüne Kochbananen, gesalzener Kabeljau, Zwiebel, Tomaten",
+      "preparation": "Fisch nach Packungsanweisung im Kühlschrank entsalzen, vollständig garen und zerpflücken; mit gekochten geschälten Bananen und gedünstetem Gemüse servieren."
+    },
+    "148": {
+      "source": "VC:Roasted breadfruit and fish",
+      "name": "Geröstete Brotfrucht mit Fisch",
+      "ingredients": "essbare Brotfrucht, Fisch, Limette, Öl",
+      "preparation": "Vorbereitete Brotfrucht weich rösten; Fisch bis 63 °C Kerntemperatur garen und mit Limette servieren."
+    },
+    "149": {
+      "source": "AG:Fungee",
+      "name": "Fungee",
+      "ingredients": "Maisgrieß, Okra, Wasser",
+      "preparation": "Geschnittene Okra kochen, Maisgrieß nach und nach einrühren und dick und vollständig gar kochen."
+    },
+    "150": {
+      "source": "DM:Callaloo-style soup",
+      "name": "Suppe nach Callaloo-Art",
+      "ingredients": "Spinat, Kokosmilch, Zwiebel, Okra",
+      "preparation": "Gewaschenen Spinat, Zwiebel und Okra mit Kokosmilch weich köcheln; nach Wunsch pürieren. Variante mit Spinat."
+    },
+    "151": {
+      "source": "KN:Coconut dumplings",
+      "name": "Kokosklöße",
+      "ingredients": "Mehl, geriebene Kokosnuss, Wasser, Salz",
+      "preparation": "Zutaten zu einem festen Teig vermengen, kleine Klöße formen und vollständig gar kochen."
+    },
+    "152": {
+      "source": "CM:Ndolé-inspired greens",
+      "name": "Blattgemüse nach Ndolé-Art",
+      "ingredients": "Spinat, gemahlene Erdnüsse, Zwiebel, gegarte Garnelen",
+      "preparation": "Gewaschenes Blattgemüse mit Zwiebel und gemahlenen Erdnüssen vollständig gar köcheln, gegarte Garnelen hinzufügen und gründlich erhitzen. Variante mit Spinat."
+    },
+    "153": {
+      "source": "CI:Alloco",
+      "name": "Alloco – frittierte Kochbananen",
+      "ingredients": "reife Kochbananen, Öl, Salz",
+      "preparation": "Reife Kochbananen schälen und in Scheiben schneiden, in Öl goldbraun und weich frittieren, abtropfen lassen und würzen."
+    },
+    "154": {
+      "source": "BJ:Amiwo",
+      "name": "Amiwo",
+      "ingredients": "Maismehl, Tomaten, Zwiebel, Öl, Brühe",
+      "preparation": "Tomaten und Zwiebel in Öl garen, Brühe hinzufügen und Maismehl nach und nach einrühren; vollständig garen, bis die Masse dick ist."
+    },
+    "155": {
+      "source": "TG:Djenkoume",
+      "name": "Djenkoume",
+      "ingredients": "Maismehl, Tomaten, Zwiebel, Brühe, Öl",
+      "preparation": "Tomaten und Zwiebel mit Brühe köcheln, Maismehl einrühren und fest und vollständig gar kochen."
+    },
+    "156": {
+      "source": "BF:Riz gras",
+      "name": "Riz gras",
+      "ingredients": "Reis, Tomaten, Zwiebel, Paprika, Hähnchen",
+      "preparation": "Hähnchen mit Gemüse bis 74 °C Kerntemperatur garen, Reis und Brühe hinzufügen und köcheln, bis der Reis weich ist."
+    },
+    "157": {
+      "source": "ML:Tiguadege na",
+      "name": "Tiguadege na – Erdnusseintopf",
+      "ingredients": "Rindfleisch, Erdnusspaste, Tomaten, Zwiebel, Karotte",
+      "preparation": "Rindfleisch mit Tomaten und Gemüse köcheln, Erdnusspaste einrühren und garen, bis das Fleisch weich ist."
+    },
+    "158": {
+      "source": "NE:Dambou",
+      "name": "Dambou",
+      "ingredients": "Hirse-Couscous, Moringablätter, Zwiebel, Öl",
+      "preparation": "Hirse-Couscous nach Anleitung zubereiten, Moringablätter in Lebensmittelqualität und Zwiebel vollständig garen, vermengen und servieren."
+    },
+    "159": {
+      "source": "TD:Daraba",
+      "name": "Daraba",
+      "ingredients": "Okra, Blattgemüse, Süßkartoffel, Tomaten, Erdnusspaste",
+      "preparation": "Vorbereitetes Gemüse weich köcheln, Erdnusspaste einrühren und gründlich erhitzen."
+    },
+    "160": {
+      "source": "GN:Poulet yassa",
+      "name": "Poulet yassa – Hähnchen Yassa",
+      "ingredients": "Hähnchen, Zwiebel, Zitrone, Senf, Öl",
+      "preparation": "Hähnchen im Kühlschrank mit Zitrone und Senf marinieren, mit Zwiebel bis 74 °C Kerntemperatur garen."
+    },
+    "161": {
+      "source": "SL:Groundnut stew",
+      "name": "Erdnusseintopf",
+      "ingredients": "Erdnusspaste, Hähnchen, Tomaten, Zwiebel, Paprika",
+      "preparation": "Hähnchen mit Gemüse und Erdnusspaste köcheln, bis das Hähnchen innen 74 °C erreicht."
+    },
+    "162": {
+      "source": "LR:Palava sauce-inspired greens",
+      "name": "Blattgemüse nach Palava-Sauce-Art",
+      "ingredients": "Spinat, Zwiebel, Tomaten, Palmöl, gegarter Fisch",
+      "preparation": "Zwiebel, Tomaten und gewaschenen Spinat weich köcheln, gegarten Fisch hinzufügen und gründlich erhitzen. Vereinfachte Variante."
+    },
+    "163": {
+      "source": "GM:Domoda",
+      "name": "Domoda",
+      "ingredients": "Erdnusspaste, Kürbis, Tomaten, Zwiebel, Hähnchen",
+      "preparation": "Kürbis, Tomaten, Zwiebel und Hähnchen mit Erdnusspaste köcheln, bis das Gemüse weich ist und das Hähnchen 74 °C erreicht."
+    },
+    "164": {
+      "source": "GW:Caldo de mancarra",
+      "name": "Caldo de mancarra – Erdnusssuppe",
+      "ingredients": "gemahlene Erdnusspaste, Hähnchen, Zwiebel, Tomaten, Reis",
+      "preparation": "Hähnchen mit Zwiebel, Tomaten und Erdnusspaste bis 74 °C Kerntemperatur köcheln; auf gekochtem Reis servieren."
+    },
+    "165": {
+      "source": "CV:Cachupa",
+      "name": "Cachupa",
+      "ingredients": "Hominy-Mais, gekochte Bohnen, Süßkartoffel, Zwiebel, Fisch",
+      "preparation": "Vorbereiteten Hominy-Mais weich kochen, Bohnen und Gemüse hinzufügen, anschließend Fisch bis 63 °C Kerntemperatur garen."
+    },
+    "166": {
+      "source": "MR:Fish and rice",
+      "name": "Fisch mit Reis",
+      "ingredients": "Fisch, Reis, Tomaten, Karotte, Zwiebel",
+      "preparation": "Reis und Gemüse in Brühe weich köcheln; Fisch getrennt bis 63 °C garen und zusammen servieren."
+    },
+    "167": {
+      "source": "RW:Isombe-inspired greens",
+      "name": "Blattgemüse nach Isombe-Art",
+      "ingredients": "Spinat, Erdnusspaste, Zwiebel, Knoblauch",
+      "preparation": "Gewaschenen Spinat mit Zwiebel und Knoblauch garen, Erdnusspaste hinzufügen und köcheln. Diese Variante verzichtet auf Maniokblätter."
+    },
+    "168": {
+      "source": "BI:Ibiharage",
+      "name": "Ibiharage – rote Bohnen",
+      "ingredients": "gekochte rote Bohnen, Zwiebel, Knoblauch, Tomaten, Öl",
+      "preparation": "Zwiebel und Knoblauch anschwitzen, Tomaten und vollständig gekochte Bohnen hinzufügen und köcheln, bis sich die Aromen verbinden."
+    },
+    "169": {
+      "source": "MW:Nsima",
+      "name": "Nsima",
+      "ingredients": "Maisgrieß, Wasser",
+      "preparation": "Maisgrieß nach und nach in heißes Wasser einrühren und unter Rühren dick und vollständig gar kochen."
+    },
+    "170": {
+      "source": "AO:Funje",
+      "name": "Funje",
+      "ingredients": "handelsübliches essbares Maniokmehl, Wasser",
+      "preparation": "Handelsübliches, verarbeitetes Speisemaniokmehl verwenden; nach Packungsanweisung in Wasser dick kochen."
+    },
+    "171": {
+      "source": "MZ:Matapa-inspired spinach",
+      "name": "Spinat nach Matapa-Art",
+      "ingredients": "Spinat, Kokosmilch, Erdnüsse, Knoblauch",
+      "preparation": "Gewaschenen Spinat mit Kokosmilch, gemahlenen Erdnüssen und Knoblauch vollständig gar köcheln. Variante mit Spinat statt Maniokblättern."
+    },
+    "172": {
+      "source": "NA:Mahangu porridge",
+      "name": "Mahangu-Brei",
+      "ingredients": "Perlhirsemehl, Wasser",
+      "preparation": "Mehl in heißes Wasser einrühren und nach Packungsanweisung garen."
+    },
+    "173": {
+      "source": "BW:Seswaa",
+      "name": "Seswaa",
+      "ingredients": "Rindfleisch, Wasser, Salz",
+      "preparation": "Rindfleisch köcheln, bis es vollständig gegart und sehr zart ist, Knochen entfernen und Fleisch zerkleinern."
+    },
+    "174": {
+      "source": "LS:Papa and moroho",
+      "name": "Papa mit Moroho",
+      "ingredients": "Maisgrieß, Blattgemüse, Zwiebel",
+      "preparation": "Maisgrieß nach Packungsanweisung kochen; gewaschenes Blattgemüse mit Zwiebel weich dünsten."
+    },
+    "175": {
+      "source": "SZ:Sishwala",
+      "name": "Sishwala",
+      "ingredients": "Maisgrieß, Wasser, gekochte Bohnen",
+      "preparation": "Maisbrei dick und vollständig gar kochen; mit heißen gekochten Bohnen servieren."
+    },
+    "176": {
+      "source": "CD:Pondu-inspired spinach",
+      "name": "Spinat nach Pondu-Art",
+      "ingredients": "Spinat, Zwiebel, Aubergine, Palmöl",
+      "preparation": "Gewaschenen Spinat, Zwiebel und Aubergine in Öl weich schmoren. Variante mit Spinat statt Maniokblättern."
+    },
+    "177": {
+      "source": "CG:Saka-saka-inspired stew",
+      "name": "Eintopf nach Saka-saka-Art",
+      "ingredients": "Spinat, Zwiebel, Tomaten, Erdnusspaste",
+      "preparation": "Zwiebel und Tomaten garen, gewaschenen Spinat und Erdnusspaste hinzufügen und weich köcheln. Variante mit Spinat."
+    },
+    "178": {
+      "source": "GA:Poulet nyembwe",
+      "name": "Poulet nyembwe",
+      "ingredients": "Hähnchen, fertige Palmnusssauce, Zwiebel, Knoblauch",
+      "preparation": "Hähnchen mit Zwiebel, Knoblauch und Sauce köcheln, bis das Fleisch innen 74 °C erreicht."
+    },
+    "179": {
+      "source": "GQ:Fish in peanut sauce",
+      "name": "Fisch in Erdnusssauce",
+      "ingredients": "Fisch, Erdnusspaste, Tomaten, Zwiebel",
+      "preparation": "Zwiebel und Tomaten mit Erdnusspaste köcheln, Fisch hinzufügen und bis 63 °C Kerntemperatur garen."
+    },
+    "180": {
+      "source": "CF:Kanda",
+      "name": "Kanda – Fleischbällchen mit Kürbiskernen",
+      "ingredients": "Rinderhackfleisch, Kürbiskerne, Zwiebel, Tomaten",
+      "preparation": "Hackfleisch mit gemahlenen Kernen und Zwiebel vermengen, Bällchen formen und in Tomatensauce bis 71 °C Kerntemperatur köcheln."
+    },
+    "181": {
+      "source": "ST:Calulu-inspired fish stew",
+      "name": "Fischeintopf nach Calulu-Art",
+      "ingredients": "Fisch, Okra, Tomaten, Zwiebel, Spinat",
+      "preparation": "Gewaschenes Gemüse weich köcheln, Fisch hinzufügen und bis 63 °C Kerntemperatur garen. Vereinfachte Variante."
+    },
+    "182": {
+      "source": "SS:Kisra-inspired flatbread",
+      "name": "Fladenbrot nach Kisra-Art",
+      "ingredients": "Sorghummehl, Wasser, Backpulver",
+      "preparation": "Teig vermengen, dünn auf einer heißen Grillplatte verteilen und vollständig garen. Nicht fermentierte Variante."
+    },
+    "183": {
+      "source": "ER:Shiro",
+      "name": "Shiro",
+      "ingredients": "Kichererbsenmehl, Zwiebel, Tomaten, Berbere",
+      "preparation": "Zwiebel, Tomaten und Gewürze anschwitzen; Kichererbsenmehl und Wasser einrühren und gründlich garen."
+    },
+    "184": {
+      "source": "DJ:Skoudehkaris",
+      "name": "Skoudehkaris",
+      "ingredients": "Reis, Lamm, Zwiebel, Tomaten, Kardamom",
+      "preparation": "Lamm mit Gemüse und Gewürzen weich köcheln, Reis und Brühe hinzufügen und vollständig garen."
+    },
+    "185": {
+      "source": "SO:Bariis iskukaris",
+      "name": "Bariis iskukaris",
+      "ingredients": "Reis, Zwiebel, Tomaten, Kreuzkümmel, Kardamom",
+      "preparation": "Zwiebel und Gewürze anschwitzen, Tomaten, Reis und Brühe hinzufügen und köcheln, bis der Reis weich ist."
+    },
+    "186": {
+      "source": "KM:Coconut fish curry",
+      "name": "Fischcurry mit Kokosmilch",
+      "ingredients": "Fisch, Kokosmilch, Zwiebel, Kurkuma, Limette",
+      "preparation": "Zwiebel und Gewürze in Kokosmilch köcheln, Fisch hinzufügen und bis 63 °C garen; mit Limette abschmecken."
+    },
+    "187": {
+      "source": "MU:Rougaille",
+      "name": "Rougaille",
+      "ingredients": "Tomaten, Zwiebel, Knoblauch, Ingwer, Thymian",
+      "preparation": "Zwiebel, Knoblauch und Ingwer anschwitzen, Tomaten und Thymian hinzufügen und zu einer dicken Sauce einkochen."
+    },
+    "188": {
+      "source": "SC:Creole fish curry",
+      "name": "Kreolisches Fischcurry",
+      "ingredients": "Fisch, Kokosmilch, Currygewürze, Zwiebel",
+      "preparation": "Zwiebel und Gewürze mit Kokosmilch garen, Fisch hinzufügen und bis 63 °C Kerntemperatur köcheln."
+    },
+    "189": {
+      "source": "KI:Fish with coconut and rice",
+      "name": "Fisch mit Kokosmilch und Reis",
+      "ingredients": "Fisch, Kokosmilch, Reis, Limette",
+      "preparation": "Reis kochen, Fisch in Kokosmilch bis 63 °C Kerntemperatur köcheln und mit Limette abschmecken."
+    },
+    "190": {
+      "source": "TV:Coconut breadfruit",
+      "name": "Brotfrucht mit Kokosmilch",
+      "ingredients": "essbare Brotfrucht, Kokosmilch, Wasser",
+      "preparation": "Brotfrucht schälen und entkernen, weich kochen und mit Kokosmilch köcheln lassen."
+    },
+    "191": {
+      "source": "NR:Grilled fish with coconut",
+      "name": "Gegrillter Fisch mit Kokosnuss",
+      "ingredients": "Fisch, Kokosnuss, Limette, Öl",
+      "preparation": "Fisch bis 63 °C Kerntemperatur grillen und mit geriebener Kokosnuss und Limette servieren."
+    },
+    "192": {
+      "source": "PW:Taro with coconut milk",
+      "name": "Taro mit Kokosmilch",
+      "ingredients": "handelsüblicher essbarer Taro, Kokosmilch, Wasser",
+      "preparation": "Essbaren Taro schälen, vollständig weich kochen, Kochwasser wegschütten und mit Kokosmilch köcheln. Taro niemals roh essen."
+    },
+    "193": {
+      "source": "FM:Breadfruit and coconut mash",
+      "name": "Brotfrucht-Kokos-Püree",
+      "ingredients": "essbare Brotfrucht, Kokosmilch, Salz",
+      "preparation": "Brotfrucht schälen und entkernen, weich garen und mit warmer Kokosmilch zerstampfen."
+    },
+    "194": {
+      "source": "MH:Fish and breadfruit",
+      "name": "Fisch mit Brotfrucht",
+      "ingredients": "Fisch, essbare Brotfrucht, Kokosmilch",
+      "preparation": "Geschälte und entkernte Brotfrucht weich kochen; Fisch in Kokosmilch bis 63 °C Kerntemperatur köcheln."
+    },
+    "195": {
+      "source": "UA:Varenyky with cherries",
+      "name": "Warenyky mit Kirschen",
+      "ingredients": "Mehl, Wasser, entsteinte Kirschen, Zucker",
+      "preparation": "Mehl und Wasser zu Teig kneten, Teigkreise mit Kirschen und Zucker füllen, verschließen und kochen, bis der Teig gar ist."
+    },
+    "196": {
+      "source": "UA:Holubtsi",
+      "name": "Holubzi – Kohlrouladen",
+      "ingredients": "Kohl, Schweine- oder Rinderhackfleisch, Reis, Tomaten, Zwiebel",
+      "preparation": "Kohlblätter weich machen, mit gekochtem Reis und Hackfleisch füllen, aufrollen und in Tomatensauce köcheln, bis die Füllung 71 °C erreicht."
+    },
+    "197": {
+      "source": "UA:Syrnyky",
+      "name": "Syrnyky – Quarkküchlein",
+      "ingredients": "Quark, Ei, Mehl, Zucker, Öl",
+      "preparation": "Quark, Ei, Zucker und Mehl vermengen, kleine Küchlein formen und bei mittlerer Hitze innen vollständig gar braten."
+    },
+    "198": {
+      "source": "UA:Banosh",
+      "name": "Banosh",
+      "ingredients": "Maisgrieß, Sauerrahm, Wasser, Schafskäse",
+      "preparation": "Mit Wasser verdünnten Sauerrahm erhitzen, Maisgrieß einrühren und sanft weich garen; mit Käse garnieren."
+    },
+    "199": {
+      "source": "MD:Plăcinte with cheese",
+      "name": "Plăcinte mit Käse",
+      "ingredients": "Mehl, Wasser, Öl, Quark, Dill",
+      "preparation": "Weichen Teig kneten, ruhen lassen, dünn ausrollen, mit Quark und Dill füllen, zusammenklappen und in der Pfanne braten, bis der Teig vollständig gar ist."
     }
   }
 };
