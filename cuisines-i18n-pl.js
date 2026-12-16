@@ -1,4 +1,4 @@
-/* Partial translation: 300/1000. Not enabled until complete. */
+/* Partial translation: 350/1000. Not enabled until complete. */
 window.SUNLIGHT_CUISINES_PL={
   "labels": [
     "Kuchnie świata",
@@ -1812,6 +1812,306 @@ window.SUNLIGHT_CUISINES_PL={
       "name": "Banica",
       "ingredients": "ciasto filo, ser sirene, jajka, jogurt, olej",
       "preparation": "Napełnij arkusze filo serem, jajkami i jogurtem, zwiń i ułóż w naczyniu do pieczenia. Piecz w 180°C do zrumienienia i osiągnięcia 71°C wewnątrz nadzienia."
+    },
+    "300": {
+      "source": "BG:Tarator",
+      "name": "Tarator",
+      "ingredients": "jogurt, ogórek, czosnek, koperek, orzechy włoskie, woda",
+      "preparation": "Wymieszaj pokrojony umyty ogórek z jogurtem, wodą pitną, czosnkiem, koperkiem i orzechami. Schłodź przed podaniem."
+    },
+    "301": {
+      "source": "BG:Mish-mash",
+      "name": "Misz-masz",
+      "ingredients": "jajka, papryka, pomidor, ser sirene, cebula",
+      "preparation": "Podsmaż warzywa do miękkości, dodaj ser i roztrzepane jajka, smaż do całkowitego ścięcia jajek."
+    },
+    "302": {
+      "source": "BG:Bob chorba",
+      "name": "Bob czorba",
+      "ingredients": "ugotowana biała fasola, marchew, cebula, pomidor, mięta",
+      "preparation": "Gotuj warzywa do miękkości, dodaj ugotowaną fasolę i miętę, doprowadź do lekkiego wrzenia i dokładnie podgrzej."
+    },
+    "303": {
+      "source": "RS:Proja",
+      "name": "Proja",
+      "ingredients": "kasza kukurydziana, jogurt, jajka, olej, proszek do pieczenia",
+      "preparation": "Wymieszaj składniki na ciasto, przelej do natłuszczonej formy i piecz w 190°C do zestalenia środka."
+    },
+    "304": {
+      "source": "RS:Ajvar",
+      "name": "Ajvar",
+      "ingredients": "czerwona papryka, bakłażan, czosnek, olej, ocet",
+      "preparation": "Upiecz warzywa do miękkości, obierz, zmiksuj i duś z czosnkiem, olejem i octem. Przechowuj w lodówce; przepis nie nadaje się do konserwowania w temperaturze pokojowej."
+    },
+    "305": {
+      "source": "RS:Ćevapi",
+      "name": "Ćevapi",
+      "ingredients": "mielona wołowina i jagnięcina, sól, pieprz, cebula",
+      "preparation": "Dopraw mięso, uformuj małe kiełbaski i grilluj do osiągnięcia 71°C wewnątrz. Podawaj z cebulą."
+    },
+    "306": {
+      "source": "RS:Gibanica",
+      "name": "Gibanica",
+      "ingredients": "ciasto filo, świeży ser, jajka, jogurt, olej",
+      "preparation": "Wymieszaj ser, jajka i jogurt, układaj warstwami z pogniecionym filo w natłuszczonym naczyniu. Piecz w 180°C do osiągnięcia 71°C w nadzieniu."
+    },
+    "307": {
+      "source": "HR:Crni rižot",
+      "name": "Czarne risotto",
+      "ingredients": "ryż, mątwa, atrament kałamarnicy do celów spożywczych, cebula, bulion",
+      "preparation": "Podsmaż przygotowaną mątwę i cebulę, dodaj ryż i stopniowo dolewaj bulion. Wmieszaj atrament i gotuj do pełnej gotowości owoców morza oraz miękkości ryżu."
+    },
+    "308": {
+      "source": "HR:Soparnik",
+      "name": "Soparnik",
+      "ingredients": "mąka, woda, boćwina, cebula, oliwa, czosnek",
+      "preparation": "Rozwałkuj dwa cienkie płaty ciasta, napełnij umytą, posiekaną boćwiną i cebulą, zlep i piecz do pełnego ugotowania ciasta i nadzienia. Posmaruj oliwą czosnkową."
+    },
+    "309": {
+      "source": "HR:Fritule",
+      "name": "Fritule",
+      "ingredients": "mąka, jogurt, jajko, cukier, proszek do pieczenia, rodzynki",
+      "preparation": "Wymieszaj gęste ciasto, smaż małe porcje nakładane łyżką do zrumienienia i pełnej gotowości w środku. Odsącz i podawaj."
+    },
+    "310": {
+      "source": "HR:Maneštra",
+      "name": "Maneštra",
+      "ingredients": "ugotowana fasola, kukurydza, ziemniak, marchew, cebula",
+      "preparation": "Gotuj pokrojone warzywa i kukurydzę do miękkości, dodaj ugotowaną fasolę i dokładnie podgrzej."
+    },
+    "311": {
+      "source": "GB:Shepherd's pie",
+      "name": "Zapiekanka pasterska",
+      "ingredients": "mielona jagnięcina, ziemniaki, marchew, cebula, groszek, bulion",
+      "preparation": "Gotuj mieloną jagnięcinę z warzywami i bulionem do 71°C w mięsie, przykryj purée ziemniaczanym i zapiekaj, aż całość będzie bardzo gorąca."
+    },
+    "312": {
+      "source": "GB:Yorkshire pudding",
+      "name": "Yorkshire pudding",
+      "ingredients": "mąka, mleko, jajka, olej",
+      "preparation": "Roztrzep ciasto, ostrożnie wlej do rozgrzanej, natłuszczonej formy na muffiny. Piecz w 220°C, aż wyrośnie i całkowicie się zetnie."
+    },
+    "313": {
+      "source": "GB:Apple crumble",
+      "name": "Jabłka pod kruszonką",
+      "ingredients": "jabłka, mąka, masło, cukier, cynamon",
+      "preparation": "Ułóż pokrojone jabłka w naczyniu, rozetrzyj masło z mąką i cukrem, posyp kruszonką i piecz w 180°C do miękkości jabłek i wypieczenia kruszonki."
+    },
+    "314": {
+      "source": "GB:Welsh rarebit",
+      "name": "Welsh rarebit – walijskie grzanki serowe",
+      "ingredients": "chleb, cheddar, mleko, mąka, musztarda",
+      "preparation": "Ugotuj gęsty sos z mleka i mąki, dodaj ser i musztardę, rozsmaruj na grzankach i zapiekaj, aż sos zacznie bulgotać."
+    },
+    "315": {
+      "source": "IE:Irish stew",
+      "name": "Gulasz irlandzki",
+      "ingredients": "jagnięcina, ziemniaki, marchew, cebula, bulion",
+      "preparation": "Duś jagnięcinę z cebulą w bulionie do miękkości, dodaj ziemniaki i marchew, gotuj do pełnej gotowości."
+    },
+    "316": {
+      "source": "IE:Soda bread",
+      "name": "Irlandzki chleb sodowy",
+      "ingredients": "mąka, maślanka, soda oczyszczona, sól",
+      "preparation": "Wymieszaj suche składniki z maślanką na miękkie ciasto, uformuj bochenek i piecz w 200°C do pełnego wypieczenia."
+    },
+    "317": {
+      "source": "IE:Boxty",
+      "name": "Boxty – irlandzkie placki ziemniaczane",
+      "ingredients": "surowe ziemniaki, purée ziemniaczane, mąka, mleko, masło",
+      "preparation": "Wymieszaj starte surowe ziemniaki z purée, mąką i mlekiem. Smaż małe placki do pełnej gotowości."
+    },
+    "318": {
+      "source": "IE:Champ",
+      "name": "Champ – purée z dymką",
+      "ingredients": "ziemniaki, dymka, mleko, masło",
+      "preparation": "Ugotuj i rozgnieć ziemniaki, podgrzej posiekaną dymkę w mleku, dodaj do purée wraz z masłem."
+    },
+    "319": {
+      "source": "NL:Erwtensoep",
+      "name": "Erwtensoep – holenderska grochówka",
+      "ingredients": "groch łuskany, por, marchew, seler korzeniowy, ugotowana kiełbasa wędzona",
+      "preparation": "Gotuj opłukany groch z pokrojonymi warzywami do miękkości i zgęstnienia, dodaj kiełbasę i dokładnie podgrzej."
+    },
+    "320": {
+      "source": "NL:Poffertjes",
+      "name": "Poffertjes",
+      "ingredients": "mąka gryczana, mąka pszenna, drożdże, mleko, masło",
+      "preparation": "Odstaw ciasto drożdżowe do wyrośnięcia, smaż małe placuszki na specjalnej patelni do pełnej gotowości w środku. Podawaj z masłem."
+    },
+    "321": {
+      "source": "NL:Hutspot",
+      "name": "Hutspot",
+      "ingredients": "ziemniaki, marchew, cebula, masło",
+      "preparation": "Ugotuj ziemniaki, marchew i cebulę do miękkości, odcedź i rozgnieć z masłem."
+    },
+    "322": {
+      "source": "NL:Appeltaart",
+      "name": "Holenderska szarlotka",
+      "ingredients": "mąka, masło, cukier, jajko, jabłka, cynamon",
+      "preparation": "Przygotuj ciasto, wyłóż nim formę, napełnij pokrojonymi jabłkami z cynamonem, przykryj paskami ciasta i piecz w 180°C do pełnego wypieczenia."
+    },
+    "323": {
+      "source": "SE:Köttbullar",
+      "name": "Szwedzkie klopsiki",
+      "ingredients": "mielona wołowina i wieprzowina, bułka tarta, mleko, cebula, jajko",
+      "preparation": "Połącz mięso z namoczoną bułką tartą, cebulą i jajkiem, uformuj klopsiki i smaż do 71°C wewnątrz."
+    },
+    "324": {
+      "source": "SE:Raggmunk",
+      "name": "Raggmunk – szwedzkie placki ziemniaczane",
+      "ingredients": "ziemniaki, mąka, mleko, jajko, masło",
+      "preparation": "Wymieszaj starte ziemniaki z ciastem, smaż cienkie placki z obu stron do pełnego ugotowania ziemniaków i ciasta."
+    },
+    "325": {
+      "source": "SE:Kanelbullar",
+      "name": "Kanelbullar – bułeczki cynamonowe",
+      "ingredients": "mąka, drożdże, mleko, masło, cukier, cynamon",
+      "preparation": "Przygotuj ciasto drożdżowe, odstaw do wyrośnięcia, rozwałkuj, posmaruj masłem i posyp cukrem z cynamonem. Zwiń, pokrój i piecz w 200°C do pełnego wypieczenia."
+    },
+    "326": {
+      "source": "SE:Pytt i panna",
+      "name": "Pytt i panna",
+      "ingredients": "ugotowane ziemniaki, ugotowana wołowina, cebula, jajko",
+      "preparation": "Pokrój ugotowane ziemniaki i wołowinę w kostkę, smaż z cebulą, aż całość będzie bardzo gorąca. Podawaj z całkowicie ugotowanym jajkiem."
+    },
+    "327": {
+      "source": "FI:Karjalanpiirakka",
+      "name": "Pierogi karelskie",
+      "ingredients": "mąka żytnia, woda, ryż, mleko, masło",
+      "preparation": "Ugotuj ryż w mleku, rozwałkuj żytnie ciasto na cienkie owale, napełnij i zaciśnij brzegi. Piecz do pełnego wypieczenia ciasta i posmaruj masłem."
+    },
+    "328": {
+      "source": "FI:Pannukakku",
+      "name": "Pannukakku – fiński naleśnik pieczony",
+      "ingredients": "mleko, jajka, mąka, cukier, masło",
+      "preparation": "Roztrzep składniki ciasta, przelej do formy wysmarowanej masłem i piecz w 200°C do całkowitego ścięcia i zrumienienia."
+    },
+    "329": {
+      "source": "FI:Mustikkapiirakka",
+      "name": "Fińskie ciasto jagodowe",
+      "ingredients": "mąka, masło, jagody, kwaśna śmietana, jajko, cukier",
+      "preparation": "Wyłóż formę ciastem, dodaj jagody i mieszaninę śmietany z jajkiem. Piecz w 180°C, aż nadzienie się zetnie i osiągnie co najmniej 71°C."
+    },
+    "330": {
+      "source": "FI:Kaalilaatikko",
+      "name": "Fińska zapiekanka z kapustą",
+      "ingredients": "kapusta, mielona wołowina, ugotowany ryż, cebula, bulion",
+      "preparation": "Usmaż mieloną wołowinę do 71°C, zmiękcz kapustę i cebulę, połącz z ryżem i bulionem, piecz, aż całość będzie bardzo gorąca."
+    },
+    "331": {
+      "source": "NO:Fårikål",
+      "name": "Fårikål",
+      "ingredients": "jagnięcina, kapusta, czarny pieprz w ziarnach, woda",
+      "preparation": "Układaj jagnięcinę i kapustę warstwami z pieprzem, dodaj wodę i duś pod przykryciem, aż mięso będzie bezpiecznie ugotowane i miękkie."
+    },
+    "332": {
+      "source": "NO:Fiskekaker",
+      "name": "Norweskie kotlety rybne",
+      "ingredients": "biała ryba, mleko, skrobia ziemniaczana, sól",
+      "preparation": "Zmiksuj schłodzoną rybę bez ości z mlekiem i skrobią, uformuj kotleciki i smaż, aż osiągną 63°C wewnątrz."
+    },
+    "333": {
+      "source": "NO:Lefse",
+      "name": "Lefse",
+      "ingredients": "ugotowane ziemniaki, mąka, masło, śmietanka",
+      "preparation": "Rozgnieć ostudzone ziemniaki z masłem, śmietanką i mąką, cienko rozwałkuj i smaż na gorącej płycie do pełnej gotowości."
+    },
+    "334": {
+      "source": "NO:Lapskaus",
+      "name": "Lapskaus",
+      "ingredients": "wołowina, ziemniak, marchew, brukiew, cebula, bulion",
+      "preparation": "Duś pokrojoną w kostkę wołowinę w bulionie do miękkości, dodaj pokrojone w kostkę warzywa i gotuj do pełnej gotowości wszystkich składników."
+    },
+    "335": {
+      "source": "AZ:Qutab with greens",
+      "name": "Kutaby z ziołami",
+      "ingredients": "mąka, woda, szpinak, koperek, kolendra, masło",
+      "preparation": "Rozwałkuj cienkie krążki ciasta, napełnij umytymi posiekanymi ziołami, złóż i smaż na patelni z obu stron do pełnej gotowości."
+    },
+    "336": {
+      "source": "AZ:Kükü",
+      "name": "Kükü",
+      "ingredients": "jajka, pietruszka, kolendra, koperek, dymka",
+      "preparation": "Wymieszaj roztrzepane jajka z umytą posiekaną zieleniną, smaż pod przykryciem na małym ogniu do całkowitego ścięcia."
+    },
+    "337": {
+      "source": "AZ:Piti-inspired lamb stew",
+      "name": "Gulasz jagnięcy inspirowany piti",
+      "ingredients": "jagnięcina, ugotowana ciecierzyca, ziemniak, cebula, szafran",
+      "preparation": "Duś jagnięcinę z cebulą do miękkości mięsa, dodaj ziemniak i ugotowaną ciecierzycę, gotuj do pełnej gotowości i dopraw szafranem."
+    },
+    "338": {
+      "source": "AZ:Şəkərbura",
+      "name": "Şəkərbura",
+      "ingredients": "mąka, masło, mleko, jajko, orzechy laskowe, cukier",
+      "preparation": "Przygotuj miękkie ciasto, napełnij małe krążki mielonymi orzechami laskowymi i cukrem, zlep i piecz do pełnego wypieczenia ciasta."
+    },
+    "339": {
+      "source": "UZ:Manti",
+      "name": "Manty",
+      "ingredients": "mąka, woda, mielona jagnięcina, cebula, sól",
+      "preparation": "Zagnieć ciasto, rozwałkuj na cienkie kwadraty, napełnij doprawionym mięsem z cebulą, zlep i gotuj na parze, aż nadzienie osiągnie 71°C."
+    },
+    "340": {
+      "source": "UZ:Samsa with pumpkin",
+      "name": "Samsa z dynią",
+      "ingredients": "ciasto, dynia, cebula, kmin rzymski, olej",
+      "preparation": "Napełnij krążki ciasta pokrojoną w kostkę dynią, cebulą i kminem, zlep w trójkąty i piecz w 200°C do pełnej gotowości ciasta i dyni."
+    },
+    "341": {
+      "source": "UZ:Shurpa",
+      "name": "Szurpa",
+      "ingredients": "jagnięcina, ziemniaki, marchew, cebula, pomidor",
+      "preparation": "Gotuj jagnięcinę do miękkości, dodaj duże kawałki warzyw i gotuj do pełnej gotowości mięsa i warzyw."
+    },
+    "342": {
+      "source": "UZ:Achichuk",
+      "name": "Achichuk",
+      "ingredients": "pomidory, cebula, chili, sól",
+      "preparation": "Umyj pomidory i chili, cienko pokrój pomidory i obraną cebulę, wymieszaj i dopraw tuż przed podaniem."
+    },
+    "343": {
+      "source": "IL:Shakshuka",
+      "name": "Szakszuka",
+      "ingredients": "jajka, pomidor, papryka, cebula, kmin rzymski",
+      "preparation": "Duś warzywa z kminem na gęsty sos, wbij jajka i gotuj pod przykryciem, aż białka i żółtka się zetną."
+    },
+    "344": {
+      "source": "IL:Sabich",
+      "name": "Sabich",
+      "ingredients": "pita, bakłażan, jajko na twardo, ogórek, tahini",
+      "preparation": "Upiecz lub usmaż bakłażana do miękkości, napełnij pitę bakłażanem, ugotowanym jajkiem, umytym ogórkiem i tahini."
+    },
+    "345": {
+      "source": "IL:Ptitim",
+      "name": "Ptitim",
+      "ingredients": "kuskus izraelski, cebula, oliwa, bulion",
+      "preparation": "Krótko podsmaż cebulę i ptitim, dodaj bulion i gotuj zgodnie z instrukcją na opakowaniu do miękkości."
+    },
+    "346": {
+      "source": "IL:Challah",
+      "name": "Chałka",
+      "ingredients": "mąka, drożdże, woda, jajka, olej, cukier",
+      "preparation": "Zagnieć wzbogacone ciasto drożdżowe, pozostaw do wyrośnięcia, zapleć w warkocz, posmaruj jajkiem i piecz w 180°C do pełnego wypieczenia."
+    },
+    "347": {
+      "source": "MA:Harira",
+      "name": "Harira",
+      "ingredients": "pomidor, soczewica, ugotowana ciecierzyca, cebula, seler, kolendra",
+      "preparation": "Gotuj pomidor, warzywa i soczewicę do miękkości, dodaj ugotowaną ciecierzycę oraz umytą kolendrę i dokładnie podgrzej."
+    },
+    "348": {
+      "source": "MA:Chicken tagine with olives",
+      "name": "Tadżin z kurczakiem i oliwkami",
+      "ingredients": "kurczak, cebula, oliwki, kiszona cytryna, imbir, kurkuma",
+      "preparation": "Duś kurczaka z cebulą, przyprawami i odrobiną wody, aż mięso osiągnie 74°C. Dodaj oliwki i kupną konserwowaną cytrynę, dokładnie podgrzej."
+    },
+    "349": {
+      "source": "MA:Couscous with vegetables",
+      "name": "Kuskus z warzywami",
+      "ingredients": "kuskus, marchew, cukinia, dynia, ugotowana ciecierzyca, bulion",
+      "preparation": "Gotuj warzywa w doprawionym bulionie, dodaj ugotowaną ciecierzycę, przygotuj kuskus zgodnie z instrukcją i podawaj razem."
     }
   }
 };
