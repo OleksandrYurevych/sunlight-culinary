@@ -16,8 +16,8 @@
 @media screen {
  #culinaryCommunity{
  background-color:var(--meal-surface,#241a15);
- background-image:linear-gradient(90deg,rgba(20,12,8,.34),rgba(20,12,8,.82) 30%,rgba(20,12,8,.82) 70%,rgba(20,12,8,.34)),url('./culinary-community-background.webp');
- background-image:linear-gradient(90deg,color-mix(in srgb,var(--meal-surface,#241a15) 36%,transparent),color-mix(in srgb,var(--meal-surface,#241a15) 82%,transparent) 30%,color-mix(in srgb,var(--meal-surface,#241a15) 82%,transparent) 70%,color-mix(in srgb,var(--meal-surface,#241a15) 36%,transparent)),url('./culinary-community-background.webp');
+ background-image:linear-gradient(90deg,rgba(20,12,8,.34),rgba(20,12,8,.82) 30%,rgba(20,12,8,.82) 70%,rgba(20,12,8,.34)),url('./%D0%9A%D1%83%D0%BB%D0%B8%D0%BD%D0%B0%D1%80%D0%BD%D0%B0%D1%8F%20%D1%81%D1%82%D1%83%D0%B4%D0%B8%D1%8F_%20%D0%BA%D0%B0%D0%BC%D0%B5%D1%80%D0%B0%2C%20%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D0%B8%20%D0%B8%20%D0%B1%D0%BB%D1%8E%D0%B4%D0%BE.png');
+ background-image:linear-gradient(90deg,color-mix(in srgb,var(--meal-surface,#241a15) 36%,transparent),color-mix(in srgb,var(--meal-surface,#241a15) 82%,transparent) 30%,color-mix(in srgb,var(--meal-surface,#241a15) 82%,transparent) 70%,color-mix(in srgb,var(--meal-surface,#241a15) 36%,transparent)),url('./%D0%9A%D1%83%D0%BB%D0%B8%D0%BD%D0%B0%D1%80%D0%BD%D0%B0%D1%8F%20%D1%81%D1%82%D1%83%D0%B4%D0%B8%D1%8F_%20%D0%BA%D0%B0%D0%BC%D0%B5%D1%80%D0%B0%2C%20%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D0%B8%20%D0%B8%20%D0%B1%D0%BB%D1%8E%D0%B4%D0%BE.png');
  background-size:cover;
  background-position:center;
  background-repeat:no-repeat;
@@ -25,5 +25,5 @@
  #culinaryCommunity :is(.culinary-community-brand,.culinary-community-title,.culinary-community-desc,p){text-shadow:0 1px 4px #080502}
 }
 @media screen and (max-width:600px){
- #culinaryCommunity{background-image:linear-gradient(rgba(20,12,8,.76),rgba(20,12,8,.83)),url('./culinary-community-background.webp');background-position:center}
+ #culinaryCommunity{background-image:linear-gradient(rgba(20,12,8,.76),rgba(20,12,8,.83)),url('./%D0%9A%D1%83%D0%BB%D0%B8%D0%BD%D0%B0%D1%80%D0%BD%D0%B0%D1%8F%20%D1%81%D1%82%D1%83%D0%B4%D0%B8%D1%8F_%20%D0%BA%D0%B0%D0%BC%D0%B5%D1%80%D0%B0%2C%20%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D0%B8%20%D0%B8%20%D0%B1%D0%BB%D1%8E%D0%B4%D0%BE.png');background-position:center}
 }
