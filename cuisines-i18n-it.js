@@ -1,4 +1,4 @@
-/* Italian translation: 320/1000; not yet enabled in the UI. */
+/* Italian translation: 420/1000; not yet enabled in the UI. */
 window.SUNLIGHT_CUISINES_IT={
   "labels": [
     "Cucine del mondo",
@@ -1932,6 +1932,606 @@ window.SUNLIGHT_CUISINES_IT={
       "name": "Erwtensoep – zuppa olandese di piselli",
       "ingredients": "piselli spezzati, porro, carota, sedano rapa, salume affumicato cotto",
       "preparation": "Cuocere i piselli sciacquati con le verdure tagliate finché sono teneri e la zuppa si addensa, aggiungere il salume e scaldare bene."
+    },
+    "320": {
+      "source": "NL:Poffertjes",
+      "name": "Poffertjes – mini frittelle olandesi",
+      "ingredients": "farina di grano saraceno, farina di frumento, lievito di birra, latte, burro",
+      "preparation": "Lasciare lievitare l'impasto, cuocere piccole frittelle nell'apposita padella fino a completa cottura interna e servire con burro."
+    },
+    "321": {
+      "source": "NL:Hutspot",
+      "name": "Hutspot – purè olandese di carote",
+      "ingredients": "patate, carote, cipolle, burro",
+      "preparation": "Lessare patate, carote e cipolle finché sono tenere, scolare e schiacciare con burro."
+    },
+    "322": {
+      "source": "NL:Appeltaart",
+      "name": "Appeltaart – torta di mele olandese",
+      "ingredients": "farina, burro, zucchero, uovo, mele, cannella",
+      "preparation": "Preparare la pasta, foderare uno stampo, farcire con mele affettate e cannella, coprire con strisce di pasta e cuocere a 180 °C fino a cottura."
+    },
+    "323": {
+      "source": "SE:Köttbullar",
+      "name": "Köttbullar – polpette svedesi",
+      "ingredients": "manzo e maiale macinati, pangrattato, latte, cipolla, uovo",
+      "preparation": "Mescolare la carne con pangrattato ammollato, cipolla e uovo, formare polpette e cuocere fino a 71 °C al cuore."
+    },
+    "324": {
+      "source": "SE:Raggmunk",
+      "name": "Raggmunk – frittelle svedesi di patate",
+      "ingredients": "patate, farina, latte, uovo, burro",
+      "preparation": "Mescolare le patate grattugiate con la pastella e cuocere frittelle sottili su entrambi i lati fino a cottura di patate e pastella."
+    },
+    "325": {
+      "source": "SE:Kanelbullar",
+      "name": "Kanelbullar – girelle svedesi alla cannella",
+      "ingredients": "farina, lievito di birra, latte, burro, zucchero, cannella",
+      "preparation": "Preparare l'impasto e farlo lievitare, stenderlo e spalmarlo con burro, zucchero e cannella, arrotolare, tagliare e cuocere a 200 °C fino a cottura."
+    },
+    "326": {
+      "source": "SE:Pytt i panna",
+      "name": "Pytt i panna – patate saltate alla svedese",
+      "ingredients": "patate cotte, manzo cotto, cipolla, uovo",
+      "preparation": "Tagliare a dadini patate e manzo cotti, saltare con cipolla finché tutto è ben caldo; servire con uovo completamente cotto."
+    },
+    "327": {
+      "source": "FI:Karjalanpiirakka",
+      "name": "Karjalanpiirakka – tortine careliane",
+      "ingredients": "farina di segale, acqua, riso, latte, burro",
+      "preparation": "Cuocere il riso nel latte, stendere la pasta di segale in ovali sottili, farcire e ripiegare i bordi, infornare fino a cottura della pasta e spennellare con burro."
+    },
+    "328": {
+      "source": "FI:Pannukakku",
+      "name": "Pannukakku – frittella finlandese al forno",
+      "ingredients": "latte, uova, farina, zucchero, burro",
+      "preparation": "Sbattere la pastella, versarla in una teglia imburrata e cuocere a 200 °C finché è completamente soda e dorata."
+    },
+    "329": {
+      "source": "FI:Mustikkapiirakka",
+      "name": "Mustikkapiirakka – torta finlandese ai mirtilli",
+      "ingredients": "farina, burro, mirtilli, panna acida, uovo, zucchero",
+      "preparation": "Foderare uno stampo con la pasta, aggiungere mirtilli e composto di panna acida e uovo e cuocere a 180 °C finché il ripieno si rassoda e raggiunge almeno 71 °C."
+    },
+    "330": {
+      "source": "FI:Kaalilaatikko",
+      "name": "Kaalilaatikko – sformato finlandese di cavolo",
+      "ingredients": "cavolo, manzo macinato, riso cotto, cipolla, brodo",
+      "preparation": "Cuocere la carne macinata fino a 71 °C, stufare cavolo e cipolla, mescolare con riso e brodo e infornare finché tutto è ben caldo."
+    },
+    "331": {
+      "source": "NO:Fårikål",
+      "name": "Fårikål – agnello norvegese con cavolo",
+      "ingredients": "agnello, cavolo, pepe nero in grani, acqua",
+      "preparation": "Disporre a strati agnello e cavolo con pepe, aggiungere acqua e cuocere coperto finché la carne è ben cotta e tenera."
+    },
+    "332": {
+      "source": "NO:Fiskekaker",
+      "name": "Fiskekaker – polpette norvegesi di pesce",
+      "ingredients": "pesce bianco, latte, fecola di patate, sale",
+      "preparation": "Frullare il pesce freddo senza lische con latte e fecola, formare polpette e cuocere fino a 63 °C al cuore."
+    },
+    "333": {
+      "source": "NO:Lefse",
+      "name": "Lefse – pane piatto norvegese",
+      "ingredients": "patate cotte, farina, burro, panna",
+      "preparation": "Schiacciare le patate raffreddate con burro, panna e farina, stendere sottilmente e cuocere su una piastra calda fino a cottura."
+    },
+    "334": {
+      "source": "NO:Lapskaus",
+      "name": "Lapskaus – stufato norvegese",
+      "ingredients": "manzo, patata, carota, rutabaga, cipolla, brodo",
+      "preparation": "Cuocere il manzo a dadini nel brodo finché è tenero, aggiungere le verdure a dadini e continuare fino a completa cottura."
+    },
+    "335": {
+      "source": "AZ:Qutab with greens",
+      "name": "Qutab alle erbe",
+      "ingredients": "farina, acqua, spinaci, aneto, coriandolo, burro",
+      "preparation": "Stendere dischi sottili di pasta, farcire con foglie lavate e tritate, ripiegare e cuocere completamente su entrambi i lati in padella."
+    },
+    "336": {
+      "source": "AZ:Kükü",
+      "name": "Kükü – frittata azera alle erbe",
+      "ingredients": "uova, prezzemolo, coriandolo, aneto, cipollotti",
+      "preparation": "Mescolare le uova sbattute con erbe lavate e tritate e cuocere coperto a fuoco basso finché sono completamente rapprese."
+    },
+    "337": {
+      "source": "AZ:Piti-inspired lamb stew",
+      "name": "Stufato di agnello ispirato al piti",
+      "ingredients": "agnello, ceci cotti, patata, cipolla, zafferano",
+      "preparation": "Cuocere agnello e cipolla finché la carne è tenera, aggiungere patata e ceci cotti, cuocere completamente e condire con zafferano."
+    },
+    "338": {
+      "source": "AZ:Şəkərbura",
+      "name": "Şəkərbura – dolcetti alle nocciole",
+      "ingredients": "farina, burro, latte, uovo, nocciole, zucchero",
+      "preparation": "Preparare un impasto morbido, farcire piccoli dischi con nocciole macinate e zucchero, sigillare e infornare fino a cottura."
+    },
+    "339": {
+      "source": "UZ:Manti",
+      "name": "Manti – ravioli uzbeki al vapore",
+      "ingredients": "farina, acqua, agnello macinato, cipolla, sale",
+      "preparation": "Impastare, stendere quadrati sottili, farcire con carne condita e cipolla, sigillare e cuocere al vapore fino a 71 °C al cuore del ripieno."
+    },
+    "340": {
+      "source": "UZ:Samsa with pumpkin",
+      "name": "Samsa alla zucca",
+      "ingredients": "pasta, zucca, cipolla, cumino, olio",
+      "preparation": "Farcire dischi di pasta con zucca a dadini, cipolla e cumino, chiudere a triangolo e cuocere a 200 °C fino a cottura della pasta e della zucca."
+    },
+    "341": {
+      "source": "UZ:Shurpa",
+      "name": "Shurpa – zuppa di agnello",
+      "ingredients": "agnello, patate, carote, cipolla, pomodori",
+      "preparation": "Cuocere l'agnello finché è tenero, aggiungere grossi pezzi di verdure e cuocere fino a cottura della carne e delle verdure."
+    },
+    "342": {
+      "source": "UZ:Achichuk",
+      "name": "Achichuk – insalata uzbeka",
+      "ingredients": "pomodori, cipolla, peperoncino, sale",
+      "preparation": "Lavare pomodori e peperoncino, affettare finemente pomodori e cipolla sbucciata, mescolare e condire appena prima di servire."
+    },
+    "343": {
+      "source": "IL:Shakshuka",
+      "name": "Shakshuka",
+      "ingredients": "uova, pomodori, peperoni, cipolla, cumino",
+      "preparation": "Cuocere verdure e cumino fino a ottenere una salsa densa, aggiungere le uova e cuocere coperto finché albumi e tuorli sono sodi."
+    },
+    "344": {
+      "source": "IL:Sabich",
+      "name": "Sabich – pita alle melanzane",
+      "ingredients": "pane pita, melanzana, uovo sodo, cetriolo, tahina",
+      "preparation": "Arrostire o friggere la melanzana finché è tenera, farcire il pane con melanzana, uovo sodo, cetriolo lavato e tahina."
+    },
+    "345": {
+      "source": "IL:Ptitim",
+      "name": "Ptitim – couscous israeliano",
+      "ingredients": "couscous israeliano, cipolla, olio d'oliva, brodo",
+      "preparation": "Rosolare brevemente cipolla e ptitim, aggiungere brodo e cuocere secondo la confezione finché è tenero."
+    },
+    "346": {
+      "source": "IL:Challah",
+      "name": "Challah – pane intrecciato",
+      "ingredients": "farina, lievito di birra, acqua, uova, olio, zucchero",
+      "preparation": "Preparare l'impasto arricchito, lasciarlo lievitare, intrecciarlo e spennellarlo con uovo; cuocere a 180 °C fino a completa cottura."
+    },
+    "347": {
+      "source": "MA:Harira",
+      "name": "Harira – zuppa marocchina",
+      "ingredients": "pomodori, lenticchie, ceci cotti, cipolla, sedano, coriandolo",
+      "preparation": "Cuocere pomodori, verdure e lenticchie finché sono teneri, aggiungere ceci cotti e coriandolo lavato e scaldare bene."
+    },
+    "348": {
+      "source": "MA:Chicken tagine with olives",
+      "name": "Tajine di pollo con olive",
+      "ingredients": "pollo, cipolla, olive, limone conservato, zenzero, curcuma",
+      "preparation": "Stufare il pollo con cipolle, spezie e poca acqua fino a 74 °C al cuore, aggiungere olive e limone conservato commerciale e scaldare bene."
+    },
+    "349": {
+      "source": "MA:Couscous with vegetables",
+      "name": "Couscous con verdure",
+      "ingredients": "couscous, carota, zucchina, zucca, ceci cotti, brodo",
+      "preparation": "Cuocere le verdure nel brodo speziato, aggiungere ceci cotti, preparare il couscous secondo le istruzioni e servire insieme."
+    },
+    "350": {
+      "source": "MA:Baghrir",
+      "name": "Baghrir – crêpes marocchine",
+      "ingredients": "semolino fine, farina, lievito di birra, acqua, lievito istantaneo",
+      "preparation": "Sbattere fino a ottenere una pastella omogenea e lasciarla lievitare, versare piccole porzioni in padella e cuocere su un lato finché superficie e centro sono completamente rassodati."
+    },
+    "351": {
+      "source": "TN:Ojja",
+      "name": "Ojja – uova tunisine",
+      "ingredients": "uova, pomodori, peperoni, aglio, harissa",
+      "preparation": "Cuocere pomodori, peperoni, aglio e harissa fino ad addensamento, aggiungere le uova e lasciarle rapprendere completamente."
+    },
+    "352": {
+      "source": "TN:Salade méchouia",
+      "name": "Insalata méchouia",
+      "ingredients": "peperoni, pomodori, cipolla, aglio, olio d'oliva, carvi",
+      "preparation": "Arrostire le verdure finché sono tenere, sbucciare i peperoni, tritare e condire con olio, aglio e carvi; refrigerare rapidamente."
+    },
+    "353": {
+      "source": "TN:Brik with potato and egg",
+      "name": "Brik di patate e uovo",
+      "ingredients": "sfoglie sottili, patate cotte, uovo, prezzemolo, olio",
+      "preparation": "Farcire la sfoglia con purè di patate, prezzemolo e uovo, piegare e friggere con cautela finché la pasta è croccante e l'uovo completamente cotto."
+    },
+    "354": {
+      "source": "TN:Makroudh",
+      "name": "Makroudh – dolci ai datteri",
+      "ingredients": "semolino, burro, pasta di datteri, cannella, sciroppo",
+      "preparation": "Preparare la pasta di semolino, racchiudervi pasta di datteri con cannella, tagliare rombi e infornare fino a cottura; immergere nello sciroppo."
+    },
+    "355": {
+      "source": "ET:Atkilt wat",
+      "name": "Atkilt wat – stufato etiope di verdure",
+      "ingredients": "cavolo, carota, patata, curcuma",
+      "preparation": "Cuocere le verdure tagliate con curcuma e poca acqua finché sono tenere."
+    },
+    "356": {
+      "source": "ET:Kik alicha",
+      "name": "Kik alicha – piselli spezzati etiopi",
+      "ingredients": "piselli spezzati, cipolla, curcuma, aglio",
+      "preparation": "Cuocere i piselli con cipolla appassita, aglio e curcuma finché sono completamente teneri."
+    },
+    "357": {
+      "source": "ET:Gomen",
+      "name": "Gomen – cavolo etiope",
+      "ingredients": "cavolo a foglia, cipolla, aglio, zenzero",
+      "preparation": "Lavare e tritare le foglie; cuocerle con cipolla, aglio e zenzero finché sono tenere."
+    },
+    "358": {
+      "source": "ET:Doro wat",
+      "name": "Doro wat – stufato etiope di pollo",
+      "ingredients": "pollo, cipolla, berberè, uova sode",
+      "preparation": "Far appassire le cipolle, aggiungere spezie e pollo, cuocere fino a 74 °C al cuore; incorporare le uova sode."
+    },
+    "359": {
+      "source": "NG:Moi moi",
+      "name": "Moi moi – sformato di fagioli al vapore",
+      "ingredients": "fagioli dall'occhio decorticati, peperone, cipolla, olio",
+      "preparation": "Ammollare i fagioli in frigorifero, frullarli con verdure e acqua e cuocere completamente al vapore in piccoli stampi resistenti al calore."
+    },
+    "360": {
+      "source": "NG:Akara",
+      "name": "Akara – frittelle di fagioli",
+      "ingredients": "fagioli dall'occhio decorticati, cipolla, peperone, olio",
+      "preparation": "Frullare i fagioli ammollati in frigorifero con cipolla e peperone; friggere piccole porzioni fino a completa cottura interna."
+    },
+    "361": {
+      "source": "NG:Egusi soup",
+      "name": "Zuppa egusi",
+      "ingredients": "semi di egusi per uso alimentare, spinaci, cipolla, manzo, brodo",
+      "preparation": "Cuocere il manzo finché è tenero, aggiungere semi macinati e spinaci lavati e cuocere completamente."
+    },
+    "362": {
+      "source": "NG:Nigerian fried rice",
+      "name": "Riso fritto nigeriano",
+      "ingredients": "riso, carota, piselli, peperone, curry in polvere",
+      "preparation": "Cuocere il riso, saltare le verdure con curry, mescolare con il riso caldo e scaldare bene."
+    },
+    "363": {
+      "source": "TH:Pad see ew",
+      "name": "Pad see ew – noodles thailandesi",
+      "ingredients": "noodles di riso, uova, broccoli cinesi, salsa di soia",
+      "preparation": "Saltare broccoli e uova fino a completa cottura, aggiungere noodles preparati e salsa di soia e scaldare bene."
+    },
+    "364": {
+      "source": "TH:Tom kha gai",
+      "name": "Tom kha gai – zuppa di pollo e cocco",
+      "ingredients": "pollo, latte di cocco, galanga, citronella, lime",
+      "preparation": "Cuocere il latte di cocco con aromi e pollo finché la carne raggiunge 74 °C al cuore, condire con lime."
+    },
+    "365": {
+      "source": "TH:Khao pad",
+      "name": "Khao pad – riso fritto thailandese",
+      "ingredients": "riso cotto, uovo, cipolla, salsa di pesce, cipollotti",
+      "preparation": "Cuocere uovo e cipolla, aggiungere riso appena cotto o correttamente refrigerato e salsa di pesce e saltare finché è ben caldo."
+    },
+    "366": {
+      "source": "TH:Pad krapow gai",
+      "name": "Pad krapow gai – pollo al basilico",
+      "ingredients": "pollo macinato, basilico sacro, aglio, peperoncino, salsa di soia",
+      "preparation": "Soffriggere aglio e peperoncino con pollo macinato fino a 74 °C al cuore, aggiungere salsa e basilico lavato."
+    },
+    "367": {
+      "source": "VN:Canh chua",
+      "name": "Canh chua – zuppa agra vietnamita",
+      "ingredients": "pesce, ananas, pomodori, tamarindo, erbe aromatiche",
+      "preparation": "Cuocere ananas, pomodori e tamarindo nel brodo, aggiungere pesce e cuocere fino a 63 °C al cuore."
+    },
+    "368": {
+      "source": "VN:Cơm tấm-style pork rice",
+      "name": "Riso con maiale alla cơm tấm",
+      "ingredients": "riso spezzato, braciole di maiale, salsa di pesce, cetriolo",
+      "preparation": "Cuocere il riso, grigliare il maiale fino ad almeno 63 °C al cuore e lasciar riposare tre minuti; servire con cetriolo lavato e salsa."
+    },
+    "369": {
+      "source": "VN:Bánh xèo",
+      "name": "Bánh xèo – crêpes vietnamite",
+      "ingredients": "farina di riso, curcuma, latte di cocco, gamberi cotti, germogli di fagiolo",
+      "preparation": "Preparare una pastella fluida e cuocere con gamberi cotti e germogli finché la pastella e i germogli sono completamente cotti."
+    },
+    "370": {
+      "source": "VN:Cháo gà",
+      "name": "Cháo gà – crema di riso con pollo",
+      "ingredients": "riso, pollo, zenzero, brodo",
+      "preparation": "Cuocere riso e pollo con zenzero finché il riso è tenero e la carne raggiunge 74 °C; sfilacciare la carne."
+    },
+    "371": {
+      "source": "ID:Nasi goreng",
+      "name": "Nasi goreng – riso fritto indonesiano",
+      "ingredients": "riso cotto, uovo, aglio, scalogno, salsa di soia dolce",
+      "preparation": "Cuocere l'uovo, rosolare aglio e scalogno, aggiungere riso appena cotto o correttamente refrigerato e salsa e scaldare finché è ben caldo."
+    },
+    "372": {
+      "source": "ID:Sayur lodeh",
+      "name": "Sayur lodeh – verdure al cocco",
+      "ingredients": "melanzana, cavolo, fagiolini, latte di cocco, spezie",
+      "preparation": "Cuocere le verdure tagliate nel latte di cocco con spezie fino a completa cottura."
+    },
+    "373": {
+      "source": "ID:Tempeh kecap",
+      "name": "Tempeh kecap",
+      "ingredients": "tempeh, salsa di soia dolce, aglio, scalogno, olio",
+      "preparation": "Affettare il tempeh commerciale e cuocerlo completamente, aggiungere aglio e scalogno appassiti e salsa."
+    },
+    "374": {
+      "source": "ID:Soto ayam",
+      "name": "Soto ayam – zuppa indonesiana di pollo",
+      "ingredients": "pollo, curcuma, zenzero, noodles, brodo",
+      "preparation": "Cuocere il pollo con spezie nel brodo fino a 74 °C al cuore, sfilacciarlo e servire con noodles cotti."
+    },
+    "375": {
+      "source": "PH:Sinigang",
+      "name": "Sinigang – zuppa agra filippina",
+      "ingredients": "maiale, tamarindo, pomodori, rafano, verdure a foglia",
+      "preparation": "Cuocere il maiale finché è tenero, aggiungere verdure e tamarindo e cuocere completamente."
+    },
+    "376": {
+      "source": "PH:Pancit bihon",
+      "name": "Pancit bihon – noodles filippini",
+      "ingredients": "noodles di riso, pollo, cavolo, carota, salsa di soia",
+      "preparation": "Cuocere il pollo fino a 74 °C, saltare le verdure, aggiungere noodles preparati e salsa e scaldare bene."
+    },
+    "377": {
+      "source": "PH:Tortang talong",
+      "name": "Tortang talong – frittata di melanzana",
+      "ingredients": "melanzana, uova, olio",
+      "preparation": "Arrostire la melanzana finché è tenera, sbucciarla e appiattirla, immergerla nell'uovo sbattuto e friggere finché l'uovo è completamente rappreso."
+    },
+    "378": {
+      "source": "PH:Champorado",
+      "name": "Champorado – riso filippino al cacao",
+      "ingredients": "riso glutinoso, cacao, zucchero, latte",
+      "preparation": "Cuocere il riso in acqua finché è tenero, incorporare cacao e zucchero e servire con latte."
+    },
+    "379": {
+      "source": "PK:Aloo keema",
+      "name": "Aloo keema – carne macinata con patate",
+      "ingredients": "manzo macinato, patate, cipolla, pomodori, cumino",
+      "preparation": "Cuocere la carne macinata fino a 71 °C, aggiungere patate, pomodori e spezie e stufare finché le patate sono tenere."
+    },
+    "380": {
+      "source": "PK:Chicken karahi",
+      "name": "Chicken karahi – pollo speziato",
+      "ingredients": "pollo, pomodori, zenzero, aglio, peperoncino",
+      "preparation": "Cuocere il pollo con spezie e pomodori finché la salsa si addensa e la carne raggiunge 74 °C."
+    },
+    "381": {
+      "source": "PK:Chana chaat",
+      "name": "Chana chaat – insalata di ceci",
+      "ingredients": "ceci cotti, patata, cipolla, pomodori, limone",
+      "preparation": "Lessare la patata e raffreddarla rapidamente, mescolare con ceci cotti e verdure lavate e condire con limone."
+    },
+    "382": {
+      "source": "PK:Kheer",
+      "name": "Kheer – riso al latte",
+      "ingredients": "riso, latte, cardamomo, zucchero",
+      "preparation": "Cuocere il riso nel latte finché è tenero e cremoso, aggiungere zucchero e cardamomo; refrigerare rapidamente se si conserva."
+    },
+    "383": {
+      "source": "AR:Locro",
+      "name": "Locro",
+      "ingredients": "mais tipo hominy, fagioli cotti, zucca, manzo, cipolla",
+      "preparation": "Cuocere il mais preparato e il manzo finché sono teneri, aggiungere fagioli e zucca e cuocere fino ad addensamento."
+    },
+    "384": {
+      "source": "AR:Empanadas de carne",
+      "name": "Empanadas di carne",
+      "ingredients": "pasta, manzo macinato, cipolla, paprica",
+      "preparation": "Cuocere la carne macinata con cipolla fino a 71 °C, farcire dischi di pasta, sigillare e infornare fino a completa cottura della pasta."
+    },
+    "385": {
+      "source": "AR:Provoleta",
+      "name": "Provoleta",
+      "ingredients": "provolone, origano, olio",
+      "preparation": "Grigliare fette spesse di formaggio in una piccola padella resistente al calore finché sobbollono e cospargere con origano."
+    },
+    "386": {
+      "source": "AR:Alfajores de maicena",
+      "name": "Alfajores di amido di mais",
+      "ingredients": "amido di mais, farina, burro, tuorlo d'uovo, dulce de leche",
+      "preparation": "Preparare l'impasto per biscotti, ritagliare dischi, infornare fino a cottura e raffreddare, unirli a coppie con dulce de leche."
+    },
+    "387": {
+      "source": "PE:Lomo saltado",
+      "name": "Lomo saltado",
+      "ingredients": "straccetti di manzo, cipolla, pomodori, salsa di soia, patate",
+      "preparation": "Saltare carne e verdure fino a buona cottura, condire con salsa di soia e servire con bastoncini di patate cotti."
+    },
+    "388": {
+      "source": "PE:Ají de gallina",
+      "name": "Ají de gallina",
+      "ingredients": "pollo, pane, latte, ají amarillo, noci",
+      "preparation": "Cuocere il pollo fino a 74 °C, sfilacciarlo e stufarlo in una salsa frullata di pane, latte, ají e noci."
+    },
+    "389": {
+      "source": "PE:Arroz chaufa",
+      "name": "Arroz chaufa",
+      "ingredients": "riso cotto, uovo, cipollotto, salsa di soia, pollo cotto",
+      "preparation": "Cuocere l'uovo, aggiungere riso appena cotto o correttamente refrigerato e pollo, saltare con la salsa finché è ben caldo."
+    },
+    "390": {
+      "source": "PE:Chupe de camarones",
+      "name": "Chupe de camarones",
+      "ingredients": "gamberi, patate, mais, latte, cipolla, brodo",
+      "preparation": "Cuocere le verdure finché sono tenere, aggiungere latte e gamberi e cuocere finché i gamberi sono opachi e completamente cotti."
+    },
+    "391": {
+      "source": "CO:Ajiaco",
+      "name": "Ajiaco colombiano",
+      "ingredients": "pollo, patate, mais, guascas, brodo",
+      "preparation": "Cuocere pollo e verdure con le erbe finché le patate sono tenere e il pollo raggiunge 74 °C."
+    },
+    "392": {
+      "source": "CO:Patacones",
+      "name": "Patacones",
+      "ingredients": "platani verdi da cottura, olio, sale",
+      "preparation": "Friggere pezzi di platano sbucciato finché sono teneri, appiattirli e friggerli di nuovo finché sono croccanti e completamente cotti."
+    },
+    "393": {
+      "source": "CO:Changua",
+      "name": "Changua",
+      "ingredients": "latte, acqua, uova, cipollotti, coriandolo",
+      "preparation": "Cuocere latte e acqua con cipollotti, aggiungere uova e cuocere finché albumi e tuorli sono sodi; condire con coriandolo."
+    },
+    "394": {
+      "source": "CO:Arroz con coco",
+      "name": "Riso colombiano al cocco",
+      "ingredients": "riso, latte di cocco, acqua, sale",
+      "preparation": "Far restringere dolcemente il latte di cocco, aggiungere riso, acqua e sale e cuocere finché è tenero."
+    },
+    "395": {
+      "source": "DK:Frikadeller",
+      "name": "Frikadeller – polpette danesi",
+      "ingredients": "maiale macinato, cipolla, uovo, farina",
+      "preparation": "Mescolare gli ingredienti, formare polpette e cuocere fino a 71 °C al cuore."
+    },
+    "396": {
+      "source": "DK:Rødgrød",
+      "name": "Rødgrød – dessert danese ai frutti di bosco",
+      "ingredients": "frutti rossi, zucchero, fecola di patate",
+      "preparation": "Cuocere i frutti rossi con zucchero, aggiungere fecola diluita e scaldare fino ad addensamento."
+    },
+    "397": {
+      "source": "DK:Æbleskiver",
+      "name": "Æbleskiver – frittelle danesi sferiche",
+      "ingredients": "farina, uova, latticello, lievito istantaneo",
+      "preparation": "Sbattere la pastella e cuocere in una padella con cavità rotonde, girando fino a completa cottura."
+    },
+    "398": {
+      "source": "DK:Brændende kærlighed",
+      "name": "Brændende kærlighed – purè danese con pancetta",
+      "ingredients": "patate, latte, burro, pancetta, cipolla",
+      "preparation": "Schiacciare le patate cotte con latte e burro; guarnire con pancetta e cipolle completamente cotte."
+    },
+    "399": {
+      "source": "BE:Waterzooi",
+      "name": "Waterzooi – stufato belga di pollo",
+      "ingredients": "pollo, porro, carota, panna, brodo",
+      "preparation": "Cuocere pollo e verdure nel brodo finché la carne raggiunge 74 °C; aggiungere panna."
+    },
+    "400": {
+      "source": "BE:Liège waffles",
+      "name": "Gaufres di Liegi",
+      "ingredients": "farina, lievito di birra, uova, burro, zucchero perlato",
+      "preparation": "Preparare un impasto lievitato arricchito, incorporare lo zucchero perlato e cuocere completamente nella piastra per waffle."
+    },
+    "401": {
+      "source": "BE:Chicons au gratin",
+      "name": "Indivia gratinata",
+      "ingredients": "indivia belga, prosciutto cotto, latte, farina, formaggio",
+      "preparation": "Cuocere l'indivia finché è tenera, avvolgerla nel prosciutto, coprire con salsa al formaggio e gratinare finché è ben calda."
+    },
+    "402": {
+      "source": "BE:Moules-frites",
+      "name": "Moules-frites – cozze con patatine fritte",
+      "ingredients": "cozze fresche, sedano, cipolla, patate",
+      "preparation": "Cuocere al vapore le cozze pulite con le verdure finché si aprono e sono cotte; scartare quelle rimaste chiuse e servire con patatine fritte."
+    },
+    "403": {
+      "source": "LU:Bouneschlupp",
+      "name": "Bouneschlupp – zuppa di fagiolini",
+      "ingredients": "fagiolini, patate, cipolla, brodo",
+      "preparation": "Cuocere le verdure tagliate nel brodo finché sono completamente tenere."
+    },
+    "404": {
+      "source": "LU:Quetschentaart",
+      "name": "Quetschentaart – torta di prugne",
+      "ingredients": "farina, burro, zucchero, prugne",
+      "preparation": "Foderare uno stampo con la pasta, distribuire le prugne denocciolate e cuocere a 180 °C fino a completa cottura."
+    },
+    "405": {
+      "source": "LU:Kniddelen",
+      "name": "Kniddelen – gnocchi lussemburghesi",
+      "ingredients": "farina, uova, latte, burro",
+      "preparation": "Versare piccole cucchiaiate di impasto denso in acqua bollente e cuocere completamente; mescolare con burro."
+    },
+    "406": {
+      "source": "LU:Rieslingspaschtéit-inspired pastry",
+      "name": "Torta salata ispirata al rieslingspaschtéit",
+      "ingredients": "pasta, maiale macinato, cipolla, erbe aromatiche",
+      "preparation": "Farcire la pasta con carne di maiale macinata e condita e infornare fino a 71 °C al cuore del ripieno. Variante semplificata senza vino né gelatina."
+    },
+    "407": {
+      "source": "IS:Kjötsúpa",
+      "name": "Kjötsúpa – zuppa islandese di agnello",
+      "ingredients": "agnello, patate, carote, rutabaga",
+      "preparation": "Cuocere l'agnello a fuoco lento finché è tenero, aggiungere le verdure e cuocere completamente."
+    },
+    "408": {
+      "source": "IS:Pönnukökur",
+      "name": "Pönnukökur – crêpes islandesi",
+      "ingredients": "farina, latte, uova, burro",
+      "preparation": "Sbattere la pastella e cuocere crêpes sottili su entrambi i lati."
+    },
+    "409": {
+      "source": "IS:Skyr with berries",
+      "name": "Skyr con frutti di bosco",
+      "ingredients": "skyr, frutti rossi lavati, fiocchi d'avena",
+      "preparation": "Mescolare lo skyr refrigerato con frutti rossi e fiocchi d'avena e servire subito."
+    },
+    "410": {
+      "source": "IS:Rúgbrauð-inspired oven bread",
+      "name": "Pane al forno ispirato al rúgbrauð",
+      "ingredients": "farina di segale, farina di frumento, latticello, sciroppo, bicarbonato",
+      "preparation": "Preparare un impasto denso e cuocere a bassa temperatura in un recipiente da forno coperto fino a completa cottura. Variante al forno."
+    },
+    "411": {
+      "source": "EE:Kama with kefir",
+      "name": "Kama con kefir",
+      "ingredients": "farina di kama pronta al consumo, kefir, frutti rossi",
+      "preparation": "Mescolare la farina di kama commerciale con kefir freddo e aggiungere i frutti rossi lavati."
+    },
+    "412": {
+      "source": "EE:Mulgikapsad",
+      "name": "Mulgikapsad – crauti con maiale e orzo",
+      "ingredients": "crauti, orzo perlato, maiale, cipolla",
+      "preparation": "Cuocere a fuoco lento maiale, crauti e orzo finché la carne è ben cotta e il cereale tenero."
+    },
+    "413": {
+      "source": "EE:Kohuke-inspired curd dessert",
+      "name": "Dessert al formaggio fresco ispirato al kohuke",
+      "ingredients": "formaggio fresco, zucchero, cioccolato",
+      "preparation": "Mescolare formaggio fresco pastorizzato con zucchero, modellare e raffreddare, coprire con cioccolato fuso; conservare in frigorifero."
+    },
+    "414": {
+      "source": "EE:Kartulisalat",
+      "name": "Kartulisalat – insalata estone di patate",
+      "ingredients": "patate, carote, piselli, cetriolini, maionese",
+      "preparation": "Lessare le verdure, raffreddarle rapidamente, tagliarle a dadini e mescolare con cetriolini e maionese commerciale; refrigerare."
+    },
+    "415": {
+      "source": "LV:Sklandrausis",
+      "name": "Sklandrausis – tortine lettoni",
+      "ingredients": "farina di segale, patate, carote, burro",
+      "preparation": "Formare piccole basi di pasta di segale, farcire con purè di patate e carote cotte e infornare fino a cottura della pasta."
+    },
+    "416": {
+      "source": "LV:Rupjmaizes kārtojums",
+      "name": "Rupjmaizes kārtojums – dessert di pane di segale",
+      "ingredients": "briciole di pane di segale, confettura di frutti rossi, panna montata",
+      "preparation": "Tostare le briciole, lasciarle raffreddare, disporle a strati con confettura e panna montata e refrigerare."
+    },
+    "417": {
+      "source": "LV:Frikadeļu zupa",
+      "name": "Frikadeļu zupa – zuppa di polpette",
+      "ingredients": "maiale macinato, patate, carote, cipolla, brodo",
+      "preparation": "Cuocere le verdure e le piccole polpette nel brodo finché le polpette raggiungono 71 °C."
+    },
+    "418": {
+      "source": "LV:Biezpiena plācenīši",
+      "name": "Biezpiena plācenīši – frittelle di formaggio fresco",
+      "ingredients": "formaggio fresco tipo quark, uovo, farina, zucchero",
+      "preparation": "Mescolare gli ingredienti, formare piccole frittelle e cuocerle completamente in padella."
+    },
+    "419": {
+      "source": "LT:Cepelinai",
+      "name": "Cepelinai – gnocchi lituani di patate ripieni",
+      "ingredients": "patate, maiale macinato, cipolla, fecola",
+      "preparation": "Mescolare patate grattugiate e strizzate con patate cotte e fecola, avvolgere il ripieno di carne e cuocere dolcemente fino a 71 °C al cuore."
     }
   }
 };
