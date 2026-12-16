@@ -1,4 +1,4 @@
-/* Partial translation: 800/1000. Not enabled until complete. */
+/* Partial translation: 900/1000. Not enabled until complete. */
 window.SUNLIGHT_CUISINES_FR={
   "labels": [
     "Cuisines du monde",
@@ -4812,6 +4812,606 @@ window.SUNLIGHT_CUISINES_FR={
       "name": "Debesmanna – mousse lettone de canneberges",
       "ingredients": "canneberges, semoule, eau, sucre",
       "preparation": "Cuire les canneberges dans l’eau, filtrer si désiré, ajouter la semoule et cuire. Laisser refroidir et fouetter."
+    },
+    "800": {
+      "source": "LT:Kepta duona",
+      "name": "Kepta duona – pain de seigle frit",
+      "ingredients": "pain de seigle, huile, ail, sel",
+      "preparation": "Couper le pain en lanières, frire jusqu’à ce qu’il soit croustillant et frotter avec l’ail. Assaisonner légèrement."
+    },
+    "801": {
+      "source": "GB:Pease pudding",
+      "name": "Pease pudding – purée de pois cassés",
+      "ingredients": "pois cassés jaunes, oignon, beurre, sel",
+      "preparation": "Faire mijoter les pois rincés avec l’oignon jusqu’à grande tendreté, égoutter l’excès d’eau et écraser avec le beurre."
+    },
+    "802": {
+      "source": "IE:Barmbrack",
+      "name": "Barmbrack – gâteau irlandais aux raisins",
+      "ingredients": "farine, raisins secs, thé, sucre, œuf, levure chimique",
+      "preparation": "Faire tremper les raisins dans le thé, mélanger avec la farine, l’œuf et la levure chimique, cuire à 170 °C jusqu’à cuisson complète."
+    },
+    "803": {
+      "source": "ID:Perkedel kentang",
+      "name": "Perkedel kentang – galettes de pommes de terre",
+      "ingredients": "pommes de terre, échalotes, ail, œuf, huile",
+      "preparation": "Écraser les pommes de terre cuites avec les échalotes et l’ail revenus, façonner des galettes, passer dans l’œuf et cuire à la poêle."
+    },
+    "804": {
+      "source": "PH:Ginataang kalabasa",
+      "name": "Ginataang kalabasa – courge au lait de coco",
+      "ingredients": "courge, lait de coco, ail, oignon, haricots verts",
+      "preparation": "Faire revenir l’oignon et l’ail, ajouter la courge et le lait de coco, mijoter avec les haricots jusqu’à tendreté des légumes."
+    },
+    "805": {
+      "source": "MY:Kuih ketayap",
+      "name": "Kuih ketayap – crêpes au pandan",
+      "ingredients": "farine, œuf, lait de coco, pandan, noix de coco râpée, sucre de palme",
+      "preparation": "Cuire de fines crêpes au pandan. Faire mijoter la noix de coco râpée avec le sucre, garnir les crêpes et rouler."
+    },
+    "806": {
+      "source": "SG:Tau suan",
+      "name": "Tau suan – dessert de haricots mungo",
+      "ingredients": "haricots mungo décortiqués et cassés, eau, sucre, fécule, pandan",
+      "preparation": "Cuire les haricots trempés jusqu’à tendreté, ajouter le sirop de pandan et lier avec la fécule délayée."
+    },
+    "807": {
+      "source": "PK:Aloo palak",
+      "name": "Aloo palak – pommes de terre aux épinards",
+      "ingredients": "pommes de terre, épinards, oignon, ail, cumin, curcuma",
+      "preparation": "Faire revenir l’oignon et les épices, ajouter les pommes de terre et l’eau, mijoter jusqu’à tendreté, incorporer les épinards et cuire."
+    },
+    "808": {
+      "source": "BD:Begun bhaja",
+      "name": "Begun bhaja – aubergines frites",
+      "ingredients": "aubergine, curcuma, sel, huile",
+      "preparation": "Couper l’aubergine en tranches, assaisonner de curcuma et de sel, cuire des deux côtés jusqu’à tendreté."
+    },
+    "809": {
+      "source": "LK:Seeni sambol",
+      "name": "Seeni sambol – oignons caramélisés",
+      "ingredients": "oignons, piment, tamarin, sucre, huile",
+      "preparation": "Cuire lentement les oignons émincés avec le piment et l’huile, ajouter le tamarin et le sucre, laisser caraméliser."
+    },
+    "810": {
+      "source": "NP:Aloo achar",
+      "name": "Aloo achar – salade de pommes de terre au sésame",
+      "ingredients": "pommes de terre cuites, sésame, citron, piment, curcuma",
+      "preparation": "Mélanger les pommes de terre cuites en dés avec le sésame grillé et moulu, le citron et les épices chauffées dans l’huile."
+    },
+    "811": {
+      "source": "IR:Shirazi salad",
+      "name": "Salade shirazi",
+      "ingredients": "concombre, tomates, oignon, menthe séchée, citron",
+      "preparation": "Couper les légumes lavés en petits dés, mélanger avec le jus de citron, la menthe séchée et le sel."
+    },
+    "812": {
+      "source": "IQ:Timman bagilla",
+      "name": "Timman bagilla – riz aux fèves",
+      "ingredients": "riz, fèves, aneth, huile, sel",
+      "preparation": "Cuire les fèves jusqu’à tendreté, mélanger avec le riz et l’aneth, cuire à la vapeur jusqu’à cuisson complète du riz."
+    },
+    "813": {
+      "source": "JO:Rummaniyeh-style lentils",
+      "name": "Lentilles façon rummaniyeh",
+      "ingredients": "lentilles, aubergine, ail, sirop de grenade, cumin",
+      "preparation": "Cuire les lentilles et les dés d’aubergine jusqu’à tendreté, assaisonner d’ail, de cumin et de sirop de grenade. Variante levantine."
+    },
+    "814": {
+      "source": "TN:Slata tounsia",
+      "name": "Slata tounsia – salade tunisienne",
+      "ingredients": "concombre, tomates, oignon, menthe, citron, huile d’olive",
+      "preparation": "Couper les légumes lavés en dés, mélanger avec la menthe, le citron et l’huile, servir frais."
+    },
+    "815": {
+      "source": "GH:Oto",
+      "name": "Oto – purée d’igname",
+      "ingredients": "igname, huile de palme, oignon, œuf cuit",
+      "preparation": "Peler et cuire l’igname alimentaire jusqu’à tendreté, écraser avec l’oignon cuit et l’huile, servir avec un œuf dur."
+    },
+    "816": {
+      "source": "SN:Ngalakh",
+      "name": "Ngalakh – dessert de mil au baobab",
+      "ingredients": "couscous de mil, beurre de cacahuète, poudre de baobab, sucre, eau",
+      "preparation": "Cuire le couscous de mil à la vapeur, refroidir et mélanger avec le beurre de cacahuète, la poudre de baobab alimentaire et l’eau. Réfrigérer."
+    },
+    "817": {
+      "source": "TZ:Mchicha",
+      "name": "Mchicha – feuilles d’amarante au lait de coco",
+      "ingredients": "feuilles d’amarante cultivée, oignon, tomates, lait de coco",
+      "preparation": "Laver les feuilles comestibles, faire revenir l’oignon et les tomates, ajouter les feuilles et le lait de coco et cuire jusqu’à tendreté."
+    },
+    "818": {
+      "source": "UG:Kabalagala",
+      "name": "Kabalagala – beignets de banane",
+      "ingredients": "bananes mûres, farine de manioc transformée du commerce, huile",
+      "preparation": "Écraser les bananes avec la farine de manioc alimentaire, former de petits disques et frire jusqu’à cuisson complète."
+    },
+    "819": {
+      "source": "CO:Hogao",
+      "name": "Hogao – sauce colombienne aux tomates",
+      "ingredients": "tomates, oignons nouveaux, ail, cumin, huile",
+      "preparation": "Faire revenir les oignons nouveaux et l’ail, ajouter les tomates en dés et le cumin, mijoter jusqu’à épaississement."
+    },
+    "820": {
+      "source": "CL:Ensalada chilena",
+      "name": "Ensalada chilena – salade chilienne",
+      "ingredients": "tomates, oignon, coriandre, huile, sel",
+      "preparation": "Couper les tomates lavées et l’oignon en tranches, rincer l’oignon pour adoucir son goût, mélanger avec la coriandre et l’huile."
+    },
+    "821": {
+      "source": "EC:Mote pillo",
+      "name": "Mote pillo – maïs aux œufs",
+      "ingredients": "maïs hominy cuit, œufs, oignons nouveaux, lait, huile de roucou",
+      "preparation": "Faire revenir les oignons nouveaux dans l’huile de roucou, ajouter le maïs cuit et les œufs battus avec le lait, remuer jusqu’à prise des œufs."
+    },
+    "822": {
+      "source": "CU:Yuca con mojo",
+      "name": "Yuca con mojo – manioc à l’ail",
+      "ingredients": "manioc doux surgelé préparé du commerce, ail, citron vert, huile",
+      "preparation": "Cuire le manioc préparé selon les indications du paquet jusqu’à tendreté, jeter l’eau de cuisson et le cœur fibreux, assaisonner d’ail, de citron vert et d’huile."
+    },
+    "823": {
+      "source": "JM:Coconut drops",
+      "name": "Coconut drops – bouchées à la noix de coco",
+      "ingredients": "noix de coco en dés, cassonade, gingembre, eau",
+      "preparation": "Faire mijoter la noix de coco avec le sucre, le gingembre et l’eau jusqu’à épaississement du sirop, déposer par cuillerées sur du papier cuisson et refroidir."
+    },
+    "824": {
+      "source": "DO:Arepitas de maíz",
+      "name": "Arepitas de maíz – beignets de maïs",
+      "ingredients": "semoule de maïs, œuf, lait, anis, sucre, huile",
+      "preparation": "Préparer une pâte épaisse et frire de petites portions jusqu’à coloration dorée et cuisson complète."
+    },
+    "825": {
+      "source": "CR:Enyucados",
+      "name": "Enyucados – croquettes de manioc au fromage",
+      "ingredients": "manioc doux cuit et préparé du commerce, fromage, huile",
+      "preparation": "Écraser le manioc entièrement cuit, façonner autour du fromage et cuire jusqu’à ce que les croquettes soient dorées et bien chaudes à cœur."
+    },
+    "826": {
+      "source": "BO:Api morado",
+      "name": "Api morado – boisson de maïs violet",
+      "ingredients": "farine de maïs violet, eau, cannelle, clous de girofle, sucre",
+      "preparation": "Délayer la farine dans l’eau, mijoter avec les épices et le sucre jusqu’à épaississement et cuisson complète de la farine."
+    },
+    "827": {
+      "source": "PY:Kivevé",
+      "name": "Kivevé – purée de courge et de maïs",
+      "ingredients": "courge, semoule de maïs, lait, fromage, sucre",
+      "preparation": "Cuire et écraser la courge, ajouter progressivement le lait et la semoule, cuire en remuant puis ajouter le fromage."
+    },
+    "828": {
+      "source": "IT:Caponata",
+      "name": "Caponata",
+      "ingredients": "aubergines, céleri branche, tomates, olives, câpres, vinaigre",
+      "preparation": "Faire revenir les aubergines et le céleri, ajouter les tomates, les olives et les câpres, mijoter et assaisonner de vinaigre."
+    },
+    "829": {
+      "source": "IT:Polenta",
+      "name": "Polenta",
+      "ingredients": "semoule de maïs, eau, sel, beurre",
+      "preparation": "Verser la semoule dans l’eau salée bouillante et mijoter en remuant jusqu’à cuisson complète. Ajouter le beurre."
+    },
+    "830": {
+      "source": "IT:Ribollita",
+      "name": "Ribollita – soupe toscane",
+      "ingredients": "haricots blancs cuits, chou kale, carotte, tomates, pain rassis",
+      "preparation": "Faire mijoter les légumes et les haricots jusqu’à tendreté, ajouter le pain et réchauffer jusqu’à épaississement de la soupe."
+    },
+    "831": {
+      "source": "FR:Aligot",
+      "name": "Aligot",
+      "ingredients": "pommes de terre, fromage, crème, ail",
+      "preparation": "Écraser les pommes de terre cuites avec la crème chaude et l’ail, incorporer le fromage râpé qui fond bien jusqu’à consistance lisse et élastique."
+    },
+    "832": {
+      "source": "FR:Gougères",
+      "name": "Gougères",
+      "ingredients": "farine, beurre, eau, œufs, fromage",
+      "preparation": "Porter l’eau et le beurre à ébullition, incorporer la farine, laisser tiédir puis ajouter les œufs et le fromage. Cuire de petites portions à 190 °C jusqu’à cuisson complète."
+    },
+    "833": {
+      "source": "ES:Salmorejo",
+      "name": "Salmorejo – soupe froide de tomates",
+      "ingredients": "tomates, pain, ail, huile d’olive, œuf cuit",
+      "preparation": "Mixer les tomates lavées avec le pain, l’ail et l’huile jusqu’à consistance lisse. Réfrigérer et servir avec un œuf dur."
+    },
+    "834": {
+      "source": "ES:Escalivada",
+      "name": "Escalivada – légumes grillés",
+      "ingredients": "aubergines, poivrons rouges, oignon, huile d’olive",
+      "preparation": "Rôtir les légumes jusqu’à tendreté, peler les poivrons et les aubergines, couper en tranches et assaisonner d’huile d’olive."
+    },
+    "835": {
+      "source": "PT:Bolo de arroz",
+      "name": "Bolo de arroz – petits gâteaux de riz",
+      "ingredients": "farine de riz, farine de blé, beurre, œufs, sucre, lait",
+      "preparation": "Travailler le beurre et le sucre en crème, ajouter les œufs, les farines et le lait, cuire dans des moules à muffins à 180 °C jusqu’à cuisson complète."
+    },
+    "836": {
+      "source": "GR:Prasorizo",
+      "name": "Prasorizo – riz aux poireaux",
+      "ingredients": "poireau, riz, huile d’olive, citron, aneth",
+      "preparation": "Faire revenir le poireau émincé, ajouter le riz et l’eau, mijoter jusqu’à tendreté, assaisonner de citron et d’aneth."
+    },
+    "837": {
+      "source": "TR:Mercimek köftesi",
+      "name": "Mercimek köftesi – boulettes de lentilles",
+      "ingredients": "lentilles corail, boulgour fin, oignon, concentré de tomate, persil",
+      "preparation": "Cuire les lentilles jusqu’à tendreté, incorporer le boulgour et laisser gonfler complètement. Mélanger avec l’oignon cuit et les herbes, façonner des portions."
+    },
+    "838": {
+      "source": "UA:Hrechanyky",
+      "name": "Hrechanyky – galettes de sarrasin et de viande",
+      "ingredients": "sarrasin cuit, bœuf haché, oignon, œuf",
+      "preparation": "Mélanger le sarrasin refroidi avec le bœuf, l’oignon et l’œuf, former des galettes et cuire jusqu’à 71 °C à cœur."
+    },
+    "839": {
+      "source": "UA:Lazy varenyky",
+      "name": "Varenyky paresseux",
+      "ingredients": "fromage frais, farine, œuf, sel",
+      "preparation": "Mélanger le fromage, l’œuf et la farine en pâte souple, couper en petits morceaux et cuire complètement à l’eau."
+    },
+    "840": {
+      "source": "MD:Plăcintă with cabbage",
+      "name": "Plăcintă au chou",
+      "ingredients": "farine, eau, huile, chou, oignon",
+      "preparation": "Cuire le chou émincé avec l’oignon, laisser refroidir, envelopper dans la pâte fine et cuire à la poêle des deux côtés jusqu’à cuisson de la pâte."
+    },
+    "841": {
+      "source": "GE:Mchadi",
+      "name": "Mchadi – galettes géorgiennes de maïs",
+      "ingredients": "semoule de maïs, eau, sel, huile",
+      "preparation": "Mélanger la semoule avec l’eau tiède, former des galettes plates et cuire complètement à la poêle ou au four."
+    },
+    "842": {
+      "source": "AM:Topik",
+      "name": "Topik – boulettes de pois chiches",
+      "ingredients": "pois chiches cuits, pommes de terre, tahini, oignons, raisins secs",
+      "preparation": "Écraser les pois chiches et les pommes de terre cuites, enfermer les oignons caramélisés avec le tahini et les raisins, puis réfrigérer."
+    },
+    "843": {
+      "source": "JP:Yaki onigiri",
+      "name": "Yaki onigiri – boulettes de riz grillées",
+      "ingredients": "riz fraîchement cuit, sauce soja, huile",
+      "preparation": "Façonner le riz chaud en triangles, griller des deux côtés, badigeonner de sauce soja et griller encore brièvement."
+    },
+    "844": {
+      "source": "JP:Kabocha no nimono",
+      "name": "Kabocha no nimono – courge mijotée",
+      "ingredients": "courge kabocha, dashi, sauce soja, mirin",
+      "preparation": "Faire mijoter les morceaux de courge dans le dashi assaisonné jusqu’à tendreté, sans les laisser se défaire."
+    },
+    "845": {
+      "source": "IN:Vegetable upma",
+      "name": "Upma aux légumes",
+      "ingredients": "semoule, oignon, carotte, petits pois, graines de moutarde",
+      "preparation": "Faire griller la semoule, faire revenir les légumes et les épices, ajouter l’eau et la semoule, cuire en remuant jusqu’à épaississement et cuisson complète."
+    },
+    "846": {
+      "source": "IN:Aloo jeera",
+      "name": "Aloo jeera – pommes de terre au cumin",
+      "ingredients": "pommes de terre, cumin, curcuma, huile, coriandre",
+      "preparation": "Cuire les pommes de terre, couper en dés et faire dorer avec le cumin et le curcuma. Ajouter la coriandre."
+    },
+    "847": {
+      "source": "CN:Dry-fried green beans",
+      "name": "Haricots verts sautés à sec",
+      "ingredients": "haricots verts, ail, gingembre, piment, huile",
+      "preparation": "Cuire les haricots nettoyés jusqu’à complète tendreté, égoutter puis faire sauter avec l’ail, le gingembre et le piment en remuant."
+    },
+    "848": {
+      "source": "KR:Kongnamul muchim",
+      "name": "Kongnamul muchim – salade de germes de soja",
+      "ingredients": "germes de soja, ail, huile de sésame, oignon nouveau, sel",
+      "preparation": "Cuire complètement les germes à l’eau, égoutter et assaisonner d’ail, d’huile et d’oignon nouveau."
+    },
+    "849": {
+      "source": "TH:Khao tom",
+      "name": "Khao tom – soupe de riz",
+      "ingredients": "riz, bouillon, gingembre, ail, oignon nouveau",
+      "preparation": "Faire mijoter le riz dans le bouillon au gingembre jusqu’à tendreté, garnir d’ail cuit et d’oignons nouveaux."
+    },
+    "850": {
+      "source": "VN:Bánh chuối nướng",
+      "name": "Bánh chuối nướng – gâteau vietnamien à la banane",
+      "ingredients": "bananes, pain, lait de coco, sucre",
+      "preparation": "Faire tremper le pain dans le lait de coco, alterner avec les tranches de banane et cuire à 175 °C jusqu’à prise et coloration dorée."
+    },
+    "851": {
+      "source": "MX:Esquites",
+      "name": "Esquites – maïs à la mexicaine",
+      "ingredients": "grains de maïs, citron vert, piment, fromage, mayonnaise",
+      "preparation": "Cuire le maïs jusqu’à tendreté, égoutter et mélanger avec le citron vert, le piment, le fromage et la mayonnaise juste avant de servir."
+    },
+    "852": {
+      "source": "BR:Romeu e Julieta",
+      "name": "Romeu e Julieta – goyave et fromage",
+      "ingredients": "pâte de goyave, fromage frais pasteurisé",
+      "preparation": "Couper la pâte de goyave et le fromage en tranches, assembler des portions de même taille et servir frais."
+    },
+    "853": {
+      "source": "AR:Fainá",
+      "name": "Fainá – galette de pois chiches",
+      "ingredients": "farine de pois chiches, eau, huile d’olive, sel",
+      "preparation": "Fouetter la farine avec l’eau et l’huile, laisser reposer, verser dans un moule chaud huilé et cuire jusqu’à prise complète."
+    },
+    "854": {
+      "source": "PE:Choclo con queso",
+      "name": "Choclo con queso – maïs au fromage",
+      "ingredients": "maïs à gros grains, fromage frais",
+      "preparation": "Cuire le maïs jusqu’à tendreté et servir chaud avec le fromage frais pasteurisé."
+    },
+    "855": {
+      "source": "US:Buttermilk biscuits",
+      "name": "Biscuits américains au babeurre",
+      "ingredients": "farine, babeurre, beurre, levure chimique",
+      "preparation": "Sabler le beurre froid avec la farine et la levure, ajouter le babeurre, découper des disques et cuire à 220 °C jusqu’à cuisson complète."
+    },
+    "856": {
+      "source": "CA:Pouding chômeur",
+      "name": "Pouding chômeur",
+      "ingredients": "farine, lait, beurre, levure chimique, sirop d’érable",
+      "preparation": "Préparer la pâte à gâteau, verser la sauce chaude au sirop d’érable autour et cuire à 180 °C jusqu’à cuisson complète."
+    },
+    "857": {
+      "source": "AU:Fairy bread",
+      "name": "Fairy bread – pain aux vermicelles de sucre",
+      "ingredients": "pain blanc, beurre, vermicelles de sucre colorés",
+      "preparation": "Tartiner le pain de beurre, couvrir de vermicelles de sucre et couper en triangles."
+    },
+    "858": {
+      "source": "NZ:Lolly cake",
+      "name": "Lolly cake – gâteau aux bonbons",
+      "ingredients": "biscuits au malt, beurre, lait concentré, bonbons mous, noix de coco râpée",
+      "preparation": "Mélanger les biscuits émiettés avec le beurre fondu et le lait concentré, incorporer les bonbons, rouler dans la noix de coco et réfrigérer jusqu’à prise."
+    },
+    "859": {
+      "source": "PL:Kluski śląskie",
+      "name": "Kluski śląskie – quenelles silésiennes",
+      "ingredients": "pommes de terre, fécule de pomme de terre, sel",
+      "preparation": "Mélanger les pommes de terre cuites et écrasées avec la fécule, former des boules avec un creux et cuire complètement à l’eau."
+    },
+    "860": {
+      "source": "PL:Zupa ogórkowa",
+      "name": "Zupa ogórkowa – soupe polonaise aux cornichons",
+      "ingredients": "cornichons, pommes de terre, carottes, bouillon, crème aigre",
+      "preparation": "Cuire les pommes de terre et les carottes en dés dans le bouillon, ajouter les cornichons râpés, mijoter et incorporer la crème aigre."
+    },
+    "861": {
+      "source": "RO:Dovlecei pane",
+      "name": "Dovlecei pane – courgettes panées",
+      "ingredients": "courgette, farine, œuf, chapelure, huile",
+      "preparation": "Passer les tranches de courgette dans la farine, l’œuf et la chapelure, cuire à la poêle jusqu’à tendreté et coloration dorée."
+    },
+    "862": {
+      "source": "RO:Ciorbă de fasole",
+      "name": "Ciorbă de fasole – soupe roumaine aux haricots",
+      "ingredients": "haricots blancs cuits, oignon, carotte, céleri, tomates",
+      "preparation": "Faire mijoter les légumes dans l’eau jusqu’à tendreté, ajouter les haricots cuits et les tomates, bien réchauffer."
+    },
+    "863": {
+      "source": "DE:Bratkartoffeln",
+      "name": "Bratkartoffeln – pommes de terre sautées",
+      "ingredients": "pommes de terre cuites, oignon, huile, sel",
+      "preparation": "Couper les pommes de terre refroidies en tranches et faire revenir avec l’oignon jusqu’à ce qu’elles soient croustillantes et bien chaudes."
+    },
+    "864": {
+      "source": "DE:Grießbrei",
+      "name": "Grießbrei – bouillie de semoule",
+      "ingredients": "lait, semoule, sucre, vanille",
+      "preparation": "Incorporer la semoule au lait chaud et mijoter jusqu’à épaississement, ajouter le sucre et la vanille."
+    },
+    "865": {
+      "source": "AT:Topfenknödel",
+      "name": "Topfenknödel – quenelles de fromage blanc",
+      "ingredients": "fromage frais, œuf, semoule, beurre, chapelure",
+      "preparation": "Mélanger le fromage avec l’œuf et la semoule, laisser reposer au froid, former des quenelles et mijoter jusqu’à cuisson complète. Rouler dans la chapelure grillée."
+    },
+    "866": {
+      "source": "CZ:Květákové placičky",
+      "name": "Květákové placičky – galettes de chou-fleur",
+      "ingredients": "chou-fleur, œuf, farine, chapelure, huile",
+      "preparation": "Cuire le chou-fleur, écraser et mélanger avec l’œuf et la farine, former des galettes et cuire complètement à la poêle."
+    },
+    "867": {
+      "source": "SK:Demikát",
+      "name": "Demikát – soupe à la bryndza",
+      "ingredients": "fromage bryndza, pommes de terre, oignon, eau, paprika",
+      "preparation": "Cuire les pommes de terre et l’oignon jusqu’à tendreté, écraser légèrement, incorporer le fromage et le paprika et chauffer doucement."
+    },
+    "868": {
+      "source": "HU:Káposztás tészta",
+      "name": "Káposztás tészta – pâtes au chou",
+      "ingredients": "pâtes, chou, huile, sel, poivre noir",
+      "preparation": "Faire revenir lentement le chou émincé jusqu’à coloration dorée et tendreté, mélanger avec les pâtes cuites et le poivre."
+    },
+    "869": {
+      "source": "BG:Sirene po shopski",
+      "name": "Sirene po shopski – fromage bulgare au four",
+      "ingredients": "fromage en saumure, tomates, œuf, beurre, paprika",
+      "preparation": "Cuire le fromage et les tomates dans un petit plat, ajouter l’œuf et poursuivre jusqu’à prise complète de l’œuf."
+    },
+    "870": {
+      "source": "RS:Popara",
+      "name": "Popara – pain au fromage",
+      "ingredients": "pain rassis, eau, beurre, fromage",
+      "preparation": "Faire mijoter les morceaux de pain dans l’eau jusqu’à tendreté, incorporer le beurre et le fromage émietté."
+    },
+    "871": {
+      "source": "AZ:Badambura",
+      "name": "Badambura – pâtisserie aux amandes",
+      "ingredients": "farine, beurre, lait, amandes, sucre, cardamome",
+      "preparation": "Superposer de fines couches de pâte avec le beurre, garnir les portions d’amandes moulues et de sucre, cuire complètement au four."
+    },
+    "872": {
+      "source": "UZ:Tuxum barak",
+      "name": "Tuxum barak – raviolis aux œufs",
+      "ingredients": "farine, eau, œufs, lait, huile",
+      "preparation": "Former de fins raviolis, garnir d’œufs battus avec le lait, fermer et mijoter jusqu’à cuisson complète de la pâte et de la farce."
+    },
+    "873": {
+      "source": "KZ:Irimshik",
+      "name": "Irimshik – fromage frais kazakh",
+      "ingredients": "lait pasteurisé, lait fermenté",
+      "preparation": "Chauffer le lait et ajouter le lait fermenté jusqu’à séparation du caillé, égoutter à travers un linge propre, refroidir rapidement et réfrigérer."
+    },
+    "874": {
+      "source": "KG:Kattama",
+      "name": "Kattama – galettes feuilletées à l’oignon",
+      "ingredients": "farine, eau, huile, oignon, sel",
+      "preparation": "Rouler la pâte fine avec l’huile et l’oignon finement haché, former une spirale, aplatir et cuire complètement à la poêle."
+    },
+    "875": {
+      "source": "TJ:Non",
+      "name": "Non – pain tadjik",
+      "ingredients": "farine, eau, levure boulangère, sel",
+      "preparation": "Pétrir la pâte levée, laisser lever, former des galettes rondes, piquer le centre et cuire à 220 °C jusqu’à cuisson complète."
+    },
+    "876": {
+      "source": "MN:Bantan",
+      "name": "Bantan – soupe mongole",
+      "ingredients": "bœuf haché, farine, oignon, eau, sel",
+      "preparation": "Faire mijoter le bœuf et l’oignon dans l’eau jusqu’à 71 °C pour la viande, frotter la farine avec un peu d’eau pour former des miettes et mijoter jusqu’à cuisson complète."
+    },
+    "877": {
+      "source": "IR:Kashk-e bademjan",
+      "name": "Kashk-e bademjan – aubergines au kashk",
+      "ingredients": "aubergine, oignon, ail, menthe, kashk pasteurisé",
+      "preparation": "Rôtir l’aubergine et l’écraser avec l’oignon et l’ail revenus, ajouter le kashk selon les indications du paquet et garnir de menthe."
+    },
+    "878": {
+      "source": "IR:Shole zard",
+      "name": "Shole zard – riz au safran",
+      "ingredients": "riz, safran, sucre, eau de rose, amandes",
+      "preparation": "Cuire le riz dans beaucoup d’eau jusqu’à grande tendreté, ajouter le safran et le sucre, mijoter jusqu’à épaississement et parfumer à l’eau de rose."
+    },
+    "879": {
+      "source": "AF:Sabzi chalaw",
+      "name": "Sabzi chalaw – riz aux épinards",
+      "ingredients": "riz, épinards, oignon, ail, aneth",
+      "preparation": "Cuire le riz séparément, faire revenir l’oignon et l’ail, ajouter les épinards et l’aneth et mijoter jusqu’à tendreté. Servir ensemble."
+    },
+    "880": {
+      "source": "PK:Sooji halwa",
+      "name": "Sooji halwa – dessert de semoule",
+      "ingredients": "semoule, ghee, sucre, eau, cardamome",
+      "preparation": "Faire griller la semoule dans le ghee, ajouter prudemment le sirop de sucre chaud et cuire en remuant jusqu’à épaississement et cuisson complète."
+    },
+    "881": {
+      "source": "BD:Cholar dal",
+      "name": "Cholar dal – pois chiches au coco",
+      "ingredients": "pois chiches cassés, noix de coco, gingembre, cumin, curcuma",
+      "preparation": "Cuire les pois chiches cassés et trempés jusqu’à tendreté, ajouter la noix de coco grillée et les épices chauffées dans l’huile."
+    },
+    "882": {
+      "source": "NP:Gundruk soup",
+      "name": "Soupe de gundruk",
+      "ingredients": "gundruk du commerce, tomates, oignon, ail, eau",
+      "preparation": "Utiliser les feuilles préparées du commerce, rincer selon les indications et mijoter avec l’oignon revenu, les tomates et l’ail jusqu’à tendreté."
+    },
+    "883": {
+      "source": "LK:Wambatu moju",
+      "name": "Wambatu moju – aubergines au vinaigre",
+      "ingredients": "aubergines, oignon, vinaigre, moutarde, sucre, huile",
+      "preparation": "Faire revenir les aubergines jusqu’à tendreté, cuire l’oignon avec le vinaigre et les épices, mélanger et réfrigérer. Ne convient pas à la conservation à température ambiante."
+    },
+    "884": {
+      "source": "ID:Bubur sumsum",
+      "name": "Bubur sumsum – crème de riz au coco",
+      "ingredients": "farine de riz, lait de coco, pandan, sucre de palme",
+      "preparation": "Incorporer la farine au lait de coco et cuire en remuant jusqu’à épaississement et cuisson complète. Servir avec le sirop de sucre de palme."
+    },
+    "885": {
+      "source": "PH:Pandesal",
+      "name": "Pandesal – petits pains philippins",
+      "ingredients": "farine, levure boulangère, lait, sucre, huile, chapelure",
+      "preparation": "Pétrir la pâte levée souple, laisser lever, former des petits pains, rouler dans la chapelure et cuire à 180 °C jusqu’à cuisson complète."
+    },
+    "886": {
+      "source": "MY:Kuih sago",
+      "name": "Kuih sago – bouchées de sagou",
+      "ingredients": "petites perles de sagou, sucre, eau, noix de coco râpée",
+      "preparation": "Cuire le sagou dans l’eau jusqu’à transparence et tendreté, sucrer, refroidir dans un moule et rouler les portions dans la noix de coco."
+    },
+    "887": {
+      "source": "SG:Red bean soup",
+      "name": "Soupe sucrée de haricots rouges",
+      "ingredients": "haricots azuki, eau, sucre, pandan",
+      "preparation": "Faire tremper les haricots azuki, égoutter et cuire dans de l’eau fraîche jusqu’à complète tendreté, ajouter le sucre et le pandan."
+    },
+    "888": {
+      "source": "KH:Num krok",
+      "name": "Num krok – petites galettes de riz",
+      "ingredients": "farine de riz, lait de coco, oignon nouveau, huile",
+      "preparation": "Préparer la pâte et cuire de petites galettes dans une poêle graissée à alvéoles rondes jusqu’à prise complète du centre."
+    },
+    "889": {
+      "source": "LA:Khao nom kok",
+      "name": "Khao nom kok – galettes de riz au coco",
+      "ingredients": "farine de riz, lait de coco, sucre, oignons nouveaux",
+      "preparation": "Fouetter la pâte, verser dans une poêle graissée à alvéoles, parsemer d’oignons nouveaux et cuire jusqu’à prise."
+    },
+    "890": {
+      "source": "MM:Mont lone yay paw",
+      "name": "Mont lone yay paw – boulettes de riz sucrées",
+      "ingredients": "farine de riz gluant, sucre de palme, noix de coco, eau",
+      "preparation": "Enfermer de petits morceaux de sucre dans la pâte de riz, cuire complètement à l’eau et servir avec la noix de coco."
+    },
+    "891": {
+      "source": "SA:Areeka",
+      "name": "Areeka – pain aux dattes",
+      "ingredients": "farine de blé complet, eau, dattes, ghee, miel",
+      "preparation": "Cuire complètement les galettes de blé, déchirer et écraser avec les dattes ramollies, servir avec le ghee et le miel."
+    },
+    "892": {
+      "source": "AE:Khabeesa",
+      "name": "Khabeesa – semoule sucrée",
+      "ingredients": "semoule, ghee, sucre, eau, cardamome, safran",
+      "preparation": "Faire griller la semoule, incorporer prudemment le sirop chaud aux épices et cuire jusqu’à consistance épaisse et lisse."
+    },
+    "893": {
+      "source": "OM:Omani date porridge",
+      "name": "Bouillie omanaise aux dattes",
+      "ingredients": "dattes, farine de blé complet, eau, ghee, cardamome",
+      "preparation": "Faire mijoter les dattes dénoyautées jusqu’à tendreté, incorporer la farine et cuire complètement, ajouter le ghee et la cardamome."
+    },
+    "894": {
+      "source": "SY:Yalanji",
+      "name": "Yalanji – feuilles de vigne farcies",
+      "ingredients": "feuilles de vigne, riz, tomates, persil, citron, huile d’olive",
+      "preparation": "Envelopper sans serrer le riz et les herbes dans les feuilles de vigne préparées et mijoter à couvert avec l’eau et le citron jusqu’à tendreté du riz."
+    },
+    "895": {
+      "source": "PS:Rummaniyeh",
+      "name": "Rummaniyeh – lentilles à la grenade",
+      "ingredients": "lentilles, aubergines, ail, sirop de grenade, huile d’olive",
+      "preparation": "Faire mijoter les lentilles et les dés d’aubergine jusqu’à tendreté, assaisonner d’ail revenu et de sirop de grenade."
+    },
+    "896": {
+      "source": "IL:Malabi",
+      "name": "Malabi – crème au lait",
+      "ingredients": "lait, fécule de maïs, sucre, eau de rose, pistaches",
+      "preparation": "Délayer la fécule dans le lait froid, chauffer en remuant jusqu’à épaississement, ajouter l’eau de rose, réfrigérer et garnir de pistaches."
+    },
+    "897": {
+      "source": "LB:Mouhalabieh",
+      "name": "Mouhalabieh – crème de riz au lait",
+      "ingredients": "lait, farine de riz, sucre, eau de fleur d’oranger",
+      "preparation": "Cuire le lait et la farine de riz en remuant jusqu’à épaississement et cuisson complète, ajouter l’eau de fleur d’oranger et réfrigérer."
+    },
+    "898": {
+      "source": "MA:Batbout",
+      "name": "Batbout – pain marocain à la poêle",
+      "ingredients": "farine, semoule, levure boulangère, eau, sel",
+      "preparation": "Pétrir la pâte levée, laisser lever, étaler et découper des disques, laisser lever à nouveau et cuire complètement dans une poêle chaude sèche."
+    },
+    "899": {
+      "source": "TN:Bsissa",
+      "name": "Bsissa – pâte de céréales grillées",
+      "ingredients": "mélange de farines de céréales et légumineuses grillées du commerce, huile d’olive, miel",
+      "preparation": "Mélanger la farine de bsissa prête à consommer avec l’huile d’olive et le miel en pâte épaisse, servir frais."
     }
   }
 };
