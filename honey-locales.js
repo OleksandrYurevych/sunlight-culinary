@@ -1648,5 +1648,225 @@ window.SUNLIGHT_HONEY_LOCALES = {
         "Univerzalnega stalnega števila ni. Med lahko razvrstimo po prevladujočem cvetličnem izvoru, izvoru iz nektarja ali mane, regiji in predelavi ali teksturi. Uporablja se na stotine cvetličnih in regionalnih imen. En med lahko hkrati spada v več kategorij."
       ]
     }
+  },
+  "el": {
+    "ui": [
+      "Μέλι",
+      "Ανακαλύψτε είδη μελιού, μέλισσες, υφές και ασφαλή κατανάλωση.",
+      "Μη δίνετε μέλι σε βρέφη κάτω των 12 μηνών. Το μέλι περιέχει ελεύθερα σάκχαρα: καταναλώνετε με μέτρο.",
+      "Όλα",
+      "Ποικιλίες",
+      "Υφή",
+      "Διατροφή και ποιότητα",
+      "Μέλισσες",
+      "Λήψη εικόνας",
+      "Κοινοποίηση",
+      "Αντιγραφή",
+      "Αντιγράφηκε",
+      "Η ενέργεια δεν ολοκληρώθηκε",
+      "Πηγές",
+      "Άρθρα στα αγγλικά — η μετάφραση βρίσκεται σε εξέλιξη.",
+      "← Σπιτικές κονσέρβες"
+    ],
+    "articles": {
+      "acacia": [
+        "Μέλι ακακίας",
+        "Συνήθως προέρχεται από τη ροβίνια (Robinia pseudoacacia) και όχι από τις πραγματικές ακακίες. Ανοιχτόχρωμο και λεπτόγευστο, συχνά παραμένει υγρό για μεγαλύτερο διάστημα λόγω της σύστασης των σακχάρων του. Ταιριάζει σε τσάι, σάλτσες σαλάτας και ελαφριά επιδόρπια."
+      ],
+      "linden": [
+        "Μέλι φλαμουριάς",
+        "Οι μέλισσες επισκέπτονται τα ευωδιαστά άνθη της φλαμουριάς (Tilia). Το μέλι μπορεί να έχει χρώμα από ανοιχτό κίτρινο έως κεχριμπαρένιο, με χαρακτηριστικό φυτικό άρωμα. Η γεύση εξαρτάται από την περιοχή και την εποχή. Ταιριάζει με ροφήματα και φρέσκα τυριά."
+      ],
+      "buckwheat": [
+        "Μέλι φαγόπυρου",
+        "Προέρχεται από τα άνθη του φαγόπυρου (Fagopyrum esculentum). Συνήθως είναι σκούρο, με έντονη γεύση βύνης ή γήινες νότες. Ταιριάζει σε μελόψωμα, μαρινάδες και αρτοσκευάσματα ολικής άλεσης. Το χρώμα από μόνο του δεν αποδεικνύει την καθαρότητα."
+      ],
+      "sunflower": [
+        "Μέλι ηλίανθου",
+        "Οι μέλισσες συλλέγουν νέκταρ από τον ηλίανθο (Helianthus annuus). Συχνά χρυσαφί όταν είναι φρέσκο, μπορεί να κρυσταλλωθεί σχετικά γρήγορα σε ανοιχτόχρωμη, συμπαγή μάζα. Πρόκειται για φυσιολογική φυσική μεταβολή, όχι απόδειξη νοθείας. Αλείψτε το στο ψωμί ή προσθέστε το σε χυλό δημητριακών."
+      ],
+      "rapeseed": [
+        "Μέλι ελαιοκράμβης",
+        "Προέρχεται από τα άνθη της ελαιοκράμβης (Brassica napus). Συνήθως ανοιχτόχρωμο και ήπιο, συχνά κρυσταλλώνεται γρήγορα λόγω της αναλογίας των σακχάρων. Το λεπτόκοκκο μέλι ελαιοκράμβης είναι ιδιαίτερα κατάλληλο για επάλειψη."
+      ],
+      "clover": [
+        "Μέλι τριφυλλιού",
+        "Τα είδη τριφυλλιού (Trifolium) προσφέρουν νέκταρ με συνήθως απαλή ανθική γεύση. Το χρώμα και η ταχύτητα κρυστάλλωσης εξαρτώνται από τον συνδυασμό φυτών που επισκέπτονται οι μέλισσες. Ένα ευέλικτο μέλι για καθημερινή χρήση σε γιαούρτι και αρτοσκευάσματα."
+      ],
+      "lavender": [
+        "Μέλι λεβάντας",
+        "Προέρχεται κυρίως από το νέκταρ της λεβάντας (Lavandula). Συχνά αρωματικό, με ανθικές και μερικές φορές βοτανικές νότες. Διαφέρει από το μέλι στο οποίο έχει προστεθεί άρωμα λεβάντας. Σερβίρεται με φρούτα ή μαλακά τυριά."
+      ],
+      "chestnut": [
+        "Μέλι καστανιάς",
+        "Το μέλι της καστανιάς (Castanea sativa) έχει συχνά σκούρο κεχριμπαρένιο χρώμα και πλούσια, ενίοτε πικρή γεύση. Ταιριάζει με ώριμα τυριά. Η εδώδιμη καστανιά δεν είναι το ίδιο φυτό με την ιπποκαστανιά."
+      ],
+      "heather": [
+        "Μέλι ερείκης",
+        "Η κοινή ερείκη (Calluna vulgaris) δίνει χαρακτηριστικό αρωματικό μέλι που μπορεί να έχει υφή γέλης. Αυτή η υφή διαφέρει από τη συνηθισμένη κρυστάλλωση. Η έντονη γεύση του ταιριάζει με σκούρο ψωμί και τυρί."
+      ],
+      "manuka": [
+        "Μέλι mānuka",
+        "Προέρχεται από το Leptospermum scoparium στη Νέα Ζηλανδία, ενώ υπάρχει συναφής παραγωγή στην Αυστραλία. Η περιεκτικότητα σε μεθυλογλυοξάλη μπορεί να μετρηθεί· τα συστήματα πιστοποίησης διαφέρουν. Το βρώσιμο μέλι mānuka δεν αντικαθιστά την ιατρική θεραπεία ούτε τα αποστειρωμένα ιατρικά προϊόντα για τραύματα."
+      ],
+      "wildflower": [
+        "Ανθόμελο από διάφορα φυτά",
+        "Πολυανθικό μέλι από νέκταρ πολλών φυτικών ειδών. Το χρώμα, το άρωμα και η υφή μεταβάλλονται ανάλογα με το τοπικό τοπίο και την εποχή. Η ονομασία ενός άνθους υποδηλώνει την επικρατέστερη προέλευση, όχι απαραίτητα ένα αποκλειστικό φυτό."
+      ],
+      "honeydew": [
+        "Μέλι μελιτώματος",
+        "Οι μέλισσες συλλέγουν σακχαρούχες φυτικές εκκρίσεις ή εκκρίματα εντόμων που τρέφονται με φυτά, αντί αποκλειστικά για ανθικό νέκταρ. Το δασικό μέλι μελιτώματος είναι συχνά σκούρο και λιγότερο ανθικό. Αποτελεί αναγνωρισμένη κατηγορία μελιού, όχι νοθευμένο προϊόν."
+      ],
+      "crystallization": [
+        "Υγρό, παχύρρευστο και κρυσταλλωμένο μέλι",
+        "Η γλυκόζη σχηματίζει φυσικά κρυστάλλους σε πολλά είδη μελιού. Η αναλογία σακχάρων, η υγρασία, η θερμοκρασία και οι πυρήνες κρυστάλλωσης επηρεάζουν την ταχύτητα και την υφή. Το στερεό μέλι μπορεί να είναι γνήσιο. Για να το μαλακώσετε, χρησιμοποιήστε ήπιο λουτρό χλιαρού νερού, αποφεύγοντας την υπερθέρμανση και την είσοδο νερού στο δοχείο."
+      ],
+      "cream": [
+        "Κρεμώδες μέλι",
+        "Η ελεγχόμενη λεπτή κρυστάλλωση δημιουργεί λεία υφή κατάλληλη για επάλειψη. Το καθαρό κρεμώδες μέλι δεν χρειάζεται να περιέχει κρέμα ή γαλακτοκομικά. Ελέγξτε τα συστατικά, καθώς ορισμένα προϊόντα περιέχουν πρόσθετα φρούτα ή αρώματα."
+      ],
+      "comb": [
+        "Μέλι σε κηρήθρα",
+        "Το μέλι πωλείται μέσα σε βρώσιμη κηρήθρα από κερί μέλισσας. Τρώγεται απευθείας ή εξάγεται πιέζοντας τα κελιά· το κερί μπορεί να μασηθεί και να απορριφθεί. Όπως κάθε μέλι, δεν πρέπει να δίνεται σε βρέφη κάτω των 12 μηνών."
+      ],
+      "nutrition": [
+        "Διατροφική αξία και πιθανά οφέλη",
+        "Το μέλι αποτελείται κυρίως από σάκχαρα και νερό, με μικρές ποσότητες άλλων ενώσεων. Παρέχει ενέργεια, αλλά ανήκει στα ελεύθερα σάκχαρα και πρέπει να καταναλώνεται με μέτρο. Μπορεί να ανακουφίσει τον βήχα σε άτομα άνω του ενός έτους· δεν θεραπεύει λοιμώξεις ούτε αντικαθιστά την αγωγή."
+      ],
+      "storage": [
+        "Ασφαλής αποθήκευση και ποιότητα",
+        "Φυλάσσετε το μέλι σε καθαρό, ερμητικά κλειστό δοχείο κατάλληλο για τρόφιμα, σε ξηρό μέρος μακριά από θερμότητα και άμεσο ηλιακό φως. Χρησιμοποιείτε καθαρό, στεγνό κουτάλι. Επίμονος αφρός, ξινή οσμή ή ασυνήθιστη ζύμωση μπορεί να υποδηλώνουν υπερβολική υγρασία ή αλλοίωση. Οι οικιακές δοκιμές με νερό ή φλόγα δεν πιστοποιούν αξιόπιστα τη γνησιότητα."
+      ],
+      "safety": [
+        "Ποιοι πρέπει να αποφεύγουν το μέλι;",
+        "Μη δίνετε ποτέ μέλι, ακόμη και μαγειρεμένο, σε βρέφη κάτω των 12 μηνών λόγω του κινδύνου βρεφικής αλλαντίασης. Όσοι έχουν γνωστή αλλεργία στο μέλι πρέπει να το αποφεύγουν. Τα άτομα με διαβήτη πρέπει να υπολογίζουν τους υδατάνθρακές του: το μέλι δεν είναι εναλλακτική χωρίς ζάχαρη."
+      ],
+      "bees": [
+        "Ποιες μέλισσες παράγουν μέλι;",
+        "Η δυτική μέλισσα (Apis mellifera) εκτρέφεται ευρέως στη γεωργία. Στις ασιατικές μελιτοφόρες μέλισσες περιλαμβάνονται οι Apis cerana, A. dorsata και A. florea. Μέλι αποθηκεύουν και οι μέλισσες χωρίς κεντρί. Οι εργάτριες συλλέγουν και επεξεργάζονται το νέκταρ· η βασίλισσα γεννά αυγά και οι κηφήνες είναι αρσενικοί. Δεν παράγουν όλα τα είδη μέλι κατάλληλο για συγκομιδή."
+      ],
+      "nectar": [
+        "Από το νέκταρ στο μέλι",
+        "Οι συλλέκτριες μεταφέρουν νέκταρ στην κυψέλη. Οι μέλισσες προσθέτουν ένζυμα, μεταβιβάζουν το νέκταρ μεταξύ εργατριών, το αποθέτουν σε κέρινα κελιά και μειώνουν την υγρασία του με εξάτμιση και αερισμό. Το ώριμο μέλι μπορεί να σφραγιστεί με κερί. Η αποικία το χρησιμοποιεί ως ενεργειακό απόθεμα."
+      ],
+      "pollination": [
+        "Επικονίαση και χορός των μελισσών",
+        "Κατά την αναζήτηση τροφής, οι μελιτοφόρες μέλισσες μεταφέρουν γύρη μεταξύ ανθέων, βοηθώντας την αναπαραγωγή πολλών φυτών. Ο χορός με ταλαντώσεις μπορεί να μεταδώσει πληροφορίες για την κατεύθυνση και την απόσταση της τροφής. Φυτέψτε ποικίλα τοπικά άνθη, αποφύγετε την περιττή χρήση φυτοφαρμάκων και προστατεύστε τους βιότοπους των άγριων μελισσών καθώς και τις εκτρεφόμενες αποικίες."
+      ],
+      "varieties": [
+        "Πόσα είδη μελιού υπάρχουν;",
+        "Δεν υπάρχει καθολικός σταθερός αριθμός. Το μέλι ταξινομείται κατά την κυρίαρχη ανθική προέλευση, την προέλευση από νέκταρ ή μελίτωμα, τη γεωγραφική περιοχή και την επεξεργασία ή υφή. Χρησιμοποιούνται εκατοντάδες ανθικές και τοπικές ονομασίες. Ένα μέλι μπορεί να ανήκει ταυτόχρονα σε πολλές κατηγορίες."
+      ]
+    }
+  },
+  "tr": {
+    "ui": [
+      "Bal",
+      "Bal çeşitlerini, arıları, kıvamları ve güvenli tüketimi keşfedin.",
+      "12 aydan küçük bebeklere bal vermeyin. Bal serbest şeker içerir: ölçülü tüketin.",
+      "Tümü",
+      "Çeşitler",
+      "Kıvam",
+      "Beslenme ve kalite",
+      "Arılar",
+      "Görseli indir",
+      "Paylaş",
+      "Kopyala",
+      "Kopyalandı",
+      "İşlem tamamlanamadı",
+      "Kaynaklar",
+      "İngilizce makaleler — çeviri devam ediyor.",
+      "← Ev yapımı konserveler"
+    ],
+    "articles": {
+      "acacia": [
+        "Akasya balı",
+        "Genellikle gerçek akasya ağaçlarından değil, yalancı akasyadan (Robinia pseudoacacia) elde edilir. Açık renkli ve hafif aromalıdır; şeker bileşimi nedeniyle çoğu zaman daha uzun süre sıvı kalır. Çay, salata sosları ve hafif tatlılar için uygundur."
+      ],
+      "linden": [
+        "Ihlamur balı",
+        "Arılar ıhlamur ağaçlarının (Tilia) kokulu çiçeklerini ziyaret eder. Balın rengi açık sarıdan kehribara kadar değişebilir ve kendine özgü bitkisel bir aroması vardır. Tadı bölgeye ve mevsime göre değişir. İçecekler ve taze peynirlerle tüketilebilir."
+      ],
+      "buckwheat": [
+        "Karabuğday balı",
+        "Karabuğdayın (Fagopyrum esculentum) çiçeklerinden elde edilir. Genellikle koyu renkli, belirgin maltımsı veya topraksı bir tada sahiptir. Baharatlı kurabiyelere, marinasyon soslarına ve tam tahıllı hamur işlerine uygundur. Tek başına renk, saflığı kanıtlamaz."
+      ],
+      "sunflower": [
+        "Ayçiçeği balı",
+        "Arılar ayçiçeğinden (Helianthus annuus) nektar toplar. Tazeyken çoğunlukla altın sarısıdır; nispeten hızlı kristalleşerek açık renkli, katı bir kütleye dönüşebilir. Bu normal bir fiziksel değişimdir, hile kanıtı değildir. Ekmeğe sürülebilir veya tahıl lapasına karıştırılabilir."
+      ],
+      "rapeseed": [
+        "Kanola balı",
+        "Kanola (Brassica napus) çiçeklerinden elde edilir. Genellikle açık renkli ve hafif tatlıdır; şeker dengesi nedeniyle sıklıkla hızlı kristalleşir. İnce kristalli kanola balı sürülebilir kıvamıyla özellikle kullanışlıdır."
+      ],
+      "clover": [
+        "Yonca balı",
+        "Üçgül türleri (Trifolium) genellikle hafif çiçeksi tada sahip nektar sağlar. Renk ve kristalleşme hızı ziyaret edilen bitkilerin karışımına bağlıdır. Yoğurt ve hamur işlerinde kullanılabilen çok yönlü bir günlük baldır."
+      ],
+      "lavender": [
+        "Lavanta balı",
+        "Ağırlıklı olarak lavanta (Lavandula) nektarından elde edilir. Genellikle çiçeksi, bazen bitkisel notalara sahip aromatik bir baldır. Lavanta aroması eklenmiş baldan farklıdır. Meyve veya yumuşak peynirlerle servis edilebilir."
+      ],
+      "chestnut": [
+        "Kestane balı",
+        "Yenilebilir kestane (Castanea sativa) balı çoğunlukla koyu kehribar renkli, yoğun ve bazen acımsı bir tada sahiptir. Olgunlaştırılmış peynirlerle iyi uyum sağlar. Yenilebilir kestane ile at kestanesi aynı bitki değildir."
+      ],
+      "heather": [
+        "Funda balı",
+        "Süpürge fundası (Calluna vulgaris) jel benzeri kıvam alabilen, kendine özgü aromatik bir bal verir. Bu yapı normal kristalleşmeden farklıdır. Belirgin tadı koyu renkli ekmek ve peynirle uyumludur."
+      ],
+      "manuka": [
+        "Mānuka balı",
+        "Yeni Zelanda'daki Leptospermum scoparium bitkisinden elde edilir; Avustralya'da da ilişkili üretim vardır. Metilglioksal düzeyi ölçülebilir; sertifikasyon sistemleri farklıdır. Gıda olarak satılan mānuka balı tıbbi tedavinin veya yaralara yönelik steril tıbbi ürünlerin yerine geçmez."
+      ],
+      "wildflower": [
+        "Çiçek balı",
+        "Birden çok bitki türünden toplanan nektardan üretilen çok çiçekli baldır. Renk, aroma ve kıvam yerel bitki örtüsüne ve mevsime göre değişir. Çiçek kökenli bir ad, mutlaka tek bir bitkiyi değil, baskın kaynağı ifade eder."
+      ],
+      "honeydew": [
+        "Salgı balı",
+        "Arılar yalnızca çiçek nektarını değil, bitkilerin şekerli salgılarını veya bitkilerle beslenen böceklerin salgılarını da toplar. Orman salgı balı genellikle koyu renkli ve daha az çiçeksi aromalıdır. Tanınmış bir bal kategorisidir, sahte ürün değildir."
+      ],
+      "crystallization": [
+        "Sıvı, koyu kıvamlı ve kristalleşmiş bal",
+        "Glikoz birçok bal türünde doğal olarak kristaller oluşturur. Şeker oranları, nem, sıcaklık ve kristalleşme çekirdekleri hızı ve dokuyu etkiler. Katı bal gerçek olabilir. Yumuşatmak için ılık su banyosu kullanın; aşırı ısıtmaktan ve kavanoza su girmesinden kaçının."
+      ],
+      "cream": [
+        "Krem bal",
+        "Kontrollü ince kristalleşme, pürüzsüz ve sürülebilir bir kıvam oluşturur. Saf krem balın krema veya süt ürünleri içermesi gerekmez. Bazı ürünlere meyve ya da aroma eklendiği için içindekiler listesini kontrol edin."
+      ],
+      "comb": [
+        "Petek balı",
+        "Bal, yenilebilir balmumu peteklerinin içinde satılır. Doğrudan tüketilebilir veya gözlerden sıkılarak çıkarılabilir; balmumu çiğnenip atılabilir. Diğer ballar gibi 12 aydan küçük bebeklere verilmemelidir."
+      ],
+      "nutrition": [
+        "Besin değeri ve olası faydalar",
+        "Bal çoğunlukla şeker ve sudan, az miktarda da başka bileşiklerden oluşur. Enerji sağlar, ancak serbest şekerler arasında yer alır ve ölçülü tüketilmelidir. Bir yaşından büyük kişilerde öksürüğü hafifletebilir; enfeksiyonu tedavi etmez ve tedavinin yerine geçmez."
+      ],
+      "storage": [
+        "Güvenli saklama ve kalite",
+        "Balı temiz, sıkıca kapatılmış, gıdaya uygun bir kapta; kuru, sıcaktan ve doğrudan güneşten uzak bir yerde saklayın. Temiz ve kuru kaşık kullanın. Kalıcı köpürme, ekşi koku veya alışılmadık fermantasyon aşırı nemi ya da bozulmayı gösterebilir. Evde yapılan su veya alev testleri balın gerçekliğini güvenilir biçimde belirleyemez."
+      ],
+      "safety": [
+        "Kimler baldan kaçınmalıdır?",
+        "Bebek botulizmi riski nedeniyle 12 aydan küçük bebeklere pişirilmiş olsa bile asla bal vermeyin. Bal alerjisi olduğu bilinen kişiler baldan kaçınmalıdır. Diyabeti olan kişiler karbonhidrat miktarını hesaba katmalıdır; bal şekersiz bir alternatif değildir."
+      ],
+      "bees": [
+        "Hangi arılar bal üretir?",
+        "Batı bal arısı (Apis mellifera) tarımda yaygın olarak yetiştirilir. Asya bal arıları arasında Apis cerana, A. dorsata ve A. florea bulunur. İğnesiz arılar da bal depolar. İşçi arılar nektarı toplar ve işler; kraliçe yumurtlar, erkek arılar ise erkektir. Her arı türü hasat edilebilir bal üretmez."
+      ],
+      "nectar": [
+        "Nektardan bala",
+        "Toplayıcı arılar nektarı kovana taşır. Arılar enzim ekler, nektarı işçiler arasında aktarır, balmumu gözlerine yerleştirir ve buharlaşma ile havalandırma yoluyla nemini azaltır. Olgun balın üzeri balmumuyla kapatılabilir. Koloni balı enerji rezervi olarak kullanır."
+      ],
+      "pollination": [
+        "Tozlaşma ve arı dansı",
+        "Bal arıları besin toplarken çiçekler arasında polen taşır ve birçok bitkinin üremesine katkıda bulunur. Sallanma dansı besin kaynağının yönünü ve uzaklığını bildirebilir. Çeşitli yerel çiçekler yetiştirin, gereksiz pestisit kullanımından kaçının; yabani arıların yaşam alanlarını ve yetiştirilen kolonileri koruyun."
+      ],
+      "varieties": [
+        "Kaç çeşit bal vardır?",
+        "Evrensel ve sabit bir sayı yoktur. Bal, baskın çiçek kökenine, nektar veya salgı kökenine, bölgeye ve işleme biçimine ya da kıvamına göre sınıflandırılabilir. Yüzlerce çiçek ve bölge adı kullanılmaktadır. Bir bal aynı anda birden fazla kategoriye girebilir."
+      ]
+    }
   }
 };
