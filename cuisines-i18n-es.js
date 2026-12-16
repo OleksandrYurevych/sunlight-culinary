@@ -1,4 +1,4 @@
-/* Partial translation: 900/1000. Not enabled until complete. */
+/* Complete Spanish translation: 1000/1000. */
 window.SUNLIGHT_CUISINES_ES={
   "labels": [
     "Cocinas del mundo",
@@ -5412,6 +5412,606 @@ window.SUNLIGHT_CUISINES_ES={
       "name": "Bsissa – pasta de cereales tostados",
       "ingredients": "mezcla comercial de harinas tostadas de cereales y legumbres, aceite de oliva, miel",
       "preparation": "Mezclar la harina de bsissa lista para consumir con aceite y miel hasta formar una pasta espesa y servir recién preparada."
+    },
+    "900": {
+      "source": "DZ:Kesra",
+      "name": "Kesra – pan plano argelino",
+      "ingredients": "sémola, aceite, agua, sal",
+      "preparation": "Mezclar la sémola con aceite, añadir agua, formar tortas y cocinar completamente por ambos lados."
+    },
+    "901": {
+      "source": "ET:Azifa",
+      "name": "Azifa – ensalada de lentejas",
+      "ingredients": "lentejas, cebolla, mostaza, limón, chile verde",
+      "preparation": "Cocer las lentejas hasta que estén tiernas, enfriar rápidamente y mezclar con cebolla picada, mostaza, limón y chile."
+    },
+    "902": {
+      "source": "NG:Puff puff",
+      "name": "Puff puff – buñuelos nigerianos",
+      "ingredients": "harina, levadura de panadería, azúcar, agua, aceite",
+      "preparation": "Preparar la masa, dejar levar y freír pequeñas cucharadas hasta que estén doradas y completamente hechas por dentro."
+    },
+    "903": {
+      "source": "GH:Tatale",
+      "name": "Tatale – tortitas de plátano",
+      "ingredients": "plátanos maduros de cocinar, harina, cebolla, jengibre, aceite",
+      "preparation": "Aplastar los plátanos, mezclar con harina, cebolla rallada y jengibre y freír pequeñas tortitas hasta que estén completamente hechas."
+    },
+    "904": {
+      "source": "KE:Mahamri",
+      "name": "Mahamri – buñuelos de coco",
+      "ingredients": "harina, leche de coco, levadura de panadería, azúcar, cardamomo, aceite",
+      "preparation": "Amasar la masa de coco, dejar levar, cortar triángulos y freír hasta que estén dorados y completamente hechos por dentro."
+    },
+    "905": {
+      "source": "TZ:Kachori with potatoes",
+      "name": "Kachori de patata",
+      "ingredients": "patatas, harina de garbanzos, chile, cilantro, aceite",
+      "preparation": "Aplastar patatas cocidas con especias, formar bolas, cubrir con masa de garbanzos y freír completamente."
+    },
+    "906": {
+      "source": "UG:Katogo with beans",
+      "name": "Katogo con alubias",
+      "ingredients": "plátanos verdes de cocinar, alubias cocidas, cebolla, tomates",
+      "preparation": "Pelar los plátanos, cocer con cebolla y tomates hasta que estén tiernos, añadir alubias completamente cocidas y calentar bien."
+    },
+    "907": {
+      "source": "ZA:Vetkoek",
+      "name": "Vetkoek – pan frito sudafricano",
+      "ingredients": "harina, levadura de panadería, agua, sal, aceite",
+      "preparation": "Amasar, dejar levar, dividir en pequeñas porciones y freír hasta que estén doradas y completamente hechas."
+    },
+    "908": {
+      "source": "ZA:Soetkoekies",
+      "name": "Soetkoekies – galletas especiadas",
+      "ingredients": "harina, mantequilla, azúcar, huevo, canela, jengibre",
+      "preparation": "Preparar la masa de galletas, refrigerar, estirar y cortar figuras, hornear a 175 °C hasta que estén hechas."
+    },
+    "909": {
+      "source": "IT:Pasta aglio e olio",
+      "name": "Pasta aglio e olio",
+      "ingredients": "pasta, ajo, aceite de oliva, chile",
+      "preparation": "Cocer la pasta; sofreír suavemente ajo y chile en aceite y mezclar con la pasta y un poco de agua de cocción."
+    },
+    "910": {
+      "source": "IT:Pasta e fagioli",
+      "name": "Pasta e fagioli – pasta con alubias",
+      "ingredients": "pasta, alubias cocidas, tomates, cebolla, romero",
+      "preparation": "Guisar alubias con tomates y cebolla, añadir pasta y agua y cocinar hasta que esté tierna."
+    },
+    "911": {
+      "source": "IT:Farinata",
+      "name": "Farinata – torta de garbanzos",
+      "ingredients": "harina de garbanzos, agua, aceite de oliva, sal",
+      "preparation": "Dejar reposar la masa líquida, verter en un molde aceitado y hornear a temperatura alta hasta que esté completamente firme."
+    },
+    "912": {
+      "source": "IT:Gnocchi di patate",
+      "name": "Ñoquis de patata",
+      "ingredients": "patatas, harina, huevo, sal",
+      "preparation": "Aplastar las patatas cocidas, mezclar con harina y huevo, formar pequeños ñoquis y hervir completamente."
+    },
+    "913": {
+      "source": "FR:Madeleines",
+      "name": "Madeleines – magdalenas francesas",
+      "ingredients": "harina, mantequilla, huevos, azúcar, ralladura de limón",
+      "preparation": "Batir huevos y azúcar, incorporar harina, mantequilla y ralladura de limón y hornear en moldes hasta que estén hechas."
+    },
+    "914": {
+      "source": "FR:Pain perdu",
+      "name": "Pain perdu – torrijas francesas",
+      "ingredients": "pan, huevos, leche, azúcar, mantequilla",
+      "preparation": "Sumergir el pan en la mezcla de huevo y leche y cocinar por ambos lados hasta que esté completamente hecho."
+    },
+    "915": {
+      "source": "FR:Carottes râpées",
+      "name": "Zanahorias ralladas",
+      "ingredients": "zanahorias, limón, aceite, perejil",
+      "preparation": "Lavar y rallar las zanahorias, mezclar con zumo de limón, aceite y perejil."
+    },
+    "916": {
+      "source": "ES:Papas arrugadas",
+      "name": "Papas arrugadas",
+      "ingredients": "patatas pequeñas, sal, agua",
+      "preparation": "Cocer las patatas lavadas en agua salada hasta que estén tiernas, escurrir y dejar evaporar brevemente en la olla caliente."
+    },
+    "917": {
+      "source": "ES:Espinacas con garbanzos",
+      "name": "Espinacas con garbanzos",
+      "ingredients": "espinacas, garbanzos cocidos, ajo, pan, comino",
+      "preparation": "Sofreír ajo y pan, machacar con comino, añadir espinacas y garbanzos y cocinar hasta que estén bien calientes."
+    },
+    "918": {
+      "source": "ES:Churros",
+      "name": "Churros",
+      "ingredients": "harina, agua, sal, aceite, azúcar",
+      "preparation": "Incorporar harina al agua caliente salada, formar tiras cortas con una manga pastelera y freír completamente; espolvorear azúcar."
+    },
+    "919": {
+      "source": "PT:Pão de ló",
+      "name": "Pão de ló – bizcocho portugués",
+      "ingredients": "huevos, azúcar, harina",
+      "preparation": "Batir huevos y azúcar hasta que estén espumosos, incorporar harina y hornear hasta que el centro esté completamente firme."
+    },
+    "920": {
+      "source": "PT:Salada de grão",
+      "name": "Salada de grão – ensalada de garbanzos",
+      "ingredients": "garbanzos cocidos, cebolla, perejil, aceite de oliva, vinagre",
+      "preparation": "Mezclar los garbanzos enfriados con cebolla finamente picada, perejil, aceite y vinagre."
+    },
+    "921": {
+      "source": "GR:Fakes soupa",
+      "name": "Fakes soupa – sopa griega de lentejas",
+      "ingredients": "lentejas, cebolla, zanahoria, ajo, tomates, hoja de laurel",
+      "preparation": "Cocer las lentejas enjuagadas con verduras y laurel hasta que estén tiernas, retirar la hoja y sazonar."
+    },
+    "922": {
+      "source": "GR:Kolokithokeftedes",
+      "name": "Kolokithokeftedes – tortitas de calabacín",
+      "ingredients": "calabacín, feta, huevo, harina, eneldo",
+      "preparation": "Escurrir el calabacín rallado, mezclar con feta, huevo, harina y eneldo, formar tortitas y freír hasta que estén hechas."
+    },
+    "923": {
+      "source": "TR:Sütlaç",
+      "name": "Sütlaç – arroz con leche turco",
+      "ingredients": "arroz, leche, azúcar, almidón",
+      "preparation": "Cocer el arroz hasta que esté tierno, añadir leche y azúcar, espesar con almidón disuelto y refrigerar."
+    },
+    "924": {
+      "source": "TR:Mücver",
+      "name": "Mücver – tortitas turcas de calabacín",
+      "ingredients": "calabacín, huevos, harina, eneldo, cebolletas",
+      "preparation": "Escurrir el calabacín rallado, mezclar con huevos, harina y hierbas y cocinar pequeñas tortitas completamente."
+    },
+    "925": {
+      "source": "UA:Shulyky",
+      "name": "Shulyky – tortas con amapola y miel",
+      "ingredients": "harina, agua, aceite, amapola, miel",
+      "preparation": "Hornear una torta fina sin levadura, partir en trozos y remojar brevemente en una mezcla de amapola molida y miel."
+    },
+    "926": {
+      "source": "UA:Kulesh",
+      "name": "Kulesh – sopa ucraniana de mijo",
+      "ingredients": "mijo, patatas, cebolla, zanahorias, aceite",
+      "preparation": "Cocer mijo enjuagado y patatas en dados en agua, añadir cebolla y zanahorias sofritas y cocinar hasta que estén tiernos."
+    },
+    "927": {
+      "source": "MD:Mucenici moldovenești",
+      "name": "Mucenici moldovenești – bollos en forma de ocho",
+      "ingredients": "harina, levadura de panadería, leche, azúcar, miel, nueces",
+      "preparation": "Formar ochos con masa dulce fermentada, hornear completamente, pincelar con miel y espolvorear nueces."
+    },
+    "928": {
+      "source": "GE:Gozinaki",
+      "name": "Gozinaki – dulce georgiano de nueces",
+      "ingredients": "nueces, miel, azúcar",
+      "preparation": "Tostar las nueces picadas, incorporar al sirope caliente y espeso de miel, extender cuidadosamente sobre papel de horno y enfriar antes de cortar."
+    },
+    "929": {
+      "source": "AM:Anoush abour",
+      "name": "Anoush abour – postre armenio de trigo",
+      "ingredients": "granos de trigo, albaricoques secos, pasas, azúcar, frutos secos",
+      "preparation": "Cocer el trigo remojado hasta que esté muy tierno, añadir fruta seca y azúcar, guisar y decorar con frutos secos."
+    },
+    "930": {
+      "source": "JP:Goma-ae",
+      "name": "Goma-ae – espinacas con sésamo",
+      "ingredients": "espinacas, semillas de sésamo, salsa de soja, azúcar",
+      "preparation": "Escaldar las espinacas, escurrir y apretar, mezclar con sésamo tostado y molido, salsa de soja y azúcar."
+    },
+    "931": {
+      "source": "JP:Dorayaki",
+      "name": "Dorayaki",
+      "ingredients": "harina, huevos, azúcar, levadura química, pasta dulce de alubias azuki",
+      "preparation": "Cocinar completamente pequeñas tortitas dulces y unirlas de dos en dos con pasta de alubias preparada."
+    },
+    "932": {
+      "source": "JP:Korokke",
+      "name": "Korokke – croquetas japonesas",
+      "ingredients": "patatas, cebolla, harina, huevo, panko",
+      "preparation": "Aplastar patatas cocidas con cebolla sofrita, moldear, pasar por harina, huevo y panko y freír hasta que estén hechas."
+    },
+    "933": {
+      "source": "IN:Dhokla",
+      "name": "Dhokla – pastel salado al vapor",
+      "ingredients": "harina de garbanzos, agua, yogur, impulsor, semillas de mostaza",
+      "preparation": "Preparar la masa con impulsor, cocinar al vapor en un molde plano hasta que esté completamente firme y decorar con semillas de mostaza calentadas en aceite."
+    },
+    "934": {
+      "source": "IN:Rajma",
+      "name": "Rajma – curry de alubias rojas",
+      "ingredients": "alubias rojas completamente cocidas, cebolla, tomates, jengibre, especias",
+      "preparation": "Cocinar cebolla, jengibre, tomates y especias hasta formar una salsa, añadir alubias completamente cocidas y guisar."
+    },
+    "935": {
+      "source": "IN:Carrot halwa",
+      "name": "Halwa de zanahoria",
+      "ingredients": "zanahorias, leche, ghee, azúcar, cardamomo",
+      "preparation": "Cocer las zanahorias ralladas en leche hasta que estén tiernas, añadir ghee y azúcar y cocinar hasta que espese."
+    },
+    "936": {
+      "source": "CN:Congee with pumpkin",
+      "name": "Congee de calabaza",
+      "ingredients": "arroz, calabaza, agua",
+      "preparation": "Cocer arroz enjuagado y calabaza en dados en abundante agua hasta que ambos estén muy tiernos."
+    },
+    "937": {
+      "source": "CN:Garlic bok choy",
+      "name": "Pak choi con ajo",
+      "ingredients": "pak choi, ajo, aceite, salsa de soja",
+      "preparation": "Lavar y separar las hojas, saltear ajo y tallos, añadir hojas y cocinar hasta que estén tiernas."
+    },
+    "938": {
+      "source": "CN:Steamed egg custard",
+      "name": "Flan de huevo al vapor",
+      "ingredients": "huevos, agua, sal, aceite de sésamo",
+      "preparation": "Batir huevos con agua, colar y cocinar suavemente al vapor hasta que la mezcla esté completamente firme y el centro alcance 71 °C."
+    },
+    "939": {
+      "source": "KR:Gamja jorim",
+      "name": "Gamja jorim – patatas glaseadas",
+      "ingredients": "patatas, salsa de soja, azúcar, ajo, sésamo",
+      "preparation": "Cocer patatas en dados con salsa de soja, azúcar y ajo hasta que estén tiernas y glaseadas."
+    },
+    "940": {
+      "source": "KR:Sigeumchi namul",
+      "name": "Sigeumchi namul – espinacas aliñadas",
+      "ingredients": "espinacas, ajo, aceite de sésamo, salsa de soja",
+      "preparation": "Escaldar las espinacas lavadas, escurrir y sazonar con ajo, aceite de sésamo y soja."
+    },
+    "941": {
+      "source": "TH:Khanom chan",
+      "name": "Khanom chan – pastel tailandés de capas",
+      "ingredients": "almidón de tapioca, harina de arroz, leche de coco, azúcar, pandan",
+      "preparation": "Preparar la masa, dividir y aromatizar una parte con pandan; cocinar sucesivamente capas finas al vapor hasta que estén completamente hechas."
+    },
+    "942": {
+      "source": "TH:Khao niao sangkhaya",
+      "name": "Khao niao sangkhaya – arroz glutinoso con crema",
+      "ingredients": "arroz glutinoso, leche de coco, huevos, azúcar de palma",
+      "preparation": "Cocinar el arroz remojado al vapor hasta que esté tierno; cocinar por separado la crema de coco y huevo al vapor hasta que cuaje completamente a 71 °C y servir juntos."
+    },
+    "943": {
+      "source": "VN:Chè đậu xanh",
+      "name": "Chè đậu xanh – postre de judías mungo",
+      "ingredients": "judías mungo partidas, leche de coco, azúcar, agua",
+      "preparation": "Cocer las judías remojadas hasta que estén tiernas, añadir leche de coco y azúcar y cocinar hasta que esté cremoso."
+    },
+    "944": {
+      "source": "VN:Bánh khoai lang",
+      "name": "Bánh khoai lang – buñuelos de boniato",
+      "ingredients": "boniato, harina, agua, azúcar, aceite",
+      "preparation": "Sumergir tiras finas de boniato en una masa ligera y freír pequeñas porciones hasta que estén tiernas y completamente hechas."
+    },
+    "945": {
+      "source": "MX:Sopa de fideo",
+      "name": "Sopa de fideo",
+      "ingredients": "fideos finos, tomates, cebolla, ajo, caldo",
+      "preparation": "Tostar los fideos en aceite, añadir tomates triturados y caldo y cocer hasta que los fideos estén tiernos."
+    },
+    "946": {
+      "source": "MX:Molletes",
+      "name": "Molletes",
+      "ingredients": "panecillos, puré de frijoles cocidos, queso, salsa",
+      "preparation": "Cortar los panecillos por la mitad, untar con puré de frijoles y cubrir con queso; gratinar hasta que el queso se funda y añadir salsa."
+    },
+    "947": {
+      "source": "BR:Canjica",
+      "name": "Canjica – maíz dulce con leche",
+      "ingredients": "maíz blanco hominy, leche, leche de coco, azúcar, canela",
+      "preparation": "Remojar el maíz según el envase y cocer hasta que esté tierno, añadir leche, leche de coco y azúcar y dejar cocer."
+    },
+    "948": {
+      "source": "BR:Bolo de fubá",
+      "name": "Bolo de fubá – pastel de maíz",
+      "ingredients": "sémola de maíz, harina, huevos, leche, azúcar, levadura química",
+      "preparation": "Preparar la masa y hornear a 180 °C hasta que un palillo salga sin restos de masa."
+    },
+    "949": {
+      "source": "AR:Chimichurri",
+      "name": "Chimichurri",
+      "ingredients": "perejil, ajo, orégano, vinagre, aceite",
+      "preparation": "Picar hierbas lavadas y ajo, mezclar con vinagre y aceite, refrigerar y consumir pronto."
+    },
+    "950": {
+      "source": "PE:Mazamorra morada",
+      "name": "Mazamorra morada",
+      "ingredients": "maíz morado, piña, canela, azúcar, almidón",
+      "preparation": "Cocer maíz morado con especias, colar, añadir piña picada y azúcar y espesar con almidón."
+    },
+    "951": {
+      "source": "US:Coleslaw",
+      "name": "Coleslaw – ensalada de col",
+      "ingredients": "col, zanahorias, mayonesa, vinagre, azúcar",
+      "preparation": "Cortar finamente las verduras lavadas, mezclar con el aliño y refrigerar hasta servir."
+    },
+    "952": {
+      "source": "US:Pumpkin pie",
+      "name": "Tarta de calabaza",
+      "ingredients": "masa, puré de calabaza, huevos, leche, azúcar, especias",
+      "preparation": "Rellenar la masa con crema de calabaza y hornear hasta que esté completamente firme y el centro alcance 71 °C."
+    },
+    "953": {
+      "source": "CA:BeaverTails-style pastry",
+      "name": "Pastel frito al estilo BeaverTails",
+      "ingredients": "harina, levadura de panadería, leche, azúcar, aceite, canela",
+      "preparation": "Formar óvalos finos de masa fermentada, freír completamente y espolvorear azúcar con canela."
+    },
+    "954": {
+      "source": "AU:Vanilla slice",
+      "name": "Vanilla slice – pastel de crema de vainilla",
+      "ingredients": "hojaldre, leche, preparado para natillas, azúcar, vainilla",
+      "preparation": "Hornear las láminas de masa hasta que estén crujientes, preparar crema espesa según las instrucciones, disponer en capas y refrigerar hasta que esté firme."
+    },
+    "955": {
+      "source": "NZ:Hokey pokey",
+      "name": "Hokey pokey – caramelo alveolado",
+      "ingredients": "azúcar, sirope dorado, bicarbonato",
+      "preparation": "Cocer azúcar y sirope hasta el punto de caramelo duro, retirar del fuego, incorporar bicarbonato y verter cuidadosamente sobre papel de horno para enfriar."
+    },
+    "956": {
+      "source": "PL:Sernik",
+      "name": "Sernik – tarta polaca de queso",
+      "ingredients": "queso fresco, huevos, azúcar, mantequilla, almidón",
+      "preparation": "Triturar queso con huevos y azúcar, añadir mantequilla y almidón y hornear hasta que esté firme y el centro alcance 71 °C."
+    },
+    "957": {
+      "source": "DE:Ofenschlupfer",
+      "name": "Ofenschlupfer – pastel de pan y manzana",
+      "ingredients": "pan, manzanas, leche, huevos, azúcar",
+      "preparation": "Disponer pan y manzanas en capas, verter la mezcla de huevo y leche y hornear hasta alcanzar 71 °C en el centro."
+    },
+    "958": {
+      "source": "GB:Rock cakes",
+      "name": "Rock cakes – pastelitos rústicos",
+      "ingredients": "harina, mantequilla, fruta seca, azúcar, huevo, levadura química",
+      "preparation": "Desmenuzar mantequilla con harina, añadir fruta, azúcar y huevo, colocar montoncitos irregulares en una bandeja y hornear hasta que estén hechos."
+    },
+    "959": {
+      "source": "IE:Brown bread",
+      "name": "Pan integral irlandés",
+      "ingredients": "harina integral, suero de mantequilla, bicarbonato, sal",
+      "preparation": "Mezclar brevemente los ingredientes, formar una hogaza y hornear a 200 °C hasta que esté completamente hecha."
+    },
+    "960": {
+      "source": "RO:Griș cu lapte",
+      "name": "Griș cu lapte – sémola con leche",
+      "ingredients": "sémola, leche, azúcar, vainilla, mermelada",
+      "preparation": "Incorporar sémola a la leche caliente, cocer hasta que espese, endulzar y servir con mermelada."
+    },
+    "961": {
+      "source": "HU:Mákos guba",
+      "name": "Mákos guba – pan con amapola",
+      "ingredients": "panecillos, leche, amapola molida, azúcar",
+      "preparation": "Remojar los panecillos cortados en leche caliente, mezclar con amapola molida y azúcar y hornear brevemente hasta que estén calientes."
+    },
+    "962": {
+      "source": "IT:Pasta alla puttanesca",
+      "name": "Pasta alla puttanesca",
+      "ingredients": "pasta, tomates, aceitunas, alcaparras, ajo, anchoas",
+      "preparation": "Guisar tomates con ajo, aceitunas, alcaparras y anchoas y mezclar con pasta cocida."
+    },
+    "963": {
+      "source": "IT:Crostini ai funghi",
+      "name": "Crostini ai funghi – tostadas con setas",
+      "ingredients": "pan, setas cultivadas, ajo, perejil, aceite",
+      "preparation": "Cocinar las setas picadas con ajo hasta que estén tiernas, sazonar con perejil y colocar sobre pan tostado."
+    },
+    "964": {
+      "source": "FR:Financiers",
+      "name": "Financiers – pastelitos de almendra",
+      "ingredients": "harina de almendra, harina de trigo, claras de huevo, mantequilla, azúcar",
+      "preparation": "Mezclar harinas y azúcar con claras y mantequilla dorada y hornear completamente en moldes pequeños."
+    },
+    "965": {
+      "source": "FR:Purée de carottes",
+      "name": "Puré de zanahoria",
+      "ingredients": "zanahorias, mantequilla, nata, sal",
+      "preparation": "Cocer zanahorias hasta que estén tiernas, escurrir y triturar con mantequilla y nata caliente."
+    },
+    "966": {
+      "source": "ES:Ajo blanco",
+      "name": "Ajoblanco",
+      "ingredients": "almendras escaldadas, pan, ajo, aceite de oliva, vinagre, agua",
+      "preparation": "Triturar almendras, pan remojado y ajo con agua, aceite y vinagre hasta obtener una crema lisa; refrigerar."
+    },
+    "967": {
+      "source": "ES:Pimientos de Padrón",
+      "name": "Pimientos de Padrón",
+      "ingredients": "pimientos de Padrón, aceite de oliva, sal gruesa",
+      "preparation": "Lavar y secar los pimientos, freír hasta que la piel forme ampollas y estén tiernos, espolvorear sal."
+    },
+    "968": {
+      "source": "PT:Sopa de pedra-style bean soup",
+      "name": "Sopa de alubias al estilo sopa de pedra",
+      "ingredients": "alubias rojas cocidas, patatas, zanahorias, embutido cocinado, cebolla",
+      "preparation": "Cocer las verduras hasta que estén tiernas, añadir alubias cocidas y embutido, calentar bien y sazonar."
+    },
+    "969": {
+      "source": "GR:Fava Santorinis-style purée",
+      "name": "Puré al estilo fava de Santorini",
+      "ingredients": "guisantes amarillos partidos, cebolla, aceite de oliva, limón",
+      "preparation": "Cocer los guisantes con cebolla hasta que estén muy tiernos, triturar y servir con limón y aceite."
+    },
+    "970": {
+      "source": "TR:Zeytinyağlı taze fasulye",
+      "name": "Zeytinyağlı taze fasulye – judías verdes con aceite",
+      "ingredients": "judías verdes, tomates, cebolla, aceite de oliva",
+      "preparation": "Sofreír cebolla, añadir judías limpias y tomates, tapar y guisar hasta que estén completamente tiernas."
+    },
+    "971": {
+      "source": "UA:Varenyky with potatoes",
+      "name": "Varenyky de patata",
+      "ingredients": "harina, agua, patatas, cebolla, aceite",
+      "preparation": "Rellenar discos finos de masa con puré de patata y cebolla frita, cerrar y hervir hasta que la masa esté hecha."
+    },
+    "972": {
+      "source": "UA:Yabluchnyk",
+      "name": "Yabluchnyk – pastel ucraniano de manzana",
+      "ingredients": "manzanas, harina, huevos, azúcar, mantequilla",
+      "preparation": "Disponer rodajas de manzana en un molde, cubrir con masa de pastel y hornear a 180 °C hasta que esté hecho."
+    },
+    "973": {
+      "source": "MD:Plăcintă with potatoes",
+      "name": "Plăcintă de patata",
+      "ingredients": "harina, agua, aceite, patatas, cebolla",
+      "preparation": "Rellenar la masa estirada con patatas cocidas aplastadas y cebolla sofrita, doblar y cocinar completamente en una sartén."
+    },
+    "974": {
+      "source": "GE:Lobiani",
+      "name": "Lobiani – pan georgiano de alubias",
+      "ingredients": "harina, levadura de panadería, agua, alubias rojas completamente cocidas, cebolla",
+      "preparation": "Rellenar la masa fermentada con alubias cocidas aplastadas y cebolla sofrita, aplanar y hornear completamente."
+    },
+    "975": {
+      "source": "AM:Tahn",
+      "name": "Tahn – bebida armenia de yogur",
+      "ingredients": "yogur natural pasteurizado, agua potable fría, sal",
+      "preparation": "Batir yogur con agua fría y un poco de sal hasta obtener una mezcla lisa y servir frío."
+    },
+    "976": {
+      "source": "JP:Daigaku imo",
+      "name": "Daigaku imo – boniatos caramelizados",
+      "ingredients": "boniato, aceite, azúcar, salsa de soja, sésamo",
+      "preparation": "Cocinar los trozos de boniato hasta que estén tiernos y dorados, mezclar con glaseado de azúcar y soja y espolvorear sésamo."
+    },
+    "977": {
+      "source": "JP:Satsumaimo gohan",
+      "name": "Satsumaimo gohan – arroz con boniato",
+      "ingredients": "arroz, boniato, agua, sal",
+      "preparation": "Enjuagar arroz, añadir boniato en dados y agua y cocinar tapado hasta que ambos estén tiernos."
+    },
+    "978": {
+      "source": "IN:Khichdi with mung dal",
+      "name": "Khichdi con mung dal",
+      "ingredients": "arroz, judías mungo partidas, cúrcuma, comino, ghee",
+      "preparation": "Enjuagar arroz y judías, cocer con cúrcuma hasta que estén muy tiernos y aderezar con comino calentado en ghee."
+    },
+    "979": {
+      "source": "IN:Kanda bhaji",
+      "name": "Kanda bhaji – buñuelos de cebolla",
+      "ingredients": "cebolla, harina de garbanzos, chile, comino, aceite",
+      "preparation": "Mezclar cebollas cortadas con harina y especias, añadir un poco de agua y freír pequeñas porciones completamente."
+    },
+    "980": {
+      "source": "CN:Tangyuan with sesame",
+      "name": "Tangyuan de sésamo",
+      "ingredients": "harina de arroz glutinoso, agua, sésamo molido, azúcar",
+      "preparation": "Encerrar el relleno dulce de sésamo en bolas de masa de arroz y cocer hasta que masa y relleno estén calientes y completamente hechos."
+    },
+    "981": {
+      "source": "CN:Snow peas with garlic",
+      "name": "Tirabeques con ajo",
+      "ingredients": "tirabeques, ajo, aceite, sal",
+      "preparation": "Lavar y limpiar las vainas comestibles, saltear con ajo hasta que estén tiernas pero crujientes y sazonar."
+    },
+    "982": {
+      "source": "KR:Dubu jorim",
+      "name": "Dubu jorim – tofu guisado",
+      "ingredients": "tofu firme, salsa de soja, ajo, cebolleta, chile",
+      "preparation": "Dorar rodajas de tofu, añadir salsa de soja, ajo, chile y agua y guisar hasta que el tofu esté caliente y glaseado."
+    },
+    "983": {
+      "source": "KR:Hobakjuk",
+      "name": "Hobakjuk – gachas de calabaza",
+      "ingredients": "calabaza, harina de arroz glutinoso, agua, sal",
+      "preparation": "Cocer la calabaza hasta que esté tierna, triturar, incorporar harina de arroz disuelta y cocer hasta que esté completamente hecha."
+    },
+    "984": {
+      "source": "TH:Pad pak bung",
+      "name": "Pad pak bung – espinaca de agua salteada",
+      "ingredients": "espinaca de agua cultivada, ajo, chile, salsa de soja, aceite",
+      "preparation": "Lavar bien las hojas cultivadas, escaldar y saltear con ajo, chile y salsa hasta que estén hechas."
+    },
+    "985": {
+      "source": "VN:Chè bắp",
+      "name": "Chè bắp – postre vietnamita de maíz",
+      "ingredients": "maíz dulce, agua, azúcar, almidón de tapioca, leche de coco",
+      "preparation": "Cocer el maíz hasta que esté tierno, endulzar, espesar con almidón disuelto y servir con leche de coco caliente."
+    },
+    "986": {
+      "source": "MX:Arroz rojo",
+      "name": "Arroz rojo",
+      "ingredients": "arroz, tomates, cebolla, ajo, caldo",
+      "preparation": "Tostar brevemente el arroz en aceite, añadir tomates triturados, cebolla y caldo y cocinar tapado hasta que esté tierno."
+    },
+    "987": {
+      "source": "BR:Cocada",
+      "name": "Cocada",
+      "ingredients": "coco rallado, azúcar, agua",
+      "preparation": "Cocer coco rallado con azúcar y agua hasta que espese, depositar cucharadas sobre papel de horno y dejar enfriar."
+    },
+    "988": {
+      "source": "AR:Tortilla de papas argentina",
+      "name": "Tortilla de papas argentina",
+      "ingredients": "patatas, huevos, cebolla, aceite",
+      "preparation": "Cocinar rodajas de patata y cebolla, mezclar con huevos batidos y cocinar por ambos lados hasta que cuaje completamente."
+    },
+    "989": {
+      "source": "PE:Quinua atamalada",
+      "name": "Quinua atamalada",
+      "ingredients": "quinua, cebolla, ajo, pasta de ají amarillo, queso",
+      "preparation": "Enjuagar quinua, cocer con los condimentos sofritos y agua hasta que esté tierna e incorporar queso."
+    },
+    "990": {
+      "source": "US:Peach cobbler",
+      "name": "Peach cobbler – pastel de melocotón",
+      "ingredients": "melocotones, harina, mantequilla, leche, azúcar, levadura química",
+      "preparation": "Colocar rodajas de melocotón en un molde, cubrir con masa y hornear hasta que la fruta esté tierna y la masa hecha."
+    },
+    "991": {
+      "source": "US:Boston baked beans",
+      "name": "Alubias al horno de Boston",
+      "ingredients": "alubias blancas pequeñas completamente cocidas, cebolla, melaza, mostaza",
+      "preparation": "Mezclar alubias cocidas con cebolla, melaza, mostaza y agua y hornear tapado hasta que todo esté caliente y se integren los sabores."
+    },
+    "992": {
+      "source": "CA:Maple walnut fudge",
+      "name": "Fudge de arce y nueces",
+      "ingredients": "sirope de arce, nata, mantequilla, nueces",
+      "preparation": "Calentar sirope y nata hasta el punto de bola blanda, dejar templar, batir con mantequilla, incorporar nueces y dejar que solidifique."
+    },
+    "993": {
+      "source": "AU:Pumpkin scones",
+      "name": "Scones de calabaza",
+      "ingredients": "puré de calabaza, harina, mantequilla, levadura química, leche",
+      "preparation": "Mezclar harina y levadura con mantequilla, incorporar calabaza y leche para formar una masa, cortar discos y hornear completamente."
+    },
+    "994": {
+      "source": "NZ:Ginger crunch",
+      "name": "Ginger crunch – galleta de jengibre",
+      "ingredients": "harina, mantequilla, azúcar, jengibre molido, sirope dorado",
+      "preparation": "Hornear una base de masa quebrada de jengibre, cubrir con glaseado caliente de mantequilla, sirope y jengibre y enfriar antes de cortar."
+    },
+    "995": {
+      "source": "PL:Kompot z suszu",
+      "name": "Kompot z suszu – compota polaca de frutas secas",
+      "ingredients": "manzanas, peras y ciruelas secas, canela, agua",
+      "preparation": "Enjuagar las frutas secas, cocer con canela hasta que estén tiernas, tapar y dejar reposar antes de servir."
+    },
+    "996": {
+      "source": "DE:Quarkkeulchen",
+      "name": "Quarkkeulchen – tortitas de requesón",
+      "ingredients": "patatas cocidas, requesón, huevo, harina, azúcar",
+      "preparation": "Aplastar patatas, mezclar con requesón, huevo y harina, formar tortitas y cocinar completamente en una sartén."
+    },
+    "997": {
+      "source": "GB:Flapjacks",
+      "name": "Flapjacks – barritas de avena",
+      "ingredients": "copos de avena, mantequilla, sirope dorado, azúcar moreno",
+      "preparation": "Derretir mantequilla con sirope y azúcar, incorporar avena, prensar en un molde y hornear hasta que esté dorada."
+    },
+    "998": {
+      "source": "IE:Coddle",
+      "name": "Coddle – guiso irlandés de salchichas",
+      "ingredients": "patatas, cebollas, salchichas de cerdo, caldo",
+      "preparation": "Disponer patatas, cebollas y salchichas en capas, añadir caldo y cocer hasta que las patatas estén tiernas y las salchichas alcancen 71 °C."
+    },
+    "999": {
+      "source": "RO:Mâncare de mazăre",
+      "name": "Mâncare de mazăre – guisantes guisados",
+      "ingredients": "guisantes verdes, zanahorias, cebolla, tomates, eneldo",
+      "preparation": "Sofreír cebolla y zanahorias, añadir guisantes, tomates y agua, cocer hasta que estén tiernos y aderezar con eneldo."
     }
   }
 };
