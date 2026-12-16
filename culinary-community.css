@@ -11,3 +11,19 @@
 #culinaryCommunity .culinary-telegram{--social-color:#116e9c}#culinaryCommunity .culinary-facebook{--social-color:#1854b3}
 @media(max-width:420px){#culinaryCommunity{padding:15px 10px}#culinaryCommunity .culinary-social-link{flex:1 1 120px;padding:10px 12px}}
 @media print{#culinaryCommunity{display:none!important}}
+
+/* Decorative video-blog studio. Preserve shared theme and opaque button colors. */
+@media screen {
+ #culinaryCommunity{
+ background-color:var(--meal-surface,#241a15);
+ background-image:linear-gradient(90deg,rgba(20,12,8,.34),rgba(20,12,8,.82) 30%,rgba(20,12,8,.82) 70%,rgba(20,12,8,.34)),url('./culinary-community-background.webp');
+ background-image:linear-gradient(90deg,color-mix(in srgb,var(--meal-surface,#241a15) 36%,transparent),color-mix(in srgb,var(--meal-surface,#241a15) 82%,transparent) 30%,color-mix(in srgb,var(--meal-surface,#241a15) 82%,transparent) 70%,color-mix(in srgb,var(--meal-surface,#241a15) 36%,transparent)),url('./culinary-community-background.webp');
+ background-size:cover;
+ background-position:center;
+ background-repeat:no-repeat;
+ }
+ #culinaryCommunity :is(.culinary-community-brand,.culinary-community-title,.culinary-community-desc,p){text-shadow:0 1px 4px #080502}
+}
+@media screen and (max-width:600px){
+ #culinaryCommunity{background-image:linear-gradient(rgba(20,12,8,.76),rgba(20,12,8,.83)),url('./culinary-community-background.webp');background-position:center}
+}
