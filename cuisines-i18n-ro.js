@@ -1,4 +1,4 @@
-/* Partial translation: 300/1000. Not enabled until complete. */
+/* Partial translation: 400/1000. Not enabled until complete. */
 window.SUNLIGHT_CUISINES_RO={
   "labels": [
     "Bucătăriile lumii",
@@ -1812,6 +1812,606 @@ window.SUNLIGHT_CUISINES_RO={
       "name": "Banitsa",
       "ingredients": "foi filo, brânză sirene, ouă, iaurt, ulei",
       "preparation": "Umple foile cu brânză, ou și iaurt, rulează într-o tavă și coace la 180°C până se rumenesc și umplutura atinge 71°C."
+    },
+    "300": {
+      "source": "BG:Tarator",
+      "name": "Tarator – supă rece de iaurt",
+      "ingredients": "iaurt, castraveți, usturoi, mărar, nuci, apă",
+      "preparation": "Amestecă castravetele spălat și tocat cu iaurt, apă potabilă, usturoi, mărar și nuci, răcește înainte de servire."
+    },
+    "301": {
+      "source": "BG:Mish-mash",
+      "name": "Mish-mash",
+      "ingredients": "ouă, ardei, roșii, brânză sirene, ceapă",
+      "preparation": "Călește legumele până se înmoaie, adaugă brânza și ouăle bătute și gătește până ouăle sunt complet închegate."
+    },
+    "302": {
+      "source": "BG:Bob chorba",
+      "name": "Bob chorba – supă bulgărească de fasole",
+      "ingredients": "fasole albă fiartă, morcov, ceapă, roșii, mentă",
+      "preparation": "Fierbe legumele până se înmoaie, adaugă fasolea fiartă și menta, adu la fierbere și încălzește bine."
+    },
+    "303": {
+      "source": "RS:Proja",
+      "name": "Proja – pâine de porumb",
+      "ingredients": "mălai, iaurt, ouă, ulei, praf de copt",
+      "preparation": "Amestecă ingredientele într-un aluat, toarnă într-o formă unsă și coace la 190°C până se încheagă centrul."
+    },
+    "304": {
+      "source": "RS:Ajvar",
+      "name": "Ajvar",
+      "ingredients": "ardei roșii, vinete, usturoi, ulei, oțet",
+      "preparation": "Coace legumele până se înmoaie, curăță, pasează și fierbe cu usturoi, ulei și oțet. Păstrează la frigider; nu este o rețetă de conservare la temperatura camerei."
+    },
+    "305": {
+      "source": "RS:Ćevapi",
+      "name": "Ćevapi",
+      "ingredients": "carne tocată de vită și miel, sare, piper, ceapă",
+      "preparation": "Condimentează carnea, formează cârnăciori și gătește pe grătar până ating 71°C în interior; servește cu ceapă."
+    },
+    "306": {
+      "source": "RS:Gibanica",
+      "name": "Gibanica",
+      "ingredients": "foi filo, brânză proaspătă, ouă, iaurt, ulei",
+      "preparation": "Amestecă brânza, ouăle și iaurtul, așază în straturi cu foi mototolite într-un vas uns, coace la 180°C până la 71°C în umplutură."
+    },
+    "307": {
+      "source": "HR:Crni rižot",
+      "name": "Crni rižot – risotto negru",
+      "ingredients": "orez, sepie, cerneală de calamar alimentară, ceapă, supă",
+      "preparation": "Călește sepia pregătită și ceapa, adaugă orezul și supa treptat, încorporează cerneala și gătește până fructele de mare sunt complet gătite și orezul este fraged."
+    },
+    "308": {
+      "source": "HR:Soparnik",
+      "name": "Soparnik",
+      "ingredients": "făină, apă, mangold, ceapă, ulei de măsline, usturoi",
+      "preparation": "Întinde două foi subțiri, umple cu mangold spălat și tocat și ceapă, sigilează și coace până aluatul și umplutura sunt gătite; unge cu ulei de usturoi."
+    },
+    "309": {
+      "source": "HR:Fritule",
+      "name": "Fritule – gogoșele croate",
+      "ingredients": "făină, iaurt, ou, zahăr, praf de copt, stafide",
+      "preparation": "Amestecă un aluat gros, prăjește porții mici până devin aurii și sunt gătite în interior, scurge și servește."
+    },
+    "310": {
+      "source": "HR:Maneštra",
+      "name": "Maneštra – supă de legume",
+      "ingredients": "fasole fiartă, porumb, cartofi, morcov, ceapă",
+      "preparation": "Fierbe legumele tocate și porumbul până se înmoaie, adaugă fasolea fiartă și încălzește bine."
+    },
+    "311": {
+      "source": "GB:Shepherd's pie",
+      "name": "Shepherd's pie – plăcintă cu miel",
+      "ingredients": "carne tocată de miel, cartofi, morcov, ceapă, mazăre, supă",
+      "preparation": "Gătește carnea cu legumele și supa până atinge 71°C, acoperă cu piure de cartofi și coace până este fierbinte în întregime."
+    },
+    "312": {
+      "source": "GB:Yorkshire pudding",
+      "name": "Yorkshire pudding",
+      "ingredients": "făină, lapte, ouă, ulei",
+      "preparation": "Bate aluatul, toarnă cu grijă în forme de brioșe unse și preîncălzite, coace la 220°C până crește și se încheagă complet."
+    },
+    "313": {
+      "source": "GB:Apple crumble",
+      "name": "Crumble cu mere",
+      "ingredients": "mere, făină, unt, zahăr, scorțișoară",
+      "preparation": "Pune merele feliate într-un vas, freacă untul cu făină și zahăr, presară firimiturile și coace la 180°C până merele se înmoaie și crusta este coaptă."
+    },
+    "314": {
+      "source": "GB:Welsh rarebit",
+      "name": "Welsh rarebit – pâine prăjită cu brânză",
+      "ingredients": "pâine, cheddar, lapte, făină, muștar",
+      "preparation": "Gătește un sos gros din lapte și făină, încorporează brânza și muștarul, întinde peste pâinea prăjită și rumenește sub grătar până clocotește."
+    },
+    "315": {
+      "source": "IE:Irish stew",
+      "name": "Tocană irlandeză",
+      "ingredients": "miel, cartofi, morcovi, ceapă, supă",
+      "preparation": "Fierbe mielul cu ceapa și supa până se frăgezește, adaugă cartofii și morcovii și gătește complet."
+    },
+    "316": {
+      "source": "IE:Soda bread",
+      "name": "Pâine irlandeză cu bicarbonat",
+      "ingredients": "făină, lapte bătut, bicarbonat de sodiu, sare",
+      "preparation": "Amestecă ingredientele uscate cu laptele bătut într-un aluat moale, modelează și coace la 200°C până este complet copt."
+    },
+    "317": {
+      "source": "IE:Boxty",
+      "name": "Boxty – clătite de cartofi",
+      "ingredients": "cartofi cruzi, piure de cartofi, făină, lapte, unt",
+      "preparation": "Amestecă cartofii cruzi rași cu piure, făină și lapte; prăjește clătite mici până sunt complet gătite."
+    },
+    "318": {
+      "source": "IE:Champ",
+      "name": "Champ – piure cu ceapă verde",
+      "ingredients": "cartofi, ceapă verde, lapte, unt",
+      "preparation": "Fierbe și pasează cartofii, încălzește ceapa verde tocată în lapte, încorporează în piure împreună cu untul."
+    },
+    "319": {
+      "source": "NL:Erwtensoep",
+      "name": "Erwtensoep – supă olandeză de mazăre",
+      "ingredients": "mazăre uscată despicată, praz, morcov, țelină-rădăcină, cârnați afumați gătiți",
+      "preparation": "Fierbe mazărea clătită cu legumele tocate până se îngroașă și se înmoaie, adaugă cârnații și încălzește bine."
+    },
+    "320": {
+      "source": "NL:Poffertjes",
+      "name": "Poffertjes – clătite olandeze mici",
+      "ingredients": "făină de hrișcă, făină de grâu, drojdie, lapte, unt",
+      "preparation": "Lasă aluatul cu drojdie să crească, gătește clătite mici într-o tigaie specială până sunt coapte în interior, servește cu unt."
+    },
+    "321": {
+      "source": "NL:Hutspot",
+      "name": "Hutspot – piure de legume",
+      "ingredients": "cartofi, morcovi, ceapă, unt",
+      "preparation": "Fierbe cartofii, morcovii și ceapa până se înmoaie, scurge și pasează cu unt."
+    },
+    "322": {
+      "source": "NL:Appeltaart",
+      "name": "Appeltaart – tartă olandeză cu mere",
+      "ingredients": "făină, unt, zahăr, ou, mere, scorțișoară",
+      "preparation": "Pregătește aluatul, tapetează o formă, umple cu mere feliate și scorțișoară, acoperă cu fâșii de aluat și coace la 180°C până este gata."
+    },
+    "323": {
+      "source": "SE:Köttbullar",
+      "name": "Köttbullar – chifteluțe suedeze",
+      "ingredients": "carne tocată de vită și porc, pesmet, lapte, ceapă, ou",
+      "preparation": "Combină carnea cu pesmetul înmuiat, ceapa și oul, formează bile și prăjește până ating 71°C în interior."
+    },
+    "324": {
+      "source": "SE:Raggmunk",
+      "name": "Raggmunk – clătite suedeze de cartofi",
+      "ingredients": "cartofi, făină, lapte, ou, unt",
+      "preparation": "Amestecă cartofii rași cu aluatul, prăjește clătite subțiri pe ambele părți până cartofii și aluatul sunt complet gătiți."
+    },
+    "325": {
+      "source": "SE:Kanelbullar",
+      "name": "Kanelbullar – rulouri cu scorțișoară",
+      "ingredients": "făină, drojdie, lapte, unt, zahăr, scorțișoară",
+      "preparation": "Pregătește aluatul dospit, lasă să crească, întinde și unge cu unt, zahăr și scorțișoară, rulează și taie, coace la 200°C până este gata."
+    },
+    "326": {
+      "source": "SE:Pytt i panna",
+      "name": "Pytt i panna",
+      "ingredients": "cartofi fierți, vită gătită, ceapă, ou",
+      "preparation": "Taie cartofii și carnea gătite în cuburi, prăjește cu ceapa până sunt fierbinți în întregime, servește cu un ou complet gătit."
+    },
+    "327": {
+      "source": "FI:Karjalanpiirakka",
+      "name": "Karjalanpiirakka – plăcinte kareliene",
+      "ingredients": "făină de secară, apă, orez, lapte, unt",
+      "preparation": "Fierbe orezul în lapte, întinde aluatul de secară în ovale subțiri, umple și pliază marginile, coace până aluatul este gata și unge cu unt."
+    },
+    "328": {
+      "source": "FI:Pannukakku",
+      "name": "Pannukakku – clătită finlandeză la cuptor",
+      "ingredients": "lapte, ouă, făină, zahăr, unt",
+      "preparation": "Bate aluatul, toarnă într-un vas uns cu unt și coace la 200°C până se încheagă complet și devine auriu."
+    },
+    "329": {
+      "source": "FI:Mustikkapiirakka",
+      "name": "Mustikkapiirakka – tartă cu afine",
+      "ingredients": "făină, unt, afine, smântână, ou, zahăr",
+      "preparation": "Tapetează o formă cu aluat, adaugă afinele și amestecul de smântână cu ou, coace la 180°C până umplutura se încheagă și atinge cel puțin 71°C."
+    },
+    "330": {
+      "source": "FI:Kaalilaatikko",
+      "name": "Kaalilaatikko – varză la cuptor",
+      "ingredients": "varză, carne tocată de vită, orez fiert, ceapă, supă",
+      "preparation": "Gătește carnea până la 71°C, înmoaie varza și ceapa, combină cu orezul și supa și coace până este fierbinte în întregime."
+    },
+    "331": {
+      "source": "NO:Fårikål",
+      "name": "Fårikål – miel cu varză",
+      "ingredients": "miel, varză, boabe de piper negru, apă",
+      "preparation": "Așază straturi de miel și varză cu piper, adaugă apă și fierbe acoperit până carnea este fragedă și gătită în siguranță."
+    },
+    "332": {
+      "source": "NO:Fiskekaker",
+      "name": "Fiskekaker – chiftele de pește",
+      "ingredients": "pește alb, lapte, amidon de cartofi, sare",
+      "preparation": "Pasează peștele rece fără oase cu lapte și amidon, formează chiftele și prăjește până ating 63°C în interior."
+    },
+    "333": {
+      "source": "NO:Lefse",
+      "name": "Lefse – turte norvegiene",
+      "ingredients": "cartofi fierți, făină, unt, smântână dulce",
+      "preparation": "Pasează cartofii răciți cu unt, smântână și făină, întinde subțire și coace pe plită fierbinte până sunt gata."
+    },
+    "334": {
+      "source": "NO:Lapskaus",
+      "name": "Lapskaus – tocană norvegiană",
+      "ingredients": "vită, cartofi, morcov, nap suedez, ceapă, supă",
+      "preparation": "Fierbe carnea cuburi în supă până se frăgezește, adaugă legumele cuburi și continuă până totul este gătit."
+    },
+    "335": {
+      "source": "AZ:Qutab with greens",
+      "name": "Qutab cu verdețuri",
+      "ingredients": "făină, apă, spanac, mărar, coriandru, unt",
+      "preparation": "Întinde cercuri subțiri de aluat, umple cu verdețuri spălate și tocate, pliază și coace pe ambele părți în tigaie până sunt complet gătite."
+    },
+    "336": {
+      "source": "AZ:Kükü",
+      "name": "Kükü – omletă cu verdețuri",
+      "ingredients": "ouă, pătrunjel, coriandru, mărar, ceapă verde",
+      "preparation": "Amestecă ouăle bătute cu verdețurile spălate și tocate, gătește acoperit la foc mic până se încheagă complet."
+    },
+    "337": {
+      "source": "AZ:Piti-inspired lamb stew",
+      "name": "Tocană de miel inspirată de piti",
+      "ingredients": "miel, năut fiert, cartofi, ceapă, șofran",
+      "preparation": "Fierbe mielul și ceapa până carnea se frăgezește, adaugă cartofii și năutul fiert, gătește complet și asezonează cu șofran."
+    },
+    "338": {
+      "source": "AZ:Şəkərbura",
+      "name": "Şəkərbura",
+      "ingredients": "făină, unt, lapte, ou, alune de pădure, zahăr",
+      "preparation": "Prepară aluat moale, umple cercuri mici cu alune măcinate și zahăr, sigilează și coace până aluatul este gata."
+    },
+    "339": {
+      "source": "UZ:Manti",
+      "name": "Manti",
+      "ingredients": "făină, apă, carne tocată de miel, ceapă, sare",
+      "preparation": "Frământă aluatul, întinde pătrate subțiri, umple cu carne condimentată și ceapă, sigilează și gătește la abur până umplutura atinge 71°C."
+    },
+    "340": {
+      "source": "UZ:Samsa with pumpkin",
+      "name": "Samsa cu dovleac",
+      "ingredients": "aluat de patiserie, dovleac, ceapă, chimion, ulei",
+      "preparation": "Umple cercurile de aluat cu dovleac cuburi, ceapă și chimion, închide în triunghiuri și coace la 200°C până aluatul și dovleacul sunt gătite."
+    },
+    "341": {
+      "source": "UZ:Shurpa",
+      "name": "Shurpa – supă de miel",
+      "ingredients": "miel, cartofi, morcovi, ceapă, roșii",
+      "preparation": "Fierbe mielul până se frăgezește, adaugă bucăți mari de legume și gătește până carnea și legumele sunt gata."
+    },
+    "342": {
+      "source": "UZ:Achichuk",
+      "name": "Achichuk – salată de roșii",
+      "ingredients": "roșii, ceapă, ardei iute, sare",
+      "preparation": "Spală roșiile și ardeiul, feliază subțire roșiile și ceapa curățată, amestecă și asezonează înainte de servire."
+    },
+    "343": {
+      "source": "IL:Shakshuka",
+      "name": "Shakshuka",
+      "ingredients": "ouă, roșii, ardei, ceapă, chimion",
+      "preparation": "Fierbe legumele și chimionul într-un sos gros, sparge ouăle în sos și gătește acoperit până albușurile și gălbenușurile se încheagă."
+    },
+    "344": {
+      "source": "IL:Sabich",
+      "name": "Sabich",
+      "ingredients": "lipie pita, vinete, ou fiert tare, castravete, tahini",
+      "preparation": "Coace sau prăjește vinetele până se înmoaie, umple lipia cu vinete, ou gătit, castravete spălat și tahini."
+    },
+    "345": {
+      "source": "IL:Ptitim",
+      "name": "Ptitim",
+      "ingredients": "cușcuș israelian, ceapă, ulei de măsline, supă",
+      "preparation": "Călește scurt ceapa și ptitim, adaugă supa și fierbe conform ambalajului până se înmoaie."
+    },
+    "346": {
+      "source": "IL:Challah",
+      "name": "Challah – pâine împletită",
+      "ingredients": "făină, drojdie, apă, ouă, ulei, zahăr",
+      "preparation": "Frământă aluatul dospit îmbogățit, lasă să crească, împletește și unge cu ou, coace la 180°C până este complet copt."
+    },
+    "347": {
+      "source": "MA:Harira",
+      "name": "Harira",
+      "ingredients": "roșii, linte, năut fiert, ceapă, țelină, coriandru",
+      "preparation": "Fierbe roșiile, legumele și lintea până se înmoaie, adaugă năutul fiert și coriandrul spălat, încălzește bine."
+    },
+    "348": {
+      "source": "MA:Chicken tagine with olives",
+      "name": "Tajine de pui cu măsline",
+      "ingredients": "pui, ceapă, măsline, lămâie conservată, ghimbir, turmeric",
+      "preparation": "Fierbe înăbușit puiul cu ceapă, condimente și puțină apă până carnea atinge 74°C, adaugă măslinele și lămâia conservată comercial și încălzește bine."
+    },
+    "349": {
+      "source": "MA:Couscous with vegetables",
+      "name": "Cușcuș cu legume",
+      "ingredients": "cușcuș, morcov, dovlecei, dovleac, năut fiert, supă",
+      "preparation": "Fierbe legumele în supa condimentată, adaugă năutul fiert, pregătește cușcușul conform instrucțiunilor și servește împreună."
+    },
+    "350": {
+      "source": "MA:Baghrir",
+      "name": "Baghrir – clătite marocane",
+      "ingredients": "griș fin, făină, drojdie, apă, praf de copt",
+      "preparation": "Pasează aluatul, lasă să crească, toarnă porții mici în tigaie și gătește pe o singură parte până suprafața și centrul sunt complet închegate."
+    },
+    "351": {
+      "source": "TN:Ojja",
+      "name": "Ojja",
+      "ingredients": "ouă, roșii, ardei, usturoi, harissa",
+      "preparation": "Fierbe roșiile, ardeii, usturoiul și harissa până se îngroașă, adaugă ouăle și gătește până se încheagă complet."
+    },
+    "352": {
+      "source": "TN:Salade méchouia",
+      "name": "Salată méchouia",
+      "ingredients": "ardei, roșii, ceapă, usturoi, ulei de măsline, chimen",
+      "preparation": "Coace legumele până se înmoaie, curăță ardeii, toacă și asezonează cu ulei, usturoi și chimen; răcește prompt."
+    },
+    "353": {
+      "source": "TN:Brik with potato and egg",
+      "name": "Brik cu cartofi și ou",
+      "ingredients": "foi subțiri de aluat, cartofi fierți, ou, pătrunjel, ulei",
+      "preparation": "Umple foile cu piure de cartofi, pătrunjel și ou, pliază și prăjește ușor până aluatul este crocant și oul complet gătit."
+    },
+    "354": {
+      "source": "TN:Makroudh",
+      "name": "Makroudh",
+      "ingredients": "griș, unt, pastă de curmale, scorțișoară, sirop",
+      "preparation": "Prepară aluatul din griș, închide în el pasta de curmale cu scorțișoară, taie romburi și coace până sunt gata, înmoaie în sirop."
+    },
+    "355": {
+      "source": "ET:Atkilt wat",
+      "name": "Atkilt wat – legume etiopiene",
+      "ingredients": "varză, morcov, cartofi, turmeric",
+      "preparation": "Fierbe înăbușit legumele tocate cu turmeric și puțină apă până se înmoaie."
+    },
+    "356": {
+      "source": "ET:Kik alicha",
+      "name": "Kik alicha",
+      "ingredients": "mazăre uscată despicată, ceapă, turmeric, usturoi",
+      "preparation": "Fierbe mazărea cu ceapa înmuiată, usturoiul și turmericul până se înmoaie complet."
+    },
+    "357": {
+      "source": "ET:Gomen",
+      "name": "Gomen – verdețuri etiopiene",
+      "ingredients": "frunze de varză furajeră comestibilă, ceapă, usturoi, ghimbir",
+      "preparation": "Spală și toacă frunzele; călește cu ceapă, usturoi și ghimbir până se înmoaie."
+    },
+    "358": {
+      "source": "ET:Doro wat",
+      "name": "Doro wat – tocană etiopiană de pui",
+      "ingredients": "pui, ceapă, berbere, ouă fierte",
+      "preparation": "Înmoaie ceapa, adaugă condimentele și puiul, fierbe înăbușit până la 74°C în carne; adaugă ouăle fierte."
+    },
+    "359": {
+      "source": "NG:Moi moi",
+      "name": "Moi moi",
+      "ingredients": "fasole cu ochi negru decojită, ardei, ceapă, ulei",
+      "preparation": "Înmoaie fasolea la frigider, pasează cu legume și apă, gătește la abur în recipiente mici termorezistente până este complet gătită."
+    },
+    "360": {
+      "source": "NG:Akara",
+      "name": "Akara",
+      "ingredients": "fasole cu ochi negru decojită, ceapă, ardei, ulei",
+      "preparation": "Pasează fasolea înmuiată la frigider cu ceapă și ardei; prăjește chifteluțe mici până sunt complet gătite în interior."
+    },
+    "361": {
+      "source": "NG:Egusi soup",
+      "name": "Supă egusi",
+      "ingredients": "semințe egusi alimentare, spanac, ceapă, vită, supă",
+      "preparation": "Fierbe vita până se frăgezește, adaugă semințele măcinate și spanacul spălat și gătește bine."
+    },
+    "362": {
+      "source": "NG:Nigerian fried rice",
+      "name": "Orez prăjit nigerian",
+      "ingredients": "orez, morcov, mazăre, ardei, curry pudră",
+      "preparation": "Fierbe orezul, călește legumele cu curry, combină cu orezul fierbinte și încălzește bine."
+    },
+    "363": {
+      "source": "TH:Pad see ew",
+      "name": "Pad see ew",
+      "ingredients": "tăiței de orez, ouă, broccoli chinezesc, sos de soia",
+      "preparation": "Prăjește rapid broccoli și ouăle până sunt gătite, adaugă tăițeii pregătiți și sosul de soia și încălzește bine."
+    },
+    "364": {
+      "source": "TH:Tom kha gai",
+      "name": "Tom kha gai",
+      "ingredients": "pui, lapte de cocos, galangal, lemongrass, lime",
+      "preparation": "Fierbe laptele de cocos cu aromatele și puiul până la 74°C în carne, adaugă lime."
+    },
+    "365": {
+      "source": "TH:Khao pad",
+      "name": "Khao pad – orez prăjit thailandez",
+      "ingredients": "orez fiert, ou, ceapă, sos de pește, ceapă verde",
+      "preparation": "Gătește oul și ceapa, adaugă orez proaspăt fiert sau răcit în siguranță și sos, prăjește până este foarte fierbinte."
+    },
+    "366": {
+      "source": "TH:Pad krapow gai",
+      "name": "Pad krapow gai",
+      "ingredients": "carne tocată de pui, busuioc sfânt, usturoi, ardei iute, sos de soia",
+      "preparation": "Prăjește rapid usturoiul și ardeiul iute cu puiul până la 74°C în carne, adaugă sosul și busuiocul spălat."
+    },
+    "367": {
+      "source": "VN:Canh chua",
+      "name": "Canh chua – supă acrișoară de pește",
+      "ingredients": "pește, ananas, roșii, tamarind, verdeață",
+      "preparation": "Fierbe ananasul, roșiile și tamarindul în supă, adaugă peștele și gătește până la 63°C în interior."
+    },
+    "368": {
+      "source": "VN:Cơm tấm-style pork rice",
+      "name": "Orez cu porc în stil cơm tấm",
+      "ingredients": "orez spart, cotlete de porc, sos de pește, castravete",
+      "preparation": "Fierbe orezul, gătește porcul pe grătar până la cel puțin 63°C, lasă trei minute în repaus, servește cu castravete spălat și sos."
+    },
+    "369": {
+      "source": "VN:Bánh xèo",
+      "name": "Bánh xèo",
+      "ingredients": "făină de orez, turmeric, lapte de cocos, creveți gătiți, germeni de fasole",
+      "preparation": "Prepară un aluat subțire, prăjește cu creveții gătiți și germenii până aluatul și germenii sunt complet gătiți."
+    },
+    "370": {
+      "source": "VN:Cháo gà",
+      "name": "Cháo gà – terci de orez cu pui",
+      "ingredients": "orez, pui, ghimbir, supă",
+      "preparation": "Fierbe orezul și puiul cu ghimbir până orezul este moale și puiul atinge 74°C, desfă carnea în fâșii."
+    },
+    "371": {
+      "source": "ID:Nasi goreng",
+      "name": "Nasi goreng",
+      "ingredients": "orez fiert, ou, usturoi, șalotă, sos dulce de soia",
+      "preparation": "Gătește oul, călește usturoiul și șalota, adaugă orez proaspăt sau răcit în siguranță și sos, încălzește până este foarte fierbinte."
+    },
+    "372": {
+      "source": "ID:Sayur lodeh",
+      "name": "Sayur lodeh",
+      "ingredients": "vinete, varză, fasole verde, lapte de cocos, condimente",
+      "preparation": "Fierbe legumele tocate în lapte de cocos și condimente până toate sunt complet gătite."
+    },
+    "373": {
+      "source": "ID:Tempeh kecap",
+      "name": "Tempeh kecap",
+      "ingredients": "tempeh, sos dulce de soia, usturoi, șalotă, ulei",
+      "preparation": "Prăjește tempehul preparat comercial și feliat până este complet gătit, adaugă aromatele călite și sosul."
+    },
+    "374": {
+      "source": "ID:Soto ayam",
+      "name": "Soto ayam",
+      "ingredients": "pui, turmeric, ghimbir, tăiței, supă",
+      "preparation": "Fierbe puiul și condimentele în supă până la 74°C în carne, desfă carnea în fâșii și servește cu tăiței fierți."
+    },
+    "375": {
+      "source": "PH:Sinigang",
+      "name": "Sinigang",
+      "ingredients": "porc, tamarind, roșii, ridichi, verdețuri",
+      "preparation": "Fierbe porcul până se frăgezește, adaugă legumele și tamarindul și gătește complet."
+    },
+    "376": {
+      "source": "PH:Pancit bihon",
+      "name": "Pancit bihon",
+      "ingredients": "tăiței de orez, pui, varză, morcov, sos de soia",
+      "preparation": "Gătește puiul până la 74°C, călește legumele, adaugă tăițeii pregătiți și sosul, încălzește bine."
+    },
+    "377": {
+      "source": "PH:Tortang talong",
+      "name": "Tortang talong – omletă cu vinete",
+      "ingredients": "vinete, ouă, ulei",
+      "preparation": "Coace vinetele până se înmoaie, curăță și aplatizează, trece prin ou bătut și prăjește până oul se încheagă complet."
+    },
+    "378": {
+      "source": "PH:Champorado",
+      "name": "Champorado – orez cu cacao",
+      "ingredients": "orez glutinos, cacao, zahăr, lapte",
+      "preparation": "Fierbe orezul în apă până se înmoaie, încorporează cacaua și zahărul, servește cu lapte."
+    },
+    "379": {
+      "source": "PK:Aloo keema",
+      "name": "Aloo keema",
+      "ingredients": "carne tocată de vită, cartofi, ceapă, roșii, chimion",
+      "preparation": "Gătește carnea până la 71°C, adaugă cartofii, roșiile și condimentele, fierbe până cartofii se înmoaie."
+    },
+    "380": {
+      "source": "PK:Chicken karahi",
+      "name": "Chicken karahi – pui karahi",
+      "ingredients": "pui, roșii, ghimbir, usturoi, ardei iute",
+      "preparation": "Gătește puiul cu aromatele și roșiile până sosul se îngroașă și carnea atinge 74°C."
+    },
+    "381": {
+      "source": "PK:Chana chaat",
+      "name": "Chana chaat",
+      "ingredients": "năut fiert, cartofi, ceapă, roșii, lămâie",
+      "preparation": "Fierbe cartofii, răcește prompt, amestecă cu năutul fiert și legumele spălate, asezonează cu lămâie."
+    },
+    "382": {
+      "source": "PK:Kheer",
+      "name": "Kheer – budincă de orez",
+      "ingredients": "orez, lapte, cardamom, zahăr",
+      "preparation": "Fierbe orezul în lapte până devine cremos și moale, adaugă zahăr și cardamom; răcește prompt dacă îl păstrezi."
+    },
+    "383": {
+      "source": "AR:Locro",
+      "name": "Locro",
+      "ingredients": "porumb hominy, fasole fiartă, dovleac, vită, ceapă",
+      "preparation": "Fierbe porumbul pregătit și vita până se înmoaie, adaugă fasolea și dovleacul, gătește până se îngroașă."
+    },
+    "384": {
+      "source": "AR:Empanadas de carne",
+      "name": "Empanadas cu carne",
+      "ingredients": "aluat de patiserie, carne tocată de vită, ceapă, boia",
+      "preparation": "Gătește carnea cu ceapa până la 71°C, umple cercurile de aluat, sigilează și coace până aluatul este complet copt."
+    },
+    "385": {
+      "source": "AR:Provoleta",
+      "name": "Provoleta",
+      "ingredients": "brânză provolone, oregano, ulei",
+      "preparation": "Gătește felii groase de brânză sub grătar într-o tigaie mică termorezistentă până clocotesc, presară oregano."
+    },
+    "386": {
+      "source": "AR:Alfajores de maicena",
+      "name": "Alfajores cu amidon de porumb",
+      "ingredients": "amidon de porumb, făină, unt, gălbenușuri, dulce de leche",
+      "preparation": "Prepară aluatul de biscuiți, decupează cercuri, coace până sunt gata și răcește, lipește câte două cu dulce de leche."
+    },
+    "387": {
+      "source": "PE:Lomo saltado",
+      "name": "Lomo saltado",
+      "ingredients": "fâșii de vită, ceapă, roșii, sos de soia, cartofi",
+      "preparation": "Prăjește rapid vita și legumele până sunt gătite în siguranță, asezonează cu sos de soia și servește cu cartofi pai gătiți."
+    },
+    "388": {
+      "source": "PE:Ají de gallina",
+      "name": "Ají de gallina",
+      "ingredients": "pui, pâine, lapte, ardei galben iute, nuci",
+      "preparation": "Gătește puiul până la 74°C, desfă în fâșii și fierbe într-un sos pasat din pâine, lapte, ardei iute și nuci."
+    },
+    "389": {
+      "source": "PE:Arroz chaufa",
+      "name": "Arroz chaufa",
+      "ingredients": "orez fiert, ou, ceapă verde, sos de soia, pui gătit",
+      "preparation": "Gătește oul, adaugă orez proaspăt sau răcit în siguranță și puiul, prăjește cu sos până este foarte fierbinte."
+    },
+    "390": {
+      "source": "PE:Chupe de camarones",
+      "name": "Chupe de camarones – supă de creveți",
+      "ingredients": "creveți, cartofi, porumb, lapte, ceapă, supă",
+      "preparation": "Fierbe legumele până se înmoaie, adaugă laptele și creveții și gătește până creveții devin opaci și complet gătiți."
+    },
+    "391": {
+      "source": "CO:Ajiaco",
+      "name": "Ajiaco",
+      "ingredients": "pui, cartofi, porumb, guascas, supă",
+      "preparation": "Fierbe puiul și legumele cu verdeața până cartofii se înmoaie și carnea atinge 74°C."
+    },
+    "392": {
+      "source": "CO:Patacones",
+      "name": "Patacones",
+      "ingredients": "banane plantain verzi, ulei, sare",
+      "preparation": "Prăjește bucățile de plantain curățate până se înmoaie, aplatizează și prăjește din nou până sunt crocante și complet gătite."
+    },
+    "393": {
+      "source": "CO:Changua",
+      "name": "Changua",
+      "ingredients": "lapte, apă, ouă, ceapă verde, coriandru",
+      "preparation": "Fierbe laptele și apa cu ceapa verde, adaugă ouăle și gătește până albușurile și gălbenușurile se încheagă, adaugă coriandru."
+    },
+    "394": {
+      "source": "CO:Arroz con coco",
+      "name": "Arroz con coco – orez cu cocos",
+      "ingredients": "orez, lapte de cocos, apă, sare",
+      "preparation": "Redu ușor laptele de cocos, adaugă orezul, apa și sarea și fierbe până se înmoaie."
+    },
+    "395": {
+      "source": "DK:Frikadeller",
+      "name": "Frikadeller – chiftele daneze",
+      "ingredients": "carne tocată de porc, ceapă, ou, făină",
+      "preparation": "Amestecă ingredientele, formează chiftele și prăjește până ating 71°C în interior."
+    },
+    "396": {
+      "source": "DK:Rødgrød",
+      "name": "Rødgrød – desert din fructe roșii",
+      "ingredients": "fructe de pădure roșii, zahăr, amidon de cartofi",
+      "preparation": "Fierbe fructele cu zahăr, adaugă amidonul diluat și încălzește până se îngroașă."
+    },
+    "397": {
+      "source": "DK:Æbleskiver",
+      "name": "Æbleskiver – clătite daneze sferice",
+      "ingredients": "făină, ouă, lapte bătut, praf de copt",
+      "preparation": "Bate aluatul și gătește într-o tigaie cu adâncituri rotunde, întorcând până sunt complet gătite."
+    },
+    "398": {
+      "source": "DK:Brændende kærlighed",
+      "name": "Brændende kærlighed – piure cu bacon",
+      "ingredients": "cartofi, lapte, unt, bacon, ceapă",
+      "preparation": "Pasează cartofii fierți cu lapte și unt; acoperă cu bacon și ceapă complet gătite."
+    },
+    "399": {
+      "source": "BE:Waterzooi",
+      "name": "Waterzooi – supă cremoasă belgiană",
+      "ingredients": "pui, praz, morcov, smântână dulce, supă",
+      "preparation": "Fierbe puiul și legumele în supă până când carnea atinge 74°C; adaugă smântâna."
     }
   }
 };
