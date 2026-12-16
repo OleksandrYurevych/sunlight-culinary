@@ -1,4 +1,4 @@
-/* Partial translation: 700/1000. Not enabled until complete. */
+/* Partial translation: 800/1000. Not enabled until complete. */
 window.SUNLIGHT_CUISINES_DE={
   "labels": [
     "Küchen der Welt",
@@ -4212,6 +4212,606 @@ window.SUNLIGHT_CUISINES_DE={
       "name": "Schtschi – Kohlsuppe",
       "ingredients": "Kohl, Kartoffel, Karotte, Zwiebel, Brühe",
       "preparation": "Geschnittenes Gemüse in Brühe weich köcheln."
+    },
+    "700": {
+      "source": "RU:Pelmeni",
+      "name": "Pelmeni",
+      "ingredients": "Mehl, Wasser, Rinder- und Schweinehackfleisch, Zwiebel",
+      "preparation": "Teigkreise mit Fleisch füllen, verschließen und kochen, bis die Füllung 71 °C erreicht."
+    },
+    "701": {
+      "source": "RU:Blini",
+      "name": "Blini – russische Pfannkuchen",
+      "ingredients": "Mehl, Milch, Ei, Butter",
+      "preparation": "Teig verquirlen und dünne Pfannkuchen beidseitig gar braten."
+    },
+    "702": {
+      "source": "RU:Rassolnik",
+      "name": "Rassolnik – Gurkensuppe",
+      "ingredients": "Gerste, Kartoffeln, Essiggurken, Karotte, Brühe",
+      "preparation": "Gerste und Gemüse weich köcheln, Essiggurken hinzufügen und gründlich erhitzen."
+    },
+    "703": {
+      "source": "AD:Escudella",
+      "name": "Escudella",
+      "ingredients": "Rindfleisch, Hähnchen, gekochte Kichererbsen, Kartoffel, Kohl",
+      "preparation": "Rindfleisch weich köcheln, Hähnchen und Gemüse hinzufügen, Hähnchen bis 74 °C garen, Kichererbsen hinzufügen und erhitzen."
+    },
+    "704": {
+      "source": "AD:Trout with almonds",
+      "name": "Forelle mit Mandeln",
+      "ingredients": "Forelle, Mandeln, Zitrone, Butter",
+      "preparation": "Forelle bis 63 °C Kerntemperatur garen und mit gerösteten Mandeln und Zitrone servieren."
+    },
+    "705": {
+      "source": "AD:Canelons",
+      "name": "Canelons – gefüllte Nudelröhren",
+      "ingredients": "Nudelröhren, gegartes Hackfleisch, Milch, Mehl, Käse",
+      "preparation": "Nudeln mit gegartem Fleisch füllen, mit Milchsauce und Käse bedecken und backen, bis die Nudeln weich sind und die Füllung 74 °C erreicht."
+    },
+    "706": {
+      "source": "AD:Coca with apple",
+      "name": "Coca mit Äpfeln",
+      "ingredients": "Mehl, Hefe, Öl, Äpfel, Zucker",
+      "preparation": "Gegangenen Teig ausrollen, mit Apfelscheiben und Zucker belegen und gar backen."
+    },
+    "707": {
+      "source": "MC:Socca",
+      "name": "Socca – Kichererbsenfladen",
+      "ingredients": "Kichererbsenmehl, Wasser, Olivenöl, Salz",
+      "preparation": "Teig anrühren, dünn verteilen und im heißen Ofen vollständig gar und knusprig backen."
+    },
+    "708": {
+      "source": "MC:Pissaladière",
+      "name": "Pissaladière",
+      "ingredients": "Brotteig, Zwiebeln, Sardellen, Oliven",
+      "preparation": "Teig mit weich gedünsteten Zwiebeln, verzehrfertigen Sardellen und Oliven belegen und gar backen."
+    },
+    "709": {
+      "source": "MC:Fougasse monégasque-inspired bread",
+      "name": "Brot nach monegassischer Fougasse-Art",
+      "ingredients": "Mehl, Hefe, Zucker, Anis, Orangenblütenwasser",
+      "preparation": "Süßen Teig mit lebensmittelgeeignetem Blütenwasser kneten, gehen lassen und gar backen."
+    },
+    "710": {
+      "source": "MC:Mediterranean stuffed vegetables",
+      "name": "Mediterranes gefülltes Gemüse",
+      "ingredients": "Zucchini, Tomaten, Rinderhackfleisch, Zwiebel, Kräuter",
+      "preparation": "Ausgehöhltes Gemüse mit gewürztem Fleisch füllen und backen, bis die Füllung 71 °C erreicht."
+    },
+    "711": {
+      "source": "SM:Torta tre monti-inspired wafers",
+      "name": "Waffelschnitten nach Torta-tre-monti-Art",
+      "ingredients": "Waffelblätter, Haselnusscreme, Schokolade",
+      "preparation": "Fertige Waffelblätter mit Haselnusscreme schichten und die Ränder mit geschmolzener Schokolade überziehen."
+    },
+    "712": {
+      "source": "SM:Passatelli in broth",
+      "name": "Passatelli in Brühe",
+      "ingredients": "Semmelbrösel, Parmesan, Eier, Brühe",
+      "preparation": "Semmelbrösel, Käse und Ei vermengen, zu kurzen Strängen pressen und vollständig gar köcheln."
+    },
+    "713": {
+      "source": "SM:Strozzapreti with tomato",
+      "name": "Strozzapreti mit Tomaten",
+      "ingredients": "Mehl, Wasser, Tomaten, Knoblauch, Olivenöl",
+      "preparation": "Teigstreifen verdrehen, gar kochen und mit eingekochter Tomatensauce servieren."
+    },
+    "714": {
+      "source": "SM:Bustrengo-inspired cake",
+      "name": "Kuchen nach Bustrengo-Art",
+      "ingredients": "Maisgrieß, Mehl, Milch, Apfel, Rosinen, Ei",
+      "preparation": "Teig mit Obst vermengen und vollständig gar backen, bis die Mitte 71 °C erreicht."
+    },
+    "715": {
+      "source": "UA:Deruny",
+      "name": "Deruny – ukrainische Kartoffelpuffer",
+      "ingredients": "Kartoffeln, Zwiebel, Ei, Mehl, Öl",
+      "preparation": "Kartoffeln und Zwiebel reiben, überschüssige Flüssigkeit ausdrücken und mit Ei und Mehl vermengen. Kleine Puffer beidseitig vollständig gar braten."
+    },
+    "716": {
+      "source": "UA:Kapusniak",
+      "name": "Kapusniak – Sauerkrautsuppe",
+      "ingredients": "Sauerkraut, Kartoffeln, Hirse, Zwiebel, Karotte, Brühe",
+      "preparation": "Kartoffeln und abgespülte Hirse in Brühe köcheln, angeschwitztes Gemüse und Sauerkraut hinzufügen und weich garen."
+    },
+    "717": {
+      "source": "MD:Colțunași with cheese",
+      "name": "Colțunași mit Käse",
+      "ingredients": "Mehl, Wasser, Ei, Frischkäse, Salz",
+      "preparation": "Teig kneten, dünn ausrollen, Kreise mit Käse füllen und verschließen. Kochen, bis der Teig vollständig gar ist."
+    },
+    "718": {
+      "source": "GE:Ajapsandali",
+      "name": "Ajapsandali",
+      "ingredients": "Auberginen, Paprika, Tomaten, Zwiebel, Knoblauch, Basilikum",
+      "preparation": "Gewürfeltes Gemüse getrennt anschwitzen, mit Tomaten und Knoblauch vermengen, weich schmoren und Basilikum hinzufügen."
+    },
+    "719": {
+      "source": "AM:Gata",
+      "name": "Gata – armenisches Gebäck",
+      "ingredients": "Mehl, Butter, Zucker, Joghurt, Ei",
+      "preparation": "Weichen Joghurtteig zubereiten, mit einer krümeligen Butter-Mehl-Zucker-Mischung füllen, verschließen und bei 180 °C goldbraun und gar backen."
+    },
+    "720": {
+      "source": "PL:Żurek",
+      "name": "Żurek – polnische Sauermehlsuppe",
+      "ingredients": "Roggensauerteig, Kartoffeln, Majoran, Brühe, gegarte Wurst",
+      "preparation": "Kartoffeln in Brühe kochen, Roggensauerteig und Majoran einrühren, köcheln und gegarte Wurst hinzufügen; gründlich erhitzen."
+    },
+    "721": {
+      "source": "IT:Pasta alla Norma",
+      "name": "Pasta alla Norma",
+      "ingredients": "Nudeln, Auberginen, Tomaten, Basilikum, gesalzener Ricotta",
+      "preparation": "Auberginen braten oder rösten, Tomatensauce köcheln, mit gekochten Nudeln vermengen und mit Basilikum und geriebenem Ricotta garnieren."
+    },
+    "722": {
+      "source": "FR:Tarte Tatin",
+      "name": "Tarte Tatin",
+      "ingredients": "Äpfel, Butter, Zucker, Teig",
+      "preparation": "Äpfel in einer ofenfesten Pfanne mit Butter und Zucker karamellisieren, mit Teig bedecken und goldbraun backen. Kurz abkühlen lassen und vorsichtig stürzen."
+    },
+    "723": {
+      "source": "GR:Briam",
+      "name": "Briam – griechisches Ofengemüse",
+      "ingredients": "Kartoffeln, Zucchini, Tomaten, Zwiebel, Olivenöl, Oregano",
+      "preparation": "Gemüse in Scheiben schneiden, mit Öl und Oregano vermengen und bei 190 °C backen, bis alles weich ist."
+    },
+    "724": {
+      "source": "TR:Piyaz",
+      "name": "Piyaz – Bohnensalat",
+      "ingredients": "gekochte weiße Bohnen, Zwiebel, Petersilie, Zitrone, Olivenöl",
+      "preparation": "Abgetropfte gekochte Bohnen mit geschnittener Zwiebel und Petersilie vermengen. Mit Zitrone und Olivenöl abschmecken; gekühlt servieren."
+    },
+    "725": {
+      "source": "JP:Kinpira gobo",
+      "name": "Kinpira gobo",
+      "ingredients": "Klettenwurzel, Karotte, Sojasauce, Mirin, Sesamöl",
+      "preparation": "Gewaschene Speiseklettenwurzel und Karotte in feine Streifen schneiden, in Sesamöl unter Rühren braten, Sojasauce und Mirin hinzufügen und bissfest garen."
+    },
+    "726": {
+      "source": "ES:Pan con tomate",
+      "name": "Pan con tomate – Tomatenbrot",
+      "ingredients": "Brot, reife Tomate, Olivenöl, Knoblauch, Salz",
+      "preparation": "Brot rösten, mit Knoblauch und aufgeschnittener Tomate einreiben, mit Öl beträufeln und würzen."
+    },
+    "727": {
+      "source": "PT:Migas",
+      "name": "Migas",
+      "ingredients": "altbackenes Brot, Knoblauch, Olivenöl, Wasser, Salz",
+      "preparation": "Brot mit Wasser einweichen, Knoblauch in Öl anschwitzen, Brot hinzufügen und rühren, bis eine zusammenhängende goldbraune Masse entsteht."
+    },
+    "728": {
+      "source": "DE:Rote Grütze",
+      "name": "Rote Grütze",
+      "ingredients": "rote Beeren, Zucker, Wasser, Maisstärke",
+      "preparation": "Beeren mit Zucker köcheln, in kaltem Wasser aufgelöste Stärke einrühren, kurz bis zum Eindicken aufkochen und kühlen."
+    },
+    "729": {
+      "source": "AT:Käsespätzle",
+      "name": "Käsespätzle",
+      "ingredients": "Mehl, Eier, Wasser, Käse, Zwiebel",
+      "preparation": "Weichen Eierteig in kochendes Wasser pressen, gar kochen, abgießen und mit Käse und Röstzwiebeln schichten."
+    },
+    "730": {
+      "source": "RO:Salată de boeuf",
+      "name": "Salată de boeuf – Rindfleischsalat",
+      "ingredients": "gegartes Rindfleisch, gekochte Kartoffeln, Karotten, Essiggurken, Erbsen, Mayonnaise",
+      "preparation": "Abgekühlte gegarte Zutaten würfeln, mit Essiggurken, Erbsen und Mayonnaise vermengen; bis zum Servieren kühlen."
+    },
+    "731": {
+      "source": "BG:Kavarma",
+      "name": "Kavarma – bulgarischer Schweinefleischeintopf",
+      "ingredients": "Schweinefleisch, Zwiebel, Paprika, Pilze, Tomaten, Paprikapulver",
+      "preparation": "Schweinefleischwürfel anbraten, Gemüse und Gewürze hinzufügen und zugedeckt weich schmoren, bis das Fleisch mindestens 63 °C erreicht; drei Minuten ruhen lassen."
+    },
+    "732": {
+      "source": "HU:Rakott krumpli",
+      "name": "Rakott krumpli – Kartoffelauflauf",
+      "ingredients": "gekochte Kartoffeln, hart gekochte Eier, gegarte Wurst, Sauerrahm",
+      "preparation": "Kartoffeln, Eier und Wurst in Scheiben schneiden und mit Sauerrahm in einer Auflaufform schichten; bei 180 °C backen, bis alles durchgehend sehr heiß ist."
+    },
+    "733": {
+      "source": "CZ:Šopský salát",
+      "name": "Šopský salát – Schopska-Salat",
+      "ingredients": "Tomaten, Gurke, Paprika, Zwiebel, Salzlakenkäse",
+      "preparation": "Gewaschenes Gemüse schneiden, mit Öl und Essig vermengen und mit geriebenem Käse garnieren; tschechische Variante des Balkansalats."
+    },
+    "734": {
+      "source": "SK:Bryndzové pirohy",
+      "name": "Bryndzové pirohy – Teigtaschen mit Schafskäse",
+      "ingredients": "Mehl, Kartoffeln, Bryndza, Ei, Sauerrahm",
+      "preparation": "Kartoffelfüllung mit Bryndza zubereiten, in dünnen Teigkreisen verschließen, vollständig gar kochen und mit Sauerrahm servieren."
+    },
+    "735": {
+      "source": "RS:Sataraš",
+      "name": "Sataraš",
+      "ingredients": "Paprika, Tomaten, Zwiebeln, Öl, Salz",
+      "preparation": "Zwiebeln und geschnittene Paprika anschwitzen, Tomaten hinzufügen und köcheln, bis das Gemüse weich und die Flüssigkeit eingekocht ist."
+    },
+    "736": {
+      "source": "IN:Poha",
+      "name": "Poha",
+      "ingredients": "Reisflocken, Zwiebel, Senfsamen, Kurkuma, Erbsen, Zitrone",
+      "preparation": "Reisflocken kurz abspülen und abtropfen lassen. Senfsamen in Öl anrösten, Zwiebel und Erbsen garen, Kurkuma und Reis hinzufügen, zugedeckt heiß dämpfen und mit Zitrone abschmecken."
+    },
+    "737": {
+      "source": "CN:Di san xian",
+      "name": "Di san xian",
+      "ingredients": "Kartoffel, Aubergine, grüne Paprika, Knoblauch, Sojasauce, Stärke",
+      "preparation": "Geschnittenes Gemüse weich garen, dann in einer heißen Pfanne mit Knoblauch, Sojasauce und etwas angerührter Stärke schwenken, bis es glänzt."
+    },
+    "738": {
+      "source": "KR:Oi muchim",
+      "name": "Oi muchim – koreanischer Gurkensalat",
+      "ingredients": "Gurke, Knoblauch, Gochugaru, Essig, Sesamöl",
+      "preparation": "Gewaschene Gurke in Scheiben schneiden, mit Knoblauch, Chili, Essig und Sesamöl vermengen und gekühlt servieren."
+    },
+    "739": {
+      "source": "TH:Som tam",
+      "name": "Som tam – Papayasalat",
+      "ingredients": "grüne Papaya, Tomaten, Limette, Chili, Knoblauch, Fischsauce, Erdnüsse",
+      "preparation": "Knoblauch und Chili leicht zerstoßen, gewaschene geraspelte Papaya und Tomaten hinzufügen, mit Limette und Fischsauce würzen und mit Erdnüssen garnieren."
+    },
+    "740": {
+      "source": "VN:Đậu hũ sốt cà chua",
+      "name": "Đậu hũ sốt cà chua – Tofu in Tomatensauce",
+      "ingredients": "fester Tofu, Tomaten, Frühlingszwiebeln, Knoblauch, Sojasauce",
+      "preparation": "Tofuwürfel anbraten, Tomaten mit Knoblauch und Sojasauce köcheln, Tofu hinzufügen und gründlich erhitzen; mit Frühlingszwiebeln garnieren."
+    },
+    "741": {
+      "source": "MX:Calabacitas",
+      "name": "Calabacitas",
+      "ingredients": "Zucchini, Mais, Tomaten, Zwiebel, Chili, Käse",
+      "preparation": "Zwiebel und Zucchini anschwitzen, Mais, Tomaten und Chili hinzufügen, weich garen und mit Käse bestreuen."
+    },
+    "742": {
+      "source": "BR:Beijinho",
+      "name": "Beijinho – Kokospralinen",
+      "ingredients": "gezuckerte Kondensmilch, Kokosraspeln, Butter",
+      "preparation": "Kondensmilch, Kokosraspeln und Butter bei niedriger Hitze dick rühren. Abkühlen lassen, Kugeln formen und in Kokosraspeln wälzen."
+    },
+    "743": {
+      "source": "PE:Solterito",
+      "name": "Solterito – peruanischer Bohnensalat",
+      "ingredients": "gekochte Ackerbohnen, Mais, Tomaten, Zwiebel, Frischkäse, Oliven",
+      "preparation": "Abgekühlte gekochte Bohnen und Mais mit gewürfeltem Gemüse, Käse und Oliven vermengen; mit Essig und Öl abschmecken."
+    },
+    "744": {
+      "source": "LB:Fattoush",
+      "name": "Fattoush",
+      "ingredients": "Blattsalat, Gurke, Tomaten, Radieschen, Pitabrot, Sumach, Zitrone",
+      "preparation": "Pitabrotstücke rösten, gewaschenes Gemüse schneiden und mit Zitrone, Öl und Sumach vermengen; Brot unmittelbar vor dem Servieren hinzufügen."
+    },
+    "745": {
+      "source": "MA:Taktouka",
+      "name": "Taktouka",
+      "ingredients": "grüne Paprika, Tomaten, Knoblauch, Paprikapulver, Olivenöl",
+      "preparation": "Paprika rösten und schälen, hacken und mit Tomaten, Knoblauch, Öl und Paprikapulver dicklich köcheln."
+    },
+    "746": {
+      "source": "EG:Dukkah",
+      "name": "Dukkah – Nuss-Gewürzmischung",
+      "ingredients": "Haselnüsse, Sesam, Koriandersamen, Kreuzkümmel, Salz",
+      "preparation": "Nüsse und Gewürze getrennt rösten, abkühlen lassen und grob zerstoßen. Als Würzmischung mit Brot und Olivenöl servieren."
+    },
+    "747": {
+      "source": "KE:Maharagwe",
+      "name": "Maharagwe – Bohnen in Kokosmilch",
+      "ingredients": "gekochte Kidneybohnen, Kokosmilch, Tomaten, Zwiebel, Currygewürze",
+      "preparation": "Zwiebel und Tomaten anschwitzen, gekochte Bohnen, Gewürze und Kokosmilch hinzufügen und heiß und cremig köcheln."
+    },
+    "748": {
+      "source": "ZA:Morogo",
+      "name": "Morogo – gegartes Blattgemüse",
+      "ingredients": "essbares Blattgemüse, Zwiebel, Tomaten, Öl",
+      "preparation": "Essbares Blattgemüse gründlich waschen, Zwiebel und Tomaten anschwitzen, gehacktes Blattgemüse hinzufügen und weich garen."
+    },
+    "749": {
+      "source": "US:Succotash",
+      "name": "Succotash",
+      "ingredients": "Mais, gekochte Limabohnen, Zwiebel, Gemüsepaprika, Butter",
+      "preparation": "Zwiebel und Paprika in Butter anschwitzen, Mais und vollständig gekochte Bohnen hinzufügen und erhitzen, bis das Gemüse weich ist."
+    },
+    "750": {
+      "source": "CA:Nanaimo bars",
+      "name": "Nanaimo-Schnitten",
+      "ingredients": "Keksbrösel, Kakao, Kokosraspeln, Butter, Puddingpulver, Schokolade, Puderzucker",
+      "preparation": "Eifreien Bröselboden mit Kakao, Kokosraspeln und geschmolzener Butter in eine Form drücken. Kühlen, Buttercreme mit Puddingpulver darauf verteilen, mit geschmolzener Schokolade bedecken und kühlen."
+    },
+    "751": {
+      "source": "AU:Pikelets",
+      "name": "Pikelets – kleine Pfannkuchen",
+      "ingredients": "Mehl, Milch, Ei, Zucker, Backpulver",
+      "preparation": "Zutaten zu glattem Teig verquirlen und kleine Pfannkuchen in einer leicht gefetteten Pfanne beidseitig goldbraun und innen gar backen."
+    },
+    "752": {
+      "source": "UA:Kutia",
+      "name": "Kutja – süßer Weizen mit Mohn",
+      "ingredients": "Weizenkörner, Mohn, Honig, Walnüsse",
+      "preparation": "Eingeweichten Weizen weich kochen. Mit gemahlenem Mohn, Honig und gehackten Nüssen vermengen."
+    },
+    "753": {
+      "source": "UA:Uzvar",
+      "name": "Uzvar – Trockenfruchtkompott",
+      "ingredients": "getrocknete Äpfel, Birnen, Pflaumen, Wasser",
+      "preparation": "Trockenfrüchte abspülen, in Wasser weich köcheln, zudecken und ziehen lassen. Gekühlt servieren."
+    },
+    "754": {
+      "source": "UA:Pampushky with garlic",
+      "name": "Pampuschky mit Knoblauch",
+      "ingredients": "Mehl, Hefe, Wasser, Öl, Knoblauch, Dill",
+      "preparation": "Hefeteig kneten, gehen lassen, Brötchen formen und bei 190 °C gar backen. Mit Knoblauchöl und Dill bestreichen."
+    },
+    "755": {
+      "source": "MD:Învârtită with pumpkin",
+      "name": "Învârtită mit Kürbis",
+      "ingredients": "Mehl, Wasser, Öl, Kürbis, Zucker",
+      "preparation": "Weichen Teig dünn ausziehen, geriebenen Kürbis und Zucker darauf verteilen, zu einer Spirale aufrollen und bei 180 °C gar backen."
+    },
+    "756": {
+      "source": "GE:Chvishtari",
+      "name": "Chvishtari – Mais-Käse-Fladen",
+      "ingredients": "Maisgrieß, Wasser, Sulguni, Öl",
+      "preparation": "Maisgrieß mit Wasser und geriebenem Käse vermengen, Fladen formen und in der Pfanne goldbraun und vollständig gar braten."
+    },
+    "757": {
+      "source": "GE:Badrijani nigvzit",
+      "name": "Badrijani nigvzit – Auberginenröllchen",
+      "ingredients": "Auberginen, Walnüsse, Knoblauch, Koriander, Essig",
+      "preparation": "Dünne Auberginenscheiben weich rösten. Walnüsse mit Knoblauch, Gewürzen und Essig pürieren, auf die Scheiben streichen und aufrollen."
+    },
+    "758": {
+      "source": "AM:Mshosh",
+      "name": "Mshosh – Linsen mit Aprikosen",
+      "ingredients": "Linsen, getrocknete Aprikosen, Walnüsse, Zwiebel",
+      "preparation": "Linsen weich kochen, angeschwitzte Zwiebel, gehackte Aprikosen und Walnüsse hinzufügen und gründlich erhitzen."
+    },
+    "759": {
+      "source": "PL:Krupnik",
+      "name": "Krupnik – Graupensuppe",
+      "ingredients": "Gerste, Kartoffeln, Karotten, Zwiebel, Brühe",
+      "preparation": "Abgespülte Gerste in Brühe köcheln, gewürfeltes Gemüse hinzufügen und garen, bis Gerste und Kartoffeln weich sind."
+    },
+    "760": {
+      "source": "PL:Racuchy with apples",
+      "name": "Racuchy mit Äpfeln",
+      "ingredients": "Mehl, Milch, Ei, Hefe, Äpfel",
+      "preparation": "Hefeteig anrühren, gehen lassen, Apfelscheiben unterheben und kleine Pfannkuchen vollständig gar braten."
+    },
+    "761": {
+      "source": "IT:Panzanella",
+      "name": "Panzanella – Brotsalat",
+      "ingredients": "altbackenes Brot, Tomaten, Gurke, rote Zwiebel, Basilikum, Olivenöl",
+      "preparation": "Brot kurz mit Wasser einweichen, ausdrücken und mit geschnittenem Gemüse, Basilikum, Essig und Öl vermengen."
+    },
+    "762": {
+      "source": "IT:Pasta e ceci",
+      "name": "Pasta e ceci – Nudeln mit Kichererbsen",
+      "ingredients": "Nudeln, gekochte Kichererbsen, Knoblauch, Rosmarin, Tomaten",
+      "preparation": "Kichererbsen mit Knoblauch, Rosmarin und Tomaten köcheln. Nudeln und ausreichend Wasser hinzufügen und weich garen."
+    },
+    "763": {
+      "source": "FR:Soupe à l’oignon",
+      "name": "Französische Zwiebelsuppe",
+      "ingredients": "Zwiebeln, Butter, Brühe, Brot, Käse",
+      "preparation": "Geschnittene Zwiebeln langsam karamellisieren, Brühe hinzufügen und köcheln. Mit geröstetem Brot und Käse belegen und unter dem Grill überbacken, bis der Käse schmilzt."
+    },
+    "764": {
+      "source": "FR:Clafoutis",
+      "name": "Clafoutis",
+      "ingredients": "entsteinte Kirschen, Milch, Eier, Mehl, Zucker",
+      "preparation": "Kirschen in eine gefettete Form geben, Eierteig darübergießen und bei 180 °C vollständig fest und gar backen."
+    },
+    "765": {
+      "source": "GR:Revithada",
+      "name": "Revithada – geschmorte Kichererbsen",
+      "ingredients": "Kichererbsen, Zwiebel, Olivenöl, Zitrone",
+      "preparation": "Kichererbsen einweichen, abgießen und in frischem Wasser mit Zwiebel und Öl vollständig weich kochen. Mit Zitrone abschmecken."
+    },
+    "766": {
+      "source": "TR:Ezogelin soup",
+      "name": "Ezogelin-Suppe",
+      "ingredients": "rote Linsen, Bulgur, Reis, Zwiebel, Tomatenmark, Minze",
+      "preparation": "Zwiebel und Tomatenmark anschwitzen, abgespülte Linsen, Bulgur, Reis und Wasser hinzufügen, weich köcheln und mit getrockneter Minze würzen."
+    },
+    "767": {
+      "source": "JP:Nasu dengaku",
+      "name": "Nasu dengaku – Auberginen mit Miso",
+      "ingredients": "Auberginen, Miso, Mirin, Zucker, Öl",
+      "preparation": "Auberginen halbieren, Fruchtfleisch einschneiden und weich rösten. Mit einer Glasur aus Miso, Mirin und Zucker bestreichen und kurz unter dem Grill bräunen."
+    },
+    "768": {
+      "source": "JP:Okayu",
+      "name": "Okayu – japanischer Reisbrei",
+      "ingredients": "Reis, Wasser, Salz",
+      "preparation": "Reis abspülen und in reichlich Wasser sanft köcheln, bis er sehr weich und breiartig ist. Leicht würzen."
+    },
+    "769": {
+      "source": "IN:Besan chilla",
+      "name": "Besan chilla – Kichererbsenpfannkuchen",
+      "ingredients": "Kichererbsenmehl, Wasser, Zwiebel, Kreuzkümmel, Chili",
+      "preparation": "Mehl und Wasser mit gehackter Zwiebel und Gewürzen verquirlen. Dünne Pfannkuchen beidseitig vollständig gar backen."
+    },
+    "770": {
+      "source": "IN:Lemon rice",
+      "name": "Zitronenreis",
+      "ingredients": "gekochter Reis, Zitrone, Senfsamen, Kurkuma, Erdnüsse",
+      "preparation": "Senfsamen und Erdnüsse in Öl rösten, Kurkuma und frisch gekochten Reis hinzufügen, vermengen und mit Zitronensaft abschmecken."
+    },
+    "771": {
+      "source": "CN:Smashed cucumber salad",
+      "name": "Salat aus zerdrückten Gurken",
+      "ingredients": "Gurke, Knoblauch, Reisessig, Sojasauce, Sesamöl",
+      "preparation": "Gurke waschen, leicht zerdrücken und in Stücke schneiden, mit Knoblauch, Essig, Sojasauce und Öl vermengen."
+    },
+    "772": {
+      "source": "KR:Hobak bokkeum",
+      "name": "Hobak bokkeum – gebratene Zucchini",
+      "ingredients": "Zucchini, Knoblauch, Frühlingszwiebel, Sesamöl, Salz",
+      "preparation": "Zucchini in Scheiben schneiden und mit Knoblauch bissfest braten, Frühlingszwiebel und Sesamöl hinzufügen."
+    },
+    "773": {
+      "source": "TH:Kluai buat chi",
+      "name": "Kluai buat chi – Bananen in Kokosmilch",
+      "ingredients": "Bananen, Kokosmilch, Zucker, Salz",
+      "preparation": "Bananenscheiben in Kokosmilch mit Zucker und einer Prise Salz sanft weich köcheln."
+    },
+    "774": {
+      "source": "VN:Rau muống xào tỏi",
+      "name": "Rau muống xào tỏi – Wasserspinat mit Knoblauch",
+      "ingredients": "kultivierter Wasserspinat, Knoblauch, Öl, Salz",
+      "preparation": "Kultiviertes Blattgemüse gründlich waschen, in kochendem Wasser blanchieren und anschließend mit Knoblauch vollständig gar braten."
+    },
+    "775": {
+      "source": "MX:Sopa de tortilla",
+      "name": "Sopa de tortilla – Tortillasuppe",
+      "ingredients": "Maistortillas, Tomaten, Brühe, Zwiebel, Chili, Avocado",
+      "preparation": "Tortillastreifen rösten. Gegarte Tomaten und Zwiebel pürieren, mit Brühe und Chili köcheln und mit Tortillastreifen und Avocado servieren."
+    },
+    "776": {
+      "source": "BR:Cuscuz nordestino",
+      "name": "Cuscuz nordestino – brasilianischer Maiscouscous",
+      "ingredients": "Maisgrießflocken, Wasser, Salz, Butter",
+      "preparation": "Maisgrieß mit Salzwasser anfeuchten, kurz ruhen lassen und vollständig gar dämpfen. Mit Butter servieren."
+    },
+    "777": {
+      "source": "AR:Pastel de papa",
+      "name": "Pastel de papa – Kartoffel-Hackfleisch-Auflauf",
+      "ingredients": "Kartoffeln, Rinderhackfleisch, Zwiebel, Paprikapulver, Butter",
+      "preparation": "Hackfleisch mit Zwiebel bis 71 °C garen. Mit Kartoffelpüree bedecken und sehr heiß und goldbraun backen."
+    },
+    "778": {
+      "source": "PE:Arroz con leche peruano",
+      "name": "Peruanischer Milchreis",
+      "ingredients": "Reis, Milch, Kondensmilch, Zimt, Nelken",
+      "preparation": "Reis mit Wasser und Gewürzen weich kochen, Milch und Kondensmilch hinzufügen und bei niedriger Hitze cremig rühren."
+    },
+    "779": {
+      "source": "LB:Loubieh bi zeit",
+      "name": "Loubieh bi zeit – grüne Bohnen in Olivenöl",
+      "ingredients": "grüne Bohnen, Tomaten, Zwiebel, Knoblauch, Olivenöl",
+      "preparation": "Zwiebel und Knoblauch anschwitzen, geputzte Bohnen und Tomaten hinzufügen und köcheln, bis die Bohnen vollständig weich sind."
+    },
+    "780": {
+      "source": "EG:Bessara",
+      "name": "Bessara – Ackerbohnenpüree",
+      "ingredients": "halbierte Ackerbohnen, Zwiebel, Knoblauch, Koriander, Kräuter",
+      "preparation": "Eingeweichte Ackerbohnen mit Zwiebel weich kochen, mit Kräutern und Gewürzen pürieren, gründlich erhitzen und mit Röstzwiebeln garnieren."
+    },
+    "781": {
+      "source": "MA:Harcha",
+      "name": "Harcha – Grießfladen",
+      "ingredients": "Grieß, Butter, Milch, Backpulver, Salz",
+      "preparation": "Butter mit Grieß verreiben, Milch für einen weichen Teig hinzufügen, Scheiben formen und auf einer Grillplatte vollständig gar backen."
+    },
+    "782": {
+      "source": "ET:Fosolia",
+      "name": "Fosolia – grüne Bohnen mit Karotten",
+      "ingredients": "grüne Bohnen, Karotten, Zwiebel, Knoblauch, Öl",
+      "preparation": "Zwiebel und Knoblauch anschwitzen, geschnittene Karotten und geputzte Bohnen hinzufügen, zudecken und weich garen."
+    },
+    "783": {
+      "source": "NG:Ewa agoyin",
+      "name": "Ewa agoyin – Augenbohnen mit Chilisauce",
+      "ingredients": "Augenbohnen, Zwiebel, getrocknete Chili, Öl",
+      "preparation": "Eingeweichte Bohnen in frischem Wasser sehr weich kochen und zerstampfen. Für die Sauce gehackte Zwiebel und Chili getrennt in Öl garen."
+    },
+    "784": {
+      "source": "US:Hush puppies",
+      "name": "Hush Puppies – Maiskrapfen",
+      "ingredients": "Maisgrieß, Mehl, Ei, Milch, Zwiebel, Backpulver",
+      "preparation": "Dicken Teig mit fein gehackter Zwiebel vermengen und kleine Löffelportionen in Öl goldbraun und vollständig gar frittieren."
+    },
+    "785": {
+      "source": "CA:Toutons",
+      "name": "Toutons – gebratene Brotfladen",
+      "ingredients": "Brotteig, Öl, Melasse",
+      "preparation": "Kleine Portionen gegangenen Brotteigs flach drücken, beidseitig vollständig gar braten und mit Melasse servieren."
+    },
+    "786": {
+      "source": "NZ:Cheese scones",
+      "name": "Käse-Scones",
+      "ingredients": "Mehl, Backpulver, Butter, Milch, Käse",
+      "preparation": "Butter mit Mehl und Backpulver verreiben, Käse und Milch untermischen, Portionen ausstechen und bei 200 °C gar backen."
+    },
+    "787": {
+      "source": "SE:Äppelkaka",
+      "name": "Äppelkaka – schwedischer Apfelkuchen",
+      "ingredients": "Äpfel, Mehl, Butter, Zucker, Zimt",
+      "preparation": "Apfelscheiben mit Butter-Mehl-Streuseln bedecken und bei 180 °C weich backen."
+    },
+    "788": {
+      "source": "SE:Kladdkaka",
+      "name": "Kladdkaka – schwedischer Schokoladenkuchen",
+      "ingredients": "Butter, Kakao, Mehl, Zucker, Eier",
+      "preparation": "Geschmolzene Butter mit den übrigen Zutaten vermengen und bei 175 °C backen, bis der Kuchen fest ist und die Mitte 71 °C erreicht."
+    },
+    "789": {
+      "source": "NO:Tilslørte bondepiker",
+      "name": "Tilslørte bondepiker – norwegisches Apfeldessert",
+      "ingredients": "Apfelkompott, Semmelbrösel, Butter, Schlagsahne",
+      "preparation": "Brösel in Butter rösten, abkühlen lassen und mit Apfelkompott und Sahne schichten. Kühlen."
+    },
+    "790": {
+      "source": "FI:Vispipuuro",
+      "name": "Vispipuuro – finnischer Preiselbeergrieß",
+      "ingredients": "Preiselbeeren, Wasser, Grieß, Zucker",
+      "preparation": "Beeren in Wasser kochen, Grieß einrühren und dicklich garen. Abkühlen lassen und schaumig schlagen."
+    },
+    "791": {
+      "source": "DK:Koldskål",
+      "name": "Koldskål – dänische Buttermilchkaltschale",
+      "ingredients": "Buttermilch, Joghurt, Zitrone, Vanille, Zucker",
+      "preparation": "Pasteurisierte Milchprodukte mit Zitrone, Zucker und Vanille verquirlen, kühlen und mit Keksen servieren."
+    },
+    "792": {
+      "source": "IS:Hrísgrjónagrautur",
+      "name": "Hrísgrjónagrautur – isländischer Milchreis",
+      "ingredients": "Reis, Milch, Wasser, Zimt, Salz",
+      "preparation": "Reis in Wasser köcheln, Milch hinzufügen und sanft cremig kochen. Mit Zimt bestreuen."
+    },
+    "793": {
+      "source": "NL:Wentelteefjes",
+      "name": "Wentelteefjes – Arme Ritter",
+      "ingredients": "Brot, Milch, Eier, Zimt, Butter",
+      "preparation": "Brot in verquirltes Ei mit Milch tauchen und beidseitig braten, bis das Ei vollständig gar ist."
+    },
+    "794": {
+      "source": "BE:Speculoos",
+      "name": "Speculoos – Gewürzkekse",
+      "ingredients": "Mehl, Butter, brauner Zucker, Zimt, Gewürze",
+      "preparation": "Gewürzkeksteig vermengen, kühlen, dünn ausrollen und bei 175 °C knusprig backen."
+    },
+    "795": {
+      "source": "CH:Maluns",
+      "name": "Maluns – Bündner Kartoffelriebeli",
+      "ingredients": "gekochte Kartoffeln, Mehl, Butter, Salz",
+      "preparation": "Abgekühlte gekochte Kartoffeln reiben, mit Mehl verreiben und unter Rühren in Butter braten, bis goldbraune Krümel entstehen."
+    },
+    "796": {
+      "source": "HR:Zagorski štrukli",
+      "name": "Zagorski štrukli – kroatische Käserollen",
+      "ingredients": "Mehl, Wasser, Frischkäse, Ei, Sauerrahm",
+      "preparation": "Dünnen Teig um die Käse-Ei-Füllung rollen, portionieren und mit Sauerrahm vollständig gar backen."
+    },
+    "797": {
+      "source": "SI:Prežganka",
+      "name": "Prežganka – Einbrennsuppe",
+      "ingredients": "Mehl, Butter, Wasser, Kümmel, Ei",
+      "preparation": "Mehl in Butter rösten, Wasser und Kümmel einrühren, köcheln und verquirltes Ei einrühren, bis es gar ist."
+    },
+    "798": {
+      "source": "EE:Kissell",
+      "name": "Kissell – Beerengrütze",
+      "ingredients": "Beeren, Wasser, Zucker, Kartoffelstärke",
+      "preparation": "Beeren köcheln, mit kaltem Wasser angerührte Stärke hinzufügen, bis zum Eindicken rühren und abkühlen lassen."
+    },
+    "799": {
+      "source": "LV:Debesmanna",
+      "name": "Debesmanna – lettischer Beerenschaum",
+      "ingredients": "Cranberrys, Grieß, Wasser, Zucker",
+      "preparation": "Cranberrys in Wasser kochen, nach Wunsch abseihen, Grieß hinzufügen und garen. Abkühlen lassen und aufschlagen."
     }
   }
 };
