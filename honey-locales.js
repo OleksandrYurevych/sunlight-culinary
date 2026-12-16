@@ -658,5 +658,335 @@ window.SUNLIGHT_HONEY_LOCALES = {
         "Non esiste un numero universale fisso. Il miele può essere classificato per origine floreale predominante, origine da nettare o melata, regione e lavorazione o consistenza. Si usano centinaia di denominazioni floreali e regionali. Uno stesso miele può appartenere a più categorie."
       ]
     }
+  },
+  "pt": {
+    "ui": [
+      "Mel",
+      "Descubra variedades de mel, abelhas, texturas e consumo seguro.",
+      "Nunca dê mel a bebés com menos de 12 meses. O mel contém açúcares livres: consuma com moderação.",
+      "Todos",
+      "Variedades",
+      "Textura",
+      "Nutrição e qualidade",
+      "Abelhas",
+      "Descarregar imagem",
+      "Partilhar",
+      "Copiar",
+      "Copiado",
+      "Não foi possível concluir a ação",
+      "Fontes",
+      "Artigos em inglês — tradução em curso.",
+      "← Conservas caseiras"
+    ],
+    "articles": {
+      "acacia": [
+        "Mel de acácia",
+        "É geralmente produzido a partir da robínia (Robinia pseudoacacia), e não das verdadeiras acácias. Claro e delicado, costuma permanecer líquido durante mais tempo devido à composição dos açúcares. É adequado para chá, molhos para saladas e sobremesas suaves."
+      ],
+      "linden": [
+        "Mel de tília",
+        "As abelhas visitam as flores perfumadas das tílias (Tilia). O mel pode variar entre o amarelo-claro e o âmbar, com um aroma herbáceo característico. O sabor depende da região e da estação. Combina com bebidas e queijo fresco."
+      ],
+      "buckwheat": [
+        "Mel de trigo-sarraceno",
+        "Provém das flores do trigo-sarraceno (Fagopyrum esculentum). Geralmente escuro, com um sabor intenso a malte ou notas terrosas. Combina com pão de especiarias, marinadas e produtos de padaria integrais. A cor, por si só, não comprova a pureza."
+      ],
+      "sunflower": [
+        "Mel de girassol",
+        "As abelhas recolhem néctar de Helianthus annuus. Frequentemente dourado quando fresco, pode cristalizar relativamente depressa, formando uma massa clara e firme. É uma alteração física normal, não uma prova de adulteração. Pode barrar-se no pão ou misturar-se em papas."
+      ],
+      "rapeseed": [
+        "Mel de colza",
+        "Provém das flores de colza (Brassica napus). Normalmente claro e suave, cristaliza muitas vezes rapidamente devido à proporção dos açúcares. O mel de colza de cristais finos é particularmente fácil de barrar."
+      ],
+      "clover": [
+        "Mel de trevo",
+        "As espécies de trevo (Trifolium) fornecem néctar de sabor geralmente floral e suave. A cor e a velocidade de cristalização dependem da combinação das plantas visitadas. É um mel versátil para iogurte e produtos de pastelaria."
+      ],
+      "lavender": [
+        "Mel de lavanda",
+        "Provém principalmente do néctar da lavanda (Lavandula). É frequentemente aromático, com notas florais e, por vezes, herbáceas. Distingue-se do mel ao qual foi adicionado aroma de lavanda. Sirva com fruta ou queijos macios."
+      ],
+      "chestnut": [
+        "Mel de castanheiro",
+        "O mel de castanheiro (Castanea sativa) tende a ter um sabor intenso, por vezes amargo, e uma cor âmbar-escura. Combina com queijos curados. O castanheiro não é a mesma planta que o castanheiro-da-índia."
+      ],
+      "heather": [
+        "Mel de urze",
+        "A urze (Calluna vulgaris) produz um mel aromático característico, que pode ter uma textura gelatinosa. Esta textura distingue-se da cristalização habitual. O sabor intenso combina com pão escuro e queijo."
+      ],
+      "manuka": [
+        "Mel de mānuka",
+        "Provém de Leptospermum scoparium na Nova Zelândia, existindo produção relacionada na Austrália. Os níveis de metilglioxal podem ser medidos; os sistemas de certificação diferem. O mel alimentar de mānuka não substitui tratamentos médicos nem produtos estéreis de uso médico destinados a feridas."
+      ],
+      "wildflower": [
+        "Mel multifloral",
+        "Mel produzido a partir do néctar de várias espécies vegetais. A cor, o aroma e a textura variam conforme a paisagem local e a estação. Uma designação floral indica a origem predominante, não necessariamente uma única planta exclusiva."
+      ],
+      "honeydew": [
+        "Mel de melada",
+        "Em vez de recolherem apenas néctar floral, as abelhas recolhem secreções açucaradas das plantas ou excreções de insetos que se alimentam delas. O mel de melada florestal é frequentemente escuro e menos floral. É uma categoria reconhecida de mel, não um produto falsificado."
+      ],
+      "crystallization": [
+        "Mel líquido, espesso e cristalizado",
+        "A glicose forma naturalmente cristais em muitos tipos de mel. A proporção dos açúcares, a humidade, a temperatura e os núcleos de cristalização influenciam a velocidade e a textura. O mel sólido pode ser genuíno. Para o amolecer, use um banho de água morna, evitando o sobreaquecimento e a entrada de água no frasco."
+      ],
+      "cream": [
+        "Mel cremoso",
+        "A cristalização fina controlada cria uma textura lisa e fácil de barrar. O mel cremoso puro não tem necessariamente natas nem outros produtos lácteos. Verifique os ingredientes, pois alguns produtos contêm fruta ou aromas adicionados."
+      ],
+      "comb": [
+        "Mel em favo",
+        "O mel é vendido dentro do favo comestível de cera de abelha. Pode ser consumido diretamente ou espremido das células; a cera pode ser mastigada e depois descartada. Tal como qualquer mel, não deve ser dado a bebés com menos de 12 meses."
+      ],
+      "nutrition": [
+        "Valor nutricional e possíveis benefícios",
+        "O mel é composto principalmente por açúcares e água, com pequenas quantidades de outros compostos. Fornece energia, mas é um açúcar livre e deve ser consumido com moderação. Pode aliviar a tosse em pessoas com mais de um ano de idade; não cura infeções nem substitui o tratamento."
+      ],
+      "storage": [
+        "Conservação segura e qualidade",
+        "Guarde o mel num recipiente alimentar limpo e bem fechado, em local seco, longe do calor e da luz solar direta. Utilize uma colher limpa e seca. Espuma persistente, cheiro azedo ou fermentação invulgar podem indicar excesso de humidade ou deterioração. Os testes caseiros com água ou chama não estabelecem a autenticidade de forma fiável."
+      ],
+      "safety": [
+        "Quem deve evitar o mel?",
+        "Nunca dê mel, incluindo mel cozinhado, a bebés com menos de 12 meses devido ao risco de botulismo infantil. Pessoas com alergia conhecida ao mel devem evitá-lo. Quem controla a diabetes deve ter em conta o teor de hidratos de carbono: o mel não é uma alternativa sem açúcar."
+      ],
+      "bees": [
+        "Que abelhas produzem mel?",
+        "A abelha-melífera ocidental (Apis mellifera) é amplamente criada na agricultura. Entre as abelhas-melíferas asiáticas encontram-se Apis cerana, A. dorsata e A. florea. As abelhas sem ferrão também armazenam mel. As operárias recolhem e processam o néctar; a rainha põe ovos e os zangões são machos. Nem todas as espécies de abelhas produzem mel que possa ser colhido."
+      ],
+      "nectar": [
+        "Do néctar ao mel",
+        "As abelhas coletoras transportam o néctar para a colmeia. As abelhas adicionam enzimas, transferem o néctar entre operárias, depositam-no em células de cera e reduzem a humidade por evaporação e ventilação. O mel maduro pode ser selado com cera. A colónia utiliza-o como reserva de energia."
+      ],
+      "pollination": [
+        "Polinização e dança das abelhas",
+        "As abelhas-melíferas transportam pólen entre flores durante a recolha de alimento, favorecendo a reprodução de muitas plantas. A dança do requebrado pode transmitir a direção e a distância até ao alimento. Plante flores locais diversificadas, evite a utilização desnecessária de pesticidas e proteja os habitats das abelhas selvagens, assim como as colónias geridas."
+      ],
+      "varieties": [
+        "Quantos tipos de mel existem?",
+        "Não existe um número universal fixo. O mel pode ser classificado segundo a origem floral predominante, a origem em néctar ou melada, a região e o processamento ou a textura. Utilizam-se centenas de designações florais e regionais. Um mesmo mel pode pertencer a várias categorias."
+      ]
+    }
+  },
+  "nl": {
+    "ui": [
+      "Honing",
+      "Ontdek honingsoorten, bijen, structuren en veilig gebruik.",
+      "Geef baby's jonger dan twaalf maanden geen honing. Honing bevat vrije suikers: gebruik met mate.",
+      "Alles",
+      "Soorten",
+      "Structuur",
+      "Voeding en kwaliteit",
+      "Bijen",
+      "Afbeelding downloaden",
+      "Delen",
+      "Kopiëren",
+      "Gekopieerd",
+      "Actie kon niet worden voltooid",
+      "Bronnen",
+      "Engelse artikelen — vertaling in uitvoering.",
+      "← Huisgemaakte conserven"
+    ],
+    "articles": {
+      "acacia": [
+        "Acaciahoning",
+        "Meestal afkomstig van de robinia (Robinia pseudoacacia), en niet van echte acaciabomen. Deze lichte, delicate honing blijft door zijn suikersamenstelling vaak langer vloeibaar. Geschikt voor thee, dressings en milde desserts."
+      ],
+      "linden": [
+        "Lindehoning",
+        "Bijen bezoeken de geurige bloemen van lindebomen (Tilia). De honing kan lichtgeel tot amberkleurig zijn, met een kenmerkend kruidig aroma. De smaak varieert per streek en seizoen. Lekker bij dranken en verse kaas."
+      ],
+      "buckwheat": [
+        "Boekweithoning",
+        "Afkomstig van boekweitbloemen (Fagopyrum esculentum). Meestal donker, met een uitgesproken moutachtige of aardse smaak. Geschikt voor kruidkoek, marinades en volkoren bakproducten. De kleur alleen bewijst geen zuiverheid."
+      ],
+      "sunflower": [
+        "Zonnebloemhoning",
+        "Bijen verzamelen nectar van Helianthus annuus. Verse honing is vaak goudgeel en kan betrekkelijk snel kristalliseren tot een lichte, stevige massa. Dat is een normale natuurkundige verandering, geen bewijs van vervalsing. Smeer hem op brood of roer hem door pap."
+      ],
+      "rapeseed": [
+        "Koolzaadhoning",
+        "Afkomstig van koolzaadbloemen (Brassica napus). Gewoonlijk licht van kleur en mild van smaak; kristalliseert vaak snel door de verhouding tussen de suikers. Fijngekristalliseerde koolzaadhoning is bijzonder geschikt als broodbeleg."
+      ],
+      "clover": [
+        "Klaverenhoning",
+        "Klaversoorten (Trifolium) leveren nectar met doorgaans een zachte bloemige smaak. De kleur en kristallisatiesnelheid hangen af van de combinatie van bezochte planten. Een veelzijdige dagelijkse honing voor yoghurt en gebak."
+      ],
+      "lavender": [
+        "Lavendelhoning",
+        "Hoofdzakelijk afkomstig van lavendelnectar (Lavandula). Vaak aromatisch, met bloemige en soms kruidige tonen. Niet hetzelfde als honing waaraan lavendelaroma is toegevoegd. Serveer bij fruit of zachte kazen."
+      ],
+      "chestnut": [
+        "Kastanjehoning",
+        "Honing van de tamme kastanje (Castanea sativa) heeft vaak een krachtige, soms bittere smaak en een donkeramberkleur. Past goed bij gerijpte kaas. De tamme kastanje is niet dezelfde plant als de paardenkastanje."
+      ],
+      "heather": [
+        "Heidehoning",
+        "Struikhei (Calluna vulgaris) levert een kenmerkende aromatische honing die een gelachtige structuur kan hebben. Deze structuur verschilt van gewone kristallisatie. De uitgesproken smaak past goed bij donker brood en kaas."
+      ],
+      "manuka": [
+        "Mānukahoning",
+        "Afkomstig van Leptospermum scoparium in Nieuw-Zeeland, met verwante productie in Australië. Het methylglyoxalgehalte kan worden gemeten; certificeringssystemen verschillen. Mānukahoning voor consumptie vervangt geen medische behandeling of steriele medische wondproducten."
+      ],
+      "wildflower": [
+        "Wildebloemenhoning",
+        "Een meerbloemige honing gemaakt van nectar van verschillende plantensoorten. Kleur, aroma en structuur variëren met het plaatselijke landschap en het seizoen. Een bloemnaam duidt de overheersende oorsprong aan, niet noodzakelijk één exclusieve plant."
+      ],
+      "honeydew": [
+        "Honingdauwhoning",
+        "Bijen verzamelen suikerhoudende afscheidingen van planten of uitscheidingen van plantenetende insecten, niet alleen bloemennectar. Honingdauwhoning uit bossen is vaak donker en minder uitgesproken bloemig. Het is een erkende honingcategorie, geen vervalsing."
+      ],
+      "crystallization": [
+        "Vloeibare, dikke en gekristalliseerde honing",
+        "Glucose vormt van nature kristallen in veel soorten honing. Suikerverhoudingen, vocht, temperatuur en kristallisatiekernen beïnvloeden de snelheid en structuur. Vaste honing kan echt zijn. Gebruik een zacht warmwaterbad om de honing zachter te maken en voorkom oververhitting en het binnendringen van water in de pot."
+      ],
+      "cream": [
+        "Crèmehoning",
+        "Gecontroleerde fijne kristallisatie zorgt voor een gladde, smeerbare structuur. Zuivere crèmehoning hoeft geen room of zuivel te bevatten. Controleer de ingrediënten, want sommige producten bevatten toegevoegd fruit of aroma's."
+      ],
+      "comb": [
+        "Raathoning",
+        "Honing wordt verkocht in eetbare raten van bijenwas. De honing kan rechtstreeks worden gegeten of uit de cellen worden geperst; de was kan worden gekauwd en daarna uitgespuugd. Net als andere honing mag deze niet aan baby's jonger dan twaalf maanden worden gegeven."
+      ],
+      "nutrition": [
+        "Voedingswaarde en mogelijke voordelen",
+        "Honing bestaat voornamelijk uit suikers en water, met kleine hoeveelheden andere verbindingen. Hij levert energie, maar behoort tot de vrije suikers en moet met mate worden gegeten. Honing kan hoest verlichten bij mensen ouder dan één jaar; hij geneest geen infectie en vervangt geen behandeling."
+      ],
+      "storage": [
+        "Veilig bewaren en kwaliteit",
+        "Bewaar honing in een schoon, goed afgesloten voedselveilig recipiënt, op een droge plaats uit de buurt van warmte en direct zonlicht. Gebruik een schone, droge lepel. Aanhoudend schuim, een zure geur of ongebruikelijke gisting kan wijzen op te veel vocht of bederf. Huishoudelijke tests met water of vuur kunnen de echtheid niet betrouwbaar vaststellen."
+      ],
+      "safety": [
+        "Wie moet honing vermijden?",
+        "Geef baby's jonger dan twaalf maanden nooit honing, ook geen verhitte honing, vanwege het risico op infantiel botulisme. Mensen met een bekende honingallergie moeten honing vermijden. Mensen met diabetes moeten rekening houden met het koolhydraatgehalte: honing is geen suikervrij alternatief."
+      ],
+      "bees": [
+        "Welke bijen maken honing?",
+        "De westerse honingbij (Apis mellifera) wordt op grote schaal gehouden in de landbouw. Aziatische honingbijen zijn onder andere Apis cerana, A. dorsata en A. florea. Ook angelloze bijen slaan honing op. Werksters verzamelen en verwerken nectar; de koningin legt eieren en darren zijn mannetjes. Niet alle bijensoorten produceren oogstbare honing."
+      ],
+      "nectar": [
+        "Van nectar tot honing",
+        "Haalbijen brengen nectar naar de bijenkast. Bijen voegen enzymen toe, geven nectar door aan andere werksters, plaatsen die in wascellen en verminderen het vochtgehalte door verdamping en ventilatie. Rijpe honing kan met was worden verzegeld. Het bijenvolk gebruikt honing als energiereserve."
+      ],
+      "pollination": [
+        "Bestuiving en de bijendans",
+        "Honingbijen brengen tijdens het voedselzoeken stuifmeel over tussen bloemen en ondersteunen zo de voortplanting van veel planten. De kwispeldans kan richting en afstand tot voedsel doorgeven. Plant diverse inheemse bloemen, vermijd onnodig gebruik van pesticiden en bescherm leefgebieden van wilde bijen én gehouden bijenvolken."
+      ],
+      "varieties": [
+        "Hoeveel soorten honing bestaan er?",
+        "Er is geen universeel vast aantal. Honing kan worden ingedeeld naar overheersende bloemenoorsprong, nectar- of honingdauwoorsprong, regio en verwerking of structuur. Er worden honderden bloem- en streeknamen gebruikt. Eén honing kan in meerdere categorieën tegelijk vallen."
+      ]
+    }
+  },
+  "cs": {
+    "ui": [
+      "Med",
+      "Poznejte druhy medu, včely, konzistenci a bezpečnou konzumaci.",
+      "Nedávejte med dětem mladším 12 měsíců. Med obsahuje volné cukry: konzumujte jej s mírou.",
+      "Vše",
+      "Druhy",
+      "Konzistence",
+      "Výživa a kvalita",
+      "Včely",
+      "Stáhnout obrázek",
+      "Sdílet",
+      "Kopírovat",
+      "Zkopírováno",
+      "Akci se nepodařilo dokončit",
+      "Zdroje",
+      "Články v angličtině — překlad probíhá.",
+      "← Domácí zavařování"
+    ],
+    "articles": {
+      "acacia": [
+        "Akátový med",
+        "Obvykle pochází z trnovníku akátu (Robinia pseudoacacia), nikoli z pravých akácií. Je světlý a jemný a díky složení cukrů často zůstává déle tekutý. Hodí se do čaje, zálivek a jemných dezertů."
+      ],
+      "linden": [
+        "Lipový med",
+        "Včely navštěvují voňavé květy lip (Tilia). Med může mít světle žlutou až jantarovou barvu a charakteristickou bylinnou vůni. Chuť závisí na oblasti a ročním období. Hodí se k nápojům a čerstvým sýrům."
+      ],
+      "buckwheat": [
+        "Pohankový med",
+        "Pochází z květů pohanky seté (Fagopyrum esculentum). Bývá tmavý, s výraznou sladovou nebo zemitou chutí. Hodí se do perníku, marinád a celozrnného pečiva. Samotná barva není důkazem čistoty."
+      ],
+      "sunflower": [
+        "Slunečnicový med",
+        "Včely sbírají nektar slunečnice (Helianthus annuus). Čerstvý med bývá zlatavý a může poměrně rychle krystalizovat do světlé, pevné hmoty. Jde o běžnou fyzikální změnu, nikoli důkaz falšování. Namažte jej na chléb nebo přidejte do kaše."
+      ],
+      "rapeseed": [
+        "Řepkový med",
+        "Pochází z květů řepky (Brassica napus). Obvykle je světlý a jemný, kvůli poměru cukrů často rychle krystalizuje. Jemně krystalizovaný řepkový med je zvláště vhodný k mazání."
+      ],
+      "clover": [
+        "Jetelový med",
+        "Druhy jetele (Trifolium) poskytují nektar s obvykle jemnou květinovou chutí. Barva a rychlost krystalizace závisejí na směsi navštívených rostlin. Univerzální med do jogurtu i na pečení."
+      ],
+      "lavender": [
+        "Levandulový med",
+        "Pochází převážně z nektaru levandule (Lavandula). Bývá aromatický, s květinovými a někdy bylinnými tóny. Liší se od medu s přidaným levandulovým aromatem. Podávejte s ovocem nebo měkkými sýry."
+      ],
+      "chestnut": [
+        "Kaštanový med",
+        "Med z kaštanovníku setého (Castanea sativa) mívá tmavě jantarovou barvu a výraznou, někdy nahořklou chuť. Hodí se k vyzrálým sýrům. Kaštanovník není totéž co jírovec maďal."
+      ],
+      "heather": [
+        "Vřesový med",
+        "Vřes obecný (Calluna vulgaris) poskytuje charakteristický aromatický med, který může mít gelovitou konzistenci. Tato struktura se liší od běžné krystalizace. Výrazná chuť se hodí k tmavému chlebu a sýru."
+      ],
+      "manuka": [
+        "Med mānuka",
+        "Pochází z Leptospermum scoparium na Novém Zélandu, příbuzná produkce existuje v Austrálii. Obsah methylglyoxalu lze měřit; certifikační systémy se liší. Potravinářský med mānuka nenahrazuje léčbu ani sterilní zdravotnické přípravky na rány."
+      ],
+      "wildflower": [
+        "Květový med z různých rostlin",
+        "Vícedruhový květový med z nektaru několika druhů rostlin. Barva, vůně a konzistence se mění podle krajiny a ročního období. Květové označení vyjadřuje převažující původ, nikoli nutně jedinou rostlinu."
+      ],
+      "honeydew": [
+        "Medovicový med",
+        "Včely sbírají sladké výměšky rostlin nebo výměšky hmyzu živícího se rostlinami, nikoli pouze květový nektar. Lesní medovicový med bývá tmavý a méně výrazně květový. Jde o uznávanou kategorii medu, nikoli padělek."
+      ],
+      "crystallization": [
+        "Tekutý, hustý a krystalizovaný med",
+        "Glukóza v mnoha medech přirozeně tvoří krystaly. Poměr cukrů, vlhkost, teplota a krystalizační zárodky ovlivňují rychlost a strukturu. Tuhý med může být pravý. Pro změkčení použijte šetrnou lázeň v teplé vodě a zabraňte přehřátí i proniknutí vody do sklenice."
+      ],
+      "cream": [
+        "Pastovaný med",
+        "Řízená jemná krystalizace vytváří hladkou, roztíratelnou konzistenci. Čistý pastovaný med nemusí obsahovat smetanu ani mléčné výrobky. Zkontrolujte složení, protože některé výrobky obsahují přidané ovoce nebo aromata."
+      ],
+      "comb": [
+        "Plástečkový med",
+        "Med se prodává uvnitř jedlých plástů z včelího vosku. Lze jej jíst přímo nebo vymačkat z buněk; vosk je možné žvýkat a poté vyplivnout. Stejně jako jiný med se nesmí podávat dětem mladším 12 měsíců."
+      ],
+      "nutrition": [
+        "Výživová hodnota a možné přínosy",
+        "Med se skládá především z cukrů a vody a malého množství dalších látek. Dodává energii, ale patří mezi volné cukry a měl by se konzumovat s mírou. Může mírnit kašel u osob starších jednoho roku; neléčí infekci a nenahrazuje léčbu."
+      ],
+      "storage": [
+        "Bezpečné skladování a kvalita",
+        "Med uchovávejte v čisté, těsně uzavřené nádobě určené pro potraviny, na suchém místě mimo teplo a přímé slunce. Používejte čistou, suchou lžíci. Přetrvávající pěna, kyselý zápach nebo neobvyklé kvašení mohou signalizovat nadměrnou vlhkost či kažení. Domácí zkoušky s vodou nebo plamenem nedokážou spolehlivě určit pravost."
+      ],
+      "safety": [
+        "Kdo by se měl medu vyhnout?",
+        "Nikdy nedávejte med, ani tepelně zpracovaný, dětem mladším 12 měsíců kvůli riziku kojeneckého botulismu. Osoby se známou alergií na med by se mu měly vyhýbat. Lidé s diabetem musejí počítat s obsahem sacharidů: med není alternativou bez cukru."
+      ],
+      "bees": [
+        "Které včely produkují med?",
+        "Včela medonosná (Apis mellifera) se hojně chová v zemědělství. Mezi asijské medonosné včely patří Apis cerana, A. dorsata a A. florea. Med ukládají také bezžihadlové včely. Dělnice sbírají a zpracovávají nektar; matka klade vajíčka a trubci jsou samci. Ne všechny druhy včel produkují med vhodný ke sklizni."
+      ],
+      "nectar": [
+        "Od nektaru k medu",
+        "Létavky přinášejí nektar do úlu. Včely přidávají enzymy, předávají si nektar mezi dělnicemi, ukládají jej do voskových buněk a snižují jeho vlhkost odpařováním a větráním. Zralý med může být zavíčkován voskem. Včelstvo jej používá jako zásobu energie."
+      ],
+      "pollination": [
+        "Opylování a včelí tanec",
+        "Medonosné včely při sběru potravy přenášejí pyl mezi květy a podporují rozmnožování mnoha rostlin. Vrtivý tanec může předávat informace o směru a vzdálenosti zdroje potravy. Vysazujte rozmanité místní květiny, vyhýbejte se zbytečnému používání pesticidů a chraňte prostředí volně žijících včel i chovaná včelstva."
+      ],
+      "varieties": [
+        "Kolik druhů medu existuje?",
+        "Neexistuje univerzální pevný počet. Med lze dělit podle převažujícího květového původu, původu z nektaru či medovice, oblasti a způsobu zpracování nebo konzistence. Používají se stovky květových a regionálních označení. Jeden med může patřit do více kategorií současně."
+      ]
+    }
   }
 };
