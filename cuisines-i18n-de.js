@@ -1,4 +1,4 @@
-/* Partial translation: 300/1000. Not enabled until complete. */
+/* Partial translation: 400/1000. Not enabled until complete. */
 window.SUNLIGHT_CUISINES_DE={
   "labels": [
     "Küchen der Welt",
@@ -1812,6 +1812,606 @@ window.SUNLIGHT_CUISINES_DE={
       "name": "Banitsa – bulgarische Käsepastete",
       "ingredients": "Filoteig, Sirene-Käse, Eier, Joghurt, Öl",
       "preparation": "Filoblätter mit Käse, Ei und Joghurt füllen, aufrollen und in eine Backform legen; bei 180 °C goldbraun backen, bis die Füllung 71 °C erreicht."
+    },
+    "300": {
+      "source": "BG:Tarator",
+      "name": "Tarator – kalte Joghurtsuppe",
+      "ingredients": "Joghurt, Gurke, Knoblauch, Dill, Walnüsse, Wasser",
+      "preparation": "Gewaschene, gehackte Gurke mit Joghurt, Trinkwasser, Knoblauch, Dill und Walnüssen vermengen und vor dem Servieren kühlen."
+    },
+    "301": {
+      "source": "BG:Mish-mash",
+      "name": "Misch-Masch",
+      "ingredients": "Eier, Paprika, Tomaten, Sirene-Käse, Zwiebel",
+      "preparation": "Gemüse weich dünsten, Käse und verquirlte Eier hinzufügen und garen, bis die Eier vollständig gestockt sind."
+    },
+    "302": {
+      "source": "BG:Bob chorba",
+      "name": "Bob chorba – bulgarische Bohnensuppe",
+      "ingredients": "gekochte weiße Bohnen, Karotte, Zwiebel, Tomaten, Minze",
+      "preparation": "Gemüse weich köcheln, gekochte Bohnen und Minze hinzufügen, erneut zum Köcheln bringen und gründlich erhitzen."
+    },
+    "303": {
+      "source": "RS:Proja",
+      "name": "Proja – Maisbrot",
+      "ingredients": "Maisgrieß, Joghurt, Eier, Öl, Backpulver",
+      "preparation": "Zutaten zu einem Teig vermengen, in eine geölte Form gießen und bei 190 °C backen, bis die Mitte fest ist."
+    },
+    "304": {
+      "source": "RS:Ajvar",
+      "name": "Ajvar",
+      "ingredients": "rote Paprika, Auberginen, Knoblauch, Öl, Essig",
+      "preparation": "Gemüse weich rösten, schälen, pürieren und mit Knoblauch, Öl und Essig köcheln. Gekühlt aufbewahren; kein Rezept zum haltbaren Einkochen."
+    },
+    "305": {
+      "source": "RS:Ćevapi",
+      "name": "Ćevapi",
+      "ingredients": "Rinder- und Lammhackfleisch, Salz, Pfeffer, Zwiebel",
+      "preparation": "Fleisch würzen, kleine Röllchen formen und grillen, bis die Kerntemperatur 71 °C erreicht; mit Zwiebeln servieren."
+    },
+    "306": {
+      "source": "RS:Gibanica",
+      "name": "Gibanica – Käsepastete",
+      "ingredients": "Filoteig, Frischkäse, Eier, Joghurt, Öl",
+      "preparation": "Käse, Eier und Joghurt vermengen, mit zerknüllten Filoblättern in einer geölten Form schichten und bei 180 °C backen, bis die Füllung 71 °C erreicht."
+    },
+    "307": {
+      "source": "HR:Crni rižot",
+      "name": "Crni rižot – schwarzes Risotto",
+      "ingredients": "Reis, Sepia, Tintenfischtinte in Lebensmittelqualität, Zwiebel, Brühe",
+      "preparation": "Vorbereitete Sepia und Zwiebel anschwitzen, Reis und nach und nach Brühe hinzufügen, Tinte einrühren und garen, bis die Meeresfrüchte durchgegart und der Reis weich ist."
+    },
+    "308": {
+      "source": "HR:Soparnik",
+      "name": "Soparnik",
+      "ingredients": "Mehl, Wasser, Mangold, Zwiebel, Olivenöl, Knoblauch",
+      "preparation": "Zwei dünne Teigplatten ausrollen, mit gewaschenem, gehacktem Mangold und Zwiebel füllen, verschließen und backen, bis Teig und Füllung gar sind; mit Knoblauchöl bestreichen."
+    },
+    "309": {
+      "source": "HR:Fritule",
+      "name": "Fritule – kroatische Krapfen",
+      "ingredients": "Mehl, Joghurt, Ei, Zucker, Backpulver, Rosinen",
+      "preparation": "Dicken Teig anrühren, kleine Löffelportionen goldbraun und innen gar frittieren, abtropfen lassen und servieren."
+    },
+    "310": {
+      "source": "HR:Maneštra",
+      "name": "Maneštra – Gemüsesuppe",
+      "ingredients": "gekochte Bohnen, Mais, Kartoffel, Karotte, Zwiebel",
+      "preparation": "Geschnittenes Gemüse und Mais weich köcheln, gekochte Bohnen hinzufügen und gründlich erhitzen."
+    },
+    "311": {
+      "source": "GB:Shepherd's pie",
+      "name": "Shepherd's Pie – Lamm-Kartoffel-Auflauf",
+      "ingredients": "Lammhackfleisch, Kartoffeln, Karotte, Zwiebel, Erbsen, Brühe",
+      "preparation": "Lammhackfleisch mit Gemüse und Brühe bis 71 °C garen, mit Kartoffelpüree bedecken und backen, bis der Auflauf durchgehend sehr heiß ist."
+    },
+    "312": {
+      "source": "GB:Yorkshire pudding",
+      "name": "Yorkshire Pudding",
+      "ingredients": "Mehl, Milch, Eier, Öl",
+      "preparation": "Teig verquirlen, vorsichtig in eine vorgeheizte geölte Muffinform gießen und bei 220 °C backen, bis er aufgegangen und vollständig gestockt ist."
+    },
+    "313": {
+      "source": "GB:Apple crumble",
+      "name": "Apple Crumble – Apfelstreusel",
+      "ingredients": "Äpfel, Mehl, Butter, Zucker, Zimt",
+      "preparation": "Apfelscheiben in eine Form geben, Butter mit Mehl und Zucker verreiben, Streusel darüber verteilen und bei 180 °C backen, bis die Äpfel weich und die Streusel gar sind."
+    },
+    "314": {
+      "source": "GB:Welsh rarebit",
+      "name": "Welsh Rarebit – Käsetoast",
+      "ingredients": "Brot, Cheddar, Milch, Mehl, Senf",
+      "preparation": "Dicke Sauce aus Milch und Mehl kochen, Käse und Senf einrühren, auf Toast streichen und unter dem Grill erhitzen, bis die Sauce blubbert."
+    },
+    "315": {
+      "source": "IE:Irish stew",
+      "name": "Irish Stew – irischer Lammeintopf",
+      "ingredients": "Lamm, Kartoffeln, Karotten, Zwiebeln, Brühe",
+      "preparation": "Lamm mit Zwiebeln und Brühe weich köcheln, Kartoffeln und Karotten hinzufügen und vollständig garen."
+    },
+    "316": {
+      "source": "IE:Soda bread",
+      "name": "Irisches Sodabrot",
+      "ingredients": "Mehl, Buttermilch, Natron, Salz",
+      "preparation": "Trockene Zutaten mit Buttermilch zu einem weichen Teig vermengen, formen und bei 200 °C vollständig gar backen."
+    },
+    "317": {
+      "source": "IE:Boxty",
+      "name": "Boxty – Kartoffelpfannkuchen",
+      "ingredients": "rohe Kartoffeln, Kartoffelpüree, Mehl, Milch, Butter",
+      "preparation": "Geriebene rohe Kartoffeln mit Püree, Mehl und Milch vermengen; kleine Pfannkuchen vollständig durchbraten."
+    },
+    "318": {
+      "source": "IE:Champ",
+      "name": "Champ – Kartoffelpüree mit Frühlingszwiebeln",
+      "ingredients": "Kartoffeln, Frühlingszwiebeln, Milch, Butter",
+      "preparation": "Kartoffeln kochen und zerstampfen, gehackte Frühlingszwiebeln in Milch erwärmen und mit Butter unter das Püree rühren."
+    },
+    "319": {
+      "source": "NL:Erwtensoep",
+      "name": "Erwtensoep – niederländische Erbsensuppe",
+      "ingredients": "Schälerbsen, Lauch, Karotte, Knollensellerie, gegarte Räucherwurst",
+      "preparation": "Abgespülte Schälerbsen mit geschnittenem Gemüse dicklich und weich köcheln, Wurst hinzufügen und gründlich erhitzen."
+    },
+    "320": {
+      "source": "NL:Poffertjes",
+      "name": "Poffertjes",
+      "ingredients": "Buchweizenmehl, Weizenmehl, Hefe, Milch, Butter",
+      "preparation": "Hefeteig gehen lassen, kleine Pfannkuchen in einer Poffertjes-Pfanne innen gar backen und mit Butter servieren."
+    },
+    "321": {
+      "source": "NL:Hutspot",
+      "name": "Hutspot",
+      "ingredients": "Kartoffeln, Karotten, Zwiebeln, Butter",
+      "preparation": "Kartoffeln, Karotten und Zwiebeln weich kochen, abgießen und mit Butter zerstampfen."
+    },
+    "322": {
+      "source": "NL:Appeltaart",
+      "name": "Appeltaart – niederländischer Apfelkuchen",
+      "ingredients": "Mehl, Butter, Zucker, Ei, Äpfel, Zimt",
+      "preparation": "Teig zubereiten, eine Form auslegen, mit Apfelscheiben und Zimt füllen, mit Teigstreifen bedecken und bei 180 °C gar backen."
+    },
+    "323": {
+      "source": "SE:Köttbullar",
+      "name": "Köttbullar – schwedische Fleischbällchen",
+      "ingredients": "Rinder- und Schweinehackfleisch, Semmelbrösel, Milch, Zwiebel, Ei",
+      "preparation": "Fleisch mit eingeweichten Semmelbröseln, Zwiebel und Ei vermengen, Bällchen formen und bis 71 °C Kerntemperatur braten."
+    },
+    "324": {
+      "source": "SE:Raggmunk",
+      "name": "Raggmunk – schwedische Kartoffelpfannkuchen",
+      "ingredients": "Kartoffeln, Mehl, Milch, Ei, Butter",
+      "preparation": "Geriebene Kartoffeln mit Teig vermengen, dünne Pfannkuchen beidseitig braten, bis Kartoffeln und Teig gar sind."
+    },
+    "325": {
+      "source": "SE:Kanelbullar",
+      "name": "Kanelbullar – Zimtschnecken",
+      "ingredients": "Mehl, Hefe, Milch, Butter, Zucker, Zimt",
+      "preparation": "Hefeteig zubereiten und gehen lassen, ausrollen und mit Butter, Zucker und Zimt bestreichen, aufrollen, schneiden und bei 200 °C gar backen."
+    },
+    "326": {
+      "source": "SE:Pytt i panna",
+      "name": "Pytt i panna",
+      "ingredients": "gekochte Kartoffeln, gegartes Rindfleisch, Zwiebel, Ei",
+      "preparation": "Gekochte Kartoffeln und Rindfleisch würfeln, mit Zwiebel braten, bis alles durchgehend sehr heiß ist; mit vollständig gegartem Ei servieren."
+    },
+    "327": {
+      "source": "FI:Karjalanpiirakka",
+      "name": "Karjalanpiirakka – karelische Piroggen",
+      "ingredients": "Roggenmehl, Wasser, Reis, Milch, Butter",
+      "preparation": "Reis in Milch kochen, Roggenteig zu dünnen Ovalen ausrollen, füllen und Ränder in Falten legen, backen, bis der Teig gar ist, und mit Butter bestreichen."
+    },
+    "328": {
+      "source": "FI:Pannukakku",
+      "name": "Pannukakku – finnischer Ofenpfannkuchen",
+      "ingredients": "Milch, Eier, Mehl, Zucker, Butter",
+      "preparation": "Teig verquirlen, in eine gebutterte Auflaufform gießen und bei 200 °C backen, bis er vollständig fest und goldbraun ist."
+    },
+    "329": {
+      "source": "FI:Mustikkapiirakka",
+      "name": "Mustikkapiirakka – Heidelbeerkuchen",
+      "ingredients": "Mehl, Butter, Heidelbeeren, Sauerrahm, Ei, Zucker",
+      "preparation": "Form mit Teig auslegen, Heidelbeeren und Sauerrahm-Ei-Mischung hinzufügen und bei 180 °C backen, bis die Füllung fest ist und mindestens 71 °C erreicht."
+    },
+    "330": {
+      "source": "FI:Kaalilaatikko",
+      "name": "Kaalilaatikko – Kohlauflauf",
+      "ingredients": "Kohl, Rinderhackfleisch, gekochter Reis, Zwiebel, Brühe",
+      "preparation": "Hackfleisch bis 71 °C garen, Kohl und Zwiebel weich dünsten, mit Reis und Brühe vermengen und backen, bis alles sehr heiß ist."
+    },
+    "331": {
+      "source": "NO:Fårikål",
+      "name": "Fårikål – Lamm mit Kohl",
+      "ingredients": "Lamm, Kohl, ganze schwarze Pfefferkörner, Wasser",
+      "preparation": "Lamm und Kohl mit Pfeffer schichten, Wasser hinzufügen und zugedeckt köcheln, bis das Fleisch sicher gegart und zart ist."
+    },
+    "332": {
+      "source": "NO:Fiskekaker",
+      "name": "Fiskekaker – Fischfrikadellen",
+      "ingredients": "Weißfisch, Milch, Kartoffelstärke, Salz",
+      "preparation": "Gekühlten grätenfreien Fisch mit Milch und Stärke pürieren, Frikadellen formen und bis 63 °C Kerntemperatur braten."
+    },
+    "333": {
+      "source": "NO:Lefse",
+      "name": "Lefse – norwegische Kartoffelfladen",
+      "ingredients": "gekochte Kartoffeln, Mehl, Butter, Sahne",
+      "preparation": "Abgekühlte Kartoffeln mit Butter, Sahne und Mehl zerstampfen, dünn ausrollen und auf einer heißen Grillplatte gar backen."
+    },
+    "334": {
+      "source": "NO:Lapskaus",
+      "name": "Lapskaus – norwegischer Eintopf",
+      "ingredients": "Rindfleisch, Kartoffel, Karotte, Steckrübe, Zwiebel, Brühe",
+      "preparation": "Rindfleischwürfel in Brühe weich köcheln, gewürfeltes Gemüse hinzufügen und weitergaren, bis alles gar ist."
+    },
+    "335": {
+      "source": "AZ:Qutab with greens",
+      "name": "Qutab mit Kräutern",
+      "ingredients": "Mehl, Wasser, Spinat, Dill, Koriander, Butter",
+      "preparation": "Dünne Teigkreise ausrollen, mit gewaschenem gehacktem Blattgemüse füllen, zusammenklappen und beidseitig in einer Pfanne vollständig gar braten."
+    },
+    "336": {
+      "source": "AZ:Kükü",
+      "name": "Kükü – Kräuteromelett",
+      "ingredients": "Eier, Petersilie, Koriander, Dill, Frühlingszwiebeln",
+      "preparation": "Verquirlte Eier mit gewaschenen gehackten Kräutern vermengen und zugedeckt bei niedriger Hitze vollständig stocken lassen."
+    },
+    "337": {
+      "source": "AZ:Piti-inspired lamb stew",
+      "name": "Lammeintopf nach Piti-Art",
+      "ingredients": "Lamm, gekochte Kichererbsen, Kartoffel, Zwiebel, Safran",
+      "preparation": "Lamm und Zwiebel köcheln, bis das Fleisch zart ist, Kartoffel und gekochte Kichererbsen hinzufügen, vollständig garen und mit Safran würzen."
+    },
+    "338": {
+      "source": "AZ:Şəkərbura",
+      "name": "Şəkərbura – Haselnussgebäck",
+      "ingredients": "Mehl, Butter, Milch, Ei, Haselnüsse, Zucker",
+      "preparation": "Weichen Teig zubereiten, kleine Teigkreise mit gemahlenen Haselnüssen und Zucker füllen, verschließen und gar backen."
+    },
+    "339": {
+      "source": "UZ:Manti",
+      "name": "Manti",
+      "ingredients": "Mehl, Wasser, Lammhackfleisch, Zwiebel, Salz",
+      "preparation": "Teig kneten, zu dünnen Quadraten ausrollen, mit gewürztem Fleisch und Zwiebel füllen, verschließen und dämpfen, bis die Füllung 71 °C erreicht."
+    },
+    "340": {
+      "source": "UZ:Samsa with pumpkin",
+      "name": "Samsa mit Kürbis",
+      "ingredients": "Teig, Kürbis, Zwiebel, Kreuzkümmel, Öl",
+      "preparation": "Teigkreise mit Kürbiswürfeln, Zwiebel und Kreuzkümmel füllen, zu Dreiecken verschließen und bei 200 °C backen, bis Teig und Kürbis gar sind."
+    },
+    "341": {
+      "source": "UZ:Shurpa",
+      "name": "Shurpa – Lammsuppe",
+      "ingredients": "Lamm, Kartoffeln, Karotten, Zwiebel, Tomaten",
+      "preparation": "Lamm weich köcheln, große Gemüsestücke hinzufügen und garen, bis Fleisch und Gemüse fertig sind."
+    },
+    "342": {
+      "source": "UZ:Achichuk",
+      "name": "Achichuk – Tomatensalat",
+      "ingredients": "Tomaten, Zwiebel, Chili, Salz",
+      "preparation": "Tomaten und Chili waschen, Tomaten und geschälte Zwiebel dünn schneiden, vermengen und unmittelbar vor dem Servieren würzen."
+    },
+    "343": {
+      "source": "IL:Shakshuka",
+      "name": "Shakshuka",
+      "ingredients": "Eier, Tomaten, Paprika, Zwiebel, Kreuzkümmel",
+      "preparation": "Gemüse und Kreuzkümmel zu einer dicken Sauce köcheln, Eier hineinschlagen und zugedeckt garen, bis Eiweiß und Eigelb fest sind."
+    },
+    "344": {
+      "source": "IL:Sabich",
+      "name": "Sabich",
+      "ingredients": "Pitabrot, Aubergine, hart gekochtes Ei, Gurke, Tahini",
+      "preparation": "Aubergine weich rösten oder braten, Pitabrot mit Aubergine, gekochtem Ei, gewaschener Gurke und Tahini füllen."
+    },
+    "345": {
+      "source": "IL:Ptitim",
+      "name": "Ptitim",
+      "ingredients": "israelischer Couscous, Zwiebel, Olivenöl, Brühe",
+      "preparation": "Zwiebel und Ptitim kurz anschwitzen, Brühe hinzufügen und nach Packungsanweisung weich köcheln."
+    },
+    "346": {
+      "source": "IL:Challah",
+      "name": "Challah – Hefezopf",
+      "ingredients": "Mehl, Hefe, Wasser, Eier, Öl, Zucker",
+      "preparation": "Angereicherten Hefeteig kneten, gehen lassen, flechten und mit Ei bestreichen; bei 180 °C vollständig gar backen."
+    },
+    "347": {
+      "source": "MA:Harira",
+      "name": "Harira",
+      "ingredients": "Tomaten, Linsen, gekochte Kichererbsen, Zwiebel, Sellerie, Koriander",
+      "preparation": "Tomaten, Gemüse und Linsen weich köcheln, gekochte Kichererbsen und gewaschenen Koriander hinzufügen und gründlich erhitzen."
+    },
+    "348": {
+      "source": "MA:Chicken tagine with olives",
+      "name": "Hähnchen-Tajine mit Oliven",
+      "ingredients": "Hähnchen, Zwiebel, Oliven, eingelegte Zitrone, Ingwer, Kurkuma",
+      "preparation": "Hähnchen mit Zwiebeln, Gewürzen und wenig Wasser köcheln, bis das Fleisch 74 °C erreicht, Oliven und handelsübliche eingelegte Zitrone hinzufügen und gründlich erhitzen."
+    },
+    "349": {
+      "source": "MA:Couscous with vegetables",
+      "name": "Couscous mit Gemüse",
+      "ingredients": "Couscous, Karotte, Zucchini, Kürbis, gekochte Kichererbsen, Brühe",
+      "preparation": "Gemüse in gewürzter Brühe köcheln, gekochte Kichererbsen hinzufügen, Couscous nach Anleitung zubereiten und zusammen servieren."
+    },
+    "350": {
+      "source": "MA:Baghrir",
+      "name": "Baghrir – marokkanische Pfannkuchen",
+      "ingredients": "feiner Grieß, Mehl, Hefe, Wasser, Backpulver",
+      "preparation": "Teig glatt mixen und gehen lassen, kleine Portionen in eine Pfanne gießen und einseitig garen, bis Oberfläche und Mitte vollständig fest sind."
+    },
+    "351": {
+      "source": "TN:Ojja",
+      "name": "Ojja",
+      "ingredients": "Eier, Tomaten, Paprika, Knoblauch, Harissa",
+      "preparation": "Tomaten, Paprika, Knoblauch und Harissa dicklich köcheln, Eier hinzufügen und vollständig stocken lassen."
+    },
+    "352": {
+      "source": "TN:Salade méchouia",
+      "name": "Salade méchouia – gegrillter Gemüsesalat",
+      "ingredients": "Paprika, Tomaten, Zwiebel, Knoblauch, Olivenöl, Kümmel",
+      "preparation": "Gemüse weich rösten, Paprika schälen, hacken und mit Öl, Knoblauch und Kümmel würzen; zügig kühlen."
+    },
+    "353": {
+      "source": "TN:Brik with potato and egg",
+      "name": "Brik mit Kartoffel und Ei",
+      "ingredients": "dünne Teigblätter, gekochte Kartoffeln, Ei, Petersilie, Öl",
+      "preparation": "Teig mit Kartoffelpüree, Petersilie und Ei füllen, zusammenklappen und vorsichtig frittieren, bis der Teig knusprig und das Ei vollständig gar ist."
+    },
+    "354": {
+      "source": "TN:Makroudh",
+      "name": "Makroudh – Dattelgebäck",
+      "ingredients": "Grieß, Butter, Dattelpaste, Zimt, Sirup",
+      "preparation": "Grießteig zubereiten, Dattelpaste mit Zimt darin einschließen, Rauten schneiden und gar backen, anschließend in Sirup tauchen."
+    },
+    "355": {
+      "source": "ET:Atkilt wat",
+      "name": "Atkilt wat – äthiopisches Gemüse",
+      "ingredients": "Kohl, Karotte, Kartoffel, Kurkuma",
+      "preparation": "Geschnittenes Gemüse mit Kurkuma und wenig Wasser weich köcheln."
+    },
+    "356": {
+      "source": "ET:Kik alicha",
+      "name": "Kik alicha – Erbseneintopf",
+      "ingredients": "Schälerbsen, Zwiebel, Kurkuma, Knoblauch",
+      "preparation": "Erbsen mit weich gedünsteter Zwiebel, Knoblauch und Kurkuma vollständig weich köcheln."
+    },
+    "357": {
+      "source": "ET:Gomen",
+      "name": "Gomen – äthiopischer Blattkohl",
+      "ingredients": "Blattkohl, Zwiebel, Knoblauch, Ingwer",
+      "preparation": "Blattgemüse waschen und hacken; mit Zwiebel, Knoblauch und Ingwer weich dünsten."
+    },
+    "358": {
+      "source": "ET:Doro wat",
+      "name": "Doro wat – äthiopischer Hähncheneintopf",
+      "ingredients": "Hähnchen, Zwiebel, Berbere, gekochte Eier",
+      "preparation": "Zwiebeln weich dünsten, Gewürze und Hähnchen hinzufügen, bis 74 °C Kerntemperatur köcheln; gekochte Eier hinzufügen."
+    },
+    "359": {
+      "source": "NG:Moi moi",
+      "name": "Moi moi",
+      "ingredients": "geschälte Augenbohnen, Paprika, Zwiebel, Öl",
+      "preparation": "Bohnen im Kühlschrank einweichen, mit Gemüse und Wasser pürieren und in kleinen hitzebeständigen Förmchen vollständig gar dämpfen."
+    },
+    "360": {
+      "source": "NG:Akara",
+      "name": "Akara",
+      "ingredients": "geschälte Augenbohnen, Zwiebel, Paprika, Öl",
+      "preparation": "Im Kühlschrank eingeweichte Bohnen mit Zwiebel und Paprika pürieren; kleine Küchlein innen vollständig gar frittieren."
+    },
+    "361": {
+      "source": "NG:Egusi soup",
+      "name": "Egusi-Suppe",
+      "ingredients": "Egusi-Samen in Lebensmittelqualität, Spinat, Zwiebel, Rindfleisch, Brühe",
+      "preparation": "Rindfleisch weich köcheln, gemahlene Samen und gewaschenen Spinat hinzufügen und vollständig garen."
+    },
+    "362": {
+      "source": "NG:Nigerian fried rice",
+      "name": "Nigerianischer Bratreis",
+      "ingredients": "Reis, Karotte, Erbsen, Paprika, Currypulver",
+      "preparation": "Reis kochen, Gemüse mit Currypulver unter Rühren braten, mit heißem Reis vermengen und gründlich erhitzen."
+    },
+    "363": {
+      "source": "TH:Pad see ew",
+      "name": "Pad see ew",
+      "ingredients": "Reisnudeln, Eier, chinesischer Brokkoli, Sojasauce",
+      "preparation": "Brokkoli und Eier unter Rühren vollständig gar braten, vorbereitete Nudeln und Sojasauce hinzufügen und gründlich erhitzen."
+    },
+    "364": {
+      "source": "TH:Tom kha gai",
+      "name": "Tom kha gai",
+      "ingredients": "Hähnchen, Kokosmilch, Galgant, Zitronengras, Limette",
+      "preparation": "Kokosmilch mit Gewürzzutaten und Hähnchen köcheln, bis das Fleisch innen 74 °C erreicht, mit Limette abschmecken."
+    },
+    "365": {
+      "source": "TH:Khao pad",
+      "name": "Khao pad – thailändischer Bratreis",
+      "ingredients": "gekochter Reis, Ei, Zwiebel, Fischsauce, Frühlingszwiebeln",
+      "preparation": "Ei und Zwiebel garen, frisch gekochten oder sicher gekühlten Reis und Fischsauce hinzufügen und unter Rühren sehr heiß braten."
+    },
+    "366": {
+      "source": "TH:Pad krapow gai",
+      "name": "Pad krapow gai",
+      "ingredients": "Hähnchenhackfleisch, heiliges Basilikum, Knoblauch, Chili, Sojasauce",
+      "preparation": "Knoblauch und Chili mit Hähnchenhackfleisch bis 74 °C Kerntemperatur braten, Sauce und gewaschenes Basilikum hinzufügen."
+    },
+    "367": {
+      "source": "VN:Canh chua",
+      "name": "Canh chua – saure Fischsuppe",
+      "ingredients": "Fisch, Ananas, Tomaten, Tamarinde, Kräuter",
+      "preparation": "Ananas, Tomaten und Tamarinde in Brühe köcheln, Fisch hinzufügen und bis 63 °C Kerntemperatur garen."
+    },
+    "368": {
+      "source": "VN:Cơm tấm-style pork rice",
+      "name": "Schweinefleisch mit Reis nach Cơm-tấm-Art",
+      "ingredients": "Bruchreis, Schweinekoteletts, Fischsauce, Gurke",
+      "preparation": "Reis kochen, Schweinefleisch auf mindestens 63 °C Kerntemperatur grillen und drei Minuten ruhen lassen; mit gewaschener Gurke und Sauce servieren."
+    },
+    "369": {
+      "source": "VN:Bánh xèo",
+      "name": "Bánh xèo – vietnamesische Reispfannkuchen",
+      "ingredients": "Reismehl, Kurkuma, Kokosmilch, gegarte Garnelen, Bohnensprossen",
+      "preparation": "Dünnen Teig anrühren, mit gegarten Garnelen und Sprossen braten, bis Teig und Sprossen vollständig gar sind."
+    },
+    "370": {
+      "source": "VN:Cháo gà",
+      "name": "Cháo gà – Reisbrei mit Hähnchen",
+      "ingredients": "Reis, Hähnchen, Ingwer, Brühe",
+      "preparation": "Reis und Hähnchen mit Ingwer köcheln, bis der Reis weich ist und das Fleisch 74 °C erreicht; Fleisch zerkleinern."
+    },
+    "371": {
+      "source": "ID:Nasi goreng",
+      "name": "Nasi goreng",
+      "ingredients": "gekochter Reis, Ei, Knoblauch, Schalotte, süße Sojasauce",
+      "preparation": "Ei garen, Knoblauch und Schalotte anschwitzen, frisch gekochten oder sicher gekühlten Reis und Sauce hinzufügen und sehr heiß erhitzen."
+    },
+    "372": {
+      "source": "ID:Sayur lodeh",
+      "name": "Sayur lodeh",
+      "ingredients": "Aubergine, Kohl, grüne Bohnen, Kokosmilch, Gewürze",
+      "preparation": "Geschnittenes Gemüse in Kokosmilch und Gewürzen köcheln, bis alles vollständig gegart ist."
+    },
+    "373": {
+      "source": "ID:Tempeh kecap",
+      "name": "Tempeh kecap",
+      "ingredients": "Tempeh, süße Sojasauce, Knoblauch, Schalotte, Öl",
+      "preparation": "Handelsüblichen Tempeh in Scheiben schneiden und vollständig gar braten, weich gedünsteten Knoblauch, Schalotte und Sauce hinzufügen."
+    },
+    "374": {
+      "source": "ID:Soto ayam",
+      "name": "Soto ayam – Hühnersuppe",
+      "ingredients": "Hähnchen, Kurkuma, Ingwer, Nudeln, Brühe",
+      "preparation": "Hähnchen mit Gewürzen in Brühe bis 74 °C Kerntemperatur köcheln, Fleisch zerkleinern und mit gekochten Nudeln servieren."
+    },
+    "375": {
+      "source": "PH:Sinigang",
+      "name": "Sinigang",
+      "ingredients": "Schweinefleisch, Tamarinde, Tomaten, Rettich, Blattgemüse",
+      "preparation": "Schweinefleisch weich köcheln, Gemüse und Tamarinde hinzufügen und vollständig garen."
+    },
+    "376": {
+      "source": "PH:Pancit bihon",
+      "name": "Pancit bihon",
+      "ingredients": "Reisnudeln, Hähnchen, Kohl, Karotte, Sojasauce",
+      "preparation": "Hähnchen bis 74 °C garen, Gemüse unter Rühren braten, vorbereitete Nudeln und Sauce hinzufügen und gründlich erhitzen."
+    },
+    "377": {
+      "source": "PH:Tortang talong",
+      "name": "Tortang talong – Auberginenomelett",
+      "ingredients": "Aubergine, Eier, Öl",
+      "preparation": "Aubergine weich rösten, schälen und flach drücken, in verquirltes Ei tauchen und braten, bis das Ei vollständig gestockt ist."
+    },
+    "378": {
+      "source": "PH:Champorado",
+      "name": "Champorado – Schokoladenreisbrei",
+      "ingredients": "Klebreis, Kakao, Zucker, Milch",
+      "preparation": "Reis in Wasser weich köcheln, Kakao und Zucker einrühren und mit Milch servieren."
+    },
+    "379": {
+      "source": "PK:Aloo keema",
+      "name": "Aloo keema",
+      "ingredients": "Rinderhackfleisch, Kartoffeln, Zwiebel, Tomaten, Kreuzkümmel",
+      "preparation": "Hackfleisch bis 71 °C garen, Kartoffeln, Tomaten und Gewürze hinzufügen und köcheln, bis die Kartoffeln weich sind."
+    },
+    "380": {
+      "source": "PK:Chicken karahi",
+      "name": "Chicken karahi",
+      "ingredients": "Hähnchen, Tomaten, Ingwer, Knoblauch, Chili",
+      "preparation": "Hähnchen mit Gewürzzutaten und Tomaten garen, bis die Sauce eindickt und das Fleisch 74 °C erreicht."
+    },
+    "381": {
+      "source": "PK:Chana chaat",
+      "name": "Chana chaat – Kichererbsensalat",
+      "ingredients": "gekochte Kichererbsen, Kartoffel, Zwiebel, Tomaten, Zitrone",
+      "preparation": "Kartoffel kochen und zügig abkühlen lassen, mit gekochten Kichererbsen und gewaschenem Gemüse vermengen und mit Zitrone würzen."
+    },
+    "382": {
+      "source": "PK:Kheer",
+      "name": "Kheer – indischer Milchreis",
+      "ingredients": "Reis, Milch, Kardamom, Zucker",
+      "preparation": "Reis in Milch cremig und weich köcheln, Zucker und Kardamom hinzufügen; bei Aufbewahrung zügig kühlen."
+    },
+    "383": {
+      "source": "AR:Locro",
+      "name": "Locro",
+      "ingredients": "Hominy-Mais, gekochte Bohnen, Kürbis, Rindfleisch, Zwiebel",
+      "preparation": "Vorbereiteten Hominy-Mais und Rindfleisch weich köcheln, Bohnen und Kürbis hinzufügen und dicklich garen."
+    },
+    "384": {
+      "source": "AR:Empanadas de carne",
+      "name": "Empanadas mit Fleisch",
+      "ingredients": "Teig, Rinderhackfleisch, Zwiebel, Paprikapulver",
+      "preparation": "Hackfleisch mit Zwiebel bis 71 °C garen, Teigkreise füllen, verschließen und backen, bis der Teig vollständig gar ist."
+    },
+    "385": {
+      "source": "AR:Provoleta",
+      "name": "Provoleta",
+      "ingredients": "Provolone, Oregano, Öl",
+      "preparation": "Dicke Käsescheiben in einer kleinen hitzebeständigen Pfanne grillen, bis sie blubbern, und mit Oregano bestreuen."
+    },
+    "386": {
+      "source": "AR:Alfajores de maicena",
+      "name": "Alfajores de maicena – gefüllte Kekse",
+      "ingredients": "Maisstärke, Mehl, Butter, Eigelb, Dulce de leche",
+      "preparation": "Keksteig zubereiten, Kreise ausstechen, gar backen und abkühlen lassen, je zwei Kekse mit Dulce de leche zusammensetzen."
+    },
+    "387": {
+      "source": "PE:Lomo saltado",
+      "name": "Lomo saltado",
+      "ingredients": "Rindfleischstreifen, Zwiebel, Tomaten, Sojasauce, Kartoffeln",
+      "preparation": "Rindfleisch und Gemüse unter Rühren sicher gar braten, mit Sojasauce würzen und mit gegarten Kartoffelstreifen servieren."
+    },
+    "388": {
+      "source": "PE:Ají de gallina",
+      "name": "Ají de gallina",
+      "ingredients": "Hähnchen, Brot, Milch, gelbe Chilischoten, Walnüsse",
+      "preparation": "Hähnchen bis 74 °C garen, zerkleinern und in einer pürierten Sauce aus Brot, Milch, Chili und Walnüssen köcheln lassen."
+    },
+    "389": {
+      "source": "PE:Arroz chaufa",
+      "name": "Arroz chaufa",
+      "ingredients": "gekochter Reis, Ei, Frühlingszwiebel, Sojasauce, gegartes Hähnchen",
+      "preparation": "Ei garen, frisch gekochten oder sicher gekühlten Reis und Hähnchen hinzufügen und mit Sauce unter Rühren sehr heiß braten."
+    },
+    "390": {
+      "source": "PE:Chupe de camarones",
+      "name": "Chupe de camarones – Garnelensuppe",
+      "ingredients": "Garnelen, Kartoffeln, Mais, Milch, Zwiebel, Brühe",
+      "preparation": "Gemüse weich köcheln, Milch und Garnelen hinzufügen und garen, bis die Garnelen undurchsichtig und vollständig durchgegart sind."
+    },
+    "391": {
+      "source": "CO:Ajiaco",
+      "name": "Ajiaco",
+      "ingredients": "Hähnchen, Kartoffeln, Mais, Guascas, Brühe",
+      "preparation": "Hähnchen und Gemüse mit Kräutern köcheln, bis die Kartoffeln weich sind und das Hähnchen 74 °C erreicht."
+    },
+    "392": {
+      "source": "CO:Patacones",
+      "name": "Patacones – frittierte Kochbananen",
+      "ingredients": "grüne Kochbananen, Öl, Salz",
+      "preparation": "Geschälte Kochbananenstücke weich frittieren, flach drücken und erneut frittieren, bis sie knusprig und vollständig gar sind."
+    },
+    "393": {
+      "source": "CO:Changua",
+      "name": "Changua – kolumbianische Milchsuppe",
+      "ingredients": "Milch, Wasser, Eier, Frühlingszwiebeln, Koriander",
+      "preparation": "Milch und Wasser mit Frühlingszwiebeln köcheln, Eier hinzufügen und garen, bis Eiweiß und Eigelb fest sind; mit Koriander abschmecken."
+    },
+    "394": {
+      "source": "CO:Arroz con coco",
+      "name": "Arroz con coco – Kokosreis",
+      "ingredients": "Reis, Kokosmilch, Wasser, Salz",
+      "preparation": "Kokosmilch sanft einkochen, Reis, Wasser und Salz hinzufügen und weich garen."
+    },
+    "395": {
+      "source": "DK:Frikadeller",
+      "name": "Frikadeller – dänische Frikadellen",
+      "ingredients": "Schweinehackfleisch, Zwiebel, Ei, Mehl",
+      "preparation": "Zutaten vermengen, Frikadellen formen und bis 71 °C Kerntemperatur braten."
+    },
+    "396": {
+      "source": "DK:Rødgrød",
+      "name": "Rødgrød – rote Grütze",
+      "ingredients": "rote Beeren, Zucker, Kartoffelstärke",
+      "preparation": "Beeren mit Zucker köcheln, angerührte Stärke hinzufügen und bis zum Eindicken erhitzen."
+    },
+    "397": {
+      "source": "DK:Æbleskiver",
+      "name": "Æbleskiver – dänische Pfannkuchenbällchen",
+      "ingredients": "Mehl, Eier, Buttermilch, Backpulver",
+      "preparation": "Teig verquirlen und in einer Pfanne mit runden Mulden unter Wenden vollständig gar backen."
+    },
+    "398": {
+      "source": "DK:Brændende kærlighed",
+      "name": "Brændende kærlighed – Kartoffelpüree mit Speck",
+      "ingredients": "Kartoffeln, Milch, Butter, Speck, Zwiebel",
+      "preparation": "Gekochte Kartoffeln mit Milch und Butter zerstampfen; mit vollständig gegartem Speck und Zwiebeln garnieren."
+    },
+    "399": {
+      "source": "BE:Waterzooi",
+      "name": "Waterzooi – belgische Hühnersuppe",
+      "ingredients": "Hähnchen, Lauch, Karotte, Sahne, Brühe",
+      "preparation": "Hähnchen und Gemüse in Brühe köcheln, bis das Fleisch 74 °C erreicht; Sahne hinzufügen."
     }
   }
 };
