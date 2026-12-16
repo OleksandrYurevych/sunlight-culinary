@@ -988,5 +988,335 @@ window.SUNLIGHT_HONEY_LOCALES = {
         "Neexistuje univerzální pevný počet. Med lze dělit podle převažujícího květového původu, původu z nektaru či medovice, oblasti a způsobu zpracování nebo konzistence. Používají se stovky květových a regionálních označení. Jeden med může patřit do více kategorií současně."
       ]
     }
+  },
+  "sk": {
+    "ui": [
+      "Med",
+      "Spoznajte druhy medu, včely, konzistenciu a bezpečnú konzumáciu.",
+      "Nedávajte med deťom mladším ako 12 mesiacov. Med obsahuje voľné cukry: konzumujte ho s mierou.",
+      "Všetko",
+      "Druhy",
+      "Konzistencia",
+      "Výživa a kvalita",
+      "Včely",
+      "Stiahnuť obrázok",
+      "Zdieľať",
+      "Kopírovať",
+      "Skopírované",
+      "Akciu sa nepodarilo dokončiť",
+      "Zdroje",
+      "Články v angličtine — preklad prebieha.",
+      "← Domáce zaváraniny"
+    ],
+    "articles": {
+      "acacia": [
+        "Agátový med",
+        "Zvyčajne pochádza z agáta bieleho (Robinia pseudoacacia), nie z pravých akácií. Je svetlý a jemný, vďaka zloženiu cukrov často zostáva dlhšie tekutý. Hodí sa do čaju, zálievok a jemných dezertov."
+      ],
+      "linden": [
+        "Lipový med",
+        "Včely navštevujú voňavé kvety líp (Tilia). Med môže mať svetložltú až jantárovú farbu s charakteristickou bylinnou vôňou. Chuť závisí od regiónu a ročného obdobia. Hodí sa k nápojom a čerstvým syrom."
+      ],
+      "buckwheat": [
+        "Pohánkový med",
+        "Pochádza z kvetov pohánky (Fagopyrum esculentum). Zvyčajne je tmavý, s výraznou sladovou alebo zemitou chuťou. Hodí sa do perníkov, marinád a celozrnných pekárenských výrobkov. Samotná farba nedokazuje čistotu."
+      ],
+      "sunflower": [
+        "Slnečnicový med",
+        "Včely zbierajú nektár slnečnice (Helianthus annuus). Čerstvý býva zlatožltý a môže pomerne rýchlo kryštalizovať na svetlú, pevnú hmotu. Ide o normálnu fyzikálnu zmenu, nie dôkaz falšovania. Natrite ho na chlieb alebo pridajte do kaše."
+      ],
+      "rapeseed": [
+        "Repkový med",
+        "Pochádza z kvetov repky (Brassica napus). Zvyčajne je svetlý a jemný, pre pomer cukrov často rýchlo kryštalizuje. Jemnozrnný repkový med je obzvlášť vhodný na natieranie."
+      ],
+      "clover": [
+        "Ďatelinový med",
+        "Druhy ďateliny (Trifolium) poskytujú nektár s prevažne jemnou kvetinovou chuťou. Farba a rýchlosť kryštalizácie závisia od zmesi navštívených rastlín. Univerzálny med na každodenné použitie do jogurtu aj na pečenie."
+      ],
+      "lavender": [
+        "Levanduľový med",
+        "Pochádza prevažne z nektáru levandule (Lavandula). Často je aromatický, s kvetinovými a niekedy bylinnými tónmi. Odlišuje sa od medu s pridanou levanduľovou arómou. Podávajte s ovocím alebo mäkkými syrmi."
+      ],
+      "chestnut": [
+        "Gaštanový med",
+        "Med z gaštana jedlého (Castanea sativa) má často tmavojantárovú farbu a výraznú, niekedy horkastú chuť. Dobre sa hodí k vyzretým syrom. Gaštan jedlý nie je tá istá rastlina ako pagaštan konský."
+      ],
+      "heather": [
+        "Vresový med",
+        "Vres obyčajný (Calluna vulgaris) poskytuje charakteristický aromatický med, ktorý môže mať gélovitú konzistenciu. Táto štruktúra sa líši od bežnej kryštalizácie. Výrazná chuť sa hodí k tmavému chlebu a syru."
+      ],
+      "manuka": [
+        "Med mānuka",
+        "Pochádza z Leptospermum scoparium na Novom Zélande, príbuzná produkcia existuje aj v Austrálii. Obsah metylglyoxalu možno merať; certifikačné systémy sa líšia. Potravinársky med mānuka nenahrádza zdravotnú liečbu ani sterilné zdravotnícke prípravky na rany."
+      ],
+      "wildflower": [
+        "Kvetový med z rôznych rastlín",
+        "Viackvetový med z nektáru viacerých druhov rastlín. Farba, vôňa a konzistencia sa menia podľa krajiny a ročného obdobia. Kvetové označenie vyjadruje prevažujúci pôvod, nie nevyhnutne jedinú rastlinu."
+      ],
+      "honeydew": [
+        "Medovicový med",
+        "Včely zbierajú sladké výlučky rastlín alebo výlučky hmyzu živiaceho sa rastlinami, nielen kvetový nektár. Lesný medovicový med býva tmavý a menej výrazne kvetový. Je to uznávaná kategória medu, nie falšovaný výrobok."
+      ],
+      "crystallization": [
+        "Tekutý, hustý a kryštalizovaný med",
+        "Glukóza v mnohých medoch prirodzene tvorí kryštály. Pomer cukrov, vlhkosť, teplota a kryštalizačné zárodky ovplyvňujú rýchlosť a štruktúru. Tuhý med môže byť pravý. Na zmäkčenie použite šetrný kúpeľ v teplej vode, zabráňte prehriatiu a preniknutiu vody do pohára."
+      ],
+      "cream": [
+        "Pastovaný med",
+        "Riadená jemná kryštalizácia vytvára hladkú, roztierateľnú konzistenciu. Čistý pastovaný med nemusí obsahovať smotanu ani mliečne výrobky. Skontrolujte zloženie, pretože niektoré výrobky obsahujú pridané ovocie alebo arómy."
+      ],
+      "comb": [
+        "Med v pláste",
+        "Med sa predáva v jedlých plástoch z včelieho vosku. Možno ho jesť priamo alebo vytlačiť z buniek; vosk možno žuť a potom vypľuť. Ako každý med sa nesmie podávať deťom mladším ako 12 mesiacov."
+      ],
+      "nutrition": [
+        "Výživová hodnota a možné prínosy",
+        "Med sa skladá prevažne z cukrov a vody s malým množstvom ďalších látok. Dodáva energiu, ale patrí medzi voľné cukry a treba ho konzumovať s mierou. Môže zmierniť kašeľ u osôb starších ako jeden rok; nelieči infekciu ani nenahrádza liečbu."
+      ],
+      "storage": [
+        "Bezpečné skladovanie a kvalita",
+        "Med uchovávajte v čistej, tesne uzavretej nádobe určenej na potraviny, na suchom mieste mimo tepla a priameho slnka. Používajte čistú, suchú lyžicu. Pretrvávajúca pena, kyslý zápach alebo nezvyčajné kvasenie môžu signalizovať nadmernú vlhkosť či kazenie. Domáce skúšky s vodou alebo plameňom nedokážu spoľahlivo určiť pravosť."
+      ],
+      "safety": [
+        "Kto by sa mal medu vyhnúť?",
+        "Nikdy nedávajte med, ani tepelne spracovaný, deťom mladším ako 12 mesiacov pre riziko dojčenského botulizmu. Osoby so známou alergiou na med by sa mu mali vyhýbať. Ľudia s cukrovkou musia zohľadniť obsah sacharidov: med nie je alternatívou bez cukru."
+      ],
+      "bees": [
+        "Ktoré včely vyrábajú med?",
+        "Včela medonosná (Apis mellifera) sa široko chová v poľnohospodárstve. Medzi ázijské medonosné včely patria Apis cerana, A. dorsata a A. florea. Med si ukladajú aj bezžihadlové včely. Robotnice zbierajú a spracúvajú nektár; matka kladie vajíčka a trúdy sú samce. Nie všetky druhy včiel produkujú med vhodný na zber."
+      ],
+      "nectar": [
+        "Od nektáru k medu",
+        "Zberačky prinášajú nektár do úľa. Včely pridávajú enzýmy, odovzdávajú si nektár medzi robotnicami, ukladajú ho do voskových buniek a znižujú jeho vlhkosť odparovaním a vetraním. Zrelý med môžu zaviečkovať voskom. Včelstvo ho využíva ako zásobu energie."
+      ],
+      "pollination": [
+        "Opeľovanie a včelí tanec",
+        "Medonosné včely pri zbere potravy prenášajú peľ medzi kvetmi a podporujú rozmnožovanie mnohých rastlín. Vrtivý tanec môže sprostredkovať smer a vzdialenosť zdroja potravy. Vysádzajte rozmanité miestne kvety, vyhýbajte sa zbytočnému používaniu pesticídov a chráňte biotopy divých včiel aj chované včelstvá."
+      ],
+      "varieties": [
+        "Koľko druhov medu existuje?",
+        "Neexistuje univerzálny pevný počet. Med možno klasifikovať podľa prevažujúceho kvetového pôvodu, pôvodu z nektáru alebo medovice, regiónu a spracovania či konzistencie. Používajú sa stovky kvetových a regionálnych označení. Jeden med môže patriť do viacerých kategórií naraz."
+      ]
+    }
+  },
+  "hu": {
+    "ui": [
+      "Méz",
+      "Ismerje meg a mézfajtákat, a méheket, az állagokat és a biztonságos fogyasztást.",
+      "Ne adjon mézet 12 hónaposnál fiatalabb gyermeknek. A méz szabad cukrokat tartalmaz: mértékkel fogyassza.",
+      "Mind",
+      "Fajták",
+      "Állag",
+      "Tápérték és minőség",
+      "Méhek",
+      "Kép letöltése",
+      "Megosztás",
+      "Másolás",
+      "Másolva",
+      "A művelet nem sikerült",
+      "Források",
+      "Angol nyelvű cikkek — a fordítás folyamatban van.",
+      "← Házi befőzés"
+    ],
+    "articles": {
+      "acacia": [
+        "Akácméz",
+        "Általában a fehér akácról (Robinia pseudoacacia), nem pedig a valódi akáciafajokról származik. Világos és enyhe ízű, cukorösszetétele miatt gyakran tovább marad folyékony. Teához, salátaöntetekhez és könnyű desszertekhez illik."
+      ],
+      "linden": [
+        "Hársméz",
+        "A méhek a hársfák (Tilia) illatos virágait látogatják. A méz színe halványsárgától borostyánszínűig terjedhet, jellegzetes gyógynövényes illattal. Íze tájanként és évszakonként változik. Italokhoz és friss sajtokhoz illik."
+      ],
+      "buckwheat": [
+        "Hajdinaméz",
+        "A hajdina (Fagopyrum esculentum) virágaiból származik. Rendszerint sötét, erőteljes malátás vagy földes ízű. Jól illik mézeskalácshoz, pácokhoz és teljes kiőrlésű süteményekhez. A szín önmagában nem bizonyítja a tisztaságot."
+      ],
+      "sunflower": [
+        "Napraforgóméz",
+        "A méhek a napraforgó (Helianthus annuus) nektárját gyűjtik. Frissen gyakran aranysárga, viszonylag gyorsan világos, szilárd masszává kristályosodhat. Ez természetes fizikai változás, nem a hamisítás bizonyítéka. Kenhető kenyérre vagy keverhető zabkásába."
+      ],
+      "rapeseed": [
+        "Repceméz",
+        "A repce (Brassica napus) virágaiból származik. Többnyire világos és enyhe ízű, cukorarányai miatt gyakran gyorsan kristályosodik. A finom szemcséjű repceméz különösen jól kenhető."
+      ],
+      "clover": [
+        "Lóhereméz",
+        "A lóherefajok (Trifolium) általában enyhe, virágos ízű nektárt adnak. A szín és a kristályosodás sebessége a meglátogatott növények összetételétől függ. Sokoldalú mindennapi méz joghurthoz és sütéshez."
+      ],
+      "lavender": [
+        "Levendulaméz",
+        "Elsősorban a levendula (Lavandula) nektárjából készül. Gyakran illatos, virágos, esetenként gyógynövényes jegyekkel. Különbözik a hozzáadott levendulaaromával ízesített méztől. Gyümölcsökhöz vagy lágy sajtokhoz kínálható."
+      ],
+      "chestnut": [
+        "Gesztenyeméz",
+        "A szelídgesztenye (Castanea sativa) méze gyakran sötét borostyánszínű, gazdag, olykor kesernyés ízű. Jól illik érlelt sajtokhoz. A szelídgesztenye nem azonos a vadgesztenyével."
+      ],
+      "heather": [
+        "Hangaméz",
+        "A csarab (Calluna vulgaris) jellegzetes, illatos mézet ad, amely zselés állagú is lehet. Ez az állag eltér a szokásos kristályosodástól. Határozott íze jól illik barna kenyérhez és sajthoz."
+      ],
+      "manuka": [
+        "Mānukaméz",
+        "Az új-zélandi Leptospermum scoparium növényről származik, rokon termelés Ausztráliában is létezik. A metilglioxál-tartalom mérhető; a tanúsítási rendszerek különböznek. Az élelmiszerként forgalmazott mānukaméz nem helyettesíti az orvosi kezelést vagy a steril, gyógyászati célú sebkezelő termékeket."
+      ],
+      "wildflower": [
+        "Vegyes virágméz",
+        "Több növényfaj nektárjából készülő, többvirágú méz. Színe, illata és állaga a helyi tájtól és az évszaktól függ. A virágra utaló megnevezés az uralkodó eredetet jelzi, nem feltétlenül egyetlen kizárólagos növényt."
+      ],
+      "honeydew": [
+        "Mézharmatméz",
+        "A méhek a virágnektáron kívül cukros növényi váladékokat vagy növényi nedvekkel táplálkozó rovarok ürülékét is gyűjtik. Az erdei mézharmatméz gyakran sötét, kevésbé virágos jellegű. Elismert mézkategória, nem hamis termék."
+      ],
+      "crystallization": [
+        "Folyékony, sűrű és kristályos méz",
+        "A glükóz sok mézben természetes módon kristályokat képez. A cukrok aránya, a nedvesség, a hőmérséklet és a kristályosodási gócok befolyásolják a sebességet és az állagot. A szilárd méz is lehet valódi. Lágyításához használjon kíméletes, langyos vizes fürdőt; kerülje a túlmelegítést és azt, hogy víz kerüljön az üvegbe."
+      ],
+      "cream": [
+        "Krémméz",
+        "Az irányított finom kristályosítás sima, kenhető állagot hoz létre. A tiszta krémméznek nem kell tejszínt vagy tejterméket tartalmaznia. Ellenőrizze az összetevőket, mert egyes termékek hozzáadott gyümölcsöt vagy aromát tartalmaznak."
+      ],
+      "comb": [
+        "Lépes méz",
+        "A mézet ehető méhviaszból álló lépben árusítják. Közvetlenül fogyasztható vagy kipréselhető a sejtekből; a viasz megrágható, majd kiköphető. Mint más mézet, ezt sem szabad 12 hónaposnál fiatalabb csecsemőknek adni."
+      ],
+      "nutrition": [
+        "Tápérték és lehetséges előnyök",
+        "A méz főként cukrokból és vízből áll, kis mennyiségű egyéb vegyülettel. Energiát ad, de a szabad cukrok közé tartozik, ezért mértékkel fogyasztandó. Egyévesnél idősebbeknél enyhítheti a köhögést; fertőzést nem gyógyít, és nem helyettesíti a kezelést."
+      ],
+      "storage": [
+        "Biztonságos tárolás és minőség",
+        "A mézet tiszta, szorosan lezárt, élelmiszer tárolására alkalmas edényben, száraz helyen, hőtől és közvetlen napfénytől távol tartsa. Használjon tiszta, száraz kanalat. A tartós habzás, savanyú szag vagy szokatlan erjedés túlzott nedvességet vagy romlást jelezhet. A házi vizes vagy lángpróbák nem állapítják meg megbízhatóan az eredetiséget."
+      ],
+      "safety": [
+        "Kinek kell kerülnie a mézet?",
+        "A csecsemőbotulizmus veszélye miatt 12 hónaposnál fiatalabb gyermeknek soha ne adjon mézet, még hőkezelt formában sem. Az ismert mézallergiában szenvedők kerüljék. A cukorbetegeknek figyelembe kell venniük szénhidráttartalmát: a méz nem cukormentes alternatíva."
+      ],
+      "bees": [
+        "Mely méhek készítenek mézet?",
+        "A nyugati mézelő méhet (Apis mellifera) széles körben tartják a mezőgazdaságban. Az ázsiai mézelő méhek közé tartozik az Apis cerana, A. dorsata és A. florea. A fullánktalan méhek is tárolnak mézet. A dolgozók gyűjtik és feldolgozzák a nektárt; a királynő petéket rak, a herék hímek. Nem minden méhfaj termel begyűjthető mézet."
+      ],
+      "nectar": [
+        "A nektártól a mézig",
+        "A gyűjtőméhek a nektárt a kaptárba viszik. A méhek enzimeket adnak hozzá, továbbadják a dolgozók között, viaszsejtekbe helyezik, majd párologtatással és szellőztetéssel csökkentik nedvességtartalmát. Az érett mézet viasszal lezárhatják. A méhcsalád energiatartalékként használja."
+      ],
+      "pollination": [
+        "Beporzás és méhtánc",
+        "A mézelő méhek táplálékgyűjtés közben virágport visznek át a virágok között, segítve sok növény szaporodását. A riszáló tánc információt közvetíthet a táplálék irányáról és távolságáról. Ültessen változatos helyi virágokat, kerülje a szükségtelen növényvédőszer-használatot, és védje a vadméhek élőhelyeit, valamint a tartott méhcsaládokat."
+      ],
+      "varieties": [
+        "Hányféle méz létezik?",
+        "Nincs egyetlen rögzített, egyetemes szám. A méz osztályozható az uralkodó virágeredet, a nektár- vagy mézharmateredet, a földrajzi régió és a feldolgozás vagy állag szerint. Több száz virág- és tájjellegű elnevezés használatos. Ugyanaz a méz egyszerre több kategóriába is tartozhat."
+      ]
+    }
+  },
+  "bg": {
+    "ui": [
+      "Мед",
+      "Открийте видовете мед, пчелите, консистенцията и безопасната консумация.",
+      "Не давайте мед на деца под 12 месеца. Медът съдържа свободни захари: консумирайте умерено.",
+      "Всички",
+      "Видове",
+      "Консистенция",
+      "Хранителна стойност и качество",
+      "Пчели",
+      "Изтегли изображението",
+      "Сподели",
+      "Копирай",
+      "Копирано",
+      "Действието не можа да бъде завършено",
+      "Източници",
+      "Статии на английски — преводът е в процес.",
+      "← Домашни консерви"
+    ],
+    "articles": {
+      "acacia": [
+        "Акациев мед",
+        "Обикновено се получава от бялата акация (Robinia pseudoacacia), а не от същинските акации. Светъл и деликатен, често остава течен по-дълго заради състава на захарите. Подходящ е за чай, салатни сосове и леки десерти."
+      ],
+      "linden": [
+        "Липов мед",
+        "Пчелите посещават ароматните цветове на липата (Tilia). Медът може да бъде от светложълт до кехлибарен, с характерен билков аромат. Вкусът зависи от региона и сезона. Подходящ е за напитки и пресни сирена."
+      ],
+      "buckwheat": [
+        "Мед от елда",
+        "Получава се от цветовете на елдата (Fagopyrum esculentum). Обикновено е тъмен, с наситен малцов или землист вкус. Подходящ е за меденки, маринати и пълнозърнести печива. Самият цвят не доказва чистотата."
+      ],
+      "sunflower": [
+        "Слънчогледов мед",
+        "Пчелите събират нектар от слънчогледа (Helianthus annuus). Пресният мед често е златист и може сравнително бързо да кристализира в светла, твърда маса. Това е нормална физична промяна, а не доказателство за фалшифициране. Намазвайте върху хляб или добавяйте към каша."
+      ],
+      "rapeseed": [
+        "Рапичен мед",
+        "Получава се от цветовете на рапицата (Brassica napus). Обикновено е светъл и мек на вкус, често кристализира бързо заради съотношението на захарите. Финозърнестият рапичен мед е особено удобен за намазване."
+      ],
+      "clover": [
+        "Мед от детелина",
+        "Видовете детелина (Trifolium) осигуряват нектар с обикновено мек цветен вкус. Цветът и скоростта на кристализация зависят от съчетанието на посетените растения. Универсален мед за кисело мляко и печива."
+      ],
+      "lavender": [
+        "Лавандулов мед",
+        "Получава се предимно от нектара на лавандулата (Lavandula). Често е ароматен, с цветни и понякога билкови нотки. Различава се от меда с добавен аромат на лавандула. Поднасяйте с плодове или меки сирена."
+      ],
+      "chestnut": [
+        "Кестенов мед",
+        "Медът от ядлив кестен (Castanea sativa) често има тъмнокехлибарен цвят и наситен, понякога горчив вкус. Съчетава се със зрели сирена. Ядливият кестен не е същото растение като конския кестен."
+      ],
+      "heather": [
+        "Мед от калуна",
+        "Обикновената калуна (Calluna vulgaris) дава характерен ароматен мед, който може да има желеобразна консистенция. Тази структура се различава от обичайната кристализация. Наситеният вкус е подходящ за тъмен хляб и сирене."
+      ],
+      "manuka": [
+        "Мед от манука",
+        "Получава се от Leptospermum scoparium в Нова Зеландия; сродно производство има в Австралия. Съдържанието на метилглиоксал може да се измерва, а системите за сертифициране се различават. Хранителният мед от манука не заменя медицинското лечение или стерилните медицински продукти за рани."
+      ],
+      "wildflower": [
+        "Многоцветен мед",
+        "Полифлорен мед от нектар на няколко растителни вида. Цветът, ароматът и консистенцията му варират според местността и сезона. Цветното наименование показва преобладаващия произход, а не непременно единствено растение."
+      ],
+      "honeydew": [
+        "Манов мед",
+        "Освен цветен нектар пчелите събират сладки растителни секрети или отделяния от насекоми, хранещи се с растения. Горският манов мед често е тъмен и с по-слабо изразен цветен аромат. Това е призната категория мед, а не фалшификат."
+      ],
+      "crystallization": [
+        "Течен, гъст и кристализирал мед",
+        "Глюкозата естествено образува кристали в много видове мед. Съотношението на захарите, влажността, температурата и центровете на кристализация влияят на скоростта и структурата. Твърдият мед може да е истински. За омекотяване използвайте внимателно затопляне на водна баня, без прегряване и попадане на вода в буркана."
+      ],
+      "cream": [
+        "Крем мед",
+        "Контролираната фина кристализация създава гладка консистенция за намазване. Чистият крем мед не е необходимо да съдържа сметана или млечни продукти. Проверявайте съставките, тъй като някои продукти съдържат добавени плодове или аромати."
+      ],
+      "comb": [
+        "Мед в пчелна пита",
+        "Медът се продава в ядливи пити от пчелен восък. Може да се консумира директно или да се изстиска от килийките; восъкът може да се сдъвче и изплюе. Както всеки друг мед, не бива да се дава на деца под 12 месеца."
+      ],
+      "nutrition": [
+        "Хранителна стойност и възможни ползи",
+        "Медът се състои предимно от захари и вода, с малки количества други съединения. Дава енергия, но спада към свободните захари и трябва да се консумира умерено. Може да облекчи кашлицата при хора над една година; не лекува инфекции и не замества лечението."
+      ],
+      "storage": [
+        "Безопасно съхранение и качество",
+        "Съхранявайте меда в чист, плътно затворен съд за храни, на сухо място, далеч от топлина и пряка слънчева светлина. Използвайте чиста и суха лъжица. Трайната пяна, киселият мирис или необичайната ферментация могат да показват прекомерна влажност или разваляне. Домашните тестове с вода или пламък не установяват надеждно автентичността."
+      ],
+      "safety": [
+        "Кой трябва да избягва меда?",
+        "Никога не давайте мед, включително термично обработен, на деца под 12 месеца поради риск от детски ботулизъм. Хората с известна алергия към мед трябва да го избягват. Хората с диабет трябва да отчитат съдържанието на въглехидрати: медът не е алтернатива без захар."
+      ],
+      "bees": [
+        "Кои пчели произвеждат мед?",
+        "Западната медоносна пчела (Apis mellifera) се отглежда широко в земеделието. Сред азиатските медоносни пчели са Apis cerana, A. dorsata и A. florea. Безжилните пчели също съхраняват мед. Работничките събират и преработват нектара; майката снася яйца, а търтеите са мъжки. Не всички видове пчели произвеждат мед, подходящ за добив."
+      ],
+      "nectar": [
+        "От нектара до меда",
+        "Пчелите събирачки пренасят нектара в кошера. Пчелите добавят ензими, предават нектара между работничките, поставят го във восъчни килийки и намаляват влажността чрез изпаряване и вентилация. Зрелият мед може да бъде запечатан с восък. Пчелното семейство го използва като енергиен запас."
+      ],
+      "pollination": [
+        "Опрашване и танцът на пчелите",
+        "Медоносните пчели пренасят прашец между цветовете, докато събират храна, и подпомагат размножаването на много растения. Танцът с поклащане може да предава информация за посоката и разстоянието до храната. Засаждайте разнообразни местни цветя, избягвайте ненужната употреба на пестициди и пазете местообитанията на дивите пчели, както и отглежданите семейства."
+      ],
+      "varieties": [
+        "Колко вида мед съществуват?",
+        "Няма универсален фиксиран брой. Медът може да се класифицира по преобладаващ цветен произход, произход от нектар или мана, регион и обработка или консистенция. Използват се стотици цветни и регионални наименования. Един мед може да принадлежи към няколко категории едновременно."
+      ]
+    }
   }
 };
