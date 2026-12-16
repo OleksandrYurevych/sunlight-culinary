@@ -3298,5 +3298,225 @@ window.SUNLIGHT_HONEY_LOCALES = {
         "世界共通の固定された数はありません。主な花の由来、花蜜または甘露の由来、地域、加工方法や質感で分類できます。数百もの花や地域に基づく名称が使われ、一つの蜂蜜が複数の分類に同時に属することもあります。"
       ]
     }
+  },
+  "ko": {
+    "ui": [
+      "꿀",
+      "꿀의 종류, 벌, 질감과 안전한 섭취 방법을 알아보세요.",
+      "생후 12개월 미만의 영아에게 꿀을 주지 마세요. 꿀에는 유리당이 들어 있으므로 적당히 섭취하세요.",
+      "전체",
+      "종류",
+      "질감",
+      "영양과 품질",
+      "벌",
+      "이미지 다운로드",
+      "공유",
+      "복사",
+      "복사되었습니다",
+      "작업을 완료하지 못했습니다",
+      "출처",
+      "영어 기사 — 번역 진행 중.",
+      "← 가정식 저장 식품"
+    ],
+    "articles": {
+      "acacia": [
+        "아카시아꿀",
+        "일반적으로 진짜 아카시아속 나무가 아니라 아까시나무(Robinia pseudoacacia)에서 얻습니다. 색이 밝고 맛이 부드러우며 당의 구성 때문에 비교적 오래 액체 상태를 유지하는 경우가 많습니다. 차, 샐러드 드레싱, 가벼운 디저트에 잘 어울립니다."
+      ],
+      "linden": [
+        "피나무꿀",
+        "벌은 피나무속(Tilia)의 향기로운 꽃을 찾아갑니다. 꿀의 색은 연한 노란색부터 호박색까지 다양하며 특유의 허브 향이 납니다. 맛은 지역과 계절에 따라 달라집니다. 음료나 신선한 치즈와 함께 즐기기 좋습니다."
+      ],
+      "buckwheat": [
+        "메밀꿀",
+        "메밀(Fagopyrum esculentum) 꽃에서 얻습니다. 대체로 색이 짙고 맥아나 흙을 연상시키는 강한 풍미가 있습니다. 진저브레드, 마리네이드, 통곡물 제과에 잘 어울립니다. 색만으로 순수한 꿀인지 판단할 수 없습니다."
+      ],
+      "sunflower": [
+        "해바라기꿀",
+        "벌은 해바라기(Helianthus annuus)의 꽃꿀을 모읍니다. 신선할 때는 흔히 황금빛이며 비교적 빠르게 결정화되어 밝은 색의 단단한 덩어리가 될 수 있습니다. 정상적인 물리적 변화이지 혼입의 증거가 아닙니다. 빵에 바르거나 죽에 섞어 먹습니다."
+      ],
+      "rapeseed": [
+        "유채꿀",
+        "유채(Brassica napus) 꽃에서 얻습니다. 대체로 색이 밝고 맛이 순하며 당의 비율 때문에 빠르게 결정화되는 경우가 많습니다. 미세한 결정의 유채꿀은 특히 빵에 바르기 좋습니다."
+      ],
+      "clover": [
+        "클로버꿀",
+        "클로버속(Trifolium)의 꽃꿀은 일반적으로 부드러운 꽃 향미를 냅니다. 색과 결정화 속도는 벌이 방문한 식물의 조합에 따라 달라집니다. 요구르트와 제과에 두루 활용할 수 있는 일상적인 꿀입니다."
+      ],
+      "lavender": [
+        "라벤더꿀",
+        "주로 라벤더속(Lavandula)의 꽃꿀에서 얻습니다. 향이 풍부하고 꽃 향이나 때로는 허브 향이 납니다. 라벤더 향료를 첨가한 꿀과는 다릅니다. 과일이나 부드러운 치즈와 함께 드세요."
+      ],
+      "chestnut": [
+        "밤꿀",
+        "유럽밤나무(Castanea sativa)의 꿀은 흔히 짙은 호박색을 띠며 진하고 때로는 쌉싸름한 맛이 납니다. 숙성 치즈와 잘 어울립니다. 식용 밤나무는 마로니에와 다른 식물입니다."
+      ],
+      "heather": [
+        "헤더꿀",
+        "헤더(Calluna vulgaris)는 젤과 같은 질감을 띨 수 있는 독특한 향의 꿀을 만듭니다. 이 질감은 일반적인 결정화와 다릅니다. 특유의 진한 맛은 어두운 색의 빵과 치즈에 잘 어울립니다."
+      ],
+      "manuka": [
+        "마누카꿀",
+        "뉴질랜드의 Leptospermum scoparium에서 얻으며 호주에도 관련 생산이 있습니다. 메틸글리옥살 함량을 측정할 수 있고 인증 체계는 서로 다릅니다. 식용 마누카꿀은 의료적 치료나 상처에 사용하는 멸균 의료 제품을 대신하지 못합니다."
+      ],
+      "wildflower": [
+        "야생화꿀",
+        "여러 식물종의 꽃꿀에서 만들어진 다화꿀입니다. 색, 향, 질감은 지역 환경과 계절에 따라 달라집니다. 꽃 이름은 주된 원료를 나타낼 뿐 반드시 한 식물에서만 얻었다는 뜻은 아닙니다."
+      ],
+      "honeydew": [
+        "감로꿀",
+        "벌은 꽃꿀뿐만 아니라 식물의 당분이 있는 분비물이나 식물을 먹는 곤충의 배설물도 모읍니다. 숲에서 생산된 감로꿀은 대체로 색이 짙고 꽃 향이 약합니다. 이는 인정되는 꿀의 한 종류이지 가짜 제품이 아닙니다."
+      ],
+      "crystallization": [
+        "액상꿀, 걸쭉한 꿀과 결정화된 꿀",
+        "많은 꿀에서 포도당은 자연적으로 결정을 형성합니다. 당의 비율, 수분, 온도와 결정핵이 결정화 속도와 질감에 영향을 줍니다. 굳은 꿀도 진짜일 수 있습니다. 부드럽게 하려면 미지근한 물에 중탕하고 과열이나 용기 안으로 물이 들어가는 것을 피하세요."
+      ],
+      "cream": [
+        "크림꿀",
+        "미세한 결정화를 제어해 매끄럽고 바르기 쉬운 질감을 만듭니다. 순수한 크림꿀에 크림이나 유제품이 반드시 들어가는 것은 아닙니다. 일부 제품에는 과일이나 향료가 첨가되므로 원재료 표시를 확인하세요."
+      ],
+      "comb": [
+        "벌집꿀",
+        "식용 밀랍 벌집에 들어 있는 상태로 판매되는 꿀입니다. 그대로 먹거나 벌집의 방에서 짜낼 수 있으며 밀랍은 씹은 뒤 뱉어도 됩니다. 다른 꿀과 마찬가지로 생후 12개월 미만의 영아에게 주어서는 안 됩니다."
+      ],
+      "nutrition": [
+        "영양가와 잠재적 이점",
+        "꿀은 주로 당과 물로 이루어져 있고 다른 화합물도 소량 포함합니다. 에너지를 공급하지만 유리당에 해당하므로 적당히 섭취해야 합니다. 한 살이 넘은 사람의 기침을 완화하는 데 도움이 될 수 있으나 감염을 치료하거나 치료를 대체하지는 않습니다."
+      ],
+      "storage": [
+        "안전한 보관과 품질",
+        "깨끗하고 밀폐되는 식품용 용기에 꿀을 넣어 건조한 곳에서 열과 직사광선을 피해 보관하세요. 깨끗하고 마른 숟가락을 사용합니다. 지속적인 거품, 신 냄새 또는 비정상적인 발효는 과도한 수분이나 변질의 신호일 수 있습니다. 물이나 불을 이용한 가정 실험으로 진위를 확실하게 판단할 수 없습니다."
+      ],
+      "safety": [
+        "누가 꿀을 피해야 할까요?",
+        "영아 보툴리누스증 위험 때문에 가열한 꿀이라도 생후 12개월 미만의 영아에게 절대 주지 마세요. 꿀 알레르기가 있는 사람은 피해야 합니다. 당뇨병을 관리하는 사람은 탄수화물 함량을 고려해야 하며, 꿀은 무설탕 대체품이 아닙니다."
+      ],
+      "bees": [
+        "어떤 벌이 꿀을 만들까요?",
+        "서양꿀벌(Apis mellifera)은 농업에서 널리 사육됩니다. 아시아 꿀벌에는 Apis cerana, A. dorsata, A. florea 등이 있습니다. 침 없는 벌도 꿀을 저장합니다. 일벌은 꽃꿀을 모아 가공하고 여왕벌은 알을 낳으며 수벌은 수컷입니다. 모든 벌이 채취할 수 있는 꿀을 생산하는 것은 아닙니다."
+      ],
+      "nectar": [
+        "꽃꿀에서 벌꿀로",
+        "채집벌은 꽃꿀을 벌집으로 운반합니다. 벌은 효소를 더하고 일벌 사이에서 꽃꿀을 전달하며 밀랍으로 된 방에 넣은 뒤 증발과 환기로 수분을 줄입니다. 충분히 숙성된 꿀은 밀랍으로 밀봉될 수 있습니다. 벌 군체는 이를 에너지 비축분으로 사용합니다."
+      ],
+      "pollination": [
+        "수분과 벌의 춤",
+        "꿀벌은 먹이를 찾으면서 꽃 사이로 꽃가루를 옮겨 많은 식물의 번식을 돕습니다. 꼬리춤은 먹이의 방향과 거리에 관한 정보를 전달할 수 있습니다. 다양한 토종 꽃을 심고 불필요한 농약 사용을 피하며 야생 벌의 서식지와 사육 군체를 함께 보호하세요."
+      ],
+      "varieties": [
+        "꿀은 몇 종류일까요?",
+        "전 세계적으로 정해진 수는 없습니다. 주된 꽃의 출처, 꽃꿀 또는 감로의 출처, 지리적 지역, 가공 방식이나 질감으로 분류할 수 있습니다. 수백 가지의 꽃과 지역에 따른 이름이 사용됩니다. 하나의 꿀이 여러 분류에 동시에 해당할 수도 있습니다."
+      ]
+    }
+  },
+  "vi": {
+    "ui": [
+      "Mật ong",
+      "Khám phá các loại mật ong, loài ong, kết cấu và cách sử dụng an toàn.",
+      "Không cho trẻ dưới 12 tháng tuổi dùng mật ong. Mật ong chứa đường tự do: hãy dùng điều độ.",
+      "Tất cả",
+      "Các loại",
+      "Kết cấu",
+      "Dinh dưỡng và chất lượng",
+      "Ong",
+      "Tải ảnh xuống",
+      "Chia sẻ",
+      "Sao chép",
+      "Đã sao chép",
+      "Không thể hoàn thành thao tác",
+      "Nguồn",
+      "Bài viết bằng tiếng Anh — đang dịch.",
+      "← Thực phẩm bảo quản tại nhà"
+    ],
+    "articles": {
+      "acacia": [
+        "Mật ong hoa keo",
+        "Thường được tạo ra từ cây keo giả (Robinia pseudoacacia), thay vì các loài keo thuộc chi Acacia thực sự. Màu nhạt, vị thanh nhẹ và thường giữ trạng thái lỏng lâu hơn nhờ thành phần đường. Phù hợp với trà, nước xốt salad và món tráng miệng nhẹ."
+      ],
+      "linden": [
+        "Mật ong hoa đoạn",
+        "Ong ghé thăm những bông hoa thơm của cây đoạn (Tilia). Mật có thể có màu từ vàng nhạt đến hổ phách, với hương thảo mộc đặc trưng. Hương vị thay đổi theo vùng và mùa. Thích hợp dùng với đồ uống và phô mai tươi."
+      ],
+      "buckwheat": [
+        "Mật ong hoa kiều mạch",
+        "Được lấy từ hoa kiều mạch (Fagopyrum esculentum). Thường có màu sẫm, vị đậm gợi nhớ mạch nha hoặc đất. Phù hợp với bánh gừng, nước ướp và bánh nướng từ ngũ cốc nguyên hạt. Chỉ riêng màu sắc không chứng minh được độ tinh khiết."
+      ],
+      "sunflower": [
+        "Mật ong hoa hướng dương",
+        "Ong thu mật hoa hướng dương (Helianthus annuus). Khi mới thu hoạch, mật thường có màu vàng óng và có thể kết tinh khá nhanh thành khối rắn màu nhạt. Đây là biến đổi vật lý bình thường, không phải bằng chứng pha trộn. Có thể phết lên bánh mì hoặc trộn vào cháo."
+      ],
+      "rapeseed": [
+        "Mật ong hoa cải dầu",
+        "Được lấy từ hoa cải dầu (Brassica napus). Thường có màu sáng, vị dịu và kết tinh nhanh do tỷ lệ các loại đường. Mật ong cải dầu có tinh thể mịn đặc biệt thích hợp để phết."
+      ],
+      "clover": [
+        "Mật ong hoa cỏ ba lá",
+        "Các loài cỏ ba lá (Trifolium) cung cấp mật hoa thường có vị hoa dịu nhẹ. Màu sắc và tốc độ kết tinh phụ thuộc vào hỗn hợp thực vật mà ong ghé thăm. Là loại mật đa dụng hằng ngày cho sữa chua và các món bánh nướng."
+      ],
+      "lavender": [
+        "Mật ong hoa oải hương",
+        "Chủ yếu có nguồn gốc từ mật hoa oải hương (Lavandula). Thường thơm, mang hương hoa và đôi khi có nốt hương thảo mộc. Khác với mật ong được thêm hương liệu oải hương. Dùng cùng trái cây hoặc phô mai mềm."
+      ],
+      "chestnut": [
+        "Mật ong hoa dẻ",
+        "Mật từ cây dẻ ăn được (Castanea sativa) thường có màu hổ phách sẫm, vị đậm và đôi khi hơi đắng. Hợp với phô mai ủ chín. Cây dẻ ăn được không phải là cây dẻ ngựa."
+      ],
+      "heather": [
+        "Mật ong hoa thạch nam",
+        "Thạch nam (Calluna vulgaris) tạo ra loại mật thơm đặc trưng có thể có kết cấu giống gel. Kết cấu này khác với sự kết tinh thông thường. Vị đậm đặc trưng phù hợp với bánh mì sẫm màu và phô mai."
+      ],
+      "manuka": [
+        "Mật ong mānuka",
+        "Có nguồn gốc từ Leptospermum scoparium ở New Zealand; Australia cũng có hoạt động sản xuất liên quan. Có thể đo hàm lượng methylglyoxal; các hệ thống chứng nhận khác nhau. Mật ong mānuka dùng làm thực phẩm không thay thế điều trị y tế hoặc sản phẩm y tế vô trùng dùng cho vết thương."
+      ],
+      "wildflower": [
+        "Mật ong hoa dại",
+        "Loại mật đa hoa được tạo từ mật hoa của nhiều loài thực vật. Màu sắc, hương thơm và kết cấu thay đổi theo cảnh quan địa phương và mùa. Tên gọi theo hoa chỉ nguồn chủ yếu, không nhất thiết là một loài thực vật duy nhất."
+      ],
+      "honeydew": [
+        "Mật ong dịch ngọt",
+        "Ngoài mật hoa, ong thu cả dịch tiết có đường của thực vật hoặc chất bài tiết của côn trùng ăn thực vật. Mật ong dịch ngọt từ rừng thường sẫm màu và ít hương hoa rõ rệt hơn. Đây là một nhóm mật ong được công nhận, không phải sản phẩm giả."
+      ],
+      "crystallization": [
+        "Mật ong lỏng, đặc và kết tinh",
+        "Glucose tự nhiên tạo tinh thể trong nhiều loại mật ong. Tỷ lệ đường, độ ẩm, nhiệt độ và mầm kết tinh ảnh hưởng đến tốc độ và kết cấu. Mật đông cứng vẫn có thể là mật thật. Để làm mềm, ngâm lọ trong nước ấm nhẹ, tránh quá nhiệt và tránh để nước lọt vào lọ."
+      ],
+      "cream": [
+        "Mật ong dạng kem",
+        "Quá trình kiểm soát sự kết tinh mịn tạo kết cấu mượt và dễ phết. Mật ong dạng kem nguyên chất không nhất thiết chứa kem sữa hoặc sản phẩm từ sữa. Kiểm tra danh sách thành phần vì một số sản phẩm được bổ sung trái cây hoặc hương liệu."
+      ],
+      "comb": [
+        "Mật ong nguyên tổ",
+        "Mật được bán bên trong bánh tổ bằng sáp ong ăn được. Có thể ăn trực tiếp hoặc ép mật từ các ô tổ; sáp có thể nhai rồi bỏ đi. Giống các loại mật khác, không được cho trẻ dưới 12 tháng tuổi dùng."
+      ],
+      "nutrition": [
+        "Giá trị dinh dưỡng và lợi ích tiềm năng",
+        "Mật ong chủ yếu gồm đường và nước, cùng một lượng nhỏ các hợp chất khác. Mật cung cấp năng lượng nhưng thuộc nhóm đường tự do nên cần dùng điều độ. Có thể làm dịu cơn ho ở người trên một tuổi; không chữa khỏi nhiễm trùng hay thay thế điều trị."
+      ],
+      "storage": [
+        "Bảo quản an toàn và chất lượng",
+        "Giữ mật trong vật chứa sạch, kín và phù hợp với thực phẩm, ở nơi khô ráo, tránh nhiệt và ánh nắng trực tiếp. Dùng thìa sạch, khô. Bọt kéo dài, mùi chua hoặc lên men bất thường có thể là dấu hiệu thừa độ ẩm hoặc hư hỏng. Các thử nghiệm tại nhà bằng nước hoặc lửa không thể xác định đáng tin cậy mật thật hay giả."
+      ],
+      "safety": [
+        "Ai nên tránh dùng mật ong?",
+        "Do nguy cơ ngộ độc botulinum ở trẻ sơ sinh, tuyệt đối không cho trẻ dưới 12 tháng tuổi dùng mật ong, kể cả mật đã nấu chín. Người đã biết mình dị ứng với mật ong nên tránh dùng. Người mắc đái tháo đường cần tính lượng carbohydrate; mật ong không phải chất thay thế không đường."
+      ],
+      "bees": [
+        "Loài ong nào tạo ra mật?",
+        "Ong mật phương Tây (Apis mellifera) được nuôi rộng rãi trong nông nghiệp. Các loài ong mật châu Á gồm Apis cerana, A. dorsata và A. florea. Ong không ngòi đốt cũng dự trữ mật. Ong thợ thu thập và chế biến mật hoa; ong chúa đẻ trứng, còn ong đực là cá thể đực. Không phải mọi loài ong đều tạo mật có thể thu hoạch."
+      ],
+      "nectar": [
+        "Từ mật hoa đến mật ong",
+        "Ong kiếm ăn mang mật hoa về tổ. Ong bổ sung enzyme, chuyền mật hoa giữa các ong thợ, đặt vào các ô sáp rồi giảm độ ẩm bằng bay hơi và thông gió. Mật đã chín có thể được vít nắp bằng sáp. Đàn ong sử dụng mật làm nguồn năng lượng dự trữ."
+      ],
+      "pollination": [
+        "Thụ phấn và điệu nhảy của ong",
+        "Ong mật chuyển phấn hoa giữa các bông hoa khi kiếm ăn, hỗ trợ sinh sản của nhiều loài thực vật. Điệu nhảy lắc mình có thể truyền đạt hướng và khoảng cách đến nguồn thức ăn. Trồng đa dạng hoa bản địa, tránh sử dụng thuốc trừ sâu không cần thiết và bảo vệ môi trường sống của ong hoang dã cũng như đàn ong nuôi."
+      ],
+      "varieties": [
+        "Có bao nhiêu loại mật ong?",
+        "Không có con số cố định chung trên toàn thế giới. Mật ong có thể được phân loại theo nguồn hoa chủ đạo, nguồn mật hoa hoặc dịch ngọt, vùng địa lý, cách chế biến hay kết cấu. Hàng trăm tên gọi theo hoa và vùng miền được sử dụng. Một loại mật có thể thuộc nhiều nhóm cùng lúc."
+      ]
+    }
   }
 };
