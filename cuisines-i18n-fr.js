@@ -1,4 +1,4 @@
-/* Partial translation: 200/1000. Not enabled until complete. */
+/* Partial translation: 300/1000. Not enabled until complete. */
 window.SUNLIGHT_CUISINES_FR={
   "labels": [
     "Cuisines du monde",
@@ -1212,6 +1212,606 @@ window.SUNLIGHT_CUISINES_FR={
       "name": "Plăcinte au fromage",
       "ingredients": "farine, eau, huile, fromage blanc, aneth",
       "preparation": "Pétrir une pâte souple, laisser reposer, étaler finement, garnir de fromage et d’aneth, replier et cuire à la poêle jusqu’à cuisson complète de la pâte."
+    },
+    "200": {
+      "source": "MD:Zeamă",
+      "name": "Zeamă – soupe moldave au poulet",
+      "ingredients": "poulet, nouilles, carotte, oignon, livèche, liquide de son fermenté",
+      "preparation": "Faire mijoter le poulet et les légumes jusqu’à 74 °C à cœur pour le poulet, ajouter les nouilles et le liquide de son fermenté alimentaire, cuire jusqu’à tendreté des nouilles et ajouter la livèche."
+    },
+    "201": {
+      "source": "MD:Ghiveci",
+      "name": "Ghiveci – ragoût de légumes",
+      "ingredients": "aubergine, courgette, tomate, poivron, oignon, huile",
+      "preparation": "Faire revenir l’oignon et les légumes coupés, ajouter la tomate et mijoter à couvert jusqu’à tendreté."
+    },
+    "202": {
+      "source": "MD:Sarmale",
+      "name": "Sarmale – feuilles de chou farcies",
+      "ingredients": "feuilles de chou, viande hachée, riz, oignon, tomate",
+      "preparation": "Envelopper le riz cuit et le porc ou bœuf haché dans les feuilles de chou attendries, mijoter dans la sauce tomate jusqu’à 71 °C à cœur."
+    },
+    "203": {
+      "source": "GE:Imeretian khachapuri",
+      "name": "Khachapuri imérétien",
+      "ingredients": "farine, levure boulangère, eau, fromage imérétien",
+      "preparation": "Préparer la pâte levée, laisser lever, enfermer le fromage râpé dans un disque aplati et cuire à 200 °C jusqu’à coloration dorée et cuisson complète."
+    },
+    "204": {
+      "source": "GE:Khinkali",
+      "name": "Khinkali",
+      "ingredients": "farine, eau, bœuf et porc hachés, oignon, poivre",
+      "preparation": "Pétrir une pâte ferme, garnir les disques de viande assaisonnée et d’eau, fermer en plissant et faire bouillir jusqu’à 71 °C à cœur."
+    },
+    "205": {
+      "source": "GE:Pkhali with spinach",
+      "name": "Pkhali aux épinards",
+      "ingredients": "épinards, noix, ail, coriandre, vinaigre",
+      "preparation": "Blanchir les épinards lavés, les presser, les hacher et les mélanger avec les noix moulues, l’ail et les aromates ; réfrigérer rapidement."
+    },
+    "206": {
+      "source": "GE:Chakhokhbili",
+      "name": "Chakhokhbili",
+      "ingredients": "poulet, tomate, oignon, ail, coriandre",
+      "preparation": "Faire dorer le poulet, ajouter l’oignon et les tomates, mijoter jusqu’à 74 °C à cœur, terminer avec l’ail et les herbes."
+    },
+    "207": {
+      "source": "AM:Ghapama",
+      "name": "Ghapama – potiron farci",
+      "ingredients": "potiron, riz, abricots secs, raisins secs, beurre",
+      "preparation": "Évider le potiron, garnir de riz cuit, de fruits secs et de beurre, cuire à 180 °C jusqu’à tendreté du potiron."
+    },
+    "208": {
+      "source": "AM:Spas",
+      "name": "Spas – soupe arménienne au yaourt",
+      "ingredients": "yaourt nature, grains de blé, œuf, farine, menthe",
+      "preparation": "Cuire le blé jusqu’à tendreté, fouetter le yaourt avec l’œuf et la farine, chauffer en remuant et mélanger avec le blé ; cuire complètement le mélange aux œufs."
+    },
+    "209": {
+      "source": "AM:Harissa",
+      "name": "Harissa arménienne",
+      "ingredients": "grains de blé, poulet, eau, beurre",
+      "preparation": "Faire mijoter le blé et le poulet jusqu’à ce que le blé soit très tendre et le poulet atteigne 74 °C ; retirer les os, effilocher la viande et l’incorporer à la bouillie."
+    },
+    "210": {
+      "source": "AM:Jingalov hats",
+      "name": "Jingalov hats – pains plats aux herbes",
+      "ingredients": "farine, eau, épinards, persil, aneth, huile",
+      "preparation": "Former de fins disques de pâte, garnir de feuilles comestibles lavées et hachées et d’huile, fermer et cuire sur une plaque jusqu’à cuisson de la pâte et des légumes."
+    },
+    "211": {
+      "source": "PL:Bigos",
+      "name": "Bigos",
+      "ingredients": "choucroute, chou, porc, saucisse, champignons",
+      "preparation": "Faire mijoter le chou avec le porc doré, la saucisse cuite et les champignons de culture comestibles jusqu’à cuisson sûre et tendreté de la viande."
+    },
+    "212": {
+      "source": "PL:Placki ziemniaczane",
+      "name": "Placki ziemniaczane – galettes de pommes de terre",
+      "ingredients": "pommes de terre, oignon, œuf, farine, huile",
+      "preparation": "Mélanger les pommes de terre et l’oignon râpés avec l’œuf et la farine, frire de fines galettes des deux côtés jusqu’à cuisson complète."
+    },
+    "213": {
+      "source": "PL:Mizeria",
+      "name": "Mizeria – salade de concombre",
+      "ingredients": "concombre, crème aigre, aneth, citron",
+      "preparation": "Laver et émincer finement le concombre, mélanger avec la crème aigre pasteurisée, l’aneth et le citron ; servir frais."
+    },
+    "214": {
+      "source": "PL:Kopytka",
+      "name": "Kopytka – gnocchis polonais",
+      "ingredients": "pommes de terre cuites, farine, œuf, beurre",
+      "preparation": "Écraser les pommes de terre, pétrir avec la farine et l’œuf, découper de petites boulettes et faire bouillir jusqu’à cuisson complète ; servir avec du beurre."
+    },
+    "215": {
+      "source": "RO:Mămăligă cu brânză",
+      "name": "Mămăligă cu brânză – polenta au fromage",
+      "ingredients": "semoule de maïs, eau, fromage, crème aigre",
+      "preparation": "Cuire la semoule selon le paquet jusqu’à épaississement, servir chaud avec le fromage pasteurisé et la crème aigre."
+    },
+    "216": {
+      "source": "RO:Ciorbă de legume",
+      "name": "Ciorbă de legume – soupe de légumes",
+      "ingredients": "carotte, céleri, pomme de terre, tomate, oignon, citron",
+      "preparation": "Faire mijoter les légumes coupés jusqu’à tendreté, ajouter la tomate et le citron selon le goût, servir chaud."
+    },
+    "217": {
+      "source": "RO:Papanași",
+      "name": "Papanași – beignets au fromage blanc",
+      "ingredients": "fromage blanc, œuf, farine, levure chimique, crème aigre, confiture",
+      "preparation": "Mélanger le fromage, l’œuf, la farine et la levure, former de petits anneaux et frire jusqu’à cuisson à cœur ; servir avec la crème aigre et la confiture."
+    },
+    "218": {
+      "source": "RO:Fasole bătută",
+      "name": "Fasole bătută – purée de haricots",
+      "ingredients": "haricots blancs cuits, ail, oignon, huile, paprika",
+      "preparation": "Mixer les haricots entièrement cuits avec l’ail et l’huile, garnir d’oignon attendri et de paprika."
+    },
+    "219": {
+      "source": "IT:Risotto ai funghi",
+      "name": "Risotto aux champignons",
+      "ingredients": "riz arborio, champignons de culture, oignon, bouillon, parmesan",
+      "preparation": "Faire revenir les champignons et l’oignon, incorporer le riz, ajouter progressivement le bouillon chaud jusqu’à tendreté du riz, terminer avec le parmesan."
+    },
+    "220": {
+      "source": "IT:Minestrone",
+      "name": "Minestrone",
+      "ingredients": "carotte, céleri, tomate, courgette, haricots cuits, pâtes",
+      "preparation": "Faire mijoter les légumes dans le bouillon, ajouter les haricots cuits et les pâtes, cuire jusqu’à tendreté."
+    },
+    "221": {
+      "source": "IT:Caprese",
+      "name": "Salade caprese",
+      "ingredients": "tomates, mozzarella pasteurisée, basilic, huile d’olive",
+      "preparation": "Laver les tomates et le basilic, couper les tomates et la mozzarella en rondelles, disposer et arroser d’huile ; servir frais."
+    },
+    "222": {
+      "source": "IT:Focaccia",
+      "name": "Focaccia",
+      "ingredients": "farine, levure boulangère, eau, huile d’olive, romarin, sel",
+      "preparation": "Préparer la pâte levée, laisser lever, étaler dans un plat huilé, former des creux et assaisonner de romarin ; cuire à 220 °C jusqu’à cuisson complète."
+    },
+    "223": {
+      "source": "FR:Quiche Lorraine",
+      "name": "Quiche lorraine",
+      "ingredients": "pâte brisée, œufs, crème, lardons",
+      "preparation": "Garnir un moule de pâte, ajouter les lardons cuits et les œufs fouettés avec la crème, cuire à 180 °C jusqu’à 71 °C à cœur."
+    },
+    "224": {
+      "source": "FR:Gratin dauphinois",
+      "name": "Gratin dauphinois",
+      "ingredients": "pommes de terre, crème, ail, muscade",
+      "preparation": "Disposer les pommes de terre finement tranchées en couches avec la crème, l’ail et la muscade, cuire à 170 °C jusqu’à tendreté."
+    },
+    "225": {
+      "source": "FR:Crêpes",
+      "name": "Crêpes",
+      "ingredients": "farine, lait, œufs, beurre",
+      "preparation": "Fouetter la pâte, laisser reposer brièvement au réfrigérateur, cuire de fines crêpes des deux côtés jusqu’à ce qu’elles soient prises."
+    },
+    "226": {
+      "source": "FR:Salade niçoise",
+      "name": "Salade niçoise",
+      "ingredients": "tomate, olives, thon en conserve, œufs durs, huile d’olive",
+      "preparation": "Disposer les tomates lavées, les olives, le thon égoutté et les œufs entièrement cuits, assaisonner d’huile d’olive et servir immédiatement."
+    },
+    "227": {
+      "source": "ES:Tortilla española",
+      "name": "Tortilla española – omelette espagnole",
+      "ingredients": "pommes de terre, œufs, oignon, huile d’olive",
+      "preparation": "Cuire les pommes de terre en rondelles et l’oignon dans l’huile jusqu’à tendreté, mélanger avec les œufs battus et cuire des deux côtés jusqu’à 71 °C au centre."
+    },
+    "228": {
+      "source": "ES:Patatas bravas",
+      "name": "Patatas bravas",
+      "ingredients": "pommes de terre, tomate, ail, paprika fumé, huile d’olive",
+      "preparation": "Rôtir les pommes de terre en dés jusqu’à ce qu’elles soient tendres et croustillantes ; faire mijoter la tomate, l’ail et le paprika en sauce et servir ensemble."
+    },
+    "229": {
+      "source": "ES:Pisto manchego",
+      "name": "Pisto manchego",
+      "ingredients": "courgette, poivron, tomate, oignon, huile d’olive",
+      "preparation": "Faire revenir l’oignon et le poivron, ajouter les courgettes et les tomates, mijoter jusqu’à tendreté et épaississement."
+    },
+    "230": {
+      "source": "ES:Arroz con leche",
+      "name": "Arroz con leche – riz au lait",
+      "ingredients": "riz, lait, sucre, cannelle, écorce de citron",
+      "preparation": "Faire mijoter le riz dans le lait avec la cannelle et l’écorce de citron jusqu’à tendreté, sucrer selon le goût, servir chaud ou réfrigérer rapidement."
+    },
+    "231": {
+      "source": "DE:Spätzle",
+      "name": "Spätzle",
+      "ingredients": "farine, œufs, eau, sel, beurre",
+      "preparation": "Mélanger une pâte épaisse, la passer dans une presse à spätzle au-dessus de l’eau bouillante, cuire complètement et mélanger avec le beurre."
+    },
+    "232": {
+      "source": "DE:Rotkohl",
+      "name": "Rotkohl – chou rouge braisé",
+      "ingredients": "chou rouge, pomme, oignon, vinaigre, huile",
+      "preparation": "Faire revenir l’oignon, ajouter le chou émincé, la pomme et le vinaigre, mijoter à couvert avec un peu d’eau jusqu’à tendreté."
+    },
+    "233": {
+      "source": "DE:Kartoffelpuffer",
+      "name": "Kartoffelpuffer – galettes allemandes",
+      "ingredients": "pommes de terre, œuf, oignon, farine, huile",
+      "preparation": "Mélanger les pommes de terre râpées avec l’œuf, l’oignon et la farine, frire de fines galettes des deux côtés jusqu’à cuisson complète."
+    },
+    "234": {
+      "source": "DE:Apfelstrudel",
+      "name": "Strudel aux pommes",
+      "ingredients": "pâte à strudel, pommes, raisins secs, cannelle, chapelure",
+      "preparation": "Garnir la pâte fine de pommes émincées, de raisins secs, de cannelle et de chapelure, rouler et cuire à 190 °C jusqu’à cuisson de la pâte."
+    },
+    "235": {
+      "source": "GR:Fasolada",
+      "name": "Fasolada – soupe grecque de haricots",
+      "ingredients": "haricots blancs cuits, carotte, céleri, tomate, huile d’olive",
+      "preparation": "Faire mijoter les légumes avec la tomate jusqu’à tendreté, ajouter les haricots cuits et l’huile d’olive, bien réchauffer."
+    },
+    "236": {
+      "source": "GR:Spanakopita",
+      "name": "Spanakopita – feuilleté aux épinards",
+      "ingredients": "pâte filo, épinards, feta, œuf, huile d’olive",
+      "preparation": "Faire tomber les épinards lavés, égoutter et mélanger avec la feta et l’œuf, disposer entre des feuilles de filo huilées et cuire à 180 °C jusqu’à 71 °C à cœur."
+    },
+    "237": {
+      "source": "GR:Tzatziki",
+      "name": "Tzatziki",
+      "ingredients": "yaourt grec, concombre, ail, aneth, huile d’olive",
+      "preparation": "Râper le concombre lavé, presser pour retirer l’eau, mélanger avec le yaourt, l’ail, l’aneth et l’huile ; conserver au frais."
+    },
+    "238": {
+      "source": "GR:Gigantes plaki",
+      "name": "Gigantes plaki – gros haricots au four",
+      "ingredients": "gros haricots cuits, tomate, oignon, carotte, huile d’olive",
+      "preparation": "Faire mijoter les légumes en sauce tomate, mélanger avec les haricots entièrement cuits et enfourner jusqu’à frémissement."
+    },
+    "239": {
+      "source": "TR:Menemen",
+      "name": "Menemen",
+      "ingredients": "œufs, tomate, poivron vert, huile",
+      "preparation": "Faire revenir le poivron, ajouter la tomate hachée et mijoter ; incorporer les œufs et cuire jusqu’à ce qu’ils soient entièrement pris."
+    },
+    "240": {
+      "source": "TR:Kısır",
+      "name": "Kısır – salade de boulgour",
+      "ingredients": "boulgour fin, concentré de tomate, persil, citron, huile d’olive",
+      "preparation": "Préparer le boulgour selon le paquet, refroidir rapidement, mélanger avec le concentré de tomate, les herbes lavées, le citron et l’huile."
+    },
+    "241": {
+      "source": "TR:İmam bayıldı",
+      "name": "İmam bayıldı – aubergines farcies",
+      "ingredients": "aubergine, oignon, tomate, ail, huile d’olive",
+      "preparation": "Attendrir l’aubergine au four, garnir d’oignons, d’ail et de tomates revenus, cuire au four jusqu’à tendreté."
+    },
+    "242": {
+      "source": "TR:Cacık",
+      "name": "Cacık",
+      "ingredients": "yaourt, concombre, ail, menthe, eau",
+      "preparation": "Mélanger le concombre lavé et haché avec le yaourt, l’ail et la menthe, diluer avec de l’eau potable et réfrigérer."
+    },
+    "243": {
+      "source": "IN:Aloo gobi",
+      "name": "Aloo gobi",
+      "ingredients": "pommes de terre, chou-fleur, tomate, curcuma, cumin",
+      "preparation": "Faire revenir les épices, ajouter les légumes et un peu d’eau, couvrir et cuire jusqu’à tendreté des pommes de terre et du chou-fleur."
+    },
+    "244": {
+      "source": "IN:Palak paneer",
+      "name": "Palak paneer",
+      "ingredients": "épinards, paneer, oignon, gingembre, cumin",
+      "preparation": "Cuire les épinards lavés et mixer, faire revenir l’oignon, le gingembre et le cumin, mélanger avec les épinards et le paneer pasteurisé et bien réchauffer."
+    },
+    "245": {
+      "source": "IN:Jeera rice",
+      "name": "Riz jeera",
+      "ingredients": "riz basmati, graines de cumin, ghee, eau",
+      "preparation": "Griller le cumin dans le ghee, ajouter le riz rincé et l’eau et mijoter jusqu’à tendreté."
+    },
+    "246": {
+      "source": "IN:Moong dal chilla",
+      "name": "Moong dal chilla – crêpes de haricots mungo",
+      "ingredients": "haricots mungo décortiqués et cassés, gingembre, cumin, eau, huile",
+      "preparation": "Faire tremper les haricots au réfrigérateur, égoutter et mixer avec les épices et l’eau, cuire de fines crêpes des deux côtés jusqu’à cuisson complète."
+    },
+    "247": {
+      "source": "JP:Onigiri",
+      "name": "Onigiri",
+      "ingredients": "riz rond fraîchement cuit, nori, thon en conserve",
+      "preparation": "Façonner le riz chaud avec des ustensiles propres autour du thon égoutté, envelopper de nori et servir rapidement ; réfrigérer les restes."
+    },
+    "248": {
+      "source": "JP:Tamagoyaki",
+      "name": "Tamagoyaki – omelette roulée",
+      "ingredients": "œufs, dashi, sucre, sauce soja, huile",
+      "preparation": "Fouetter les œufs avec les aromates, cuire de fines couches à la poêle en roulant chaque couche ; cuire complètement l’omelette terminée."
+    },
+    "249": {
+      "source": "JP:Yaki udon",
+      "name": "Yaki udon",
+      "ingredients": "nouilles udon, chou, carotte, oignon, sauce soja",
+      "preparation": "Préparer les nouilles selon les instructions, faire sauter les légumes jusqu’à tendreté, ajouter les nouilles et la sauce soja et bien réchauffer."
+    },
+    "250": {
+      "source": "JP:Oyakodon",
+      "name": "Oyakodon",
+      "ingredients": "poulet, œufs, oignon, dashi, sauce soja, riz",
+      "preparation": "Faire mijoter le poulet et l’oignon dans le dashi assaisonné jusqu’à 74 °C à cœur pour le poulet ; ajouter les œufs et cuire jusqu’à ce qu’ils soient pris, servir sur du riz."
+    },
+    "251": {
+      "source": "KR:Japchae",
+      "name": "Japchae",
+      "ingredients": "vermicelles de patate douce, carotte, épinards, champignons, sauce soja, huile de sésame",
+      "preparation": "Cuire les vermicelles, faire revenir séparément les légumes et les champignons de culture, mélanger avec la sauce soja et l’huile de sésame."
+    },
+    "252": {
+      "source": "KR:Pajeon",
+      "name": "Pajeon – crêpe aux oignons nouveaux",
+      "ingredients": "farine, eau, œuf, oignons nouveaux, huile",
+      "preparation": "Mélanger la pâte avec les oignons nouveaux lavés, cuire une fine crêpe des deux côtés jusqu’à cuisson complète."
+    },
+    "253": {
+      "source": "KR:Doenjang jjigae",
+      "name": "Doenjang jjigae",
+      "ingredients": "pâte de soja, tofu, courgette, oignon, champignons",
+      "preparation": "Dissoudre la pâte dans l’eau, ajouter les légumes et les champignons de culture, mijoter jusqu’à tendreté, ajouter le tofu et bien réchauffer."
+    },
+    "254": {
+      "source": "KR:Gyeran mari",
+      "name": "Gyeran mari – omelette roulée coréenne",
+      "ingredients": "œufs, carotte, oignons nouveaux, huile",
+      "preparation": "Fouetter les œufs avec les légumes finement hachés, cuire en fines couches et rouler, en veillant à ce que le centre soit entièrement pris."
+    },
+    "255": {
+      "source": "CN:Mapo tofu",
+      "name": "Tofu mapo",
+      "ingredients": "tofu, porc haché, doubanjiang, poivre du Sichuan, ail",
+      "preparation": "Cuire le porc haché à 71 °C, ajouter l’ail et la pâte de fèves, faire mijoter doucement le tofu dans la sauce et assaisonner."
+    },
+    "256": {
+      "source": "CN:Scallion pancakes",
+      "name": "Galettes aux oignons nouveaux",
+      "ingredients": "farine, eau, oignons nouveaux, huile, sel",
+      "preparation": "Pétrir la pâte, étaler avec l’huile et les oignons nouveaux, rouler en spirale et aplatir, frire des deux côtés jusqu’à cuisson complète de la pâte."
+    },
+    "257": {
+      "source": "CN:Hot and sour soup",
+      "name": "Soupe aigre-piquante",
+      "ingredients": "tofu, champignons de culture, bouillon, vinaigre, poivre blanc, œuf",
+      "preparation": "Faire mijoter les champignons et le tofu dans le bouillon, assaisonner de vinaigre et de poivre, verser l’œuf battu en filet et cuire jusqu’à ce qu’il soit pris."
+    },
+    "258": {
+      "source": "CN:Egg fried rice",
+      "name": "Riz sauté aux œufs",
+      "ingredients": "riz cuit, œufs, oignons nouveaux, huile, sauce soja",
+      "preparation": "Cuire complètement les œufs, ajouter le riz fraîchement cuit ou correctement réfrigéré et les oignons nouveaux, faire sauter jusqu’à ce que l’ensemble soit bien chaud et assaisonner."
+    },
+    "259": {
+      "source": "MX:Chilaquiles rojos",
+      "name": "Chilaquiles rojos",
+      "ingredients": "tortillas de maïs, tomate, piment, oignon, fromage",
+      "preparation": "Griller les morceaux de tortilla, faire mijoter la tomate, le piment et l’oignon mixés en sauce, mélanger et garnir de fromage."
+    },
+    "260": {
+      "source": "MX:Frijoles de la olla",
+      "name": "Frijoles de la olla – haricots pinto",
+      "ingredients": "haricots pinto secs, oignon, ail, eau",
+      "preparation": "Faire tremper les haricots au réfrigérateur, jeter l’eau de trempage, faire bouillir vigoureusement dans de l’eau fraîche au moins 30 minutes, puis mijoter jusqu’à tendreté complète ; ajouter l’oignon et l’ail."
+    },
+    "261": {
+      "source": "MX:Quesadilla",
+      "name": "Quesadilla",
+      "ingredients": "tortillas, fromage, champignons cuits",
+      "preparation": "Garnir la tortilla de fromage et de champignons de culture cuits, plier et cuire sur une plaque jusqu’à ce qu’elle soit chaude et que le fromage fonde."
+    },
+    "262": {
+      "source": "MX:Pico de gallo",
+      "name": "Pico de gallo",
+      "ingredients": "tomate, oignon, piment, coriandre, citron vert",
+      "preparation": "Laver les produits, couper finement en dés, mélanger avec le citron vert et servir frais ou conserver au réfrigérateur."
+    },
+    "263": {
+      "source": "LB:Hummus",
+      "name": "Houmous",
+      "ingredients": "pois chiches cuits, tahini, citron, ail, huile d’olive",
+      "preparation": "Mixer les pois chiches cuits avec le tahini, le citron et l’ail, ajouter de l’eau potable pour ajuster la texture et terminer avec l’huile ; réfrigérer."
+    },
+    "264": {
+      "source": "LB:Baba ghanouj",
+      "name": "Baba ganoush",
+      "ingredients": "aubergine, tahini, citron, ail",
+      "preparation": "Rôtir l’aubergine jusqu’à tendreté, peler et écraser, mélanger avec le tahini, le citron et l’ail ; réfrigérer rapidement."
+    },
+    "265": {
+      "source": "LB:Mujaddara",
+      "name": "Mujaddara",
+      "ingredients": "lentilles, riz, oignon, cumin, huile",
+      "preparation": "Cuire les lentilles et le riz jusqu’à tendreté, garnir d’oignon caramélisé et de cumin."
+    },
+    "266": {
+      "source": "LB:Batata harra",
+      "name": "Batata harra – pommes de terre épicées",
+      "ingredients": "pommes de terre, ail, coriandre, piment, citron",
+      "preparation": "Rôtir les pommes de terre en dés jusqu’à ce qu’elles soient tendres et dorées, mélanger avec l’ail, le piment et la coriandre brièvement revenus, terminer avec le citron."
+    },
+    "267": {
+      "source": "EG:Koshari",
+      "name": "Koshari",
+      "ingredients": "riz, lentilles, pâtes, pois chiches cuits, tomate, oignon",
+      "preparation": "Cuire séparément le riz, les lentilles et les pâtes ; mélanger avec les pois chiches chauds, la sauce tomate et les oignons frits."
+    },
+    "268": {
+      "source": "EG:Ta'ameya",
+      "name": "Ta’améya – falafels égyptiens",
+      "ingredients": "fèves sèches cassées, oignon, persil, coriandre, cumin",
+      "preparation": "Faire tremper les fèves au réfrigérateur, égoutter, broyer avec les herbes, former de petites galettes et frire jusqu’à cuisson complète à cœur. Éviter les fèves en cas de déficit en G6PD."
+    },
+    "269": {
+      "source": "EG:Roz bel laban",
+      "name": "Roz bel laban – riz au lait",
+      "ingredients": "riz, lait, sucre, vanille",
+      "preparation": "Faire mijoter le riz dans le lait jusqu’à tendreté, ajouter le sucre et la vanille, servir chaud ou refroidir rapidement au réfrigérateur."
+    },
+    "270": {
+      "source": "EG:Basbousa",
+      "name": "Basboussa – gâteau de semoule",
+      "ingredients": "semoule, yaourt, beurre, sucre, sirop de citron",
+      "preparation": "Mélanger la semoule, le yaourt, le beurre et le sucre, cuire à 180 °C jusqu’à ce que le gâteau soit pris et doré, arroser de sirop de citron."
+    },
+    "271": {
+      "source": "BR:Feijão tropeiro",
+      "name": "Feijão tropeiro",
+      "ingredients": "haricots cuits, farine de manioc grillée, bacon, œufs, oignon",
+      "preparation": "Cuire le bacon et l’oignon, brouiller complètement les œufs, ajouter les haricots cuits et la farine de manioc grillée préparée industriellement, bien réchauffer."
+    },
+    "272": {
+      "source": "BR:Moqueca baiana",
+      "name": "Moqueca baiana",
+      "ingredients": "poisson, tomate, poivron, oignon, lait de coco, huile de palme",
+      "preparation": "Faire mijoter les légumes avec le lait de coco et l’huile, ajouter le poisson et cuire à 63 °C à cœur."
+    },
+    "273": {
+      "source": "BR:Brigadeiro",
+      "name": "Brigadeiro – truffes au cacao",
+      "ingredients": "lait concentré sucré, cacao, beurre, vermicelles de chocolat",
+      "preparation": "Cuire le lait concentré, le cacao et le beurre à feu doux en remuant jusqu’à épaississement, refroidir en toute sécurité, former des boules et les enrober de vermicelles."
+    },
+    "274": {
+      "source": "BR:Farofa",
+      "name": "Farofa",
+      "ingredients": "farine de manioc grillée préparée industriellement, beurre, oignon",
+      "preparation": "Faire revenir l’oignon dans le beurre, incorporer la farine de manioc grillée prête à consommer et chauffer jusqu’à ce qu’elle dégage son arôme."
+    },
+    "275": {
+      "source": "PT:Bacalhau à Brás",
+      "name": "Bacalhau à Brás",
+      "ingredients": "morue salée, pommes de terre, oignon, œufs, olives",
+      "preparation": "Dessaler la morue au réfrigérateur selon le paquet, cuire complètement et émietter. Mélanger avec les bâtonnets de pommes de terre frits et l’oignon, incorporer les œufs et cuire jusqu’à ce qu’ils soient pris."
+    },
+    "276": {
+      "source": "PT:Açorda alentejana",
+      "name": "Açorda alentejana – soupe de pain",
+      "ingredients": "pain, ail, coriandre, huile d’olive, œufs, bouillon",
+      "preparation": "Écraser l’ail et la coriandre lavée avec l’huile, verser le bouillon chaud sur le pain et servir avec les œufs pochés entièrement cuits."
+    },
+    "277": {
+      "source": "PT:Arroz doce",
+      "name": "Arroz doce – riz au lait portugais",
+      "ingredients": "riz, lait, sucre, écorce de citron, cannelle",
+      "preparation": "Faire mijoter le riz avec le lait et l’écorce de citron jusqu’à tendreté, sucrer et terminer avec la cannelle ; réfrigérer rapidement si conservé."
+    },
+    "278": {
+      "source": "PT:Peixinhos da horta",
+      "name": "Peixinhos da horta – beignets de haricots verts",
+      "ingredients": "haricots verts, farine, œuf, eau, huile",
+      "preparation": "Faire bouillir les haricots verts jusqu’à tendreté, égoutter, enrober de pâte et frire jusqu’à ce qu’ils soient croustillants et entièrement cuits."
+    },
+    "279": {
+      "source": "AT:Wiener Schnitzel",
+      "name": "Wiener Schnitzel – escalope viennoise",
+      "ingredients": "escalope de veau, farine, œuf, chapelure, huile",
+      "preparation": "Aplatir le veau, enrober de farine, d’œuf et de chapelure, frire jusqu’à coloration dorée et au moins 63 °C à cœur, puis laisser reposer trois minutes."
+    },
+    "280": {
+      "source": "AT:Marillenknödel",
+      "name": "Marillenknödel – boulettes aux abricots",
+      "ingredients": "fromage blanc, farine, œuf, abricots, chapelure",
+      "preparation": "Préparer la pâte au fromage, envelopper les abricots dénoyautés, mijoter jusqu’à cuisson complète de la pâte et enrober de chapelure grillée."
+    },
+    "281": {
+      "source": "AT:Frittatensuppe",
+      "name": "Frittatensuppe – soupe aux crêpes",
+      "ingredients": "farine, lait, œuf, bouillon, ciboulette",
+      "preparation": "Cuire complètement de fines crêpes, rouler et couper en lanières, couvrir de bouillon chaud et ajouter la ciboulette."
+    },
+    "282": {
+      "source": "AT:Erdäpfelgulasch",
+      "name": "Erdäpfelgulasch – goulasch de pommes de terre",
+      "ingredients": "pommes de terre, oignon, paprika, marjolaine, bouillon",
+      "preparation": "Attendrir les oignons, ajouter le paprika hors du feu, puis les pommes de terre et le bouillon, mijoter jusqu’à tendreté et assaisonner de marjolaine."
+    },
+    "283": {
+      "source": "CH:Älplermagronen",
+      "name": "Älplermagronen – macaronis des Alpes",
+      "ingredients": "pâtes, pommes de terre, crème, fromage, oignon",
+      "preparation": "Faire bouillir les pâtes et les pommes de terre jusqu’à tendreté, égoutter, mélanger avec la crème chaude et le fromage, garnir d’oignons frits."
+    },
+    "284": {
+      "source": "CH:Bircher muesli",
+      "name": "Bircher muesli",
+      "ingredients": "flocons d’avoine, pomme, yaourt, citron, noix",
+      "preparation": "Faire tremper les flocons dans le yaourt au réfrigérateur, ajouter la pomme lavée et râpée, le citron et les noix avant de servir."
+    },
+    "285": {
+      "source": "CH:Zürcher Geschnetzeltes",
+      "name": "Émincé de veau à la zurichoise",
+      "ingredients": "veau émincé, champignons de culture, oignon, crème, bouillon",
+      "preparation": "Faire revenir le veau, l’oignon et les champignons, ajouter le bouillon et la crème et mijoter jusqu’à cuisson sûre de la viande et épaississement de la sauce."
+    },
+    "286": {
+      "source": "CH:Zopf",
+      "name": "Zopf – pain tressé suisse",
+      "ingredients": "farine, levure boulangère, lait, beurre, œuf",
+      "preparation": "Pétrir la pâte levée enrichie, laisser lever, tresser, badigeonner d’œuf et cuire à 190 °C jusqu’à cuisson complète."
+    },
+    "287": {
+      "source": "CZ:Česnečka",
+      "name": "Česnečka – soupe à l’ail",
+      "ingredients": "pommes de terre, ail, bouillon, marjolaine, pain",
+      "preparation": "Faire mijoter les pommes de terre dans le bouillon jusqu’à tendreté, ajouter l’ail écrasé et la marjolaine, servir avec du pain grillé."
+    },
+    "288": {
+      "source": "CZ:Ovocné knedlíky",
+      "name": "Ovocné knedlíky – boulettes aux fruits",
+      "ingredients": "farine, fromage blanc, œuf, prunes, beurre",
+      "preparation": "Préparer une pâte souple au fromage, envelopper les prunes dénoyautées, faire bouillir jusqu’à cuisson complète de la pâte et servir avec du beurre."
+    },
+    "289": {
+      "source": "CZ:Kulajda",
+      "name": "Kulajda – soupe aux champignons",
+      "ingredients": "pommes de terre, champignons de culture, crème, aneth, vinaigre, œuf",
+      "preparation": "Faire mijoter les pommes de terre et les champignons jusqu’à tendreté, ajouter la crème, l’aneth et le vinaigre, servir avec un œuf entièrement cuit."
+    },
+    "290": {
+      "source": "CZ:Houskové knedlíky",
+      "name": "Houskové knedlíky – quenelles de pain",
+      "ingredients": "farine, levure boulangère, lait, œuf, dés de pain",
+      "preparation": "Pétrir la pâte levée avec les dés de pain, laisser lever, former de petits pains et cuire à la vapeur ou à l’eau jusqu’à cuisson complète à cœur."
+    },
+    "291": {
+      "source": "SK:Kapustnica",
+      "name": "Kapustnica – soupe de choucroute",
+      "ingredients": "choucroute, saucisse fumée cuite, champignons de culture, oignon, paprika",
+      "preparation": "Faire mijoter la choucroute avec l’oignon et les champignons jusqu’à tendreté, ajouter la saucisse et le paprika et bien réchauffer."
+    },
+    "292": {
+      "source": "SK:Lokše",
+      "name": "Lokše – galettes de pommes de terre",
+      "ingredients": "pommes de terre cuites, farine, sel, beurre",
+      "preparation": "Écraser les pommes de terre, pétrir avec la farine et le sel, étaler en fines galettes, cuire à sec à la poêle jusqu’à cuisson et badigeonner de beurre."
+    },
+    "293": {
+      "source": "SK:Šúľance",
+      "name": "Šúľance – quenelles au pavot",
+      "ingredients": "pommes de terre cuites, farine, œuf, graines de pavot, beurre",
+      "preparation": "Préparer une pâte de pommes de terre avec l’œuf et la farine, rouler de petites quenelles, faire bouillir jusqu’à cuisson complète et mélanger avec le beurre et le pavot moulu alimentaire."
+    },
+    "294": {
+      "source": "SK:Zemiaková polievka",
+      "name": "Zemiaková polievka – soupe de pommes de terre",
+      "ingredients": "pommes de terre, carotte, oignon, ail, marjolaine",
+      "preparation": "Faire mijoter les pommes de terre, les carottes et l’oignon coupés jusqu’à tendreté, assaisonner d’ail et de marjolaine."
+    },
+    "295": {
+      "source": "HU:Gulyás",
+      "name": "Gulyás – goulasch hongrois",
+      "ingredients": "bœuf, pomme de terre, oignon, paprika, carotte",
+      "preparation": "Attendrir l’oignon, ajouter le paprika hors du feu et le bœuf, mijoter dans l’eau jusqu’à tendreté de la viande, ajouter les légumes et cuire complètement."
+    },
+    "296": {
+      "source": "HU:Paprikás csirke",
+      "name": "Paprikás csirke – poulet au paprika",
+      "ingredients": "poulet, oignon, paprika, crème aigre, bouillon",
+      "preparation": "Cuire l’oignon avec le paprika et le poulet dans le bouillon jusqu’à 74 °C à cœur, incorporer la crème aigre et chauffer doucement."
+    },
+    "297": {
+      "source": "HU:Túrós csusza",
+      "name": "Túrós csusza – pâtes au fromage blanc",
+      "ingredients": "pâtes, fromage blanc, crème aigre, bacon",
+      "preparation": "Cuire les pâtes, égoutter, mélanger avec le fromage blanc pasteurisé et la crème aigre, garnir de bacon entièrement cuit."
+    },
+    "298": {
+      "source": "HU:Lángos",
+      "name": "Lángos",
+      "ingredients": "farine, levure boulangère, eau, huile, ail, crème aigre",
+      "preparation": "Préparer la pâte levée, laisser lever, étirer en petits disques plats et frire jusqu’à cuisson complète ; garnir d’ail et de crème aigre."
+    },
+    "299": {
+      "source": "BG:Banitsa",
+      "name": "Banitsa – feuilleté bulgare au fromage",
+      "ingredients": "pâte filo, fromage sirene, œufs, yaourt, huile",
+      "preparation": "Garnir les feuilles de filo de fromage, d’œufs et de yaourt, rouler dans un plat et cuire à 180 °C jusqu’à coloration dorée et 71 °C à cœur."
     }
   }
 };
