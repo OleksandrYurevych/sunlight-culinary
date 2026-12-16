@@ -1,4 +1,4 @@
-/* Partial translation: 600/1000. Not enabled until complete. */
+/* Partial translation: 700/1000. Not enabled until complete. */
 window.SUNLIGHT_CUISINES_DE={
   "labels": [
     "Küchen der Welt",
@@ -3612,6 +3612,606 @@ window.SUNLIGHT_CUISINES_DE={
       "name": "Tourtière – kanadische Fleischpastete",
       "ingredients": "Pastetenteig, Schweinehackfleisch, Zwiebel, Kartoffel, Gewürze",
       "preparation": "Hackfleisch mit Zwiebel und Kartoffel bis 71 °C garen, in Teig einschließen und gar backen."
+    },
+    "600": {
+      "source": "CA:Butter tarts",
+      "name": "Butter Tarts – kanadische Buttertörtchen",
+      "ingredients": "Teig, Butter, brauner Zucker, Ei",
+      "preparation": "Teigförmchen mit einer Mischung aus Butter, Zucker und Ei füllen; backen, bis die Füllung 71 °C erreicht."
+    },
+    "601": {
+      "source": "CA:Split pea soup",
+      "name": "Schälerbsensuppe",
+      "ingredients": "Schälerbsen, Karotte, Zwiebel, gegarter Schinken",
+      "preparation": "Erbsen und Gemüse weich köcheln, Schinken hinzufügen und gründlich erhitzen."
+    },
+    "602": {
+      "source": "CA:Maple baked beans",
+      "name": "Gebackene Bohnen mit Ahornsirup",
+      "ingredients": "gekochte kleine weiße Bohnen, Ahornsirup, Zwiebel, Senf",
+      "preparation": "Gekochte Bohnen mit Zwiebel, Sirup und Senf vermengen und zugedeckt backen, bis die Mischung blubbert."
+    },
+    "603": {
+      "source": "CU:Ropa vieja",
+      "name": "Ropa vieja",
+      "ingredients": "Rindfleisch, Tomaten, Paprika, Zwiebel, Kreuzkümmel",
+      "preparation": "Rindfleisch weich köcheln, in Fasern zerteilen und mit Tomaten, Paprika und Zwiebel schmoren."
+    },
+    "604": {
+      "source": "CU:Picadillo",
+      "name": "Picadillo",
+      "ingredients": "Rinderhackfleisch, Tomaten, Zwiebel, Oliven, Rosinen",
+      "preparation": "Hackfleisch bis 71 °C garen, Tomaten, Zwiebel, Oliven und Rosinen hinzufügen und köcheln lassen."
+    },
+    "605": {
+      "source": "CU:Tostones",
+      "name": "Tostones",
+      "ingredients": "grüne Kochbananen, Öl, Salz",
+      "preparation": "Geschälte Kochbananenstücke weich frittieren, flach drücken und erneut knusprig frittieren."
+    },
+    "606": {
+      "source": "CU:Flan cubano",
+      "name": "Flan cubano – kubanischer Karamellpudding",
+      "ingredients": "Eier, Kondensmilch, Milch, Zucker",
+      "preparation": "Ei-Milch-Mischung über Karamell in eine Form gießen, im Wasserbad bis 71 °C Kerntemperatur backen und zügig kühlen."
+    },
+    "607": {
+      "source": "JM:Jerk chicken",
+      "name": "Jerk Chicken",
+      "ingredients": "Hähnchen, Piment, Thymian, Chili, Frühlingszwiebeln",
+      "preparation": "Hähnchen im Kühlschrank mit Gewürzen marinieren und im Ofen oder auf dem Grill bis 74 °C Kerntemperatur garen."
+    },
+    "608": {
+      "source": "JM:Jamaican beef patty",
+      "name": "Jamaikanische Rindfleischpasteten",
+      "ingredients": "Teig, Rinderhackfleisch, Zwiebel, Currygewürze",
+      "preparation": "Hackfleisch mit Gewürzen bis 71 °C garen, Teigkreise damit füllen und gar backen."
+    },
+    "609": {
+      "source": "JM:Festival",
+      "name": "Festival – jamaikanisches Maisgebäck",
+      "ingredients": "Mehl, Maisgrieß, Zucker, Backpulver, Wasser",
+      "preparation": "Teig anrühren, kleine längliche Stücke formen und innen gar frittieren."
+    },
+    "610": {
+      "source": "JM:Callaloo-style greens",
+      "name": "Blattgemüse nach Callaloo-Art",
+      "ingredients": "Spinat, Tomaten, Zwiebel, Thymian",
+      "preparation": "Gewaschenen Spinat mit Zwiebel, Tomaten und Thymian weich dünsten. Variante mit Spinat."
+    },
+    "611": {
+      "source": "DO:Sancocho dominicano",
+      "name": "Sancocho dominicano",
+      "ingredients": "Hähnchen, Rindfleisch, Kürbis, Kochbanane, Kartoffel",
+      "preparation": "Rindfleisch weich köcheln, Hähnchen und Gemüse hinzufügen und garen, bis das Hähnchen 74 °C erreicht und das Gemüse weich ist."
+    },
+    "612": {
+      "source": "DO:Habichuelas guisadas",
+      "name": "Habichuelas guisadas – geschmorte Bohnen",
+      "ingredients": "gekochte Bohnen, Tomaten, Zwiebel, Knoblauch, Oregano",
+      "preparation": "Gekochte Bohnen mit angeschwitzter Zwiebel, Knoblauch, Oregano und Tomaten dicklich köcheln."
+    },
+    "613": {
+      "source": "DO:Pollo guisado",
+      "name": "Pollo guisado – geschmortes Hähnchen",
+      "ingredients": "Hähnchen, Tomaten, Paprika, Zwiebel, Oregano",
+      "preparation": "Hähnchen anbraten, Gemüse hinzufügen und köcheln, bis das Fleisch 74 °C erreicht."
+    },
+    "614": {
+      "source": "DO:Habichuelas con dulce",
+      "name": "Habichuelas con dulce – süße Bohnencreme",
+      "ingredients": "gekochte rote Bohnen, Milch, Kokosmilch, Zucker, Zimt",
+      "preparation": "Gekochte Bohnen mit Milch pürieren, mit Kokosmilch, Zucker und Zimt cremig köcheln."
+    },
+    "615": {
+      "source": "CR:Olla de carne",
+      "name": "Olla de carne – Rindfleischeintopf",
+      "ingredients": "Rindfleisch, Mais, Kartoffel, Karotte, Kürbis",
+      "preparation": "Rindfleisch weich köcheln, Gemüse hinzufügen und weich garen."
+    },
+    "616": {
+      "source": "CR:Chorreadas",
+      "name": "Chorreadas – Maispfannkuchen",
+      "ingredients": "frischer Mais, Mehl, Milch, Öl",
+      "preparation": "Mais mit Mehl und Milch pürieren und kleine Pfannkuchen vollständig gar braten."
+    },
+    "617": {
+      "source": "CR:Picadillo de chayote",
+      "name": "Picadillo de chayote",
+      "ingredients": "Chayote, Zwiebel, Rinderhackfleisch, Knoblauch",
+      "preparation": "Hackfleisch bis 71 °C garen, gewürfelte geschälte Chayote und Zwiebel hinzufügen und weich köcheln."
+    },
+    "618": {
+      "source": "CR:Arroz con pollo",
+      "name": "Arroz con pollo – Hähnchenreis",
+      "ingredients": "Reis, Hähnchen, Karotte, Paprika, Erbsen",
+      "preparation": "Hähnchen bis 74 °C garen, zerkleinern und mit in Brühe gegartem Reis und Gemüse vermengen."
+    },
+    "619": {
+      "source": "CL:Pastel de choclo",
+      "name": "Pastel de choclo – Maisauflauf",
+      "ingredients": "Mais, Milch, Rinderhackfleisch, Zwiebel",
+      "preparation": "Hackfleisch und Zwiebel bis 71 °C garen, mit gegartem Maispüree bedecken und heiß und goldbraun backen."
+    },
+    "620": {
+      "source": "CL:Cazuela de ave",
+      "name": "Cazuela de ave – Hähncheneintopf",
+      "ingredients": "Hähnchen, Kartoffel, Kürbis, Mais, Reis",
+      "preparation": "Hähnchen mit Gemüse und Reis köcheln, bis alles weich ist und das Hähnchen 74 °C erreicht."
+    },
+    "621": {
+      "source": "CL:Sopaipillas",
+      "name": "Sopaipillas – Kürbisfladen",
+      "ingredients": "Mehl, gegarter Kürbis, Butter, Öl",
+      "preparation": "Kürbis-Mehl-Teig kneten, Kreise ausstechen und vollständig gar frittieren."
+    },
+    "622": {
+      "source": "CL:Leche asada",
+      "name": "Leche asada – gebackene Milchcreme",
+      "ingredients": "Milch, Eier, Zucker, Vanille",
+      "preparation": "Zutaten verquirlen und in einer Form backen, bis die Mitte 71 °C erreicht; zügig abkühlen."
+    },
+    "623": {
+      "source": "EC:Locro de papa",
+      "name": "Locro de papa – Kartoffelsuppe",
+      "ingredients": "Kartoffel, Milch, Zwiebel, Käse, Achiote",
+      "preparation": "Kartoffeln mit Zwiebel und Achiote köcheln, teilweise zerstampfen, Milch und Käse hinzufügen und gründlich erhitzen."
+    },
+    "624": {
+      "source": "EC:Encebollado",
+      "name": "Encebollado",
+      "ingredients": "Thunfisch, handelsüblicher geschälter Speisemaniok, Tomaten, Zwiebel, Limette",
+      "preparation": "Handelsüblichen verarbeiteten Speisemaniok nach Anleitung zubereiten; Thunfisch in Tomatenbrühe bis 63 °C köcheln, Maniok und Limetten-Zwiebel-Garnitur hinzufügen."
+    },
+    "625": {
+      "source": "EC:Bolón de verde",
+      "name": "Bolón de verde – Kochbananenbällchen",
+      "ingredients": "grüne Kochbananen, Käse, Öl",
+      "preparation": "Geschälte Kochbananen weich garen, mit Käse zerstampfen, Kugeln formen und durchgehend heiß braten."
+    },
+    "626": {
+      "source": "EC:Arroz con menestra",
+      "name": "Arroz con menestra – Reis mit Linsen",
+      "ingredients": "Reis, Linsen, Tomaten, Zwiebel, Kreuzkümmel",
+      "preparation": "Linsen mit Gemüse weich köcheln und mit gekochtem Reis servieren."
+    },
+    "627": {
+      "source": "BO:Silpancho",
+      "name": "Silpancho",
+      "ingredients": "Rinderschnitzel, Semmelbrösel, Reis, Kartoffel, Ei",
+      "preparation": "Ganzes Rinderschnitzel panieren, bis 63 °C Kerntemperatur braten und drei Minuten ruhen lassen; mit gekochtem Reis, Kartoffeln und vollständig gegartem Ei servieren."
+    },
+    "628": {
+      "source": "BO:Salteñas-inspired pastry",
+      "name": "Teigtaschen nach Salteñas-Art",
+      "ingredients": "Teig, Rinderhackfleisch, Kartoffel, Erbsen, Zwiebel",
+      "preparation": "Hackfleischfüllung mit Gemüse bis 71 °C garen, zügig kühlen, Teig damit füllen und gar backen."
+    },
+    "629": {
+      "source": "BO:Majadito",
+      "name": "Majadito",
+      "ingredients": "Reis, gegartes Rindfleisch, Zwiebel, Tomaten, Ei",
+      "preparation": "Reis mit Tomaten und Zwiebel garen, zerkleinertes gegartes Rindfleisch hinzufügen und gründlich erhitzen; mit gegartem Ei servieren."
+    },
+    "630": {
+      "source": "BO:Humintas al horno",
+      "name": "Humintas al horno – gebackene Maisküchlein",
+      "ingredients": "frischer Mais, Käse, Butter, Anis",
+      "preparation": "Mais zerkleinern, mit Käse, Butter und Anis vermengen und in kleinen Formen bis zum Stocken backen."
+    },
+    "631": {
+      "source": "PY:Chipa",
+      "name": "Chipa – Käsekringel",
+      "ingredients": "handelsübliche essbare Maniokstärke, Käse, Ei, Butter",
+      "preparation": "Teig vermengen, Ringe formen und vollständig gar backen."
+    },
+    "632": {
+      "source": "PY:Mbejú",
+      "name": "Mbejú – Maniok-Käse-Fladen",
+      "ingredients": "handelsübliche essbare Maniokstärke, Käse, Butter, Milch",
+      "preparation": "Krümeligen Teig vermengen, in eine Pfanne drücken und beidseitig vollständig gar braten."
+    },
+    "633": {
+      "source": "PY:Bori bori",
+      "name": "Bori bori – Hühnersuppe mit Maisklößen",
+      "ingredients": "Hähnchen, Brühe, Maisgrieß, Käse, Gemüse",
+      "preparation": "Hähnchen und Gemüse köcheln, bis das Fleisch innen 74 °C erreicht, kleine Mais-Käse-Klöße hinzufügen und vollständig garen."
+    },
+    "634": {
+      "source": "PY:Chipa guasu",
+      "name": "Chipa guasu – Maisauflauf",
+      "ingredients": "frischer Mais, Milch, Käse, Eier, Zwiebel",
+      "preparation": "Mais mit Milch pürieren, weich gedünstete Zwiebel, Käse und Eier hinzufügen und bis 71 °C Kerntemperatur backen."
+    },
+    "635": {
+      "source": "AU:Lamingtons",
+      "name": "Lamingtons",
+      "ingredients": "Biskuitkuchen, Kakao, Puderzucker, Kokosraspeln",
+      "preparation": "Gebackenen Biskuit würfeln, in Kakaoglasur tauchen und in Kokosraspeln wälzen."
+    },
+    "636": {
+      "source": "AU:Australian meat pie",
+      "name": "Australische Fleischpastete",
+      "ingredients": "Teig, Rinderhackfleisch, Zwiebel, Bratensauce",
+      "preparation": "Hackfleisch mit Zwiebel und Bratensauce bis 71 °C garen, Teig füllen und vollständig gar backen."
+    },
+    "637": {
+      "source": "AU:ANZAC biscuits",
+      "name": "ANZAC-Kekse",
+      "ingredients": "Haferflocken, Mehl, Kokosraspeln, Goldsirup, Butter",
+      "preparation": "Trockene Zutaten mit geschmolzener Butter und Sirup vermengen, Kekse formen und gar backen."
+    },
+    "638": {
+      "source": "AU:Pumpkin soup",
+      "name": "Kürbissuppe",
+      "ingredients": "Kürbis, Zwiebel, Brühe, Sahne",
+      "preparation": "Kürbis und Zwiebel in Brühe weich köcheln, pürieren, Sahne hinzufügen und gründlich erhitzen."
+    },
+    "639": {
+      "source": "NZ:Hāngī-inspired oven meal",
+      "name": "Ofengericht nach Hāngī-Art",
+      "ingredients": "Hähnchen, Süßkartoffel, Kürbis, Kohl",
+      "preparation": "Hähnchen und Gemüse in einer abgedeckten Form braten, bis das Gemüse weich ist und das Hähnchen 74 °C erreicht. Ofenvariante."
+    },
+    "640": {
+      "source": "NZ:Pavlova",
+      "name": "Pavlova",
+      "ingredients": "Eiweiß, Zucker, Maisstärke, Sahne, Obst",
+      "preparation": "Pasteurisiertes Eiweiß verwenden, mit Zucker aufschlagen, Baiser bis zum Festwerden backen, abkühlen und mit Schlagsahne und gewaschenem Obst garnieren."
+    },
+    "641": {
+      "source": "NZ:Afghan biscuits",
+      "name": "Afghan Biscuits – neuseeländische Kekse",
+      "ingredients": "Mehl, Butter, Kakao, Cornflakes, Schokolade",
+      "preparation": "Teig mit Cornflakes vermengen, kleine Kekse gar backen, abkühlen lassen und mit Schokoladenglasur überziehen."
+    },
+    "642": {
+      "source": "NZ:Māori fry bread",
+      "name": "Frittiertes Māori-Brot",
+      "ingredients": "Mehl, Hefe, Wasser, Salz, Öl",
+      "preparation": "Hefeteig gehen lassen, kleine Stücke formen und innen vollständig gar frittieren."
+    },
+    "643": {
+      "source": "FJ:Fish lolo",
+      "name": "Fish lolo – Fisch in Kokosmilch",
+      "ingredients": "Fisch, Kokosmilch, Zwiebel, Tomaten",
+      "preparation": "Fisch mit Gemüse und Kokosmilch bis 63 °C Kerntemperatur köcheln."
+    },
+    "644": {
+      "source": "FJ:Fijian chicken curry",
+      "name": "Fidschianisches Hähnchencurry",
+      "ingredients": "Hähnchen, Kartoffel, Zwiebel, Knoblauch, Currygewürze",
+      "preparation": "Hähnchen und Kartoffeln mit Gewürzen köcheln, bis die Kartoffeln weich sind und das Fleisch 74 °C erreicht."
+    },
+    "645": {
+      "source": "FJ:Vakalolo-inspired coconut pudding",
+      "name": "Kokospudding nach Vakalolo-Art",
+      "ingredients": "handelsübliches essbares Maniokmehl, Kokosmilch, Zucker",
+      "preparation": "Handelsüblich verarbeitetes Maniokmehl verwenden und nach Packungsanweisung mit Kokosmilch und Zucker vollständig garen. Abgewandeltes Rezept."
+    },
+    "646": {
+      "source": "FJ:Lovo-inspired roasted vegetables",
+      "name": "Röstgemüse nach Lovo-Art",
+      "ingredients": "Süßkartoffel, Kürbis, Kochbanane, Kokosmilch",
+      "preparation": "Geschältes Gemüse mit Kokosmilch in einer abgedeckten Form weich backen. Ofenvariante."
+    },
+    "647": {
+      "source": "WS:Pani popo",
+      "name": "Pani popo – Kokosbrötchen",
+      "ingredients": "Mehl, Hefe, Wasser, Kokosmilch, Zucker",
+      "preparation": "Gegangenen Teig zu Brötchen formen, gesüßte Kokosmilch darum gießen und gar backen."
+    },
+    "648": {
+      "source": "WS:Fa'alifu fa'i",
+      "name": "Fa'alifu fa'i",
+      "ingredients": "grüne Kochbananen, Kokosmilch, Zwiebel",
+      "preparation": "Geschälte Bananen weich kochen, abgießen und mit Kokosmilch und Zwiebel köcheln."
+    },
+    "649": {
+      "source": "WS:Koko alaisa",
+      "name": "Koko alaisa – Kakaoreis",
+      "ingredients": "Reis, Kakao, Kokosmilch, Zucker",
+      "preparation": "Reis weich kochen, Kakao, Kokosmilch und Zucker einrühren und cremig köcheln."
+    },
+    "650": {
+      "source": "WS:Palusami-inspired spinach",
+      "name": "Spinat nach Palusami-Art",
+      "ingredients": "Spinat, Kokoscreme, Zwiebel",
+      "preparation": "Gewaschenen Spinat und Zwiebel mit Kokoscreme in einer abgedeckten Form weich backen. Variante mit Spinat."
+    },
+    "651": {
+      "source": "TO:Lu pulu-inspired beef",
+      "name": "Rindfleisch nach Lu-pulu-Art",
+      "ingredients": "gegartes Corned Beef, Spinat, Kokosmilch, Zwiebel",
+      "preparation": "Gegartes Rindfleisch, gewaschenen Spinat und Zwiebel mit Kokosmilch backen, bis alles durchgehend sehr heiß ist. Variante mit Spinat."
+    },
+    "652": {
+      "source": "TO:'Otai",
+      "name": "'Otai – Wassermelonengetränk",
+      "ingredients": "Wassermelone, Kokosmilch, Limette",
+      "preparation": "Melonenschale vor dem Schneiden waschen, Fruchtfleisch mit gekühlter Kokosmilch und Limette zerdrücken und sofort servieren."
+    },
+    "653": {
+      "source": "TO:Topai",
+      "name": "Topai – Klöße in Kokosmilch",
+      "ingredients": "Mehl, Wasser, Backpulver, Kokosmilch",
+      "preparation": "Teig anrühren, kleine Klöße vollständig gar kochen und mit erwärmter Kokosmilch servieren."
+    },
+    "654": {
+      "source": "TO:Faikakai mei",
+      "name": "Faikakai mei",
+      "ingredients": "essbare Brotfrucht, Kokosmilch, Zucker",
+      "preparation": "Brotfrucht schälen und entkernen, weich kochen und mit sanft gekochter Kokos-Zucker-Sauce servieren."
+    },
+    "655": {
+      "source": "PG:Kaukau with coconut",
+      "name": "Kaukau mit Kokosmilch",
+      "ingredients": "Süßkartoffel, Kokosmilch, Salz",
+      "preparation": "Geschälte Süßkartoffel in Kokosmilch weich köcheln."
+    },
+    "656": {
+      "source": "PG:Saksak-inspired dumplings",
+      "name": "Klöße nach Saksak-Art",
+      "ingredients": "handelsübliche Sagostärke, Banane, Kokosmilch",
+      "preparation": "Zerdrückte Banane mit Sagostärke vermengen, kleine Portionen vollständig gar dämpfen und mit erwärmter Kokosmilch servieren."
+    },
+    "657": {
+      "source": "PG:Coconut fish stew",
+      "name": "Kokos-Fischeintopf",
+      "ingredients": "Fisch, Kokosmilch, Tomaten, Zwiebel",
+      "preparation": "Gemüse in Kokosmilch köcheln, Fisch hinzufügen und bis 63 °C Kerntemperatur garen."
+    },
+    "658": {
+      "source": "PG:Pumpkin and greens",
+      "name": "Kürbis mit Blattgemüse",
+      "ingredients": "Kürbis, Spinat, Kokosmilch",
+      "preparation": "Kürbis weich köcheln, gewaschenen Spinat und Kokosmilch hinzufügen und vollständig garen."
+    },
+    "659": {
+      "source": "VU:Tuluk-inspired parcels",
+      "name": "Teigpäckchen nach Tuluk-Art",
+      "ingredients": "handelsübliches essbares Maniokmehl, Rinderhackfleisch, Zwiebel, Kokosmilch",
+      "preparation": "Maniokteig nach Packungsanweisung zubereiten, mit gegartem Rindfleisch und Zwiebel füllen und dämpfen, bis der Teig gar ist und die Füllung 74 °C erreicht."
+    },
+    "660": {
+      "source": "VU:Simboro-inspired rolls",
+      "name": "Röllchen nach Simboro-Art",
+      "ingredients": "Süßkartoffel, Kohlblätter, Kokosmilch",
+      "preparation": "Geriebene Süßkartoffel in blanchierte Kohlblätter wickeln und in Kokosmilch weich köcheln."
+    },
+    "661": {
+      "source": "VU:Island fish parcels",
+      "name": "Insel-Fischpäckchen",
+      "ingredients": "Fisch, Kokosmilch, Limette, lebensmittelgeeignete Bananenblätter",
+      "preparation": "Fisch mit Kokosmilch in gereinigte Blätter wickeln, bis 63 °C Kerntemperatur dämpfen und Limette hinzufügen."
+    },
+    "662": {
+      "source": "VU:Breadfruit with coconut",
+      "name": "Brotfrucht mit Kokosmilch",
+      "ingredients": "essbare Brotfrucht, Kokosmilch, Salz",
+      "preparation": "Brotfrucht schälen und entkernen, weich kochen, Kokosmilch hinzufügen und erhitzen."
+    },
+    "663": {
+      "source": "SB:Coconut sweet potato mash",
+      "name": "Süßkartoffelpüree mit Kokoscreme",
+      "ingredients": "Süßkartoffel, Kokoscreme, Salz",
+      "preparation": "Geschälte Süßkartoffel kochen, mit Kokoscreme zerstampfen und gründlich erhitzen."
+    },
+    "664": {
+      "source": "SB:Baked plantains",
+      "name": "Gebackene Kochbananen",
+      "ingredients": "reife Kochbananen, Kokosmilch",
+      "preparation": "Kochbananen schälen und in Scheiben schneiden, mit Kokosmilch weich backen."
+    },
+    "665": {
+      "source": "SB:Tuna and pumpkin soup",
+      "name": "Thunfisch-Kürbis-Suppe",
+      "ingredients": "Thunfisch, Kürbis, Zwiebel, Kokosmilch",
+      "preparation": "Kürbis und Zwiebel weich köcheln, Thunfisch und Kokosmilch hinzufügen und Fisch bis 63 °C Kerntemperatur garen."
+    },
+    "666": {
+      "source": "SB:Island greens with coconut",
+      "name": "Insel-Blattgemüse mit Kokosmilch",
+      "ingredients": "Spinat, Zwiebel, Kokosmilch",
+      "preparation": "Gewaschenen Spinat und Zwiebel in Kokosmilch weich köcheln."
+    },
+    "667": {
+      "source": "BN:Nasi katok",
+      "name": "Nasi katok",
+      "ingredients": "Reis, Hähnchen, Chili, Zwiebel",
+      "preparation": "Reis kochen, Hähnchen bis 74 °C Kerntemperatur braten oder rösten und mit gegarter Chili-Zwiebel-Sauce servieren."
+    },
+    "668": {
+      "source": "BN:Kelupis",
+      "name": "Kelupis",
+      "ingredients": "Klebreis, Kokosmilch, lebensmittelgeeignete Bananenblätter",
+      "preparation": "Eingeweichten Reis mit Kokosmilch in gereinigte Blätter wickeln und weich dämpfen."
+    },
+    "669": {
+      "source": "BN:Pulut panggang",
+      "name": "Pulut panggang",
+      "ingredients": "Klebreis, gegarte Garnelen, Kokosnuss, Bananenblätter",
+      "preparation": "Gekochten Klebreis mit gegarten Garnelen und Kokosnuss füllen, in gereinigte lebensmittelgeeignete Blätter wickeln und grillen, bis alles sehr heiß ist."
+    },
+    "670": {
+      "source": "BN:Kuih cincin",
+      "name": "Kuih cincin – Reisgebäck",
+      "ingredients": "Reismehl, Palmzucker, Wasser, Öl",
+      "preparation": "Mehl mit aufgelöstem Zucker vermengen, kleine Ringe formen und vollständig gar frittieren."
+    },
+    "671": {
+      "source": "TL:Ikan sabuko-inspired fish",
+      "name": "Fisch nach Ikan-sabuko-Art",
+      "ingredients": "Fisch, Tamarinde, Chili, Knoblauch",
+      "preparation": "Fisch mit Tamarinde und Gewürzen würzen und bis 63 °C Kerntemperatur grillen."
+    },
+    "672": {
+      "source": "TL:Feijoada",
+      "name": "Feijoada",
+      "ingredients": "gekochte Bohnen, Schweinefleisch, Tomaten, Zwiebel",
+      "preparation": "Schweinefleisch mit Gemüse weich und sicher gar köcheln, Bohnen hinzufügen und gründlich erhitzen."
+    },
+    "673": {
+      "source": "TL:Bibinka-inspired coconut cake",
+      "name": "Kokoskuchen nach Bibinka-Art",
+      "ingredients": "Reismehl, Kokosmilch, Ei, Zucker",
+      "preparation": "Teig verquirlen und backen, bis er vollständig fest ist und die Mitte 71 °C erreicht."
+    },
+    "674": {
+      "source": "TL:Corn and pumpkin soup",
+      "name": "Mais-Kürbis-Suppe",
+      "ingredients": "Mais, Kürbis, Zwiebel, Brühe",
+      "preparation": "Gemüse in Brühe weich köcheln."
+    },
+    "675": {
+      "source": "BT:Kewa datshi",
+      "name": "Kewa datshi – Kartoffeln mit Käse",
+      "ingredients": "Kartoffeln, Käse, Chili, Butter",
+      "preparation": "Kartoffelscheiben mit Chili weich köcheln, pasteurisierten Käse hinzufügen und schmelzen lassen."
+    },
+    "676": {
+      "source": "BT:Shamu datshi",
+      "name": "Shamu datshi – Pilze mit Käse",
+      "ingredients": "Zuchtpilze, Käse, Chili, Zwiebel",
+      "preparation": "Pilze mit Zwiebel und Chili vollständig garen, Käse hinzufügen und schmelzen lassen."
+    },
+    "677": {
+      "source": "BT:Jasha maru",
+      "name": "Jasha maru – Hähncheneintopf",
+      "ingredients": "Hähnchen, Ingwer, Tomaten, Knoblauch, Chili",
+      "preparation": "Gewürfeltes Hähnchen mit Gemüse und Gewürzen köcheln, bis das Fleisch 74 °C erreicht."
+    },
+    "678": {
+      "source": "BT:Hoentay-inspired dumplings",
+      "name": "Teigtaschen nach Hoentay-Art",
+      "ingredients": "Buchweizenmehl, Rübenblätter, Käse, Zwiebel",
+      "preparation": "Buchweizenteig mit gegartem essbarem Blattgemüse und Käse füllen und vollständig gar dämpfen."
+    },
+    "679": {
+      "source": "MV:Garudhiya",
+      "name": "Garudhiya – Thunfischsuppe",
+      "ingredients": "Thunfisch, Wasser, Salz, Limette, Zwiebel",
+      "preparation": "Thunfisch bis 63 °C Kerntemperatur köcheln und Brühe mit Limette und Zwiebel servieren."
+    },
+    "680": {
+      "source": "MV:Mas riha",
+      "name": "Mas riha – Thunfischcurry",
+      "ingredients": "Thunfisch, Kokosmilch, Currygewürze, Zwiebel",
+      "preparation": "Zwiebel und Gewürze in Kokosmilch köcheln, Thunfisch hinzufügen und bis 63 °C garen."
+    },
+    "681": {
+      "source": "MV:Bajiya",
+      "name": "Bajiya – Thunfischtaschen",
+      "ingredients": "Teig, gegarter Thunfisch, Zwiebel, Currygewürze",
+      "preparation": "Teig mit gegartem Thunfisch und Zwiebel füllen, verschließen und vollständig gar frittieren."
+    },
+    "682": {
+      "source": "MV:Saagu bondibai",
+      "name": "Saagu bondibai – Sagodessert",
+      "ingredients": "Sago in Lebensmittelqualität, Kokosmilch, Zucker, Kardamom",
+      "preparation": "Sago nach Anleitung durchsichtig kochen, Kokosmilch und Gewürze hinzufügen und dicklich köcheln."
+    },
+    "683": {
+      "source": "AF:Kabuli palaw",
+      "name": "Kabuli palaw",
+      "ingredients": "Reis, Lamm, Karotten, Rosinen, Kreuzkümmel",
+      "preparation": "Lamm weich köcheln, Reis in der Brühe garen und mit angeschwitzten Karotten und Rosinen garnieren."
+    },
+    "684": {
+      "source": "AF:Bolani",
+      "name": "Bolani – gefüllte Fladen",
+      "ingredients": "Mehl, Wasser, Kartoffel, Frühlingszwiebeln",
+      "preparation": "Dünnen Teig mit gekochten zerstampften Kartoffeln und Frühlingszwiebeln füllen, zusammenklappen und gar braten."
+    },
+    "685": {
+      "source": "AF:Ashak",
+      "name": "Ashak – Lauchteigtaschen",
+      "ingredients": "Teigtaschenteig, Lauch, Joghurt, Rinderhackfleisch",
+      "preparation": "Mit Lauch gefüllte Teigtaschen gar kochen und mit Joghurt und bis 71 °C gegarter Rindfleischsauce servieren."
+    },
+    "686": {
+      "source": "AF:Firni",
+      "name": "Firni – Reismehlpudding",
+      "ingredients": "Milch, Reismehl, Zucker, Kardamom",
+      "preparation": "Reismehl in Milch einrühren, dick und vollständig gar köcheln und zügig kühlen."
+    },
+    "687": {
+      "source": "TM:Palaw",
+      "name": "Palaw",
+      "ingredients": "Reis, Lamm, Karotte, Zwiebel",
+      "preparation": "Lamm und Gemüse weich köcheln, Reis und Wasser hinzufügen und weich garen."
+    },
+    "688": {
+      "source": "TM:Ichlekli",
+      "name": "Ichlekli – Fleischpastete",
+      "ingredients": "Mehl, Lammhackfleisch, Zwiebel, Wasser",
+      "preparation": "Gewürztes Fleisch in dünnen Teig einschließen und backen, bis die Füllung 71 °C erreicht."
+    },
+    "689": {
+      "source": "TM:Gutap with greens",
+      "name": "Gutap mit Blattgemüse",
+      "ingredients": "Mehl, Wasser, Spinat, Zwiebel",
+      "preparation": "Dünnen Teig mit gegartem Spinat und Zwiebel füllen, zusammenklappen und gar braten."
+    },
+    "690": {
+      "source": "TM:Pishme",
+      "name": "Pishme – frittiertes Hefegebäck",
+      "ingredients": "Mehl, Hefe, Milch, Öl",
+      "preparation": "Teig gehen lassen, kleine Stücke schneiden und innen vollständig gar frittieren."
+    },
+    "691": {
+      "source": "KP:Onban-inspired rice soup",
+      "name": "Reissuppe nach Onban-Art",
+      "ingredients": "Reis, Hähnchen, Pilze, Brühe",
+      "preparation": "Hähnchen in Brühe bis 74 °C garen, gegarte Pilze hinzufügen und über Reis servieren."
+    },
+    "692": {
+      "source": "KP:Nokdujeon",
+      "name": "Nokdujeon – Mungbohnenpfannkuchen",
+      "ingredients": "Mungbohnen, Zwiebel, Kimchi, Öl",
+      "preparation": "Mungbohnen im Kühlschrank einweichen, zerkleinern, mit Gemüse vermengen und Pfannkuchen vollständig gar braten."
+    },
+    "693": {
+      "source": "KP:Dubu bap-inspired tofu rice",
+      "name": "Tofu mit Reis nach Dubu-bap-Art",
+      "ingredients": "fester Tofu, Reis, Chili, Frühlingszwiebeln",
+      "preparation": "Tofutaschen heiß braten, mit frisch gekochtem Reis füllen und mit Chili und Frühlingszwiebeln würzen."
+    },
+    "694": {
+      "source": "KP:Songpyeon-inspired rice cakes",
+      "name": "Reisküchlein nach Songpyeon-Art",
+      "ingredients": "Reismehl, Wasser, Sesam, Zucker",
+      "preparation": "Reisteig mit Sesam und Zucker füllen, verschließen und vollständig gar dämpfen."
+    },
+    "695": {
+      "source": "BY:Machanka",
+      "name": "Machanka – Schweinefleisch in Rahmsauce",
+      "ingredients": "Schweinefleisch, Zwiebel, Mehl, Sauerrahm",
+      "preparation": "Schweinefleisch weich und sicher gar köcheln, Sauce mit Mehl und Sauerrahm binden und vollständig durchgaren."
+    },
+    "696": {
+      "source": "BY:Kartofelnaya babka",
+      "name": "Kartofelnaya babka – Kartoffelauflauf",
+      "ingredients": "Kartoffel, Zwiebel, Ei, gegarter Speck",
+      "preparation": "Geriebene Kartoffeln mit Zwiebel, Ei und Speck vermengen und backen, bis die Kartoffeln weich sind und die Mitte 71 °C erreicht."
+    },
+    "697": {
+      "source": "BY:Kolduny",
+      "name": "Kolduny – gefüllte Kartoffelpuffer",
+      "ingredients": "Kartoffeln, Schweinehackfleisch, Zwiebel, Stärke",
+      "preparation": "Gewürztes Schweinehackfleisch in geriebener Kartoffelmasse einschließen und sanft braten, bis die Füllung 71 °C erreicht."
+    },
+    "698": {
+      "source": "BY:Krambambula-inspired spiced tea",
+      "name": "Gewürztee nach Krambambula-Art",
+      "ingredients": "Tee, Honig, Zimt, Nelken",
+      "preparation": "Tee mit Gewürzen ziehen lassen, abseihen und Honig hinzufügen. Alkoholfreie Variante."
+    },
+    "699": {
+      "source": "RU:Shchi",
+      "name": "Schtschi – Kohlsuppe",
+      "ingredients": "Kohl, Kartoffel, Karotte, Zwiebel, Brühe",
+      "preparation": "Geschnittenes Gemüse in Brühe weich köcheln."
     }
   }
 };
