@@ -3518,5 +3518,335 @@ window.SUNLIGHT_HONEY_LOCALES = {
         "Không có con số cố định chung trên toàn thế giới. Mật ong có thể được phân loại theo nguồn hoa chủ đạo, nguồn mật hoa hoặc dịch ngọt, vùng địa lý, cách chế biến hay kết cấu. Hàng trăm tên gọi theo hoa và vùng miền được sử dụng. Một loại mật có thể thuộc nhiều nhóm cùng lúc."
       ]
     }
+  },
+  "th": {
+    "ui": [
+      "น้ำผึ้ง",
+      "เรียนรู้ชนิดของน้ำผึ้ง ผึ้ง เนื้อสัมผัส และการบริโภคอย่างปลอดภัย",
+      "ห้ามให้น้ำผึ้งแก่ทารกอายุต่ำกว่า 12 เดือน น้ำผึ้งมีน้ำตาลอิสระ ควรบริโภคแต่พอเหมาะ",
+      "ทั้งหมด",
+      "ชนิด",
+      "เนื้อสัมผัส",
+      "โภชนาการและคุณภาพ",
+      "ผึ้ง",
+      "ดาวน์โหลดรูปภาพ",
+      "แชร์",
+      "คัดลอก",
+      "คัดลอกแล้ว",
+      "ไม่สามารถดำเนินการได้",
+      "แหล่งข้อมูล",
+      "บทความภาษาอังกฤษ — กำลังแปล",
+      "← อาหารเก็บรักษาแบบโฮมเมด"
+    ],
+    "articles": {
+      "acacia": [
+        "น้ำผึ้งอะคาเซีย",
+        "โดยทั่วไปผลิตจากดอกโรบินเนีย (Robinia pseudoacacia) ไม่ใช่ต้นอะคาเซียแท้ มีสีอ่อนและรสละมุน มักคงสภาพเป็นของเหลวได้นานกว่าเนื่องจากองค์ประกอบของน้ำตาล เหมาะกับชา น้ำสลัด และของหวานรสเบา"
+      ],
+      "linden": [
+        "น้ำผึ้งดอกลินเดน",
+        "ผึ้งเข้าเก็บน้ำหวานจากดอกลินเดน (Tilia) ที่มีกลิ่นหอม น้ำผึ้งมีสีตั้งแต่เหลืองอ่อนถึงสีอำพันและมีกลิ่นสมุนไพรเฉพาะตัว รสชาติแตกต่างตามภูมิภาคและฤดูกาล เหมาะรับประทานกับเครื่องดื่มและชีสสด"
+      ],
+      "buckwheat": [
+        "น้ำผึ้งบักวีต",
+        "ได้จากดอกบักวีต (Fagopyrum esculentum) มักมีสีเข้มและรสเข้มข้นคล้ายมอลต์หรือกลิ่นดิน เหมาะกับขนมปังขิง น้ำหมัก และขนมอบธัญพืชเต็มเมล็ด สีเพียงอย่างเดียวไม่สามารถยืนยันความบริสุทธิ์ได้"
+      ],
+      "sunflower": [
+        "น้ำผึ้งดอกทานตะวัน",
+        "ผึ้งเก็บน้ำหวานจากทานตะวัน (Helianthus annuus) น้ำผึ้งสดมักมีสีทองและอาจตกผลึกค่อนข้างเร็วเป็นมวลแข็งสีอ่อน นี่เป็นการเปลี่ยนแปลงทางกายภาพตามธรรมชาติ ไม่ใช่หลักฐานการปลอมปน ใช้ทาขนมปังหรือผสมในโจ๊กธัญพืช"
+      ],
+      "rapeseed": [
+        "น้ำผึ้งดอกเรพซีด",
+        "ได้จากดอกเรพซีด (Brassica napus) มักมีสีอ่อนและรสไม่จัด ตกผลึกเร็วเนื่องจากสัดส่วนของน้ำตาล น้ำผึ้งเรพซีดที่มีผลึกละเอียดเหมาะอย่างยิ่งสำหรับทาขนมปัง"
+      ],
+      "clover": [
+        "น้ำผึ้งดอกโคลเวอร์",
+        "พืชสกุลโคลเวอร์ (Trifolium) ให้น้ำหวานที่มักมีรสดอกไม้อ่อน ๆ สีและความเร็วในการตกผลึกขึ้นอยู่กับชนิดพืชที่ผึ้งไปเยือน เป็นน้ำผึ้งอเนกประสงค์สำหรับโยเกิร์ตและขนมอบ"
+      ],
+      "lavender": [
+        "น้ำผึ้งดอกลาเวนเดอร์",
+        "ได้จากน้ำหวานของลาเวนเดอร์ (Lavandula) เป็นหลัก มักมีกลิ่นหอมของดอกไม้และบางครั้งมีกลิ่นสมุนไพร แตกต่างจากน้ำผึ้งที่เติมกลิ่นลาเวนเดอร์ เหมาะเสิร์ฟกับผลไม้หรือชีสเนื้อนุ่ม"
+      ],
+      "chestnut": [
+        "น้ำผึ้งดอกเกาลัด",
+        "น้ำผึ้งจากเกาลัดชนิดรับประทานได้ (Castanea sativa) มักมีสีอำพันเข้ม รสเข้มข้นและบางครั้งขมเล็กน้อย เข้ากันดีกับชีสบ่ม เกาลัดชนิดนี้ไม่ใช่พืชชนิดเดียวกับฮอร์สเชสต์นัต"
+      ],
+      "heather": [
+        "น้ำผึ้งดอกเฮเทอร์",
+        "เฮเทอร์ (Calluna vulgaris) ให้น้ำผึ้งกลิ่นหอมเฉพาะตัวที่อาจมีเนื้อสัมผัสคล้ายเจล ลักษณะนี้แตกต่างจากการตกผลึกทั่วไป รสเด่นเหมาะกับขนมปังสีเข้มและชีส"
+      ],
+      "manuka": [
+        "น้ำผึ้งมานูกา",
+        "ได้จาก Leptospermum scoparium ในนิวซีแลนด์ และมีการผลิตที่เกี่ยวข้องในออสเตรเลีย สามารถวัดระดับเมทิลไกลออกซาลได้ โดยระบบรับรองมีความแตกต่างกัน น้ำผึ้งมานูกาสำหรับบริโภคไม่สามารถทดแทนการรักษาทางการแพทย์หรือผลิตภัณฑ์ทางการแพทย์ปลอดเชื้อสำหรับแผลได้"
+      ],
+      "wildflower": [
+        "น้ำผึ้งดอกไม้ป่า",
+        "น้ำผึ้งจากน้ำหวานของพืชหลายชนิด สี กลิ่น และเนื้อสัมผัสเปลี่ยนไปตามสภาพแวดล้อมและฤดูกาล ชื่อดอกไม้บ่งบอกแหล่งที่มาหลัก ไม่จำเป็นต้องมาจากพืชเพียงชนิดเดียว"
+      ],
+      "honeydew": [
+        "น้ำผึ้งจากฮันนีดิว",
+        "ผึ้งไม่ได้เก็บเฉพาะน้ำหวานจากดอกไม้ แต่ยังเก็บสารคัดหลั่งที่มีน้ำตาลจากพืชหรือมูลสารหวานของแมลงที่กินพืช น้ำผึ้งฮันนีดิวจากป่ามักมีสีเข้มและมีกลิ่นดอกไม้น้อยกว่า เป็นประเภทน้ำผึ้งที่ได้รับการยอมรับ ไม่ใช่ผลิตภัณฑ์ปลอม"
+      ],
+      "crystallization": [
+        "น้ำผึ้งเหลว ข้น และตกผลึก",
+        "กลูโคสในน้ำผึ้งหลายชนิดเกิดผลึกตามธรรมชาติ สัดส่วนน้ำตาล ความชื้น อุณหภูมิ และแกนผลึกส่งผลต่อความเร็วและเนื้อสัมผัส น้ำผึ้งที่แข็งตัวอาจเป็นน้ำผึ้งแท้ได้ หากต้องการให้กลับมานุ่ม ให้อุ่นภาชนะในน้ำอุ่นอย่างอ่อนโยน หลีกเลี่ยงความร้อนสูงและน้ำเข้าภาชนะ"
+      ],
+      "cream": [
+        "น้ำผึ้งเนื้อครีม",
+        "การควบคุมการตกผลึกให้ละเอียดทำให้เนื้อเนียนและทาได้ง่าย น้ำผึ้งเนื้อครีมบริสุทธิ์ไม่จำเป็นต้องมีครีมหรือผลิตภัณฑ์นม ตรวจสอบส่วนผสมเพราะบางผลิตภัณฑ์เติมผลไม้หรือสารแต่งกลิ่น"
+      ],
+      "comb": [
+        "น้ำผึ้งรวง",
+        "จำหน่ายน้ำผึ้งในรวงขี้ผึ้งที่รับประทานได้ สามารถกินโดยตรงหรือบีบออกจากช่องรวง ขี้ผึ้งสามารถเคี้ยวแล้วคายทิ้งได้ เช่นเดียวกับน้ำผึ้งอื่น ๆ ห้ามให้ทารกอายุต่ำกว่า 12 เดือนรับประทาน"
+      ],
+      "nutrition": [
+        "คุณค่าทางโภชนาการและประโยชน์ที่อาจได้รับ",
+        "น้ำผึ้งประกอบด้วยน้ำตาลและน้ำเป็นหลัก มีสารประกอบอื่นปริมาณเล็กน้อย ให้พลังงาน แต่จัดเป็นน้ำตาลอิสระและควรบริโภคแต่พอเหมาะ อาจช่วยบรรเทาอาการไอในผู้ที่มีอายุมากกว่าหนึ่งปี แต่ไม่รักษาการติดเชื้อหรือทดแทนการรักษา"
+      ],
+      "storage": [
+        "การเก็บรักษาอย่างปลอดภัยและคุณภาพ",
+        "เก็บน้ำผึ้งในภาชนะสำหรับอาหารที่สะอาดและปิดสนิท ในที่แห้ง ห่างจากความร้อนและแสงแดดโดยตรง ใช้ช้อนสะอาดและแห้ง ฟองที่คงอยู่นาน กลิ่นเปรี้ยว หรือการหมักผิดปกติอาจบ่งชี้ความชื้นมากเกินไปหรือการเสื่อมเสีย การทดสอบด้วยน้ำหรือไฟที่บ้านไม่สามารถยืนยันความแท้ได้อย่างน่าเชื่อถือ"
+      ],
+      "safety": [
+        "ใครควรหลีกเลี่ยงน้ำผึ้ง",
+        "ห้ามให้น้ำผึ้งแก่ทารกอายุต่ำกว่า 12 เดือน แม้ผ่านการปรุงสุกแล้ว เพราะเสี่ยงต่อโรคโบทูลิซึมในทารก ผู้ที่ทราบว่าแพ้น้ำผึ้งควรหลีกเลี่ยง ผู้เป็นเบาหวานต้องคำนึงถึงปริมาณคาร์โบไฮเดรต น้ำผึ้งไม่ใช่ทางเลือกที่ปราศจากน้ำตาล"
+      ],
+      "bees": [
+        "ผึ้งชนิดใดผลิตน้ำผึ้ง",
+        "ผึ้งพันธุ์ตะวันตก (Apis mellifera) ถูกเลี้ยงอย่างแพร่หลายในภาคเกษตร ผึ้งเอเชีย ได้แก่ Apis cerana, A. dorsata และ A. florea ผึ้งไม่มีเหล็กในก็สะสมน้ำผึ้งเช่นกัน ผึ้งงานเก็บและแปรรูปน้ำหวาน นางพญาวางไข่ ส่วนผึ้งตัวผู้เป็นเพศผู้ ไม่ใช่ผึ้งทุกชนิดที่ผลิตน้ำผึ้งให้เก็บเกี่ยวได้"
+      ],
+      "nectar": [
+        "จากน้ำหวานสู่น้ำผึ้ง",
+        "ผึ้งหาอาหารนำน้ำหวานกลับรัง ผึ้งเติมเอนไซม์ ส่งต่อน้ำหวานระหว่างผึ้งงาน ใส่ในช่องรวงขี้ผึ้งและลดความชื้นด้วยการระเหยและระบายอากาศ น้ำผึ้งที่สุกแล้วอาจถูกปิดด้วยขี้ผึ้ง ฝูงผึ้งใช้เป็นพลังงานสำรอง"
+      ],
+      "pollination": [
+        "การผสมเกสรและการเต้นของผึ้ง",
+        "ขณะหาอาหาร ผึ้งขนถ่ายละอองเรณูระหว่างดอกไม้ ช่วยให้พืชหลายชนิดสืบพันธุ์ การเต้นส่ายท้องสามารถสื่อสารทิศทางและระยะทางไปยังแหล่งอาหาร ปลูกดอกไม้ท้องถิ่นที่หลากหลาย หลีกเลี่ยงสารกำจัดศัตรูพืชที่ไม่จำเป็น และปกป้องถิ่นอาศัยของผึ้งป่ารวมถึงฝูงผึ้งที่เลี้ยง"
+      ],
+      "varieties": [
+        "น้ำผึ้งมีกี่ชนิด",
+        "ไม่มีจำนวนตายตัวที่ใช้ทั่วโลก สามารถจำแนกตามแหล่งดอกไม้หลัก แหล่งน้ำหวานหรือฮันนีดิว ภูมิภาค วิธีแปรรูปหรือเนื้อสัมผัส มีชื่อเรียกตามดอกไม้และภูมิภาคหลายร้อยชื่อ น้ำผึ้งชนิดเดียวอาจอยู่ในหลายประเภทพร้อมกัน"
+      ]
+    }
+  },
+  "id": {
+    "ui": [
+      "Madu",
+      "Kenali jenis madu, lebah, tekstur, dan konsumsi yang aman.",
+      "Jangan berikan madu kepada bayi di bawah 12 bulan. Madu mengandung gula bebas: konsumsi secukupnya.",
+      "Semua",
+      "Jenis",
+      "Tekstur",
+      "Gizi dan mutu",
+      "Lebah",
+      "Unduh gambar",
+      "Bagikan",
+      "Salin",
+      "Disalin",
+      "Tindakan tidak dapat diselesaikan",
+      "Sumber",
+      "Artikel berbahasa Inggris — sedang diterjemahkan.",
+      "← Awetan rumahan"
+    ],
+    "articles": {
+      "acacia": [
+        "Madu akasia",
+        "Biasanya berasal dari robinia (Robinia pseudoacacia), bukan pohon akasia sejati. Berwarna terang dan berasa lembut, madu ini sering tetap cair lebih lama karena komposisi gulanya. Cocok untuk teh, saus salad, dan hidangan penutup ringan."
+      ],
+      "linden": [
+        "Madu linden",
+        "Lebah mengunjungi bunga harum pohon linden (Tilia). Warnanya dapat berkisar dari kuning pucat hingga kuning ambar, dengan aroma herbal yang khas. Rasanya berbeda menurut wilayah dan musim. Nikmati bersama minuman dan keju segar."
+      ],
+      "buckwheat": [
+        "Madu soba",
+        "Berasal dari bunga soba (Fagopyrum esculentum). Biasanya berwarna gelap dengan cita rasa malt atau tanah yang kuat. Cocok untuk roti jahe, bumbu rendaman, dan produk panggang biji-bijian utuh. Warna saja tidak membuktikan kemurnian."
+      ],
+      "sunflower": [
+        "Madu bunga matahari",
+        "Lebah mengumpulkan nektar bunga matahari (Helianthus annuus). Saat segar sering berwarna keemasan dan dapat mengkristal relatif cepat menjadi massa padat berwarna pucat. Ini perubahan fisik normal, bukan bukti pemalsuan. Oleskan pada roti atau campurkan ke bubur."
+      ],
+      "rapeseed": [
+        "Madu rapeseed",
+        "Berasal dari bunga rapeseed (Brassica napus). Biasanya berwarna terang dan berasa lembut, sering cepat mengkristal karena perbandingan gulanya. Madu rapeseed dengan kristal halus sangat cocok sebagai olesan."
+      ],
+      "clover": [
+        "Madu semanggi",
+        "Spesies semanggi (Trifolium) menghasilkan nektar yang umumnya bercita rasa bunga lembut. Warna dan laju kristalisasi bergantung pada campuran tanaman yang dikunjungi lebah. Madu serbaguna sehari-hari untuk yoghurt dan kue panggang."
+      ],
+      "lavender": [
+        "Madu lavender",
+        "Terutama berasal dari nektar lavender (Lavandula). Sering beraroma harum dengan nuansa bunga dan terkadang herbal. Berbeda dari madu yang diberi perisa lavender. Sajikan dengan buah atau keju lunak."
+      ],
+      "chestnut": [
+        "Madu kastanya",
+        "Madu kastanya yang dapat dimakan (Castanea sativa) cenderung berwarna ambar gelap dengan rasa kaya, terkadang pahit. Cocok dengan keju matang. Kastanya ini bukan tanaman yang sama dengan horse chestnut."
+      ],
+      "heather": [
+        "Madu heather",
+        "Heather (Calluna vulgaris) menghasilkan madu beraroma khas yang dapat memiliki tekstur seperti gel. Tekstur ini berbeda dari kristalisasi biasa. Rasanya yang khas cocok dengan roti berwarna gelap dan keju."
+      ],
+      "manuka": [
+        "Madu mānuka",
+        "Berasal dari Leptospermum scoparium di Selandia Baru, dengan produksi terkait di Australia. Kadar metilglioksal dapat diukur; sistem sertifikasinya berbeda-beda. Madu mānuka untuk pangan bukan pengganti perawatan medis atau produk medis steril untuk luka."
+      ],
+      "wildflower": [
+        "Madu bunga liar",
+        "Madu multiflora yang dibuat dari nektar beberapa spesies tanaman. Warna, aroma, dan teksturnya berubah sesuai lingkungan setempat dan musim. Nama bunga menunjukkan sumber yang dominan, bukan selalu satu-satunya tanaman."
+      ],
+      "honeydew": [
+        "Madu embun madu",
+        "Lebah tidak hanya mengumpulkan nektar bunga, tetapi juga sekresi manis tanaman atau ekskresi serangga pemakan tanaman. Madu embun madu dari hutan sering berwarna gelap dan kurang beraroma bunga. Ini kategori madu yang diakui, bukan produk palsu."
+      ],
+      "crystallization": [
+        "Madu cair, kental, dan mengkristal",
+        "Glukosa secara alami membentuk kristal pada banyak jenis madu. Perbandingan gula, kelembapan, suhu, dan inti kristalisasi memengaruhi laju dan tekstur. Madu padat juga dapat asli. Untuk melunakkan, gunakan rendaman air hangat yang lembut, hindari pemanasan berlebihan dan masuknya air ke stoples."
+      ],
+      "cream": [
+        "Madu krim",
+        "Kristalisasi halus yang dikendalikan menghasilkan tekstur lembut dan mudah dioles. Madu krim murni tidak harus mengandung krim atau produk susu. Periksa daftar bahan karena beberapa produk mengandung buah atau perisa tambahan."
+      ],
+      "comb": [
+        "Madu sarang",
+        "Madu dijual di dalam sarang lilin lebah yang dapat dimakan. Dapat dimakan langsung atau diperas dari sel; lilinnya dapat dikunyah lalu dibuang. Seperti madu lain, madu ini tidak boleh diberikan kepada bayi di bawah 12 bulan."
+      ],
+      "nutrition": [
+        "Nilai gizi dan potensi manfaat",
+        "Madu terutama terdiri dari gula dan air, dengan sedikit senyawa lain. Madu menyediakan energi tetapi termasuk gula bebas dan sebaiknya dikonsumsi secukupnya. Madu mungkin meredakan batuk pada orang berusia di atas satu tahun; tidak menyembuhkan infeksi atau menggantikan pengobatan."
+      ],
+      "storage": [
+        "Penyimpanan aman dan mutu",
+        "Simpan madu dalam wadah pangan bersih yang tertutup rapat, di tempat kering, jauh dari panas dan sinar matahari langsung. Gunakan sendok bersih dan kering. Busa yang bertahan, bau asam, atau fermentasi yang tidak biasa dapat menandakan kelembapan berlebih atau kerusakan. Uji rumahan dengan air atau api tidak dapat memastikan keaslian secara andal."
+      ],
+      "safety": [
+        "Siapa yang harus menghindari madu?",
+        "Jangan pernah memberikan madu, termasuk madu yang dimasak, kepada bayi di bawah 12 bulan karena risiko botulisme bayi. Orang yang diketahui alergi terhadap madu harus menghindarinya. Penyandang diabetes harus memperhitungkan kandungan karbohidrat; madu bukan alternatif bebas gula."
+      ],
+      "bees": [
+        "Lebah apa yang menghasilkan madu?",
+        "Lebah madu barat (Apis mellifera) banyak dipelihara dalam pertanian. Lebah madu Asia mencakup Apis cerana, A. dorsata, dan A. florea. Lebah tanpa sengat juga menyimpan madu. Lebah pekerja mengumpulkan dan mengolah nektar, ratu bertelur, sedangkan drone adalah lebah jantan. Tidak semua spesies menghasilkan madu yang dapat dipanen."
+      ],
+      "nectar": [
+        "Dari nektar menjadi madu",
+        "Lebah pencari makan membawa nektar ke sarang. Lebah menambahkan enzim, memindahkan nektar antarpekerja, menaruhnya dalam sel lilin, dan mengurangi kelembapannya melalui penguapan serta ventilasi. Madu matang dapat ditutup dengan lilin. Koloni menggunakannya sebagai cadangan energi."
+      ],
+      "pollination": [
+        "Penyerbukan dan tarian lebah",
+        "Lebah madu memindahkan serbuk sari antarbunga ketika mencari makanan dan mendukung reproduksi banyak tanaman. Tarian goyang dapat menyampaikan arah serta jarak sumber makanan. Tanam beragam bunga lokal, hindari penggunaan pestisida yang tidak perlu, serta lindungi habitat lebah liar dan koloni yang dipelihara."
+      ],
+      "varieties": [
+        "Berapa banyak jenis madu yang ada?",
+        "Tidak ada jumlah tetap yang berlaku universal. Madu dapat digolongkan berdasarkan sumber bunga dominan, asal nektar atau embun madu, wilayah, serta pengolahan atau tekstur. Ratusan nama berdasarkan bunga dan wilayah digunakan. Satu madu dapat masuk ke beberapa kategori sekaligus."
+      ]
+    }
+  },
+  "ms": {
+    "ui": [
+      "Madu",
+      "Kenali jenis madu, lebah, tekstur dan pengambilan yang selamat.",
+      "Jangan beri madu kepada bayi di bawah 12 bulan. Madu mengandungi gula bebas: ambil secara sederhana.",
+      "Semua",
+      "Jenis",
+      "Tekstur",
+      "Pemakanan dan kualiti",
+      "Lebah",
+      "Muat turun gambar",
+      "Kongsi",
+      "Salin",
+      "Disalin",
+      "Tindakan tidak dapat diselesaikan",
+      "Sumber",
+      "Artikel dalam bahasa Inggeris — terjemahan sedang dijalankan.",
+      "← Makanan awet buatan sendiri"
+    ],
+    "articles": {
+      "acacia": [
+        "Madu akasia",
+        "Biasanya dihasilkan daripada robinia (Robinia pseudoacacia), bukannya pokok akasia sebenar. Berwarna cerah dan berperisa lembut, madu ini sering kekal cair lebih lama kerana komposisi gulanya. Sesuai untuk teh, sos salad dan pencuci mulut ringan."
+      ],
+      "linden": [
+        "Madu linden",
+        "Lebah mengunjungi bunga harum pokok linden (Tilia). Warna madu boleh berubah daripada kuning pucat hingga ambar dengan aroma herba yang tersendiri. Rasanya berbeza mengikut kawasan dan musim. Nikmati bersama minuman dan keju segar."
+      ],
+      "buckwheat": [
+        "Madu soba",
+        "Diperoleh daripada bunga soba (Fagopyrum esculentum). Biasanya berwarna gelap dengan rasa malt atau tanah yang kuat. Sesuai untuk roti halia, bahan perapan dan produk bakeri bijirin penuh. Warna sahaja tidak membuktikan ketulenan."
+      ],
+      "sunflower": [
+        "Madu bunga matahari",
+        "Lebah mengumpulkan nektar bunga matahari (Helianthus annuus). Madu segar sering berwarna keemasan dan boleh menghablur agak cepat menjadi jisim pejal berwarna cerah. Ini perubahan fizikal biasa, bukan bukti pemalsuan. Sapukan pada roti atau campurkan ke dalam bubur."
+      ],
+      "rapeseed": [
+        "Madu biji sesawi",
+        "Diperoleh daripada bunga Brassica napus. Biasanya berwarna cerah dan berperisa lembut, sering menghablur dengan cepat disebabkan nisbah gulanya. Madu biji sesawi dengan hablur halus sangat sesuai dijadikan sapuan."
+      ],
+      "clover": [
+        "Madu semanggi",
+        "Spesies semanggi (Trifolium) memberikan nektar yang lazimnya berperisa bunga lembut. Warna dan kadar penghabluran bergantung pada campuran tumbuhan yang dikunjungi lebah. Madu serba guna untuk yogurt dan hidangan bakeri."
+      ],
+      "lavender": [
+        "Madu lavender",
+        "Terutamanya berasal daripada nektar lavender (Lavandula). Lazimnya harum dengan nota bunga dan kadangkala herba. Berbeza daripada madu yang ditambah perisa lavender. Hidangkan bersama buah-buahan atau keju lembut."
+      ],
+      "chestnut": [
+        "Madu berangan",
+        "Madu daripada berangan yang boleh dimakan (Castanea sativa) cenderung berwarna ambar gelap dengan rasa yang kaya, kadangkala pahit. Sesuai dengan keju matang. Berangan ini bukan tumbuhan yang sama dengan horse chestnut."
+      ],
+      "heather": [
+        "Madu heather",
+        "Heather (Calluna vulgaris) menghasilkan madu beraroma tersendiri yang boleh mempunyai tekstur seperti gel. Tekstur ini berbeza daripada penghabluran biasa. Rasanya yang tersendiri sesuai dengan roti berwarna gelap dan keju."
+      ],
+      "manuka": [
+        "Madu mānuka",
+        "Berasal daripada Leptospermum scoparium di New Zealand, dengan pengeluaran berkaitan di Australia. Paras metilglioksal boleh diukur; sistem pensijilan berbeza-beza. Madu mānuka gred makanan bukan pengganti rawatan perubatan atau produk perubatan steril untuk luka."
+      ],
+      "wildflower": [
+        "Madu bunga liar",
+        "Madu pelbagai bunga yang dibuat daripada nektar beberapa spesies tumbuhan. Warna, aroma dan teksturnya berubah mengikut persekitaran tempatan dan musim. Nama bunga menunjukkan sumber utama, bukan semestinya satu tumbuhan sahaja."
+      ],
+      "honeydew": [
+        "Madu embun madu",
+        "Lebah bukan sahaja mengumpul nektar bunga, malah rembesan manis tumbuhan atau perkumuhan serangga pemakan tumbuhan. Madu embun madu dari hutan sering berwarna gelap dan kurang beraroma bunga. Ini kategori madu yang diiktiraf, bukan produk palsu."
+      ],
+      "crystallization": [
+        "Madu cair, pekat dan berhablur",
+        "Glukosa membentuk hablur secara semula jadi dalam banyak jenis madu. Nisbah gula, kelembapan, suhu dan nukleus penghabluran mempengaruhi kadar dan tekstur. Madu pejal juga boleh tulen. Untuk melembutkannya, gunakan rendaman air suam dengan lembut, elakkan pemanasan berlebihan dan kemasukan air ke dalam balang."
+      ],
+      "cream": [
+        "Madu krim",
+        "Penghabluran halus yang terkawal menghasilkan tekstur licin dan mudah disapu. Madu krim tulen tidak semestinya mengandungi krim atau produk tenusu. Semak senarai ramuan kerana sesetengah produk mengandungi buah atau perisa tambahan."
+      ],
+      "comb": [
+        "Madu sarang",
+        "Madu dijual di dalam sarang lilin lebah yang boleh dimakan. Boleh dimakan terus atau diperah daripada sel; lilin boleh dikunyah kemudian dibuang. Seperti madu lain, ia tidak boleh diberikan kepada bayi di bawah 12 bulan."
+      ],
+      "nutrition": [
+        "Nilai pemakanan dan potensi manfaat",
+        "Madu kebanyakannya terdiri daripada gula dan air, dengan sedikit sebatian lain. Madu membekalkan tenaga tetapi tergolong dalam gula bebas dan patut diambil secara sederhana. Mungkin melegakan batuk bagi individu berumur lebih setahun; tidak menyembuhkan jangkitan atau menggantikan rawatan."
+      ],
+      "storage": [
+        "Penyimpanan selamat dan kualiti",
+        "Simpan madu dalam bekas makanan yang bersih dan bertutup rapat, di tempat kering, jauh daripada haba dan cahaya matahari langsung. Gunakan sudu yang bersih dan kering. Buih berterusan, bau masam atau penapaian luar biasa mungkin menunjukkan kelembapan berlebihan atau kerosakan. Ujian di rumah dengan air atau api tidak dapat memastikan ketulenan dengan andal."
+      ],
+      "safety": [
+        "Siapa yang patut mengelakkan madu?",
+        "Jangan sekali-kali memberikan madu, termasuk madu yang dimasak, kepada bayi di bawah 12 bulan kerana risiko botulisme bayi. Individu yang diketahui alah kepada madu perlu mengelakkannya. Penghidap diabetes mesti mengambil kira kandungan karbohidrat; madu bukan alternatif bebas gula."
+      ],
+      "bees": [
+        "Lebah manakah yang menghasilkan madu?",
+        "Lebah madu barat (Apis mellifera) dipelihara secara meluas dalam pertanian. Lebah madu Asia termasuk Apis cerana, A. dorsata dan A. florea. Lebah kelulut juga menyimpan madu. Lebah pekerja mengumpul dan memproses nektar; ratu bertelur, manakala dron ialah lebah jantan. Tidak semua spesies lebah menghasilkan madu yang boleh dituai."
+      ],
+      "nectar": [
+        "Daripada nektar kepada madu",
+        "Lebah pencari makanan membawa nektar ke sarang. Lebah menambah enzim, memindahkan nektar antara pekerja, meletakkannya dalam sel lilin dan mengurangkan kelembapan melalui penyejatan serta pengudaraan. Madu matang boleh ditutup dengan lilin. Koloni menggunakannya sebagai simpanan tenaga."
+      ],
+      "pollination": [
+        "Pendebungaan dan tarian lebah",
+        "Lebah madu memindahkan debunga antara bunga ketika mencari makanan, membantu pembiakan banyak tumbuhan. Tarian goyang boleh menyampaikan maklumat tentang arah dan jarak sumber makanan. Tanam pelbagai bunga tempatan, elakkan penggunaan racun perosak yang tidak perlu dan lindungi habitat lebah liar serta koloni yang dipelihara."
+      ],
+      "varieties": [
+        "Berapa banyakkah jenis madu yang wujud?",
+        "Tiada jumlah tetap sejagat. Madu boleh dikelaskan berdasarkan sumber bunga utama, asal nektar atau embun madu, kawasan, pemprosesan atau tekstur. Ratusan nama berdasarkan bunga dan kawasan digunakan. Satu madu boleh tergolong dalam beberapa kategori serentak."
+      ]
+    }
   }
 };
