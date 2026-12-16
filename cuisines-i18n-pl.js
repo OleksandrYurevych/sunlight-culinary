@@ -1,4 +1,4 @@
-/* Partial translation: 600/1000. Not enabled until complete. */
+/* Partial translation: 700/1000. Not enabled until complete. */
 window.SUNLIGHT_CUISINES_PL={
   "labels": [
     "Kuchnie świata",
@@ -3612,6 +3612,606 @@ window.SUNLIGHT_CUISINES_PL={
       "name": "Tourtière – kanadyjski placek mięsny",
       "ingredients": "ciasto na tartę, mielona wieprzowina, cebula, ziemniak, przyprawy",
       "preparation": "Usmaż mięso z cebulą i ziemniakiem do osiągnięcia 71°C w mięsie, zamknij nadzienie w cieście i piecz do pełnego wypieczenia."
+    },
+    "600": {
+      "source": "CA:Butter tarts",
+      "name": "Babeczki maślane",
+      "ingredients": "ciasto kruche, masło, brązowy cukier, jajko",
+      "preparation": "Napełnij foremki wyłożone ciastem masą z masła, cukru i jajka; piecz do osiągnięcia 71°C w nadzieniu."
+    },
+    "601": {
+      "source": "CA:Split pea soup",
+      "name": "Zupa z grochu łuskanego",
+      "ingredients": "groch łuskany, marchew, cebula, gotowana szynka",
+      "preparation": "Gotuj groch i warzywa do miękkości, dodaj szynkę i dokładnie podgrzej."
+    },
+    "602": {
+      "source": "CA:Maple baked beans",
+      "name": "Fasola pieczona z syropem klonowym",
+      "ingredients": "ugotowana drobna biała fasola, syrop klonowy, cebula, musztarda",
+      "preparation": "Połącz fasolę z cebulą, syropem i musztardą, piecz pod przykryciem, aż zacznie bulgotać."
+    },
+    "603": {
+      "source": "CU:Ropa vieja",
+      "name": "Ropa vieja – szarpana wołowina",
+      "ingredients": "wołowina, pomidory, papryka, cebula, kmin rzymski",
+      "preparation": "Duś wołowinę do miękkości, rozdziel na włókna i duś z pomidorami, papryką i cebulą."
+    },
+    "604": {
+      "source": "CU:Picadillo",
+      "name": "Picadillo",
+      "ingredients": "mielona wołowina, pomidory, cebula, oliwki, rodzynki",
+      "preparation": "Usmaż mięso do 71°C, dodaj pomidory, cebulę, oliwki i rodzynki, następnie duś."
+    },
+    "605": {
+      "source": "CU:Tostones",
+      "name": "Tostones",
+      "ingredients": "zielone banany plantany, olej, sól",
+      "preparation": "Obrane kawałki plantanów smaż do miękkości, spłaszcz i smaż ponownie do uzyskania chrupkości."
+    },
+    "606": {
+      "source": "CU:Flan cubano",
+      "name": "Flan cubano – kubański flan",
+      "ingredients": "jajka, mleko skondensowane, mleko, cukier",
+      "preparation": "Wlej masę jajeczno-mleczną na karmel w formie, piecz w kąpieli wodnej do 71°C w środku i szybko schłodź."
+    },
+    "607": {
+      "source": "JM:Jerk chicken",
+      "name": "Kurczak jerk",
+      "ingredients": "kurczak, ziele angielskie, tymianek, chili, dymka",
+      "preparation": "Marynuj kurczaka z przyprawami w lodówce, piecz lub grilluj do 74°C wewnątrz mięsa."
+    },
+    "608": {
+      "source": "JM:Jamaican beef patty",
+      "name": "Jamajskie pierożki z wołowiną",
+      "ingredients": "ciasto kruche, mielona wołowina, cebula, przyprawy curry",
+      "preparation": "Usmaż mięso z przyprawami do 71°C, napełnij krążki ciasta i piecz do pełnego wypieczenia."
+    },
+    "609": {
+      "source": "JM:Festival",
+      "name": "Festival – jamajskie smażone bułeczki",
+      "ingredients": "mąka, kasza kukurydziana, cukier, proszek do pieczenia, woda",
+      "preparation": "Wymieszaj ciasto, uformuj małe podłużne kawałki i smaż do pełnej gotowości w środku."
+    },
+    "610": {
+      "source": "JM:Callaloo-style greens",
+      "name": "Szpinak w stylu callaloo",
+      "ingredients": "szpinak, pomidory, cebula, tymianek",
+      "preparation": "Podsmaż umyty szpinak z cebulą, pomidorami i tymiankiem do miękkości. Wersja ze szpinakiem."
+    },
+    "611": {
+      "source": "DO:Sancocho dominicano",
+      "name": "Sancocho dominicano",
+      "ingredients": "kurczak, wołowina, dynia, plantany, ziemniaki",
+      "preparation": "Gotuj wołowinę do miękkości, dodaj kurczaka i warzywa, gotuj do 74°C w kurczaku i zmiękczenia warzyw."
+    },
+    "612": {
+      "source": "DO:Habichuelas guisadas",
+      "name": "Habichuelas guisadas – duszona fasola",
+      "ingredients": "ugotowana fasola, pomidory, cebula, czosnek, oregano",
+      "preparation": "Duś ugotowaną fasolę z podsmażoną cebulą, czosnkiem, oregano i pomidorami do zgęstnienia."
+    },
+    "613": {
+      "source": "DO:Pollo guisado",
+      "name": "Pollo guisado – duszony kurczak",
+      "ingredients": "kurczak, pomidory, papryka, cebula, oregano",
+      "preparation": "Zrumień kurczaka, dodaj warzywa i duś, aż mięso osiągnie 74°C."
+    },
+    "614": {
+      "source": "DO:Habichuelas con dulce",
+      "name": "Habichuelas con dulce – słodka fasola",
+      "ingredients": "ugotowana czerwona fasola, mleko, mleko kokosowe, cukier, cynamon",
+      "preparation": "Zmiksuj fasolę z mlekiem, gotuj na małym ogniu z mlekiem kokosowym, cukrem i cynamonem do kremowej konsystencji."
+    },
+    "615": {
+      "source": "CR:Olla de carne",
+      "name": "Olla de carne – zupa wołowa",
+      "ingredients": "wołowina, kukurydza, ziemniaki, marchew, dynia",
+      "preparation": "Gotuj wołowinę do miękkości, dodaj warzywa i gotuj, aż zmiękną."
+    },
+    "616": {
+      "source": "CR:Chorreadas",
+      "name": "Chorreadas – placuszki kukurydziane",
+      "ingredients": "świeża kukurydza, mąka, mleko, olej",
+      "preparation": "Zmiksuj kukurydzę z mąką i mlekiem, smaż małe placuszki do pełnej gotowości."
+    },
+    "617": {
+      "source": "CR:Picadillo de chayote",
+      "name": "Picadillo de chayote",
+      "ingredients": "kolczoch jadalny, cebula, mielona wołowina, czosnek",
+      "preparation": "Usmaż wołowinę do 71°C, dodaj obrany i pokrojony kolczoch oraz cebulę, duś do miękkości."
+    },
+    "618": {
+      "source": "CR:Arroz con pollo",
+      "name": "Arroz con pollo – ryż z kurczakiem",
+      "ingredients": "ryż, kurczak, marchew, papryka, groszek",
+      "preparation": "Ugotuj kurczaka do 74°C, rozdziel mięso na włókna i połącz z ryżem oraz warzywami ugotowanymi w bulionie."
+    },
+    "619": {
+      "source": "CL:Pastel de choclo",
+      "name": "Pastel de choclo – zapiekanka kukurydziana",
+      "ingredients": "kukurydza, mleko, mielona wołowina, cebula",
+      "preparation": "Usmaż wołowinę z cebulą do 71°C, przykryj ugotowanym purée kukurydzianym i zapiekaj do zrumienienia oraz pełnego podgrzania."
+    },
+    "620": {
+      "source": "CL:Cazuela de ave",
+      "name": "Cazuela de ave – zupa z kurczaka",
+      "ingredients": "kurczak, ziemniaki, dynia, kukurydza, ryż",
+      "preparation": "Gotuj kurczaka z warzywami i ryżem do miękkości i osiągnięcia 74°C w mięsie."
+    },
+    "621": {
+      "source": "CL:Sopaipillas",
+      "name": "Sopaipillas – smażone placki dyniowe",
+      "ingredients": "mąka, ugotowana dynia, masło, olej",
+      "preparation": "Zagnieć ciasto z dyni i mąki, wytnij krążki i smaż do pełnej gotowości."
+    },
+    "622": {
+      "source": "CL:Leche asada",
+      "name": "Leche asada – pieczony deser mleczny",
+      "ingredients": "mleko, jajka, cukier, wanilia",
+      "preparation": "Roztrzep składniki, piecz w naczyniu do 71°C w środku, szybko schłodź."
+    },
+    "623": {
+      "source": "EC:Locro de papa",
+      "name": "Locro de papa – zupa ziemniaczana",
+      "ingredients": "ziemniaki, mleko, cebula, ser, annato",
+      "preparation": "Gotuj ziemniaki z cebulą i annato, częściowo rozgnieć, dodaj mleko i ser, dokładnie podgrzej."
+    },
+    "624": {
+      "source": "EC:Encebollado",
+      "name": "Encebollado – zupa z tuńczyka",
+      "ingredients": "tuńczyk, przemysłowo przetworzony obrany maniok jadalny, pomidory, cebula, limonka",
+      "preparation": "Użyj przetworzonego manioku przygotowanego zgodnie z instrukcją; gotuj tuńczyka w bulionie pomidorowym do 63°C, dodaj maniok i cebulę z limonką."
+    },
+    "625": {
+      "source": "EC:Bolón de verde",
+      "name": "Bolón de verde – kulki z plantanów",
+      "ingredients": "zielone plantany, ser, olej",
+      "preparation": "Ugotuj obrane plantany do miękkości, rozgnieć z serem, uformuj kulki i smaż, aż będą gorące w środku."
+    },
+    "626": {
+      "source": "EC:Arroz con menestra",
+      "name": "Arroz con menestra – ryż z soczewicą",
+      "ingredients": "ryż, soczewica, pomidory, cebula, kmin rzymski",
+      "preparation": "Gotuj soczewicę z warzywami do miękkości, podawaj z ugotowanym ryżem."
+    },
+    "627": {
+      "source": "BO:Silpancho",
+      "name": "Silpancho",
+      "ingredients": "kotlet wołowy, bułka tarta, ryż, ziemniaki, jajko",
+      "preparation": "Obtocz cały kotlet wołowy w bułce tartej, usmaż do 63°C i odstaw na trzy minuty; podawaj z ugotowanym ryżem, ziemniakami i całkowicie ściętym jajkiem."
+    },
+    "628": {
+      "source": "BO:Salteñas-inspired pastry",
+      "name": "Pierożki inspirowane salteñas",
+      "ingredients": "ciasto kruche, mielona wołowina, ziemniaki, groszek, cebula",
+      "preparation": "Usmaż nadzienie z wołowiny i warzyw do 71°C, szybko schłodź, napełnij ciasto i piecz do wypieczenia."
+    },
+    "629": {
+      "source": "BO:Majadito",
+      "name": "Majadito",
+      "ingredients": "ryż, ugotowana wołowina, cebula, pomidory, jajko",
+      "preparation": "Ugotuj ryż z pomidorami i cebulą, dodaj rozdrobnioną ugotowaną wołowinę i dokładnie podgrzej; podawaj z ugotowanym jajkiem."
+    },
+    "630": {
+      "source": "BO:Humintas al horno",
+      "name": "Humintas al horno",
+      "ingredients": "świeża kukurydza, ser, masło, anyż",
+      "preparation": "Zmiel kukurydzę, wymieszaj z serem, masłem i anyżem, piecz w małych naczyniach, aż masa się zetnie."
+    },
+    "631": {
+      "source": "PY:Chipa",
+      "name": "Chipa – serowe bułeczki",
+      "ingredients": "handlowa skrobia z manioku jadalnego, ser, jajko, masło",
+      "preparation": "Wymieszaj ciasto, uformuj pierścienie i piecz do pełnego wypieczenia."
+    },
+    "632": {
+      "source": "PY:Mbejú",
+      "name": "Mbejú – placek z manioku",
+      "ingredients": "handlowa skrobia z manioku jadalnego, ser, masło, mleko",
+      "preparation": "Wymieszaj sypkie ciasto, dociśnij na patelni i smaż z obu stron do pełnej gotowości."
+    },
+    "633": {
+      "source": "PY:Bori bori",
+      "name": "Bori bori – zupa z kluseczkami",
+      "ingredients": "kurczak, bulion, kasza kukurydziana, ser, warzywa",
+      "preparation": "Gotuj kurczaka z warzywami do 74°C w mięsie, dodaj małe kluski z kaszy i sera, ugotuj do pełnej gotowości."
+    },
+    "634": {
+      "source": "PY:Chipa guasu",
+      "name": "Chipa guasu – zapiekanka kukurydziana",
+      "ingredients": "świeża kukurydza, mleko, ser, jajka, cebula",
+      "preparation": "Zmiksuj kukurydzę z mlekiem, dodaj zeszkloną cebulę, ser i jajka, piecz do 71°C w środku."
+    },
+    "635": {
+      "source": "AU:Lamingtons",
+      "name": "Lamingtony",
+      "ingredients": "biszkopt, kakao, cukier puder, wiórki kokosowe",
+      "preparation": "Pokrój upieczony biszkopt w kostki, zanurz w polewie kakaowej i obtocz w wiórkach kokosowych."
+    },
+    "636": {
+      "source": "AU:Australian meat pie",
+      "name": "Australijski placek mięsny",
+      "ingredients": "ciasto kruche, mielona wołowina, cebula, sos pieczeniowy",
+      "preparation": "Usmaż wołowinę z cebulą i sosem do 71°C, napełnij ciasto i piecz do wypieczenia."
+    },
+    "637": {
+      "source": "AU:ANZAC biscuits",
+      "name": "Ciasteczka ANZAC",
+      "ingredients": "płatki owsiane, mąka, wiórki kokosowe, złoty syrop, masło",
+      "preparation": "Wymieszaj suche składniki z roztopionym masłem i syropem, uformuj ciasteczka i piecz do wypieczenia."
+    },
+    "638": {
+      "source": "AU:Pumpkin soup",
+      "name": "Zupa dyniowa",
+      "ingredients": "dynia, cebula, bulion, śmietanka",
+      "preparation": "Gotuj dynię i cebulę w bulionie do miękkości, zmiksuj, dodaj śmietankę i dokładnie podgrzej."
+    },
+    "639": {
+      "source": "NZ:Hāngī-inspired oven meal",
+      "name": "Danie z piekarnika inspirowane hāngī",
+      "ingredients": "kurczak, bataty, dynia, kapusta",
+      "preparation": "Piecz kurczaka i warzywa pod przykryciem, aż warzywa zmiękną, a kurczak osiągnie 74°C. Wersja piekarnikowa."
+    },
+    "640": {
+      "source": "NZ:Pavlova",
+      "name": "Pavlova",
+      "ingredients": "białka jaj, cukier, skrobia kukurydziana, śmietanka, owoce",
+      "preparation": "Użyj pasteryzowanych białek, ubij z cukrem, piecz bezę do utrwalenia, ostudź i udekoruj bitą śmietaną oraz umytymi owocami."
+    },
+    "641": {
+      "source": "NZ:Afghan biscuits",
+      "name": "Ciasteczka Afghan",
+      "ingredients": "mąka, masło, kakao, płatki kukurydziane, czekolada",
+      "preparation": "Wymieszaj ciasto z płatkami, piecz małe ciasteczka do wypieczenia, ostudź i pokryj polewą czekoladową."
+    },
+    "642": {
+      "source": "NZ:Māori fry bread",
+      "name": "Maoryski smażony chleb",
+      "ingredients": "mąka, drożdże, woda, sól, olej",
+      "preparation": "Pozostaw ciasto drożdżowe do wyrośnięcia, uformuj małe kawałki i smaż do pełnej gotowości w środku."
+    },
+    "643": {
+      "source": "FJ:Fish lolo",
+      "name": "Fish lolo – ryba w mleku kokosowym",
+      "ingredients": "ryba, mleko kokosowe, cebula, pomidory",
+      "preparation": "Duś rybę z warzywami i mlekiem kokosowym do 63°C w środku."
+    },
+    "644": {
+      "source": "FJ:Fijian chicken curry",
+      "name": "Fidżyjskie curry z kurczaka",
+      "ingredients": "kurczak, ziemniaki, cebula, czosnek, przyprawy curry",
+      "preparation": "Duś kurczaka i ziemniaki z przyprawami do miękkości ziemniaków i osiągnięcia 74°C w mięsie."
+    },
+    "645": {
+      "source": "FJ:Vakalolo-inspired coconut pudding",
+      "name": "Pudding kokosowy inspirowany vakalolo",
+      "ingredients": "handlowa mąka z manioku jadalnego, mleko kokosowe, cukier",
+      "preparation": "Użyj przemysłowo przetworzonej mąki z manioku; przygotuj zgodnie z instrukcją z mlekiem kokosowym i cukrem do pełnej gotowości. Wersja adaptowana."
+    },
+    "646": {
+      "source": "FJ:Lovo-inspired roasted vegetables",
+      "name": "Pieczone warzywa inspirowane lovo",
+      "ingredients": "bataty, dynia, banan do gotowania, mleko kokosowe",
+      "preparation": "Piecz obrane warzywa pod przykryciem z mlekiem kokosowym do miękkości. Wersja piekarnikowa."
+    },
+    "647": {
+      "source": "WS:Pani popo",
+      "name": "Pani popo – bułeczki kokosowe",
+      "ingredients": "mąka, drożdże, woda, mleko kokosowe, cukier",
+      "preparation": "Uformuj bułeczki z wyrośniętego ciasta, zalej je dookoła słodzonym mlekiem kokosowym i piecz do wypieczenia."
+    },
+    "648": {
+      "source": "WS:Fa'alifu fa'i",
+      "name": "Fa’alifu fa’i",
+      "ingredients": "zielone banany do gotowania, mleko kokosowe, cebula",
+      "preparation": "Ugotuj obrane banany do miękkości, odcedź i duś z mlekiem kokosowym i cebulą."
+    },
+    "649": {
+      "source": "WS:Koko alaisa",
+      "name": "Koko alaisa – ryż kakaowy",
+      "ingredients": "ryż, kakao, mleko kokosowe, cukier",
+      "preparation": "Ugotuj ryż do miękkości, dodaj kakao, mleko kokosowe i cukier, gotuj do kremowej konsystencji."
+    },
+    "650": {
+      "source": "WS:Palusami-inspired spinach",
+      "name": "Szpinak inspirowany palusami",
+      "ingredients": "szpinak, śmietanka kokosowa, cebula",
+      "preparation": "Piecz umyty szpinak i cebulę ze śmietanką kokosową pod przykryciem do miękkości. Wersja ze szpinakiem."
+    },
+    "651": {
+      "source": "TO:Lu pulu-inspired beef",
+      "name": "Wołowina inspirowana lu pulu",
+      "ingredients": "ugotowana peklowana wołowina, szpinak, mleko kokosowe, cebula",
+      "preparation": "Piecz ugotowaną wołowinę, umyty szpinak i cebulę z mlekiem kokosowym, aż będą bardzo gorące. Wersja ze szpinakiem."
+    },
+    "652": {
+      "source": "TO:'Otai",
+      "name": "’Otai – napój arbuzowy",
+      "ingredients": "arbuz, mleko kokosowe, limonka",
+      "preparation": "Umyj skórkę arbuza przed krojeniem, rozgnieć miąższ ze schłodzonym mlekiem kokosowym i limonką, podawaj od razu."
+    },
+    "653": {
+      "source": "TO:Topai",
+      "name": "Topai – kluski",
+      "ingredients": "mąka, woda, proszek do pieczenia, mleko kokosowe",
+      "preparation": "Wymieszaj ciasto, gotuj małe kluski do pełnej gotowości i podawaj z podgrzanym mlekiem kokosowym."
+    },
+    "654": {
+      "source": "TO:Faikakai mei",
+      "name": "Faikakai mei",
+      "ingredients": "jadalny owoc chlebowca, mleko kokosowe, cukier",
+      "preparation": "Obierz owoc chlebowca i usuń rdzeń, ugotuj do miękkości, podawaj z delikatnie gotowanym sosem kokosowo-cukrowym."
+    },
+    "655": {
+      "source": "PG:Kaukau with coconut",
+      "name": "Kaukau z kokosem",
+      "ingredients": "bataty, mleko kokosowe, sól",
+      "preparation": "Gotuj obrane bataty na małym ogniu w mleku kokosowym do miękkości."
+    },
+    "656": {
+      "source": "PG:Saksak-inspired dumplings",
+      "name": "Kluski inspirowane saksak",
+      "ingredients": "handlowa skrobia sagowa, banany, mleko kokosowe",
+      "preparation": "Wymieszaj rozgniecione banany ze skrobią sagową, gotuj małe porcje na parze do pełnej gotowości, podawaj z podgrzanym mlekiem kokosowym."
+    },
+    "657": {
+      "source": "PG:Coconut fish stew",
+      "name": "Gulasz rybny z kokosem",
+      "ingredients": "ryba, mleko kokosowe, pomidory, cebula",
+      "preparation": "Gotuj warzywa w mleku kokosowym, dodaj rybę i gotuj do 63°C w środku."
+    },
+    "658": {
+      "source": "PG:Pumpkin and greens",
+      "name": "Dynia z zielonymi warzywami",
+      "ingredients": "dynia, szpinak, mleko kokosowe",
+      "preparation": "Gotuj dynię do miękkości, dodaj umyty szpinak i mleko kokosowe, dokładnie ugotuj."
+    },
+    "659": {
+      "source": "VU:Tuluk-inspired parcels",
+      "name": "Zawiniątka inspirowane tuluk",
+      "ingredients": "handlowa mąka z manioku jadalnego, mielona wołowina, cebula, mleko kokosowe",
+      "preparation": "Przygotuj ciasto z manioku zgodnie z instrukcją, napełnij usmażoną wołowiną i cebulą, gotuj na parze, aż ciasto będzie gotowe, a nadzienie osiągnie 74°C."
+    },
+    "660": {
+      "source": "VU:Simboro-inspired rolls",
+      "name": "Roladki inspirowane simboro",
+      "ingredients": "bataty, liście kapusty, mleko kokosowe",
+      "preparation": "Zawiń starte bataty w blanszowane liście kapusty i duś w mleku kokosowym do miękkości."
+    },
+    "661": {
+      "source": "VU:Island fish parcels",
+      "name": "Wyspiarskie zawiniątka z rybą",
+      "ingredients": "ryba, mleko kokosowe, limonka, liście bananowca przeznaczone do kontaktu z żywnością",
+      "preparation": "Zawiń rybę z mlekiem kokosowym w oczyszczone liście, gotuj na parze do 63°C w środku i dodaj limonkę."
+    },
+    "662": {
+      "source": "VU:Breadfruit with coconut",
+      "name": "Owoc chlebowca z kokosem",
+      "ingredients": "jadalny owoc chlebowca, mleko kokosowe, sól",
+      "preparation": "Obierz owoc i usuń rdzeń, ugotuj do miękkości, dodaj mleko kokosowe i podgrzej."
+    },
+    "663": {
+      "source": "SB:Coconut sweet potato mash",
+      "name": "Purée z batatów i kokosa",
+      "ingredients": "bataty, śmietanka kokosowa, sól",
+      "preparation": "Ugotuj obrane bataty, rozgnieć ze śmietanką kokosową i dokładnie podgrzej."
+    },
+    "664": {
+      "source": "SB:Baked plantains",
+      "name": "Pieczone plantany",
+      "ingredients": "dojrzałe plantany, mleko kokosowe",
+      "preparation": "Obierz i pokrój plantany, piecz z mlekiem kokosowym do miękkości."
+    },
+    "665": {
+      "source": "SB:Tuna and pumpkin soup",
+      "name": "Zupa z tuńczyka i dyni",
+      "ingredients": "tuńczyk, dynia, cebula, mleko kokosowe",
+      "preparation": "Gotuj dynię i cebulę do miękkości, dodaj tuńczyka i mleko kokosowe, gotuj rybę do 63°C w środku."
+    },
+    "666": {
+      "source": "SB:Island greens with coconut",
+      "name": "Wyspiarskie zielone warzywa z kokosem",
+      "ingredients": "szpinak, cebula, mleko kokosowe",
+      "preparation": "Duś umyty szpinak i cebulę w mleku kokosowym do miękkości."
+    },
+    "667": {
+      "source": "BN:Nasi katok",
+      "name": "Nasi katok",
+      "ingredients": "ryż, kurczak, chili, cebula",
+      "preparation": "Ugotuj ryż, usmaż lub upiecz kurczaka do 74°C w środku, podawaj z ugotowanym sosem chili z cebulą."
+    },
+    "668": {
+      "source": "BN:Kelupis",
+      "name": "Kelupis",
+      "ingredients": "ryż kleisty, mleko kokosowe, liście bananowca przeznaczone do kontaktu z żywnością",
+      "preparation": "Zawiń namoczony ryż z mlekiem kokosowym w oczyszczone liście i gotuj na parze do miękkości ryżu."
+    },
+    "669": {
+      "source": "BN:Pulut panggang",
+      "name": "Pulut panggang",
+      "ingredients": "ryż kleisty, ugotowane krewetki, kokos, liście bananowca",
+      "preparation": "Napełnij ugotowany ryż kleisty ugotowanymi krewetkami i kokosem, zawiń w oczyszczone liście do kontaktu z żywnością i grilluj do pełnego podgrzania."
+    },
+    "670": {
+      "source": "BN:Kuih cincin",
+      "name": "Kuih cincin – smażone krążki",
+      "ingredients": "mąka ryżowa, cukier palmowy, woda, olej",
+      "preparation": "Wymieszaj mąkę z rozpuszczonym cukrem, uformuj małe krążki i smaż do pełnej gotowości."
+    },
+    "671": {
+      "source": "TL:Ikan sabuko-inspired fish",
+      "name": "Ryba inspirowana ikan sabuko",
+      "ingredients": "ryba, tamaryndowiec, chili, czosnek",
+      "preparation": "Dopraw rybę tamaryndowcem i przyprawami, grilluj do 63°C w środku."
+    },
+    "672": {
+      "source": "TL:Feijoada",
+      "name": "Feijoada",
+      "ingredients": "ugotowana fasola, wieprzowina, pomidory, cebula",
+      "preparation": "Duś wieprzowinę z warzywami do bezpiecznej gotowości i miękkości, dodaj fasolę i dokładnie podgrzej."
+    },
+    "673": {
+      "source": "TL:Bibinka-inspired coconut cake",
+      "name": "Ciasto kokosowe inspirowane bibinka",
+      "ingredients": "mąka ryżowa, mleko kokosowe, jajko, cukier",
+      "preparation": "Roztrzep składniki ciasta, piecz do całkowitego ścięcia i osiągnięcia 71°C w środku."
+    },
+    "674": {
+      "source": "TL:Corn and pumpkin soup",
+      "name": "Zupa z kukurydzy i dyni",
+      "ingredients": "kukurydza, dynia, cebula, bulion",
+      "preparation": "Gotuj warzywa w bulionie do miękkości."
+    },
+    "675": {
+      "source": "BT:Kewa datshi",
+      "name": "Kewa datshi – ziemniaki z serem",
+      "ingredients": "ziemniaki, ser, chili, masło",
+      "preparation": "Duś pokrojone ziemniaki z chili do miękkości, dodaj pasteryzowany ser i rozpuść."
+    },
+    "676": {
+      "source": "BT:Shamu datshi",
+      "name": "Shamu datshi – grzyby z serem",
+      "ingredients": "grzyby hodowlane, ser, chili, cebula",
+      "preparation": "Dokładnie ugotuj grzyby z cebulą i chili, dodaj ser i rozpuść."
+    },
+    "677": {
+      "source": "BT:Jasha maru",
+      "name": "Jasha maru – duszony kurczak",
+      "ingredients": "kurczak, imbir, pomidory, czosnek, chili",
+      "preparation": "Duś pokrojonego kurczaka z warzywami i przyprawami do 74°C wewnątrz mięsa."
+    },
+    "678": {
+      "source": "BT:Hoentay-inspired dumplings",
+      "name": "Pierożki inspirowane hoentay",
+      "ingredients": "mąka gryczana, liście rzepy, ser, cebula",
+      "preparation": "Napełnij ciasto gryczane ugotowanymi jadalnymi liśćmi i serem, gotuj na parze do pełnej gotowości."
+    },
+    "679": {
+      "source": "MV:Garudhiya",
+      "name": "Garudhiya – bulion z tuńczyka",
+      "ingredients": "tuńczyk, woda, sól, limonka, cebula",
+      "preparation": "Gotuj tuńczyka do 63°C w środku, podawaj bulion z limonką i cebulą."
+    },
+    "680": {
+      "source": "MV:Mas riha",
+      "name": "Mas riha – curry z tuńczyka",
+      "ingredients": "tuńczyk, mleko kokosowe, przyprawy curry, cebula",
+      "preparation": "Duś cebulę i przyprawy w mleku kokosowym, dodaj tuńczyka i gotuj do 63°C."
+    },
+    "681": {
+      "source": "MV:Bajiya",
+      "name": "Bajiya – smażone pierożki",
+      "ingredients": "ciasto, ugotowany tuńczyk, cebula, przyprawy curry",
+      "preparation": "Napełnij ciasto ugotowanym tuńczykiem i cebulą, zlep brzegi i smaż do pełnej gotowości."
+    },
+    "682": {
+      "source": "MV:Saagu bondibai",
+      "name": "Saagu bondibai – deser z sago",
+      "ingredients": "sago spożywcze, mleko kokosowe, cukier, kardamon",
+      "preparation": "Gotuj sago według instrukcji do uzyskania przezroczystości, dodaj mleko kokosowe i przyprawy, gotuj do zgęstnienia."
+    },
+    "683": {
+      "source": "AF:Kabuli palaw",
+      "name": "Kabuli palaw – pilaw z jagnięciną",
+      "ingredients": "ryż, jagnięcina, marchew, rodzynki, kmin rzymski",
+      "preparation": "Duś jagnięcinę do miękkości, ugotuj ryż w bulionie, nałóż podsmażoną marchew i rodzynki."
+    },
+    "684": {
+      "source": "AF:Bolani",
+      "name": "Bolani – nadziewane placki",
+      "ingredients": "mąka, woda, ziemniaki, dymka",
+      "preparation": "Napełnij cienkie ciasto ugotowanymi i rozgniecionymi ziemniakami oraz dymką, złóż i smaż do gotowości."
+    },
+    "685": {
+      "source": "AF:Ashak",
+      "name": "Ashak – pierożki z porem",
+      "ingredients": "ciasto na pierogi, por, jogurt, mielona wołowina",
+      "preparation": "Ugotuj pierożki nadziewane porem, podawaj z jogurtem i sosem wołowym ugotowanym do 71°C."
+    },
+    "686": {
+      "source": "AF:Firni",
+      "name": "Firni – pudding mleczny",
+      "ingredients": "mleko, mąka ryżowa, cukier, kardamon",
+      "preparation": "Roztrzep mąkę ryżową w mleku, gotuj na małym ogniu do pełnej gotowości i zgęstnienia, szybko schłodź."
+    },
+    "687": {
+      "source": "TM:Palaw",
+      "name": "Palaw – pilaw turkmeński",
+      "ingredients": "ryż, jagnięcina, marchew, cebula",
+      "preparation": "Duś jagnięcinę z warzywami do miękkości, dodaj ryż i wodę, gotuj do miękkości ryżu."
+    },
+    "688": {
+      "source": "TM:Ichlekli",
+      "name": "Ichlekli – placek mięsny",
+      "ingredients": "mąka, mielona jagnięcina, cebula, woda",
+      "preparation": "Zamknij doprawione mięso w cienkim cieście i piecz do 71°C w nadzieniu."
+    },
+    "689": {
+      "source": "TM:Gutap with greens",
+      "name": "Gutap z zielonymi warzywami",
+      "ingredients": "mąka, woda, szpinak, cebula",
+      "preparation": "Napełnij cienkie ciasto ugotowanym szpinakiem i cebulą, złóż i smaż do pełnej gotowości."
+    },
+    "690": {
+      "source": "TM:Pishme",
+      "name": "Pishme – smażone kawałki ciasta",
+      "ingredients": "mąka, drożdże, mleko, olej",
+      "preparation": "Pozostaw ciasto do wyrośnięcia, pokrój na małe kawałki i smaż do pełnej gotowości w środku."
+    },
+    "691": {
+      "source": "KP:Onban-inspired rice soup",
+      "name": "Zupa ryżowa inspirowana onban",
+      "ingredients": "ryż, kurczak, grzyby, bulion",
+      "preparation": "Ugotuj kurczaka w bulionie do 74°C, dodaj ugotowane grzyby i podawaj na ryżu."
+    },
+    "692": {
+      "source": "KP:Nokdujeon",
+      "name": "Nokdujeon – placki z fasoli mung",
+      "ingredients": "fasola mung, cebula, kimchi, olej",
+      "preparation": "Namocz fasolę mung w lodówce, zmiel, wymieszaj z warzywami i smaż placki do pełnej gotowości."
+    },
+    "693": {
+      "source": "KP:Dubu bap-inspired tofu rice",
+      "name": "Tofu z ryżem inspirowane dubu bap",
+      "ingredients": "twarde tofu, ryż, chili, dymka",
+      "preparation": "Usmaż kieszonki z tofu do pełnego podgrzania, napełnij świeżo ugotowanym ryżem i dopraw chili oraz dymką."
+    },
+    "694": {
+      "source": "KP:Songpyeon-inspired rice cakes",
+      "name": "Ciastka ryżowe inspirowane songpyeon",
+      "ingredients": "mąka ryżowa, woda, sezam, cukier",
+      "preparation": "Napełnij ciasto ryżowe sezamem i cukrem, zlep i gotuj na parze do pełnej gotowości."
+    },
+    "695": {
+      "source": "BY:Machanka",
+      "name": "Maczanka",
+      "ingredients": "wieprzowina, cebula, mąka, kwaśna śmietana",
+      "preparation": "Duś wieprzowinę do miękkości i bezpiecznej gotowości, zagęść sos mąką i śmietaną, dokładnie ugotuj."
+    },
+    "696": {
+      "source": "BY:Kartofelnaya babka",
+      "name": "Babka ziemniaczana",
+      "ingredients": "ziemniaki, cebula, jajko, ugotowany boczek",
+      "preparation": "Wymieszaj starte ziemniaki z cebulą, jajkiem i boczkiem, piecz do miękkości ziemniaków i osiągnięcia 71°C w środku."
+    },
+    "697": {
+      "source": "BY:Kolduny",
+      "name": "Kołduny ziemniaczane",
+      "ingredients": "ziemniaki, mielona wieprzowina, cebula, skrobia",
+      "preparation": "Zamknij doprawioną wieprzowinę w masie ze startych ziemniaków, smaż na małym ogniu do 71°C w nadzieniu."
+    },
+    "698": {
+      "source": "BY:Krambambula-inspired spiced tea",
+      "name": "Herbata korzenna inspirowana krambambulą",
+      "ingredients": "herbata, miód, cynamon, goździki",
+      "preparation": "Zaparz herbatę z przyprawami, przecedź i dodaj miód. Wersja bezalkoholowa."
+    },
+    "699": {
+      "source": "RU:Shchi",
+      "name": "Szczi – kapuśniak",
+      "ingredients": "kapusta, ziemniaki, marchew, cebula, bulion",
+      "preparation": "Gotuj pokrojone warzywa w bulionie do miękkości."
     }
   }
 };
