@@ -18,42 +18,7 @@ window.addEventListener('storage',e=>{if(e.key===KEY||e.key===LOCAL)sync()});
 window.addEventListener('pageshow',()=>sync());
 new MutationObserver(()=>sync()).observe(root,{attributes:true,attributeFilter:['lang']});sync();
 })();
-/* Local-only recipe-of-the-day notice; no server records or push/email. */
-(()=>{'use strict';
-if(window.self!==window.top||document.documentElement.dataset.slDailyNotice)return;
-document.documentElement.dataset.slDailyNotice='1';
-const KEY='sunlight.culinary.daily-recipe-notice.v1',LANG='sl-global-interface-language-v1',LOCAL='sunlight.culinary.language';
-const locales='en ru uk pl ro de fr es it pt nl cs sk hu bg sr hr el tr sv da nb fi et lv lt ka hy az ar he fa zh ja ko hi id vi th kk sl uz ur bn ms'.split(' ');
-const titles=["Recipe of the day","Рецепт дня","Рецепт дня","Przepis dnia","Rețeta zilei","Rezept des Tages","Recette du jour","Receta del día","Ricetta del giorno","Receita do dia","Recept van de dag","Recept dne","Recept dňa","A nap receptje","Рецепта на деня","Рецепт дана","Recept dana","Συνταγή της ημέρας","Günün tarifi","Dagens recept","Dagens opskrift","Dagens oppskrift","Päivän resepti","Päeva retsept","Dienas recepte","Dienos receptas","დღის რეცეპტი","Օրվա բաղադրատոմսը","Günün resepti","وصفة اليوم","מתכון היום","دستور پخت روز","今日食谱","今日のレシピ","오늘의 레시피","आज की रेसिपी","Resep hari ini","Công thức hôm nay","สูตรอาหารประจำวัน","Күннің рецепті","Recept dneva","Kun retsepti","آج کی ترکیب","আজকের রেসিপি","Resipi hari ini"];
-const opens=["View recipe","Открыть рецепт","Відкрити рецепт","Zobacz przepis","Vezi rețeta","Rezept ansehen","Voir la recette","Ver receta","Vedi ricetta","Ver receita","Bekijk recept","Zobrazit recept","Zobraziť recept","Recept megtekintése","Виж рецептата","Погледај рецепт","Pogledaj recept","Δείτε τη συνταγή","Tarifi gör","Visa recept","Se opskriften","Se oppskriften","Näytä resepti","Vaata retsepti","Skatīt recepti","Peržiūrėti receptą","რეცეპტის ნახვა","Դիտել բաղադրատոմսը","Reseptə bax","عرض الوصفة","הצגת המתכון","مشاهده دستور پخت","查看食谱","レシピを見る","레시피 보기","रेसिपी देखें","Lihat resep","Xem công thức","ดูสูตรอาหาร","Рецептті көру","Prikaži recept","Retseptni ko‘rish","ترکیب دیکھیں","রেসিপি দেখুন","Lihat resipi"];
-const closes=["Close","Закрыть","Закрити","Zamknij","Închide","Schließen","Fermer","Cerrar","Chiudi","Fechar","Sluiten","Zavřít","Zavrieť","Bezárás","Затвори","Затвори","Zatvori","Κλείσιμο","Kapat","Stäng","Luk","Lukk","Sulje","Sulge","Aizvērt","Uždaryti","დახურვა","Փակել","Bağla","إغلاق","סגירה","بستن","关闭","閉じる","닫기","बंद करें","Tutup","Đóng","ปิด","Жабу","Zapri","Yopish","بند کریں","বন্ধ করুন","Tutup"];
-const normalize=v=>{const x=String(v||'').toLowerCase().split(/[-_]/)[0];return ({ua:'uk',no:'nb'}[x]||x)};
-function stored(k){try{return localStorage.getItem(k)}catch{return null}}
-function langIndex(){return [window.SLGlobalLanguage?.get?.(),document.getElementById('lang')?.value,stored(LANG),stored(LOCAL),document.documentElement.lang,'en'].map(x=>locales.indexOf(normalize(x))).find(x=>x>=0)??0}
-function dayKey(){const d=new Date();return [d.getFullYear(),d.getMonth()+1,d.getDate()].join('-')}
-let seenInPage='',notice=null,noticeDay='',dismissTimer=0;
-function dismiss(){clearTimeout(dismissTimer);notice?.remove();notice=null;noticeDay=''}
-function refreshText(){if(!notice)return;const i=langIndex(),title=titles[i],name=document.getElementById('dailyDishName')?.textContent?.trim();notice.lang=locales[i];notice.dir=['ar','he','fa','ur'].includes(locales[i])?'rtl':'ltr';notice.querySelector('strong').textContent='🍽️ '+title;notice.querySelector('[data-recipe-name]').textContent=name&&name!=='…'&&!document.getElementById('dailyDishRecipe')?.hidden?name:'';notice.querySelector('[data-recipe-open]').textContent=opens[i];notice.querySelector('[data-recipe-close]').setAttribute('aria-label',closes[i]);notice.querySelector('[data-recipe-close]').title=closes[i];}
-function openRecipe(){dismiss();const root=document.getElementById('dailyDish'),details=document.getElementById('dailyDishRecipe');if(root&&details&&!details.hidden){details.open=true;root.scrollIntoView({block:'start',behavior:'auto'});details.querySelector('summary')?.focus({preventScroll:true});}else location.href='./index.html#dailyDishRecipe'}
-function show(){
-if(document.visibilityState!=='visible'||!document.body)return;
-const today=dayKey();
-if(notice&&noticeDay!==today)dismiss();
-if(seenInPage===today||stored(KEY)===today)return;
-const cssId='sl-daily-recipe-notice-css';
-if(!document.getElementById(cssId)){const css=document.createElement('style');css.id=cssId;css.textContent='.sl-daily-recipe-notice{position:fixed;inset:auto max(12px,env(safe-area-inset-right)) max(16px,env(safe-area-inset-bottom)) auto;z-index:2147482000;box-sizing:border-box;width:min(360px,calc(100vw - 24px));padding:14px 40px 14px 14px;border:1px solid #edc984;background:#211812;color:#fff1df;border-radius:14px;box-shadow:0 6px 24px #0009,0 0 14px #e9ab4255;font:14px/1.45 system-ui;text-align:start;overflow-wrap:anywhere}.sl-daily-recipe-notice strong{display:block;color:#ffe3a7;font-size:16px}.sl-daily-recipe-notice [data-recipe-name]{display:block;margin:5px 0}.sl-daily-recipe-notice button{font:600 13px system-ui;color:#ffe3a7;background:#38271b;border:1px solid #d9b477;border-radius:8px;cursor:pointer;padding:9px 12px}.sl-daily-recipe-notice [data-recipe-close]{position:absolute;right:8px;top:8px;border:0;background:transparent;padding:6px;font-size:20px;line-height:1}.sl-daily-recipe-notice[dir=rtl]{padding:14px 14px 14px 40px}.sl-daily-recipe-notice[dir=rtl] [data-recipe-close]{right:auto;left:8px}';document.head.append(css)}
-notice=document.createElement('aside');notice.className='sl-daily-recipe-notice';notice.setAttribute('aria-label',titles[langIndex()]);notice.innerHTML='<div role="status" aria-live="polite"><strong></strong><span data-recipe-name></span></div><button type="button" data-recipe-open></button><button type="button" data-recipe-close>×</button>';
-notice.querySelector('[data-recipe-open]').addEventListener('click',openRecipe);notice.querySelector('[data-recipe-close]').addEventListener('click',dismiss);refreshText();document.body.append(notice);
-noticeDay=today;seenInPage=today;try{localStorage.setItem(KEY,today)}catch{}
-dismissTimer=setTimeout(dismiss,18000);
-}
-function schedule(){if(document.visibilityState==='visible')setTimeout(show,0)}
-if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',schedule,{once:true});else schedule();
-window.addEventListener('pageshow',schedule);window.addEventListener('focus',schedule);
-document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')schedule();else dismiss()});
-document.addEventListener('change',e=>{if(e.target?.id==='lang')setTimeout(refreshText,0)});
-window.addEventListener('storage',e=>{if(e.key===KEY&&e.newValue===dayKey()&&notice)dismiss();if(e.key===LANG||e.key===LOCAL)refreshText()});
-})();
+/* Recipe of the day is displayed only in the homepage's permanent card. */
 
 /* Unified language picker — use only languages available on each page. */
 (()=>{'use strict';
