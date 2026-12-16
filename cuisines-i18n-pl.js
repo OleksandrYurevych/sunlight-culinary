@@ -1,4 +1,4 @@
-/* Partial translation: 350/1000. Not enabled until complete. */
+/* Partial translation: 400/1000. Not enabled until complete. */
 window.SUNLIGHT_CUISINES_PL={
   "labels": [
     "Kuchnie świata",
@@ -2112,6 +2112,306 @@ window.SUNLIGHT_CUISINES_PL={
       "name": "Kuskus z warzywami",
       "ingredients": "kuskus, marchew, cukinia, dynia, ugotowana ciecierzyca, bulion",
       "preparation": "Gotuj warzywa w doprawionym bulionie, dodaj ugotowaną ciecierzycę, przygotuj kuskus zgodnie z instrukcją i podawaj razem."
+    },
+    "350": {
+      "source": "MA:Baghrir",
+      "name": "Baghrir",
+      "ingredients": "drobna semolina, mąka, drożdże, woda, proszek do pieczenia",
+      "preparation": "Zmiksuj składniki ciasta, odstaw do wyrośnięcia, wylewaj małe porcje na patelnię i smaż z jednej strony, aż powierzchnia i środek całkowicie się zetną."
+    },
+    "351": {
+      "source": "TN:Ojja",
+      "name": "Ojja",
+      "ingredients": "jajka, pomidory, papryka, czosnek, harissa",
+      "preparation": "Duś pomidory, paprykę, czosnek i harissę do zgęstnienia, dodaj jajka i gotuj do całkowitego ścięcia."
+    },
+    "352": {
+      "source": "TN:Salade méchouia",
+      "name": "Salade méchouia",
+      "ingredients": "papryka, pomidory, cebula, czosnek, oliwa, kminek",
+      "preparation": "Piecz warzywa do miękkości, obierz paprykę, posiekaj i dopraw oliwą, czosnkiem i kminkiem. Szybko schłodź."
+    },
+    "353": {
+      "source": "TN:Brik with potato and egg",
+      "name": "Brik z ziemniakami i jajkiem",
+      "ingredients": "cienkie arkusze ciasta, ugotowany ziemniak, jajko, pietruszka, olej",
+      "preparation": "Napełnij ciasto rozgniecionym ziemniakiem, pietruszką i jajkiem, złóż i smaż delikatnie, aż ciasto będzie chrupiące, a jajko całkowicie ugotowane."
+    },
+    "354": {
+      "source": "TN:Makroudh",
+      "name": "Makroudh",
+      "ingredients": "semolina, masło, pasta daktylowa, cynamon, syrop",
+      "preparation": "Przygotuj ciasto z semoliny, zamknij w nim pastę daktylową z cynamonem, pokrój w romby i piecz do pełnego wypieczenia. Zanurz w syropie."
+    },
+    "355": {
+      "source": "ET:Atkilt wat",
+      "name": "Atkilt wat",
+      "ingredients": "kapusta, marchew, ziemniak, kurkuma",
+      "preparation": "Duś pokrojone warzywa z kurkumą i odrobiną wody do miękkości."
+    },
+    "356": {
+      "source": "ET:Kik alicha",
+      "name": "Kik alicha",
+      "ingredients": "groch łuskany, cebula, kurkuma, czosnek",
+      "preparation": "Gotuj groch ze zmiękczoną cebulą, czosnkiem i kurkumą do całkowitej miękkości."
+    },
+    "357": {
+      "source": "ET:Gomen",
+      "name": "Gomen",
+      "ingredients": "kapusta liściasta, cebula, czosnek, imbir",
+      "preparation": "Umyj i posiekaj liście kapusty. Podsmaż z cebulą, czosnkiem i imbirem do miękkości."
+    },
+    "358": {
+      "source": "ET:Doro wat",
+      "name": "Doro wat",
+      "ingredients": "kurczak, cebula, berbere, ugotowane jajka",
+      "preparation": "Zmiękcz cebulę, dodaj przyprawy i kurczaka, duś, aż mięso osiągnie 74°C wewnątrz. Dodaj ugotowane jajka."
+    },
+    "359": {
+      "source": "NG:Moi moi",
+      "name": "Moi moi",
+      "ingredients": "łuskana fasola czarne oczko, papryka, cebula, olej",
+      "preparation": "Namocz fasolę w lodówce, zmiksuj z warzywami i wodą, gotuj na parze w małych żaroodpornych naczyniach do pełnej gotowości."
+    },
+    "360": {
+      "source": "NG:Akara",
+      "name": "Akara",
+      "ingredients": "łuskana fasola czarne oczko, cebula, papryka, olej",
+      "preparation": "Zmiksuj namoczoną w lodówce fasolę z cebulą i papryką. Smaż małe placuszki do pełnej gotowości w środku."
+    },
+    "361": {
+      "source": "NG:Egusi soup",
+      "name": "Zupa egusi",
+      "ingredients": "spożywcze nasiona egusi, szpinak, cebula, wołowina, bulion",
+      "preparation": "Duś wołowinę do miękkości, dodaj zmielone nasiona i umyty szpinak, dokładnie ugotuj."
+    },
+    "362": {
+      "source": "NG:Nigerian fried rice",
+      "name": "Nigeryjski ryż smażony",
+      "ingredients": "ryż, marchew, groszek, papryka, curry w proszku",
+      "preparation": "Ugotuj ryż, podsmaż warzywa z curry, połącz z gorącym ryżem i dokładnie podgrzej."
+    },
+    "363": {
+      "source": "TH:Pad see ew",
+      "name": "Pad see ew",
+      "ingredients": "makaron ryżowy, jajka, brokuł chiński, sos sojowy",
+      "preparation": "Smaż brokuł i jajka do pełnej gotowości, dodaj przygotowany makaron i sos sojowy, dokładnie podgrzej."
+    },
+    "364": {
+      "source": "TH:Tom kha gai",
+      "name": "Tom kha gai",
+      "ingredients": "kurczak, mleko kokosowe, galangal, trawa cytrynowa, limonka",
+      "preparation": "Gotuj mleko kokosowe z aromatycznymi składnikami i kurczakiem, aż mięso osiągnie 74°C wewnątrz. Dopraw limonką."
+    },
+    "365": {
+      "source": "TH:Khao pad",
+      "name": "Khao pad",
+      "ingredients": "ugotowany ryż, jajko, cebula, sos rybny, dymka",
+      "preparation": "Usmaż jajko i cebulę, dodaj świeżo ugotowany lub bezpiecznie schłodzony ryż i sos, smaż, aż całość będzie bardzo gorąca."
+    },
+    "366": {
+      "source": "TH:Pad krapow gai",
+      "name": "Pad krapow gai",
+      "ingredients": "mielony kurczak, bazylia święta, czosnek, chili, sos sojowy",
+      "preparation": "Podsmaż czosnek i chili z kurczakiem do osiągnięcia 74°C wewnątrz mięsa, dodaj sos i umytą bazylię."
+    },
+    "367": {
+      "source": "VN:Canh chua",
+      "name": "Canh chua",
+      "ingredients": "ryba, ananas, pomidor, tamaryndowiec, zioła",
+      "preparation": "Gotuj ananas, pomidor i tamaryndowiec w bulionie, dodaj rybę i gotuj, aż osiągnie 63°C wewnątrz."
+    },
+    "368": {
+      "source": "VN:Cơm tấm-style pork rice",
+      "name": "Ryż z wieprzowiną w stylu cơm tấm",
+      "ingredients": "ryż łamany, kotlety wieprzowe, sos rybny, ogórek",
+      "preparation": "Ugotuj ryż, grilluj wieprzowinę do co najmniej 63°C i odstaw na trzy minuty. Podawaj z umytym ogórkiem i sosem."
+    },
+    "369": {
+      "source": "VN:Bánh xèo",
+      "name": "Bánh xèo",
+      "ingredients": "mąka ryżowa, kurkuma, mleko kokosowe, ugotowane krewetki, kiełki fasoli",
+      "preparation": "Przygotuj rzadkie ciasto, smaż z ugotowanymi krewetkami i kiełkami, aż ciasto i kiełki będą całkowicie ugotowane."
+    },
+    "370": {
+      "source": "VN:Cháo gà",
+      "name": "Cháo gà",
+      "ingredients": "ryż, kurczak, imbir, bulion",
+      "preparation": "Gotuj ryż i kurczaka z imbirem, aż ryż zmięknie, a mięso osiągnie 74°C. Rozdrobnij mięso."
+    },
+    "371": {
+      "source": "ID:Nasi goreng",
+      "name": "Nasi goreng",
+      "ingredients": "ugotowany ryż, jajko, czosnek, szalotka, słodki sos sojowy",
+      "preparation": "Usmaż jajko, podsmaż czosnek i szalotkę, dodaj świeży lub bezpiecznie schłodzony ryż i sos. Podgrzej, aż całość będzie bardzo gorąca."
+    },
+    "372": {
+      "source": "ID:Sayur lodeh",
+      "name": "Sayur lodeh",
+      "ingredients": "bakłażan, kapusta, fasolka szparagowa, mleko kokosowe, przyprawy",
+      "preparation": "Duś pokrojone warzywa w mleku kokosowym z przyprawami do pełnej gotowości wszystkich warzyw."
+    },
+    "373": {
+      "source": "ID:Tempeh kecap",
+      "name": "Tempeh kecap",
+      "ingredients": "tempeh, słodki sos sojowy, czosnek, szalotka, olej",
+      "preparation": "Usmaż pokrojony w plastry gotowy tempeh ze sklepu do pełnej gotowości, dodaj zmiękczony czosnek i szalotkę oraz sos."
+    },
+    "374": {
+      "source": "ID:Soto ayam",
+      "name": "Soto ayam",
+      "ingredients": "kurczak, kurkuma, imbir, makaron, bulion",
+      "preparation": "Gotuj kurczaka z przyprawami w bulionie do 74°C wewnątrz mięsa, rozdrobnij mięso i podawaj z ugotowanym makaronem."
+    },
+    "375": {
+      "source": "PH:Sinigang",
+      "name": "Sinigang",
+      "ingredients": "wieprzowina, tamaryndowiec, pomidor, rzodkiew, zielone warzywa liściaste",
+      "preparation": "Gotuj wieprzowinę do miękkości, dodaj warzywa i tamaryndowiec, gotuj do pełnej gotowości."
+    },
+    "376": {
+      "source": "PH:Pancit bihon",
+      "name": "Pancit bihon",
+      "ingredients": "makaron ryżowy, kurczak, kapusta, marchew, sos sojowy",
+      "preparation": "Ugotuj kurczaka do 74°C, podsmaż warzywa, dodaj przygotowany makaron i sos, dokładnie podgrzej."
+    },
+    "377": {
+      "source": "PH:Tortang talong",
+      "name": "Tortang talong",
+      "ingredients": "bakłażan, jajka, olej",
+      "preparation": "Upiecz bakłażana do miękkości, obierz i spłaszcz, zanurz w roztrzepanym jajku i smaż do całkowitego ścięcia jajka."
+    },
+    "378": {
+      "source": "PH:Champorado",
+      "name": "Champorado",
+      "ingredients": "ryż kleisty, kakao, cukier, mleko",
+      "preparation": "Gotuj ryż w wodzie do miękkości, wmieszaj kakao i cukier, podawaj z mlekiem."
+    },
+    "379": {
+      "source": "PK:Aloo keema",
+      "name": "Aloo keema",
+      "ingredients": "mielona wołowina, ziemniaki, cebula, pomidor, kmin rzymski",
+      "preparation": "Usmaż mięso mielone do 71°C, dodaj ziemniaki, pomidor i przyprawy, duś do miękkości ziemniaków."
+    },
+    "380": {
+      "source": "PK:Chicken karahi",
+      "name": "Chicken karahi – kurczak karahi",
+      "ingredients": "kurczak, pomidor, imbir, czosnek, chili",
+      "preparation": "Gotuj kurczaka z aromatycznymi składnikami i pomidorami, aż sos zgęstnieje, a mięso osiągnie 74°C."
+    },
+    "381": {
+      "source": "PK:Chana chaat",
+      "name": "Chana chaat",
+      "ingredients": "ugotowana ciecierzyca, ziemniak, cebula, pomidor, cytryna",
+      "preparation": "Ugotuj ziemniaka, szybko schłodź, wymieszaj z ugotowaną ciecierzycą i umytymi warzywami, dopraw cytryną."
+    },
+    "382": {
+      "source": "PK:Kheer",
+      "name": "Kheer",
+      "ingredients": "ryż, mleko, kardamon, cukier",
+      "preparation": "Gotuj ryż w mleku do uzyskania kremowej konsystencji i miękkości, dodaj cukier i kardamon. Jeśli przechowujesz potrawę, szybko ją schłodź."
+    },
+    "383": {
+      "source": "AR:Locro",
+      "name": "Locro",
+      "ingredients": "kukurydza hominy, ugotowana fasola, dynia, wołowina, cebula",
+      "preparation": "Gotuj przygotowaną kukurydzę hominy i wołowinę do miękkości, dodaj fasolę i dynię, gotuj do zgęstnienia."
+    },
+    "384": {
+      "source": "AR:Empanadas de carne",
+      "name": "Empanadas z mięsem",
+      "ingredients": "ciasto, mielona wołowina, cebula, papryka mielona",
+      "preparation": "Usmaż mięso z cebulą do 71°C, napełnij krążki ciasta, zlep i piecz do pełnego wypieczenia."
+    },
+    "385": {
+      "source": "AR:Provoleta",
+      "name": "Provoleta",
+      "ingredients": "ser provolone, oregano, olej",
+      "preparation": "Grilluj grube plastry sera w małym żaroodpornym naczyniu, aż zaczną bulgotać, posyp oregano."
+    },
+    "386": {
+      "source": "AR:Alfajores de maicena",
+      "name": "Alfajores de maicena",
+      "ingredients": "skrobia kukurydziana, mąka, masło, żółtka, dulce de leche",
+      "preparation": "Przygotuj ciasto na ciasteczka, wytnij krążki, piecz do pełnego wypieczenia i ostudź. Przełóż kremem dulce de leche."
+    },
+    "387": {
+      "source": "PE:Lomo saltado",
+      "name": "Lomo saltado",
+      "ingredients": "paski wołowiny, cebula, pomidor, sos sojowy, ziemniaki",
+      "preparation": "Smaż wołowinę i warzywa do bezpiecznej gotowości, dopraw sosem sojowym i podawaj z ugotowanymi lub usmażonymi paskami ziemniaków."
+    },
+    "388": {
+      "source": "PE:Ají de gallina",
+      "name": "Ají de gallina",
+      "ingredients": "kurczak, chleb, mleko, żółte chili, orzechy włoskie",
+      "preparation": "Ugotuj kurczaka do 74°C, rozdrobnij i duś w zmiksowanym sosie z chleba, mleka, chili i orzechów."
+    },
+    "389": {
+      "source": "PE:Arroz chaufa",
+      "name": "Arroz chaufa",
+      "ingredients": "ugotowany ryż, jajko, dymka, sos sojowy, ugotowany kurczak",
+      "preparation": "Usmaż jajko, dodaj świeży lub bezpiecznie schłodzony ryż i kurczaka, smaż z sosem, aż całość będzie bardzo gorąca."
+    },
+    "390": {
+      "source": "PE:Chupe de camarones",
+      "name": "Chupe de camarones – zupa krewetkowa",
+      "ingredients": "krewetki, ziemniaki, kukurydza, mleko, cebula, bulion",
+      "preparation": "Gotuj warzywa do miękkości, dodaj mleko i krewetki, gotuj, aż krewetki staną się nieprzezroczyste i całkowicie ugotowane."
+    },
+    "391": {
+      "source": "CO:Ajiaco",
+      "name": "Ajiaco",
+      "ingredients": "kurczak, ziemniaki, kukurydza, guascas, bulion",
+      "preparation": "Gotuj kurczaka i warzywa z ziołami, aż ziemniaki zmiękną, a mięso osiągnie 74°C."
+    },
+    "392": {
+      "source": "CO:Patacones",
+      "name": "Patacones",
+      "ingredients": "zielone plantany, olej, sól",
+      "preparation": "Smaż obrane kawałki plantanów do zmiękczenia, spłaszcz i ponownie smaż do chrupkości i pełnej gotowości."
+    },
+    "393": {
+      "source": "CO:Changua",
+      "name": "Changua",
+      "ingredients": "mleko, woda, jajka, dymka, kolendra",
+      "preparation": "Gotuj mleko z wodą i dymką na małym ogniu, dodaj jajka, gotuj do ścięcia białek i żółtek, na koniec dodaj kolendrę."
+    },
+    "394": {
+      "source": "CO:Arroz con coco",
+      "name": "Arroz con coco – ryż kokosowy",
+      "ingredients": "ryż, mleko kokosowe, woda, sól",
+      "preparation": "Delikatnie odparuj mleko kokosowe, dodaj ryż, wodę i sól, gotuj do miękkości."
+    },
+    "395": {
+      "source": "DK:Frikadeller",
+      "name": "Frikadeller – duńskie kotlety",
+      "ingredients": "mielona wieprzowina, cebula, jajko, mąka",
+      "preparation": "Wymieszaj składniki, uformuj kotleciki i smaż do osiągnięcia 71°C wewnątrz."
+    },
+    "396": {
+      "source": "DK:Rødgrød",
+      "name": "Rødgrød – kisiel z czerwonych owoców",
+      "ingredients": "czerwone owoce jagodowe, cukier, skrobia ziemniaczana",
+      "preparation": "Gotuj owoce z cukrem, wmieszaj rozprowadzoną w wodzie skrobię i podgrzewaj do zgęstnienia."
+    },
+    "397": {
+      "source": "DK:Æbleskiver",
+      "name": "Æbleskiver",
+      "ingredients": "mąka, jajka, maślanka, proszek do pieczenia",
+      "preparation": "Roztrzep składniki ciasta i smaż na patelni z kulistymi zagłębieniami, obracając do pełnej gotowości."
+    },
+    "398": {
+      "source": "DK:Brændende kærlighed",
+      "name": "Brændende kærlighed – purée z boczkiem",
+      "ingredients": "ziemniaki, mleko, masło, boczek, cebula",
+      "preparation": "Rozgnieć ugotowane ziemniaki z mlekiem i masłem. Na wierzch połóż dokładnie usmażony boczek i cebulę."
+    },
+    "399": {
+      "source": "BE:Waterzooi",
+      "name": "Waterzooi",
+      "ingredients": "kurczak, por, marchew, śmietanka, bulion",
+      "preparation": "Gotuj kurczaka i warzywa w bulionie, aż mięso osiągnie 74°C. Dodaj śmietankę."
     }
   }
 };
