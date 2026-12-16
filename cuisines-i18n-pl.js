@@ -1,4 +1,4 @@
-/* Partial translation: 260/1000. Not enabled until complete. */
+/* Partial translation: 300/1000. Not enabled until complete. */
 window.SUNLIGHT_CUISINES_PL={
   "labels": [
     "Kuchnie świata",
@@ -1572,6 +1572,246 @@ window.SUNLIGHT_CUISINES_PL={
       "name": "Chilaquiles rojos",
       "ingredients": "tortille kukurydziane, pomidor, chili, cebula, ser",
       "preparation": "Podpiecz kawałki tortilli, duś zmiksowany pomidor z chili i cebulą na sos, wymieszaj z tortillą i posyp serem."
+    },
+    "260": {
+      "source": "MX:Frijoles de la olla",
+      "name": "Frijoles de la olla",
+      "ingredients": "sucha fasola pinto, cebula, czosnek, woda",
+      "preparation": "Namocz fasolę w lodówce, wylej wodę z moczenia, gotuj energicznie w świeżej wodzie co najmniej 30 minut, następnie gotuj na małym ogniu do całkowitej miękkości. Dodaj cebulę i czosnek."
+    },
+    "261": {
+      "source": "MX:Quesadilla",
+      "name": "Quesadilla",
+      "ingredients": "tortille, ser, ugotowane grzyby",
+      "preparation": "Napełnij tortillę serem i ugotowanymi grzybami hodowlanymi, złóż i podgrzewaj na płycie, aż będzie gorąca, a ser się roztopi."
+    },
+    "262": {
+      "source": "MX:Pico de gallo",
+      "name": "Pico de gallo",
+      "ingredients": "pomidor, cebula, chili, kolendra, limonka",
+      "preparation": "Umyj warzywa i zioła, drobno pokrój, wymieszaj z limonką i podawaj na świeżo lub przechowuj w lodówce."
+    },
+    "263": {
+      "source": "LB:Hummus",
+      "name": "Hummus",
+      "ingredients": "ugotowana ciecierzyca, tahini, cytryna, czosnek, oliwa",
+      "preparation": "Zmiksuj ugotowaną ciecierzycę z tahini, cytryną i czosnkiem, dodaj wodę pitną do uzyskania odpowiedniej konsystencji i polej oliwą. Przechowuj w lodówce."
+    },
+    "264": {
+      "source": "LB:Baba ghanouj",
+      "name": "Baba ghanouj",
+      "ingredients": "bakłażan, tahini, cytryna, czosnek",
+      "preparation": "Upiecz bakłażana do miękkości, obierz i rozgnieć, połącz z tahini, cytryną i czosnkiem. Szybko schłodź."
+    },
+    "265": {
+      "source": "LB:Mujaddara",
+      "name": "Mujaddara",
+      "ingredients": "soczewica, ryż, cebula, kmin rzymski, olej",
+      "preparation": "Ugotuj soczewicę i ryż do miękkości, na wierzch połóż karmelizowaną cebulę i dopraw kminem."
+    },
+    "266": {
+      "source": "LB:Batata harra",
+      "name": "Batata harra",
+      "ingredients": "ziemniaki, czosnek, kolendra, chili, cytryna",
+      "preparation": "Piecz kostki ziemniaków do miękkości i zrumienienia, wymieszaj z krótko podsmażonym czosnkiem, chili i kolendrą. Dodaj cytrynę."
+    },
+    "267": {
+      "source": "EG:Koshari",
+      "name": "Koshari",
+      "ingredients": "ryż, soczewica, makaron, ugotowana ciecierzyca, pomidor, cebula",
+      "preparation": "Ugotuj osobno ryż, soczewicę i makaron. Połącz z gorącą ciecierzycą, sosem pomidorowym i smażoną cebulą."
+    },
+    "268": {
+      "source": "EG:Ta'ameya",
+      "name": "Ta’ameya",
+      "ingredients": "suszony łuskany bób w połówkach, cebula, pietruszka, kolendra, kmin rzymski",
+      "preparation": "Namocz bób w lodówce, odcedź, zmiel z ziołami, uformuj małe kotleciki i smaż do pełnej gotowości w środku. Przy niedoborze G6PD unikaj bobu."
+    },
+    "269": {
+      "source": "EG:Roz bel laban",
+      "name": "Roz bel laban – ryż na mleku",
+      "ingredients": "ryż, mleko, cukier, wanilia",
+      "preparation": "Gotuj ryż w mleku do miękkości, dodaj cukier i wanilię. Podawaj na ciepło lub szybko schłodź w lodówce."
+    },
+    "270": {
+      "source": "EG:Basbousa",
+      "name": "Basbousa",
+      "ingredients": "semolina, jogurt, masło, cukier, syrop cytrynowy",
+      "preparation": "Wymieszaj semolinę, jogurt, masło i cukier, piecz w 180°C do zestalenia i zrumienienia, polej syropem cytrynowym."
+    },
+    "271": {
+      "source": "BR:Feijão tropeiro",
+      "name": "Feijão tropeiro",
+      "ingredients": "ugotowana fasola, prażona mąka z manioku, boczek, jajka, cebula",
+      "preparation": "Usmaż boczek i cebulę, przygotuj całkowicie ściętą jajecznicę, dodaj ugotowaną fasolę i przemysłowo przygotowaną prażoną mąkę z manioku, dokładnie podgrzej."
+    },
+    "272": {
+      "source": "BR:Moqueca baiana",
+      "name": "Moqueca baiana",
+      "ingredients": "ryba, pomidor, papryka, cebula, mleko kokosowe, olej palmowy",
+      "preparation": "Duś warzywa z mlekiem kokosowym i olejem, dodaj rybę i gotuj, aż osiągnie 63°C wewnątrz."
+    },
+    "273": {
+      "source": "BR:Brigadeiro",
+      "name": "Brigadeiro",
+      "ingredients": "słodzone mleko skondensowane, kakao, masło, posypka",
+      "preparation": "Gotuj mleko skondensowane, kakao i masło na małym ogniu, mieszając do zgęstnienia. Bezpiecznie ostudź, uformuj kulki i obtocz w posypce."
+    },
+    "274": {
+      "source": "BR:Farofa",
+      "name": "Farofa",
+      "ingredients": "przemysłowo przetworzona prażona mąka z manioku, masło, cebula",
+      "preparation": "Podsmaż cebulę na maśle, wsyp gotową do spożycia prażoną mąkę z manioku i podgrzewaj do uwolnienia aromatu."
+    },
+    "275": {
+      "source": "PT:Bacalhau à Brás",
+      "name": "Bacalhau à Brás",
+      "ingredients": "solony dorsz, ziemniaki, cebula, jajka, oliwki",
+      "preparation": "Odsol dorsza w lodówce zgodnie z instrukcją na opakowaniu, dokładnie ugotuj i rozdrobnij. Połącz ze smażonymi paskami ziemniaków i cebulą, wmieszaj jajka i smaż do ścięcia."
+    },
+    "276": {
+      "source": "PT:Açorda alentejana",
+      "name": "Açorda alentejana",
+      "ingredients": "chleb, czosnek, kolendra, oliwa, jajka, bulion",
+      "preparation": "Rozetrzyj czosnek i umytą kolendrę z oliwą, zalej chleb gorącym bulionem i podawaj z całkowicie ugotowanymi jajkami w koszulkach."
+    },
+    "277": {
+      "source": "PT:Arroz doce",
+      "name": "Arroz doce – portugalski ryż na mleku",
+      "ingredients": "ryż, mleko, cukier, skórka cytrynowa, cynamon",
+      "preparation": "Gotuj ryż z mlekiem i skórką cytrynową do miękkości, dosłodź i posyp cynamonem. Jeśli przechowujesz potrawę, szybko ją schłodź."
+    },
+    "278": {
+      "source": "PT:Peixinhos da horta",
+      "name": "Peixinhos da horta",
+      "ingredients": "fasolka szparagowa, mąka, jajko, woda, olej",
+      "preparation": "Ugotuj fasolkę do miękkości, odcedź, obtocz w cieście i smaż do chrupkości i pełnej gotowości."
+    },
+    "279": {
+      "source": "AT:Wiener Schnitzel",
+      "name": "Sznycel wiedeński",
+      "ingredients": "kotlet cielęcy, mąka, jajko, bułka tarta, olej",
+      "preparation": "Rozbij cielęcinę, panieruj w mące, jajku i bułce tartej, smaż na złoty kolor do co najmniej 63°C wewnątrz, następnie odstaw na trzy minuty."
+    },
+    "280": {
+      "source": "AT:Marillenknödel",
+      "name": "Knedle z morelami",
+      "ingredients": "twaróg, mąka, jajko, morele, bułka tarta",
+      "preparation": "Przygotuj ciasto twarogowe, otocz nim morele bez pestek, gotuj na małym ogniu do pełnej gotowości ciasta i obtocz w prażonej bułce tartej."
+    },
+    "281": {
+      "source": "AT:Frittatensuppe",
+      "name": "Frittatensuppe – rosół z naleśnikami",
+      "ingredients": "mąka, mleko, jajko, bulion, szczypiorek",
+      "preparation": "Usmaż cienkie naleśniki do pełnej gotowości, zwiń i pokrój w paski, zalej gorącym bulionem i dodaj szczypiorek."
+    },
+    "282": {
+      "source": "AT:Erdäpfelgulasch",
+      "name": "Gulasz ziemniaczany",
+      "ingredients": "ziemniaki, cebula, papryka mielona, majeranek, bulion",
+      "preparation": "Zmiękcz cebulę, zdejmij z ognia i dodaj paprykę, następnie ziemniaki i bulion. Gotuj do miękkości i dopraw majerankiem."
+    },
+    "283": {
+      "source": "CH:Älplermagronen",
+      "name": "Älplermagronen – makaron po alpejsku",
+      "ingredients": "makaron, ziemniaki, śmietanka, ser, cebula",
+      "preparation": "Ugotuj makaron i ziemniaki do miękkości, odcedź, połącz z ciepłą śmietanką i serem. Na wierzch połóż smażoną cebulę."
+    },
+    "284": {
+      "source": "CH:Bircher muesli",
+      "name": "Musli Birchera",
+      "ingredients": "płatki owsiane, jabłko, jogurt, cytryna, orzechy",
+      "preparation": "Namocz płatki w jogurcie w lodówce, przed podaniem dodaj starte umyte jabłko, cytrynę i orzechy."
+    },
+    "285": {
+      "source": "CH:Zürcher Geschnetzeltes",
+      "name": "Cielęcina po zurysku",
+      "ingredients": "paski cielęciny, grzyby hodowlane, cebula, śmietanka, bulion",
+      "preparation": "Podsmaż cielęcinę, cebulę i grzyby, dodaj bulion i śmietankę, duś do bezpiecznego ugotowania mięsa i zgęstnienia sosu."
+    },
+    "286": {
+      "source": "CH:Zopf",
+      "name": "Zopf – szwajcarska chałka",
+      "ingredients": "mąka, drożdże, mleko, masło, jajko",
+      "preparation": "Zagnieć wzbogacone ciasto drożdżowe, odstaw do wyrośnięcia, zapleć w warkocz, posmaruj jajkiem i piecz w 190°C do pełnego wypieczenia."
+    },
+    "287": {
+      "source": "CZ:Česnečka",
+      "name": "Česnečka – zupa czosnkowa",
+      "ingredients": "ziemniaki, czosnek, bulion, majeranek, chleb",
+      "preparation": "Gotuj ziemniaki w bulionie do miękkości, dodaj rozgnieciony czosnek i majeranek, podawaj z grzankami."
+    },
+    "288": {
+      "source": "CZ:Ovocné knedlíky",
+      "name": "Knedle ze śliwkami",
+      "ingredients": "mąka, twaróg, jajko, śliwki, masło",
+      "preparation": "Przygotuj miękkie ciasto twarogowe, otocz nim śliwki bez pestek, gotuj do pełnej gotowości ciasta i podawaj z masłem."
+    },
+    "289": {
+      "source": "CZ:Kulajda",
+      "name": "Kulajda",
+      "ingredients": "ziemniaki, grzyby hodowlane, śmietanka, koperek, ocet, jajko",
+      "preparation": "Gotuj ziemniaki i grzyby do miękkości, dodaj śmietankę, koperek i ocet, podawaj z całkowicie ugotowanym jajkiem."
+    },
+    "290": {
+      "source": "CZ:Houskové knedlíky",
+      "name": "Knedliki bułczane",
+      "ingredients": "mąka, drożdże, mleko, jajko, kostki pieczywa",
+      "preparation": "Zagnieć ciasto drożdżowe z kostkami pieczywa, odstaw do wyrośnięcia, uformuj małe bochenki i gotuj na parze lub w wodzie do pełnej gotowości środka."
+    },
+    "291": {
+      "source": "SK:Kapustnica",
+      "name": "Kapustnica – słowacki kapuśniak",
+      "ingredients": "kapusta kiszona, ugotowana kiełbasa wędzona, grzyby hodowlane, cebula, papryka mielona",
+      "preparation": "Gotuj kapustę z cebulą i grzybami do miękkości, dodaj kiełbasę i paprykę, dokładnie podgrzej."
+    },
+    "292": {
+      "source": "SK:Lokše",
+      "name": "Lokše – placki ziemniaczane",
+      "ingredients": "ugotowane ziemniaki, mąka, sól, masło",
+      "preparation": "Rozgnieć ziemniaki, zagnieć z mąką i solą, rozwałkuj cienkie placki, smaż na suchej patelni do pełnej gotowości i posmaruj masłem."
+    },
+    "293": {
+      "source": "SK:Šúľance",
+      "name": "Šúľance – kluski z makiem",
+      "ingredients": "ugotowane ziemniaki, mąka, jajko, mak, masło",
+      "preparation": "Przygotuj ciasto ziemniaczane z jajkiem i mąką, uformuj małe wałeczki, gotuj do pełnej gotowości, wymieszaj z masłem i spożywczym mielonym makiem."
+    },
+    "294": {
+      "source": "SK:Zemiaková polievka",
+      "name": "Słowacka zupa ziemniaczana",
+      "ingredients": "ziemniaki, marchew, cebula, czosnek, majeranek",
+      "preparation": "Gotuj pokrojone ziemniaki, marchew i cebulę do miękkości, dopraw czosnkiem i majerankiem."
+    },
+    "295": {
+      "source": "HU:Gulyás",
+      "name": "Gulyás – gulasz węgierski",
+      "ingredients": "wołowina, ziemniak, cebula, papryka mielona, marchew",
+      "preparation": "Zmiękcz cebulę, zdejmij z ognia i dodaj paprykę oraz wołowinę. Gotuj w wodzie do miękkości mięsa, dodaj warzywa i gotuj do pełnej gotowości."
+    },
+    "296": {
+      "source": "HU:Paprikás csirke",
+      "name": "Paprykarz z kurczaka",
+      "ingredients": "kurczak, cebula, papryka mielona, kwaśna śmietana, bulion",
+      "preparation": "Gotuj cebulę z papryką i kurczakiem w bulionie, aż mięso osiągnie 74°C. Wmieszaj śmietanę i delikatnie podgrzej."
+    },
+    "297": {
+      "source": "HU:Túrós csusza",
+      "name": "Túrós csusza – makaron z twarogiem",
+      "ingredients": "makaron, twaróg, kwaśna śmietana, boczek",
+      "preparation": "Ugotuj makaron, odcedź, wymieszaj z pasteryzowanym twarogiem i śmietaną, posyp dokładnie usmażonym boczkiem."
+    },
+    "298": {
+      "source": "HU:Lángos",
+      "name": "Langosz",
+      "ingredients": "mąka, drożdże, woda, olej, czosnek, kwaśna śmietana",
+      "preparation": "Przygotuj ciasto drożdżowe, odstaw do wyrośnięcia, rozciągnij małe płaskie krążki i smaż do pełnej gotowości. Dodaj czosnek i śmietanę."
+    },
+    "299": {
+      "source": "BG:Banitsa",
+      "name": "Banica",
+      "ingredients": "ciasto filo, ser sirene, jajka, jogurt, olej",
+      "preparation": "Napełnij arkusze filo serem, jajkami i jogurtem, zwiń i ułóż w naczyniu do pieczenia. Piecz w 180°C do zrumienienia i osiągnięcia 71°C wewnątrz nadzienia."
     }
   }
 };
