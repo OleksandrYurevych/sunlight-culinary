@@ -1,4 +1,4 @@
-/* Partial translation: 400/1000. Not enabled until complete. */
+/* Partial translation: 450/1000. Not enabled until complete. */
 window.SUNLIGHT_CUISINES_PL={
   "labels": [
     "Kuchnie świata",
@@ -2412,6 +2412,306 @@ window.SUNLIGHT_CUISINES_PL={
       "name": "Waterzooi",
       "ingredients": "kurczak, por, marchew, śmietanka, bulion",
       "preparation": "Gotuj kurczaka i warzywa w bulionie, aż mięso osiągnie 74°C. Dodaj śmietankę."
+    },
+    "400": {
+      "source": "BE:Liège waffles",
+      "name": "Gofry z Liège",
+      "ingredients": "mąka, drożdże, jajka, masło, cukier perlisty",
+      "preparation": "Przygotuj wzbogacone ciasto drożdżowe, wmieszaj cukier perlisty i piecz w gofrownicy do pełnego wypieczenia."
+    },
+    "401": {
+      "source": "BE:Chicons au gratin",
+      "name": "Cykoria zapiekana z szynką",
+      "ingredients": "cykoria belgijska, gotowana szynka, mleko, mąka, ser",
+      "preparation": "Ugotuj cykorię do miękkości, owiń szynką, polej sosem serowym i zapiekaj do dokładnego podgrzania."
+    },
+    "402": {
+      "source": "BE:Moules-frites",
+      "name": "Mule z frytkami",
+      "ingredients": "świeże mule, seler, cebula, ziemniaki",
+      "preparation": "Gotuj oczyszczone mule na parze z warzywami, aż muszle się otworzą, a mięso będzie ugotowane. Wyrzuć nieotwarte muszle i podawaj z gotowymi frytkami."
+    },
+    "403": {
+      "source": "LU:Bouneschlupp",
+      "name": "Bouneschlupp – zupa fasolowa",
+      "ingredients": "fasolka szparagowa, ziemniaki, cebula, bulion",
+      "preparation": "Gotuj pokrojone warzywa w bulionie do całkowitej miękkości."
+    },
+    "404": {
+      "source": "LU:Quetschentaart",
+      "name": "Quetschentaart – tarta śliwkowa",
+      "ingredients": "mąka, masło, cukier, śliwki",
+      "preparation": "Wyłóż formę ciastem, ułóż śliwki bez pestek i piecz w 180°C do pełnego wypieczenia."
+    },
+    "405": {
+      "source": "LU:Kniddelen",
+      "name": "Kniddelen",
+      "ingredients": "mąka, jajka, mleko, masło",
+      "preparation": "Wkładaj małe porcje gęstego ciasta łyżką do wrzątku, gotuj do pełnej gotowości i wymieszaj z masłem."
+    },
+    "406": {
+      "source": "LU:Rieslingspaschtéit-inspired pastry",
+      "name": "Pasztecik inspirowany Rieslingspaschtéit",
+      "ingredients": "ciasto, mielona wieprzowina, cebula, zioła",
+      "preparation": "Napełnij ciasto doprawioną wieprzowiną i piecz do osiągnięcia 71°C w nadzieniu. Wersja uproszczona bez wina i galarety."
+    },
+    "407": {
+      "source": "IS:Kjötsúpa",
+      "name": "Kjötsúpa – islandzka zupa jagnięca",
+      "ingredients": "jagnięcina, ziemniaki, marchew, brukiew",
+      "preparation": "Gotuj jagnięcinę do miękkości, dodaj warzywa i gotuj do pełnej gotowości."
+    },
+    "408": {
+      "source": "IS:Pönnukökur",
+      "name": "Pönnukökur – islandzkie naleśniki",
+      "ingredients": "mąka, mleko, jajka, masło",
+      "preparation": "Roztrzep składniki ciasta i smaż cienkie naleśniki do pełnej gotowości z obu stron."
+    },
+    "409": {
+      "source": "IS:Skyr with berries",
+      "name": "Skyr z owocami jagodowymi",
+      "ingredients": "skyr, umyte owoce jagodowe, płatki owsiane",
+      "preparation": "Wymieszaj schłodzony skyr z owocami i płatkami owsianymi. Podawaj od razu."
+    },
+    "410": {
+      "source": "IS:Rúgbrauð-inspired oven bread",
+      "name": "Chleb pieczony inspirowany rúgbrauð",
+      "ingredients": "mąka żytnia, mąka pszenna, maślanka, syrop, soda oczyszczona",
+      "preparation": "Wymieszaj gęste ciasto i piecz w przykrytej formie żaroodpornej w niskiej temperaturze do pełnego wypieczenia. Wersja do piekarnika."
+    },
+    "411": {
+      "source": "EE:Kama with kefir",
+      "name": "Kama z kefirem",
+      "ingredients": "gotowa do spożycia mąka kama, kefir, owoce jagodowe",
+      "preparation": "Wmieszaj kupną mieszankę kama do schłodzonego kefiru i dodaj umyte owoce."
+    },
+    "412": {
+      "source": "EE:Mulgikapsad",
+      "name": "Mulgikapsad",
+      "ingredients": "kapusta kiszona, kasza jęczmienna perłowa, wieprzowina, cebula",
+      "preparation": "Duś wieprzowinę, kapustę i kaszę, aż mięso będzie bezpiecznie ugotowane, a kasza miękka."
+    },
+    "413": {
+      "source": "EE:Kohuke-inspired curd dessert",
+      "name": "Deser twarogowy inspirowany kohuke",
+      "ingredients": "twaróg, cukier, czekolada",
+      "preparation": "Wymieszaj pasteryzowany twaróg z cukrem, uformuj porcje i schłodź, pokryj roztopioną czekoladą. Przechowuj w lodówce."
+    },
+    "414": {
+      "source": "EE:Kartulisalat",
+      "name": "Kartulisalat – estońska sałatka ziemniaczana",
+      "ingredients": "ziemniaki, marchew, groszek, ogórki kiszone, majonez",
+      "preparation": "Ugotuj warzywa, szybko schłodź, pokrój w kostkę i wymieszaj z ogórkami oraz majonezem ze sklepu. Przechowuj w lodówce."
+    },
+    "415": {
+      "source": "LV:Sklandrausis",
+      "name": "Sklandrausis",
+      "ingredients": "mąka żytnia, ziemniaki, marchew, masło",
+      "preparation": "Uformuj miseczki z ciasta żytniego, napełnij purée z ugotowanych ziemniaków i marchwi, piecz do pełnego wypieczenia ciasta."
+    },
+    "416": {
+      "source": "LV:Rupjmaizes kārtojums",
+      "name": "Rupjmaizes kārtojums – deser z chleba żytniego",
+      "ingredients": "okruchy chleba żytniego, dżem jagodowy, bita śmietana",
+      "preparation": "Upraż okruchy, ostudź, układaj warstwami z dżemem i bitą śmietaną. Przechowuj w lodówce."
+    },
+    "417": {
+      "source": "LV:Frikadeļu zupa",
+      "name": "Frikadeļu zupa – zupa z pulpecikami",
+      "ingredients": "mielona wieprzowina, ziemniaki, marchew, cebula, bulion",
+      "preparation": "Gotuj warzywa i małe pulpeciki w bulionie, aż mięso osiągnie 71°C wewnątrz."
+    },
+    "418": {
+      "source": "LV:Biezpiena plācenīši",
+      "name": "Biezpiena plācenīši – placki twarogowe",
+      "ingredients": "twaróg, jajko, mąka, cukier",
+      "preparation": "Wymieszaj składniki, uformuj małe placuszki i smaż do pełnej gotowości."
+    },
+    "419": {
+      "source": "LT:Cepelinai",
+      "name": "Cepeliny",
+      "ingredients": "ziemniaki, mielona wieprzowina, cebula, skrobia",
+      "preparation": "Wymieszaj odciśnięte starte ziemniaki z ugotowanymi ziemniakami i skrobią, zamknij w cieście nadzienie mięsne i gotuj delikatnie do osiągnięcia 71°C w środku."
+    },
+    "420": {
+      "source": "LT:Kugelis",
+      "name": "Kugelis – litewska babka ziemniaczana",
+      "ingredients": "ziemniaki, mleko, jajka, cebula, ugotowany lub usmażony boczek",
+      "preparation": "Wymieszaj starte ziemniaki z mlekiem, jajkami, cebulą i boczkiem. Piecz do miękkości ziemniaków i ścięcia jajek."
+    },
+    "421": {
+      "source": "LT:Kibinai",
+      "name": "Kibiny",
+      "ingredients": "mąka, masło, kwaśna śmietana, mielona jagnięcina, cebula",
+      "preparation": "Napełnij krążki ciasta doprawioną jagnięciną i cebulą, zlep i piecz, aż nadzienie osiągnie 71°C."
+    },
+    "422": {
+      "source": "LT:Varškėčiai",
+      "name": "Varškėčiai – litewskie placuszki twarogowe",
+      "ingredients": "twaróg, mąka, jajko, masło",
+      "preparation": "Wymieszaj twaróg, mąkę i jajko, uformuj placuszki i smaż do pełnej gotowości."
+    },
+    "423": {
+      "source": "SI:Ajdovi žganci",
+      "name": "Ajdovi žganci",
+      "ingredients": "mąka gryczana, woda, sól, masło",
+      "preparation": "Gotuj mąkę gryczaną w osolonej wodzie, mieszając, aż będzie całkowicie ugotowana i sypka. Dodaj masło."
+    },
+    "424": {
+      "source": "SI:Potica",
+      "name": "Potica – strucla orzechowa",
+      "ingredients": "mąka, drożdże, mleko, orzechy włoskie, cukier",
+      "preparation": "Rozwałkuj wyrośnięte ciasto drożdżowe, rozprowadź nadzienie orzechowe, zwiń i piecz do pełnego wypieczenia."
+    },
+    "425": {
+      "source": "SI:Ričet",
+      "name": "Ričet – zupa jęczmienna",
+      "ingredients": "kasza jęczmienna perłowa, ugotowana fasola, marchew, ziemniak, cebula",
+      "preparation": "Gotuj kaszę z warzywami do miękkości, dodaj ugotowaną fasolę i dokładnie podgrzej."
+    },
+    "426": {
+      "source": "SI:Štruklji with cheese",
+      "name": "Štruklji z twarogiem",
+      "ingredients": "mąka, woda, twaróg, jajko",
+      "preparation": "Rozprowadź nadzienie z twarogu i jajka na cienkim cieście, zwiń i gotuj na parze do pełnego ugotowania ciasta i osiągnięcia 71°C w nadzieniu."
+    },
+    "427": {
+      "source": "BA:Begova čorba",
+      "name": "Begova čorba",
+      "ingredients": "kurczak, marchew, okra, bulion, śmietanka",
+      "preparation": "Gotuj kurczaka i warzywa, aż mięso osiągnie 74°C. Rozdrobnij mięso i dodaj śmietankę."
+    },
+    "428": {
+      "source": "BA:Kljukuša",
+      "name": "Kljukuša",
+      "ingredients": "ziemniaki, mąka, cebula, olej",
+      "preparation": "Wymieszaj starte ziemniaki, cebulę i mąkę, rozprowadź cienko w natłuszczonej formie i piecz do pełnej gotowości."
+    },
+    "429": {
+      "source": "BA:Tufahije",
+      "name": "Tufahije",
+      "ingredients": "jabłka, orzechy włoskie, cukier, woda",
+      "preparation": "Usuń gniazda nasienne jabłek, gotuj je delikatnie do miękkości, napełnij mielonymi orzechami i podawaj z syropem."
+    },
+    "430": {
+      "source": "BA:Bosanski lonac",
+      "name": "Bosanski lonac – bośniacki garnek",
+      "ingredients": "wołowina, kapusta, ziemniak, marchew, cebula",
+      "preparation": "Układaj mięso i warzywa warstwami, dodaj wodę i duś pod przykryciem, aż mięso będzie bezpiecznie ugotowane i miękkie."
+    },
+    "431": {
+      "source": "ME:Cicvara",
+      "name": "Cicvara",
+      "ingredients": "kasza kukurydziana, kajmak, ser, woda",
+      "preparation": "Gotuj kaszę w wodzie, wmieszaj pasteryzowany kajmak i ser, aż potrawa zgęstnieje i będzie całkowicie ugotowana."
+    },
+    "432": {
+      "source": "ME:Priganice",
+      "name": "Priganice",
+      "ingredients": "mąka, drożdże, woda, olej",
+      "preparation": "Odstaw miękkie ciasto drożdżowe do wyrośnięcia, smaż małe porcje nakładane łyżką do pełnej gotowości w środku."
+    },
+    "433": {
+      "source": "ME:Raštan with potatoes",
+      "name": "Raštan z ziemniakami",
+      "ingredients": "kapusta liściasta, ziemniaki, cebula, oliwa",
+      "preparation": "Gotuj umyte liście kapusty z ziemniakami i cebulą do miękkości, dopraw oliwą."
+    },
+    "434": {
+      "source": "ME:Riblja čorba",
+      "name": "Riblja čorba – zupa rybna",
+      "ingredients": "ryba, pomidor, cebula, marchew, bulion",
+      "preparation": "Gotuj warzywa w bulionie, dodaj rybę bez ości i gotuj do osiągnięcia 63°C wewnątrz ryby."
+    },
+    "435": {
+      "source": "MK:Turli tava",
+      "name": "Turli tava",
+      "ingredients": "bakłażan, ziemniak, papryka, pomidor, cebula",
+      "preparation": "Piecz pokrojone warzywa z olejem i odrobiną wody do miękkości."
+    },
+    "436": {
+      "source": "MK:Pindjur",
+      "name": "Pindjur",
+      "ingredients": "papryka, bakłażan, pomidor, czosnek",
+      "preparation": "Upiecz warzywa, obierz i posiekaj, duś z czosnkiem. Przechowuj w lodówce; przepis nie jest przeznaczony do konserwowania w słoikach."
+    },
+    "437": {
+      "source": "MK:Zelnik",
+      "name": "Zelnik",
+      "ingredients": "ciasto filo, por, ser, jajko",
+      "preparation": "Zmiękcz por, wymieszaj z serem i jajkiem, przełóż warstwami filo i piecz, aż nadzienie osiągnie 71°C."
+    },
+    "438": {
+      "source": "MK:Sutlijaš",
+      "name": "Sutlijaš – ryż na mleku",
+      "ingredients": "ryż, mleko, cukier, cynamon",
+      "preparation": "Gotuj ryż w mleku do miękkości, dosłodź i dodaj cynamon. Resztki szybko schłodź w lodówce."
+    },
+    "439": {
+      "source": "AL:Fërgesë",
+      "name": "Fërgesë",
+      "ingredients": "papryka, pomidory, świeży ser, cebula",
+      "preparation": "Podsmaż warzywa, wmieszaj pasteryzowany ser i zapiekaj, aż potrawa zacznie bulgotać."
+    },
+    "440": {
+      "source": "AL:Byrek with spinach",
+      "name": "Byrek ze szpinakiem",
+      "ingredients": "ciasto filo, szpinak, ser, jajko",
+      "preparation": "Podduś umyty szpinak, wymieszaj z serem i jajkiem, zawiń w filo i piecz do osiągnięcia 71°C w środku."
+    },
+    "441": {
+      "source": "AL:Qofte",
+      "name": "Qofte",
+      "ingredients": "mielona wołowina, cebula, bułka tarta, zioła",
+      "preparation": "Wymieszaj mięso z przyprawami, uformuj kotleciki i smaż do osiągnięcia 71°C wewnątrz."
+    },
+    "442": {
+      "source": "AL:Trilece",
+      "name": "Trilece – ciasto mleczne",
+      "ingredients": "jajka, mąka, cukier, mleko, śmietanka, mleko skondensowane",
+      "preparation": "Upiecz biszkopt do pełnego wypieczenia, ostudź, nasącz mieszaniną mleczną i przechowuj w lodówce."
+    },
+    "443": {
+      "source": "CY:Halloumi with grilled vegetables",
+      "name": "Halloumi z grillowanymi warzywami",
+      "ingredients": "halloumi, cukinia, papryka, oliwa",
+      "preparation": "Grilluj umyte i pokrojone warzywa do miękkości, a halloumi do zrumienienia."
+    },
+    "444": {
+      "source": "CY:Koupepia",
+      "name": "Koupepia",
+      "ingredients": "liście winogron, mielona wieprzowina, ryż, pomidor, cytryna",
+      "preparation": "Zawiń doprawione mięso i ugotowany ryż w przygotowane liście winogron, duś do osiągnięcia 71°C wewnątrz nadzienia."
+    },
+    "445": {
+      "source": "CY:Flaounes",
+      "name": "Flaounes",
+      "ingredients": "mąka, drożdże, ser, jajka, mięta",
+      "preparation": "Napełnij wyrośnięte ciasto serem, jajkami i miętą, zagnij brzegi i piecz, aż nadzienie osiągnie 71°C."
+    },
+    "446": {
+      "source": "CY:Loukoumades",
+      "name": "Loukoumades",
+      "ingredients": "mąka, drożdże, woda, miód",
+      "preparation": "Odstaw ciasto do wyrośnięcia, smaż małe porcje do pełnej gotowości w środku i polej miodem."
+    },
+    "447": {
+      "source": "MT:Bigilla",
+      "name": "Bigilla",
+      "ingredients": "ugotowany bób, czosnek, pietruszka, oliwa",
+      "preparation": "Rozgnieć ugotowany bób z czosnkiem, pietruszką i oliwą, schłodź. Przy niedoborze G6PD unikaj bobu."
+    },
+    "448": {
+      "source": "MT:Pastizzi",
+      "name": "Pastizzi",
+      "ingredients": "ciasto francuskie, ricotta, jajko",
+      "preparation": "Napełnij ciasto ricottą i jajkiem, zlep i piecz, aż nadzienie osiągnie 71°C."
+    },
+    "449": {
+      "source": "MT:Soppa tal-armla",
+      "name": "Soppa tal-armla – maltańska zupa warzywna",
+      "ingredients": "ziemniak, kalafior, marchew, groszek, ser",
+      "preparation": "Gotuj warzywa do miękkości, dodaj pasteryzowany ser i dokładnie podgrzej."
     }
   }
 };
