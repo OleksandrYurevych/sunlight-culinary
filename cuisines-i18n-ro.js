@@ -1,4 +1,4 @@
-/* Partial translation: 900/1000. Not enabled until complete. */
+/* Complete Romanian translation: 1000/1000. */
 window.SUNLIGHT_CUISINES_RO={
   "labels": [
     "Bucătăriile lumii",
@@ -5412,6 +5412,606 @@ window.SUNLIGHT_CUISINES_RO={
       "name": "Bsissa",
       "ingredients": "amestec comercial de făină din cereale și leguminoase prăjite, ulei de măsline, miere",
       "preparation": "Folosește făină bsissa gata de consum, amestecă cu ulei de măsline și miere într-o pastă groasă și servește proaspăt."
+    },
+    "900": {
+      "source": "DZ:Kesra",
+      "name": "Kesra – turtă algeriană",
+      "ingredients": "griș, ulei, apă, sare",
+      "preparation": "Freacă grișul cu ulei, adaugă apă, formează o turtă și gătește pe ambele părți până este complet gătită."
+    },
+    "901": {
+      "source": "ET:Azifa",
+      "name": "Azifa – salată de linte",
+      "ingredients": "linte, ceapă, muștar, lămâie, ardei iute verde",
+      "preparation": "Fierbe lintea până se înmoaie, răcește prompt, amestecă cu ceapă tocată, muștar, lămâie și ardei iute."
+    },
+    "902": {
+      "source": "NG:Puff puff",
+      "name": "Puff puff – gogoși",
+      "ingredients": "făină, drojdie, zahăr, apă, ulei",
+      "preparation": "Amestecă aluatul dospit, lasă să crească și prăjește porții mici până devin aurii și sunt complet gătite în interior."
+    },
+    "903": {
+      "source": "GH:Tatale",
+      "name": "Tatale – clătite de plantain",
+      "ingredients": "banane plantain coapte, făină, ceapă, ghimbir, ulei",
+      "preparation": "Pasează fructele, amestecă cu făină, ceapă rasă și ghimbir, prăjește clătite mici până sunt complet gătite."
+    },
+    "904": {
+      "source": "KE:Mahamri",
+      "name": "Mahamri – gogoși cu cocos",
+      "ingredients": "făină, lapte de cocos, drojdie, zahăr, cardamom, ulei",
+      "preparation": "Frământă aluatul dospit cu cocos, lasă să crească, taie triunghiuri și prăjește până sunt aurii și complet gătite în interior."
+    },
+    "905": {
+      "source": "TZ:Kachori with potatoes",
+      "name": "Kachori cu cartofi",
+      "ingredients": "cartofi, făină de năut, ardei iute, coriandru, ulei",
+      "preparation": "Pasează cartofii fierți cu condimente, formează bile, trece prin aluat de năut și prăjește până sunt complet gătite."
+    },
+    "906": {
+      "source": "UG:Katogo with beans",
+      "name": "Katogo cu fasole",
+      "ingredients": "banane verzi pentru gătit, fasole fiartă, ceapă, roșii",
+      "preparation": "Curăță bananele, fierbe cu ceapă și roșii până se înmoaie, adaugă fasolea complet fiartă și încălzește bine."
+    },
+    "907": {
+      "source": "ZA:Vetkoek",
+      "name": "Vetkoek – chifle prăjite",
+      "ingredients": "făină, drojdie, apă, sare, ulei",
+      "preparation": "Frământă aluatul dospit, lasă să crească, împarte în bucăți mici și prăjește până sunt complet gătite și aurii."
+    },
+    "908": {
+      "source": "ZA:Soetkoekies",
+      "name": "Soetkoekies – biscuiți condimentați",
+      "ingredients": "făină, unt, zahăr, ou, scorțișoară, ghimbir",
+      "preparation": "Amestecă aluatul condimentat, răcește, întinde și decupează forme, coace la 175°C până sunt gata."
+    },
+    "909": {
+      "source": "IT:Pasta aglio e olio",
+      "name": "Pasta aglio e olio",
+      "ingredients": "paste, usturoi, ulei de măsline, ardei iute",
+      "preparation": "Fierbe pastele; călește ușor usturoiul și ardeiul iute în ulei, amestecă cu pastele și puțină apă de la fierbere."
+    },
+    "910": {
+      "source": "IT:Pasta e fagioli",
+      "name": "Pasta e fagioli – paste cu fasole",
+      "ingredients": "paste, fasole fiartă, roșii, ceapă, rozmarin",
+      "preparation": "Fierbe fasolea cu roșii și ceapă, adaugă pastele și apă și gătește până se înmoaie."
+    },
+    "911": {
+      "source": "IT:Farinata",
+      "name": "Farinata – turtă de năut",
+      "ingredients": "făină de năut, apă, ulei de măsline, sare",
+      "preparation": "Lasă aluatul fluid în repaus, toarnă într-o tavă unsă și coace la temperatură ridicată până se încheagă complet."
+    },
+    "912": {
+      "source": "IT:Gnocchi di patate",
+      "name": "Gnocchi de cartofi",
+      "ingredients": "cartofi, făină, ou, sare",
+      "preparation": "Pasează cartofii fierți, amestecă cu făină și ou, formează găluște mici și fierbe până sunt gata."
+    },
+    "913": {
+      "source": "FR:Madeleines",
+      "name": "Madlene",
+      "ingredients": "făină, unt, ouă, zahăr, coajă de lămâie",
+      "preparation": "Bate ouăle cu zahărul, încorporează făina, untul și coaja de lămâie, coace în forme până sunt gata."
+    },
+    "914": {
+      "source": "FR:Pain perdu",
+      "name": "Pain perdu – frigănele franțuzești",
+      "ingredients": "pâine, ouă, lapte, zahăr, unt",
+      "preparation": "Înmoaie pâinea în amestec de ouă și lapte, prăjește pe ambele părți până este complet gătită."
+    },
+    "915": {
+      "source": "FR:Carottes râpées",
+      "name": "Salată de morcovi rași",
+      "ingredients": "morcovi, lămâie, ulei, pătrunjel",
+      "preparation": "Spală și rade morcovii, amestecă cu suc de lămâie, ulei și pătrunjel."
+    },
+    "916": {
+      "source": "ES:Papas arrugadas",
+      "name": "Papas arrugadas – cartofi din Canare",
+      "ingredients": "cartofi mici, sare, apă",
+      "preparation": "Fierbe cartofii spălați în apă sărată până se înmoaie, scurge și usucă scurt în oala fierbinte."
+    },
+    "917": {
+      "source": "ES:Espinacas con garbanzos",
+      "name": "Espinacas con garbanzos – spanac cu năut",
+      "ingredients": "spanac, năut fiert, usturoi, pâine, chimion",
+      "preparation": "Călește usturoiul și pâinea, pasează cu chimion, adaugă spanacul și năutul și gătește până sunt fierbinți."
+    },
+    "918": {
+      "source": "ES:Churros",
+      "name": "Churros",
+      "ingredients": "făină, apă, sare, ulei, zahăr",
+      "preparation": "Încorporează făina în apă sărată fierbinte, formează fâșii scurte cu un poș și prăjește până sunt complet gătite, presară zahăr."
+    },
+    "919": {
+      "source": "PT:Pão de ló",
+      "name": "Pão de ló – pandișpan portughez",
+      "ingredients": "ouă, zahăr, făină",
+      "preparation": "Bate ouăle cu zahărul până devin pufoase, încorporează făina și coace până centrul este complet închegat."
+    },
+    "920": {
+      "source": "PT:Salada de grão",
+      "name": "Salada de grão – salată de năut",
+      "ingredients": "năut fiert, ceapă, pătrunjel, ulei de măsline, oțet",
+      "preparation": "Amestecă năutul răcit cu ceapă tocată fin, pătrunjel, ulei și oțet."
+    },
+    "921": {
+      "source": "GR:Fakes soupa",
+      "name": "Fakes soupa – supă de linte",
+      "ingredients": "linte, ceapă, morcov, usturoi, roșii, dafin",
+      "preparation": "Fierbe lintea clătită cu legumele și foaia de dafin până se înmoaie, îndepărtează foaia și asezonează."
+    },
+    "922": {
+      "source": "GR:Kolokithokeftedes",
+      "name": "Kolokithokeftedes – chiftele de dovlecei",
+      "ingredients": "dovlecei, feta, ou, făină, mărar",
+      "preparation": "Stoarce dovleceii rași, amestecă cu feta, ou, făină și mărar, prăjește chiftelele până sunt gătite."
+    },
+    "923": {
+      "source": "TR:Sütlaç",
+      "name": "Sütlaç – budincă turcească de orez",
+      "ingredients": "orez, lapte, zahăr, amidon",
+      "preparation": "Fierbe orezul până se înmoaie, adaugă lapte și zahăr, îngroașă cu amidon diluat și răcește."
+    },
+    "924": {
+      "source": "TR:Mücver",
+      "name": "Mücver – turtițe de dovlecei",
+      "ingredients": "dovlecei, ouă, făină, mărar, ceapă verde",
+      "preparation": "Stoarce dovleceii rași, amestecă cu ouă, făină și verdețuri, prăjește turtițe mici până sunt gătite."
+    },
+    "925": {
+      "source": "UA:Shulyky",
+      "name": "Șulyky – turte cu mac",
+      "ingredients": "făină, apă, ulei, mac, miere",
+      "preparation": "Coace o turtă subțire nedospită, rupe în bucăți și înmoaie scurt în amestec de mac măcinat și miere."
+    },
+    "926": {
+      "source": "UA:Kulesh",
+      "name": "Kuleș – terci de mei",
+      "ingredients": "mei, cartofi, ceapă, morcovi, ulei",
+      "preparation": "Fierbe meiul clătit și cartofii cuburi în apă, adaugă ceapa și morcovul călite, gătește până se înmoaie."
+    },
+    "927": {
+      "source": "MD:Mucenici moldovenești",
+      "name": "Mucenici moldovenești",
+      "ingredients": "făină, drojdie, lapte, zahăr, miere, nuci",
+      "preparation": "Modelează aluatul dulce dospit în formă de opt, coace până sunt gata, unge cu miere și presară nuci."
+    },
+    "928": {
+      "source": "GE:Gozinaki",
+      "name": "Gozinaki – nuci cu miere",
+      "ingredients": "nuci, miere, zahăr",
+      "preparation": "Rumenește nucile tocate, încorporează în sirop gros și fierbinte de miere, întinde cu grijă pe hârtie de copt și răcește înainte de tăiere."
+    },
+    "929": {
+      "source": "AM:Anoush abour",
+      "name": "Anoush abour – desert de grâu",
+      "ingredients": "boabe de grâu, caise uscate, stafide, zahăr, nuci",
+      "preparation": "Fierbe grâul înmuiat până devine foarte fraged, adaugă fructe uscate și zahăr, fierbe și ornează cu nuci."
+    },
+    "930": {
+      "source": "JP:Goma-ae",
+      "name": "Goma-ae – spanac cu susan",
+      "ingredients": "spanac, semințe de susan, sos de soia, zahăr",
+      "preparation": "Opărește spanacul, scurge, stoarce și amestecă cu susan prăjit și măcinat, sos de soia și zahăr."
+    },
+    "931": {
+      "source": "JP:Dorayaki",
+      "name": "Dorayaki",
+      "ingredients": "făină, ouă, zahăr, praf de copt, pastă dulce de adzuki",
+      "preparation": "Gătește clătite mici dulci până sunt gata și lipește câte două cu pastă de fasole pregătită."
+    },
+    "932": {
+      "source": "JP:Korokke",
+      "name": "Korokke – crochete de cartofi",
+      "ingredients": "cartofi, ceapă, făină, ou, pesmet panko",
+      "preparation": "Pasează cartofii fierți cu ceapa călită, modelează, trece prin făină, ou și panko, prăjește până sunt gata."
+    },
+    "933": {
+      "source": "IN:Dhokla",
+      "name": "Dhokla – turtă de năut la abur",
+      "ingredients": "făină de năut, apă, iaurt, agent de afânare, semințe de muștar",
+      "preparation": "Amestecă aluatul cu agentul de afânare, gătește la abur într-un vas puțin adânc până se încheagă complet, ornează cu semințe de muștar încălzite în ulei."
+    },
+    "934": {
+      "source": "IN:Rajma",
+      "name": "Rajma – curry de fasole",
+      "ingredients": "fasole roșie complet fiartă, ceapă, roșii, ghimbir, condimente",
+      "preparation": "Gătește ceapa, ghimbirul, roșiile și condimentele într-un sos, adaugă fasolea complet fiartă și fierbe ușor."
+    },
+    "935": {
+      "source": "IN:Carrot halwa",
+      "name": "Halva de morcovi",
+      "ingredients": "morcovi, lapte, ghee, zahăr, cardamom",
+      "preparation": "Fierbe morcovii rași în lapte până se înmoaie, adaugă ghee și zahăr, gătește până se îngroașă."
+    },
+    "936": {
+      "source": "CN:Congee with pumpkin",
+      "name": "Terci de orez cu dovleac",
+      "ingredients": "orez, dovleac, apă",
+      "preparation": "Fierbe orezul clătit și dovleacul cuburi în multă apă până ambele devin foarte moi."
+    },
+    "937": {
+      "source": "CN:Garlic bok choy",
+      "name": "Pak choi cu usturoi",
+      "ingredients": "pak choi, usturoi, ulei, sos de soia",
+      "preparation": "Spală și separă frunzele, prăjește rapid usturoiul și tulpinile, adaugă frunzele și gătește până se înmoaie."
+    },
+    "938": {
+      "source": "CN:Steamed egg custard",
+      "name": "Cremă de ouă la abur",
+      "ingredients": "ouă, apă, sare, ulei de susan",
+      "preparation": "Bate ouăle cu apă, strecoară și gătește ușor la abur până se încheagă complet și centrul atinge 71°C."
+    },
+    "939": {
+      "source": "KR:Gamja jorim",
+      "name": "Gamja jorim – cartofi glazurați",
+      "ingredients": "cartofi, sos de soia, zahăr, usturoi, susan",
+      "preparation": "Fierbe cuburile de cartofi cu sos de soia, zahăr și usturoi până devin fragede și glazurate."
+    },
+    "940": {
+      "source": "KR:Sigeumchi namul",
+      "name": "Sigeumchi namul – spanac coreean",
+      "ingredients": "spanac, usturoi, ulei de susan, sos de soia",
+      "preparation": "Opărește spanacul spălat, stoarce și asezonează cu usturoi, ulei de susan și sos de soia."
+    },
+    "941": {
+      "source": "TH:Khanom chan",
+      "name": "Khanom chan – desert în straturi",
+      "ingredients": "amidon de tapioca, făină de orez, lapte de cocos, zahăr, pandan",
+      "preparation": "Amestecă aluatul, împarte și aromatizează o porție cu pandan; gătește succesiv straturi subțiri la abur până sunt complet gătite."
+    },
+    "942": {
+      "source": "TH:Khao niao sangkhaya",
+      "name": "Khao niao sangkhaya – orez cu cremă de ouă",
+      "ingredients": "orez glutinos, lapte de cocos, ouă, zahăr de palmier",
+      "preparation": "Gătește orezul înmuiat la abur până se înmoaie; gătește separat crema de cocos și ouă la abur până se încheagă complet la 71°C, servește împreună."
+    },
+    "943": {
+      "source": "VN:Chè đậu xanh",
+      "name": "Chè đậu xanh – desert de fasole mung",
+      "ingredients": "fasole mung despicată, lapte de cocos, zahăr, apă",
+      "preparation": "Fierbe fasolea înmuiată până se înmoaie, adaugă lapte de cocos și zahăr, fierbe până devine cremoasă."
+    },
+    "944": {
+      "source": "VN:Bánh khoai lang",
+      "name": "Bánh khoai lang – cartofi dulci prăjiți",
+      "ingredients": "cartofi dulci, făină, apă, zahăr, ulei",
+      "preparation": "Trece fâșiile subțiri de cartofi dulci prin aluat ușor, prăjește porții mici până sunt fragede și complet gătite."
+    },
+    "945": {
+      "source": "MX:Sopa de fideo",
+      "name": "Sopa de fideo – supă de tăiței",
+      "ingredients": "tăiței subțiri, roșii, ceapă, usturoi, supă",
+      "preparation": "Rumenește tăițeii în ulei, adaugă roșii pasate și supă, fierbe până tăițeii se înmoaie."
+    },
+    "946": {
+      "source": "MX:Molletes",
+      "name": "Molletes – chifle cu fasole",
+      "ingredients": "chifle, fasole pasată și gătită, brânză, salsa",
+      "preparation": "Taie chiflele, unge cu fasole, acoperă cu brânză și coace până sunt fierbinți și brânza se topește; adaugă salsa."
+    },
+    "947": {
+      "source": "BR:Canjica",
+      "name": "Canjica – porumb dulce cu lapte",
+      "ingredients": "porumb hominy alb, lapte, lapte de cocos, zahăr, scorțișoară",
+      "preparation": "Înmoaie și fierbe porumbul conform ambalajului până se înmoaie, adaugă laptele, laptele de cocos și zahărul, fierbe ușor."
+    },
+    "948": {
+      "source": "BR:Bolo de fubá",
+      "name": "Bolo de fubá – chec de mălai",
+      "ingredients": "mălai, făină, ouă, lapte, zahăr, praf de copt",
+      "preparation": "Amestecă aluatul și coace la 180°C până o scobitoare introdusă în centru iese curată."
+    },
+    "949": {
+      "source": "AR:Chimichurri",
+      "name": "Chimichurri",
+      "ingredients": "pătrunjel, usturoi, oregano, oțet, ulei",
+      "preparation": "Toacă verdețurile spălate și usturoiul, amestecă cu oțet și ulei, păstrează la frigider și consumă prompt."
+    },
+    "950": {
+      "source": "PE:Mazamorra morada",
+      "name": "Mazamorra morada – desert de porumb violet",
+      "ingredients": "porumb violet, ananas, scorțișoară, zahăr, amidon",
+      "preparation": "Fierbe porumbul cu condimentele, strecoară, adaugă ananas tocat și zahăr, îngroașă cu amidon."
+    },
+    "951": {
+      "source": "US:Coleslaw",
+      "name": "Coleslaw – salată de varză",
+      "ingredients": "varză, morcovi, maioneză, oțet, zahăr",
+      "preparation": "Taie fin legumele spălate, amestecă cu sosul și păstrează la frigider până la servire."
+    },
+    "952": {
+      "source": "US:Pumpkin pie",
+      "name": "Tartă de dovleac",
+      "ingredients": "aluat de patiserie, piure de dovleac, ouă, lapte, zahăr, condimente",
+      "preparation": "Umple aluatul cu crema de dovleac și coace până se încheagă complet și centrul atinge 71°C."
+    },
+    "953": {
+      "source": "CA:BeaverTails-style pastry",
+      "name": "Turte în stil BeaverTails",
+      "ingredients": "făină, drojdie, lapte, zahăr, ulei, scorțișoară",
+      "preparation": "Modelează aluatul dospit în ovale subțiri, prăjește până sunt complet gătite și presară zahăr cu scorțișoară."
+    },
+    "954": {
+      "source": "AU:Vanilla slice",
+      "name": "Prăjitură cu cremă de vanilie",
+      "ingredients": "foitaj, lapte, praf de budincă, zahăr, vanilie",
+      "preparation": "Coace foile până devin crocante, pregătește crema groasă conform instrucțiunilor, așază în straturi și păstrează la frigider până se întărește."
+    },
+    "955": {
+      "source": "NZ:Hokey pokey",
+      "name": "Hokey pokey – caramel aerat",
+      "ingredients": "zahăr, sirop auriu, bicarbonat de sodiu",
+      "preparation": "Fierbe zahărul și siropul până la stadiul de caramel casant, ia de pe foc, încorporează bicarbonatul și toarnă cu grijă pe hârtie de copt pentru răcire."
+    },
+    "956": {
+      "source": "PL:Sernik",
+      "name": "Sernik – prăjitură poloneză cu brânză",
+      "ingredients": "brânză proaspătă de vaci, ouă, zahăr, unt, amidon",
+      "preparation": "Pasează brânza cu ouă și zahăr, adaugă unt și amidon, coace până se încheagă și centrul atinge 71°C."
+    },
+    "957": {
+      "source": "DE:Ofenschlupfer",
+      "name": "Ofenschlupfer – budincă de pâine și mere",
+      "ingredients": "pâine, mere, lapte, ouă, zahăr",
+      "preparation": "Așază pâinea și merele în straturi, toarnă amestecul de ouă și lapte și coace până centrul atinge 71°C."
+    },
+    "958": {
+      "source": "GB:Rock cakes",
+      "name": "Rock cakes – fursecuri cu fructe uscate",
+      "ingredients": "făină, unt, fructe uscate, zahăr, ou, praf de copt",
+      "preparation": "Freacă untul cu făină, adaugă fructele, zahărul și oul, pune grămăjoare neregulate pe tavă și coace până sunt gata."
+    },
+    "959": {
+      "source": "IE:Brown bread",
+      "name": "Pâine irlandeză integrală",
+      "ingredients": "făină integrală, lapte bătut, bicarbonat de sodiu, sare",
+      "preparation": "Amestecă scurt ingredientele, modelează o pâine și coace la 200°C până este complet coaptă."
+    },
+    "960": {
+      "source": "RO:Griș cu lapte",
+      "name": "Griș cu lapte",
+      "ingredients": "griș, lapte, zahăr, vanilie, dulceață",
+      "preparation": "Încorporează grișul în lapte fierbinte cu telul, gătește până se îngroașă, îndulcește și servește cu dulceață."
+    },
+    "961": {
+      "source": "HU:Mákos guba",
+      "name": "Mákos guba – desert cu mac",
+      "ingredients": "chifle, lapte, mac măcinat, zahăr",
+      "preparation": "Înmoaie chiflele feliate în lapte cald, amestecă cu mac măcinat și zahăr, coace scurt până este fierbinte."
+    },
+    "962": {
+      "source": "IT:Pasta alla puttanesca",
+      "name": "Pasta alla puttanesca",
+      "ingredients": "paste, roșii, măsline, capere, usturoi, anșoa",
+      "preparation": "Fierbe roșiile cu usturoi, măsline, capere și anșoa; amestecă cu pastele fierte."
+    },
+    "963": {
+      "source": "IT:Crostini ai funghi",
+      "name": "Crostini ai funghi – tartine cu ciuperci",
+      "ingredients": "pâine, ciuperci de cultură, usturoi, pătrunjel, ulei",
+      "preparation": "Gătește ciupercile tocate cu usturoi până se înmoaie, asezonează cu pătrunjel și pune pe pâine prăjită."
+    },
+    "964": {
+      "source": "FR:Financiers",
+      "name": "Financiers – prăjituri cu migdale",
+      "ingredients": "făină de migdale, făină de grâu, albușuri, unt, zahăr",
+      "preparation": "Amestecă făinurile și zahărul cu albușurile și untul rumenit, coace în forme mici până sunt gata."
+    },
+    "965": {
+      "source": "FR:Purée de carottes",
+      "name": "Piure de morcovi",
+      "ingredients": "morcovi, unt, smântână dulce, sare",
+      "preparation": "Fierbe morcovii până se înmoaie, scurge și pasează cu unt și smântână caldă."
+    },
+    "966": {
+      "source": "ES:Ajo blanco",
+      "name": "Ajo blanco – supă rece de migdale",
+      "ingredients": "migdale opărite și decojite, pâine, usturoi, ulei de măsline, oțet, apă",
+      "preparation": "Pasează migdalele, pâinea înmuiată și usturoiul cu apă, ulei și oțet până devine neted; răcește."
+    },
+    "967": {
+      "source": "ES:Pimientos de Padrón",
+      "name": "Pimientos de Padrón",
+      "ingredients": "ardei Padrón, ulei de măsline, sare grunjoasă",
+      "preparation": "Spală și usucă ardeii, prăjește în tigaie până coaja formează bășicuțe și ardeii se înmoaie, presară sare."
+    },
+    "968": {
+      "source": "PT:Sopa de pedra-style bean soup",
+      "name": "Supă de fasole în stil sopa de pedra",
+      "ingredients": "fasole roșie fiartă, cartofi, morcovi, cârnați gătiți, ceapă",
+      "preparation": "Fierbe legumele până se înmoaie, adaugă fasolea și cârnații gătiți, încălzește bine și asezonează."
+    },
+    "969": {
+      "source": "GR:Fava Santorinis-style purée",
+      "name": "Piure în stil fava Santorinis",
+      "ingredients": "mazăre galbenă uscată despicată, ceapă, ulei de măsline, lămâie",
+      "preparation": "Fierbe mazărea cu ceapa până devine foarte moale, pasează și servește cu lămâie și ulei de măsline."
+    },
+    "970": {
+      "source": "TR:Zeytinyağlı taze fasulye",
+      "name": "Zeytinyağlı taze fasulye – fasole verde cu ulei de măsline",
+      "ingredients": "fasole verde, roșii, ceapă, ulei de măsline",
+      "preparation": "Călește ceapa, adaugă fasolea curățată și roșiile, acoperă și fierbe până se înmoaie complet."
+    },
+    "971": {
+      "source": "UA:Varenyky with potatoes",
+      "name": "Colțunași ucraineni cu cartofi",
+      "ingredients": "făină, apă, cartofi, ceapă, ulei",
+      "preparation": "Umple cercurile subțiri de aluat cu piure de cartofi și ceapă prăjită, sigilează și fierbe până aluatul este gătit."
+    },
+    "972": {
+      "source": "UA:Yabluchnyk",
+      "name": "Yabluchnyk – prăjitură ucraineană cu mere",
+      "ingredients": "mere, făină, ouă, zahăr, unt",
+      "preparation": "Aranjează merele feliate într-un vas de copt, acoperă cu aluat de prăjitură și coace la 180°C până este gata."
+    },
+    "973": {
+      "source": "MD:Plăcintă with potatoes",
+      "name": "Plăcintă cu cartofi",
+      "ingredients": "făină, apă, ulei, cartofi, ceapă",
+      "preparation": "Umple aluatul întins cu cartofi fierți și pasați și ceapă călită, pliază și prăjește în tigaie până este gata."
+    },
+    "974": {
+      "source": "GE:Lobiani",
+      "name": "Lobiani – pâine georgiană cu fasole",
+      "ingredients": "făină, drojdie, apă, fasole roșie complet fiartă, ceapă",
+      "preparation": "Umple aluatul dospit cu fasole fiartă și pasată și ceapă călită, aplatizează și coace până aluatul este gata."
+    },
+    "975": {
+      "source": "AM:Tahn",
+      "name": "Tahn – băutură armeană de iaurt",
+      "ingredients": "iaurt natural pasteurizat, apă potabilă rece, sare",
+      "preparation": "Bate iaurtul cu apă rece și puțină sare până devine omogen, servește rece."
+    },
+    "976": {
+      "source": "JP:Daigaku imo",
+      "name": "Daigaku imo – cartofi dulci glazurați",
+      "ingredients": "cartofi dulci, ulei, zahăr, sos de soia, susan",
+      "preparation": "Gătește bucățile de cartofi dulci până devin fragede și aurii, amestecă cu glazură de zahăr și sos de soia și presară susan."
+    },
+    "977": {
+      "source": "JP:Satsumaimo gohan",
+      "name": "Satsumaimo gohan – orez cu cartofi dulci",
+      "ingredients": "orez, cartofi dulci, apă, sare",
+      "preparation": "Clătește orezul, adaugă cartofii dulci cuburi și apă, gătește acoperit până ambele se înmoaie."
+    },
+    "978": {
+      "source": "IN:Khichdi with mung dal",
+      "name": "Khichdi cu fasole mung",
+      "ingredients": "orez, fasole mung despicată, turmeric, chimion, ghee",
+      "preparation": "Clătește orezul și fasolea, fierbe cu turmeric până devin foarte fragede, adaugă chimion încălzit în ghee."
+    },
+    "979": {
+      "source": "IN:Kanda bhaji",
+      "name": "Kanda bhaji – turtițe de ceapă",
+      "ingredients": "ceapă, făină de năut, ardei iute, chimion, ulei",
+      "preparation": "Amestecă ceapa feliată cu făină și condimente, adaugă puțină apă și prăjește porții mici până sunt complet gătite."
+    },
+    "980": {
+      "source": "CN:Tangyuan with sesame",
+      "name": "Tangyuan cu susan",
+      "ingredients": "făină de orez glutinos, apă, susan măcinat, zahăr",
+      "preparation": "Învelește umplutura dulce de susan în bile de aluat de orez, fierbe până aluatul și umplutura sunt fierbinți și complet gătite."
+    },
+    "981": {
+      "source": "CN:Snow peas with garlic",
+      "name": "Mazăre cu păstăi comestibile și usturoi",
+      "ingredients": "mazăre de zăpadă, usturoi, ulei, sare",
+      "preparation": "Spală și curăță păstăile comestibile, prăjește rapid cu usturoi până sunt fragede, dar crocante, și asezonează."
+    },
+    "982": {
+      "source": "KR:Dubu jorim",
+      "name": "Dubu jorim – tofu înăbușit",
+      "ingredients": "tofu ferm, sos de soia, usturoi, ceapă verde, ardei iute",
+      "preparation": "Prăjește feliile de tofu, adaugă sos de soia, usturoi, ardei iute și apă, fierbe până devine fierbinte și glazurat."
+    },
+    "983": {
+      "source": "KR:Hobakjuk",
+      "name": "Hobakjuk – terci de dovleac",
+      "ingredients": "dovleac, făină de orez glutinos, apă, sare",
+      "preparation": "Fierbe dovleacul până se înmoaie, pasează, încorporează făina de orez diluată și fierbe până făina este complet gătită."
+    },
+    "984": {
+      "source": "TH:Pad pak bung",
+      "name": "Pad pak bung – spanac de apă prăjit",
+      "ingredients": "spanac de apă cultivat, usturoi, ardei iute, sos de soia, ulei",
+      "preparation": "Spală bine verdețurile cultivate, opărește și prăjește rapid cu usturoi, ardei iute și sos până sunt gătite."
+    },
+    "985": {
+      "source": "VN:Chè bắp",
+      "name": "Chè bắp – desert dulce de porumb",
+      "ingredients": "porumb dulce, apă, zahăr, amidon de tapioca, lapte de cocos",
+      "preparation": "Fierbe porumbul până se înmoaie, îndulcește și îngroașă cu amidon diluat, servește cu lapte de cocos încălzit."
+    },
+    "986": {
+      "source": "MX:Arroz rojo",
+      "name": "Arroz rojo – orez roșu",
+      "ingredients": "orez, roșii, ceapă, usturoi, supă",
+      "preparation": "Rumenește scurt orezul în ulei, adaugă roșii și ceapă pasate și supă, acoperă și fierbe până se înmoaie."
+    },
+    "987": {
+      "source": "BR:Cocada",
+      "name": "Cocada – dulciuri de cocos",
+      "ingredients": "cocos ras, zahăr, apă",
+      "preparation": "Fierbe cocosul cu zahăr și apă până se îngroașă, pune porții pe hârtie de copt și lasă să se răcească."
+    },
+    "988": {
+      "source": "AR:Tortilla de papas argentina",
+      "name": "Tortilla de papas argentina – omletă cu cartofi",
+      "ingredients": "cartofi, ouă, ceapă, ulei",
+      "preparation": "Gătește cartofii feliați și ceapa, amestecă cu ouă bătute și prăjește pe ambele părți până se încheagă complet."
+    },
+    "989": {
+      "source": "PE:Quinua atamalada",
+      "name": "Quinua atamalada – quinoa cremoasă",
+      "ingredients": "quinoa, ceapă, usturoi, pastă de ardei iute galben, brânză",
+      "preparation": "Clătește quinoa, fierbe cu aromatele călite și apă până se înmoaie, încorporează brânza."
+    },
+    "990": {
+      "source": "US:Peach cobbler",
+      "name": "Peach cobbler – desert cu piersici",
+      "ingredients": "piersici, făină, unt, lapte, zahăr, praf de copt",
+      "preparation": "Pune piersicile feliate într-un vas, acoperă cu aluat și coace până fructele se înmoaie și stratul de aluat este gătit."
+    },
+    "991": {
+      "source": "US:Boston baked beans",
+      "name": "Fasole la cuptor în stil Boston",
+      "ingredients": "fasole albă mică complet fiartă, ceapă, melasă, muștar",
+      "preparation": "Combină fasolea fiartă cu ceapă, melasă, muștar și apă, coace acoperit până este fierbinte și aromele se combină."
+    },
+    "992": {
+      "source": "CA:Maple walnut fudge",
+      "name": "Fudge cu arțar și nuci",
+      "ingredients": "sirop de arțar, smântână dulce, unt, nuci",
+      "preparation": "Încălzește siropul și smântâna până la stadiul de bilă moale, răcește puțin, bate cu unt, încorporează nucile și lasă să se întărească."
+    },
+    "993": {
+      "source": "AU:Pumpkin scones",
+      "name": "Scones cu dovleac",
+      "ingredients": "piure de dovleac, făină, unt, praf de copt, lapte",
+      "preparation": "Amestecă făina și praful de copt cu unt, adaugă dovleacul și laptele pentru a forma aluatul, decupează cercuri și coace până sunt gata."
+    },
+    "994": {
+      "source": "NZ:Ginger crunch",
+      "name": "Ginger crunch – prăjitură crocantă cu ghimbir",
+      "ingredients": "făină, unt, zahăr, ghimbir măcinat, sirop auriu",
+      "preparation": "Coace o bază fragedă cu ghimbir, acoperă cu glazură caldă din unt, sirop și ghimbir și răcește înainte de tăiere."
+    },
+    "995": {
+      "source": "PL:Kompot z suszu",
+      "name": "Kompot z suszu – compot de fructe uscate",
+      "ingredients": "mere uscate, pere uscate, prune uscate, scorțișoară, apă",
+      "preparation": "Clătește fructele uscate, fierbe cu scorțișoară până se înmoaie, acoperă și lasă la infuzat înainte de servire."
+    },
+    "996": {
+      "source": "DE:Quarkkeulchen",
+      "name": "Quarkkeulchen – turtițe de cartofi și brânză",
+      "ingredients": "cartofi fierți, brânză quark, ou, făină, zahăr",
+      "preparation": "Pasează cartofii, amestecă cu brânză, ou și făină, formează turtițe și prăjește până sunt gătite."
+    },
+    "997": {
+      "source": "GB:Flapjacks",
+      "name": "Flapjacks – batoane de ovăz",
+      "ingredients": "fulgi de ovăz, unt, sirop auriu, zahăr brun",
+      "preparation": "Topește untul cu sirop și zahăr, încorporează fulgii de ovăz, presează într-o tavă și coace până devine auriu."
+    },
+    "998": {
+      "source": "IE:Coddle",
+      "name": "Coddle – tocană irlandeză",
+      "ingredients": "cartofi, ceapă, cârnați de porc, supă",
+      "preparation": "Așază cartofii și ceapa în straturi cu cârnații, adaugă supa și fierbe până cartofii sunt fragezi și cârnații ating 71°C."
+    },
+    "999": {
+      "source": "RO:Mâncare de mazăre",
+      "name": "Mâncare de mazăre",
+      "ingredients": "mazăre verde, morcovi, ceapă, roșii, mărar",
+      "preparation": "Călește ceapa și morcovii, adaugă mazărea, roșiile și apă, fierbe până se înmoaie și adaugă mărar."
     }
   }
 };
