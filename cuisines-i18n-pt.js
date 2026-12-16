@@ -1,4 +1,4 @@
-/* Portuguese translation: 640/1000; not yet enabled in the UI. */
+/* Portuguese translation: 760/1000; not yet enabled in the UI. */
 window.SUNLIGHT_CUISINES_PT={
   "labels": [
     "Cozinhas do mundo",
@@ -3852,6 +3852,726 @@ window.SUNLIGHT_CUISINES_PT={
       "name": "Refeição de forno ao estilo hāngī",
       "ingredients": "frango, batata-doce, abóbora, couve",
       "preparation": "Assar frango e legumes numa travessa tapada até os legumes ficarem tenros e o frango atingir 74 °C. Variante de forno."
+    },
+    "640": {
+      "source": "NZ:Pavlova",
+      "name": "Pavlova",
+      "ingredients": "claras de ovo, açúcar, amido de milho, natas, fruta",
+      "preparation": "Utilizar claras pasteurizadas, bater com açúcar, assar o merengue até ficar firme, arrefecer e decorar com natas batidas e fruta lavada."
+    },
+    "641": {
+      "source": "NZ:Afghan biscuits",
+      "name": "Bolachas afghan",
+      "ingredients": "farinha, manteiga, cacau, flocos de milho, chocolate",
+      "preparation": "Misturar a massa com flocos de milho, assar pequenas bolachas até estarem cozidas, arrefecer e cobrir com glacé de chocolate."
+    },
+    "642": {
+      "source": "NZ:Māori fry bread",
+      "name": "Pão frito maori",
+      "ingredients": "farinha, fermento de padeiro, água, sal, óleo",
+      "preparation": "Deixar a massa levedar, formar pequenos pedaços e fritar até estarem completamente cozidos por dentro."
+    },
+    "643": {
+      "source": "FJ:Fish lolo",
+      "name": "Fish lolo – peixe com coco",
+      "ingredients": "peixe, leite de coco, cebola, tomates",
+      "preparation": "Cozinhar o peixe com legumes e leite de coco até atingir 63 °C no interior."
+    },
+    "644": {
+      "source": "FJ:Fijian chicken curry",
+      "name": "Caril de frango das Fiji",
+      "ingredients": "frango, batata, cebola, alho, especiarias de caril",
+      "preparation": "Estufar frango e batatas com especiarias até as batatas ficarem tenras e a carne atingir 74 °C."
+    },
+    "645": {
+      "source": "FJ:Vakalolo-inspired coconut pudding",
+      "name": "Pudim de coco ao estilo vakalolo",
+      "ingredients": "farinha de mandioca comestível comercial, leite de coco, açúcar",
+      "preparation": "Utilizar farinha de mandioca processada comercialmente e cozinhar completamente com leite de coco e açúcar segundo a embalagem. Receita adaptada."
+    },
+    "646": {
+      "source": "FJ:Lovo-inspired roasted vegetables",
+      "name": "Legumes assados ao estilo lovo",
+      "ingredients": "batata-doce, abóbora, banana-pão, leite de coco",
+      "preparation": "Assar os legumes descascados com leite de coco numa travessa tapada até ficarem tenros. Variante de forno."
+    },
+    "647": {
+      "source": "WS:Pani popo",
+      "name": "Pani popo – pãezinhos com coco",
+      "ingredients": "farinha, fermento de padeiro, água, leite de coco, açúcar",
+      "preparation": "Formar pãezinhos com a massa levedada, verter leite de coco açucarado à volta e assar completamente."
+    },
+    "648": {
+      "source": "WS:Fa'alifu fa'i",
+      "name": "Fa'alifu fa'i – bananas-pão com coco",
+      "ingredients": "bananas-pão verdes, leite de coco, cebola",
+      "preparation": "Cozer as bananas descascadas até ficarem tenras, escorrer e estufar com leite de coco e cebola."
+    },
+    "649": {
+      "source": "WS:Koko alaisa",
+      "name": "Koko alaisa – arroz com cacau",
+      "ingredients": "arroz, cacau, leite de coco, açúcar",
+      "preparation": "Cozer o arroz até ficar tenro, incorporar cacau, leite de coco e açúcar e cozinhar até ficar cremoso."
+    },
+    "650": {
+      "source": "WS:Palusami-inspired spinach",
+      "name": "Espinafres ao estilo palusami",
+      "ingredients": "espinafres, creme de coco, cebola",
+      "preparation": "Assar espinafres lavados e cebola com creme de coco numa travessa tapada até ficarem tenros. Variante com espinafres."
+    },
+    "651": {
+      "source": "TO:Lu pulu-inspired beef",
+      "name": "Carne de vaca ao estilo lu pulu",
+      "ingredients": "carne de vaca em conserva cozinhada, espinafres, leite de coco, cebola",
+      "preparation": "Assar a carne cozinhada, espinafres lavados e cebola com leite de coco até tudo estar bem quente. Variante com espinafres."
+    },
+    "652": {
+      "source": "TO:'Otai",
+      "name": "'Ōtai – bebida de melancia",
+      "ingredients": "melancia, leite de coco, lima",
+      "preparation": "Lavar a casca da melancia antes de a cortar, esmagar a polpa com leite de coco frio e lima e servir imediatamente."
+    },
+    "653": {
+      "source": "TO:Topai",
+      "name": "Topai – bolas de massa com coco",
+      "ingredients": "farinha, água, fermento em pó, leite de coco",
+      "preparation": "Preparar a massa, cozer pequenas bolas até estarem completamente cozidas e servir com leite de coco quente."
+    },
+    "654": {
+      "source": "TO:Faikakai mei",
+      "name": "Faikakai mei – fruta-pão doce",
+      "ingredients": "fruta-pão comestível, leite de coco, açúcar",
+      "preparation": "Descascar e retirar as sementes da fruta-pão, cozer até ficar tenra e servir com molho de coco e açúcar cozinhado em lume brando."
+    },
+    "655": {
+      "source": "PG:Kaukau with coconut",
+      "name": "Kaukau com coco",
+      "ingredients": "batata-doce, leite de coco, sal",
+      "preparation": "Cozer a batata-doce descascada em leite de coco até ficar tenra."
+    },
+    "656": {
+      "source": "PG:Saksak-inspired dumplings",
+      "name": "Bolas de massa ao estilo saksak",
+      "ingredients": "amido de sagu comercial, banana, leite de coco",
+      "preparation": "Misturar banana esmagada com amido de sagu, cozinhar completamente pequenas porções a vapor e servir com leite de coco quente."
+    },
+    "657": {
+      "source": "PG:Coconut fish stew",
+      "name": "Estufado de peixe com coco",
+      "ingredients": "peixe, leite de coco, tomates, cebola",
+      "preparation": "Cozer os legumes em leite de coco, juntar peixe e cozinhar até atingir 63 °C no interior."
+    },
+    "658": {
+      "source": "PG:Pumpkin and greens",
+      "name": "Abóbora com folhas verdes",
+      "ingredients": "abóbora, espinafres, leite de coco",
+      "preparation": "Cozer a abóbora até ficar tenra, juntar espinafres lavados e leite de coco e cozinhar completamente."
+    },
+    "659": {
+      "source": "VU:Tuluk-inspired parcels",
+      "name": "Embrulhos ao estilo tuluk",
+      "ingredients": "farinha de mandioca comestível comercial, carne de vaca picada, cebola, leite de coco",
+      "preparation": "Preparar a massa de mandioca segundo a embalagem, rechear com carne de vaca cozinhada e cebola e cozinhar a vapor até a massa estar cozida e o recheio atingir 74 °C."
+    },
+    "660": {
+      "source": "VU:Simboro-inspired rolls",
+      "name": "Rolos ao estilo simboro",
+      "ingredients": "batata-doce, folhas de couve, leite de coco",
+      "preparation": "Envolver batata-doce ralada em folhas de couve escaldadas e cozer em leite de coco até ficarem tenras."
+    },
+    "661": {
+      "source": "VU:Island fish parcels",
+      "name": "Embrulhos insulares de peixe",
+      "ingredients": "peixe, leite de coco, lima, folhas de bananeira próprias para alimentos",
+      "preparation": "Envolver o peixe com leite de coco em folhas limpas, cozinhar a vapor até atingir 63 °C no interior e juntar lima."
+    },
+    "662": {
+      "source": "VU:Breadfruit with coconut",
+      "name": "Fruta-pão com coco",
+      "ingredients": "fruta-pão comestível, leite de coco, sal",
+      "preparation": "Descascar e retirar as sementes da fruta-pão, cozer até ficar tenra, juntar leite de coco e aquecer."
+    },
+    "663": {
+      "source": "SB:Coconut sweet potato mash",
+      "name": "Puré de batata-doce com coco",
+      "ingredients": "batata-doce, creme de coco, sal",
+      "preparation": "Cozer a batata-doce descascada, esmagar com creme de coco e aquecer bem."
+    },
+    "664": {
+      "source": "SB:Baked plantains",
+      "name": "Bananas-pão no forno",
+      "ingredients": "bananas-pão maduras, leite de coco",
+      "preparation": "Descascar e cortar as bananas em rodelas e assar com leite de coco até ficarem tenras."
+    },
+    "665": {
+      "source": "SB:Tuna and pumpkin soup",
+      "name": "Sopa de atum e abóbora",
+      "ingredients": "atum, abóbora, cebola, leite de coco",
+      "preparation": "Cozer abóbora e cebola até ficarem tenras, juntar atum e leite de coco e cozinhar até o peixe atingir 63 °C no interior."
+    },
+    "666": {
+      "source": "SB:Island greens with coconut",
+      "name": "Legumes insulares com coco",
+      "ingredients": "espinafres, cebola, leite de coco",
+      "preparation": "Cozer espinafres lavados e cebola em leite de coco até ficarem tenros."
+    },
+    "667": {
+      "source": "BN:Nasi katok",
+      "name": "Nasi katok – arroz com frango",
+      "ingredients": "arroz, frango, malagueta, cebola",
+      "preparation": "Cozer o arroz, fritar ou assar o frango até atingir 74 °C no interior e servir com molho cozinhado de malagueta e cebola."
+    },
+    "668": {
+      "source": "BN:Kelupis",
+      "name": "Kelupis – arroz em folhas",
+      "ingredients": "arroz glutinoso, leite de coco, folhas de bananeira próprias para alimentos",
+      "preparation": "Envolver o arroz demolhado com leite de coco em folhas limpas e cozinhar a vapor até ficar tenro."
+    },
+    "669": {
+      "source": "BN:Pulut panggang",
+      "name": "Pulut panggang – arroz glutinoso recheado",
+      "ingredients": "arroz glutinoso, camarão cozido, coco, folhas de bananeira",
+      "preparation": "Rechear o arroz glutinoso cozido com camarão cozido e coco, envolver em folhas limpas próprias para alimentos e assar até tudo estar bem quente."
+    },
+    "670": {
+      "source": "BN:Kuih cincin",
+      "name": "Kuih cincin – argolas de arroz",
+      "ingredients": "farinha de arroz, açúcar de palma, água, óleo",
+      "preparation": "Misturar farinha com açúcar dissolvido, formar pequenos anéis e fritar completamente."
+    },
+    "671": {
+      "source": "TL:Ikan sabuko-inspired fish",
+      "name": "Peixe ao estilo ikan sabuko",
+      "ingredients": "peixe, tamarindo, malagueta, alho",
+      "preparation": "Temperar o peixe com tamarindo e especiarias e grelhar até atingir 63 °C no interior."
+    },
+    "672": {
+      "source": "TL:Feijoada",
+      "name": "Feijoada timorense",
+      "ingredients": "feijão cozido, carne de porco, tomates, cebola",
+      "preparation": "Estufar o porco com legumes até ficar tenro e bem cozinhado, juntar feijão e aquecer bem."
+    },
+    "673": {
+      "source": "TL:Bibinka-inspired coconut cake",
+      "name": "Bolo de coco ao estilo bibinka",
+      "ingredients": "farinha de arroz, leite de coco, ovo, açúcar",
+      "preparation": "Bater a massa e assar até ficar completamente firme e o centro atingir 71 °C."
+    },
+    "674": {
+      "source": "TL:Corn and pumpkin soup",
+      "name": "Sopa de milho e abóbora",
+      "ingredients": "milho, abóbora, cebola, caldo",
+      "preparation": "Cozer os legumes no caldo até ficarem tenros."
+    },
+    "675": {
+      "source": "BT:Kewa datshi",
+      "name": "Kewa datshi – batatas com queijo",
+      "ingredients": "batatas, queijo, malagueta, manteiga",
+      "preparation": "Cozer as batatas em rodelas com malagueta até ficarem tenras, juntar queijo pasteurizado e deixar derreter."
+    },
+    "676": {
+      "source": "BT:Shamu datshi",
+      "name": "Shamu datshi – cogumelos com queijo",
+      "ingredients": "cogumelos cultivados, queijo, malagueta, cebola",
+      "preparation": "Cozinhar completamente os cogumelos com cebola e malagueta, juntar queijo e deixar derreter."
+    },
+    "677": {
+      "source": "BT:Jasha maru",
+      "name": "Jasha maru – frango com especiarias",
+      "ingredients": "frango, gengibre, tomates, alho, malagueta",
+      "preparation": "Estufar o frango em cubos com legumes e especiarias até a carne atingir 74 °C."
+    },
+    "678": {
+      "source": "BT:Hoentay-inspired dumplings",
+      "name": "Pastéis ao estilo hoentay",
+      "ingredients": "farinha de trigo-sarraceno, folhas de nabo, queijo, cebola",
+      "preparation": "Rechear a massa de trigo-sarraceno com folhas verdes comestíveis cozidas e queijo e cozinhar completamente a vapor."
+    },
+    "679": {
+      "source": "MV:Garudhiya",
+      "name": "Garudhiya – caldo de atum",
+      "ingredients": "atum, água, sal, lima, cebola",
+      "preparation": "Cozer o atum até atingir 63 °C no interior e servir o caldo com lima e cebola."
+    },
+    "680": {
+      "source": "MV:Mas riha",
+      "name": "Mas riha – caril de atum",
+      "ingredients": "atum, leite de coco, especiarias de caril, cebola",
+      "preparation": "Cozer cebola e especiarias em leite de coco, juntar atum e cozinhar até atingir 63 °C."
+    },
+    "681": {
+      "source": "MV:Bajiya",
+      "name": "Bajiya – pastéis de atum",
+      "ingredients": "massa, atum cozido, cebola, especiarias de caril",
+      "preparation": "Rechear a massa com atum cozido e cebola, fechar e fritar até estar completamente cozida."
+    },
+    "682": {
+      "source": "MV:Saagu bondibai",
+      "name": "Saagu bondibai – pudim de sagu",
+      "ingredients": "sagu de qualidade alimentar, leite de coco, açúcar, cardamomo",
+      "preparation": "Cozer o sagu segundo as instruções até ficar transparente, juntar leite de coco e especiarias e cozinhar até engrossar."
+    },
+    "683": {
+      "source": "AF:Kabuli palaw",
+      "name": "Kabuli palaw – arroz afegão com borrego",
+      "ingredients": "arroz, borrego, cenouras, passas, cominhos",
+      "preparation": "Estufar o borrego até ficar tenro, cozinhar arroz no caldo e guarnecer com cenouras e passas refogadas."
+    },
+    "684": {
+      "source": "AF:Bolani",
+      "name": "Bolani – pão afegão recheado",
+      "ingredients": "farinha, água, batata, cebolinhas",
+      "preparation": "Rechear massa fina com batatas cozidas esmagadas e cebolinhas, dobrar e cozinhar completamente numa frigideira."
+    },
+    "685": {
+      "source": "AF:Ashak",
+      "name": "Ashak – pastéis de alho-francês",
+      "ingredients": "massa para pastéis, alho-francês, iogurte, carne de vaca picada",
+      "preparation": "Cozer completamente os pastéis recheados de alho-francês e servir com iogurte e molho de carne cozinhada até 71 °C."
+    },
+    "686": {
+      "source": "AF:Firni",
+      "name": "Firni – creme de arroz",
+      "ingredients": "leite, farinha de arroz, açúcar, cardamomo",
+      "preparation": "Incorporar farinha de arroz no leite, cozer até engrossar e estar completamente cozida e arrefecer rapidamente."
+    },
+    "687": {
+      "source": "TM:Palaw",
+      "name": "Palaw – arroz turquemeno com borrego",
+      "ingredients": "arroz, borrego, cenoura, cebola",
+      "preparation": "Estufar borrego e legumes até ficarem tenros, juntar arroz e água e cozinhar até o arroz ficar tenro."
+    },
+    "688": {
+      "source": "TM:Ichlekli",
+      "name": "Ichlekli – empada de carne",
+      "ingredients": "farinha, borrego picado, cebola, água",
+      "preparation": "Envolver carne temperada em massa fina e assar até o recheio atingir 71 °C."
+    },
+    "689": {
+      "source": "TM:Gutap with greens",
+      "name": "Gutap de folhas verdes",
+      "ingredients": "farinha, água, espinafres, cebola",
+      "preparation": "Rechear massa fina com espinafres e cebola cozinhados, dobrar e cozinhar completamente numa frigideira."
+    },
+    "690": {
+      "source": "TM:Pishme",
+      "name": "Pishme – massa frita turquemena",
+      "ingredients": "farinha, fermento de padeiro, leite, óleo",
+      "preparation": "Deixar a massa levedar, cortar pequenos pedaços e fritar até estarem completamente cozidos por dentro."
+    },
+    "691": {
+      "source": "KP:Onban-inspired rice soup",
+      "name": "Sopa de arroz ao estilo onban",
+      "ingredients": "arroz, frango, cogumelos, caldo",
+      "preparation": "Cozer o frango em caldo até atingir 74 °C, juntar cogumelos cozinhados e servir sobre arroz."
+    },
+    "692": {
+      "source": "KP:Nokdujeon",
+      "name": "Nokdujeon – panquecas de feijão-mungo",
+      "ingredients": "feijão-mungo, cebola, kimchi, óleo",
+      "preparation": "Demolhar o feijão no frigorífico, triturar, misturar com legumes e cozinhar completamente as panquecas."
+    },
+    "693": {
+      "source": "KP:Dubu bap-inspired tofu rice",
+      "name": "Arroz com tofu ao estilo dubu bap",
+      "ingredients": "tofu firme, arroz, malagueta, cebolinhas",
+      "preparation": "Fritar as bolsas de tofu até ficarem quentes, rechear com arroz acabado de cozer e temperar com malagueta e cebolinhas."
+    },
+    "694": {
+      "source": "KP:Songpyeon-inspired rice cakes",
+      "name": "Bolinhos de arroz ao estilo songpyeon",
+      "ingredients": "farinha de arroz, água, sésamo, açúcar",
+      "preparation": "Rechear a massa de arroz com sésamo e açúcar, fechar e cozinhar completamente a vapor."
+    },
+    "695": {
+      "source": "BY:Machanka",
+      "name": "Machanka – estufado bielorrusso de porco",
+      "ingredients": "carne de porco, cebola, farinha, natas ácidas",
+      "preparation": "Estufar a carne até ficar tenra e bem cozinhada, engrossar o molho com farinha e natas ácidas e cozinhar completamente."
+    },
+    "696": {
+      "source": "BY:Kartofelnaya babka",
+      "name": "Kartofelnaya babka – empadão de batata",
+      "ingredients": "batata, cebola, ovo, bacon cozinhado",
+      "preparation": "Misturar batatas raladas com cebola, ovo e bacon e assar até as batatas ficarem tenras e o centro atingir 71 °C."
+    },
+    "697": {
+      "source": "BY:Kolduny",
+      "name": "Kolduny – panquecas de batata recheadas",
+      "ingredients": "batatas, carne de porco picada, cebola, amido",
+      "preparation": "Envolver a carne de porco temperada em massa de batata ralada e cozinhar suavemente até o recheio atingir 71 °C."
+    },
+    "698": {
+      "source": "BY:Krambambula-inspired spiced tea",
+      "name": "Chá com especiarias ao estilo krambambula",
+      "ingredients": "chá, mel, canela, cravinho",
+      "preparation": "Preparar a infusão de chá com especiarias, coar e juntar mel. Variante sem álcool."
+    },
+    "699": {
+      "source": "RU:Shchi",
+      "name": "Shchi – sopa russa de couve",
+      "ingredients": "couve, batata, cenoura, cebola, caldo",
+      "preparation": "Cozer os legumes cortados no caldo até ficarem tenros."
+    },
+    "700": {
+      "source": "RU:Pelmeni",
+      "name": "Pelmeni",
+      "ingredients": "farinha, água, carne picada de vaca e porco, cebola",
+      "preparation": "Rechear discos de massa com carne, fechar e cozer em água até o recheio atingir 71 °C."
+    },
+    "701": {
+      "source": "RU:Blini",
+      "name": "Blini – crepes russos",
+      "ingredients": "farinha, leite, ovo, manteiga",
+      "preparation": "Bater a massa e cozinhar crepes finos de ambos os lados até estarem cozidos."
+    },
+    "702": {
+      "source": "RU:Rassolnik",
+      "name": "Rassolnik – sopa de pepinos em conserva",
+      "ingredients": "cevada, batatas, pepinos em conserva, cenoura, caldo",
+      "preparation": "Cozer cevada e legumes até ficarem tenros, juntar pepinos em conserva e aquecer bem."
+    },
+    "703": {
+      "source": "AD:Escudella",
+      "name": "Escudella",
+      "ingredients": "carne de vaca, frango, grão-de-bico cozido, batata, couve",
+      "preparation": "Estufar a carne de vaca até ficar tenra, juntar frango e legumes, cozinhar o frango até 74 °C, juntar grão-de-bico e aquecer."
+    },
+    "704": {
+      "source": "AD:Trout with almonds",
+      "name": "Truta com amêndoas",
+      "ingredients": "truta, amêndoas, limão, manteiga",
+      "preparation": "Cozinhar a truta até atingir 63 °C no interior e servir com amêndoas torradas e limão."
+    },
+    "705": {
+      "source": "AD:Canelons",
+      "name": "Canelones",
+      "ingredients": "tubos de massa, carne picada cozinhada, leite, farinha, queijo",
+      "preparation": "Rechear a massa com carne cozinhada, cobrir com molho de leite e queijo e assar até a massa ficar tenra e o recheio atingir 74 °C."
+    },
+    "706": {
+      "source": "AD:Coca with apple",
+      "name": "Coca de maçã",
+      "ingredients": "farinha, fermento de padeiro, óleo, maçãs, açúcar",
+      "preparation": "Estender a massa levedada, cobrir com maçãs em rodelas e açúcar e assar até estar cozida."
+    },
+    "707": {
+      "source": "MC:Socca",
+      "name": "Socca – tarte de grão-de-bico",
+      "ingredients": "farinha de grão-de-bico, água, azeite, sal",
+      "preparation": "Preparar a massa, espalhar uma camada fina e assar a temperatura elevada até ficar completamente cozida e crocante."
+    },
+    "708": {
+      "source": "MC:Pissaladière",
+      "name": "Pissaladière – tarte de cebola",
+      "ingredients": "massa de pão, cebolas, anchovas, azeitonas",
+      "preparation": "Cobrir a massa com cebolas refogadas, anchovas prontas a consumir e azeitonas e assar completamente."
+    },
+    "709": {
+      "source": "MC:Fougasse monégasque-inspired bread",
+      "name": "Pão ao estilo fougasse monégasque",
+      "ingredients": "farinha, fermento de padeiro, açúcar, anis, água de flor de laranjeira",
+      "preparation": "Amassar a massa doce com água de flor de laranjeira de qualidade alimentar, deixar levedar e assar completamente."
+    },
+    "710": {
+      "source": "MC:Mediterranean stuffed vegetables",
+      "name": "Legumes recheados mediterrânicos",
+      "ingredients": "curgete, tomates, carne de vaca picada, cebola, ervas",
+      "preparation": "Esvaziar os legumes, rechear com carne temperada e assar até o recheio atingir 71 °C."
+    },
+    "711": {
+      "source": "SM:Torta tre monti-inspired wafers",
+      "name": "Obreias ao estilo torta tre monti",
+      "ingredients": "obreias, creme de avelãs, chocolate",
+      "preparation": "Sobrepor obreias preparadas com creme de avelãs e cobrir as bordas com chocolate derretido."
+    },
+    "712": {
+      "source": "SM:Passatelli in broth",
+      "name": "Passatelli em caldo",
+      "ingredients": "pão ralado, parmesão, ovos, caldo",
+      "preparation": "Misturar pão ralado, queijo e ovo, prensar em tiras curtas e cozer completamente no caldo."
+    },
+    "713": {
+      "source": "SM:Strozzapreti with tomato",
+      "name": "Strozzapreti com tomate",
+      "ingredients": "farinha, água, tomates, alho, azeite",
+      "preparation": "Torcer as tiras de massa, cozer completamente e servir com molho de tomate reduzido."
+    },
+    "714": {
+      "source": "SM:Bustrengo-inspired cake",
+      "name": "Bolo ao estilo bustrengo",
+      "ingredients": "sêmola de milho, farinha, leite, maçã, passas, ovo",
+      "preparation": "Misturar a massa com fruta e assar completamente até o centro atingir 71 °C."
+    },
+    "715": {
+      "source": "UA:Deruny",
+      "name": "Deruny – panquecas ucranianas de batata",
+      "ingredients": "batatas, cebola, ovo, farinha, óleo",
+      "preparation": "Ralar batatas e cebola, escorrer o excesso de líquido e misturar com ovo e farinha. Cozinhar pequenas panquecas completamente de ambos os lados."
+    },
+    "716": {
+      "source": "UA:Kapusniak",
+      "name": "Kapusniak – sopa de chucrute",
+      "ingredients": "chucrute, batatas, painço, cebola, cenoura, caldo",
+      "preparation": "Cozer batatas e painço lavado no caldo, juntar legumes refogados e chucrute e cozinhar até ficarem tenros."
+    },
+    "717": {
+      "source": "MD:Colțunași with cheese",
+      "name": "Colțunași de queijo",
+      "ingredients": "farinha, água, ovo, queijo fresco, sal",
+      "preparation": "Amassar, estender finamente, rechear discos com queijo e fechar. Cozer em água até a massa estar completamente cozida."
+    },
+    "718": {
+      "source": "GE:Ajapsandali",
+      "name": "Ajapsandali – estufado georgiano de legumes",
+      "ingredients": "beringelas, pimentos, tomates, cebola, alho, manjericão",
+      "preparation": "Refogar separadamente os legumes em cubos, misturar com tomates e alho, estufar até ficarem tenros e juntar manjericão."
+    },
+    "719": {
+      "source": "AM:Gata",
+      "name": "Gata – bolo arménio",
+      "ingredients": "farinha, manteiga, açúcar, iogurte, ovo",
+      "preparation": "Preparar uma massa macia de iogurte, rechear com uma mistura granulada de manteiga, farinha e açúcar, fechar e assar a 180 °C até ficar dourada e cozida."
+    },
+    "720": {
+      "source": "PL:Żurek",
+      "name": "Żurek – sopa polaca de centeio",
+      "ingredients": "massa-mãe de centeio, batatas, manjerona, caldo, enchido cozinhado",
+      "preparation": "Cozer as batatas no caldo, incorporar massa-mãe de centeio e manjerona, cozinhar em lume brando e juntar enchido cozinhado; aquecer bem."
+    },
+    "721": {
+      "source": "IT:Pasta alla Norma",
+      "name": "Pasta alla Norma",
+      "ingredients": "massa, beringelas, tomates, manjericão, ricota salgada",
+      "preparation": "Fritar ou assar as beringelas, cozinhar o molho de tomate, misturar com massa cozida e guarnecer com manjericão e ricota ralada."
+    },
+    "722": {
+      "source": "FR:Tarte Tatin",
+      "name": "Tarte Tatin",
+      "ingredients": "maçãs, manteiga, açúcar, massa",
+      "preparation": "Caramelizar as maçãs com manteiga e açúcar numa frigideira própria para forno, cobrir com massa e assar até ficar dourada. Deixar arrefecer brevemente e desenformar com cuidado."
+    },
+    "723": {
+      "source": "GR:Briam",
+      "name": "Briam – legumes gregos no forno",
+      "ingredients": "batatas, curgete, tomates, cebola, azeite, orégãos",
+      "preparation": "Cortar os legumes em rodelas, misturar com azeite e orégãos e assar a 190 °C até ficarem tenros."
+    },
+    "724": {
+      "source": "TR:Piyaz",
+      "name": "Piyaz – salada turca de feijão",
+      "ingredients": "feijão branco cozido, cebola, salsa, limão, azeite",
+      "preparation": "Misturar o feijão cozido escorrido com cebola cortada e salsa. Temperar com limão e azeite; servir fria."
+    },
+    "725": {
+      "source": "JP:Kinpira gobo",
+      "name": "Kinpira gobo",
+      "ingredients": "raiz de bardana, cenoura, molho de soja, mirin, óleo de sésamo",
+      "preparation": "Cortar a raiz comestível de bardana lavada e a cenoura em tiras finas, saltear em óleo de sésamo, juntar soja e mirin e cozinhar até ficarem tenras mas crocantes."
+    },
+    "726": {
+      "source": "ES:Pan con tomate",
+      "name": "Pão com tomate",
+      "ingredients": "pão, tomate maduro, azeite, alho, sal",
+      "preparation": "Tostar o pão, esfregar com alho e tomate cortado, regar com azeite e temperar."
+    },
+    "727": {
+      "source": "PT:Migas",
+      "name": "Migas portuguesas",
+      "ingredients": "pão do dia anterior, alho, azeite, água, sal",
+      "preparation": "Demolhar o pão em água, refogar alho em azeite, juntar o pão e mexer até formar uma massa unida e dourada."
+    },
+    "728": {
+      "source": "DE:Rote Grütze",
+      "name": "Rote Grütze – compota alemã de frutos vermelhos",
+      "ingredients": "frutos vermelhos, açúcar, água, amido de milho",
+      "preparation": "Cozer os frutos com açúcar, incorporar amido dissolvido em água fria, ferver brevemente até engrossar e refrigerar."
+    },
+    "729": {
+      "source": "AT:Käsespätzle",
+      "name": "Käsespätzle – massa com queijo",
+      "ingredients": "farinha, ovos, água, queijo, cebola",
+      "preparation": "Prensar a massa macia de ovo sobre água a ferver, cozer completamente, escorrer e dispor em camadas com queijo e cebola frita."
+    },
+    "730": {
+      "source": "RO:Salată de boeuf",
+      "name": "Salată de boeuf – salada romena",
+      "ingredients": "carne de vaca cozinhada, batatas cozidas, cenouras, pepinos em conserva, ervilhas, maionese",
+      "preparation": "Cortar em cubos os ingredientes cozidos e arrefecidos, misturar com pepinos em conserva, ervilhas e maionese; refrigerar até servir."
+    },
+    "731": {
+      "source": "BG:Kavarma",
+      "name": "Kavarma – estufado búlgaro de porco",
+      "ingredients": "carne de porco, cebola, pimentos, cogumelos, tomates, paprica",
+      "preparation": "Dourar o porco em cubos, juntar legumes e especiarias e estufar tapado até ficar tenro e a carne atingir pelo menos 63 °C; deixar repousar três minutos."
+    },
+    "732": {
+      "source": "HU:Rakott krumpli",
+      "name": "Rakott krumpli – gratinado húngaro de batatas",
+      "ingredients": "batatas cozidas, ovos cozidos, enchido cozinhado, natas ácidas",
+      "preparation": "Cortar batatas, ovos e enchido em rodelas, dispor em camadas com natas ácidas e assar a 180 °C até tudo estar bem quente."
+    },
+    "733": {
+      "source": "CZ:Šopský salát",
+      "name": "Šopský salát – salada shopska checa",
+      "ingredients": "tomates, pepino, pimento, cebola, queijo em salmoura",
+      "preparation": "Cortar os legumes lavados, misturar com óleo e vinagre e guarnecer com queijo ralado; variante checa da salada balcânica."
+    },
+    "734": {
+      "source": "SK:Bryndzové pirohy",
+      "name": "Bryndzové pirohy – pastéis de queijo",
+      "ingredients": "farinha, batatas, bryndza, ovo, natas ácidas",
+      "preparation": "Preparar recheio de batata com bryndza, fechar em discos de massa fina, cozer completamente e servir com natas ácidas."
+    },
+    "735": {
+      "source": "RS:Sataraš",
+      "name": "Sataraš – estufado de pimentos",
+      "ingredients": "pimentos, tomates, cebolas, óleo, sal",
+      "preparation": "Refogar cebolas e pimentos cortados, juntar tomates e cozinhar até os legumes ficarem tenros e o líquido reduzir."
+    },
+    "736": {
+      "source": "IN:Poha",
+      "name": "Poha – flocos de arroz com especiarias",
+      "ingredients": "flocos de arroz, cebola, sementes de mostarda, curcuma, ervilhas, limão",
+      "preparation": "Lavar brevemente os flocos e escorrer. Torrar sementes de mostarda em óleo, cozinhar cebola e ervilhas, juntar curcuma e arroz, cozinhar a vapor tapado até ficar quente e temperar com limão."
+    },
+    "737": {
+      "source": "CN:Di san xian",
+      "name": "Di san xian – legumes chineses salteados",
+      "ingredients": "batata, beringela, pimento verde, alho, molho de soja, amido",
+      "preparation": "Cozinhar os legumes cortados até ficarem tenros e saltear numa frigideira quente com alho, soja e um pouco de amido dissolvido até ficarem brilhantes."
+    },
+    "738": {
+      "source": "KR:Oi muchim",
+      "name": "Oi muchim – salada coreana de pepino",
+      "ingredients": "pepino, alho, gochugaru, vinagre, óleo de sésamo",
+      "preparation": "Cortar o pepino lavado em rodelas, misturar com alho, malagueta, vinagre e óleo de sésamo e servir frio."
+    },
+    "739": {
+      "source": "TH:Som tam",
+      "name": "Som tam – salada de papaia verde",
+      "ingredients": "papaia verde, tomates, lima, malagueta, alho, molho de peixe, amendoins",
+      "preparation": "Esmagar ligeiramente alho e malagueta, juntar papaia lavada e ralada e tomates, temperar com lima e molho de peixe e guarnecer com amendoins."
+    },
+    "740": {
+      "source": "VN:Đậu hũ sốt cà chua",
+      "name": "Đậu hũ sốt cà chua – tofu com tomate",
+      "ingredients": "tofu firme, tomates, cebolinhas, alho, molho de soja",
+      "preparation": "Dourar cubos de tofu, cozinhar tomates com alho e soja, juntar tofu e aquecer bem; guarnecer com cebolinhas."
+    },
+    "741": {
+      "source": "MX:Calabacitas",
+      "name": "Calabacitas",
+      "ingredients": "curgete, milho, tomates, cebola, malagueta, queijo",
+      "preparation": "Refogar cebola e curgete, juntar milho, tomates e malagueta, cozinhar até ficarem tenros e polvilhar com queijo."
+    },
+    "742": {
+      "source": "BR:Beijinho",
+      "name": "Beijinho – doces de coco",
+      "ingredients": "leite condensado açucarado, coco ralado, manteiga",
+      "preparation": "Mexer leite condensado, coco e manteiga em lume brando até engrossarem. Deixar arrefecer, formar bolas e passar por coco ralado."
+    },
+    "743": {
+      "source": "PE:Solterito",
+      "name": "Solterito",
+      "ingredients": "favas cozidas, milho, tomates, cebola, queijo fresco, azeitonas",
+      "preparation": "Misturar favas cozidas arrefecidas e milho com legumes em cubos, queijo e azeitonas; temperar com vinagre e óleo."
+    },
+    "744": {
+      "source": "LB:Fattoush",
+      "name": "Fattoush",
+      "ingredients": "alface, pepino, tomates, rabanetes, pão pita, sumagre, limão",
+      "preparation": "Tostar pedaços de pita, cortar os legumes lavados e misturar com limão, óleo e sumagre; juntar o pão imediatamente antes de servir."
+    },
+    "745": {
+      "source": "MA:Taktouka",
+      "name": "Taktouka – salada marroquina de pimentos",
+      "ingredients": "pimentos verdes, tomates, alho, paprica, azeite",
+      "preparation": "Assar e descascar os pimentos, picar e cozinhar com tomates, alho, azeite e paprica até engrossar."
+    },
+    "746": {
+      "source": "EG:Dukkah",
+      "name": "Dukkah – mistura egípcia de especiarias",
+      "ingredients": "avelãs, sésamo, sementes de coentros, cominhos, sal",
+      "preparation": "Torrar frutos secos e especiarias separadamente, arrefecer e esmagar grosseiramente. Servir como condimento com pão e azeite."
+    },
+    "747": {
+      "source": "KE:Maharagwe",
+      "name": "Maharagwe – feijão com coco",
+      "ingredients": "feijão vermelho cozido, leite de coco, tomates, cebola, especiarias de caril",
+      "preparation": "Refogar cebola e tomates, juntar feijão cozido, especiarias e leite de coco e estufar até ficar quente e cremoso."
+    },
+    "748": {
+      "source": "ZA:Morogo",
+      "name": "Morogo – folhas verdes",
+      "ingredients": "folhas verdes comestíveis, cebola, tomates, óleo",
+      "preparation": "Lavar bem as folhas comestíveis, refogar cebola e tomates, juntar as folhas picadas e cozinhar até ficarem tenras."
+    },
+    "749": {
+      "source": "US:Succotash",
+      "name": "Succotash – milho com feijão-de-lima",
+      "ingredients": "milho, feijão-de-lima cozido, cebola, pimento doce, manteiga",
+      "preparation": "Refogar cebola e pimento em manteiga, juntar milho e feijão completamente cozido e aquecer até os legumes ficarem tenros."
+    },
+    "750": {
+      "source": "CA:Nanaimo bars",
+      "name": "Barras Nanaimo",
+      "ingredients": "migalhas de bolacha, cacau, coco ralado, manteiga, preparado para creme, chocolate, açúcar em pó",
+      "preparation": "Prensar numa forma a base sem ovo de migalhas, cacau, coco e manteiga derretida. Refrigerar, espalhar creme de manteiga com preparado para creme, cobrir com chocolate derretido e refrigerar."
+    },
+    "751": {
+      "source": "AU:Pikelets",
+      "name": "Pikelets – panquecas australianas",
+      "ingredients": "farinha, leite, ovo, açúcar, fermento em pó",
+      "preparation": "Bater os ingredientes até obter uma massa lisa e cozinhar pequenas panquecas numa frigideira ligeiramente untada até ficarem douradas de ambos os lados e cozidas por dentro."
+    },
+    "752": {
+      "source": "UA:Kutia",
+      "name": "Kutia – trigo doce ucraniano",
+      "ingredients": "grãos de trigo, sementes de papoila, mel, nozes",
+      "preparation": "Cozer o trigo demolhado até ficar tenro. Misturar com sementes de papoila moídas, mel e nozes picadas."
+    },
+    "753": {
+      "source": "UA:Uzvar",
+      "name": "Uzvar – compota de fruta seca",
+      "ingredients": "maçãs, peras e ameixas secas, água",
+      "preparation": "Lavar a fruta seca, cozer em água até ficar tenra, tapar e deixar em infusão. Servir fria."
+    },
+    "754": {
+      "source": "UA:Pampushky with garlic",
+      "name": "Pampushky com alho",
+      "ingredients": "farinha, fermento de padeiro, água, óleo, alho, endro",
+      "preparation": "Amassar, deixar levedar, formar pãezinhos e assar a 190 °C até estarem cozidos. Pincelar com óleo de alho e endro."
+    },
+    "755": {
+      "source": "MD:Învârtită with pumpkin",
+      "name": "Învârtită de abóbora",
+      "ingredients": "farinha, água, óleo, abóbora, açúcar",
+      "preparation": "Estender a massa macia numa camada fina, distribuir abóbora ralada e açúcar, enrolar em espiral e assar a 180 °C até estar cozida."
+    },
+    "756": {
+      "source": "GE:Chvishtari",
+      "name": "Chvishtari – panquecas de milho e queijo",
+      "ingredients": "sêmola de milho, água, sulguni, óleo",
+      "preparation": "Misturar sêmola com água e queijo ralado, formar panquecas e dourar numa frigideira até estarem completamente cozidas."
+    },
+    "757": {
+      "source": "GE:Badrijani nigvzit",
+      "name": "Badrijani nigvzit – rolos de beringela e nozes",
+      "ingredients": "beringelas, nozes, alho, coentros, vinagre",
+      "preparation": "Assar rodelas finas de beringela até ficarem tenras. Triturar nozes com alho, especiarias e vinagre, barrar sobre as fatias e enrolar."
+    },
+    "758": {
+      "source": "AM:Mshosh",
+      "name": "Mshosh – lentilhas arménias",
+      "ingredients": "lentilhas, alperces secos, nozes, cebola",
+      "preparation": "Cozer lentilhas até ficarem tenras, juntar cebola refogada, alperces picados e nozes e aquecer bem."
+    },
+    "759": {
+      "source": "PL:Krupnik",
+      "name": "Krupnik – sopa polaca de cevada",
+      "ingredients": "cevada, batatas, cenouras, cebola, caldo",
+      "preparation": "Cozer a cevada lavada no caldo, juntar legumes em cubos e cozinhar até a cevada e as batatas ficarem tenras."
     }
   }
 };
