@@ -1,4 +1,4 @@
-/* Simplified Chinese translation: 100/1000; not yet enabled in the UI. */
+/* Simplified Chinese translation: 200/1000; not yet enabled in the UI. */
 window.SUNLIGHT_CUISINES_ZH={
   "labels": [
     "世界各地的美食",
@@ -612,6 +612,606 @@ window.SUNLIGHT_CUISINES_ZH={
       "name": "马达加斯加罗马扎瓦风味炖肉",
       "ingredients": "牛肉、可食用绿叶菜、番茄、生姜",
       "preparation": "将牛肉与番茄和生姜炖至软嫩，加入洗净的可食用绿叶菜并煮熟。"
+    },
+    "100": {
+      "source": "US:Cornbread",
+      "name": "美式玉米面包",
+      "ingredients": "玉米粗粉、面粉、牛奶、鸡蛋、泡打粉",
+      "preparation": "将干料与湿料混合，以200°C烤至中心凝固定型。"
+    },
+    "101": {
+      "source": "CA:Poutine",
+      "name": "加拿大肉汁奶酪薯条",
+      "ingredients": "土豆、凝乳奶酪、肉汁",
+      "preparation": "将土豆切条烤熟或炸熟，放上巴氏杀菌凝乳奶酪，淋上热肉汁。"
+    },
+    "102": {
+      "source": "CU:Moros y cristianos",
+      "name": "古巴黑豆饭",
+      "ingredients": "大米、煮熟的黑豆、洋葱、孜然",
+      "preparation": "炒香洋葱和孜然，加入大米、熟豆和水，炖至米饭软熟。"
+    },
+    "103": {
+      "source": "JM:Rice and peas",
+      "name": "牙买加椰奶红豆饭",
+      "ingredients": "大米、煮熟的红腰豆、椰奶、百里香",
+      "preparation": "将大米与熟豆、椰奶和百里香一起炖至软熟。"
+    },
+    "104": {
+      "source": "DO:Mangú",
+      "name": "多米尼加青蕉泥",
+      "ingredients": "青大蕉、洋葱、油、醋",
+      "preparation": "将去皮大蕉煮熟，用少量煮蕉水压成泥，放上炒软的洋葱和醋。"
+    },
+    "105": {
+      "source": "CR:Gallo pinto",
+      "name": "哥斯达黎加豆子炒饭",
+      "ingredients": "熟米饭、煮熟的豆类、洋葱、香菜",
+      "preparation": "炒香洋葱，加入新鲜煮熟或安全冷藏的米饭和豆类，彻底加热后加入香菜。"
+    },
+    "106": {
+      "source": "CL:Porotos granados",
+      "name": "智利玉米南瓜炖豆",
+      "ingredients": "煮熟的豆类、玉米、南瓜、罗勒",
+      "preparation": "将南瓜和玉米炖至软熟，加入熟豆及罗勒，彻底加热。"
+    },
+    "107": {
+      "source": "EC:Llapingachos",
+      "name": "厄瓜多尔奶酪土豆饼",
+      "ingredients": "土豆、奶酪、洋葱、胭脂树籽油",
+      "preparation": "将煮熟的土豆与熟洋葱压成泥，做成包有奶酪的圆饼，在平底锅上煎至内部完全热透。"
+    },
+    "108": {
+      "source": "BO:Sopa de maní",
+      "name": "玻利维亚花生汤",
+      "ingredients": "磨碎的花生、土豆、胡萝卜、牛肉、高汤",
+      "preparation": "将牛肉和蔬菜放入高汤炖煮，加入花生，将所有食材彻底煮熟。"
+    },
+    "109": {
+      "source": "PY:Sopa paraguaya",
+      "name": "巴拉圭玉米奶酪烤饼",
+      "ingredients": "玉米粗粉、奶酪、牛奶、鸡蛋、洋葱",
+      "preparation": "将炒软的洋葱与玉米粗粉、奶酪、牛奶和鸡蛋混合，以180°C烤至定型。"
+    },
+    "110": {
+      "source": "AU:Damper",
+      "name": "澳大利亚达姆珀面包",
+      "ingredients": "面粉、泡打粉、牛奶、黄油",
+      "preparation": "将黄油搓入面粉和泡打粉，加入牛奶，整形成面包，以200°C烤至内部熟透。"
+    },
+    "111": {
+      "source": "NZ:Kūmara mash",
+      "name": "新西兰红薯泥",
+      "ingredients": "红薯、黄油、牛奶",
+      "preparation": "红薯去皮煮软，沥水后加入黄油和温牛奶压成泥。"
+    },
+    "112": {
+      "source": "FJ:Rourou-style spinach",
+      "name": "斐济鲁鲁风味菠菜",
+      "ingredients": "菠菜、椰奶、洋葱、大蒜",
+      "preparation": "洗净菠菜，与炒软的洋葱、大蒜及椰奶一起炖煮。本改良版用菠菜代替芋头叶。"
+    },
+    "113": {
+      "source": "WS:Sapasui",
+      "name": "萨摩亚鸡肉粉丝",
+      "ingredients": "粉丝、鸡肉、酱油、洋葱、大蒜",
+      "preparation": "将鸡肉与洋葱和大蒜一起煮至内部74°C，加入准备好的粉丝及酱油，彻底加热。"
+    },
+    "114": {
+      "source": "TO:Faikakai topai",
+      "name": "汤加椰奶焦糖面团子",
+      "ingredients": "面粉、水、椰奶、糖",
+      "preparation": "将面粉和水揉成面团，做成小团子煮至内部熟透，搭配小火煮制的椰奶焦糖酱食用。"
+    },
+    "115": {
+      "source": "PG:Mumu-inspired baked vegetables",
+      "name": "巴布亚新几内亚穆穆风味烤蔬菜",
+      "ingredients": "红薯、南瓜、烹调用香蕉、椰奶",
+      "preparation": "将去皮蔬菜与椰奶放入有盖烤盘，烤至软熟。本食谱为烤箱改良版。"
+    },
+    "116": {
+      "source": "VU:Laplap-inspired baked yam",
+      "name": "瓦努阿图拉普拉普风味烤山药",
+      "ingredients": "可食用山药、椰奶、盐",
+      "preparation": "将去皮的食用山药擦丝，与椰奶混合，盖好烤至完全熟透。本食谱为简化的烤箱版。"
+    },
+    "117": {
+      "source": "SB:Fish with coconut milk",
+      "name": "所罗门群岛椰奶鱼",
+      "ingredients": "鱼、椰奶、洋葱、青柠",
+      "preparation": "将鱼与椰奶和洋葱一起炖至鱼肉内部63°C，最后加入青柠。"
+    },
+    "118": {
+      "source": "BN:Ambuyat",
+      "name": "文莱安布亚特西米糊",
+      "ingredients": "食用级西米淀粉、水、蘸酱",
+      "preparation": "按包装说明将西米淀粉与水加热至糊化熟透，搭配蘸酱食用。"
+    },
+    "119": {
+      "source": "TL:Batar daan",
+      "name": "东帝汶玉米南瓜炖菜",
+      "ingredients": "玉米、南瓜、煮熟的绿豆、洋葱",
+      "preparation": "将玉米和南瓜与洋葱一起炖至软熟，加入熟绿豆并彻底加热。"
+    },
+    "120": {
+      "source": "BT:Ema datshi",
+      "name": "不丹辣椒奶酪",
+      "ingredients": "辣椒、巴氏杀菌奶酪、洋葱、黄油",
+      "preparation": "将切片辣椒与洋葱加少量水炖煮，搅入奶酪和黄油至融化。"
+    },
+    "121": {
+      "source": "MV:Mas huni",
+      "name": "马尔代夫金枪鱼椰蓉拌菜",
+      "ingredients": "罐头金枪鱼、椰蓉、洋葱、青柠",
+      "preparation": "将金枪鱼沥干，与椰蓉、切碎的洋葱和青柠拌匀，现做现吃，搭配薄饼。"
+    },
+    "122": {
+      "source": "AF:Borani banjan",
+      "name": "阿富汗酸奶茄子",
+      "ingredients": "茄子、番茄、大蒜、酸奶、油",
+      "preparation": "将茄子烤软或炸软，与番茄一起炖煮，搭配巴氏杀菌大蒜酸奶食用。"
+    },
+    "123": {
+      "source": "TM:Dogroma-inspired bread and lamb soup",
+      "name": "土库曼多格罗玛风味羊肉泡馍",
+      "ingredients": "羊肉、薄饼、洋葱、高汤",
+      "preparation": "将羊肉炖至软嫩且安全熟透，撕成肉丝，将撕碎的面饼、洋葱和热高汤混合。"
+    },
+    "124": {
+      "source": "KP:Pyongyang-style cold noodles",
+      "name": "平壤风味冷面",
+      "ingredients": "荞麦面、熟牛肉、黄瓜、冷藏高汤",
+      "preparation": "煮熟面条，用冷饮用水冲洗，加入妥善冷藏的高汤和熟牛肉，立即食用。"
+    },
+    "125": {
+      "source": "BY:Draniki",
+      "name": "白俄罗斯土豆煎饼",
+      "ingredients": "土豆、洋葱、鸡蛋、面粉、油",
+      "preparation": "将擦丝土豆与洋葱、鸡蛋和面粉混合，摊成薄饼煎至完全熟透。"
+    },
+    "126": {
+      "source": "RU:Buckwheat kasha",
+      "name": "俄罗斯荞麦粥",
+      "ingredients": "荞麦粒、水、黄油",
+      "preparation": "洗净荞麦粒，按包装说明加水炖至软熟，可按喜好添加黄油。"
+    },
+    "127": {
+      "source": "AD:Trinxat",
+      "name": "安道尔卷心菜土豆饼",
+      "ingredients": "土豆、卷心菜、大蒜、培根",
+      "preparation": "煮熟土豆和卷心菜，一起压成泥，加入大蒜和完全熟透的培根煎至金黄。"
+    },
+    "128": {
+      "source": "MC:Barbagiuan",
+      "name": "摩纳哥巴尔巴朱安炸饺",
+      "ingredients": "酥皮面团、瑞士甜菜叶、里科塔奶酪、洋葱",
+      "preparation": "将切碎的甜菜叶和洋葱煮熟，与里科塔奶酪混合，包入小块面皮，炸至面皮熟透。"
+    },
+    "129": {
+      "source": "SM:Piadina",
+      "name": "圣马力诺皮亚迪纳薄饼",
+      "ingredients": "面粉、水、橄榄油、盐",
+      "preparation": "揉成柔软面团，静置后擀成薄圆饼，在热平底锅上煎至两面熟透。"
+    },
+    "130": {
+      "source": "LI:Käsknöpfle",
+      "name": "列支敦士登奶酪面疙瘩",
+      "ingredients": "面粉、鸡蛋、水、奶酪、洋葱",
+      "preparation": "用面疙瘩压制器将浓稠蛋面糊压入沸水，煮熟后沥水，与奶酪和炸洋葱拌匀。"
+    },
+    "131": {
+      "source": "VA:Roman-style cacio e pepe",
+      "name": "罗马风味奶酪黑胡椒意面",
+      "ingredients": "意大利面、佩科里诺羊奶酪、黑胡椒",
+      "preparation": "煮熟面条，离火后加入擦细的奶酪、黑胡椒和少量煮面水拌匀。这是罗马地方菜，并非独立的梵蒂冈传统菜。"
+    },
+    "132": {
+      "source": "UY:Tortas fritas",
+      "name": "乌拉圭炸面饼",
+      "ingredients": "面粉、水、盐、泡打粉、油",
+      "preparation": "揉成面团，做成薄圆饼，用油炸至金黄且完全熟透。"
+    },
+    "133": {
+      "source": "VE:Cachapas",
+      "name": "委内瑞拉奶酪玉米饼",
+      "ingredients": "甜玉米、牛奶、玉米粉、奶酪",
+      "preparation": "将玉米与牛奶及玉米粉搅打，摊成厚饼在平底锅上煎熟，夹入奶酪对折。"
+    },
+    "134": {
+      "source": "GY:Cook-up rice",
+      "name": "圭亚那椰奶豆饭",
+      "ingredients": "大米、煮熟的黑眼豆、椰奶、洋葱、百里香",
+      "preparation": "将米与椰奶、洋葱、百里香和熟豆一起炖至软熟。"
+    },
+    "135": {
+      "source": "SR:Nasi goreng",
+      "name": "苏里南炒饭",
+      "ingredients": "熟米饭、酱油、洋葱、大蒜、鸡蛋",
+      "preparation": "炒香洋葱和大蒜，将鸡蛋炒至全熟，加入新鲜煮熟或安全冷藏的米饭和酱油，彻底加热。"
+    },
+    "136": {
+      "source": "PA:Sancocho",
+      "name": "巴拿马桑科乔鸡汤",
+      "ingredients": "鸡肉、食用山药、洋葱、刺芹、高汤",
+      "preparation": "将鸡肉和去皮山药与洋葱及香草一起炖煮，直至山药软熟且鸡肉内部达到74°C。"
+    },
+    "137": {
+      "source": "NI:Güirilas",
+      "name": "尼加拉瓜鲜玉米饼",
+      "ingredients": "新鲜甜玉米、盐、奶酪",
+      "preparation": "将玉米磨成浓稠面糊，做成小饼，在平底锅上煎至完全熟透，搭配奶酪食用。"
+    },
+    "138": {
+      "source": "HN:Baleadas",
+      "name": "洪都拉斯巴莱阿达夹饼",
+      "ingredients": "小麦薄饼、煮熟的豆类、奶酪、酸奶油",
+      "preparation": "加热薄饼及熟豆泥，放入豆泥、奶酪和巴氏杀菌酸奶油，对折食用。"
+    },
+    "139": {
+      "source": "SV:Pupusas",
+      "name": "萨尔瓦多普普萨夹馅玉米饼",
+      "ingredients": "碱处理玉米面粉、水、奶酪、煮熟的豆类",
+      "preparation": "将玉米面粉与水混合，做成夹有奶酪或熟豆的圆饼，在平底锅上煎至面团完全熟透。"
+    },
+    "140": {
+      "source": "GT:Rellenitos de plátano",
+      "name": "危地马拉豆馅大蕉丸",
+      "ingredients": "熟透的大蕉、煮熟的黑豆、糖、油",
+      "preparation": "将去皮大蕉煮熟并压成泥，包入熟豆泥，整形后炸至金黄。"
+    },
+    "141": {
+      "source": "BZ:Rice and beans",
+      "name": "伯利兹椰奶红豆饭",
+      "ingredients": "大米、煮熟的红腰豆、椰奶、洋葱、百里香",
+      "preparation": "将大米与熟豆、椰奶及调味料一起炖至软熟。"
+    },
+    "142": {
+      "source": "HT:Soup joumou",
+      "name": "海地朱穆南瓜汤",
+      "ingredients": "南瓜、牛肉、胡萝卜、卷心菜、土豆、意大利面",
+      "preparation": "将牛肉炖至软嫩，加入南瓜泥和蔬菜，最后将意大利面放入汤中煮熟。"
+    },
+    "143": {
+      "source": "BS:Peas and rice",
+      "name": "巴哈马木豆饭",
+      "ingredients": "大米、煮熟的木豆、番茄、洋葱、百里香",
+      "preparation": "炒香洋葱和番茄，加入米、熟木豆、百里香和水，炖至米饭软熟。"
+    },
+    "144": {
+      "source": "BB:Cou-cou",
+      "name": "巴巴多斯秋葵玉米糊",
+      "ingredients": "玉米粗粉、秋葵、水、黄油",
+      "preparation": "将切片秋葵炖煮，逐渐搅入玉米粗粉，煮至顺滑且完全熟透。"
+    },
+    "145": {
+      "source": "TT:Doubles-inspired chickpea flatbread",
+      "name": "特立尼达双饼风味鹰嘴豆夹饼",
+      "ingredients": "面粉、酵母、姜黄、煮熟的鹰嘴豆、咖喱粉",
+      "preparation": "制作小块发酵薄饼并炸熟，将鹰嘴豆与咖喱炖煮，夹在两块饼之间食用。"
+    },
+    "146": {
+      "source": "GD:Oil down-inspired vegetable stew",
+      "name": "格林纳达椰奶面包果炖蔬菜",
+      "ingredients": "面包果、南瓜、椰奶、姜黄、绿叶菜",
+      "preparation": "将去皮的可食用面包果和南瓜与椰奶及姜黄一起炖煮，加入洗净的绿叶菜煮软。无肉改良版。"
+    },
+    "147": {
+      "source": "LC:Green fig and saltfish",
+      "name": "圣卢西亚青蕉配咸鳕鱼",
+      "ingredients": "青色烹调用香蕉、咸鳕鱼、洋葱、番茄",
+      "preparation": "按包装说明在冰箱中将鱼脱盐，彻底煮熟并拨散，搭配煮熟的去皮香蕉及炒蔬菜食用。"
+    },
+    "148": {
+      "source": "VC:Roasted breadfruit and fish",
+      "name": "圣文森特烤面包果配鱼",
+      "ingredients": "可食用面包果、鱼、青柠、油",
+      "preparation": "将处理好的面包果烤至软熟，鱼肉煮至内部63°C，搭配青柠食用。"
+    },
+    "149": {
+      "source": "AG:Fungee",
+      "name": "安提瓜秋葵玉米糊",
+      "ingredients": "玉米粗粉、秋葵、水",
+      "preparation": "将切片秋葵煮熟，逐渐搅入玉米粗粉，煮至浓稠且完全熟透。"
+    },
+    "150": {
+      "source": "DM:Callaloo-style soup",
+      "name": "多米尼克卡拉卢风味汤",
+      "ingredients": "菠菜、椰奶、洋葱、秋葵",
+      "preparation": "将洗净的菠菜、洋葱和秋葵与椰奶一起炖至软熟，按喜好搅打成浓汤。本版本使用菠菜。"
+    },
+    "151": {
+      "source": "KN:Coconut dumplings",
+      "name": "圣基茨椰蓉面团子",
+      "ingredients": "面粉、椰蓉、水、盐",
+      "preparation": "将材料揉成结实面团，做成小团子，煮至完全熟透。"
+    },
+    "152": {
+      "source": "CM:Ndolé-inspired greens",
+      "name": "喀麦隆恩多莱风味绿叶菜",
+      "ingredients": "菠菜、磨碎的花生、洋葱、熟虾",
+      "preparation": "将洗净的绿叶菜与洋葱、花生一起炖至完全熟透，加入熟虾并彻底加热。本版本使用菠菜。"
+    },
+    "153": {
+      "source": "CI:Alloco",
+      "name": "科特迪瓦炸大蕉",
+      "ingredients": "熟透的大蕉、油、盐",
+      "preparation": "将大蕉去皮切片，用油炸至金黄软嫩，沥油后调味。"
+    },
+    "154": {
+      "source": "BJ:Amiwo",
+      "name": "贝宁番茄玉米糊",
+      "ingredients": "玉米粉、番茄、洋葱、油、高汤",
+      "preparation": "用油炒番茄和洋葱，加入高汤并逐渐搅入玉米粉，彻底煮熟至浓稠。"
+    },
+    "155": {
+      "source": "TG:Djenkoume",
+      "name": "多哥杰恩库梅玉米糊",
+      "ingredients": "玉米粉、番茄、洋葱、高汤、油",
+      "preparation": "将番茄和洋葱与高汤炖煮，搅入玉米粉，煮至结实且完全熟透。"
+    },
+    "156": {
+      "source": "BF:Riz gras",
+      "name": "布基纳法索鸡肉番茄饭",
+      "ingredients": "大米、番茄、洋葱、甜椒、鸡肉",
+      "preparation": "将鸡肉与蔬菜煮至鸡肉内部74°C，加入大米和高汤，炖至米饭软熟。"
+    },
+    "157": {
+      "source": "ML:Tiguadege na",
+      "name": "马里花生酱炖牛肉",
+      "ingredients": "牛肉、花生酱、番茄、洋葱、胡萝卜",
+      "preparation": "将牛肉与番茄及蔬菜一起炖煮，搅入花生酱，煮至肉软嫩。"
+    },
+    "158": {
+      "source": "NE:Dambou",
+      "name": "尼日尔辣木叶小米库斯库斯",
+      "ingredients": "小米库斯库斯、辣木叶、洋葱、油",
+      "preparation": "按说明准备小米库斯库斯，将食用级辣木叶和洋葱彻底煮熟，混合后食用。"
+    },
+    "159": {
+      "source": "TD:Daraba",
+      "name": "乍得达拉巴炖蔬菜",
+      "ingredients": "秋葵、绿叶菜、红薯、番茄、花生酱",
+      "preparation": "将处理好的蔬菜炖至软熟，搅入花生酱并彻底加热。"
+    },
+    "160": {
+      "source": "GN:Poulet yassa",
+      "name": "几内亚柠檬洋葱鸡",
+      "ingredients": "鸡肉、洋葱、柠檬、芥末、油",
+      "preparation": "在冰箱中用柠檬和芥末腌制鸡肉，与洋葱一起煮至鸡肉内部74°C。"
+    },
+    "161": {
+      "source": "SL:Groundnut stew",
+      "name": "塞拉利昂花生炖鸡",
+      "ingredients": "花生酱、鸡肉、番茄、洋葱、甜椒",
+      "preparation": "将鸡肉与蔬菜及花生酱炖煮，确保鸡肉内部达到74°C。"
+    },
+    "162": {
+      "source": "LR:Palava sauce-inspired greens",
+      "name": "利比里亚帕拉瓦酱风味绿叶菜",
+      "ingredients": "菠菜、洋葱、番茄、棕榈油、熟鱼肉",
+      "preparation": "将洋葱、番茄和洗净的菠菜炖至软熟，加入熟鱼肉并彻底加热。本食谱为简化版。"
+    },
+    "163": {
+      "source": "GM:Domoda",
+      "name": "冈比亚多莫达花生鸡肉炖菜",
+      "ingredients": "花生酱、南瓜、番茄、洋葱、鸡肉",
+      "preparation": "将南瓜、番茄、洋葱和鸡肉与花生酱炖煮，直至蔬菜软熟且鸡肉达到74°C。"
+    },
+    "164": {
+      "source": "GW:Caldo de mancarra",
+      "name": "几内亚比绍花生鸡肉汤",
+      "ingredients": "磨制花生酱、鸡肉、洋葱、番茄、大米",
+      "preparation": "将鸡肉与洋葱、番茄及花生酱炖至内部74°C，浇在熟米饭上食用。"
+    },
+    "165": {
+      "source": "CV:Cachupa",
+      "name": "佛得角卡舒帕炖菜",
+      "ingredients": "碱处理玉米粒、煮熟的豆类、红薯、洋葱、鱼",
+      "preparation": "将处理好的玉米粒煮软，加入豆类和蔬菜，再加入鱼煮至内部63°C。"
+    },
+    "166": {
+      "source": "MR:Fish and rice",
+      "name": "毛里塔尼亚鱼饭",
+      "ingredients": "鱼、大米、番茄、胡萝卜、洋葱",
+      "preparation": "将大米和蔬菜放入高汤炖至软熟，鱼另行煮至63°C，搭配食用。"
+    },
+    "167": {
+      "source": "RW:Isombe-inspired greens",
+      "name": "卢旺达伊松贝风味绿叶菜",
+      "ingredients": "菠菜、花生酱、洋葱、大蒜",
+      "preparation": "将洗净的菠菜与洋葱和大蒜一起烹煮，加入花生酱炖煮。本改良版不使用木薯叶。"
+    },
+    "168": {
+      "source": "BI:Ibiharage",
+      "name": "布隆迪炖红豆",
+      "ingredients": "煮熟的红豆、洋葱、大蒜、番茄、油",
+      "preparation": "炒香洋葱和大蒜，加入番茄与完全煮熟的豆类，炖至味道融合。"
+    },
+    "169": {
+      "source": "MW:Nsima",
+      "name": "马拉维恩西马玉米糊",
+      "ingredients": "玉米粉、水",
+      "preparation": "将玉米粉逐渐搅入热水，边搅拌边煮至浓稠且完全熟透。"
+    },
+    "170": {
+      "source": "AO:Funje",
+      "name": "安哥拉丰杰木薯糊",
+      "ingredients": "市售可食用木薯粉、水",
+      "preparation": "使用经过商业加工的食用木薯粉，按包装说明加水煮至浓稠。"
+    },
+    "171": {
+      "source": "MZ:Matapa-inspired spinach",
+      "name": "莫桑比克马塔帕风味菠菜",
+      "ingredients": "菠菜、椰奶、花生、大蒜",
+      "preparation": "将洗净的菠菜与椰奶、磨碎的花生和大蒜一起炖至完全熟透。本改良版用菠菜代替木薯叶。"
+    },
+    "172": {
+      "source": "NA:Mahangu porridge",
+      "name": "纳米比亚珍珠粟粥",
+      "ingredients": "珍珠粟粉、水",
+      "preparation": "将谷粉搅入热水，按包装说明煮熟。"
+    },
+    "173": {
+      "source": "BW:Seswaa",
+      "name": "博茨瓦纳塞斯瓦炖牛肉",
+      "ingredients": "牛肉、水、盐",
+      "preparation": "将牛肉炖至完全熟透且非常软嫩，去除骨头后撕成肉丝。"
+    },
+    "174": {
+      "source": "LS:Papa and moroho",
+      "name": "莱索托玉米糊配绿叶菜",
+      "ingredients": "玉米粉、绿叶菜、洋葱",
+      "preparation": "按包装说明煮熟玉米粉，将洗净的绿叶菜与洋葱炒至软熟。"
+    },
+    "175": {
+      "source": "SZ:Sishwala",
+      "name": "斯威士兰西什瓦拉玉米糊",
+      "ingredients": "玉米粉、水、煮熟的豆类",
+      "preparation": "将玉米糊煮至浓稠且完全熟透，搭配热熟豆食用。"
+    },
+    "176": {
+      "source": "CD:Pondu-inspired spinach",
+      "name": "刚果民主共和国蓬杜风味菠菜",
+      "ingredients": "菠菜、洋葱、茄子、棕榈油",
+      "preparation": "将洗净的菠菜、洋葱和茄子用油炖至软熟。本改良版用菠菜代替木薯叶。"
+    },
+    "177": {
+      "source": "CG:Saka-saka-inspired stew",
+      "name": "刚果共和国萨卡萨卡风味炖菜",
+      "ingredients": "菠菜、洋葱、番茄、花生酱",
+      "preparation": "先煮洋葱和番茄，加入洗净的菠菜及花生酱，炖至软熟。本版本使用菠菜。"
+    },
+    "178": {
+      "source": "GA:Poulet nyembwe",
+      "name": "加蓬棕榈果酱炖鸡",
+      "ingredients": "鸡肉、现成棕榈果酱汁、洋葱、大蒜",
+      "preparation": "将鸡肉与洋葱、大蒜及酱汁炖煮，直至鸡肉内部达到74°C。"
+    },
+    "179": {
+      "source": "GQ:Fish in peanut sauce",
+      "name": "赤道几内亚花生酱炖鱼",
+      "ingredients": "鱼、花生酱、番茄、洋葱",
+      "preparation": "将洋葱和番茄与花生酱炖煮，加入鱼煮至内部63°C。"
+    },
+    "180": {
+      "source": "CF:Kanda",
+      "name": "中非坎达南瓜籽肉丸",
+      "ingredients": "牛肉末、南瓜籽、洋葱、番茄",
+      "preparation": "将牛肉末与磨碎的南瓜籽和洋葱混合，搓成肉丸，在番茄酱中炖至内部71°C。"
+    },
+    "181": {
+      "source": "ST:Calulu-inspired fish stew",
+      "name": "圣多美卡卢卢风味鱼汤",
+      "ingredients": "鱼、秋葵、番茄、洋葱、菠菜",
+      "preparation": "将洗净的蔬菜炖至软熟，加入鱼煮至内部63°C。本食谱为简化版。"
+    },
+    "182": {
+      "source": "SS:Kisra-inspired flatbread",
+      "name": "南苏丹基斯拉风味薄饼",
+      "ingredients": "高粱粉、水、泡打粉",
+      "preparation": "将材料搅成面糊，在热平底锅上摊薄并彻底煎熟。本改良版不经过发酵。"
+    },
+    "183": {
+      "source": "ER:Shiro",
+      "name": "厄立特里亚希罗鹰嘴豆糊",
+      "ingredients": "鹰嘴豆粉、洋葱、番茄、贝尔贝雷香料",
+      "preparation": "炒香洋葱、番茄和香料，搅入鹰嘴豆粉及水，彻底煮熟。"
+    },
+    "184": {
+      "source": "DJ:Skoudehkaris",
+      "name": "吉布提香料羊肉饭",
+      "ingredients": "大米、羊肉、洋葱、番茄、小豆蔻",
+      "preparation": "将羊肉与蔬菜和香料一起炖至软嫩，加入大米及高汤煮熟。"
+    },
+    "185": {
+      "source": "SO:Bariis iskukaris",
+      "name": "索马里香料米饭",
+      "ingredients": "大米、洋葱、番茄、孜然、小豆蔻",
+      "preparation": "炒香洋葱和香料，加入番茄、大米和高汤，炖至米饭软熟。"
+    },
+    "186": {
+      "source": "KM:Coconut fish curry",
+      "name": "科摩罗椰奶咖喱鱼",
+      "ingredients": "鱼、椰奶、洋葱、姜黄、青柠",
+      "preparation": "将洋葱和香料放入椰奶炖煮，加入鱼煮至63°C，最后加入青柠。"
+    },
+    "187": {
+      "source": "MU:Rougaille",
+      "name": "毛里求斯鲁盖番茄酱",
+      "ingredients": "番茄、洋葱、大蒜、生姜、百里香",
+      "preparation": "炒香洋葱、大蒜和生姜，加入番茄和百里香，炖至酱汁浓稠。"
+    },
+    "188": {
+      "source": "SC:Creole fish curry",
+      "name": "塞舌尔克里奥尔咖喱鱼",
+      "ingredients": "鱼、椰奶、咖喱香料、洋葱",
+      "preparation": "将洋葱和香料与椰奶一起煮，加入鱼炖至内部63°C。"
+    },
+    "189": {
+      "source": "KI:Fish with coconut and rice",
+      "name": "基里巴斯椰奶鱼配米饭",
+      "ingredients": "鱼、椰奶、大米、青柠",
+      "preparation": "煮熟米饭，将鱼放入椰奶炖至内部63°C，最后加入青柠。"
+    },
+    "190": {
+      "source": "TV:Coconut breadfruit",
+      "name": "图瓦卢椰奶面包果",
+      "ingredients": "可食用面包果、椰奶、水",
+      "preparation": "将面包果去皮去芯，煮至软熟，再与椰奶炖煮。"
+    },
+    "191": {
+      "source": "NR:Grilled fish with coconut",
+      "name": "瑙鲁椰蓉烤鱼",
+      "ingredients": "鱼、椰子、青柠、油",
+      "preparation": "将鱼烤至内部63°C，搭配椰蓉和青柠食用。"
+    },
+    "192": {
+      "source": "PW:Taro with coconut milk",
+      "name": "帕劳椰奶芋头",
+      "ingredients": "市售食用芋头、椰奶、水",
+      "preparation": "将食用芋头去皮，彻底煮至完全软熟，倒掉煮芋头的水，再加入椰奶炖煮。切勿生吃芋头。"
+    },
+    "193": {
+      "source": "FM:Breadfruit and coconut mash",
+      "name": "密克罗尼西亚椰奶面包果泥",
+      "ingredients": "可食用面包果、椰奶、盐",
+      "preparation": "面包果去皮去芯，煮至软熟，与温椰奶一起压成泥。"
+    },
+    "194": {
+      "source": "MH:Fish and breadfruit",
+      "name": "马绍尔群岛鱼配面包果",
+      "ingredients": "鱼、可食用面包果、椰奶",
+      "preparation": "将去皮去芯的面包果煮至软熟；鱼放入椰奶炖至内部63°C。"
+    },
+    "195": {
+      "source": "UA:Varenyky with cherries",
+      "name": "乌克兰樱桃饺子",
+      "ingredients": "面粉、水、去核樱桃、糖",
+      "preparation": "将面粉和水揉成面团，在圆形面皮中包入樱桃和糖，封口后煮至面皮熟透。"
+    },
+    "196": {
+      "source": "UA:Holubtsi",
+      "name": "乌克兰卷心菜肉卷",
+      "ingredients": "卷心菜、猪肉末或牛肉末、大米、番茄、洋葱",
+      "preparation": "将卷心菜叶煮软，包入熟米饭和肉末，卷好后在番茄酱中炖至馅料达到71°C。"
+    },
+    "197": {
+      "source": "UA:Syrnyky",
+      "name": "乌克兰凝乳奶酪煎饼",
+      "ingredients": "凝乳奶酪、鸡蛋、面粉、糖、油",
+      "preparation": "将奶酪、鸡蛋、糖和面粉混合，做成小圆饼，用中火煎至内部完全熟透。"
+    },
+    "198": {
+      "source": "UA:Banosh",
+      "name": "乌克兰巴诺什玉米糊",
+      "ingredients": "玉米粗粉、酸奶油、水、布林扎奶酪",
+      "preparation": "加热用水稀释的酸奶油，搅入玉米粗粉，小火煮至软熟，撒上奶酪。"
+    },
+    "199": {
+      "source": "MD:Plăcinte with cheese",
+      "name": "摩尔多瓦奶酪夹饼",
+      "ingredients": "面粉、水、油、凝乳奶酪、莳萝",
+      "preparation": "揉成柔软面团，静置后擀薄，包入奶酪和莳萝，折叠后在平底锅中煎至面皮完全熟透。"
     }
   }
 };
