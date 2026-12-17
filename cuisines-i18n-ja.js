@@ -1,4 +1,4 @@
-/* Japanese translation: 500/1000; not yet enabled in the UI. */
+/* Japanese translation: 600/1000; not yet enabled in the UI. */
 window.SUNLIGHT_CUISINES_JA={
   "labels": [
     "世界の料理",
@@ -3012,6 +3012,606 @@ window.SUNLIGHT_CUISINES_JA={
       "name": "ゴルメサブジ",
       "ingredients": "牛肉、パセリ、パクチー、フェヌグリーク、加熱済み赤いんげん豆、乾燥ライム",
       "preparation": "洗ったハーブを炒め、牛肉をハーブと乾燥ライムで柔らかく煮て、煮豆を加え十分に温める。"
+    },
+    "500": {
+      "source": "IR:Fesenjan",
+      "name": "フェセンジャン",
+      "ingredients": "鶏肉、粉砕くるみ、濃縮ざくろシロップ、玉ねぎ",
+      "preparation": "鶏肉を玉ねぎ、くるみ、ざくろシロップで煮込み、肉が74°Cに達しソースが濃くなるまで加熱する。"
+    },
+    "501": {
+      "source": "IR:Kuku sabzi",
+      "name": "ククサブジ",
+      "ingredients": "卵、パセリ、パクチー、ディル、青ねぎ",
+      "preparation": "溶き卵に洗って刻んだハーブを混ぜ、弱火で完全に固まり中心71°Cになるまで焼く。"
+    },
+    "502": {
+      "source": "IR:Adas polo",
+      "name": "アダスポロ",
+      "ingredients": "米、レンズ豆、玉ねぎ、レーズン、サフラン",
+      "preparation": "米とレンズ豆を柔らかく加熱し、炒めた玉ねぎ、レーズン、サフランと合わせる。"
+    },
+    "503": {
+      "source": "IQ:Tashreeb",
+      "name": "タシュリーブ",
+      "ingredients": "羊肉、平焼きパン、トマト、玉ねぎ、加熱済みひよこ豆",
+      "preparation": "羊肉と野菜を柔らかく煮てひよこ豆を加え、ちぎったパンに熱い煮込みをかける。"
+    },
+    "504": {
+      "source": "IQ:Tepsi baytinijan",
+      "name": "テプシ・バイティニジャン",
+      "ingredients": "なす、じゃがいも、トマト、玉ねぎ、牛ひき肉",
+      "preparation": "野菜と小さな牛肉のパティを重ね、トマトソースを加え、野菜が柔らかくなり肉が71°Cになるまで焼く。"
+    },
+    "505": {
+      "source": "IQ:Kleicha with dates",
+      "name": "デーツ入りクレイチャ",
+      "ingredients": "小麦粉、バター、イースト、デーツペースト、カルダモン",
+      "preparation": "生地を作り、デーツペーストとカルダモンを包んで巻き、中まで焼く。"
+    },
+    "506": {
+      "source": "IQ:Kubba hamuth-inspired soup",
+      "name": "クッバ・ハムート風スープ",
+      "ingredients": "細挽きブルグル、牛ひき肉、玉ねぎ、トマト、レモン",
+      "preparation": "表示に従いブルグルの皮を作り、味付けした牛肉を包む。小さな団子をトマトとレモンのスープで中身が71°Cになるまで煮る。"
+    },
+    "507": {
+      "source": "JO:Mansaf-inspired lamb rice",
+      "name": "マンサフ風羊肉ご飯",
+      "ingredients": "羊肉、米、殺菌済みヨーグルト、平焼きパン、アーモンド",
+      "preparation": "羊肉を柔らかく煮て、ご飯と弱火で温めたヨーグルトソースを用意し、パンにのせてアーモンドを添える。ジャミードソースをヨーグルトで代用した版。"
+    },
+    "508": {
+      "source": "JO:Galayet bandora",
+      "name": "ガラエット・バンドーラ",
+      "ingredients": "トマト、にんにく、オリーブ油、唐辛子",
+      "preparation": "にんにくと唐辛子を炒め、刻んだトマトを加えて濃くなるまで煮る。"
+    },
+    "509": {
+      "source": "JO:Maqluba",
+      "name": "マクルーバ",
+      "ingredients": "米、鶏肉、なす、カリフラワー、だし",
+      "preparation": "鶏肉を74°Cまで加熱し、野菜を焼く。米とだしを重ねて柔らかく炊き、慎重にひっくり返す。"
+    },
+    "510": {
+      "source": "JO:Lentil and bulgur soup",
+      "name": "レンズ豆とブルグルのスープ",
+      "ingredients": "赤レンズ豆、ブルグル、玉ねぎ、クミン、レモン",
+      "preparation": "洗ったレンズ豆とブルグルを玉ねぎ、クミンと柔らかく煮て、レモンを加える。"
+    },
+    "511": {
+      "source": "OM:Omani harees",
+      "name": "オマーン風ハリース",
+      "ingredients": "小麦粒、鶏肉、水、ギー",
+      "preparation": "小麦と鶏肉を煮て、小麦が非常に柔らかくなり肉が74°Cに達したら骨を除き、肉をほぐしてクリーミーになるまで混ぜる。"
+    },
+    "512": {
+      "source": "OM:Mashuai-inspired fish rice",
+      "name": "マシュアイ風魚とご飯",
+      "ingredients": "魚、米、レモン、クミン、にんにく",
+      "preparation": "魚ににんにくとクミンで味を付け、中心63°Cまで焼き、炊いたレモン風味のご飯を添える。"
+    },
+    "513": {
+      "source": "OM:Khubz ragag",
+      "name": "ラガグパン",
+      "ingredients": "小麦粉、水、塩",
+      "preparation": "なめらかな薄い生地を混ぜ、熱した鉄板に薄く広げ、カリッと中まで焼く。"
+    },
+    "514": {
+      "source": "OM:Omani halwa-inspired dessert",
+      "name": "オマーン風ハルワ",
+      "ingredients": "コーンスターチ、砂糖、ギー、カルダモン、ローズウォーター、ナッツ",
+      "preparation": "でんぷんを水に溶かし、砂糖と混ぜながら煮る。ギー、食用ローズウォーター、香辛料を加え、濃く半透明になるまで加熱し、ナッツを飾る。"
+    },
+    "515": {
+      "source": "SA:Jareesh",
+      "name": "ジャリーシュ",
+      "ingredients": "粗挽き小麦、鶏肉、玉ねぎ、ヨーグルト",
+      "preparation": "小麦と鶏肉を煮て、小麦が柔らかくなり肉が74°Cになったら骨を除いた肉をほぐし、ヨーグルトを混ぜる。"
+    },
+    "516": {
+      "source": "SA:Saleeg",
+      "name": "サリーグ",
+      "ingredients": "米、鶏肉、牛乳、だし",
+      "preparation": "鶏肉をだしで74°Cまで煮て、米をだしと牛乳でクリーミーに炊き、一緒に供する。"
+    },
+    "517": {
+      "source": "SA:Mutabbaq",
+      "name": "ムタッバク",
+      "ingredients": "薄いパイ生地、牛ひき肉、卵、青ねぎ",
+      "preparation": "牛肉を71°Cまで加熱し、卵と青ねぎを混ぜ、生地で包み、卵と生地に火が通るまで焼く。"
+    },
+    "518": {
+      "source": "SA:Maamoul with dates",
+      "name": "デーツ入りマアムール",
+      "ingredients": "セモリナ粉、小麦粉、バター、デーツペースト",
+      "preparation": "柔らかい生地を作り、小分けしてデーツペーストを包み、中まで焼く。"
+    },
+    "519": {
+      "source": "AE:Thareed",
+      "name": "サリード",
+      "ingredients": "羊肉、じゃがいも、にんじん、トマト、平焼きパン",
+      "preparation": "羊肉と野菜を柔らかく安全に火が通るまで煮て、ちぎったパンにかける。"
+    },
+    "520": {
+      "source": "AE:Chebab",
+      "name": "チェバブ",
+      "ingredients": "小麦粉、イースト、牛乳、卵、カルダモン",
+      "preparation": "生地を発酵させ、小さなパンケーキにして両面が完全に固まるまで焼く。"
+    },
+    "521": {
+      "source": "AE:Harees",
+      "name": "ハリース",
+      "ingredients": "小麦粒、鶏肉、水、ギー",
+      "preparation": "小麦と鶏肉を非常に柔らかく煮て、鶏肉が74°Cに達したら骨を取り除き、一緒につぶす。"
+    },
+    "522": {
+      "source": "AE:Khameer bread",
+      "name": "ハミールパン",
+      "ingredients": "小麦粉、イースト、牛乳、カルダモン、ごま",
+      "preparation": "生地をこねて発酵させ、丸く成形してごまを振り、中まで焼く。"
+    },
+    "523": {
+      "source": "QA:Chicken machboos",
+      "name": "鶏肉のマチブース",
+      "ingredients": "鶏肉、米、乾燥ライム、トマト、香辛料",
+      "preparation": "鶏肉を香辛料とトマトで中心74°Cまで煮て、味付けした煮汁で米を炊く。"
+    },
+    "524": {
+      "source": "QA:Madrouba",
+      "name": "マドルーバ",
+      "ingredients": "米、鶏肉、牛乳、玉ねぎ、香辛料",
+      "preparation": "米と鶏肉を煮て、米が非常に柔らかくなり肉が74°Cに達したら、肉をほぐして牛乳とともにつぶす。"
+    },
+    "525": {
+      "source": "QA:Sago pudding",
+      "name": "サゴプディング",
+      "ingredients": "食用サゴパール、砂糖、サフラン、ローズウォーター",
+      "preparation": "袋の表示に従ってサゴを柔らかく透明になるまで煮て、砂糖、サフラン、食用ローズウォーターを加える。"
+    },
+    "526": {
+      "source": "QA:Regag bread",
+      "name": "レガグパン",
+      "ingredients": "小麦粉、水、塩",
+      "preparation": "なめらかな生地を熱した鉄板に薄く広げ、カリッと中まで焼く。"
+    },
+    "527": {
+      "source": "BH:Muhammar",
+      "name": "ムハンマル",
+      "ingredients": "米、砂糖、カルダモン、サフラン、バター",
+      "preparation": "米を柔らかく炊き、溶かした砂糖、香辛料、バターで味を付け、短時間蒸して供する。"
+    },
+    "528": {
+      "source": "BH:Bahraini saloona",
+      "name": "バーレーン風サルーナ",
+      "ingredients": "鶏肉、じゃがいも、ズッキーニ、トマト、香辛料",
+      "preparation": "鶏肉と野菜を香辛料で煮て、野菜が柔らかくなり鶏肉が74°Cになるまで加熱する。"
+    },
+    "529": {
+      "source": "BH:Khanfaroosh",
+      "name": "ハンファルーシュ",
+      "ingredients": "米粉、小麦粉、卵、砂糖、カルダモン",
+      "preparation": "生地を混ぜ、小分けして中まで揚げる。"
+    },
+    "530": {
+      "source": "BH:Balaleet",
+      "name": "バラリート",
+      "ingredients": "細麺、卵、砂糖、カルダモン",
+      "preparation": "細麺を砂糖とカルダモンで煮て、十分加熱したオムレツをのせる。"
+    },
+    "531": {
+      "source": "KW:Marag bamya",
+      "name": "マラグ・バミヤ",
+      "ingredients": "オクラ、羊肉、トマト、にんにく、玉ねぎ",
+      "preparation": "羊肉をトマトソースで柔らかく煮て、オクラを加え十分に火を通す。"
+    },
+    "532": {
+      "source": "KW:Chicken murabyan-inspired rice",
+      "name": "鶏肉のムラビヤン風ご飯",
+      "ingredients": "米、鶏肉、玉ねぎ、ディル、香辛料",
+      "preparation": "鶏肉を玉ねぎと香辛料で74°Cまで加熱し、米とだしを加えて柔らかく炊く。えびご飯を鶏肉でアレンジした版。"
+    },
+    "533": {
+      "source": "KW:Gers ogaily",
+      "name": "ゲルス・オガイリー",
+      "ingredients": "小麦粉、卵、砂糖、カルダモン、サフラン、ごま",
+      "preparation": "卵と砂糖を泡立て、小麦粉と香辛料をさっくり混ぜ、ごまを敷いた型で中まで焼く。"
+    },
+    "534": {
+      "source": "KW:Darabeel-inspired pastry",
+      "name": "ダラビール風巻き菓子",
+      "ingredients": "薄いパイ生地、バター、砂糖、シナモン",
+      "preparation": "生地にバターを塗り、シナモンシュガーを振り、巻いてカリッと焼く。"
+    },
+    "535": {
+      "source": "YE:Saltah-inspired stew",
+      "name": "サルタ風牛肉煮込み",
+      "ingredients": "牛肉、トマト、玉ねぎ、じゃがいも、フェヌグリーク",
+      "preparation": "牛肉を野菜と柔らかく煮込み、少量の調理用フェヌグリークで味を付け、熱いうちに供する。"
+    },
+    "536": {
+      "source": "YE:Chicken mandi",
+      "name": "チキンマンディ",
+      "ingredients": "鶏肉、米、カルダモン、クミン、だし",
+      "preparation": "味付けした鶏肉を中心74°Cまで焼き、香辛料入りのだしで米を炊いて一緒に供する。オーブンを使う版。"
+    },
+    "537": {
+      "source": "YE:Bint al-sahn",
+      "name": "ビント・アルサフン",
+      "ingredients": "小麦粉、卵、イースト、ギー、はちみつ",
+      "preparation": "発酵した生地を薄く伸ばし、ギーと重ね、中まで焼いてはちみつをかける。"
+    },
+    "538": {
+      "source": "YE:Shafout",
+      "name": "シャフート",
+      "ingredients": "平焼きパン、ヨーグルト、ミント、パクチー、にんにく",
+      "preparation": "加熱済みパンを殺菌済みヨーグルトと洗ったハーブと重ね、供するまで冷蔵する。"
+    },
+    "539": {
+      "source": "SY:Muhammara",
+      "name": "ムハンマラ",
+      "ingredients": "赤ピーマン、くるみ、パン粉、濃縮ざくろシロップ",
+      "preparation": "ピーマンを焼いて皮をむき、くるみ、パン粉、シロップとミキサーにかけ、冷蔵する。"
+    },
+    "540": {
+      "source": "SY:Kibbeh bil sanieh",
+      "name": "オーブン焼きキッベ",
+      "ingredients": "ブルグル、牛ひき肉、玉ねぎ、松の実",
+      "preparation": "ブルグルを準備して肉と混ぜ、玉ねぎと松の実を重ね、中心71°Cまで焼く。"
+    },
+    "541": {
+      "source": "SY:Shish barak",
+      "name": "シシュバラク",
+      "ingredients": "小麦粉、牛ひき肉、玉ねぎ、ヨーグルト",
+      "preparation": "小さな円形生地に肉を包んで閉じ、弱火で温めたヨーグルトソースで中身が71°Cになるまで煮る。"
+    },
+    "542": {
+      "source": "SY:Harak osbao",
+      "name": "ハラク・オスバオ",
+      "ingredients": "レンズ豆、パスタ、玉ねぎ、タマリンド、パクチー",
+      "preparation": "レンズ豆とパスタを柔らかく加熱し、タマリンドで味付けし、揚げ玉ねぎとハーブをのせる。"
+    },
+    "543": {
+      "source": "PS:Maftoul",
+      "name": "マフトゥール",
+      "ingredients": "マフトゥール粒、鶏肉、加熱済みひよこ豆、玉ねぎ、だし",
+      "preparation": "鶏肉をだしで中心74°Cまで加熱し、表示に従いマフトゥールを準備して温かいひよこ豆と鶏肉を添える。"
+    },
+    "544": {
+      "source": "PS:Sumaghiyyeh-inspired stew",
+      "name": "スマギーヤ風牛肉煮込み",
+      "ingredients": "牛肉、スイスチャード、加熱済みひよこ豆、スマック、タヒニ",
+      "preparation": "牛肉を柔らかく煮て、洗った葉野菜とひよこ豆を加え、スマックとタヒニで味を付け、十分に加熱する。"
+    },
+    "545": {
+      "source": "PS:Qidreh",
+      "name": "キドラ",
+      "ingredients": "米、羊肉、加熱済みひよこ豆、にんにく、ターメリック",
+      "preparation": "羊肉を柔らかく煮て、米、ひよこ豆、味付けしただしを合わせ、米が柔らかくなるまで炊く。"
+    },
+    "546": {
+      "source": "PS:Qatayef with walnuts",
+      "name": "くるみ入りカターイフ",
+      "ingredients": "小麦粉、セモリナ粉、イースト、くるみ、砂糖シロップ",
+      "preparation": "小さな円形の生地を焼き、くるみを包んで閉じ、中まで焼いてシロップをかける。"
+    },
+    "547": {
+      "source": "DZ:Rechta",
+      "name": "レシュタ",
+      "ingredients": "麺、鶏肉、かぶ、加熱済みひよこ豆、シナモン",
+      "preparation": "鶏肉と野菜を煮て鶏肉の中心を74°Cにし、ひよこ豆を加え、ゆでた麺と供する。"
+    },
+    "548": {
+      "source": "DZ:Mhajeb",
+      "name": "ムハジェブ",
+      "ingredients": "セモリナ粉、小麦粉、玉ねぎ、トマト、油",
+      "preparation": "柔らかい生地を作って薄く伸ばし、加熱した玉ねぎとトマトを包み、折りたたんで中まで焼く。"
+    },
+    "549": {
+      "source": "DZ:Tajine zitoune",
+      "name": "オリーブのタジン",
+      "ingredients": "鶏肉、オリーブ、にんじん、玉ねぎ、レモン",
+      "preparation": "鶏肉と野菜を煮て鶏肉が74°Cに達したら、オリーブとレモンを加え十分に温める。"
+    },
+    "550": {
+      "source": "DZ:Kalb el louz",
+      "name": "カルブ・エル・ルーズ",
+      "ingredients": "粗挽きセモリナ粉、砂糖、バター、アーモンド、オレンジフラワーウォーター",
+      "preparation": "セモリナ粉とバター、砂糖を混ぜてこんがり中まで焼き、食用オレンジフラワーウォーターで香りを付けたシロップを染み込ませる。"
+    },
+    "551": {
+      "source": "LY:Bazeen",
+      "name": "バジーン",
+      "ingredients": "大麦粉、水、羊肉、トマト、じゃがいも",
+      "preparation": "大麦粉を水で十分に加熱して濃くし、柔らかい羊肉とトマト・じゃがいもの煮込みを添える。"
+    },
+    "552": {
+      "source": "LY:Shorba libiya",
+      "name": "リビア風ショルバ",
+      "ingredients": "羊肉、トマト、オルゾ、加熱済みひよこ豆、ミント",
+      "preparation": "羊肉をトマトの煮汁で柔らかく煮て、オルゾとひよこ豆を加え、パスタが柔らかくなったらミントで味を付ける。"
+    },
+    "553": {
+      "source": "LY:Mbakbaka",
+      "name": "ムバクバカ",
+      "ingredients": "パスタ、鶏肉、トマト、玉ねぎ、唐辛子",
+      "preparation": "鶏肉をトマトソースで中心74°Cまで煮て、パスタと水を加え柔らかく煮る。"
+    },
+    "554": {
+      "source": "LY:Asida with date syrup",
+      "name": "デーツシロップ添えアシーダ",
+      "ingredients": "小麦粉、水、バター、デーツシロップ",
+      "preparation": "小麦粉を水に混ぜ、かき混ぜながら十分火を通し、なめらかになったらバターとデーツシロップを添える。"
+    },
+    "555": {
+      "source": "SD:Ful sudani",
+      "name": "スーダン風フール",
+      "ingredients": "加熱済みそら豆、トマト、玉ねぎ、レモン、ごま油",
+      "preparation": "豆を温めて軽くつぶし、洗った野菜、レモン、油を加える。G6PD欠損症のある人はそら豆を避ける。"
+    },
+    "556": {
+      "source": "SD:Salata aswad",
+      "name": "サラタ・アスワド",
+      "ingredients": "なす、ピーナッツバター、トマト、にんにく、レモン",
+      "preparation": "なすを柔らかく焼き、ピーナッツバター、洗って刻んだトマト、にんにく、レモンとつぶす。"
+    },
+    "557": {
+      "source": "SD:Bamia stew",
+      "name": "バミヤの煮込み",
+      "ingredients": "オクラ、牛肉、トマト、玉ねぎ、にんにく",
+      "preparation": "牛肉を玉ねぎとトマトで柔らかく煮て、オクラとにんにくを加え十分に火を通す。"
+    },
+    "558": {
+      "source": "SD:Basbousa",
+      "name": "バスブーサ",
+      "ingredients": "セモリナ粉、ヨーグルト、バター、砂糖、シロップ",
+      "preparation": "セモリナ粉とヨーグルト、バター、砂糖を混ぜ、180°Cで中まで焼き、シロップを染み込ませる。"
+    },
+    "559": {
+      "source": "KE:Githeri",
+      "name": "ギゼリ",
+      "ingredients": "加熱済みとうもろこし、加熱済み豆、玉ねぎ、トマト",
+      "preparation": "玉ねぎとトマトを炒め、加熱済みとうもろこしと豆を加え、全体が熱くなるまで煮る。"
+    },
+    "560": {
+      "source": "KE:Irio",
+      "name": "イリオ",
+      "ingredients": "じゃがいも、グリーンピース、とうもろこし、バター",
+      "preparation": "じゃがいもとグリーンピースを柔らかくゆで、バターでつぶし、加熱済みとうもろこしを混ぜる。"
+    },
+    "561": {
+      "source": "KE:Kachumbari",
+      "name": "カチュンバリ",
+      "ingredients": "トマト、玉ねぎ、唐辛子、レモン、パクチー",
+      "preparation": "食材を洗い、トマトと皮をむいた玉ねぎを刻み、唐辛子、パクチー、レモンと混ぜて作りたてを供する。"
+    },
+    "562": {
+      "source": "KE:Mandazi",
+      "name": "マンダジ",
+      "ingredients": "小麦粉、イースト、ココナッツミルク、砂糖、カルダモン",
+      "preparation": "生地をこねて発酵させ、三角形に切り、中まで揚げる。"
+    },
+    "563": {
+      "source": "TZ:Mchuzi wa samaki",
+      "name": "ムチュジ・ワ・サマキ",
+      "ingredients": "魚、ココナッツミルク、トマト、玉ねぎ、ターメリック",
+      "preparation": "野菜をターメリック入りココナッツミルクで煮て、魚を加えて中心63°Cまで加熱する。"
+    },
+    "564": {
+      "source": "TZ:Chipsi mayai",
+      "name": "チプシ・マヤイ",
+      "ingredients": "じゃがいも、卵、油、塩",
+      "preparation": "細切りじゃがいもを柔らかく揚げ、溶き卵をかけ、完全に固まるまで焼く。"
+    },
+    "565": {
+      "source": "TZ:Maharage ya nazi",
+      "name": "マハラゲ・ヤ・ナジ",
+      "ingredients": "加熱済み豆、ココナッツミルク、玉ねぎ、トマト",
+      "preparation": "玉ねぎとトマトを炒め、煮豆とココナッツミルクを加えて濃くなるまで煮る。"
+    },
+    "566": {
+      "source": "TZ:Vitumbua",
+      "name": "ヴィトゥンブア",
+      "ingredients": "米粉、ココナッツミルク、イースト、砂糖、カルダモン",
+      "preparation": "生地を発酵させ、丸いくぼみ付きの小型フライパンで返しながら中まで焼く。"
+    },
+    "567": {
+      "source": "UG:Rolex",
+      "name": "ロレックス（卵のチャパティ巻き）",
+      "ingredients": "チャパティ、卵、キャベツ、トマト、玉ねぎ",
+      "preparation": "洗って刻んだ野菜と卵でオムレツを作り、完全に固まったら温かいチャパティで巻く。"
+    },
+    "568": {
+      "source": "UG:Groundnut sauce",
+      "name": "ピーナッツソース",
+      "ingredients": "ピーナッツペースト、玉ねぎ、トマト、水",
+      "preparation": "玉ねぎとトマトを煮て、ピーナッツペーストと水を混ぜ、なめらかで濃くなるまで加熱する。"
+    },
+    "569": {
+      "source": "UG:Posho",
+      "name": "ポショ",
+      "ingredients": "とうもろこし粉、水",
+      "preparation": "熱湯にとうもろこし粉を少しずつ混ぜ、袋の表示に従って濃くなり十分火が通るまで煮る。"
+    },
+    "570": {
+      "source": "UG:Luwombo-inspired chicken",
+      "name": "ルウォンボ風蒸し鶏",
+      "ingredients": "鶏肉、ピーナッツペースト、トマト、玉ねぎ、バナナの葉",
+      "preparation": "洗浄した食用のバナナの葉で鶏肉とソースを包み、鶏肉全体が74°Cになるまで蒸す。"
+    },
+    "571": {
+      "source": "GH:Waakye",
+      "name": "ワーチェ",
+      "ingredients": "米、加熱済み黒目豆、水、塩",
+      "preparation": "米を煮豆と柔らかくなるまで煮る。ソルガムの葉を使わない簡易版。"
+    },
+    "572": {
+      "source": "GH:Kelewele",
+      "name": "ケレウェレ",
+      "ingredients": "熟したプランテン、しょうが、唐辛子、油",
+      "preparation": "プランテンの皮をむいて角切りにし、しょうがと唐辛子で味付けし、こんがり柔らかく揚げる。"
+    },
+    "573": {
+      "source": "GH:Kontomire-inspired stew",
+      "name": "コントミレ風煮込み",
+      "ingredients": "ほうれん草、トマト、玉ねぎ、加熱済み卵、パーム油",
+      "preparation": "洗ったほうれん草をトマトと玉ねぎで煮て、加熱済み卵を加えて十分に温める。ほうれん草を使う版。"
+    },
+    "574": {
+      "source": "GH:Nkatenkwan",
+      "name": "ンカテンクワン",
+      "ingredients": "鶏肉、ピーナッツペースト、トマト、玉ねぎ、だし",
+      "preparation": "鶏肉を野菜とピーナッツペーストで煮て、肉が74°Cに達しスープが濃くなるまで加熱する。"
+    },
+    "575": {
+      "source": "SN:Ceebu jën-inspired fish rice",
+      "name": "チェブジェン風魚ご飯",
+      "ingredients": "魚、米、トマト、にんじん、キャベツ",
+      "preparation": "野菜と米をトマトの煮汁で加熱し、魚を中心63°Cまで加熱して一緒に供する。"
+    },
+    "576": {
+      "source": "SN:Mafé",
+      "name": "マフェ",
+      "ingredients": "牛肉、ピーナッツペースト、トマト、さつまいも、玉ねぎ",
+      "preparation": "牛肉を玉ねぎとトマトで柔らかく煮て、さつまいもとピーナッツペーストを加え十分に火を通す。"
+    },
+    "577": {
+      "source": "SN:Pastels with fish",
+      "name": "魚入りパステル",
+      "ingredients": "小麦粉、水、加熱済み魚、玉ねぎ、パセリ",
+      "preparation": "丸い生地にほぐした加熱済み骨なし魚と加熱した玉ねぎを包み、閉じて生地に火が通るまで揚げる。"
+    },
+    "578": {
+      "source": "SN:Thiakry",
+      "name": "ティアクリ",
+      "ingredients": "キビのクスクス、ヨーグルト、砂糖、バニラ",
+      "preparation": "袋の表示に従いキビのクスクスを加熱して速やかに冷まし、殺菌済みヨーグルトと砂糖を混ぜて冷やす。"
+    },
+    "579": {
+      "source": "ZA:Bobotie",
+      "name": "ボボティ",
+      "ingredients": "牛ひき肉、玉ねぎ、カレー粉、パン、牛乳、卵",
+      "preparation": "ひき肉を玉ねぎと香辛料で71°Cまで加熱し、ふやかしたパンと混ぜる。卵と牛乳をかけ、表面の卵液が71°Cになるまで焼く。"
+    },
+    "580": {
+      "source": "ZA:Bunny chow",
+      "name": "バニーチャウ",
+      "ingredients": "食パンの塊、鶏肉、じゃがいも、トマト、カレー香辛料",
+      "preparation": "チキンカレーをじゃがいもが柔らかくなり鶏肉が74°Cになるまで煮て、くり抜いたパンに詰める。"
+    },
+    "581": {
+      "source": "ZA:Melktert",
+      "name": "ミルクタルト",
+      "ingredients": "パイ生地、牛乳、卵、砂糖、小麦粉、シナモン",
+      "preparation": "生地にミルクカスタードを入れ、中心71°Cまで焼き、速やかに冷ましてシナモンを振る。"
+    },
+    "582": {
+      "source": "ZA:Malva pudding",
+      "name": "マルヴァプディング",
+      "ingredients": "小麦粉、卵、砂糖、あんずジャム、生クリーム、バター",
+      "preparation": "生地にジャムを混ぜ、中まで焼き、温かいクリームとバターのソースをかける。"
+    },
+    "583": {
+      "source": "ZW:Muriwo une dovi",
+      "name": "ムリウォ・ウネ・ドヴィ",
+      "ingredients": "葉野菜、ピーナッツバター、玉ねぎ、トマト",
+      "preparation": "洗った葉野菜を玉ねぎとトマトで煮て、ピーナッツバターを加え柔らかくなるまで加熱する。"
+    },
+    "584": {
+      "source": "ZW:Dovi chicken",
+      "name": "ドヴィチキン",
+      "ingredients": "鶏肉、ピーナッツバター、トマト、玉ねぎ",
+      "preparation": "鶏肉をトマト、玉ねぎ、ピーナッツバターと煮て、中心74°Cまで加熱する。"
+    },
+    "585": {
+      "source": "ZW:Mupunga une dovi",
+      "name": "ピーナッツバターご飯",
+      "ingredients": "米、ピーナッツバター、水、塩",
+      "preparation": "米を柔らかく炊き、薄めたピーナッツバターを混ぜ十分に温める。"
+    },
+    "586": {
+      "source": "ZW:Mutakura",
+      "name": "ムタクラ",
+      "ingredients": "加熱済みとうもろこし、加熱済み豆、加熱済みピーナッツ",
+      "preparation": "十分加熱したとうもろこし、豆、ピーナッツを合わせ、水で全体が熱く柔らかくなるまで煮る。"
+    },
+    "587": {
+      "source": "ZM:Nshima",
+      "name": "ンシマ",
+      "ingredients": "とうもろこし粉、水",
+      "preparation": "熱湯にとうもろこし粉を混ぜ、袋の表示に従いなめらかでしっかりした状態になるまで加熱する。"
+    },
+    "588": {
+      "source": "ZM:Chikanda-inspired peanut loaf",
+      "name": "チカンダ風ピーナッツローフ",
+      "ingredients": "粉砕ピーナッツ、じゃがいもでんぷん、水、唐辛子",
+      "preparation": "ピーナッツとでんぷんの混合物をかき混ぜながら十分に加熱し、濃くなったら容器で冷ます。野生ランの塊茎を使わないアレンジ。"
+    },
+    "589": {
+      "source": "ZM:Kapenta-style dried fish stew",
+      "name": "カペンタ風干し魚煮込み",
+      "ingredients": "市販の干し小魚、トマト、玉ねぎ、油",
+      "preparation": "袋の表示に従って魚を準備し、玉ねぎとトマトで十分に煮る。硬い骨がないか確認する。"
+    },
+    "590": {
+      "source": "ZM:Chibwabwa with groundnuts",
+      "name": "かぼちゃの葉とピーナッツの煮込み",
+      "ingredients": "食用かぼちゃの葉、ピーナッツペースト、トマト、玉ねぎ",
+      "preparation": "食用葉を洗って硬い茎を除き、玉ねぎ、トマト、ピーナッツペーストと完全に柔らかくなるまで煮る。"
+    },
+    "591": {
+      "source": "MG:Ravitoto-inspired greens",
+      "name": "ラヴィトト風葉野菜の煮込み",
+      "ingredients": "ほうれん草、豚肉、にんにく、玉ねぎ",
+      "preparation": "豚肉を柔らかく安全に火が通るまで煮て、洗って刻んだほうれん草とにんにくを加え十分に加熱する。キャッサバの葉の代替版。"
+    },
+    "592": {
+      "source": "MG:Akoho sy voanio",
+      "name": "アクフ・シ・ヴォアニオ",
+      "ingredients": "鶏肉、ココナッツミルク、トマト、玉ねぎ、しょうが",
+      "preparation": "鶏肉をココナッツミルク、野菜、しょうがで煮て、肉の中心74°Cまで加熱する。"
+    },
+    "593": {
+      "source": "MG:Mofo gasy",
+      "name": "ムフガシ",
+      "ingredients": "米粉、イースト、砂糖、水",
+      "preparation": "生地を発酵させ、丸いくぼみ付きフライパンで小分けにして両面を中まで焼く。"
+    },
+    "594": {
+      "source": "MG:Lasary voatabia",
+      "name": "ラサリ・ヴォアタビア",
+      "ingredients": "トマト、玉ねぎ、ライム、塩",
+      "preparation": "トマトを洗い、皮をむいた玉ねぎと刻み、ライムで味付けして作りたてを供する。"
+    },
+    "595": {
+      "source": "US:Mac and cheese",
+      "name": "マカロニチーズ",
+      "ingredients": "パスタ、牛乳、小麦粉、チェダーチーズ",
+      "preparation": "パスタをゆで、牛乳と小麦粉でソースを作り、チーズを溶かしてパスタと合わせる。"
+    },
+    "596": {
+      "source": "US:Blueberry pancakes",
+      "name": "ブルーベリーパンケーキ",
+      "ingredients": "小麦粉、牛乳、卵、ブルーベリー、ベーキングパウダー",
+      "preparation": "生地を混ぜて洗ったベリーをさっくり加え、小さなパンケーキにして中まで焼く。"
+    },
+    "597": {
+      "source": "US:New England clam chowder",
+      "name": "ニューイングランド風クラムチャウダー",
+      "ingredients": "加熱済み二枚貝、じゃがいも、玉ねぎ、牛乳、生クリーム",
+      "preparation": "じゃがいもと玉ねぎを柔らかく煮て、牛乳、クリーム、加熱済み貝を加え、十分に温める。"
+    },
+    "598": {
+      "source": "US:Apple pie",
+      "name": "アップルパイ",
+      "ingredients": "パイ生地、りんご、砂糖、シナモン",
+      "preparation": "生地に薄切りりんごとシナモンシュガーを詰め、生地で覆い、中まで焼く。"
+    },
+    "599": {
+      "source": "CA:Tourtière",
+      "name": "トゥルティエール",
+      "ingredients": "パイ生地、豚ひき肉、玉ねぎ、じゃがいも、香辛料",
+      "preparation": "ひき肉を玉ねぎとじゃがいもで71°Cまで加熱し、パイ生地で包んで中まで焼く。"
     }
   }
 };
