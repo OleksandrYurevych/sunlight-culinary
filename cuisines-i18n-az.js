@@ -1,4 +1,4 @@
-/* Azerbaijani translation: 200/1000; not yet enabled in the UI. */
+/* Azerbaijani translation: 300/1000; not yet enabled in the UI. */
 window.SUNLIGHT_CUISINES_AZ={
   "labels": [
     "Dünya mətbəxləri",
@@ -1212,6 +1212,606 @@ window.SUNLIGHT_CUISINES_AZ={
       "name": "Pendirli plaçintalar",
       "ingredients": "un, su, yağ, kəsmik, şüyüd",
       "preparation": "Yumşaq xəmir yoğurub dincəldin, nazik açın, kəsmik və şüyüdlə doldurub qatlayın və tavada xəmir tam bişənədək qızardın."
+    },
+    "200": {
+      "source": "MD:Zeamă",
+      "name": "Zeamə – Moldova toyuq şorbası",
+      "ingredients": "toyuq, əriştə, yerkökü, soğan, levistik, turş kəpək suyu",
+      "preparation": "Toyuq və tərəvəzləri toyuğun daxili temperaturu 74 °C-yə çatanadək bişirin, əriştə və qida üçün yararlı turş kəpək suyu əlavə edin, əriştə yumşalanadək bişirib levistik əlavə edin."
+    },
+    "201": {
+      "source": "MD:Ghiveci",
+      "name": "Giveç",
+      "ingredients": "badımcan, qabaq, pomidor, bibər, soğan, yağ",
+      "preparation": "Soğanı və doğranmış tərəvəzləri qovurun, pomidor əlavə edib qapaq altında yumşalanadək bişirin."
+    },
+    "202": {
+      "source": "MD:Sarmale",
+      "name": "Sarmale – kələm dolması",
+      "ingredients": "kələm yarpaqları, çəkilmiş ət, düyü, soğan, pomidor",
+      "preparation": "Bişmiş düyünü və çəkilmiş donuz və ya mal ətini yumşaldılmış kələm yarpaqlarına bükün, pomidor sousunda içlik 71 °C-yə çatanadək bişirin."
+    },
+    "203": {
+      "source": "GE:Imeretian khachapuri",
+      "name": "İmereti xaçapurisi",
+      "ingredients": "un, maya, su, İmereti pendiri",
+      "preparation": "Mayalı xəmir hazırlayıb qalxmasını gözləyin, rəndələnmiş pendiri dairəvi xəmirin içinə qoyub bağlayın və 200 °C-də qızarıb tam bişənədək sobada saxlayın."
+    },
+    "204": {
+      "source": "GE:Khinkali",
+      "name": "Xinkali",
+      "ingredients": "un, su, çəkilmiş mal və donuz əti, soğan, istiot",
+      "preparation": "Bərk xəmir yoğurun, dairələri ədviyyatlı ət və su ilə doldurun, büzərək bağlayın və ətin daxili temperaturu 71 °C-yə çatanadək qaynadın."
+    },
+    "205": {
+      "source": "GE:Pkhali with spinach",
+      "name": "İspanaqlı pxali",
+      "ingredients": "ispanaq, qoz, sarımsaq, keşniş, sirkə",
+      "preparation": "Yuyulmuş ispanağı qısa müddət qaynadın, suyunu sıxın, doğrayıb üyüdülmüş qoz, sarımsaq və ədviyyatlarla qarışdırın, dərhal soyudun."
+    },
+    "206": {
+      "source": "GE:Chakhokhbili",
+      "name": "Çaxoxbili",
+      "ingredients": "toyuq, pomidor, soğan, sarımsaq, keşniş",
+      "preparation": "Toyuğu qızardın, soğan və pomidor əlavə edib daxili temperaturu 74 °C-yə çatanadək bişirin, sonunda sarımsaq və göyərti əlavə edin."
+    },
+    "207": {
+      "source": "AM:Ghapama",
+      "name": "Qapama – içlikli balqabaq",
+      "ingredients": "balqabaq, düyü, quru ərik, kişmiş, kərə yağı",
+      "preparation": "Balqabağın içini boşaldın, bişmiş düyü, quru meyvələr və kərə yağı ilə doldurun, 180 °C-də balqabaq yumşalanadək bişirin."
+    },
+    "208": {
+      "source": "AM:Spas",
+      "name": "Spas – erməni qatıq şorbası",
+      "ingredients": "təbii qatıq, bütöv buğda dənələri, yumurta, un, nanə",
+      "preparation": "Buğdanı yumşalanadək bişirin, qatığı yumurta və unla çalın, qarışdıraraq qızdırıb buğda ilə birləşdirin. Yumurtalı qarışığı tam bişirin."
+    },
+    "209": {
+      "source": "AM:Harissa",
+      "name": "Harisa",
+      "ingredients": "bütöv buğda dənələri, toyuq, su, kərə yağı",
+      "preparation": "Buğdanı və toyuğu buğda çox yumşalanadək və toyuq 74 °C-yə çatanadək bişirin, sümükləri çıxarın, əti liflərə ayırıb sıyığa qarışdırın."
+    },
+    "210": {
+      "source": "AM:Jingalov hats",
+      "name": "Jingalov hats – göyərtili yastı çörək",
+      "ingredients": "un, su, ispanaq, cəfəri, şüyüd, yağ",
+      "preparation": "Nazik xəmir dairələri hazırlayın, yuyulmuş doğranmış yeməli göyərti və yağla doldurub bağlayın, xəmir və göyərti bişənədək tavada saxlayın."
+    },
+    "211": {
+      "source": "PL:Bigos",
+      "name": "Biqos",
+      "ingredients": "turş kələm, təzə kələm, donuz əti, kolbasa, göbələk",
+      "preparation": "Kələmi qızardılmış donuz əti, bişmiş kolbasa və yetişdirilmiş yeməli göbələklərlə ət təhlükəsiz bişib yumşalanadək qaynadın."
+    },
+    "212": {
+      "source": "PL:Placki ziemniaczane",
+      "name": "Polşa kartof kökələri",
+      "ingredients": "kartof, soğan, yumurta, un, yağ",
+      "preparation": "Rəndələnmiş kartof və soğanı yumurta və unla qarışdırın, nazik kökələri hər iki tərəfdən tam bişənədək qızardın."
+    },
+    "213": {
+      "source": "PL:Mizeria",
+      "name": "Mizeriya – xama ilə xiyar salatı",
+      "ingredients": "xiyar, xama, şüyüd, limon",
+      "preparation": "Xiyarı yuyub nazik dilimləyin, pasterizə edilmiş xama, şüyüd və limonla qarışdırıb soyuq halda verin."
+    },
+    "214": {
+      "source": "PL:Kopytka",
+      "name": "Kopıtka – kartof xəmiri",
+      "ingredients": "bişmiş kartof, un, yumurta, kərə yağı",
+      "preparation": "Kartofu əzin, un və yumurta ilə yoğurun, xırda hissələrə kəsib tam bişənədək qaynadın, kərə yağı ilə verin."
+    },
+    "215": {
+      "source": "RO:Mămăligă cu brânză",
+      "name": "Pendirli mamalıqa",
+      "ingredients": "qarğıdalı yarması, su, pendir, xama",
+      "preparation": "Yarmanı qablaşdırmadakı təlimata uyğun qatılaşanadək bişirin, pasterizə edilmiş pendir və xama ilə isti halda verin."
+    },
+    "216": {
+      "source": "RO:Ciorbă de legume",
+      "name": "Rumın tərəvəz şorbası",
+      "ingredients": "yerkökü, kərəviz, kartof, pomidor, soğan, limon",
+      "preparation": "Doğranmış tərəvəzləri yumşalanadək qaynadın, pomidor və zövqə görə limon əlavə edib isti halda verin."
+    },
+    "217": {
+      "source": "RO:Papanași",
+      "name": "Papanaşi – kəsmikli halqalar",
+      "ingredients": "kəsmik, yumurta, un, qabartma tozu, xama, mürəbbə",
+      "preparation": "Kəsmiyi yumurta, un və qabartma tozu ilə qarışdırın, kiçik halqalar düzəldib içi bişənədək qızardın, xama və mürəbbə ilə verin."
+    },
+    "218": {
+      "source": "RO:Fasole bătută",
+      "name": "Fasole betute – lobya püresi",
+      "ingredients": "bişmiş ağ lobya, sarımsaq, soğan, yağ, paprika",
+      "preparation": "Tam bişmiş lobyanı sarımsaq və yağla blenderdən keçirin, üzərinə yumşaldılmış soğan və paprika əlavə edin."
+    },
+    "219": {
+      "source": "IT:Risotto ai funghi",
+      "name": "Göbələkli rizotto",
+      "ingredients": "arborio düyüsü, yetişdirilmiş göbələk, soğan, bulyon, parmezan",
+      "preparation": "Göbələyi və soğanı qovurun, düyünü əlavə edib qarışdırın, düyü yumşalanadək isti bulyonu tədricən tökün, sonunda parmezan əlavə edin."
+    },
+    "220": {
+      "source": "IT:Minestrone",
+      "name": "Minestrone",
+      "ingredients": "yerkökü, kərəviz, pomidor, qabaq, bişmiş lobya, makaron",
+      "preparation": "Tərəvəzləri bulyonda qaynadın, bişmiş lobya və makaron əlavə edib yumşalanadək bişirin."
+    },
+    "221": {
+      "source": "IT:Caprese",
+      "name": "Kapreze",
+      "ingredients": "pomidor, pasterizə edilmiş motsarella, reyhan, zeytun yağı",
+      "preparation": "Pomidoru və reyhanı yuyun, pomidoru və motsarellanı dilimləyib düzün, üzərinə yağ töküb təzə halda verin."
+    },
+    "222": {
+      "source": "IT:Focaccia",
+      "name": "Fokaçça",
+      "ingredients": "un, maya, su, zeytun yağı, rozmarin, duz",
+      "preparation": "Mayalı xəmir hazırlayın, qalxmasını gözləyin, yağlanmış qaba yayın, barmaqla çökəkliklər açıb rozmarin səpin, 220 °C-də tam bişirin."
+    },
+    "223": {
+      "source": "FR:Quiche Lorraine",
+      "name": "Kiş Loren",
+      "ingredients": "qum xəmiri, yumurta, qaymaq, bekon",
+      "preparation": "Qəlibə xəmir yayın, bişmiş bekon və çalınmış yumurta-qaymaq qarışığı əlavə edin, 180 °C-də içlik 71 °C-yə çatanadək bişirin."
+    },
+    "224": {
+      "source": "FR:Gratin dauphinois",
+      "name": "Dofinua qrateni",
+      "ingredients": "kartof, qaymaq, sarımsaq, muskat qozu",
+      "preparation": "Nazik kartof dilimlərini qaymaq, sarımsaq və muskatla qat-qat düzün, 170 °C-də kartof yumşalanadək bişirin."
+    },
+    "225": {
+      "source": "FR:Crêpes",
+      "name": "Fransız blinləri",
+      "ingredients": "un, süd, yumurta, kərə yağı",
+      "preparation": "Xəmiri çalın, qısa müddət soyuducuda dincəldin, nazik blinləri hər iki tərəfdən bərkiyənədək bişirin."
+    },
+    "226": {
+      "source": "FR:Salade niçoise",
+      "name": "Nisuaz salatı",
+      "ingredients": "pomidor, zeytun, konservləşdirilmiş tuna, bərk bişmiş yumurta, zeytun yağı",
+      "preparation": "Yuyulmuş pomidor, zeytun, suyu süzülmüş tuna və tam bişmiş yumurtanı düzün, zeytun yağı əlavə edib dərhal verin."
+    },
+    "227": {
+      "source": "ES:Tortilla española",
+      "name": "İspan kartof omleti",
+      "ingredients": "kartof, yumurta, soğan, zeytun yağı",
+      "preparation": "Dilimlənmiş kartof və soğanı yağda yumşalanadək bişirin, çalınmış yumurta ilə qarışdırıb hər iki tərəfdən ortası 71 °C-yə çatanadək bişirin."
+    },
+    "228": {
+      "source": "ES:Patatas bravas",
+      "name": "Patatas bravas – acı souslu kartof",
+      "ingredients": "kartof, pomidor, sarımsaq, hisə verilmiş paprika, zeytun yağı",
+      "preparation": "Kartof kublarını yumşaq və xırtıldayan olanadək sobada bişirin, pomidoru sarımsaq və paprika ilə sous halına gətirib birlikdə verin."
+    },
+    "229": {
+      "source": "ES:Pisto manchego",
+      "name": "Pisto mançeqo",
+      "ingredients": "qabaq, bibər, pomidor, soğan, zeytun yağı",
+      "preparation": "Soğan və bibəri qovurun, qabaq və pomidor əlavə edib yumşalıb qatılaşanadək bişirin."
+    },
+    "230": {
+      "source": "ES:Arroz con leche",
+      "name": "Arros kon leçe – südlü düyü",
+      "ingredients": "düyü, süd, şəkər, darçın, limon qabığı",
+      "preparation": "Düyünü süd, darçın və limon qabığı ilə yumşalanadək bişirin, zövqə görə şirinləşdirin, ilıq verin və ya dərhal soyudun."
+    },
+    "231": {
+      "source": "DE:Spätzle",
+      "name": "Şpetsle – alman xəmir parçaları",
+      "ingredients": "un, yumurta, su, duz, kərə yağı",
+      "preparation": "Qatı xəmir hazırlayın, şpetsle aləti ilə qaynayan suya keçirin, tam bişirib kərə yağı ilə qarışdırın."
+    },
+    "232": {
+      "source": "DE:Rotkohl",
+      "name": "Rotkol – qırmızı kələm",
+      "ingredients": "qırmızı kələm, alma, soğan, sirkə, yağ",
+      "preparation": "Soğanı qovurun, dilimlənmiş kələm, alma və sirkə əlavə edin, az su ilə qapaq altında yumşalanadək bişirin."
+    },
+    "233": {
+      "source": "DE:Kartoffelpuffer",
+      "name": "Kartoffelpuffer – kartof kökələri",
+      "ingredients": "kartof, yumurta, soğan, un, yağ",
+      "preparation": "Rəndələnmiş kartofu yumurta, soğan və unla qarışdırın, nazik kökələri hər iki tərəfdən tam bişənədək qızardın."
+    },
+    "234": {
+      "source": "DE:Apfelstrudel",
+      "name": "Almalı ştrudel",
+      "ingredients": "ştrudel xəmiri, alma, kişmiş, darçın, çörək ovuntusu",
+      "preparation": "Nazik xəmiri dilimlənmiş alma, kişmiş, darçın və çörək ovuntusu ilə doldurun, büküb 190 °C-də xəmir bişənədək sobada saxlayın."
+    },
+    "235": {
+      "source": "GR:Fasolada",
+      "name": "Fasolada",
+      "ingredients": "bişmiş ağ lobya, yerkökü, kərəviz, pomidor, zeytun yağı",
+      "preparation": "Tərəvəzləri pomidorla yumşalanadək qaynadın, bişmiş lobya və zeytun yağı əlavə edib yaxşı qızdırın."
+    },
+    "236": {
+      "source": "GR:Spanakopita",
+      "name": "Spanakopita – ispanaqlı piroq",
+      "ingredients": "filo xəmiri, ispanaq, feta, yumurta, zeytun yağı",
+      "preparation": "Yuyulmuş ispanağı yumşaldın, suyunu süzüb feta və yumurta ilə qarışdırın, yağlanmış filo qatlarına yerləşdirib 180 °C-də içlik 71 °C-yə çatanadək bişirin."
+    },
+    "237": {
+      "source": "GR:Tzatziki",
+      "name": "Tsatsiki",
+      "ingredients": "yunan qatığı, xiyar, sarımsaq, şüyüd, zeytun yağı",
+      "preparation": "Yuyulmuş xiyarı rəndələyib suyunu sıxın, qatıq, sarımsaq, şüyüd və yağla qarışdırın, soyuq saxlayın."
+    },
+    "238": {
+      "source": "GR:Gigantes plaki",
+      "name": "Gigantes plaki – iri lobya",
+      "ingredients": "bişmiş iri lobya, pomidor, soğan, yerkökü, zeytun yağı",
+      "preparation": "Tərəvəzləri pomidor sousu halına gələnədək bişirin, tam bişmiş lobya ilə qarışdırıb qaynayanadək sobada saxlayın."
+    },
+    "239": {
+      "source": "TR:Menemen",
+      "name": "Menemen",
+      "ingredients": "yumurta, pomidor, yaşıl bibər, yağ",
+      "preparation": "Bibəri qovurun, doğranmış pomidor əlavə edib bişirin, yumurtaları qarışdırıb tam bərkiyənədək bişirin."
+    },
+    "240": {
+      "source": "TR:Kısır",
+      "name": "Kısır",
+      "ingredients": "xırda bulqur, tomat pastası, cəfəri, limon, zeytun yağı",
+      "preparation": "Bulquru qablaşdırmadakı təlimata uyğun hazırlayıb dərhal soyudun, tomat pastası, yuyulmuş göyərti, limon və yağla qarışdırın."
+    },
+    "241": {
+      "source": "TR:İmam bayıldı",
+      "name": "İmam bayıldı",
+      "ingredients": "badımcan, soğan, pomidor, sarımsaq, zeytun yağı",
+      "preparation": "Badımcanı sobada yumşaldın, qovrulmuş soğan, sarımsaq və pomidorla doldurub yumşalanadək bişirin."
+    },
+    "242": {
+      "source": "TR:Cacık",
+      "name": "Cacıq",
+      "ingredients": "qatıq, xiyar, sarımsaq, nanə, su",
+      "preparation": "Yuyulub doğranmış xiyarı qatıq, sarımsaq və nanə ilə qarışdırın, içməli su ilə durulaşdırıb soyudun."
+    },
+    "243": {
+      "source": "IN:Aloo gobi",
+      "name": "Alu qobi",
+      "ingredients": "kartof, gül kələmi, pomidor, sarıkök, zirə",
+      "preparation": "Ədviyyatları qovurun, tərəvəz və az su əlavə edin, qapaq altında kartof və gül kələmi yumşalanadək bişirin."
+    },
+    "244": {
+      "source": "IN:Palak paneer",
+      "name": "Palak panir",
+      "ingredients": "ispanaq, panir pendiri, soğan, zəncəfil, zirə",
+      "preparation": "Yuyulmuş ispanağı bişirib blenderdən keçirin, soğan, zəncəfil və zirəni qovurun, ispanaq və pasterizə edilmiş panirlə birləşdirib yaxşı qızdırın."
+    },
+    "245": {
+      "source": "IN:Jeera rice",
+      "name": "Zirəli düyü",
+      "ingredients": "basmati düyüsü, zirə toxumu, əridilmiş kərə yağı, su",
+      "preparation": "Zirəni əridilmiş yağda qovurun, yuyulmuş düyü və su əlavə edib yumşalanadək bişirin."
+    },
+    "246": {
+      "source": "IN:Moong dal chilla",
+      "name": "Munq dal çilla – maş blinləri",
+      "ingredients": "yarıya bölünmüş maş, zəncəfil, zirə, su, yağ",
+      "preparation": "Maşı soyuducuda isladın, suyunu süzüb ədviyyatlar və su ilə blenderdən keçirin, nazik blinləri hər iki tərəfdən tam bişənədək qızardın."
+    },
+    "247": {
+      "source": "JP:Onigiri",
+      "name": "Oniqiri",
+      "ingredients": "təzə bişmiş qısa dənəli düyü, nori, konservləşdirilmiş tuna",
+      "preparation": "Təmiz alətlərlə ilıq düyünü suyu süzülmüş tunanın ətrafında formalaşdırın, nori ilə büküb dərhal verin, qalıqları soyuducuda saxlayın."
+    },
+    "248": {
+      "source": "JP:Tamagoyaki",
+      "name": "Tamaqoyaki",
+      "ingredients": "yumurta, daşi, şəkər, soya sousu, yağ",
+      "preparation": "Yumurtaları ədviyyatlarla çalın, tavada nazik qatlarla bişirib hər qatı bükün, hazır omleti tam bişirin."
+    },
+    "249": {
+      "source": "JP:Yaki udon",
+      "name": "Yaki udon",
+      "ingredients": "udon əriştəsi, kələm, yerkökü, soğan, soya sousu",
+      "preparation": "Əriştəni təlimata uyğun hazırlayın, tərəvəzləri yumşalanadək qovurun, əriştə və soya sousu əlavə edib yaxşı qızdırın."
+    },
+    "250": {
+      "source": "JP:Oyakodon",
+      "name": "Oyakodon",
+      "ingredients": "toyuq, yumurta, soğan, daşi, soya sousu, düyü",
+      "preparation": "Toyuğu soğanla ədviyyatlı daşidə daxili temperaturu 74 °C-yə çatanadək bişirin, yumurta əlavə edib bərkiyənədək saxlayın, düyünün üzərində verin."
+    },
+    "251": {
+      "source": "KR:Japchae",
+      "name": "Capçe",
+      "ingredients": "şirin kartof nişastasından əriştə, yerkökü, ispanaq, göbələk, soya sousu, küncüt yağı",
+      "preparation": "Əriştəni bişirin, tərəvəzləri və yetişdirilmiş göbələkləri ayrı-ayrılıqda qovurun, soya sousu və küncüt yağı ilə qarışdırın."
+    },
+    "252": {
+      "source": "KR:Pajeon",
+      "name": "Pac yon – yaşıl soğanlı blin",
+      "ingredients": "un, su, yumurta, yaşıl soğan, yağ",
+      "preparation": "Xəmiri yuyulmuş yaşıl soğanla qarışdırın, nazik blini hər iki tərəfdən tam bişənədək qızardın."
+    },
+    "253": {
+      "source": "KR:Doenjang jjigae",
+      "name": "Döyncanq ciqe",
+      "ingredients": "soya paxlası pastası, tofu, qabaq, soğan, göbələk",
+      "preparation": "Pastanı suda həll edin, tərəvəz və yetişdirilmiş göbələk əlavə edib yumşalanadək bişirin, tofu əlavə edib yaxşı qızdırın."
+    },
+    "254": {
+      "source": "KR:Gyeran mari",
+      "name": "Kyeran mari – omlet ruleti",
+      "ingredients": "yumurta, yerkökü, yaşıl soğan, yağ",
+      "preparation": "Yumurtaları xırda doğranmış tərəvəzlərlə çalın, nazik qatlarla bişirib bükün, ortasının tam bərkiməsinə diqqət edin."
+    },
+    "255": {
+      "source": "CN:Mapo tofu",
+      "name": "Mapo tofu",
+      "ingredients": "tofu, çəkilmiş donuz əti, dubancianq pastası, Siçuan istiotu, sarımsaq",
+      "preparation": "Əti 71 °C-yə çatanadək bişirin, sarımsaq və paxla pastası əlavə edin, tofunu sousda vam odda bişirib dadlandırın."
+    },
+    "256": {
+      "source": "CN:Scallion pancakes",
+      "name": "Yaşıl soğanlı yastı çörək",
+      "ingredients": "un, su, yaşıl soğan, yağ, duz",
+      "preparation": "Xəmir yoğurun, yağ və soğanla açıb bükün, spiral şəklində sarıyıb yastılaşdırın, hər iki tərəfdən xəmir tam bişənədək qızardın."
+    },
+    "257": {
+      "source": "CN:Hot and sour soup",
+      "name": "Acı-turş şorba",
+      "ingredients": "tofu, yetişdirilmiş göbələk, bulyon, sirkə, ağ istiot, yumurta",
+      "preparation": "Göbələk və tofunu bulyonda qaynadın, sirkə və istiotla dadlandırın, çalınmış yumurtanı nazik axınla əlavə edib bərkiyənədək bişirin."
+    },
+    "258": {
+      "source": "CN:Egg fried rice",
+      "name": "Yumurtalı qızardılmış düyü",
+      "ingredients": "bişmiş düyü, yumurta, yaşıl soğan, yağ, soya sousu",
+      "preparation": "Yumurtanı tam bişirin, təzə bişmiş və ya təhlükəsiz soyudulmuş düyü və soğan əlavə edin, hər tərəfi yaxşı qızanadək qovurub dadlandırın."
+    },
+    "259": {
+      "source": "MX:Chilaquiles rojos",
+      "name": "Qırmızı souslu çilakiles",
+      "ingredients": "qarğıdalı tortillaları, pomidor, acı bibər, soğan, pendir",
+      "preparation": "Tortilla parçalarını qızardın, blenderdən keçirilmiş pomidor, bibər və soğanı sous halına gələnədək bişirin, qarışdırıb pendir səpin."
+    },
+    "260": {
+      "source": "MX:Frijoles de la olla",
+      "name": "Frijoles de la oya – qaynadılmış lobya",
+      "ingredients": "quru pinto lobya, soğan, sarımsaq, su",
+      "preparation": "Lobyanı soyuducuda isladın, islatma suyunu atın, təmiz suda ən azı 30 dəqiqə güclü qaynadın, sonra tam yumşalanadək bişirin, soğan və sarımsaq əlavə edin."
+    },
+    "261": {
+      "source": "MX:Quesadilla",
+      "name": "Kesadilya",
+      "ingredients": "tortillalar, pendir, bişmiş göbələk",
+      "preparation": "Tortillanı pendir və bişmiş yetişdirilmiş göbələklə doldurun, qatlayıb tavada yaxşı qızanadək və pendir əriyənədək saxlayın."
+    },
+    "262": {
+      "source": "MX:Pico de gallo",
+      "name": "Piko de qayo",
+      "ingredients": "pomidor, soğan, acı bibər, keşniş, laym",
+      "preparation": "Ərzaqları yuyub xırda kub şəklində doğrayın, laymla qarışdırın, təzə verin və ya soyuducuda saxlayın."
+    },
+    "263": {
+      "source": "LB:Hummus",
+      "name": "Humus",
+      "ingredients": "bişmiş noxud, tahin, limon, sarımsaq, zeytun yağı",
+      "preparation": "Noxudu tahin, limon və sarımsaqla blenderdən keçirin, uyğun qatılıq üçün içməli su və sonunda yağ əlavə edin, soyuducuda saxlayın."
+    },
+    "264": {
+      "source": "LB:Baba ghanouj",
+      "name": "Baba qanuş",
+      "ingredients": "badımcan, tahin, limon, sarımsaq",
+      "preparation": "Badımcanı yumşalanadək sobada bişirin, soyub əzin, tahin, limon və sarımsaqla qarışdırıb dərhal soyudun."
+    },
+    "265": {
+      "source": "LB:Mujaddara",
+      "name": "Mücaddərə – mərci ilə düyü",
+      "ingredients": "mərci, düyü, soğan, zirə, yağ",
+      "preparation": "Mərci və düyünü yumşalanadək bişirin, üzərinə karamelləşdirilmiş soğan və zirə əlavə edin."
+    },
+    "266": {
+      "source": "LB:Batata harra",
+      "name": "Batata harra – acılı kartof",
+      "ingredients": "kartof, sarımsaq, keşniş, acı bibər, limon",
+      "preparation": "Kartof kublarını yumşalıb qızaranadək sobada bişirin, qısa müddət qovrulmuş sarımsaq, bibər və keşnişlə qarışdırıb limon əlavə edin."
+    },
+    "267": {
+      "source": "EG:Koshari",
+      "name": "Koşari",
+      "ingredients": "düyü, mərci, makaron, bişmiş noxud, pomidor, soğan",
+      "preparation": "Düyünü, mərcini və makaronu ayrı-ayrılıqda bişirin, isti noxud, pomidor sousu və qızardılmış soğanla birləşdirin."
+    },
+    "268": {
+      "source": "EG:Ta'ameya",
+      "name": "Taameya – paxla kökələri",
+      "ingredients": "quru yarıya bölünmüş at paxlası, soğan, cəfəri, keşniş, zirə",
+      "preparation": "Paxlanı soyuducuda isladın, suyunu süzüb göyərti ilə üyüdün, kiçik kökələr düzəldib içi tam bişənədək qızardın. G6PD çatışmazlığı olanlar at paxlasından uzaq durmalıdır."
+    },
+    "269": {
+      "source": "EG:Roz bel laban",
+      "name": "Roz bel laban – südlü düyü",
+      "ingredients": "düyü, süd, şəkər, vanil",
+      "preparation": "Düyünü süddə yumşalanadək bişirin, şəkər və vanil əlavə edin, ilıq verin və ya dərhal soyuducuda soyudun."
+    },
+    "270": {
+      "source": "EG:Basbousa",
+      "name": "Basbusa",
+      "ingredients": "mannı yarması, qatıq, kərə yağı, şəkər, limon şərbəti",
+      "preparation": "Mannını qatıq, yağ və şəkərlə qarışdırın, 180 °C-də bərkiyib qızaranadək bişirin, üzərinə limon şərbəti tökün."
+    },
+    "271": {
+      "source": "BR:Feijão tropeiro",
+      "name": "Feyjao tropeyro – lobyalı yemək",
+      "ingredients": "bişmiş lobya, qovrulmuş maniok unu, bekon, yumurta, soğan",
+      "preparation": "Bekon və soğanı bişirin, yumurtanı qarışdıraraq tam bişirin, lobya və sənaye üsulu ilə hazırlanmış qovrulmuş maniok unu əlavə edib yaxşı qızdırın."
+    },
+    "272": {
+      "source": "BR:Moqueca baiana",
+      "name": "Mokeka bayana – balıq yeməyi",
+      "ingredients": "balıq, pomidor, bibər, soğan, kokos südü, palma yağı",
+      "preparation": "Tərəvəzləri kokos südü və yağla qaynadın, balığı əlavə edib daxili temperaturu 63 °C-yə çatanadək bişirin."
+    },
+    "273": {
+      "source": "BR:Brigadeiro",
+      "name": "Briqadeyro",
+      "ingredients": "şəkərli qatılaşdırılmış süd, kakao, kərə yağı, dekorativ şəkər dənələri",
+      "preparation": "Qatılaşdırılmış südü, kakaonu və kərə yağını vam odda qarışdıraraq qatılaşanadək bişirin, təhlükəsiz soyudun, kürəciklər düzəldib şəkər dənələrinə bulayın."
+    },
+    "274": {
+      "source": "BR:Farofa",
+      "name": "Farofa",
+      "ingredients": "sənaye üsulu ilə hazırlanmış qovrulmuş maniok unu, kərə yağı, soğan",
+      "preparation": "Soğanı kərə yağında qovurun, istifadəyə hazır qovrulmuş maniok ununu qarışdırıb ətirli olanadək qızdırın."
+    },
+    "275": {
+      "source": "PT:Bacalhau à Brás",
+      "name": "Bakalyau a Braş",
+      "ingredients": "duzlu treska, kartof, soğan, yumurta, zeytun",
+      "preparation": "Treskanı qablaşdırmadakı təlimata uyğun soyuducuda duzdan təmizləyin, tam bişirib hissələrə ayırın. Qızardılmış kartof çubuqları və soğanla birləşdirin, yumurta əlavə edib bərkiyənədək bişirin."
+    },
+    "276": {
+      "source": "PT:Açorda alentejana",
+      "name": "Asorda alentejana – çörək şorbası",
+      "ingredients": "çörək, sarımsaq, keşniş, zeytun yağı, yumurta, bulyon",
+      "preparation": "Sarımsağı və yuyulmuş keşnişi yağla əzin, isti bulyonu çörəyin üzərinə tökün və tam bişmiş poşe yumurta ilə verin."
+    },
+    "277": {
+      "source": "PT:Arroz doce",
+      "name": "Arros dose – şirin düyü",
+      "ingredients": "düyü, süd, şəkər, limon qabığı, darçın",
+      "preparation": "Düyünü süd və limon qabığı ilə yumşalanadək bişirin, şirinləşdirib darçın səpin, saxlayacaqsınızsa dərhal soyudun."
+    },
+    "278": {
+      "source": "PT:Peixinhos da horta",
+      "name": "Peşinyuş da orta – xəmirdə yaşıl lobya",
+      "ingredients": "yaşıl lobya, un, yumurta, su, yağ",
+      "preparation": "Lobyanı yumşalanadək qaynadın, süzün, xəmirə batırıb xırtıldayan və tam bişmiş olanadək qızardın."
+    },
+    "279": {
+      "source": "AT:Wiener Schnitzel",
+      "name": "Vyana şnitseli",
+      "ingredients": "dana əti dilimi, un, yumurta, çörək ovuntusu, yağ",
+      "preparation": "Dana ətini döyüb yastılaşdırın, un, yumurta və çörək ovuntusuna bulayın, qızılı rəng alanadək və içi ən azı 63 °C-yə çatanadək qızardın, üç dəqiqə dincəldin."
+    },
+    "280": {
+      "source": "AT:Marillenknödel",
+      "name": "Marillenknödel – ərikli xəmir kürəcikləri",
+      "ingredients": "kəsmik, un, yumurta, ərik, çörək ovuntusu",
+      "preparation": "Kəsmikli xəmir hazırlayın, çəyirdəksiz əriklərin ətrafına bükün, xəmir tam bişənədək qaynadıb qovrulmuş çörək ovuntusuna bulayın."
+    },
+    "281": {
+      "source": "AT:Frittatensuppe",
+      "name": "Frittaten şorbası",
+      "ingredients": "un, süd, yumurta, bulyon, göy soğan",
+      "preparation": "Nazik blinləri tam bişirin, büküb zolaqlara kəsin, üzərinə isti bulyon töküb göy soğan əlavə edin."
+    },
+    "282": {
+      "source": "AT:Erdäpfelgulasch",
+      "name": "Kartof qulyaşı",
+      "ingredients": "kartof, soğan, paprika, mayoran, bulyon",
+      "preparation": "Soğanı yumşaldın, ocaqdan götürüb paprika əlavə edin, kartof və bulyon töküb yumşalanadək bişirin, mayoranla dadlandırın."
+    },
+    "283": {
+      "source": "CH:Älplermagronen",
+      "name": "Alp makaronu",
+      "ingredients": "makaron, kartof, qaymaq, pendir, soğan",
+      "preparation": "Makaron və kartofu yumşalanadək qaynadın, süzün, ilıq qaymaq və pendirlə qarışdırıb üzərinə qızardılmış soğan qoyun."
+    },
+    "284": {
+      "source": "CH:Bircher muesli",
+      "name": "Birxer müsli",
+      "ingredients": "yulaf lopaları, alma, qatıq, limon, qoz-fındıq",
+      "preparation": "Yulafı soyuducuda qatıqda isladın, verməzdən əvvəl yuyulub rəndələnmiş alma, limon və qoz-fındıq əlavə edin."
+    },
+    "285": {
+      "source": "CH:Zürcher Geschnetzeltes",
+      "name": "Sürix üsulu dana əti",
+      "ingredients": "dana əti zolaqları, yetişdirilmiş göbələk, soğan, qaymaq, bulyon",
+      "preparation": "Əti, soğanı və göbələyi qovurun, bulyon və qaymaq əlavə edib ət təhlükəsiz bişənədək və sous qatılaşanadək qaynadın."
+    },
+    "286": {
+      "source": "CH:Zopf",
+      "name": "Tsopf – hörülmüş çörək",
+      "ingredients": "un, maya, süd, kərə yağı, yumurta",
+      "preparation": "Zəngin mayalı xəmir yoğurun, qalxmasını gözləyin, hörük düzəldib yumurta çəkin, 190 °C-də tam bişirin."
+    },
+    "287": {
+      "source": "CZ:Česnečka",
+      "name": "Çesneçka – sarımsaq şorbası",
+      "ingredients": "kartof, sarımsaq, bulyon, mayoran, çörək",
+      "preparation": "Kartofu bulyonda yumşalanadək qaynadın, əzilmiş sarımsaq və mayoran əlavə edin, qızardılmış çörəklə verin."
+    },
+    "288": {
+      "source": "CZ:Ovocné knedlíky",
+      "name": "Meyvəli knedliklər",
+      "ingredients": "un, kəsmik, yumurta, gavalı, kərə yağı",
+      "preparation": "Yumşaq kəsmikli xəmir hazırlayıb çəyirdəksiz gavalıların ətrafına bükün, xəmir tam bişənədək qaynadıb kərə yağı ilə verin."
+    },
+    "289": {
+      "source": "CZ:Kulajda",
+      "name": "Kulajda – göbələk şorbası",
+      "ingredients": "kartof, yetişdirilmiş göbələk, qaymaq, şüyüd, sirkə, yumurta",
+      "preparation": "Kartof və göbələyi yumşalanadək bişirin, qaymaq, şüyüd və sirkə əlavə edin, tam bişmiş yumurta ilə verin."
+    },
+    "290": {
+      "source": "CZ:Houskové knedlíky",
+      "name": "Çörəkli knedliklər",
+      "ingredients": "un, maya, süd, yumurta, çörək kubları",
+      "preparation": "Mayalı xəmiri çörək kubları ilə yoğurun, qalxmasını gözləyin, kiçik çörəklər formalaşdırıb ortası tam bişənədək buxarda və ya suda bişirin."
+    },
+    "291": {
+      "source": "SK:Kapustnica",
+      "name": "Kapustnitsa – turş kələm şorbası",
+      "ingredients": "turş kələm, bişmiş hisə verilmiş kolbasa, yetişdirilmiş göbələk, soğan, paprika",
+      "preparation": "Turş kələmi soğan və göbələklə yumşalanadək bişirin, kolbasa və paprika əlavə edib yaxşı qızdırın."
+    },
+    "292": {
+      "source": "SK:Lokše",
+      "name": "Lokşe – kartoflu yastı çörək",
+      "ingredients": "bişmiş kartof, un, duz, kərə yağı",
+      "preparation": "Kartofu əzin, un və duzla yoğurun, nazik yastı çörəklər açıb quru tavada tam bişirin və kərə yağı çəkin."
+    },
+    "293": {
+      "source": "SK:Šúľance",
+      "name": "Şulantse – xaşxaşlı kartof xəmiri",
+      "ingredients": "bişmiş kartof, un, yumurta, xaşxaş toxumu, kərə yağı",
+      "preparation": "Kartof, yumurta və undan xəmir hazırlayın, kiçik uzunsov parçalar düzəldib tam bişənədək qaynadın, kərə yağı və qida üçün yararlı üyüdülmüş xaşxaşla qarışdırın."
+    },
+    "294": {
+      "source": "SK:Zemiaková polievka",
+      "name": "Slovak kartof şorbası",
+      "ingredients": "kartof, yerkökü, soğan, sarımsaq, mayoran",
+      "preparation": "Doğranmış kartof, yerkökü və soğanı yumşalanadək qaynadın, sarımsaq və mayoranla dadlandırın."
+    },
+    "295": {
+      "source": "HU:Gulyás",
+      "name": "Qulyaş",
+      "ingredients": "mal əti, kartof, soğan, paprika, yerkökü",
+      "preparation": "Soğanı yumşaldın, ocaqdan götürüb paprika və ət əlavə edin, suda ət yumşalanadək bişirin, tərəvəzləri əlavə edib tam bişirin."
+    },
+    "296": {
+      "source": "HU:Paprikás csirke",
+      "name": "Paprikaş – xamalı toyuq",
+      "ingredients": "toyuq, soğan, paprika, xama, bulyon",
+      "preparation": "Soğanı paprika və toyuqla bulyonda toyuq 74 °C-yə çatanadək bişirin, xama əlavə edib vam odda qızdırın."
+    },
+    "297": {
+      "source": "HU:Túrós csusza",
+      "name": "Turoş çusa – kəsmikli makaron",
+      "ingredients": "makaron, kəsmik, xama, bekon",
+      "preparation": "Makaronu bişirib süzün, pasterizə edilmiş kəsmik və xama ilə qarışdırın, üzərinə tam bişmiş bekon əlavə edin."
+    },
+    "298": {
+      "source": "HU:Lángos",
+      "name": "Lanqoş",
+      "ingredients": "un, maya, su, yağ, sarımsaq, xama",
+      "preparation": "Mayalı xəmir hazırlayın, qalxmasını gözləyin, kiçik yastı dairələr açıb tam bişənədək qızardın, sarımsaq və xama əlavə edin."
+    },
+    "299": {
+      "source": "BG:Banitsa",
+      "name": "Banitsa",
+      "ingredients": "filo xəmiri, sirene pendiri, yumurta, qatıq, yağ",
+      "preparation": "Filo vərəqlərini pendir, yumurta və qatıqla doldurun, büküb soba qabına yerləşdirin, 180 °C-də qızarıb içlik 71 °C-yə çatanadək bişirin."
     }
   }
 };
