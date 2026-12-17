@@ -1,4 +1,4 @@
-/* Japanese translation: 900/1000; not yet enabled in the UI. */
+/* Japanese translation: 1000/1000. */
 window.SUNLIGHT_CUISINES_JA={
   "labels": [
     "世界の料理",
@@ -5412,6 +5412,606 @@ window.SUNLIGHT_CUISINES_JA={
       "name": "ブシッサ",
       "ingredients": "市販の焙煎穀物・豆類の混合粉、オリーブ油、はちみつ",
       "preparation": "そのまま食べられるブシッサ粉にオリーブ油とはちみつを混ぜ、濃いペーストにして作りたてを供する。"
+    },
+    "900": {
+      "source": "DZ:Kesra",
+      "name": "ケスラ",
+      "ingredients": "セモリナ粉、油、水、塩",
+      "preparation": "セモリナ粉に油をすり混ぜ、水を加えて平たいパンに成形し、両面を中まで焼く。"
+    },
+    "901": {
+      "source": "ET:Azifa",
+      "name": "アジファ",
+      "ingredients": "レンズ豆、玉ねぎ、マスタード、レモン、青唐辛子",
+      "preparation": "レンズ豆を柔らかく煮て速やかに冷まし、刻んだ玉ねぎ、マスタード、レモン、唐辛子と和える。"
+    },
+    "902": {
+      "source": "NG:Puff puff",
+      "name": "パフパフ",
+      "ingredients": "小麦粉、イースト、砂糖、水、油",
+      "preparation": "イースト入り生地を混ぜて発酵させ、少量ずつスプーンで落とし、黄金色になるまで中まで揚げる。"
+    },
+    "903": {
+      "source": "GH:Tatale",
+      "name": "タタレ",
+      "ingredients": "熟したプランテン、小麦粉、玉ねぎ、しょうが、油",
+      "preparation": "プランテンをつぶし、小麦粉、すりおろした玉ねぎとしょうがを混ぜ、小さなパンケーキにして中まで焼く。"
+    },
+    "904": {
+      "source": "KE:Mahamri",
+      "name": "マハムリ",
+      "ingredients": "小麦粉、ココナッツミルク、イースト、砂糖、カルダモン、油",
+      "preparation": "ココナッツ入りイースト生地をこねて発酵させ、三角形に切り、黄金色になるまで中まで揚げる。"
+    },
+    "905": {
+      "source": "TZ:Kachori with potatoes",
+      "name": "じゃがいものカチョリ",
+      "ingredients": "じゃがいも、ひよこ豆粉、唐辛子、コリアンダー、油",
+      "preparation": "加熱したじゃがいもを香辛料とつぶして丸め、ひよこ豆粉の衣をつけて中まで揚げる。"
+    },
+    "906": {
+      "source": "UG:Katogo with beans",
+      "name": "豆入りカトゴ",
+      "ingredients": "青い調理用バナナ、加熱済み豆、玉ねぎ、トマト",
+      "preparation": "バナナの皮をむき、玉ねぎとトマトで柔らかく煮て、十分加熱した豆を加えて温める。"
+    },
+    "907": {
+      "source": "ZA:Vetkoek",
+      "name": "ヴェットクック",
+      "ingredients": "小麦粉、イースト、水、塩、油",
+      "preparation": "イースト生地をこねて発酵させ、小分けして黄金色になるまで中まで揚げる。"
+    },
+    "908": {
+      "source": "ZA:Soetkoekies",
+      "name": "スートクーキース",
+      "ingredients": "小麦粉、バター、砂糖、卵、シナモン、しょうが",
+      "preparation": "香辛料入りクッキー生地を混ぜて冷やし、伸ばして型抜きし、175°Cで中まで焼く。"
+    },
+    "909": {
+      "source": "IT:Pasta aglio e olio",
+      "name": "ペペロンチーノ（アーリオ・オーリオ）",
+      "ingredients": "パスタ、にんにく、オリーブ油、唐辛子",
+      "preparation": "パスタをゆで、にんにくと唐辛子を油で弱火で炒め、パスタとゆで汁を加えて和える。"
+    },
+    "910": {
+      "source": "IT:Pasta e fagioli",
+      "name": "パスタ・エ・ファジョーリ",
+      "ingredients": "パスタ、加熱済み豆、トマト、玉ねぎ、ローズマリー",
+      "preparation": "豆をトマトと玉ねぎで煮て、パスタと水を加え、柔らかくなるまで加熱する。"
+    },
+    "911": {
+      "source": "IT:Farinata",
+      "name": "ファリナータ",
+      "ingredients": "ひよこ豆粉、水、オリーブ油、塩",
+      "preparation": "薄い生地を休ませ、油を塗った型に注ぎ、高温のオーブンで完全に固まるまで焼く。"
+    },
+    "912": {
+      "source": "IT:Gnocchi di patate",
+      "name": "じゃがいものニョッキ",
+      "ingredients": "じゃがいも、小麦粉、卵、塩",
+      "preparation": "加熱したじゃがいもをつぶし、小麦粉と卵を混ぜ、小さな団子に成形して中までゆでる。"
+    },
+    "913": {
+      "source": "FR:Madeleines",
+      "name": "マドレーヌ",
+      "ingredients": "小麦粉、バター、卵、砂糖、レモンの皮",
+      "preparation": "卵と砂糖を混ぜ、小麦粉、バター、レモンの皮をさっくり混ぜ、型に入れて中まで焼く。"
+    },
+    "914": {
+      "source": "FR:Pain perdu",
+      "name": "パンペルデュ",
+      "ingredients": "パン、卵、牛乳、砂糖、バター",
+      "preparation": "パンを卵と牛乳の混合液に浸し、両面を中まで焼く。"
+    },
+    "915": {
+      "source": "FR:Carottes râpées",
+      "name": "キャロットラペ",
+      "ingredients": "にんじん、レモン、油、パセリ",
+      "preparation": "にんじんを洗ってすりおろし、レモン汁、油、パセリと和える。"
+    },
+    "916": {
+      "source": "ES:Papas arrugadas",
+      "name": "パパス・アルガダス",
+      "ingredients": "小さなじゃがいも、塩、水",
+      "preparation": "洗ったじゃがいもを塩水で柔らかくゆで、水気を切り、熱い鍋で短時間水分を飛ばす。"
+    },
+    "917": {
+      "source": "ES:Espinacas con garbanzos",
+      "name": "ほうれん草とひよこ豆の煮込み",
+      "ingredients": "ほうれん草、加熱済みひよこ豆、にんにく、パン、クミン",
+      "preparation": "にんにくとパンを炒め、クミンとつぶし、ほうれん草とひよこ豆を加えて十分に温める。"
+    },
+    "918": {
+      "source": "ES:Churros",
+      "name": "チュロス",
+      "ingredients": "小麦粉、水、塩、油、砂糖",
+      "preparation": "熱い塩水に小麦粉を混ぜ、短い棒状に絞り出して中まで揚げ、砂糖をまぶす。"
+    },
+    "919": {
+      "source": "PT:Pão de ló",
+      "name": "パオン・デ・ロー",
+      "ingredients": "卵、砂糖、小麦粉",
+      "preparation": "卵と砂糖をふんわりするまで泡立て、小麦粉をさっくり混ぜて中心が完全に固まるまで焼く。"
+    },
+    "920": {
+      "source": "PT:Salada de grão",
+      "name": "ひよこ豆のサラダ",
+      "ingredients": "加熱済みひよこ豆、玉ねぎ、パセリ、オリーブ油、酢",
+      "preparation": "冷ましたひよこ豆を細かく刻んだ玉ねぎ、パセリ、油、酢と和える。"
+    },
+    "921": {
+      "source": "GR:Fakes soupa",
+      "name": "ファケススープ",
+      "ingredients": "レンズ豆、玉ねぎ、にんじん、にんにく、トマト、ローリエ",
+      "preparation": "洗ったレンズ豆を野菜とローリエで柔らかく煮て、ローリエを取り除き味を調える。"
+    },
+    "922": {
+      "source": "GR:Kolokithokeftedes",
+      "name": "コロキソケフテデス",
+      "ingredients": "ズッキーニ、フェタチーズ、卵、小麦粉、ディル",
+      "preparation": "すりおろしたズッキーニの水気を絞り、フェタ、卵、小麦粉、ディルと混ぜ、丸く成形して中まで焼く。"
+    },
+    "923": {
+      "source": "TR:Sütlaç",
+      "name": "スュトラッチ",
+      "ingredients": "米、牛乳、砂糖、でんぷん",
+      "preparation": "米を柔らかく煮て牛乳と砂糖を加え、水溶きでんぷんでとろみをつけて冷やす。"
+    },
+    "924": {
+      "source": "TR:Mücver",
+      "name": "ミュジュヴェル",
+      "ingredients": "ズッキーニ、卵、小麦粉、ディル、青ねぎ",
+      "preparation": "すりおろしたズッキーニの水気を絞り、卵、小麦粉、ハーブと混ぜ、小さく成形して中まで焼く。"
+    },
+    "925": {
+      "source": "UA:Shulyky",
+      "name": "シュリキ",
+      "ingredients": "小麦粉、水、油、ケシの実、はちみつ",
+      "preparation": "薄い無発酵パンを焼き、細かく割って、粉砕したケシの実とはちみつの混合液に短時間浸す。"
+    },
+    "926": {
+      "source": "UA:Kulesh",
+      "name": "クレシュ",
+      "ingredients": "キビ、じゃがいも、玉ねぎ、にんじん、油",
+      "preparation": "洗ったキビと角切りじゃがいもを水で煮て、炒めた玉ねぎとにんじんを加え、柔らかく煮る。"
+    },
+    "927": {
+      "source": "MD:Mucenici moldovenești",
+      "name": "モルドバ風ムチェニチ",
+      "ingredients": "小麦粉、イースト、牛乳、砂糖、はちみつ、くるみ",
+      "preparation": "発酵した甘い生地を8の字に成形し、中まで焼いてはちみつを塗り、くるみを散らす。"
+    },
+    "928": {
+      "source": "GE:Gozinaki",
+      "name": "ゴジナキ",
+      "ingredients": "くるみ、はちみつ、砂糖",
+      "preparation": "刻んだくるみを炒り、濃く熱いはちみつシロップに混ぜ、オーブンシートに慎重に広げて冷ましてから切る。"
+    },
+    "929": {
+      "source": "AM:Anoush abour",
+      "name": "アヌシュアブール",
+      "ingredients": "小麦粒、干しあんず、レーズン、砂糖、ナッツ",
+      "preparation": "浸水した小麦を非常に柔らかく煮て、ドライフルーツと砂糖を加えて煮込み、ナッツを飾る。"
+    },
+    "930": {
+      "source": "JP:Goma-ae",
+      "name": "ほうれん草のごま和え",
+      "ingredients": "ほうれん草、ごま、しょうゆ、砂糖",
+      "preparation": "ほうれん草をさっとゆで、水気を切って絞り、すった炒りごま、しょうゆ、砂糖と和える。"
+    },
+    "931": {
+      "source": "JP:Dorayaki",
+      "name": "どら焼き",
+      "ingredients": "小麦粉、卵、砂糖、ベーキングパウダー、あんこ",
+      "preparation": "小さな甘いパンケーキを中まで焼き、用意したあんこを挟む。"
+    },
+    "932": {
+      "source": "JP:Korokke",
+      "name": "コロッケ",
+      "ingredients": "じゃがいも、玉ねぎ、小麦粉、卵、パン粉",
+      "preparation": "ゆでたじゃがいもを炒めた玉ねぎとつぶして成形し、小麦粉、卵、パン粉をつけて中まで揚げる。"
+    },
+    "933": {
+      "source": "IN:Dhokla",
+      "name": "ドクラ",
+      "ingredients": "ひよこ豆粉、水、ヨーグルト、膨張剤、マスタードシード",
+      "preparation": "生地に膨張剤を混ぜ、浅い皿で完全に固まるまで蒸し、油で炒めたマスタードシードをのせる。"
+    },
+    "934": {
+      "source": "IN:Rajma",
+      "name": "ラジマ",
+      "ingredients": "十分加熱した赤いんげん豆、玉ねぎ、トマト、しょうが、香辛料",
+      "preparation": "玉ねぎ、しょうが、トマト、香辛料を煮てソースを作り、十分加熱した豆を加えて煮込む。"
+    },
+    "935": {
+      "source": "IN:Carrot halwa",
+      "name": "にんじんのハルワ",
+      "ingredients": "にんじん、牛乳、ギー、砂糖、カルダモン",
+      "preparation": "すりおろしたにんじんを牛乳で柔らかく煮て、ギーと砂糖を加え、濃くなるまで加熱する。"
+    },
+    "936": {
+      "source": "CN:Congee with pumpkin",
+      "name": "かぼちゃ粥",
+      "ingredients": "米、かぼちゃ、水",
+      "preparation": "洗った米と角切りかぼちゃをたっぷりの水で非常に柔らかくなるまで煮る。"
+    },
+    "937": {
+      "source": "CN:Garlic bok choy",
+      "name": "チンゲンサイのにんにく炒め",
+      "ingredients": "チンゲンサイ、にんにく、油、しょうゆ",
+      "preparation": "葉を洗って分け、にんにくと茎を炒め、葉を加えて柔らかく加熱する。"
+    },
+    "938": {
+      "source": "CN:Steamed egg custard",
+      "name": "中華風茶碗蒸し",
+      "ingredients": "卵、水、塩、ごま油",
+      "preparation": "卵と水を混ぜてこし、弱火で完全に固まり中心が71°Cになるまで蒸す。"
+    },
+    "939": {
+      "source": "KR:Gamja jorim",
+      "name": "カムジャジョリム",
+      "ingredients": "じゃがいも、しょうゆ、砂糖、にんにく、ごま",
+      "preparation": "角切りじゃがいもをしょうゆ、砂糖、にんにくで柔らかくつやが出るまで煮る。"
+    },
+    "940": {
+      "source": "KR:Sigeumchi namul",
+      "name": "シグムチナムル",
+      "ingredients": "ほうれん草、にんにく、ごま油、しょうゆ",
+      "preparation": "洗ったほうれん草をさっとゆでて水気を絞り、にんにく、ごま油、しょうゆで味を付ける。"
+    },
+    "941": {
+      "source": "TH:Khanom chan",
+      "name": "カノムチャン",
+      "ingredients": "タピオカでんぷん、米粉、ココナッツミルク、砂糖、パンダン",
+      "preparation": "生地を混ぜて分け、一方にパンダンで香りを付け、薄い層を順番に十分火が通るまで蒸す。"
+    },
+    "942": {
+      "source": "TH:Khao niao sangkhaya",
+      "name": "カオニャオ・サンカヤー",
+      "ingredients": "もち米、ココナッツミルク、卵、パームシュガー",
+      "preparation": "浸水したもち米を柔らかく蒸す。別にココナッツ入り卵液を71°Cで完全に固まるまで蒸し、一緒に供する。"
+    },
+    "943": {
+      "source": "VN:Chè đậu xanh",
+      "name": "チェーダウサイン",
+      "ingredients": "割り緑豆、ココナッツミルク、砂糖、水",
+      "preparation": "浸水した緑豆を柔らかく煮て、ココナッツミルクと砂糖を加えクリーミーになるまで煮る。"
+    },
+    "944": {
+      "source": "VN:Bánh khoai lang",
+      "name": "バインコアイラン",
+      "ingredients": "さつまいも、小麦粉、水、砂糖、油",
+      "preparation": "細切りさつまいもに薄い衣をつけ、小分けして柔らかく中まで揚げる。"
+    },
+    "945": {
+      "source": "MX:Sopa de fideo",
+      "name": "ソパ・デ・フィデオ",
+      "ingredients": "細麺、トマト、玉ねぎ、にんにく、だし",
+      "preparation": "麺を油で炒め、ミキサーにかけたトマトとだしを加え、麺が柔らかくなるまで煮る。"
+    },
+    "946": {
+      "source": "MX:Molletes",
+      "name": "モジェテス",
+      "ingredients": "小さなパン、加熱済みリフライドビーンズ、チーズ、サルサ",
+      "preparation": "パンを半分に切って豆を塗り、チーズをのせ、熱く溶けるまで焼いてサルサを加える。"
+    },
+    "947": {
+      "source": "BR:Canjica",
+      "name": "カンジカ",
+      "ingredients": "白いアルカリ処理とうもろこし、牛乳、ココナッツミルク、砂糖、シナモン",
+      "preparation": "表示に従いとうもろこしを浸水させて柔らかく煮て、牛乳、ココナッツミルク、砂糖を加え煮込む。"
+    },
+    "948": {
+      "source": "BR:Bolo de fubá",
+      "name": "ボーロ・デ・フバー",
+      "ingredients": "とうもろこし粉、小麦粉、卵、牛乳、砂糖、ベーキングパウダー",
+      "preparation": "ケーキ生地を混ぜ、竹串を刺して生地がつかなくなるまで180°Cで焼く。"
+    },
+    "949": {
+      "source": "AR:Chimichurri",
+      "name": "チミチュリ",
+      "ingredients": "パセリ、にんにく、オレガノ、酢、油",
+      "preparation": "洗ったハーブとにんにくを刻み、酢と油を混ぜて冷蔵し、速やかに使う。"
+    },
+    "950": {
+      "source": "PE:Mazamorra morada",
+      "name": "マサモラ・モラーダ",
+      "ingredients": "紫とうもろこし、パイナップル、シナモン、砂糖、でんぷん",
+      "preparation": "紫とうもろこしを香辛料と煮てこし、刻んだパイナップルと砂糖を加え、でんぷんでとろみをつける。"
+    },
+    "951": {
+      "source": "US:Coleslaw",
+      "name": "コールスロー",
+      "ingredients": "キャベツ、にんじん、マヨネーズ、酢、砂糖",
+      "preparation": "洗った野菜を細切りにし、ドレッシングで和え、供するまで冷蔵する。"
+    },
+    "952": {
+      "source": "US:Pumpkin pie",
+      "name": "パンプキンパイ",
+      "ingredients": "パイ生地、かぼちゃピューレ、卵、牛乳、砂糖、香辛料",
+      "preparation": "生地にかぼちゃのカスタードを詰め、完全に固まり中心が71°Cになるまで焼く。"
+    },
+    "953": {
+      "source": "CA:BeaverTails-style pastry",
+      "name": "ビーバーテイル風揚げ菓子",
+      "ingredients": "小麦粉、イースト、牛乳、砂糖、油、シナモン",
+      "preparation": "発酵した生地を薄い楕円形に成形し、中まで揚げてシナモンシュガーを振る。"
+    },
+    "954": {
+      "source": "AU:Vanilla slice",
+      "name": "バニラスライス",
+      "ingredients": "折りパイ生地、牛乳、カスタードパウダー、砂糖、バニラ",
+      "preparation": "パイ生地をカリッと焼き、表示に従って濃いカスタードを作り、重ねて固まるまで冷蔵する。"
+    },
+    "955": {
+      "source": "NZ:Hokey pokey",
+      "name": "ホーキーポーキー",
+      "ingredients": "砂糖、ゴールデンシロップ、重曹",
+      "preparation": "砂糖とシロップをハードクラック段階まで煮詰め、火を止めて重曹を混ぜ、オーブンシートに慎重に流して冷ます。"
+    },
+    "956": {
+      "source": "PL:Sernik",
+      "name": "セルニク",
+      "ingredients": "フレッシュチーズ、卵、砂糖、バター、でんぷん",
+      "preparation": "チーズを卵と砂糖とミキサーにかけ、バターとでんぷんを加え、中心が71°Cになり固まるまで焼く。"
+    },
+    "957": {
+      "source": "DE:Ofenschlupfer",
+      "name": "オーフェンシュルプファー",
+      "ingredients": "パン、りんご、牛乳、卵、砂糖",
+      "preparation": "パンとりんごを重ね、卵と牛乳の混合液を注ぎ、中心が71°Cになるまで焼く。"
+    },
+    "958": {
+      "source": "GB:Rock cakes",
+      "name": "ロックケーキ",
+      "ingredients": "小麦粉、バター、ドライフルーツ、砂糖、卵、ベーキングパウダー",
+      "preparation": "小麦粉にバターをすり混ぜ、果物、砂糖、卵を加え、天板に不規則な形で小分けして中まで焼く。"
+    },
+    "959": {
+      "source": "IE:Brown bread",
+      "name": "全粒粉ブラウンブレッド",
+      "ingredients": "全粒小麦粉、バターミルク、重曹、塩",
+      "preparation": "材料を手早く混ぜてパンの形にし、200°Cで中まで焼く。"
+    },
+    "960": {
+      "source": "RO:Griș cu lapte",
+      "name": "グリシュ・ク・ラプテ",
+      "ingredients": "セモリナ粉、牛乳、砂糖、バニラ、ジャム",
+      "preparation": "熱い牛乳にセモリナ粉を混ぜ、濃くなるまで加熱し、甘く味付けしてジャムを添える。"
+    },
+    "961": {
+      "source": "HU:Mákos guba",
+      "name": "マーコシュグバ",
+      "ingredients": "小さなパン、牛乳、粉砕したケシの実、砂糖",
+      "preparation": "薄切りパンを温かい牛乳で柔らかくし、粉砕したケシの実と砂糖を混ぜ、熱くなるまで短時間焼く。"
+    },
+    "962": {
+      "source": "IT:Pasta alla puttanesca",
+      "name": "プッタネスカ",
+      "ingredients": "パスタ、トマト、オリーブ、ケッパー、にんにく、アンチョビ",
+      "preparation": "トマトをにんにく、オリーブ、ケッパー、アンチョビと煮て、ゆでたパスタと和える。"
+    },
+    "963": {
+      "source": "IT:Crostini ai funghi",
+      "name": "きのこのクロスティーニ",
+      "ingredients": "パン、栽培きのこ、にんにく、パセリ、油",
+      "preparation": "刻んだきのこをにんにくと柔らかく加熱し、パセリで味を付け、トーストしたパンにのせる。"
+    },
+    "964": {
+      "source": "FR:Financiers",
+      "name": "フィナンシェ",
+      "ingredients": "アーモンド粉、小麦粉、卵白、バター、砂糖",
+      "preparation": "粉類と砂糖に卵白と焦がしバターを混ぜ、小さな型で中まで焼く。"
+    },
+    "965": {
+      "source": "FR:Purée de carottes",
+      "name": "にんじんのピューレ",
+      "ingredients": "にんじん、バター、生クリーム、塩",
+      "preparation": "にんじんを柔らかくゆで、水気を切ってバターと温かいクリームとミキサーにかける。"
+    },
+    "966": {
+      "source": "ES:Ajo blanco",
+      "name": "アホブランコ",
+      "ingredients": "皮をむいたアーモンド、パン、にんにく、オリーブ油、酢、水",
+      "preparation": "アーモンド、水で戻したパン、にんにくを水、油、酢となめらかになるまでミキサーにかけて冷やす。"
+    },
+    "967": {
+      "source": "ES:Pimientos de Padrón",
+      "name": "パドロンピーマンの炒め物",
+      "ingredients": "パドロンピーマン、オリーブ油、粗塩",
+      "preparation": "ピーマンを洗って水気を拭き、表面に焼き目がつき柔らかくなるまで焼いて塩を振る。"
+    },
+    "968": {
+      "source": "PT:Sopa de pedra-style bean soup",
+      "name": "ソパ・デ・ペドラ風豆スープ",
+      "ingredients": "加熱済み赤いんげん豆、じゃがいも、にんじん、加熱済みソーセージ、玉ねぎ",
+      "preparation": "野菜を柔らかく煮て、煮豆とソーセージを加え十分に温め、味を調える。"
+    },
+    "969": {
+      "source": "GR:Fava Santorinis-style purée",
+      "name": "サントリーニ風ファヴァのピューレ",
+      "ingredients": "黄色の割りえんどう豆、玉ねぎ、オリーブ油、レモン",
+      "preparation": "割り豆を玉ねぎと非常に柔らかく煮てミキサーにかけ、レモンとオリーブ油を添える。"
+    },
+    "970": {
+      "source": "TR:Zeytinyağlı taze fasulye",
+      "name": "さやいんげんのオリーブ油煮",
+      "ingredients": "さやいんげん、トマト、玉ねぎ、オリーブ油",
+      "preparation": "玉ねぎを炒め、筋を除いたさやいんげんとトマトを加え、ふたをして完全に柔らかくなるまで煮る。"
+    },
+    "971": {
+      "source": "UA:Varenyky with potatoes",
+      "name": "じゃがいものヴァレーニキ",
+      "ingredients": "小麦粉、水、じゃがいも、玉ねぎ、油",
+      "preparation": "薄い円形生地にマッシュポテトと炒めた玉ねぎを包んで閉じ、生地に火が通るまでゆでる。"
+    },
+    "972": {
+      "source": "UA:Yabluchnyk",
+      "name": "ヤブルチニク",
+      "ingredients": "りんご、小麦粉、卵、砂糖、バター",
+      "preparation": "薄切りりんごを耐熱皿に並べ、ケーキ生地で覆い、180°Cで中まで焼く。"
+    },
+    "973": {
+      "source": "MD:Plăcintă with potatoes",
+      "name": "じゃがいものプラチンタ",
+      "ingredients": "小麦粉、水、油、じゃがいも、玉ねぎ",
+      "preparation": "伸ばした生地に加熱してつぶしたじゃがいもと炒めた玉ねぎを包み、折って中まで焼く。"
+    },
+    "974": {
+      "source": "GE:Lobiani",
+      "name": "ロビアニ",
+      "ingredients": "小麦粉、イースト、水、十分加熱した赤いんげん豆、玉ねぎ",
+      "preparation": "発酵した生地に加熱してつぶした豆と炒めた玉ねぎを包み、平らにして生地に火が通るまで焼く。"
+    },
+    "975": {
+      "source": "AM:Tahn",
+      "name": "タン",
+      "ingredients": "殺菌済みプレーンヨーグルト、冷たい飲用水、塩",
+      "preparation": "ヨーグルトと冷水、少量の塩をなめらかになるまで混ぜ、冷やして供する。"
+    },
+    "976": {
+      "source": "JP:Daigaku imo",
+      "name": "大学いも",
+      "ingredients": "さつまいも、油、砂糖、しょうゆ、ごま",
+      "preparation": "さつまいもを柔らかく黄金色になるまで加熱し、砂糖としょうゆのたれを絡めてごまを振る。"
+    },
+    "977": {
+      "source": "JP:Satsumaimo gohan",
+      "name": "さつまいもご飯",
+      "ingredients": "米、さつまいも、水、塩",
+      "preparation": "米を洗い、角切りさつまいもと水を加え、ふたをして両方が柔らかくなるまで炊く。"
+    },
+    "978": {
+      "source": "IN:Khichdi with mung dal",
+      "name": "緑豆のキチュリ",
+      "ingredients": "米、割り緑豆、ターメリック、クミン、ギー",
+      "preparation": "米と豆を洗い、ターメリックと非常に柔らかくなるまで煮て、ギーで炒めたクミンを加える。"
+    },
+    "979": {
+      "source": "IN:Kanda bhaji",
+      "name": "カンダバジ",
+      "ingredients": "玉ねぎ、ひよこ豆粉、唐辛子、クミン、油",
+      "preparation": "薄切り玉ねぎに粉と香辛料を混ぜ、少量の水を加え、小分けして中まで揚げる。"
+    },
+    "980": {
+      "source": "CN:Tangyuan with sesame",
+      "name": "ごま入り湯圓",
+      "ingredients": "もち米粉、水、粉砕したごま、砂糖",
+      "preparation": "甘いごまの具を米粉生地で丸く包み、生地と中身が熱く十分火が通るまで煮る。"
+    },
+    "981": {
+      "source": "CN:Snow peas with garlic",
+      "name": "絹さやのにんにく炒め",
+      "ingredients": "絹さや、にんにく、油、塩",
+      "preparation": "食用のさやを洗って筋を取り、にんにくと歯ごたえを残して炒め、味を調える。"
+    },
+    "982": {
+      "source": "KR:Dubu jorim",
+      "name": "トゥブジョリム",
+      "ingredients": "木綿豆腐、しょうゆ、にんにく、青ねぎ、唐辛子",
+      "preparation": "薄切り豆腐を焼き、しょうゆ、にんにく、唐辛子、水を加え、熱くつやが出るまで煮る。"
+    },
+    "983": {
+      "source": "KR:Hobakjuk",
+      "name": "ホバクジュク",
+      "ingredients": "かぼちゃ、もち米粉、水、塩",
+      "preparation": "かぼちゃを柔らかくゆでてミキサーにかけ、水溶き米粉を混ぜ、粉に十分火が通るまで煮る。"
+    },
+    "984": {
+      "source": "TH:Pad pak bung",
+      "name": "パックブン炒め",
+      "ingredients": "栽培空心菜、にんにく、唐辛子、しょうゆ、油",
+      "preparation": "栽培した葉野菜をよく洗ってさっとゆで、にんにく、唐辛子、しょうゆと炒めて火を通す。"
+    },
+    "985": {
+      "source": "VN:Chè bắp",
+      "name": "チェーバップ",
+      "ingredients": "スイートコーン、水、砂糖、タピオカでんぷん、ココナッツミルク",
+      "preparation": "とうもろこしを柔らかく煮て甘く味を付け、水溶きでんぷんでとろみをつけ、温めたココナッツミルクを添える。"
+    },
+    "986": {
+      "source": "MX:Arroz rojo",
+      "name": "アロスロホ",
+      "ingredients": "米、トマト、玉ねぎ、にんにく、だし",
+      "preparation": "米を油で短時間炒め、ミキサーにかけたトマト、玉ねぎ、だしを加え、ふたをして柔らかく炊く。"
+    },
+    "987": {
+      "source": "BR:Cocada",
+      "name": "コカーダ",
+      "ingredients": "すりおろしたココナッツ、砂糖、水",
+      "preparation": "ココナッツを砂糖と水で濃くなるまで煮て、オーブンシートに少量ずつ落として冷ます。"
+    },
+    "988": {
+      "source": "AR:Tortilla de papas argentina",
+      "name": "アルゼンチン風じゃがいものオムレツ",
+      "ingredients": "じゃがいも、卵、玉ねぎ、油",
+      "preparation": "薄切りじゃがいもと玉ねぎを加熱し、溶き卵と混ぜ、両面を完全に固まるまで焼く。"
+    },
+    "989": {
+      "source": "PE:Quinua atamalada",
+      "name": "キヌアのアタマラーダ",
+      "ingredients": "キヌア、玉ねぎ、にんにく、黄唐辛子ペースト、チーズ",
+      "preparation": "キヌアを洗い、炒めた香味野菜と水で柔らかく煮て、チーズを混ぜる。"
+    },
+    "990": {
+      "source": "US:Peach cobbler",
+      "name": "ピーチコブラー",
+      "ingredients": "桃、小麦粉、バター、牛乳、砂糖、ベーキングパウダー",
+      "preparation": "薄切り桃を耐熱皿に入れ、生地をのせ、果物が柔らかく表面の生地に火が通るまで焼く。"
+    },
+    "991": {
+      "source": "US:Boston baked beans",
+      "name": "ボストン風ベイクドビーンズ",
+      "ingredients": "十分加熱した白いんげん豆、玉ねぎ、糖蜜、マスタード",
+      "preparation": "煮豆を玉ねぎ、糖蜜、マスタード、水と合わせ、ふたをして熱く味がなじむまで焼く。"
+    },
+    "992": {
+      "source": "CA:Maple walnut fudge",
+      "name": "メープルくるみファッジ",
+      "ingredients": "メープルシロップ、生クリーム、バター、くるみ",
+      "preparation": "シロップとクリームをソフトボール段階まで加熱し、少し冷ましてバターと混ぜ、くるみを加えて固める。"
+    },
+    "993": {
+      "source": "AU:Pumpkin scones",
+      "name": "かぼちゃスコーン",
+      "ingredients": "かぼちゃピューレ、小麦粉、バター、ベーキングパウダー、牛乳",
+      "preparation": "小麦粉と膨張剤にバターを混ぜ、かぼちゃと牛乳を加えて生地を作り、丸く抜いて中まで焼く。"
+    },
+    "994": {
+      "source": "NZ:Ginger crunch",
+      "name": "ジンジャークランチ",
+      "ingredients": "小麦粉、バター、砂糖、粉末しょうが、ゴールデンシロップ",
+      "preparation": "しょうが入りショートブレッドの土台を焼き、温かいバターとシロップのしょうが入りアイシングをかけ、冷まして切る。"
+    },
+    "995": {
+      "source": "PL:Kompot z suszu",
+      "name": "ドライフルーツのコンポート",
+      "ingredients": "干しりんご、干し梨、プルーン、シナモン、水",
+      "preparation": "ドライフルーツを洗い、シナモンと柔らかく煮て、ふたをして味をなじませてから供する。"
+    },
+    "996": {
+      "source": "DE:Quarkkeulchen",
+      "name": "クヴァルクコイルヒェン",
+      "ingredients": "加熱済みじゃがいも、クヴァルクチーズ、卵、小麦粉、砂糖",
+      "preparation": "じゃがいもをつぶし、クヴァルク、卵、小麦粉と混ぜ、丸く成形して中まで焼く。"
+    },
+    "997": {
+      "source": "GB:Flapjacks",
+      "name": "フラップジャック",
+      "ingredients": "オートミール、バター、ゴールデンシロップ、黒砂糖",
+      "preparation": "バターをシロップと砂糖と溶かし、オートミールを混ぜ、型に押し固めて黄金色になるまで焼く。"
+    },
+    "998": {
+      "source": "IE:Coddle",
+      "name": "コドル",
+      "ingredients": "じゃがいも、玉ねぎ、豚肉ソーセージ、だし",
+      "preparation": "じゃがいも、玉ねぎ、ソーセージを重ね、だしを加え、じゃがいもが柔らかくなりソーセージが71°Cになるまで煮る。"
+    },
+    "999": {
+      "source": "RO:Mâncare de mazăre",
+      "name": "えんどう豆の煮込み",
+      "ingredients": "グリーンピース、にんじん、玉ねぎ、トマト、ディル",
+      "preparation": "玉ねぎとにんじんを炒め、えんどう豆、トマト、水を加えて柔らかく煮込み、ディルを加える。"
     }
   }
 };
