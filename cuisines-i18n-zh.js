@@ -1,4 +1,4 @@
-/* Simplified Chinese translation: 800/1000; not yet enabled in the UI. */
+/* Simplified Chinese translation: 900/1000; not yet enabled in the UI. */
 window.SUNLIGHT_CUISINES_ZH={
   "labels": [
     "世界各地的美食",
@@ -4812,6 +4812,606 @@ window.SUNLIGHT_CUISINES_ZH={
       "name": "拉脱维亚蔓越莓打发甜粥",
       "ingredients": "蔓越莓、粗粒小麦粉、水、糖",
       "preparation": "将蔓越莓加水煮熟，按喜好过滤，加入粗麦粉煮熟，冷却后打发。"
+    },
+    "800": {
+      "source": "LT:Kepta duona",
+      "name": "立陶宛蒜香炸黑麦面包",
+      "ingredients": "黑麦面包、油、大蒜、盐",
+      "preparation": "将面包切条，炸至酥脆，用大蒜擦拭表面，少量调味。"
+    },
+    "801": {
+      "source": "GB:Pease pudding",
+      "name": "英式豌豆泥",
+      "ingredients": "黄色裂瓣豌豆、洋葱、黄油、盐",
+      "preparation": "将洗净的豌豆与洋葱炖至非常软烂，沥去多余水分，与黄油一起压成泥。"
+    },
+    "802": {
+      "source": "IE:Barmbrack",
+      "name": "爱尔兰巴姆布拉克葡萄干面包",
+      "ingredients": "面粉、葡萄干、茶、糖、鸡蛋、泡打粉",
+      "preparation": "将葡萄干浸泡在茶中，与面粉、鸡蛋及膨松剂混合，以170°C烤至完全熟透。"
+    },
+    "803": {
+      "source": "ID:Perkedel kentang",
+      "name": "印尼土豆煎饼",
+      "ingredients": "土豆、红葱头、大蒜、鸡蛋、油",
+      "preparation": "将熟土豆与炸香的红葱头和大蒜压成泥，做成圆饼，蘸蛋液煎至熟透。"
+    },
+    "804": {
+      "source": "PH:Ginataang kalabasa",
+      "name": "菲律宾椰奶南瓜炖菜",
+      "ingredients": "南瓜、椰奶、大蒜、洋葱、四季豆",
+      "preparation": "炒香配料，加入南瓜和椰奶，与四季豆一起炖至所有蔬菜软熟。"
+    },
+    "805": {
+      "source": "MY:Kuih ketayap",
+      "name": "马来西亚斑斓椰蓉卷",
+      "ingredients": "面粉、鸡蛋、椰奶、斑斓叶、椰蓉、棕榈糖",
+      "preparation": "煎熟斑斓薄饼，将椰蓉与糖炖煮，包入薄饼并卷起。"
+    },
+    "806": {
+      "source": "SG:Tau suan",
+      "name": "新加坡豆爽",
+      "ingredients": "裂瓣绿豆、水、糖、淀粉、斑斓叶",
+      "preparation": "将浸泡过的绿豆煮软，加入斑斓糖浆，用水淀粉勾浓。"
+    },
+    "807": {
+      "source": "PK:Aloo palak",
+      "name": "巴基斯坦菠菜土豆咖喱",
+      "ingredients": "土豆、菠菜、洋葱、大蒜、孜然、姜黄",
+      "preparation": "炒香洋葱和香料，加入土豆及水炖至软熟，拌入菠菜煮熟。"
+    },
+    "808": {
+      "source": "BD:Begun bhaja",
+      "name": "孟加拉姜黄煎茄子",
+      "ingredients": "茄子、姜黄、盐、油",
+      "preparation": "将茄子切片，用姜黄和盐调味，两面煎至软熟。"
+    },
+    "809": {
+      "source": "LK:Seeni sambol",
+      "name": "斯里兰卡甜辣洋葱酱",
+      "ingredients": "洋葱、辣椒、罗望子、糖、油",
+      "preparation": "将洋葱片与辣椒和油慢煮，加入罗望子及糖，收汁至焦糖化。"
+    },
+    "810": {
+      "source": "NP:Aloo achar",
+      "name": "尼泊尔芝麻土豆沙拉",
+      "ingredients": "熟土豆、芝麻、柠檬、辣椒、姜黄",
+      "preparation": "将熟土豆丁与烤香磨碎的芝麻、柠檬及油炒香的香料拌匀。"
+    },
+    "811": {
+      "source": "IR:Shirazi salad",
+      "name": "伊朗设拉子沙拉",
+      "ingredients": "黄瓜、番茄、洋葱、干薄荷、柠檬",
+      "preparation": "将洗净蔬菜切成细丁，与柠檬汁、干薄荷及盐拌匀。"
+    },
+    "812": {
+      "source": "IQ:Timman bagilla",
+      "name": "伊拉克莳萝蚕豆饭",
+      "ingredients": "大米、蚕豆、莳萝、油、盐",
+      "preparation": "将蚕豆煮软，与大米及莳萝混合，蒸至米饭完全熟透。"
+    },
+    "813": {
+      "source": "JO:Rummaniyeh-style lentils",
+      "name": "黎凡特风味石榴扁豆炖菜",
+      "ingredients": "扁豆、茄子、大蒜、浓缩石榴糖浆、孜然",
+      "preparation": "将扁豆和茄子丁煮软，用大蒜、孜然及石榴糖浆调味。这是黎凡特风味版本。"
+    },
+    "814": {
+      "source": "TN:Slata tounsia",
+      "name": "突尼斯蔬菜沙拉",
+      "ingredients": "黄瓜、番茄、洋葱、薄荷、柠檬、橄榄油",
+      "preparation": "将洗净蔬菜切丁，与薄荷、柠檬及油拌匀，现做现吃。"
+    },
+    "815": {
+      "source": "GH:Oto",
+      "name": "加纳山药泥配鸡蛋",
+      "ingredients": "山药、棕榈油、洋葱、水煮蛋",
+      "preparation": "将食用山药去皮煮软，与熟洋葱及油压成泥，搭配全熟水煮蛋。"
+    },
+    "816": {
+      "source": "SN:Ngalakh",
+      "name": "塞内加尔猴面包树果粉小米甜点",
+      "ingredients": "小米库斯库斯、花生酱、猴面包树果粉、糖、水",
+      "preparation": "将小米库斯库斯蒸熟并冷却，与花生酱、食用级猴面包树果粉及水混合，冷藏。"
+    },
+    "817": {
+      "source": "TZ:Mchicha",
+      "name": "坦桑尼亚椰奶苋菜",
+      "ingredients": "栽培苋菜叶、洋葱、番茄、椰奶",
+      "preparation": "洗净可食用叶片，炒香洋葱及番茄，加入绿叶菜和椰奶煮至软熟。"
+    },
+    "818": {
+      "source": "UG:Kabalagala",
+      "name": "乌干达香蕉木薯饼",
+      "ingredients": "熟香蕉、市售加工木薯粉、油",
+      "preparation": "将香蕉与食用级木薯粉压成泥，做成小圆饼，炸至完全熟透。"
+    },
+    "819": {
+      "source": "CO:Hogao",
+      "name": "哥伦比亚奥高番茄酱",
+      "ingredients": "番茄、葱、大蒜、孜然、油",
+      "preparation": "炒香葱和大蒜，加入番茄丁及孜然，炖至浓稠。"
+    },
+    "820": {
+      "source": "CL:Ensalada chilena",
+      "name": "智利番茄洋葱沙拉",
+      "ingredients": "番茄、洋葱、香菜、油、盐",
+      "preparation": "将洗净的番茄及洋葱切片，冲洗洋葱使味道柔和，与香菜及油拌匀。"
+    },
+    "821": {
+      "source": "EC:Mote pillo",
+      "name": "厄瓜多尔玉米炒蛋",
+      "ingredients": "煮熟的碱处理玉米粒、鸡蛋、葱、牛奶、胭脂树籽油",
+      "preparation": "用胭脂树籽油炒香葱，加入熟玉米粒及与牛奶打匀的蛋液，搅拌至鸡蛋凝固。"
+    },
+    "822": {
+      "source": "CU:Yuca con mojo",
+      "name": "古巴蒜香木薯",
+      "ingredients": "市售处理好的冷冻甜木薯、大蒜、青柠、油",
+      "preparation": "按包装说明将处理好的木薯煮软，倒掉煮水并去掉纤维芯，用大蒜、青柠及油调味。"
+    },
+    "823": {
+      "source": "JM:Coconut drops",
+      "name": "牙买加姜味椰糖块",
+      "ingredients": "椰肉丁、红糖、生姜、水",
+      "preparation": "将椰肉、糖、生姜及水炖至糖浆浓稠，舀在烘焙纸上冷却。"
+    },
+    "824": {
+      "source": "DO:Arepitas de maíz",
+      "name": "多米尼加玉米炸饼",
+      "ingredients": "玉米粗粉、鸡蛋、牛奶、茴芹、糖、油",
+      "preparation": "调成浓稠面糊，分成小份炸至金黄且完全熟透。"
+    },
+    "825": {
+      "source": "CR:Enyucados",
+      "name": "哥斯达黎加木薯奶酪球",
+      "ingredients": "市售处理并煮熟的甜木薯、奶酪、油",
+      "preparation": "将完全熟透的木薯压泥，包住奶酪整形，炸至金黄且内部热透。"
+    },
+    "826": {
+      "source": "BO:Api morado",
+      "name": "玻利维亚紫玉米热饮",
+      "ingredients": "紫玉米粉、水、肉桂、丁香、糖",
+      "preparation": "将玉米粉搅入水中，与香料及糖炖至浓稠且粉料完全熟透。"
+    },
+    "827": {
+      "source": "PY:Kivevé",
+      "name": "巴拉圭南瓜玉米糊",
+      "ingredients": "南瓜、玉米粗粉、牛奶、奶酪、糖",
+      "preparation": "将南瓜煮熟压泥，逐渐加入牛奶及玉米粗粉，搅拌至熟透，最后加入奶酪。"
+    },
+    "828": {
+      "source": "IT:Caponata",
+      "name": "西西里卡波纳塔炖茄子",
+      "ingredients": "茄子、芹菜、番茄、橄榄、刺山柑、醋",
+      "preparation": "炒香茄子及芹菜，加入番茄、橄榄及刺山柑炖煮，用醋调味。"
+    },
+    "829": {
+      "source": "IT:Polenta",
+      "name": "意大利波伦塔玉米糊",
+      "ingredients": "玉米粗粉、水、盐、黄油",
+      "preparation": "将玉米粗粉搅入沸盐水，边搅拌边炖至完全熟透，加入黄油。"
+    },
+    "830": {
+      "source": "IT:Ribollita",
+      "name": "托斯卡纳面包豆汤",
+      "ingredients": "煮熟的白豆、羽衣甘蓝、胡萝卜、番茄、隔夜面包",
+      "preparation": "将蔬菜及豆类炖至软熟，加入面包再加热至浓稠。"
+    },
+    "831": {
+      "source": "FR:Aligot",
+      "name": "法式拉丝奶酪土豆泥",
+      "ingredients": "土豆、奶酪、奶油、大蒜",
+      "preparation": "将熟土豆与温奶油及大蒜压泥，搅入擦碎的易融奶酪至顺滑拉丝。"
+    },
+    "832": {
+      "source": "FR:Gougères",
+      "name": "法式奶酪泡芙",
+      "ingredients": "面粉、黄油、水、鸡蛋、奶酪",
+      "preparation": "将水和黄油煮沸，搅入面粉，稍微冷却后打入鸡蛋及奶酪，分成小份以190°C烤熟。"
+    },
+    "833": {
+      "source": "ES:Salmorejo",
+      "name": "西班牙萨尔莫雷霍冷汤",
+      "ingredients": "番茄、面包、大蒜、橄榄油、水煮蛋",
+      "preparation": "将洗净番茄与面包、大蒜及油搅打至顺滑，冷藏后搭配全熟水煮蛋。"
+    },
+    "834": {
+      "source": "ES:Escalivada",
+      "name": "加泰罗尼亚烤蔬菜",
+      "ingredients": "茄子、红甜椒、洋葱、橄榄油",
+      "preparation": "将蔬菜烤软，甜椒及茄子去皮切条，淋橄榄油。"
+    },
+    "835": {
+      "source": "PT:Bolo de arroz",
+      "name": "葡萄牙米粉小蛋糕",
+      "ingredients": "米粉、小麦粉、黄油、鸡蛋、糖、牛奶",
+      "preparation": "将黄油与糖打匀，加入鸡蛋、两种粉及牛奶，倒入松饼模具以180°C烤熟。"
+    },
+    "836": {
+      "source": "GR:Prasorizo",
+      "name": "希腊韭葱饭",
+      "ingredients": "韭葱、大米、橄榄油、柠檬、莳萝",
+      "preparation": "炒香韭葱片，加入大米及水炖至软熟，最后加入柠檬和莳萝。"
+    },
+    "837": {
+      "source": "TR:Mercimek köftesi",
+      "name": "土耳其红扁豆丸",
+      "ingredients": "红扁豆、细布尔古麦、洋葱、番茄膏、欧芹",
+      "preparation": "将扁豆煮软，搅入布尔古麦使其充分吸水，与熟洋葱及香草混合后分份整形。"
+    },
+    "838": {
+      "source": "UA:Hrechanyky",
+      "name": "乌克兰荞麦肉饼",
+      "ingredients": "熟荞麦、牛肉末、洋葱、鸡蛋",
+      "preparation": "将冷却的荞麦与牛肉末、洋葱及鸡蛋混合，做成圆饼，烹煮至中心达到71°C。"
+    },
+    "839": {
+      "source": "UA:Lazy varenyky",
+      "name": "乌克兰懒人奶酪团子",
+      "ingredients": "新鲜奶酪、面粉、鸡蛋、盐",
+      "preparation": "将奶酪、鸡蛋及面粉混合成柔软面团，切成小块煮至完全熟透。"
+    },
+    "840": {
+      "source": "MD:Plăcintă with cabbage",
+      "name": "摩尔多瓦卷心菜夹饼",
+      "ingredients": "面粉、水、油、卷心菜、洋葱",
+      "preparation": "将切丝卷心菜与洋葱煮熟并冷却，包入薄面皮，两面煎至面团熟透。"
+    },
+    "841": {
+      "source": "GE:Mchadi",
+      "name": "格鲁吉亚姆恰迪玉米饼",
+      "ingredients": "玉米粗粉、水、盐、油",
+      "preparation": "将玉米粗粉与温水混合，做成扁饼，炸或烤至完全熟透。"
+    },
+    "842": {
+      "source": "AM:Topik",
+      "name": "亚美尼亚托皮克鹰嘴豆包",
+      "ingredients": "煮熟的鹰嘴豆、土豆、芝麻酱、洋葱、葡萄干",
+      "preparation": "将鹰嘴豆和熟土豆压泥，包入焦糖化洋葱、芝麻酱及葡萄干，冷藏。"
+    },
+    "843": {
+      "source": "JP:Yaki onigiri",
+      "name": "日式烤饭团",
+      "ingredients": "新鲜煮熟的米饭、酱油、油",
+      "preparation": "将温热米饭整成三角形，两面烤香，刷酱油后略烤。"
+    },
+    "844": {
+      "source": "JP:Kabocha no nimono",
+      "name": "日式炖南瓜",
+      "ingredients": "日本南瓜、日式高汤、酱油、味醂",
+      "preparation": "将南瓜块放入调味高汤炖至软熟而不散碎。"
+    },
+    "845": {
+      "source": "IN:Vegetable upma",
+      "name": "印度蔬菜乌普玛",
+      "ingredients": "粗粒小麦粉、洋葱、胡萝卜、豌豆、芥末籽",
+      "preparation": "烤香粗麦粉，炒香蔬菜和香料，加入水和粗麦粉，搅拌至熟透浓稠。"
+    },
+    "846": {
+      "source": "IN:Aloo jeera",
+      "name": "印度孜然土豆",
+      "ingredients": "土豆、孜然、姜黄、油、香菜",
+      "preparation": "将土豆煮熟切丁，与孜然及姜黄炒至金黄，加入香菜。"
+    },
+    "847": {
+      "source": "CN:Dry-fried green beans",
+      "name": "干煸四季豆",
+      "ingredients": "四季豆、大蒜、生姜、辣椒、油",
+      "preparation": "将去筋四季豆煮至完全软熟，沥水后与大蒜、生姜及辣椒翻炒。"
+    },
+    "848": {
+      "source": "KR:Kongnamul muchim",
+      "name": "韩式凉拌黄豆芽",
+      "ingredients": "黄豆芽、大蒜、芝麻油、葱、盐",
+      "preparation": "将豆芽彻底煮熟，沥水后加入大蒜、油及葱调味。"
+    },
+    "849": {
+      "source": "TH:Khao tom",
+      "name": "泰式米汤",
+      "ingredients": "大米、高汤、生姜、大蒜、葱",
+      "preparation": "将大米与生姜放入高汤炖至软熟，撒上熟大蒜及葱花。"
+    },
+    "850": {
+      "source": "VN:Bánh chuối nướng",
+      "name": "越南椰奶香蕉烤糕",
+      "ingredients": "香蕉、面包、椰奶、糖",
+      "preparation": "将面包浸入椰奶，与香蕉片分层摆放，以175°C烤至定型金黄。"
+    },
+    "851": {
+      "source": "MX:Esquites",
+      "name": "墨西哥街头玉米杯",
+      "ingredients": "玉米粒、青柠、辣椒、奶酪、蛋黄酱",
+      "preparation": "将玉米煮软沥水，食用前与青柠、辣椒、奶酪及蛋黄酱拌匀。"
+    },
+    "852": {
+      "source": "BR:Romeu e Julieta",
+      "name": "巴西罗密欧与朱丽叶甜点",
+      "ingredients": "番石榴果膏、巴氏杀菌新鲜奶酪",
+      "preparation": "将果膏和奶酪切片，取等份搭配，冷食。"
+    },
+    "853": {
+      "source": "AR:Fainá",
+      "name": "阿根廷鹰嘴豆粉烤饼",
+      "ingredients": "鹰嘴豆粉、水、橄榄油、盐",
+      "preparation": "将豆粉与水和油搅匀，静置后倒入预热涂油的烤盘，烤至完全定型。"
+    },
+    "854": {
+      "source": "PE:Choclo con queso",
+      "name": "秘鲁玉米配奶酪",
+      "ingredients": "大粒玉米、新鲜奶酪",
+      "preparation": "将玉米煮软，趁热搭配巴氏杀菌新鲜奶酪。"
+    },
+    "855": {
+      "source": "US:Buttermilk biscuits",
+      "name": "美式酪乳司康",
+      "ingredients": "面粉、酪乳、黄油、泡打粉",
+      "preparation": "将冷黄油搓入面粉及膨松剂，加入酪乳，切成圆形，以220°C烤熟。"
+    },
+    "856": {
+      "source": "CA:Pouding chômeur",
+      "name": "加拿大枫糖浆布丁蛋糕",
+      "ingredients": "面粉、牛奶、黄油、泡打粉、枫糖浆",
+      "preparation": "准备蛋糕面糊，在周围倒入温热枫糖浆酱汁，以180°C烤至蛋糕完全熟透。"
+    },
+    "857": {
+      "source": "AU:Fairy bread",
+      "name": "澳大利亚彩糖面包",
+      "ingredients": "白面包、黄油、彩色糖粒",
+      "preparation": "在面包上涂黄油，撒满彩色糖粒，切成三角形。"
+    },
+    "858": {
+      "source": "NZ:Lolly cake",
+      "name": "新西兰糖果饼干卷",
+      "ingredients": "麦芽饼干、黄油、炼乳、软糖、椰蓉",
+      "preparation": "将饼干碎与融化黄油及炼乳混合，拌入软糖，整形裹椰蓉，冷藏至结实。"
+    },
+    "859": {
+      "source": "PL:Kluski śląskie",
+      "name": "波兰西里西亚土豆团子",
+      "ingredients": "土豆、土豆淀粉、盐",
+      "preparation": "将熟土豆泥与淀粉混合，做成带凹窝的小球，煮熟。"
+    },
+    "860": {
+      "source": "PL:Zupa ogórkowa",
+      "name": "波兰酸黄瓜汤",
+      "ingredients": "腌黄瓜、土豆、胡萝卜、高汤、酸奶油",
+      "preparation": "将土豆丁及胡萝卜丁放入高汤煮熟，加入擦丝腌黄瓜炖煮，最后加入酸奶油。"
+    },
+    "861": {
+      "source": "RO:Dovlecei pane",
+      "name": "罗马尼亚炸西葫芦",
+      "ingredients": "西葫芦、面粉、鸡蛋、面包屑、油",
+      "preparation": "将西葫芦片依次裹上面粉、蛋液及面包屑，炸至软熟金黄。"
+    },
+    "862": {
+      "source": "RO:Ciorbă de fasole",
+      "name": "罗马尼亚白豆酸汤",
+      "ingredients": "煮熟的白豆、洋葱、胡萝卜、芹菜、番茄",
+      "preparation": "将蔬菜加水炖至软熟，加入熟豆及番茄，彻底加热。"
+    },
+    "863": {
+      "source": "DE:Bratkartoffeln",
+      "name": "德国煎土豆",
+      "ingredients": "熟土豆、洋葱、油、盐",
+      "preparation": "将冷却土豆切片，与洋葱一起煎至酥脆且内部热透。"
+    },
+    "864": {
+      "source": "DE:Grießbrei",
+      "name": "德国牛奶粗麦粥",
+      "ingredients": "牛奶、粗粒小麦粉、糖、香草",
+      "preparation": "将粗麦粉搅入热牛奶，炖至浓稠，加入糖和香草。"
+    },
+    "865": {
+      "source": "AT:Topfenknödel",
+      "name": "奥地利奶酪团子",
+      "ingredients": "新鲜奶酪、鸡蛋、粗粒小麦粉、黄油、面包屑",
+      "preparation": "将奶酪与鸡蛋及粗麦粉混合，冷藏静置，做成团子炖煮至完全熟透，裹上烤香的面包屑。"
+    },
+    "866": {
+      "source": "CZ:Květákové placičky",
+      "name": "捷克花椰菜饼",
+      "ingredients": "花椰菜、鸡蛋、面粉、面包屑、油",
+      "preparation": "将花椰菜煮熟压泥，与鸡蛋及面粉混合，做成圆饼煎熟。"
+    },
+    "867": {
+      "source": "SK:Demikát",
+      "name": "斯洛伐克布林扎奶酪汤",
+      "ingredients": "布林扎奶酪、土豆、洋葱、水、红椒粉",
+      "preparation": "将土豆及洋葱煮软，稍微压泥，搅入奶酪和红椒粉，小火加热。"
+    },
+    "868": {
+      "source": "HU:Káposztás tészta",
+      "name": "匈牙利卷心菜意面",
+      "ingredients": "意大利面、卷心菜、油、盐、黑胡椒",
+      "preparation": "将切丝卷心菜慢炒至金黄软熟，与煮熟的意大利面及胡椒拌匀。"
+    },
+    "869": {
+      "source": "BG:Sirene po shopski",
+      "name": "保加利亚肖普斯基烤奶酪",
+      "ingredients": "盐水奶酪、番茄、鸡蛋、黄油、红椒粉",
+      "preparation": "将奶酪及番茄放入小烤盘烘烤，加入鸡蛋继续烤至蛋液完全凝固。"
+    },
+    "870": {
+      "source": "RS:Popara",
+      "name": "塞尔维亚波帕拉面包糊",
+      "ingredients": "隔夜面包、水、黄油、奶酪",
+      "preparation": "将面包块加水炖至软熟，拌入黄油及碎奶酪。"
+    },
+    "871": {
+      "source": "AZ:Badambura",
+      "name": "阿塞拜疆杏仁甜酥饼",
+      "ingredients": "面粉、黄油、牛奶、杏仁、糖、小豆蔻",
+      "preparation": "将薄面皮与黄油分层叠放，分份包入磨碎的杏仁及糖，烤熟。"
+    },
+    "872": {
+      "source": "UZ:Tuxum barak",
+      "name": "乌兹别克鸡蛋馅饺子",
+      "ingredients": "面粉、水、鸡蛋、牛奶、油",
+      "preparation": "制作薄面皮口袋，填入与牛奶打匀的蛋液，封口后炖煮至面皮及馅料完全熟透。"
+    },
+    "873": {
+      "source": "KZ:Irimshik",
+      "name": "哈萨克伊里姆希克凝乳",
+      "ingredients": "巴氏杀菌牛奶、发酵乳",
+      "preparation": "加热牛奶并加入发酵乳使凝乳分离，用干净布过滤，及时冷却并冷藏。"
+    },
+    "874": {
+      "source": "KG:Kattama",
+      "name": "吉尔吉斯洋葱千层饼",
+      "ingredients": "面粉、水、油、洋葱、盐",
+      "preparation": "在薄面皮上抹油并撒细洋葱，卷起盘成圆形，压扁后煎至完全熟透。"
+    },
+    "875": {
+      "source": "TJ:Non",
+      "name": "塔吉克馕饼",
+      "ingredients": "面粉、水、酵母、盐",
+      "preparation": "揉好酵母面团并发酵，做成圆形扁饼，在中心扎孔，以220°C烤熟。"
+    },
+    "876": {
+      "source": "MN:Bantan",
+      "name": "蒙古班坦肉末面疙瘩汤",
+      "ingredients": "牛肉末、面粉、洋葱、水、盐",
+      "preparation": "将牛肉末及洋葱加水炖至牛肉达到71°C，面粉加少量水搓成碎粒，放入汤中煮熟。"
+    },
+    "877": {
+      "source": "IR:Kashk-e bademjan",
+      "name": "伊朗卡什克茄子泥",
+      "ingredients": "茄子、洋葱、大蒜、薄荷、巴氏杀菌卡什克乳酱",
+      "preparation": "将茄子烤熟，与炸香的洋葱及大蒜压泥，按包装说明加入乳酱，撒薄荷。"
+    },
+    "878": {
+      "source": "IR:Shole zard",
+      "name": "伊朗藏红花米布丁",
+      "ingredients": "大米、藏红花、糖、玫瑰水、杏仁",
+      "preparation": "将米加足量水煮至非常软烂，加入藏红花及糖炖至浓稠，最后加入玫瑰水。"
+    },
+    "879": {
+      "source": "AF:Sabzi chalaw",
+      "name": "阿富汗菠菜米饭",
+      "ingredients": "大米、菠菜、洋葱、大蒜、莳萝",
+      "preparation": "另煮米饭，炒香洋葱和大蒜，加入菠菜及莳萝炖至软熟，搭配食用。"
+    },
+    "880": {
+      "source": "PK:Sooji halwa",
+      "name": "巴基斯坦粗麦哈瓦",
+      "ingredients": "粗粒小麦粉、酥油、糖、水、小豆蔻",
+      "preparation": "用酥油炒香粗麦粉，小心加入热糖浆，搅拌至完全熟透且浓稠。"
+    },
+    "881": {
+      "source": "BD:Cholar dal",
+      "name": "孟加拉椰香鹰嘴豆咖喱",
+      "ingredients": "裂瓣鹰嘴豆、椰子、生姜、孜然、姜黄",
+      "preparation": "将浸泡过的裂瓣鹰嘴豆煮软，加入烤香的椰蓉及油炒香料。"
+    },
+    "882": {
+      "source": "NP:Gundruk soup",
+      "name": "尼泊尔发酵绿叶菜汤",
+      "ingredients": "市售古恩德鲁克发酵菜、番茄、洋葱、大蒜、水",
+      "preparation": "使用市售处理好的绿叶菜，按说明冲洗，与炒香的洋葱、番茄及大蒜炖至软熟。"
+    },
+    "883": {
+      "source": "LK:Wambatu moju",
+      "name": "斯里兰卡酸甜茄子",
+      "ingredients": "茄子、洋葱、醋、芥末、糖、油",
+      "preparation": "将茄子炸软，将洋葱与醋及香料煮熟，混合后冷藏。本食谱不适用于常温保存。"
+    },
+    "884": {
+      "source": "ID:Bubur sumsum",
+      "name": "印尼椰奶米粉布丁",
+      "ingredients": "米粉、椰奶、斑斓叶、棕榈糖",
+      "preparation": "将米粉搅入椰奶，边搅拌边煮至浓稠且完全熟透，搭配棕榈糖浆。"
+    },
+    "885": {
+      "source": "PH:Pandesal",
+      "name": "菲律宾潘德萨尔面包",
+      "ingredients": "面粉、酵母、牛奶、糖、油、面包屑",
+      "preparation": "揉成柔软酵母面团并发酵，整形成小面包，裹面包屑，以180°C烤熟。"
+    },
+    "886": {
+      "source": "MY:Kuih sago",
+      "name": "马来西亚椰蓉西米糕",
+      "ingredients": "小西米、糖、水、椰蓉",
+      "preparation": "将西米加水煮至透明软熟，加糖调味，倒入容器冷却，切分后裹椰蓉。"
+    },
+    "887": {
+      "source": "SG:Red bean soup",
+      "name": "新加坡红豆汤",
+      "ingredients": "赤小豆、水、糖、斑斓叶",
+      "preparation": "浸泡赤小豆后沥水，换新水煮至完全软烂，加入糖及斑斓叶。"
+    },
+    "888": {
+      "source": "KH:Num krok",
+      "name": "柬埔寨椰奶米粉小圆饼",
+      "ingredients": "米粉、椰奶、葱、油",
+      "preparation": "搅匀面糊，在涂油的圆形凹模煎锅中煎至小饼中心完全定型。"
+    },
+    "889": {
+      "source": "LA:Khao nom kok",
+      "name": "老挝椰奶葱花米糕",
+      "ingredients": "米粉、椰奶、糖、葱",
+      "preparation": "打匀面糊，倒入涂油凹模煎锅，撒上葱花，煎至定型。"
+    },
+    "890": {
+      "source": "MM:Mont lone yay paw",
+      "name": "缅甸棕榈糖糯米团子",
+      "ingredients": "糯米粉、棕榈糖、椰子、水",
+      "preparation": "将小糖块包入糯米面团，煮至完全熟透，搭配椰蓉。"
+    },
+    "891": {
+      "source": "SA:Areeka",
+      "name": "沙特阿里卡椰枣面饼泥",
+      "ingredients": "全麦面粉、水、椰枣、酥油、蜂蜜",
+      "preparation": "将全麦薄饼彻底煎熟，撕碎后与软椰枣压泥，搭配酥油及蜂蜜。"
+    },
+    "892": {
+      "source": "AE:Khabeesa",
+      "name": "阿联酋哈比萨粗麦甜糕",
+      "ingredients": "粗粒小麦粉、酥油、糖、水、小豆蔻、藏红花",
+      "preparation": "炒香粗麦粉，小心搅入香料热糖浆，煮至浓稠顺滑。"
+    },
+    "893": {
+      "source": "OM:Omani date porridge",
+      "name": "阿曼椰枣麦粥",
+      "ingredients": "椰枣、全麦面粉、水、酥油、小豆蔻",
+      "preparation": "将去核椰枣炖软，搅入面粉彻底煮熟，最后加入酥油及小豆蔻。"
+    },
+    "894": {
+      "source": "SY:Yalanji",
+      "name": "叙利亚素葡萄叶饭卷",
+      "ingredients": "葡萄叶、大米、番茄、欧芹、柠檬、橄榄油",
+      "preparation": "将米和香草松松包入处理好的葡萄叶，加水及柠檬盖锅炖至米饭软熟。"
+    },
+    "895": {
+      "source": "PS:Rummaniyeh",
+      "name": "巴勒斯坦石榴扁豆茄子",
+      "ingredients": "扁豆、茄子、大蒜、浓缩石榴糖浆、橄榄油",
+      "preparation": "将扁豆及茄子丁炖至软熟，用炸香大蒜和浓缩石榴糖浆调味。"
+    },
+    "896": {
+      "source": "IL:Malabi",
+      "name": "玛拉比牛奶布丁",
+      "ingredients": "牛奶、玉米淀粉、糖、玫瑰水、开心果",
+      "preparation": "将淀粉搅入冷牛奶，边搅拌边加热至浓稠，加入玫瑰水，冷藏后撒坚果。"
+    },
+    "897": {
+      "source": "LB:Mouhalabieh",
+      "name": "黎巴嫩橙花奶布丁",
+      "ingredients": "牛奶、米粉、糖、橙花水",
+      "preparation": "将牛奶和米粉边搅拌边煮至浓稠且米粉完全熟透，加入橙花水后冷藏。"
+    },
+    "898": {
+      "source": "MA:Batbout",
+      "name": "摩洛哥巴特布特平底锅面包",
+      "ingredients": "面粉、粗粒小麦粉、酵母、水、盐",
+      "preparation": "揉好酵母面团并发酵，擀开切成圆片，再次发酵，在热的无油平底锅上煎熟。"
+    },
+    "899": {
+      "source": "TN:Bsissa",
+      "name": "突尼斯布西萨谷物甜糊",
+      "ingredients": "市售烤谷物豆类混合粉、橄榄油、蜂蜜",
+      "preparation": "使用即食布西萨粉，与橄榄油和蜂蜜混合成浓稠糊状，现做现吃。"
     }
   }
 };
