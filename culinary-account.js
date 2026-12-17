@@ -1,4 +1,4 @@
-(()=>{'use strict';if(window.culinaryAccountInstalled)return;window.culinaryAccountInstalled=true;
+(()=>{'use strict';if(window.culinaryAccountInstalled)return;window.culinaryAccountInstalled=true;if(!document.querySelector('script[src*="panel-glow.js"]')){const s=document.createElement('script');s.src='https://oleksandryurevych.github.io/sunlight-points/panel-glow.js?v=20261217-sun-coin';s.dataset.panels='.culinary-account';document.head.append(s)}
 const header=document.querySelector('main header,header')||document.querySelector('main')||document.body;
 const bar=document.createElement('div');bar.className='culinary-account';bar.innerHTML='<button id="culinary-install" type="button">Install</button><button id="culinary-login" type="button" disabled>Log in</button><span id="culinary-account-status" role="status"></span>';header.append(bar);
 const b=document.getElementById('culinary-login'),install=document.getElementById('culinary-install'),status=document.getElementById('culinary-account-status');
