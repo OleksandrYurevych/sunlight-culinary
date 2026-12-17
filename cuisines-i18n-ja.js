@@ -1,4 +1,4 @@
-/* Japanese translation: 400/1000; not yet enabled in the UI. */
+/* Japanese translation: 500/1000; not yet enabled in the UI. */
 window.SUNLIGHT_CUISINES_JA={
   "labels": [
     "世界の料理",
@@ -2412,6 +2412,606 @@ window.SUNLIGHT_CUISINES_JA={
       "name": "ワーテルゾーイ",
       "ingredients": "鶏肉、リーキ、にんじん、生クリーム、だし",
       "preparation": "鶏肉と野菜をだしで煮て鶏肉が74°Cになったら、生クリームを加える。"
+    },
+    "400": {
+      "source": "BE:Liège waffles",
+      "name": "リエージュワッフル",
+      "ingredients": "小麦粉、イースト、卵、バター、パールシュガー",
+      "preparation": "卵とバター入りのイースト生地を作り、パールシュガーを混ぜ、ワッフルメーカーで中まで焼く。"
+    },
+    "401": {
+      "source": "BE:Chicons au gratin",
+      "name": "チコリのグラタン",
+      "ingredients": "ベルギーチコリ、加熱済みハム、牛乳、小麦粉、チーズ",
+      "preparation": "チコリを柔らかく加熱してハムで巻き、チーズソースをかけ、全体が熱くなるまで焼く。"
+    },
+    "402": {
+      "source": "BE:Moules-frites",
+      "name": "ムール貝とフライドポテト",
+      "ingredients": "新鮮なムール貝、セロリ、玉ねぎ、じゃがいも",
+      "preparation": "洗浄したムール貝を野菜と蒸し、殻が開いて身に火が通るまで加熱する。開かない貝は捨て、加熱したフライドポテトを添える。"
+    },
+    "403": {
+      "source": "LU:Bouneschlupp",
+      "name": "ボーネシュルップ",
+      "ingredients": "さやいんげん、じゃがいも、玉ねぎ、だし",
+      "preparation": "刻んだ野菜をだしで十分柔らかくなるまで煮る。"
+    },
+    "404": {
+      "source": "LU:Quetschentaart",
+      "name": "プラムのタルト",
+      "ingredients": "小麦粉、バター、砂糖、プラム",
+      "preparation": "型に生地を敷き、種を除いたプラムを並べ、180°Cで中まで焼く。"
+    },
+    "405": {
+      "source": "LU:Kniddelen",
+      "name": "クニッデレン",
+      "ingredients": "小麦粉、卵、牛乳、バター",
+      "preparation": "濃い生地をスプーンで少量ずつ熱湯に落とし、中までゆでてバターを和える。"
+    },
+    "406": {
+      "source": "LU:Rieslingspaschtéit-inspired pastry",
+      "name": "ルクセンブルク風豚肉パイ",
+      "ingredients": "パイ生地、豚ひき肉、玉ねぎ、ハーブ",
+      "preparation": "生地に味付けした豚肉を包み、中身が71°Cになるまで焼く。ワインやゼリーを使わない簡易版。"
+    },
+    "407": {
+      "source": "IS:Kjötsúpa",
+      "name": "アイスランド風羊肉スープ",
+      "ingredients": "羊肉、じゃがいも、にんじん、ルタバガ",
+      "preparation": "羊肉を柔らかく煮て、野菜を加え十分に火を通す。"
+    },
+    "408": {
+      "source": "IS:Pönnukökur",
+      "name": "アイスランド風薄焼きパンケーキ",
+      "ingredients": "小麦粉、牛乳、卵、バター",
+      "preparation": "生地を混ぜ、薄く広げて両面に十分火が通るまで焼く。"
+    },
+    "409": {
+      "source": "IS:Skyr with berries",
+      "name": "ベリー入りスキル",
+      "ingredients": "スキル、洗ったベリー類、オートミール",
+      "preparation": "冷やしたスキルにベリーとオートミールを混ぜ、すぐに供する。"
+    },
+    "410": {
+      "source": "IS:Rúgbrauð-inspired oven bread",
+      "name": "ルグブロイズ風ライ麦パン",
+      "ingredients": "ライ麦粉、小麦粉、バターミルク、シロップ、重曹",
+      "preparation": "濃い生地を混ぜ、ふた付き耐熱型に入れ、低温で中まで焼く。オーブンを使ったアレンジ。"
+    },
+    "411": {
+      "source": "EE:Kama with kefir",
+      "name": "カーマとケフィア",
+      "ingredients": "そのまま食べられるカーマ粉、ケフィア、ベリー類",
+      "preparation": "市販の調理済みカーマ粉を冷やしたケフィアに混ぜ、洗ったベリーを加える。"
+    },
+    "412": {
+      "source": "EE:Mulgikapsad",
+      "name": "ムルギカプサド",
+      "ingredients": "ザワークラウト、押し麦、豚肉、玉ねぎ",
+      "preparation": "豚肉、ザワークラウト、押し麦を煮込み、肉が安全に加熱され穀粒が柔らかくなるまで煮る。"
+    },
+    "413": {
+      "source": "EE:Kohuke-inspired curd dessert",
+      "name": "コフケ風チーズデザート",
+      "ingredients": "カッテージチーズ、砂糖、チョコレート",
+      "preparation": "殺菌済みチーズと砂糖を混ぜ、成形して冷やし、溶かしたチョコレートで覆う。冷蔵保存する。"
+    },
+    "414": {
+      "source": "EE:Kartulisalat",
+      "name": "エストニア風ポテトサラダ",
+      "ingredients": "じゃがいも、にんじん、えんどう豆、ピクルス、マヨネーズ",
+      "preparation": "野菜をゆで、速やかに冷まして角切りにし、ピクルスと市販のマヨネーズを混ぜて冷蔵する。"
+    },
+    "415": {
+      "source": "LV:Sklandrausis",
+      "name": "スクランドラウシス",
+      "ingredients": "ライ麦粉、じゃがいも、にんじん、バター",
+      "preparation": "ライ麦生地を小さなカップ形にし、加熱したじゃがいもとにんじんのピューレを詰め、皮に火が通るまで焼く。"
+    },
+    "416": {
+      "source": "LV:Rupjmaizes kārtojums",
+      "name": "ライ麦パンの重ねデザート",
+      "ingredients": "ライ麦パン粉、ベリージャム、ホイップクリーム",
+      "preparation": "パン粉を香ばしく炒って冷まし、ジャムとホイップクリームと重ねて冷蔵する。"
+    },
+    "417": {
+      "source": "LV:Frikadeļu zupa",
+      "name": "ラトビア風ミートボールスープ",
+      "ingredients": "豚ひき肉、じゃがいも、にんじん、玉ねぎ、だし",
+      "preparation": "野菜と小さな肉団子をだしで煮て、肉団子の中心を71°Cにする。"
+    },
+    "418": {
+      "source": "LV:Biezpiena plācenīši",
+      "name": "ラトビア風チーズパンケーキ",
+      "ingredients": "カッテージチーズ、卵、小麦粉、砂糖",
+      "preparation": "材料を混ぜて小さな円盤形にし、中まで火が通るように焼く。"
+    },
+    "419": {
+      "source": "LT:Cepelinai",
+      "name": "ツェペリナイ",
+      "ingredients": "じゃがいも、豚ひき肉、玉ねぎ、でんぷん",
+      "preparation": "水気を絞ったすりおろしじゃがいもと加熱済みじゃがいも、でんぷんを混ぜ、肉を包み、中心71°Cまで弱火でゆでる。"
+    },
+    "420": {
+      "source": "LT:Kugelis",
+      "name": "クゲリス",
+      "ingredients": "じゃがいも、牛乳、卵、玉ねぎ、加熱済みベーコン",
+      "preparation": "すりおろしたじゃがいもに牛乳、卵、玉ねぎ、ベーコンを混ぜ、じゃがいもが柔らかくなり卵が固まるまで焼く。"
+    },
+    "421": {
+      "source": "LT:Kibinai",
+      "name": "キビナイ",
+      "ingredients": "小麦粉、バター、サワークリーム、羊ひき肉、玉ねぎ",
+      "preparation": "円形のパイ生地に味付けした羊肉と玉ねぎを包み、閉じて中身が71°Cになるまで焼く。"
+    },
+    "422": {
+      "source": "LT:Varškėčiai",
+      "name": "ヴァルシュケチャイ",
+      "ingredients": "カッテージチーズ、小麦粉、卵、バター",
+      "preparation": "チーズ、小麦粉、卵を混ぜて丸く成形し、中まで焼く。"
+    },
+    "423": {
+      "source": "SI:Ajdovi žganci",
+      "name": "そば粉のジュガンツィ",
+      "ingredients": "そば粉、水、塩、バター",
+      "preparation": "そば粉を塩水でかき混ぜながら十分に火を通し、そぼろ状になったらバターを加える。"
+    },
+    "424": {
+      "source": "SI:Potica",
+      "name": "ポティツァ",
+      "ingredients": "小麦粉、イースト、牛乳、くるみ、砂糖",
+      "preparation": "発酵した生地を伸ばし、くるみのフィリングを広げ、巻いて中まで焼く。"
+    },
+    "425": {
+      "source": "SI:Ričet",
+      "name": "リチェット",
+      "ingredients": "押し麦、加熱済み豆、にんじん、じゃがいも、玉ねぎ",
+      "preparation": "押し麦と野菜を柔らかく煮て、煮豆を加え十分に温める。"
+    },
+    "426": {
+      "source": "SI:Štruklji with cheese",
+      "name": "チーズのシュトゥルクリ",
+      "ingredients": "小麦粉、水、カッテージチーズ、卵",
+      "preparation": "薄い生地にチーズと卵のフィリングを広げて巻き、生地に火が通り中身が71°Cになるまで蒸す。"
+    },
+    "427": {
+      "source": "BA:Begova čorba",
+      "name": "ベゴヴァ・チョルバ",
+      "ingredients": "鶏肉、にんじん、オクラ、だし、生クリーム",
+      "preparation": "鶏肉と野菜を煮て鶏肉が74°Cに達したら、肉をほぐしてクリームを加える。"
+    },
+    "428": {
+      "source": "BA:Kljukuša",
+      "name": "クリュクシャ",
+      "ingredients": "じゃがいも、小麦粉、玉ねぎ、油",
+      "preparation": "すりおろしたじゃがいも、玉ねぎ、小麦粉を混ぜ、油を塗った型に薄く広げて中まで焼く。"
+    },
+    "429": {
+      "source": "BA:Tufahije",
+      "name": "トゥファヒイェ",
+      "ingredients": "りんご、くるみ、砂糖、水",
+      "preparation": "りんごの芯を抜いて柔らかく煮て、粉砕したくるみを詰め、シロップを添える。"
+    },
+    "430": {
+      "source": "BA:Bosanski lonac",
+      "name": "ボサンスキ・ロナツ",
+      "ingredients": "牛肉、キャベツ、じゃがいも、にんじん、玉ねぎ",
+      "preparation": "肉と野菜を重ねて水を加え、ふたをして肉が安全に加熱され柔らかくなるまで煮る。"
+    },
+    "431": {
+      "source": "ME:Cicvara",
+      "name": "ツィツヴァラ",
+      "ingredients": "とうもろこし粉、カイマク、チーズ、水",
+      "preparation": "とうもろこし粉を水で煮て、殺菌済みカイマクとチーズを混ぜ、濃くなり十分に火が通るまで加熱する。"
+    },
+    "432": {
+      "source": "ME:Priganice",
+      "name": "プリガニツェ",
+      "ingredients": "小麦粉、イースト、水、油",
+      "preparation": "柔らかいイースト生地を発酵させ、スプーンで少量ずつ落として中まで揚げる。"
+    },
+    "433": {
+      "source": "ME:Raštan with potatoes",
+      "name": "ラシュタンとじゃがいもの煮物",
+      "ingredients": "コラードグリーン、じゃがいも、玉ねぎ、オリーブ油",
+      "preparation": "洗った葉野菜をじゃがいもと玉ねぎで柔らかく煮て、油で味を調える。"
+    },
+    "434": {
+      "source": "ME:Riblja čorba",
+      "name": "モンテネグロ風魚スープ",
+      "ingredients": "魚、トマト、玉ねぎ、にんじん、だし",
+      "preparation": "野菜をだしで煮て、骨を除いた魚を加え中心63°Cまで加熱する。"
+    },
+    "435": {
+      "source": "MK:Turli tava",
+      "name": "トゥルリ・タヴァ",
+      "ingredients": "なす、じゃがいも、ピーマン、トマト、玉ねぎ",
+      "preparation": "刻んだ野菜を油と少量の水で柔らかくなるまで焼く。"
+    },
+    "436": {
+      "source": "MK:Pindjur",
+      "name": "ピンジュル",
+      "ingredients": "ピーマン、なす、トマト、にんにく",
+      "preparation": "野菜を焼いて皮をむき、刻んでにんにくと煮る。冷蔵保存し、瓶詰め保存には使用しない。"
+    },
+    "437": {
+      "source": "MK:Zelnik",
+      "name": "ゼルニク",
+      "ingredients": "フィロ生地、リーキ、チーズ、卵",
+      "preparation": "リーキを柔らかく加熱し、チーズと卵を混ぜてフィロ生地に重ね、中身が71°Cになるまで焼く。"
+    },
+    "438": {
+      "source": "MK:Sutlijaš",
+      "name": "スットリヤシュ",
+      "ingredients": "米、牛乳、砂糖、シナモン",
+      "preparation": "米を牛乳で柔らかく煮て、砂糖とシナモンを加える。残りは速やかに冷蔵する。"
+    },
+    "439": {
+      "source": "AL:Fërgesë",
+      "name": "フェルゲセ",
+      "ingredients": "ピーマン、トマト、フレッシュチーズ、玉ねぎ",
+      "preparation": "野菜を炒め、殺菌済みチーズを混ぜてふつふつするまで焼く。"
+    },
+    "440": {
+      "source": "AL:Byrek with spinach",
+      "name": "ほうれん草のビレク",
+      "ingredients": "フィロ生地、ほうれん草、チーズ、卵",
+      "preparation": "洗ったほうれん草をしんなりさせ、チーズと卵を混ぜてフィロ生地に包み、中心71°Cまで焼く。"
+    },
+    "441": {
+      "source": "AL:Qofte",
+      "name": "チョフテ",
+      "ingredients": "牛ひき肉、玉ねぎ、パン粉、ハーブ",
+      "preparation": "味付けした肉を混ぜ、丸く成形して中心71°Cまで焼く。"
+    },
+    "442": {
+      "source": "AL:Trilece",
+      "name": "トリレチェ",
+      "ingredients": "卵、小麦粉、砂糖、牛乳、生クリーム、練乳",
+      "preparation": "スポンジケーキを中まで焼き、冷まして乳製品の混合液を染み込ませ、冷蔵する。"
+    },
+    "443": {
+      "source": "CY:Halloumi with grilled vegetables",
+      "name": "ハルーミと焼き野菜",
+      "ingredients": "ハルーミチーズ、ズッキーニ、ピーマン、オリーブ油",
+      "preparation": "洗って切った野菜を柔らかく焼き、ハルーミはこんがり焼く。"
+    },
+    "444": {
+      "source": "CY:Koupepia",
+      "name": "クペピア",
+      "ingredients": "ぶどうの葉、豚ひき肉、米、トマト、レモン",
+      "preparation": "下処理したぶどうの葉に味付けした肉と炊いた米を包み、中心71°Cまで煮る。"
+    },
+    "445": {
+      "source": "CY:Flaounes",
+      "name": "フラウネス",
+      "ingredients": "小麦粉、イースト、チーズ、卵、ミント",
+      "preparation": "発酵した生地にチーズ、卵、ミントを詰め、縁を折って中身が71°Cになるまで焼く。"
+    },
+    "446": {
+      "source": "CY:Loukoumades",
+      "name": "ルクマデス",
+      "ingredients": "小麦粉、イースト、水、はちみつ",
+      "preparation": "生地を発酵させ、少量ずつ中まで揚げ、はちみつをかける。"
+    },
+    "447": {
+      "source": "MT:Bigilla",
+      "name": "ビジーラ",
+      "ingredients": "加熱済みそら豆、にんにく、パセリ、オリーブ油",
+      "preparation": "煮た豆をにんにく、パセリ、油とつぶして冷やす。G6PD欠損症のある人はそら豆を避ける。"
+    },
+    "448": {
+      "source": "MT:Pastizzi",
+      "name": "パスティッツィ",
+      "ingredients": "折りパイ生地、リコッタチーズ、卵",
+      "preparation": "生地にリコッタと卵を包み、閉じて中身が71°Cになるまで焼く。"
+    },
+    "449": {
+      "source": "MT:Soppa tal-armla",
+      "name": "ソッパ・タル・アルムラ",
+      "ingredients": "じゃがいも、カリフラワー、にんじん、えんどう豆、チーズ",
+      "preparation": "野菜を柔らかく煮て、殺菌済みチーズを加え十分に温める。"
+    },
+    "450": {
+      "source": "MT:Imqaret",
+      "name": "イムカレット",
+      "ingredients": "パイ生地、デーツペースト、シナモン、オレンジの皮",
+      "preparation": "薄い生地にデーツペーストと香辛料を包んで閉じ、中まで揚げる。"
+    },
+    "451": {
+      "source": "KZ:Baursak",
+      "name": "バウルサク",
+      "ingredients": "小麦粉、イースト、牛乳、油",
+      "preparation": "イースト生地をこねて発酵させ、小さく切り、中まで揚げる。"
+    },
+    "452": {
+      "source": "KZ:Shelpek",
+      "name": "シェルペク",
+      "ingredients": "小麦粉、水、塩、油",
+      "preparation": "生地をこねて薄い円形に伸ばし、両面に十分火が通るまで揚げ焼きにする。"
+    },
+    "453": {
+      "source": "KZ:Kuyrdak with beef",
+      "name": "牛肉のクイルダク",
+      "ingredients": "牛肉、玉ねぎ、じゃがいも、油",
+      "preparation": "牛肉に焼き色をつけ、玉ねぎとじゃがいもを加え、肉が安全に加熱され柔らかくなるまで煮る。"
+    },
+    "454": {
+      "source": "KZ:Nauryz kozhe-inspired soup",
+      "name": "ナウルズ・コジェ風スープ",
+      "ingredients": "牛肉、大麦、米、水、ケフィア",
+      "preparation": "牛肉と穀物を柔らかく煮て、供する際に殺菌済みケフィアを加える。簡易版。"
+    },
+    "455": {
+      "source": "KG:Oromo",
+      "name": "オロモ",
+      "ingredients": "小麦粉、水、かぼちゃ、玉ねぎ、油",
+      "preparation": "薄い生地に刻んだかぼちゃと玉ねぎを広げ、巻いて中まで蒸す。"
+    },
+    "456": {
+      "source": "KG:Borsok",
+      "name": "ボルソク",
+      "ingredients": "小麦粉、イースト、水、油",
+      "preparation": "イースト生地を発酵させ、小さな四角形に切って中まで揚げる。"
+    },
+    "457": {
+      "source": "KG:Kesme",
+      "name": "ケスメ",
+      "ingredients": "麺、羊肉、にんじん、玉ねぎ、だし",
+      "preparation": "羊肉を野菜と柔らかく煮て、麺を加え十分に火を通す。"
+    },
+    "458": {
+      "source": "KG:Manty with pumpkin",
+      "name": "かぼちゃのマンティ",
+      "ingredients": "小麦粉、水、かぼちゃ、玉ねぎ、バター",
+      "preparation": "薄い四角形の生地にかぼちゃと玉ねぎを包み、閉じて中まで蒸す。"
+    },
+    "459": {
+      "source": "TJ:Oshi palav",
+      "name": "オシ・パラウ",
+      "ingredients": "米、羊肉、にんじん、玉ねぎ、クミン",
+      "preparation": "羊肉に焼き色をつけ、野菜と柔らかく煮て、米と水を加え十分に炊く。"
+    },
+    "460": {
+      "source": "TJ:Mastoba",
+      "name": "マストバ",
+      "ingredients": "米、牛肉、にんじん、トマト、玉ねぎ",
+      "preparation": "牛肉を野菜と柔らかく煮て、米を加え柔らかくなるまで煮る。"
+    },
+    "461": {
+      "source": "TJ:Sambusa with greens",
+      "name": "葉野菜のサンブサ",
+      "ingredients": "パイ生地、ほうれん草、玉ねぎ、油",
+      "preparation": "加熱したほうれん草と玉ねぎを生地に包んで閉じ、生地に火が通るまで焼く。"
+    },
+    "462": {
+      "source": "TJ:Shirbirinj",
+      "name": "シルビリンジ",
+      "ingredients": "米、牛乳、バター、砂糖",
+      "preparation": "米を牛乳で柔らかく煮て、バターと砂糖を加える。残りは速やかに冷ます。"
+    },
+    "463": {
+      "source": "MN:Buuz",
+      "name": "ボーズ",
+      "ingredients": "小麦粉、水、羊ひき肉、玉ねぎ",
+      "preparation": "丸い生地に肉と玉ねぎを包み、ひだを寄せて中心71°Cまで蒸す。"
+    },
+    "464": {
+      "source": "MN:Khuushuur",
+      "name": "ホーショール",
+      "ingredients": "小麦粉、水、牛ひき肉、玉ねぎ、油",
+      "preparation": "丸い生地に具を詰めて閉じ、肉の中心が71°Cになるまで揚げる。"
+    },
+    "465": {
+      "source": "MN:Banshtai shol",
+      "name": "バンシュタイショル",
+      "ingredients": "小麦粉、水、牛ひき肉、玉ねぎ、だし",
+      "preparation": "小さな肉入り団子を作り、だしで中身が71°Cになるまで煮る。"
+    },
+    "466": {
+      "source": "MN:Boortsog",
+      "name": "ボールツォグ",
+      "ingredients": "小麦粉、牛乳、バター、砂糖、油",
+      "preparation": "生地をこね、小さく切り分け、中まで揚げる。"
+    },
+    "467": {
+      "source": "NP:Vegetable momo",
+      "name": "野菜のモモ",
+      "ingredients": "小麦粉、水、キャベツ、にんじん、玉ねぎ",
+      "preparation": "丸い生地に炒めた野菜を包んで閉じ、生地に火が通るまで蒸す。"
+    },
+    "468": {
+      "source": "NP:Aloo tama",
+      "name": "アルータマ",
+      "ingredients": "じゃがいも、市販の下処理済みたけのこ、加熱済み豆、香辛料",
+      "preparation": "じゃがいもを香辛料と煮て、煮豆と下処理したたけのこを加え、十分に温める。"
+    },
+    "469": {
+      "source": "NP:Sel roti",
+      "name": "セルロティ",
+      "ingredients": "米粉、砂糖、牛乳、油",
+      "preparation": "濃い生地を混ぜ、熱した油に小さな輪を描くように流し、中まで揚げる。"
+    },
+    "470": {
+      "source": "NP:Tarkari",
+      "name": "タルカリ",
+      "ingredients": "じゃがいも、カリフラワー、えんどう豆、ターメリック、クミン",
+      "preparation": "香辛料を炒め、野菜と少量の水を加えて柔らかく煮る。"
+    },
+    "471": {
+      "source": "BD:Shorshe maach",
+      "name": "ショルシェ・マーチ",
+      "ingredients": "魚、マスタードペースト、ターメリック、唐辛子、油",
+      "preparation": "魚を香辛料入りマスタードソースで煮て、中心63°Cまで加熱する。"
+    },
+    "472": {
+      "source": "BD:Aloo bhorta",
+      "name": "アルーボルタ",
+      "ingredients": "じゃがいも、玉ねぎ、唐辛子、食用マスタード油",
+      "preparation": "じゃがいもをゆで、刻んだ玉ねぎ、唐辛子、食用油とつぶす。"
+    },
+    "473": {
+      "source": "BD:Dim bhuna",
+      "name": "ディムブナ",
+      "ingredients": "固ゆで卵、玉ねぎ、トマト、ターメリック、クミン",
+      "preparation": "玉ねぎ、トマト、香辛料を煮てソースを作り、殻をむいたゆで卵を加えて十分に温める。"
+    },
+    "474": {
+      "source": "BD:Payesh",
+      "name": "パイェシュ",
+      "ingredients": "米、牛乳、砂糖、カルダモン",
+      "preparation": "米を牛乳でクリーミーになるまで煮て、砂糖とカルダモンを加える。保存する場合は速やかに冷蔵する。"
+    },
+    "475": {
+      "source": "LK:Pol sambol",
+      "name": "ポルサンボル",
+      "ingredients": "ココナッツ、玉ねぎ、唐辛子、ライム",
+      "preparation": "すりおろしたココナッツと細かく刻んだ玉ねぎ、唐辛子、ライムを混ぜ、作りたてを供する。残りは冷蔵する。"
+    },
+    "476": {
+      "source": "LK:Kottu roti",
+      "name": "コットゥロティ",
+      "ingredients": "平焼きパン、卵、にんじん、リーキ、カレー香辛料",
+      "preparation": "野菜と卵を炒めて火を通し、刻んだ加熱済みパンと香辛料を加え、十分に温める。"
+    },
+    "477": {
+      "source": "LK:Kiribath",
+      "name": "キリバット",
+      "ingredients": "米、ココナッツミルク、塩",
+      "preparation": "米を柔らかく炊き、ココナッツミルクを加えて吸収されるまで煮る。皿に押し固めて切り分ける。"
+    },
+    "478": {
+      "source": "LK:Watalappam",
+      "name": "ワタラッパン",
+      "ingredients": "卵、ココナッツミルク、ジャガリー、カルダモン",
+      "preparation": "卵、ココナッツミルク、溶かしたジャガリー、カルダモンを混ぜ、カスタードの中心が71°Cになるまで蒸す。"
+    },
+    "479": {
+      "source": "MY:Roti canai",
+      "name": "ロティチャナイ",
+      "ingredients": "小麦粉、水、塩、油",
+      "preparation": "柔らかい生地をこね、覆って休ませ、油を使って薄く伸ばし、折りたたんで中まで焼く。"
+    },
+    "480": {
+      "source": "MY:Mee goreng mamak",
+      "name": "ミーゴレンママッ",
+      "ingredients": "麺、豆腐、卵、もやし、しょうゆ",
+      "preparation": "豆腐、卵、もやしを十分に炒め、準備した麺としょうゆを加えて温める。"
+    },
+    "481": {
+      "source": "MY:Ayam masak merah",
+      "name": "アヤムマサックメラ",
+      "ingredients": "鶏肉、トマト、玉ねぎ、唐辛子、しょうが",
+      "preparation": "焼き色をつけた鶏肉をミキサーにかけた野菜と香辛料で煮て、中心74°Cまで加熱する。"
+    },
+    "482": {
+      "source": "MY:Bubur pulut hitam",
+      "name": "ブブル・プルッ・ヒタム",
+      "ingredients": "黒もち米、ココナッツミルク、パームシュガー",
+      "preparation": "浸水した米を柔らかく煮て、甘く味付けし、温めたココナッツミルクを添える。"
+    },
+    "483": {
+      "source": "SG:Hainanese chicken rice",
+      "name": "海南鶏飯",
+      "ingredients": "鶏肉、米、しょうが、にんにく、きゅうり",
+      "preparation": "鶏肉をしょうがとにんにくで中心74°Cまでゆで、煮汁で米を炊き、洗ったきゅうりを添える。"
+    },
+    "484": {
+      "source": "SG:Char kway teow",
+      "name": "チャークイティオ",
+      "ingredients": "平たい米麺、卵、えび、もやし、しょうゆ",
+      "preparation": "えび、卵、もやしに十分火を通し、麺としょうゆを加えて十分に温める。"
+    },
+    "485": {
+      "source": "SG:Curry laksa",
+      "name": "カレーラクサ",
+      "ingredients": "米麺、ココナッツミルク、ラクサペースト、加熱済みえび、豆腐",
+      "preparation": "ペーストをココナッツミルクで煮て、豆腐と加熱済みえびを加えて十分に温め、準備した麺にかける。"
+    },
+    "486": {
+      "source": "SG:Chwee kueh",
+      "name": "チュイケー",
+      "ingredients": "米粉、水、保存加工した大根、油",
+      "preparation": "米粉生地を小さな耐熱容器で固まるまで蒸し、刻んで炒めた大根をのせる。"
+    },
+    "487": {
+      "source": "KH:Amok-style fish curry",
+      "name": "アモック風魚カレー",
+      "ingredients": "魚、ココナッツミルク、卵、レモングラス、ターメリック",
+      "preparation": "香味野菜をココナッツミルクと卵でミキサーにかけ、骨を除いた魚と混ぜ、全体が71°Cになるまで蒸す。"
+    },
+    "488": {
+      "source": "KH:Lok lak",
+      "name": "ロックラック",
+      "ingredients": "細切り牛肉、にんにく、しょうゆ、ライム、黒こしょう",
+      "preparation": "味付けした牛肉を安全に火が通るまで炒め、ライムとこしょうのたれを添える。"
+    },
+    "489": {
+      "source": "KH:Samlor machu",
+      "name": "サムローマチュー",
+      "ingredients": "魚、タマリンド、パイナップル、トマト、ハーブ",
+      "preparation": "果物と野菜をタマリンドと煮て、魚を加え中心63°Cまで加熱する。"
+    },
+    "490": {
+      "source": "KH:Num ansom chek",
+      "name": "ヌムアンソムチェーク",
+      "ingredients": "もち米、バナナ、ココナッツミルク、バナナの葉",
+      "preparation": "洗浄した食用のバナナの葉で浸水した米、バナナ、ココナッツミルクを包み、米が十分柔らかくなるまで蒸す。"
+    },
+    "491": {
+      "source": "LA:Khao niao",
+      "name": "カオニャオ",
+      "ingredients": "もち米、水",
+      "preparation": "米を冷蔵庫で浸水させ、水気を切って柔らかく蒸し、温かく供する。"
+    },
+    "492": {
+      "source": "LA:Khao piak sen",
+      "name": "カオピヤックセン",
+      "ingredients": "米麺、鶏肉、だし、しょうが、青ねぎ",
+      "preparation": "鶏肉をしょうが入りのだしで中心74°Cまで煮て、ほぐして麺を加え、柔らかく煮る。"
+    },
+    "493": {
+      "source": "LA:Mok pa",
+      "name": "モックパー",
+      "ingredients": "魚、ディル、レモングラス、エシャロット、バナナの葉",
+      "preparation": "魚に刻んだハーブで味付けし、洗浄した食用の葉で包んで中心63°Cまで蒸す。"
+    },
+    "494": {
+      "source": "LA:Jeow mak len",
+      "name": "ジェオ・マックレン",
+      "ingredients": "トマト、唐辛子、にんにく、エシャロット、ライム",
+      "preparation": "野菜を柔らかく焼き、ライムとつぶして好みの味に調える。残りは冷蔵する。"
+    },
+    "495": {
+      "source": "MM:Mohinga",
+      "name": "モヒンガー",
+      "ingredients": "魚、米麺、レモングラス、玉ねぎ、ひよこ豆粉",
+      "preparation": "魚と香味野菜を十分に煮て骨を除き、ひよこ豆粉で煮汁にとろみをつけて十分に加熱し、麺と供する。"
+    },
+    "496": {
+      "source": "MM:Ohn no khao swè",
+      "name": "オンノ・カウスエ",
+      "ingredients": "鶏肉、小麦麺、ココナッツミルク、玉ねぎ、ひよこ豆粉",
+      "preparation": "鶏肉と玉ねぎをココナッツの煮汁で肉の中心74°Cまで煮て、ひよこ豆粉を混ぜ十分に加熱し、麺と供する。"
+    },
+    "497": {
+      "source": "MM:Lahpet thoke",
+      "name": "ラペットゥ",
+      "ingredients": "市販の発酵茶葉、キャベツ、トマト、ローストピーナッツ、ごま",
+      "preparation": "食用に調製された発酵茶葉を洗って刻んだ野菜、ローストピーナッツ、ごまと混ぜ、作りたてを供する。"
+    },
+    "498": {
+      "source": "MM:Shan noodles",
+      "name": "シャンヌードル",
+      "ingredients": "米麺、鶏ひき肉、トマト、にんにく、ピーナッツ",
+      "preparation": "鶏肉をトマトとにんにくで74°Cまで加熱し、ゆでた麺にのせてローストピーナッツを添える。"
+    },
+    "499": {
+      "source": "IR:Ghormeh sabzi",
+      "name": "ゴルメサブジ",
+      "ingredients": "牛肉、パセリ、パクチー、フェヌグリーク、加熱済み赤いんげん豆、乾燥ライム",
+      "preparation": "洗ったハーブを炒め、牛肉をハーブと乾燥ライムで柔らかく煮て、煮豆を加え十分に温める。"
     }
   }
 };
