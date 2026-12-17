@@ -1,4 +1,4 @@
-/* Simplified Chinese translation: 500/1000; not yet enabled in the UI. */
+/* Simplified Chinese translation: 600/1000; not yet enabled in the UI. */
 window.SUNLIGHT_CUISINES_ZH={
   "labels": [
     "世界各地的美食",
@@ -3012,6 +3012,606 @@ window.SUNLIGHT_CUISINES_ZH={
       "name": "伊朗香草炖牛肉",
       "ingredients": "牛肉、欧芹、香菜、胡芦巴、煮熟的红腰豆、干青柠",
       "preparation": "炒香洗净的香草，将牛肉与香草及干青柠炖至软嫩，加入熟豆并彻底加热。"
+    },
+    "500": {
+      "source": "IR:Fesenjan",
+      "name": "伊朗石榴核桃炖鸡",
+      "ingredients": "鸡肉、磨碎的核桃、浓缩石榴糖浆、洋葱",
+      "preparation": "将鸡肉与洋葱、磨碎的核桃及浓缩石榴糖浆炖煮，直至肉达到74°C且酱汁浓稠。"
+    },
+    "501": {
+      "source": "IR:Kuku sabzi",
+      "name": "伊朗香草蛋饼",
+      "ingredients": "鸡蛋、欧芹、香菜、莳萝、葱",
+      "preparation": "将打散的鸡蛋与洗净切碎的香草混合，小火煮至完全凝固且内部达到71°C。"
+    },
+    "502": {
+      "source": "IR:Adas polo",
+      "name": "伊朗扁豆藏红花饭",
+      "ingredients": "大米、扁豆、洋葱、葡萄干、藏红花",
+      "preparation": "将米饭和扁豆煮至软熟，与炒香的洋葱、葡萄干及藏红花混合。"
+    },
+    "503": {
+      "source": "IQ:Tashreeb",
+      "name": "伊拉克羊肉泡饼",
+      "ingredients": "羊肉、薄饼、番茄、洋葱、煮熟的鹰嘴豆",
+      "preparation": "将羊肉及蔬菜炖至软熟，加入鹰嘴豆，将热炖菜浇在撕碎的薄饼上。"
+    },
+    "504": {
+      "source": "IQ:Tepsi baytinijan",
+      "name": "伊拉克茄子牛肉烤盘菜",
+      "ingredients": "茄子、土豆、番茄、洋葱、牛肉末",
+      "preparation": "将蔬菜与小牛肉饼分层摆放，加入番茄酱，烤至蔬菜软熟且肉饼达到71°C。"
+    },
+    "505": {
+      "source": "IQ:Kleicha with dates",
+      "name": "伊拉克椰枣克莱恰酥卷",
+      "ingredients": "面粉、黄油、酵母、椰枣泥、小豆蔻",
+      "preparation": "准备面团，包入椰枣泥和小豆蔻，卷起烤至完全熟透。"
+    },
+    "506": {
+      "source": "IQ:Kubba hamuth-inspired soup",
+      "name": "伊拉克库巴哈穆特风味酸汤",
+      "ingredients": "细布尔古麦、牛肉末、洋葱、番茄、柠檬",
+      "preparation": "按包装说明准备布尔古麦外皮，包入调味牛肉末，将小团子放入番茄柠檬汤炖煮至馅料达到71°C。"
+    },
+    "507": {
+      "source": "JO:Mansaf-inspired lamb rice",
+      "name": "约旦曼萨夫风味羊肉饭",
+      "ingredients": "羊肉、大米、巴氏杀菌酸奶、薄饼、杏仁",
+      "preparation": "将羊肉炖至软嫩，准备米饭及小火加热的酸奶酱，放在薄饼上搭配杏仁食用。本版本用酸奶替代贾米德酱。"
+    },
+    "508": {
+      "source": "JO:Galayet bandora",
+      "name": "约旦蒜香番茄炖菜",
+      "ingredients": "番茄、大蒜、橄榄油、辣椒",
+      "preparation": "炒香大蒜和辣椒，加入切碎的番茄，炖至浓稠。"
+    },
+    "509": {
+      "source": "JO:Maqluba",
+      "name": "约旦倒扣鸡肉饭",
+      "ingredients": "大米、鸡肉、茄子、花椰菜、高汤",
+      "preparation": "将鸡肉煮至74°C，烤熟蔬菜，与大米及高汤分层摆放，炖至米饭软熟，小心倒扣。"
+    },
+    "510": {
+      "source": "JO:Lentil and bulgur soup",
+      "name": "扁豆布尔古麦汤",
+      "ingredients": "红扁豆、布尔古麦、洋葱、孜然、柠檬",
+      "preparation": "将洗净的扁豆和布尔古麦与洋葱、孜然一起炖至软熟，最后加入柠檬。"
+    },
+    "511": {
+      "source": "OM:Omani harees",
+      "name": "阿曼哈里斯鸡肉麦粥",
+      "ingredients": "小麦粒、鸡肉、水、酥油",
+      "preparation": "将小麦及鸡肉炖至麦粒非常软烂且肉达到74°C，去骨后撕碎鸡肉，搅拌至浓稠顺滑。"
+    },
+    "512": {
+      "source": "OM:Mashuai-inspired fish rice",
+      "name": "阿曼马舒艾风味鱼饭",
+      "ingredients": "鱼、大米、柠檬、孜然、大蒜",
+      "preparation": "用大蒜及孜然为鱼调味，烤至内部63°C，搭配煮熟的柠檬米饭。"
+    },
+    "513": {
+      "source": "OM:Khubz ragag",
+      "name": "阿曼拉加格脆薄饼",
+      "ingredients": "面粉、水、盐",
+      "preparation": "调成顺滑稀面糊，在热平底锅上摊薄，煎至酥脆且完全熟透。"
+    },
+    "514": {
+      "source": "OM:Omani halwa-inspired dessert",
+      "name": "阿曼哈瓦风味甜点",
+      "ingredients": "玉米淀粉、糖、酥油、小豆蔻、玫瑰水、坚果",
+      "preparation": "将淀粉溶于水，与糖一起边搅拌边炖煮，加入酥油、食用级玫瑰水及香料，煮至浓稠半透明，撒上坚果。"
+    },
+    "515": {
+      "source": "SA:Jareesh",
+      "name": "沙特贾里什碎麦鸡肉粥",
+      "ingredients": "碎小麦、鸡肉、洋葱、酸奶",
+      "preparation": "将碎麦与鸡肉炖至麦粒软熟且肉达到74°C，将去骨鸡肉撕碎并拌入酸奶。"
+    },
+    "516": {
+      "source": "SA:Saleeg",
+      "name": "沙特萨利格奶香鸡肉饭",
+      "ingredients": "大米、鸡肉、牛奶、高汤",
+      "preparation": "将鸡肉放入高汤煮至74°C，用高汤和牛奶将米饭煮至香浓，搭配食用。"
+    },
+    "517": {
+      "source": "SA:Mutabbaq",
+      "name": "沙特穆塔巴克肉馅煎饼",
+      "ingredients": "薄酥皮、牛肉末、鸡蛋、葱",
+      "preparation": "将牛肉末煮至71°C，与鸡蛋和葱混合，包入酥皮折叠，煎至鸡蛋及面皮熟透。"
+    },
+    "518": {
+      "source": "SA:Maamoul with dates",
+      "name": "椰枣玛穆尔酥饼",
+      "ingredients": "粗粒小麦粉、面粉、黄油、椰枣泥",
+      "preparation": "制作柔软面团，分成小份包入椰枣泥，烤至完全熟透。"
+    },
+    "519": {
+      "source": "AE:Thareed",
+      "name": "阿联酋塔里德羊肉炖菜",
+      "ingredients": "羊肉、土豆、胡萝卜、番茄、薄饼",
+      "preparation": "将羊肉及蔬菜炖至软熟且安全熟透，将炖菜浇在撕碎的薄饼上。"
+    },
+    "520": {
+      "source": "AE:Chebab",
+      "name": "阿联酋小豆蔻松饼",
+      "ingredients": "面粉、酵母、牛奶、鸡蛋、小豆蔻",
+      "preparation": "让面糊发酵，做成小饼，两面煎至完全凝固定型。"
+    },
+    "521": {
+      "source": "AE:Harees",
+      "name": "阿联酋哈里斯麦粥",
+      "ingredients": "小麦粒、鸡肉、水、酥油",
+      "preparation": "将小麦和鸡肉炖至非常软烂且鸡肉达到74°C，去骨后一起压成泥。"
+    },
+    "522": {
+      "source": "AE:Khameer bread",
+      "name": "阿联酋哈米尔面包",
+      "ingredients": "面粉、酵母、牛奶、小豆蔻、芝麻",
+      "preparation": "揉好面团并发酵，做成圆饼，撒上芝麻，烤至熟透。"
+    },
+    "523": {
+      "source": "QA:Chicken machboos",
+      "name": "卡塔尔马赫布斯鸡肉饭",
+      "ingredients": "鸡肉、大米、干青柠、番茄、香料",
+      "preparation": "将鸡肉与香料及番茄炖至内部74°C，用调味高汤煮熟米饭。"
+    },
+    "524": {
+      "source": "QA:Madrouba",
+      "name": "卡塔尔马德鲁巴鸡肉粥",
+      "ingredients": "大米、鸡肉、牛奶、洋葱、香料",
+      "preparation": "将大米和鸡肉炖至米饭非常软烂且肉达到74°C，撕碎鸡肉并与牛奶一起压成糊。"
+    },
+    "525": {
+      "source": "QA:Sago pudding",
+      "name": "藏红花西米布丁",
+      "ingredients": "食用级西米、糖、藏红花、玫瑰水",
+      "preparation": "按包装说明将西米煮至软熟半透明，加入糖、藏红花及食用玫瑰水。"
+    },
+    "526": {
+      "source": "QA:Regag bread",
+      "name": "卡塔尔拉加格薄饼",
+      "ingredients": "面粉、水、盐",
+      "preparation": "将顺滑面糊在热平底锅上摊成薄层，煎至酥脆且熟透。"
+    },
+    "527": {
+      "source": "BH:Muhammar",
+      "name": "巴林穆哈马尔甜米饭",
+      "ingredients": "大米、糖、小豆蔻、藏红花、黄油",
+      "preparation": "将米饭煮至软熟，加入溶解的糖、香料和黄油调味，略蒸后食用。"
+    },
+    "528": {
+      "source": "BH:Bahraini saloona",
+      "name": "巴林萨卢纳鸡肉炖菜",
+      "ingredients": "鸡肉、土豆、西葫芦、番茄、香料",
+      "preparation": "将鸡肉及蔬菜与香料炖煮，直至蔬菜软熟且鸡肉达到74°C。"
+    },
+    "529": {
+      "source": "BH:Khanfaroosh",
+      "name": "巴林汗法鲁什炸糕",
+      "ingredients": "米粉、小麦粉、鸡蛋、糖、小豆蔻",
+      "preparation": "调匀面糊，分成小份炸至完全熟透。"
+    },
+    "530": {
+      "source": "BH:Balaleet",
+      "name": "巴林甜细面配蛋饼",
+      "ingredients": "细面条、鸡蛋、糖、小豆蔻",
+      "preparation": "将细面条与糖及小豆蔻一起煮熟，放上完全熟透的蛋饼。"
+    },
+    "531": {
+      "source": "KW:Marag bamya",
+      "name": "科威特秋葵羊肉炖菜",
+      "ingredients": "秋葵、羊肉、番茄、大蒜、洋葱",
+      "preparation": "将羊肉放入番茄酱炖至软嫩，加入秋葵煮熟。"
+    },
+    "532": {
+      "source": "KW:Chicken murabyan-inspired rice",
+      "name": "科威特穆拉比扬风味鸡肉饭",
+      "ingredients": "大米、鸡肉、洋葱、莳萝、香料",
+      "preparation": "将鸡肉与洋葱及香料煮至74°C，加入米和高汤煮至软熟。本版本用鸡肉代替原菜中的虾。"
+    },
+    "533": {
+      "source": "KW:Gers ogaily",
+      "name": "科威特藏红花芝麻蛋糕",
+      "ingredients": "面粉、鸡蛋、糖、小豆蔻、藏红花、芝麻",
+      "preparation": "将鸡蛋和糖打发，轻轻拌入面粉和香料，倒入铺有芝麻的模具烤熟。"
+    },
+    "534": {
+      "source": "KW:Darabeel-inspired pastry",
+      "name": "科威特达拉比尔风味酥卷",
+      "ingredients": "薄酥皮、黄油、糖、肉桂",
+      "preparation": "在酥皮上刷黄油，撒上肉桂糖，卷起烤至酥脆。"
+    },
+    "535": {
+      "source": "YE:Saltah-inspired stew",
+      "name": "也门萨尔塔风味牛肉炖菜",
+      "ingredients": "牛肉、番茄、洋葱、土豆、胡芦巴",
+      "preparation": "将牛肉与蔬菜炖至软嫩，加入少量烹调用胡芦巴调味，趁热食用。"
+    },
+    "536": {
+      "source": "YE:Chicken mandi",
+      "name": "也门曼迪鸡肉饭",
+      "ingredients": "鸡肉、大米、小豆蔻、孜然、高汤",
+      "preparation": "将调味鸡肉烤至内部74°C，用香料高汤煮米饭，搭配食用。本版本采用烤箱。"
+    },
+    "537": {
+      "source": "YE:Bint al-sahn",
+      "name": "也门蜂蜜千层面饼",
+      "ingredients": "面粉、鸡蛋、酵母、酥油、蜂蜜",
+      "preparation": "将发酵面团擀成薄片并与酥油分层摆放，烤至完全熟透，淋上蜂蜜。"
+    },
+    "538": {
+      "source": "YE:Shafout",
+      "name": "也门沙富特酸奶泡饼",
+      "ingredients": "薄饼、酸奶、薄荷、香菜、大蒜",
+      "preparation": "将熟薄饼与巴氏杀菌酸奶及洗净的香草分层摆放，冷藏至食用。"
+    },
+    "539": {
+      "source": "SY:Muhammara",
+      "name": "叙利亚穆哈马拉核桃甜椒酱",
+      "ingredients": "红甜椒、核桃、面包屑、浓缩石榴糖浆",
+      "preparation": "将甜椒烤熟去皮，与核桃、面包屑及石榴糖浆搅打，冷藏保存。"
+    },
+    "540": {
+      "source": "SY:Kibbeh bil sanieh",
+      "name": "叙利亚烤基贝肉饼",
+      "ingredients": "布尔古麦、牛肉末、洋葱、松子",
+      "preparation": "准备好布尔古麦，与肉末混合，再与洋葱及松子分层摆放，烤至中心达到71°C。"
+    },
+    "541": {
+      "source": "SY:Shish barak",
+      "name": "叙利亚酸奶肉饺",
+      "ingredients": "面粉、牛肉末、洋葱、酸奶",
+      "preparation": "将肉馅包入小圆面皮并封口，在小火加热的酸奶酱中炖至馅料达到71°C。"
+    },
+    "542": {
+      "source": "SY:Harak osbao",
+      "name": "叙利亚酸味扁豆意面",
+      "ingredients": "扁豆、意大利面、洋葱、罗望子、香菜",
+      "preparation": "将扁豆与意大利面煮软，用罗望子调味，撒上炸洋葱及香草。"
+    },
+    "543": {
+      "source": "PS:Maftoul",
+      "name": "巴勒斯坦马夫图勒鸡肉麦粒",
+      "ingredients": "马夫图勒麦粒、鸡肉、煮熟的鹰嘴豆、洋葱、高汤",
+      "preparation": "将鸡肉放入高汤煮至内部74°C，按包装说明准备马夫图勒，搭配热鹰嘴豆及鸡肉。"
+    },
+    "544": {
+      "source": "PS:Sumaghiyyeh-inspired stew",
+      "name": "巴勒斯坦苏玛吉耶风味牛肉炖菜",
+      "ingredients": "牛肉、瑞士甜菜叶、煮熟的鹰嘴豆、漆树果粉、芝麻酱",
+      "preparation": "将牛肉炖至软嫩，加入洗净的甜菜叶和鹰嘴豆，用漆树果粉及芝麻酱调味，彻底煮熟。"
+    },
+    "545": {
+      "source": "PS:Qidreh",
+      "name": "巴勒斯坦基德雷羊肉饭",
+      "ingredients": "大米、羊肉、煮熟的鹰嘴豆、大蒜、姜黄",
+      "preparation": "将羊肉炖至软嫩，与大米、鹰嘴豆和调味高汤混合，煮至米饭软熟。"
+    },
+    "546": {
+      "source": "PS:Qatayef with walnuts",
+      "name": "核桃卡塔耶夫甜饼",
+      "ingredients": "面粉、粗粒小麦粉、酵母、核桃、糖浆",
+      "preparation": "将面糊煎成小圆饼，包入核桃并封口，烤至完全熟透，淋上糖浆。"
+    },
+    "547": {
+      "source": "DZ:Rechta",
+      "name": "阿尔及利亚雷什塔鸡肉面",
+      "ingredients": "面条、鸡肉、芜菁、煮熟的鹰嘴豆、肉桂",
+      "preparation": "将鸡肉及蔬菜炖至鸡肉内部74°C，加入鹰嘴豆，搭配熟面条食用。"
+    },
+    "548": {
+      "source": "DZ:Mhajeb",
+      "name": "阿尔及利亚番茄洋葱夹饼",
+      "ingredients": "粗粒小麦粉、面粉、洋葱、番茄、油",
+      "preparation": "揉成柔软面团并拉薄，包入熟洋葱和番茄，折叠后在平底锅上煎熟。"
+    },
+    "549": {
+      "source": "DZ:Tajine zitoune",
+      "name": "阿尔及利亚橄榄鸡肉塔吉锅",
+      "ingredients": "鸡肉、橄榄、胡萝卜、洋葱、柠檬",
+      "preparation": "将鸡肉及蔬菜炖至鸡肉达到74°C，加入橄榄和柠檬并彻底加热。"
+    },
+    "550": {
+      "source": "DZ:Kalb el louz",
+      "name": "阿尔及利亚杏仁粗麦甜糕",
+      "ingredients": "粗粒小麦粉、糖、黄油、杏仁、橙花水",
+      "preparation": "将粗麦粉与黄油和糖混合，烤至熟透金黄，浸入加入食用橙花水的糖浆。"
+    },
+    "551": {
+      "source": "LY:Bazeen",
+      "name": "利比亚巴津大麦团",
+      "ingredients": "大麦粉、水、羊肉、番茄、土豆",
+      "preparation": "将大麦粉加水煮至完全熟透且浓稠，搭配软嫩羊肉和番茄土豆炖菜。"
+    },
+    "552": {
+      "source": "LY:Shorba libiya",
+      "name": "利比亚羊肉米粒面汤",
+      "ingredients": "羊肉、番茄、米粒形意面、煮熟的鹰嘴豆、薄荷",
+      "preparation": "将羊肉放入番茄汤炖至软嫩，加入米粒面及鹰嘴豆，煮至面条软熟并用薄荷调味。"
+    },
+    "553": {
+      "source": "LY:Mbakbaka",
+      "name": "利比亚姆巴克巴卡鸡肉意面",
+      "ingredients": "意大利面、鸡肉、番茄、洋葱、辣椒",
+      "preparation": "将鸡肉放入番茄酱炖至内部74°C，加入意大利面及水煮至软熟。"
+    },
+    "554": {
+      "source": "LY:Asida with date syrup",
+      "name": "椰枣糖浆阿西达面糊",
+      "ingredients": "小麦粉、水、黄油、椰枣糖浆",
+      "preparation": "将面粉搅入水中，边搅拌边煮至完全熟透且顺滑，搭配黄油和椰枣糖浆。"
+    },
+    "555": {
+      "source": "SD:Ful sudani",
+      "name": "苏丹炖蚕豆",
+      "ingredients": "煮熟的蚕豆、番茄、洋葱、柠檬、芝麻油",
+      "preparation": "将豆类加热并稍微压碎，加入洗净的蔬菜、柠檬及油。G6PD缺乏者应避免食用蚕豆。"
+    },
+    "556": {
+      "source": "SD:Salata aswad",
+      "name": "苏丹花生茄子沙拉",
+      "ingredients": "茄子、花生酱、番茄、大蒜、柠檬",
+      "preparation": "将茄子烤软，与花生酱、洗净切碎的番茄、大蒜及柠檬一起压碎。"
+    },
+    "557": {
+      "source": "SD:Bamia stew",
+      "name": "苏丹秋葵牛肉炖菜",
+      "ingredients": "秋葵、牛肉、番茄、洋葱、大蒜",
+      "preparation": "将牛肉与洋葱、番茄炖至软嫩，加入秋葵和大蒜煮熟。"
+    },
+    "558": {
+      "source": "SD:Basbousa",
+      "name": "苏丹巴斯布萨甜糕",
+      "ingredients": "粗粒小麦粉、酸奶、黄油、糖、糖浆",
+      "preparation": "将粗麦粉与酸奶、黄油和糖混合，以180°C烤熟，浸入糖浆。"
+    },
+    "559": {
+      "source": "KE:Githeri",
+      "name": "肯尼亚吉塞里玉米豆炖菜",
+      "ingredients": "煮熟的玉米、煮熟的豆类、洋葱、番茄",
+      "preparation": "炒香洋葱和番茄，加入熟玉米和豆类，炖至内部完全热透。"
+    },
+    "560": {
+      "source": "KE:Irio",
+      "name": "肯尼亚豌豆土豆泥",
+      "ingredients": "土豆、青豌豆、玉米、黄油",
+      "preparation": "将土豆和豌豆煮至软熟，与黄油一起压成泥，拌入熟玉米。"
+    },
+    "561": {
+      "source": "KE:Kachumbari",
+      "name": "肯尼亚卡春巴里沙拉",
+      "ingredients": "番茄、洋葱、辣椒、柠檬、香菜",
+      "preparation": "洗净食材，将番茄及去皮洋葱切碎，与辣椒、香菜和柠檬拌匀，现做现吃。"
+    },
+    "562": {
+      "source": "KE:Mandazi",
+      "name": "东非曼达齐炸面饼",
+      "ingredients": "面粉、酵母、椰奶、糖、小豆蔻",
+      "preparation": "揉好面团并发酵，切成三角形，炸至内部完全熟透。"
+    },
+    "563": {
+      "source": "TZ:Mchuzi wa samaki",
+      "name": "坦桑尼亚椰奶鱼咖喱",
+      "ingredients": "鱼、椰奶、番茄、洋葱、姜黄",
+      "preparation": "将蔬菜放入椰奶并加入姜黄炖煮，加入鱼煮至内部63°C。"
+    },
+    "564": {
+      "source": "TZ:Chipsi mayai",
+      "name": "坦桑尼亚薯条蛋饼",
+      "ingredients": "土豆、鸡蛋、油、盐",
+      "preparation": "将土豆条炸至软熟，倒入打散的蛋液，煮至完全凝固。"
+    },
+    "565": {
+      "source": "TZ:Maharage ya nazi",
+      "name": "坦桑尼亚椰奶炖豆",
+      "ingredients": "煮熟的豆类、椰奶、洋葱、番茄",
+      "preparation": "炒香洋葱及番茄，加入熟豆和椰奶，炖至浓稠。"
+    },
+    "566": {
+      "source": "TZ:Vitumbua",
+      "name": "坦桑尼亚椰奶米粉小圆饼",
+      "ingredients": "米粉、椰奶、酵母、糖、小豆蔻",
+      "preparation": "让面糊发酵，在带圆形凹槽的小煎锅中翻面煎至完全熟透。"
+    },
+    "567": {
+      "source": "UG:Rolex",
+      "name": "乌干达罗莱克斯鸡蛋卷饼",
+      "ingredients": "恰巴提薄饼、鸡蛋、卷心菜、番茄、洋葱",
+      "preparation": "将鸡蛋与洗净切碎的蔬菜煎成蛋饼至凝固，卷入温热的恰巴提薄饼。"
+    },
+    "568": {
+      "source": "UG:Groundnut sauce",
+      "name": "乌干达花生酱汁",
+      "ingredients": "花生酱、洋葱、番茄、水",
+      "preparation": "炖煮洋葱和番茄，搅入花生酱及水，煮至顺滑浓稠。"
+    },
+    "569": {
+      "source": "UG:Posho",
+      "name": "乌干达波绍玉米糊",
+      "ingredients": "玉米粉、水",
+      "preparation": "将玉米粉逐渐搅入热水，按包装说明煮至浓稠且完全熟透。"
+    },
+    "570": {
+      "source": "UG:Luwombo-inspired chicken",
+      "name": "乌干达卢翁博风味蒸鸡",
+      "ingredients": "鸡肉、花生酱、番茄、洋葱、香蕉叶",
+      "preparation": "用洗净且适合接触食品的香蕉叶包裹鸡肉及酱汁，蒸至鸡肉各处均达到74°C。"
+    },
+    "571": {
+      "source": "GH:Waakye",
+      "name": "加纳瓦切豆饭",
+      "ingredients": "大米、煮熟的黑眼豆、水、盐",
+      "preparation": "将大米与熟豆一起炖至软熟。本简化版不使用高粱叶。"
+    },
+    "572": {
+      "source": "GH:Kelewele",
+      "name": "加纳香辣炸大蕉",
+      "ingredients": "熟透的大蕉、生姜、辣椒、油",
+      "preparation": "将大蕉去皮切丁，用生姜和辣椒调味，炸至金黄软熟。"
+    },
+    "573": {
+      "source": "GH:Kontomire-inspired stew",
+      "name": "加纳孔托米雷风味炖菠菜",
+      "ingredients": "菠菜、番茄、洋葱、熟鸡蛋、棕榈油",
+      "preparation": "将洗净的菠菜与番茄及洋葱煮熟，加入熟鸡蛋并彻底加热。本版本使用菠菜。"
+    },
+    "574": {
+      "source": "GH:Nkatenkwan",
+      "name": "加纳花生鸡肉浓汤",
+      "ingredients": "鸡肉、花生酱、番茄、洋葱、高汤",
+      "preparation": "将鸡肉与蔬菜和花生酱炖煮，直至肉达到74°C且汤浓稠。"
+    },
+    "575": {
+      "source": "SN:Ceebu jën-inspired fish rice",
+      "name": "塞内加尔切布詹风味鱼饭",
+      "ingredients": "鱼、大米、番茄、胡萝卜、卷心菜",
+      "preparation": "将蔬菜及大米放入番茄汤煮熟，将鱼煮至内部63°C，搭配食用。"
+    },
+    "576": {
+      "source": "SN:Mafé",
+      "name": "塞内加尔马费花生炖牛肉",
+      "ingredients": "牛肉、花生酱、番茄、红薯、洋葱",
+      "preparation": "将牛肉与洋葱及番茄炖至软嫩，加入红薯和花生酱煮熟。"
+    },
+    "577": {
+      "source": "SN:Pastels with fish",
+      "name": "塞内加尔炸鱼馅饼",
+      "ingredients": "面粉、水、熟鱼肉、洋葱、欧芹",
+      "preparation": "在圆形面皮中包入拨散的熟去骨鱼肉及熟洋葱，封口后炸至面皮熟透。"
+    },
+    "578": {
+      "source": "SN:Thiakry",
+      "name": "塞内加尔蒂亚克里小米甜点",
+      "ingredients": "小米库斯库斯、酸奶、糖、香草",
+      "preparation": "按包装说明煮熟小米库斯库斯，及时冷却，与巴氏杀菌酸奶及糖拌匀，冷藏。"
+    },
+    "579": {
+      "source": "ZA:Bobotie",
+      "name": "南非博博蒂肉末蛋奶烤饼",
+      "ingredients": "牛肉末、洋葱、咖喱粉、面包、牛奶、鸡蛋",
+      "preparation": "将肉末与洋葱及香料煮至71°C，拌入泡软的面包，盖上鸡蛋和牛奶混合液，烤至表层达到71°C。"
+    },
+    "580": {
+      "source": "ZA:Bunny chow",
+      "name": "南非咖喱鸡肉面包盅",
+      "ingredients": "整条面包、鸡肉、土豆、番茄、咖喱香料",
+      "preparation": "将鸡肉咖喱炖至土豆软熟且鸡肉达到74°C，盛入挖空的面包中。"
+    },
+    "581": {
+      "source": "ZA:Melktert",
+      "name": "南非牛奶挞",
+      "ingredients": "酥皮、牛奶、鸡蛋、糖、面粉、肉桂",
+      "preparation": "在酥皮中填入牛奶蛋糊，烤至中心达到71°C，及时冷却后撒肉桂。"
+    },
+    "582": {
+      "source": "ZA:Malva pudding",
+      "name": "南非马尔瓦布丁",
+      "ingredients": "面粉、鸡蛋、糖、杏子果酱、奶油、黄油",
+      "preparation": "将面糊与果酱混合，烤至完全熟透，淋上温热的奶油黄油酱。"
+    },
+    "583": {
+      "source": "ZW:Muriwo une dovi",
+      "name": "津巴布韦花生酱炖绿叶菜",
+      "ingredients": "绿叶菜、花生酱、洋葱、番茄",
+      "preparation": "将洗净的绿叶菜与洋葱、番茄一起炖煮，加入花生酱煮至软熟。"
+    },
+    "584": {
+      "source": "ZW:Dovi chicken",
+      "name": "津巴布韦多维花生鸡",
+      "ingredients": "鸡肉、花生酱、番茄、洋葱",
+      "preparation": "将鸡肉与番茄、洋葱和花生酱炖煮，直至鸡肉内部达到74°C。"
+    },
+    "585": {
+      "source": "ZW:Mupunga une dovi",
+      "name": "津巴布韦花生酱米饭",
+      "ingredients": "大米、花生酱、水、盐",
+      "preparation": "将米饭煮至软熟，搅入稀释的花生酱并彻底加热。"
+    },
+    "586": {
+      "source": "ZW:Mutakura",
+      "name": "津巴布韦穆塔库拉杂豆玉米",
+      "ingredients": "煮熟的玉米、煮熟的豆类、煮熟的花生",
+      "preparation": "将完全煮熟的玉米、豆类和花生混合，加水炖至完全热透且软熟。"
+    },
+    "587": {
+      "source": "ZM:Nshima",
+      "name": "赞比亚恩希马玉米糊",
+      "ingredients": "玉米粉、水",
+      "preparation": "将玉米粉搅入热水，按包装说明煮至顺滑且结实。"
+    },
+    "588": {
+      "source": "ZM:Chikanda-inspired peanut loaf",
+      "name": "赞比亚奇坎达风味花生糕",
+      "ingredients": "磨碎的花生、土豆淀粉、水、辣椒",
+      "preparation": "将花生和淀粉混合物边搅拌边煮至完全熟透且浓稠，倒入容器冷却。本版本不使用野生兰花块茎。"
+    },
+    "589": {
+      "source": "ZM:Kapenta-style dried fish stew",
+      "name": "赞比亚卡彭塔风味干鱼炖菜",
+      "ingredients": "市售干小鱼、番茄、洋葱、油",
+      "preparation": "按包装说明准备鱼，与洋葱及番茄炖至完全熟透，检查是否有坚硬鱼骨。"
+    },
+    "590": {
+      "source": "ZM:Chibwabwa with groundnuts",
+      "name": "赞比亚花生酱炖南瓜叶",
+      "ingredients": "食用级可食用南瓜叶、花生酱、番茄、洋葱",
+      "preparation": "将可食用叶片洗净并去除坚硬叶梗，与洋葱、番茄及花生酱炖至完全软熟。"
+    },
+    "591": {
+      "source": "MG:Ravitoto-inspired greens",
+      "name": "马达加斯加拉维图图风味菠菜炖肉",
+      "ingredients": "菠菜、猪肉、大蒜、洋葱",
+      "preparation": "将猪肉炖至软嫩且安全熟透，加入洗净切碎的菠菜和大蒜煮熟。本版本用菠菜代替木薯叶。"
+    },
+    "592": {
+      "source": "MG:Akoho sy voanio",
+      "name": "马达加斯加椰奶炖鸡",
+      "ingredients": "鸡肉、椰奶、番茄、洋葱、生姜",
+      "preparation": "将鸡肉与椰奶、蔬菜及生姜炖煮，直至肉内部达到74°C。"
+    },
+    "593": {
+      "source": "MG:Mofo gasy",
+      "name": "马达加斯加米粉小圆饼",
+      "ingredients": "米粉、酵母、糖、水",
+      "preparation": "让面糊发酵，分成小份放入圆形凹模平底锅，两面煎至完全熟透。"
+    },
+    "594": {
+      "source": "MG:Lasary voatabia",
+      "name": "马达加斯加番茄沙拉",
+      "ingredients": "番茄、洋葱、青柠、盐",
+      "preparation": "洗净番茄，与去皮洋葱一起切碎，用青柠调味，现做现吃。"
+    },
+    "595": {
+      "source": "US:Mac and cheese",
+      "name": "美式奶酪通心粉",
+      "ingredients": "意大利面、牛奶、面粉、切达奶酪",
+      "preparation": "煮熟意大利面，用牛奶和面粉制作酱汁，将奶酪融入酱中，与面条混合。"
+    },
+    "596": {
+      "source": "US:Blueberry pancakes",
+      "name": "蓝莓松饼",
+      "ingredients": "面粉、牛奶、鸡蛋、蓝莓、泡打粉",
+      "preparation": "调匀面糊，轻轻拌入洗净的蓝莓，做成小饼煎至完全熟透。"
+    },
+    "597": {
+      "source": "US:New England clam chowder",
+      "name": "新英格兰蛤蜊浓汤",
+      "ingredients": "熟蛤蜊、土豆、洋葱、牛奶、奶油",
+      "preparation": "将土豆及洋葱炖至软熟，加入牛奶、奶油和熟蛤蜊，彻底加热。"
+    },
+    "598": {
+      "source": "US:Apple pie",
+      "name": "美式苹果派",
+      "ingredients": "派皮、苹果、糖、肉桂",
+      "preparation": "将苹果片和肉桂糖包入派皮，盖上面皮，烤至完全熟透。"
+    },
+    "599": {
+      "source": "CA:Tourtière",
+      "name": "加拿大图尔蒂埃肉派",
+      "ingredients": "派皮、猪肉末、洋葱、土豆、香料",
+      "preparation": "将肉末与洋葱和土豆煮至71°C，包入派皮，烤至完全熟透。"
     }
   }
 };
