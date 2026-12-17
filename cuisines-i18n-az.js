@@ -1,4 +1,4 @@
-/* Azerbaijani translation: 600/1000; not yet enabled in the UI. */
+/* Azerbaijani translation: 700/1000; not yet enabled in the UI. */
 window.SUNLIGHT_CUISINES_AZ={
   "labels": [
     "Dünya mətbəxləri",
@@ -3612,6 +3612,606 @@ window.SUNLIGHT_CUISINES_AZ={
       "name": "Turtyer – Kanada ətli piroqu",
       "ingredients": "piroq xəmiri, çəkilmiş donuz əti, soğan, kartof, ədviyyatlar",
       "preparation": "Əti soğan və kartofla 71 °C-yə çatanadək bişirin, xəmirin içində bağlayıb tam bişənədək sobada saxlayın."
+    },
+    "600": {
+      "source": "CA:Butter tarts",
+      "name": "Kərə yağlı tartaletlər",
+      "ingredients": "xəmir, kərə yağı, qəhvəyi şəkər, yumurta",
+      "preparation": "Xəmir səbətciklərini yağ, şəkər və yumurta qarışığı ilə doldurun, içlik 71 °C-yə çatanadək bişirin."
+    },
+    "601": {
+      "source": "CA:Split pea soup",
+      "name": "Noxud şorbası",
+      "ingredients": "yarıya bölünmüş noxud, yerkökü, soğan, bişmiş vetçina",
+      "preparation": "Noxud və tərəvəzləri yumşalanadək qaynadın, vetçina əlavə edib yaxşı qızdırın."
+    },
+    "602": {
+      "source": "CA:Maple baked beans",
+      "name": "Ağcaqayın şərbətli soba lobyası",
+      "ingredients": "bişmiş ağ lobya, ağcaqayın şərbəti, soğan, xardal",
+      "preparation": "Lobyanı soğan, şərbət və xardalla qarışdırın, qapaq altında qaynayanadək sobada bişirin."
+    },
+    "603": {
+      "source": "CU:Ropa vieja",
+      "name": "Ropa vyexa – Kuba ət yeməyi",
+      "ingredients": "mal əti, pomidor, bibər, soğan, zirə",
+      "preparation": "Əti yumşalanadək qaynadın, liflərə ayırıb pomidor, bibər və soğanla bişirin."
+    },
+    "604": {
+      "source": "CU:Picadillo",
+      "name": "Pikadilyo",
+      "ingredients": "çəkilmiş mal əti, pomidor, soğan, zeytun, kişmiş",
+      "preparation": "Əti 71 °C-yə çatanadək bişirin, pomidor, soğan, zeytun və kişmiş əlavə edib qaynadın."
+    },
+    "605": {
+      "source": "CU:Tostones",
+      "name": "Tostones – qızardılmış plantan",
+      "ingredients": "yaşıl plantan, yağ, duz",
+      "preparation": "Soyulmuş plantan parçalarını yumşalanadək qızardın, yastılaşdırıb xırtıldayanadək yenidən qızardın."
+    },
+    "606": {
+      "source": "CU:Flan cubano",
+      "name": "Kuba flanı",
+      "ingredients": "yumurta, qatılaşdırılmış süd, süd, şəkər",
+      "preparation": "Yumurta və süd qarışığını qəlibdəki karamelin üzərinə tökün, su hamamında içi 71 °C-yə çatanadək bişirin, dərhal soyudun."
+    },
+    "607": {
+      "source": "JM:Jerk chicken",
+      "name": "Cerk üsulu toyuq",
+      "ingredients": "toyuq, ətirli istiot, kəklikotu, acı bibər, yaşıl soğan",
+      "preparation": "Toyuğu soyuducuda ədviyyatlarla marinad edin, sobada və ya qrildə içi 74 °C-yə çatanadək bişirin."
+    },
+    "608": {
+      "source": "JM:Jamaican beef patty",
+      "name": "Yamayka ətli piroqları",
+      "ingredients": "xəmir, çəkilmiş mal əti, soğan, karri ədviyyatları",
+      "preparation": "Əti ədviyyatlarla 71 °C-yə çatanadək bişirin, xəmir dairələrini doldurub tam bişənədək sobada saxlayın."
+    },
+    "609": {
+      "source": "JM:Festival",
+      "name": "Festival – qızardılmış xəmir",
+      "ingredients": "un, qarğıdalı yarması, şəkər, qabartma tozu, su",
+      "preparation": "Xəmir hazırlayın, kiçik uzunsov parçalar formalaşdırıb içi bişənədək qızardın."
+    },
+    "610": {
+      "source": "JM:Callaloo-style greens",
+      "name": "Kalalu üslubunda göyərti",
+      "ingredients": "ispanaq, pomidor, soğan, kəklikotu",
+      "preparation": "Yuyulmuş ispanağı soğan, pomidor və kəklikotu ilə yumşalanadək qovurun. İspanaqlı variantdır."
+    },
+    "611": {
+      "source": "DO:Sancocho dominicano",
+      "name": "Dominikan sankoçosu",
+      "ingredients": "toyuq, mal əti, balqabaq, plantan, kartof",
+      "preparation": "Mal ətini yumşalanadək qaynadın, toyuq və tərəvəzləri əlavə edib toyuq 74 °C-yə çatanadək və tərəvəzlər yumşalanadək bişirin."
+    },
+    "612": {
+      "source": "DO:Habichuelas guisadas",
+      "name": "Abiçuelas gisadas – souslu lobya",
+      "ingredients": "bişmiş lobya, pomidor, soğan, sarımsaq, oregano",
+      "preparation": "Bişmiş lobyanı qovrulmuş ətirli ərzaqlar və pomidorla qatılaşanadək bişirin."
+    },
+    "613": {
+      "source": "DO:Pollo guisado",
+      "name": "Poyo gisado – souslu toyuq",
+      "ingredients": "toyuq, pomidor, bibər, soğan, oregano",
+      "preparation": "Toyuğu qızardın, tərəvəz əlavə edib ət 74 °C-yə çatanadək bişirin."
+    },
+    "614": {
+      "source": "DO:Habichuelas con dulce",
+      "name": "Abiçuelas kon dulse – şirin lobya",
+      "ingredients": "bişmiş qırmızı lobya, süd, kokos südü, şəkər, darçın",
+      "preparation": "Bişmiş lobyanı südlə blenderdən keçirin, kokos südü, şəkər və darçınla krem halına gələnədək qaynadın."
+    },
+    "615": {
+      "source": "CR:Olla de carne",
+      "name": "Oya de karne – ət şorbası",
+      "ingredients": "mal əti, qarğıdalı, kartof, yerkökü, balqabaq",
+      "preparation": "Əti yumşalanadək qaynadın, tərəvəz əlavə edib yumşalanadək bişirin."
+    },
+    "616": {
+      "source": "CR:Chorreadas",
+      "name": "Çorreadas – qarğıdalı blinləri",
+      "ingredients": "təzə qarğıdalı, un, süd, yağ",
+      "preparation": "Qarğıdalını un və südlə blenderdən keçirin, kiçik blinləri tam bişənədək qızardın."
+    },
+    "617": {
+      "source": "CR:Picadillo de chayote",
+      "name": "Çayotlu pikadilyo",
+      "ingredients": "çayot, soğan, çəkilmiş mal əti, sarımsaq",
+      "preparation": "Əti 71 °C-yə çatanadək bişirin, soyulub kub şəklində doğranmış çayot və soğan əlavə edib yumşalanadək qaynadın."
+    },
+    "618": {
+      "source": "CR:Arroz con pollo",
+      "name": "Arros kon poyo – toyuqlu düyü",
+      "ingredients": "düyü, toyuq, yerkökü, bibər, yaşıl noxud",
+      "preparation": "Toyuğu 74 °C-yə çatanadək bişirin, liflərə ayırıb bulyonda bişmiş düyü və tərəvəzlərlə birləşdirin."
+    },
+    "619": {
+      "source": "CL:Pastel de choclo",
+      "name": "Pastel de çoklo – qarğıdalı piroqu",
+      "ingredients": "qarğıdalı, süd, çəkilmiş mal əti, soğan",
+      "preparation": "Əti soğanla 71 °C-yə çatanadək bişirin, bişmiş qarğıdalı püresi ilə örtüb isti və qızılı rəngli olanadək sobada saxlayın."
+    },
+    "620": {
+      "source": "CL:Cazuela de ave",
+      "name": "Kasuela de ave – toyuq şorbası",
+      "ingredients": "toyuq, kartof, balqabaq, qarğıdalı, düyü",
+      "preparation": "Toyuğu tərəvəz və düyü ilə yumşalanadək və toyuq 74 °C-yə çatanadək qaynadın."
+    },
+    "621": {
+      "source": "CL:Sopaipillas",
+      "name": "Sopaypilyas – balqabaqlı kökələr",
+      "ingredients": "un, bişmiş balqabaq, kərə yağı, yağ",
+      "preparation": "Balqabaq və undan xəmir yoğurun, dairələr kəsib tam bişənədək qızardın."
+    },
+    "622": {
+      "source": "CL:Leche asada",
+      "name": "Leçe asada – südlü soba kremi",
+      "ingredients": "süd, yumurta, şəkər, vanil",
+      "preparation": "Ərzaqları çalın, qabda ortası 71 °C-yə çatanadək bişirin, dərhal soyudun."
+    },
+    "623": {
+      "source": "EC:Locro de papa",
+      "name": "Lokro de papa – kartof şorbası",
+      "ingredients": "kartof, süd, soğan, pendir, annatto",
+      "preparation": "Kartofu soğan və annatto ilə qaynadın, qismən əzin, süd və pendir əlavə edib yaxşı qızdırın."
+    },
+    "624": {
+      "source": "EC:Encebollado",
+      "name": "Enseboyado – tuna şorbası",
+      "ingredients": "tuna, sənaye üsulu ilə soyulmuş yeməli maniok, pomidor, soğan, laym",
+      "preparation": "Emal edilmiş yeməli manioku təlimata uyğun hazırlayın. Tunanı pomidorlu bulyonda 63 °C-yə çatanadək bişirin, maniok və laymlı soğan əlavə edin."
+    },
+    "625": {
+      "source": "EC:Bolón de verde",
+      "name": "Bolon de verde – plantan kürəcikləri",
+      "ingredients": "yaşıl plantan, pendir, yağ",
+      "preparation": "Soyulmuş plantanı yumşalanadək bişirin, pendirlə əzin, kürəciklər düzəldib hər tərəfi yaxşı qızanadək qızardın."
+    },
+    "626": {
+      "source": "EC:Arroz con menestra",
+      "name": "Arros kon menestra – mərcili düyü",
+      "ingredients": "düyü, mərci, pomidor, soğan, zirə",
+      "preparation": "Mərcini tərəvəzlərlə yumşalanadək qaynadın, bişmiş düyü ilə verin."
+    },
+    "627": {
+      "source": "BO:Silpancho",
+      "name": "Silpanço – mal əti şnitseli",
+      "ingredients": "mal əti dilimi, çörək ovuntusu, düyü, kartof, yumurta",
+      "preparation": "Bütöv ət dilimini ovuntuya bulayıb 63 °C-yə çatanadək qızardın, üç dəqiqə dincəldin. Bişmiş düyü, kartof və tam bişmiş yumurta ilə verin."
+    },
+    "628": {
+      "source": "BO:Salteñas-inspired pastry",
+      "name": "Saltenya üslubunda piroqlar",
+      "ingredients": "xəmir, çəkilmiş mal əti, kartof, yaşıl noxud, soğan",
+      "preparation": "Ət içliyini tərəvəzlərlə 71 °C-yə çatanadək bişirin, dərhal soyudun, xəmiri doldurub tam bişənədək sobada saxlayın."
+    },
+    "629": {
+      "source": "BO:Majadito",
+      "name": "Maxadito – mal ətli düyü",
+      "ingredients": "düyü, bişmiş mal əti, soğan, pomidor, yumurta",
+      "preparation": "Düyünü pomidor və soğanla bişirin, liflərə ayrılmış bişmiş ət əlavə edib yaxşı qızdırın, bişmiş yumurta ilə verin."
+    },
+    "630": {
+      "source": "BO:Humintas al horno",
+      "name": "Humintas al orno – sobada qarğıdalı",
+      "ingredients": "təzə qarğıdalı, pendir, kərə yağı, anis",
+      "preparation": "Qarğıdalını üyüdün, pendir, yağ və anislə qarışdırın, kiçik qablarda bərkiyənədək bişirin."
+    },
+    "631": {
+      "source": "PY:Chipa",
+      "name": "Çipa – pendirli halqalar",
+      "ingredients": "sənaye üsulu ilə hazırlanmış yeməli maniok nişastası, pendir, yumurta, kərə yağı",
+      "preparation": "Xəmir hazırlayın, halqalar düzəldib tam bişənədək sobada saxlayın."
+    },
+    "632": {
+      "source": "PY:Mbejú",
+      "name": "Mbecu – pendirli yastı çörək",
+      "ingredients": "sənaye üsulu ilə hazırlanmış yeməli maniok nişastası, pendir, kərə yağı, süd",
+      "preparation": "Ovulan xəmir hazırlayın, tavaya sıxıb hər iki tərəfdən tam bişirin."
+    },
+    "633": {
+      "source": "PY:Bori bori",
+      "name": "Bori bori – xəmir kürəcikli toyuq şorbası",
+      "ingredients": "toyuq, bulyon, qarğıdalı yarması, pendir, tərəvəzlər",
+      "preparation": "Toyuq və tərəvəzləri toyuğun daxili temperaturu 74 °C-yə çatanadək qaynadın, yarma və pendirdən kiçik kürəciklər əlavə edib tam bişirin."
+    },
+    "634": {
+      "source": "PY:Chipa guasu",
+      "name": "Çipa quasu – qarğıdalılı soba yeməyi",
+      "ingredients": "təzə qarğıdalı, süd, pendir, yumurta, soğan",
+      "preparation": "Qarğıdalını südlə blenderdən keçirin, yumşaldılmış soğan, pendir və yumurta əlavə edib içi 71 °C-yə çatanadək bişirin."
+    },
+    "635": {
+      "source": "AU:Lamingtons",
+      "name": "Laminqtonlar – kokoslu biskvit",
+      "ingredients": "biskvit, kakao, şəkər kirşanı, kokos",
+      "preparation": "Bişmiş biskviti kub şəklində kəsin, kakaolu qlazura batırıb kokosa bulayın."
+    },
+    "636": {
+      "source": "AU:Australian meat pie",
+      "name": "Avstraliya ətli piroqu",
+      "ingredients": "xəmir, çəkilmiş mal əti, soğan, ət sousu",
+      "preparation": "Əti soğan və sousla 71 °C-yə çatanadək bişirin, xəmiri doldurub tam bişənədək sobada saxlayın."
+    },
+    "637": {
+      "source": "AU:ANZAC biscuits",
+      "name": "ANZAC peçenyeləri",
+      "ingredients": "yulaf lopaları, un, kokos, qızılı şəkər şərbəti, kərə yağı",
+      "preparation": "Quru ərzaqları əridilmiş yağ və şərbətlə qarışdırın, peçenyelər düzəldib tam bişirin."
+    },
+    "638": {
+      "source": "AU:Pumpkin soup",
+      "name": "Balqabaq şorbası",
+      "ingredients": "balqabaq, soğan, bulyon, qaymaq",
+      "preparation": "Balqabaq və soğanı bulyonda yumşalanadək qaynadın, blenderdən keçirib qaymaq əlavə edin və yaxşı qızdırın."
+    },
+    "639": {
+      "source": "NZ:Hāngī-inspired oven meal",
+      "name": "Hanqi üslubunda soba yeməyi",
+      "ingredients": "toyuq, şirin kartof, balqabaq, kələm",
+      "preparation": "Toyuq və tərəvəzləri qapaqlı qabda tərəvəzlər yumşalanadək və toyuq 74 °C-yə çatanadək sobada bişirin. Soba variantıdır."
+    },
+    "640": {
+      "source": "NZ:Pavlova",
+      "name": "Pavlova",
+      "ingredients": "yumurta ağı, şəkər, qarğıdalı nişastası, qaymaq, meyvə",
+      "preparation": "Pasterizə edilmiş yumurta ağlarını şəkərlə çalın, bezeni bərkiyənədək bişirin, soyudub çalınmış qaymaq və yuyulmuş meyvələrlə bəzəyin."
+    },
+    "641": {
+      "source": "NZ:Afghan biscuits",
+      "name": "Əfqan peçenyeləri",
+      "ingredients": "un, kərə yağı, kakao, qarğıdalı lopaları, şokolad",
+      "preparation": "Xəmiri qarğıdalı lopaları ilə qarışdırın, kiçik peçenyeləri tam bişirin, soyudub şokoladlı qlazurla örtün."
+    },
+    "642": {
+      "source": "NZ:Māori fry bread",
+      "name": "Maori qızardılmış çörəyi",
+      "ingredients": "un, maya, su, duz, yağ",
+      "preparation": "Mayalı xəmirin qalxmasını gözləyin, kiçik parçalar düzəldib içi tam bişənədək qızardın."
+    },
+    "643": {
+      "source": "FJ:Fish lolo",
+      "name": "Lolo – kokoslu balıq",
+      "ingredients": "balıq, kokos südü, soğan, pomidor",
+      "preparation": "Balığı tərəvəz və kokos südü ilə içi 63 °C-yə çatanadək bişirin."
+    },
+    "644": {
+      "source": "FJ:Fijian chicken curry",
+      "name": "Fici toyuq karrisi",
+      "ingredients": "toyuq, kartof, soğan, sarımsaq, karri ədviyyatları",
+      "preparation": "Toyuq və kartofu ədviyyatlarla kartof yumşalanadək və ət 74 °C-yə çatanadək bişirin."
+    },
+    "645": {
+      "source": "FJ:Vakalolo-inspired coconut pudding",
+      "name": "Vakalolo üslubunda kokos pudinqi",
+      "ingredients": "sənaye üsulu ilə hazırlanmış yeməli maniok unu, kokos südü, şəkər",
+      "preparation": "Emal edilmiş maniok ununu qablaşdırmadakı təlimata uyğun kokos südü və şəkərlə tam bişənədək hazırlayın. Uyğunlaşdırılmış variantdır."
+    },
+    "646": {
+      "source": "FJ:Lovo-inspired roasted vegetables",
+      "name": "Lovo üslubunda soba tərəvəzləri",
+      "ingredients": "şirin kartof, balqabaq, bişirmə bananı, kokos südü",
+      "preparation": "Soyulmuş tərəvəzləri kokos südü ilə qapaqlı qabda yumşalanadək sobada bişirin. Soba variantıdır."
+    },
+    "647": {
+      "source": "WS:Pani popo",
+      "name": "Pani popo – kokos südlü bulkalar",
+      "ingredients": "un, maya, su, kokos südü, şəkər",
+      "preparation": "Qalxmış xəmirdən bulkalar düzəldin, ətrafına şirinləşdirilmiş kokos südü töküb tam bişirin."
+    },
+    "648": {
+      "source": "WS:Fa'alifu fa'i",
+      "name": "Fa alifu fai – kokoslu banan",
+      "ingredients": "yaşıl bişirmə bananı, kokos südü, soğan",
+      "preparation": "Soyulmuş bananları yumşalanadək qaynadın, süzüb kokos südü və soğanla bişirin."
+    },
+    "649": {
+      "source": "WS:Koko alaisa",
+      "name": "Koko alaysa – kakaolu düyü",
+      "ingredients": "düyü, kakao, kokos südü, şəkər",
+      "preparation": "Düyünü yumşalanadək bişirin, kakao, kokos südü və şəkər əlavə edib krem halına gələnədək qaynadın."
+    },
+    "650": {
+      "source": "WS:Palusami-inspired spinach",
+      "name": "Palusami üslubunda ispanaq",
+      "ingredients": "ispanaq, kokos qaymağı, soğan",
+      "preparation": "Yuyulmuş ispanaq və soğanı kokos qaymağı ilə qapaqlı qabda yumşalanadək sobada bişirin. İspanaqlı variantdır."
+    },
+    "651": {
+      "source": "TO:Lu pulu-inspired beef",
+      "name": "Lu pulu üslubunda mal əti",
+      "ingredients": "bişmiş duzlanmış mal əti, ispanaq, kokos südü, soğan",
+      "preparation": "Bişmiş ət, yuyulmuş ispanaq və soğanı kokos südü ilə hər tərəfi yaxşı qızanadək sobada bişirin. İspanaqlı variantdır."
+    },
+    "652": {
+      "source": "TO:'Otai",
+      "name": "Otay – qarpız içkisi",
+      "ingredients": "qarpız, kokos südü, laym",
+      "preparation": "Qarpızın qabığını kəsməzdən əvvəl yuyun, lətini soyudulmuş kokos südü və laymla əzin, dərhal verin."
+    },
+    "653": {
+      "source": "TO:Topai",
+      "name": "Topay – xəmir kürəcikləri",
+      "ingredients": "un, su, qabartma tozu, kokos südü",
+      "preparation": "Xəmir hazırlayın, kiçik kürəcikləri içi bişənədək qaynadın, qızdırılmış kokos südü ilə verin."
+    },
+    "654": {
+      "source": "TO:Faikakai mei",
+      "name": "Faykakay mei – şirin souslu çörək ağacı meyvəsi",
+      "ingredients": "yeməli çörək ağacı meyvəsi, kokos südü, şəkər",
+      "preparation": "Meyvənin qabığını və özəyini çıxarın, yumşalanadək qaynadın, vam odda hazırlanmış kokoslu şəkər sousu ilə verin."
+    },
+    "655": {
+      "source": "PG:Kaukau with coconut",
+      "name": "Kaukau – kokoslu şirin kartof",
+      "ingredients": "şirin kartof, kokos südü, duz",
+      "preparation": "Soyulmuş şirin kartofu kokos südündə yumşalanadək qaynadın."
+    },
+    "656": {
+      "source": "PG:Saksak-inspired dumplings",
+      "name": "Saksak üslubunda xəmir kürəcikləri",
+      "ingredients": "sənaye üsulu ilə hazırlanmış saqo nişastası, banan, kokos südü",
+      "preparation": "Əzilmiş bananı saqo nişastası ilə qarışdırın, kiçik porsiyaları tam bişənədək buxarda saxlayın, qızdırılmış kokos südü ilə verin."
+    },
+    "657": {
+      "source": "PG:Coconut fish stew",
+      "name": "Kokoslu balıq yeməyi",
+      "ingredients": "balıq, kokos südü, pomidor, soğan",
+      "preparation": "Tərəvəzləri kokos südündə qaynadın, balığı əlavə edib içi 63 °C-yə çatanadək bişirin."
+    },
+    "658": {
+      "source": "PG:Pumpkin and greens",
+      "name": "Balqabaq və göyərti",
+      "ingredients": "balqabaq, ispanaq, kokos südü",
+      "preparation": "Balqabağı yumşalanadək qaynadın, yuyulmuş ispanaq və kokos südü əlavə edib tam bişirin."
+    },
+    "659": {
+      "source": "VU:Tuluk-inspired parcels",
+      "name": "Tuluk üslubunda içlikli xəmir",
+      "ingredients": "sənaye üsulu ilə hazırlanmış yeməli maniok unu, çəkilmiş mal əti, soğan, kokos südü",
+      "preparation": "Maniok xəmirini qablaşdırmadakı təlimata uyğun hazırlayın, bişmiş ət və soğanla doldurun, xəmir bişənədək və içlik 74 °C-yə çatanadək buxarda saxlayın."
+    },
+    "660": {
+      "source": "VU:Simboro-inspired rolls",
+      "name": "Simboro üslubunda ruletlər",
+      "ingredients": "şirin kartof, kələm yarpaqları, kokos südü",
+      "preparation": "Rəndələnmiş şirin kartofu qaynar suda yumşaldılmış kələm yarpaqlarına bükün, kokos südündə yumşalanadək qaynadın."
+    },
+    "661": {
+      "source": "VU:Island fish parcels",
+      "name": "Ada üsulu yarpaqda balıq",
+      "ingredients": "balıq, kokos südü, laym, qida üçün yararlı banan yarpaqları",
+      "preparation": "Balığı kokos südü ilə təmizlənmiş yarpaqlara bükün, içi 63 °C-yə çatanadək buxarda bişirib laym əlavə edin."
+    },
+    "662": {
+      "source": "VU:Breadfruit with coconut",
+      "name": "Kokoslu çörək ağacı meyvəsi",
+      "ingredients": "yeməli çörək ağacı meyvəsi, kokos südü, duz",
+      "preparation": "Meyvəni soyub özəyini çıxarın, yumşalanadək qaynadın, kokos südü əlavə edib qızdırın."
+    },
+    "663": {
+      "source": "SB:Coconut sweet potato mash",
+      "name": "Kokoslu şirin kartof püresi",
+      "ingredients": "şirin kartof, kokos qaymağı, duz",
+      "preparation": "Soyulmuş şirin kartofu qaynadın, kokos qaymağı ilə əzib yaxşı qızdırın."
+    },
+    "664": {
+      "source": "SB:Baked plantains",
+      "name": "Sobada plantan",
+      "ingredients": "yetişmiş plantan, kokos südü",
+      "preparation": "Plantanı soyub dilimləyin, kokos südü ilə yumşalanadək sobada bişirin."
+    },
+    "665": {
+      "source": "SB:Tuna and pumpkin soup",
+      "name": "Tuna və balqabaq şorbası",
+      "ingredients": "tuna, balqabaq, soğan, kokos südü",
+      "preparation": "Balqabaq və soğanı yumşalanadək qaynadın, tuna və kokos südü əlavə edib balıq 63 °C-yə çatanadək bişirin."
+    },
+    "666": {
+      "source": "SB:Island greens with coconut",
+      "name": "Kokoslu ada göyərtisi",
+      "ingredients": "ispanaq, soğan, kokos südü",
+      "preparation": "Yuyulmuş ispanaq və soğanı kokos südündə yumşalanadək bişirin."
+    },
+    "667": {
+      "source": "BN:Nasi katok",
+      "name": "Nasi katok – toyuqlu düyü",
+      "ingredients": "düyü, toyuq, acı bibər, soğan",
+      "preparation": "Düyünü bişirin, toyuğu içi 74 °C-yə çatanadək qızardın və ya sobada bişirin, bişmiş bibər-soğan sousu ilə verin."
+    },
+    "668": {
+      "source": "BN:Kelupis",
+      "name": "Kelupis – yarpaqda yapışqan düyü",
+      "ingredients": "yapışqan düyü, kokos südü, qida üçün yararlı banan yarpaqları",
+      "preparation": "İsladılmış düyünü kokos südü ilə təmizlənmiş yarpaqlara bükün, düyü yumşalanadək buxarda bişirin."
+    },
+    "669": {
+      "source": "BN:Pulut panggang",
+      "name": "Pulut panqqanq – içlikli yapışqan düyü",
+      "ingredients": "yapışqan düyü, bişmiş krevet, kokos, banan yarpaqları",
+      "preparation": "Bişmiş yapışqan düyünü bişmiş krevet və kokosla doldurun, təmizlənmiş qida üçün yararlı yarpaqlara büküb hər tərəfi yaxşı qızanadək qril edin."
+    },
+    "670": {
+      "source": "BN:Kuih cincin",
+      "name": "Kuyh çinçin – şirin halqalar",
+      "ingredients": "düyü unu, palma şəkəri, su, yağ",
+      "preparation": "Unu həll edilmiş şəkərlə qarışdırın, kiçik halqalar düzəldib tam bişənədək qızardın."
+    },
+    "671": {
+      "source": "TL:Ikan sabuko-inspired fish",
+      "name": "İkan sabuko üslubunda balıq",
+      "ingredients": "balıq, tamarind, acı bibər, sarımsaq",
+      "preparation": "Balığı tamarind və ədviyyatlarla dadlandırın, içi 63 °C-yə çatanadək qril edin."
+    },
+    "672": {
+      "source": "TL:Feijoada",
+      "name": "Feyjoada – donuz ətli lobya",
+      "ingredients": "bişmiş lobya, donuz əti, pomidor, soğan",
+      "preparation": "Əti tərəvəzlərlə təhlükəsiz bişib yumşalanadək qaynadın, lobya əlavə edib yaxşı qızdırın."
+    },
+    "673": {
+      "source": "TL:Bibinka-inspired coconut cake",
+      "name": "Bibinka üslubunda kokoslu keks",
+      "ingredients": "düyü unu, kokos südü, yumurta, şəkər",
+      "preparation": "Xəmiri çalın, tam bərkiyib ortası 71 °C-yə çatanadək sobada bişirin."
+    },
+    "674": {
+      "source": "TL:Corn and pumpkin soup",
+      "name": "Qarğıdalı və balqabaq şorbası",
+      "ingredients": "qarğıdalı, balqabaq, soğan, bulyon",
+      "preparation": "Tərəvəzləri bulyonda yumşalanadək qaynadın."
+    },
+    "675": {
+      "source": "BT:Kewa datshi",
+      "name": "Keva datşi – pendirli kartof",
+      "ingredients": "kartof, pendir, acı bibər, kərə yağı",
+      "preparation": "Dilimlənmiş kartofu bibərlə yumşalanadək qaynadın, pasterizə edilmiş pendir əlavə edib əridin."
+    },
+    "676": {
+      "source": "BT:Shamu datshi",
+      "name": "Şamu datşi – pendirli göbələk",
+      "ingredients": "yetişdirilmiş göbələk, pendir, acı bibər, soğan",
+      "preparation": "Göbələyi soğan və bibərlə yaxşı bişirin, pendir əlavə edib əridin."
+    },
+    "677": {
+      "source": "BT:Jasha maru",
+      "name": "Caşa maru – Butan toyuğu",
+      "ingredients": "toyuq, zəncəfil, pomidor, sarımsaq, acı bibər",
+      "preparation": "Kub şəklində doğranmış toyuğu tərəvəz və ədviyyatlarla toyuq 74 °C-yə çatanadək bişirin."
+    },
+    "678": {
+      "source": "BT:Hoentay-inspired dumplings",
+      "name": "Hoentay üslubunda xəmir parçaları",
+      "ingredients": "qarabaşaq unu, şalğam yarpaqları, pendir, soğan",
+      "preparation": "Qarabaşaq xəmirini bişmiş yeməli göyərti və pendirlə doldurun, tam bişənədək buxarda saxlayın."
+    },
+    "679": {
+      "source": "MV:Garudhiya",
+      "name": "Qarudiya – tuna bulyonu",
+      "ingredients": "tuna, su, duz, laym, soğan",
+      "preparation": "Tunanı içi 63 °C-yə çatanadək qaynadın, bulyonu laym və soğanla verin."
+    },
+    "680": {
+      "source": "MV:Mas riha",
+      "name": "Mas riha – tuna karrisi",
+      "ingredients": "tuna, kokos südü, karri ədviyyatları, soğan",
+      "preparation": "Soğan və ədviyyatları kokos südündə qaynadın, tunanı əlavə edib 63 °C-yə çatanadək bişirin."
+    },
+    "681": {
+      "source": "MV:Bajiya",
+      "name": "Baciya – tunalı piroqlar",
+      "ingredients": "xəmir, bişmiş tuna, soğan, karri ədviyyatları",
+      "preparation": "Xəmiri bişmiş tuna və soğanla doldurun, bağlayıb tam bişənədək qızardın."
+    },
+    "682": {
+      "source": "MV:Saagu bondibai",
+      "name": "Saaqu bondibay – saqo deserti",
+      "ingredients": "qida üçün yararlı saqo, kokos südü, şəkər, hil",
+      "preparation": "Saqonu təlimata uyğun yarımşəffaf olanadək bişirin, kokos südü və ədviyyat əlavə edib qatılaşanadək qaynadın."
+    },
+    "683": {
+      "source": "AF:Kabuli palaw",
+      "name": "Kabuli plov",
+      "ingredients": "düyü, quzu əti, yerkökü, kişmiş, zirə",
+      "preparation": "Əti yumşalanadək qaynadın, düyünü bulyonda bişirin, üzərinə qovrulmuş yerkökü və kişmiş qoyun."
+    },
+    "684": {
+      "source": "AF:Bolani",
+      "name": "Bolani – kartoflu yastı çörək",
+      "ingredients": "un, su, kartof, yaşıl soğan",
+      "preparation": "Nazik xəmiri bişmiş kartof püresi və yaşıl soğanla doldurun, qatlayıb tam bişənədək qızardın."
+    },
+    "685": {
+      "source": "AF:Ashak",
+      "name": "Aşak – kəvərli xəmir",
+      "ingredients": "xəmir, kəvər, qatıq, çəkilmiş mal əti",
+      "preparation": "Kəvər içlikli xəmir parçalarını tam bişənədək qaynadın, qatıq və 71 °C-yə çatanadək bişirilmiş ət sousu ilə verin."
+    },
+    "686": {
+      "source": "AF:Firni",
+      "name": "Firni – südlü pudinq",
+      "ingredients": "süd, düyü unu, şəkər, hil",
+      "preparation": "Düyü ununu südə çalaraq əlavə edin, tam bişib qatılaşanadək qaynadın, dərhal soyudun."
+    },
+    "687": {
+      "source": "TM:Palaw",
+      "name": "Türkmən plovu",
+      "ingredients": "düyü, quzu əti, yerkökü, soğan",
+      "preparation": "Əti və tərəvəzləri yumşalanadək qaynadın, düyü və su əlavə edib yumşalanadək bişirin."
+    },
+    "688": {
+      "source": "TM:Ichlekli",
+      "name": "İçləkli – ətli piroq",
+      "ingredients": "un, çəkilmiş quzu əti, soğan, su",
+      "preparation": "Ədviyyatlı əti nazik xəmirin içində bağlayın, içlik 71 °C-yə çatanadək sobada bişirin."
+    },
+    "689": {
+      "source": "TM:Gutap with greens",
+      "name": "Göyərtili qutap",
+      "ingredients": "un, su, ispanaq, soğan",
+      "preparation": "Nazik xəmiri bişmiş ispanaq və soğanla doldurun, qatlayıb tam bişənədək qızardın."
+    },
+    "690": {
+      "source": "TM:Pishme",
+      "name": "Pişme – qızardılmış xəmir",
+      "ingredients": "un, maya, süd, yağ",
+      "preparation": "Xəmirin qalxmasını gözləyin, kiçik parçalara kəsib içi tam bişənədək qızardın."
+    },
+    "691": {
+      "source": "KP:Onban-inspired rice soup",
+      "name": "Onban üslubunda düyü şorbası",
+      "ingredients": "düyü, toyuq, göbələk, bulyon",
+      "preparation": "Toyuğu bulyonda 74 °C-yə çatanadək bişirin, bişmiş göbələklər əlavə edib düyünün üzərində verin."
+    },
+    "692": {
+      "source": "KP:Nokdujeon",
+      "name": "Nokducon – maş blinləri",
+      "ingredients": "maş, soğan, kimçi, yağ",
+      "preparation": "Maşı soyuducuda isladın, üyüdün, tərəvəzlərlə qarışdırıb blinləri tam bişənədək qızardın."
+    },
+    "693": {
+      "source": "KP:Dubu bap-inspired tofu rice",
+      "name": "Dubu bap üslubunda tofulu düyü",
+      "ingredients": "bərk tofu, düyü, acı bibər, yaşıl soğan",
+      "preparation": "Tofu ciblərini yaxşı qızanadək qızardın, təzə bişmiş düyü ilə doldurub bibər və yaşıl soğanla dadlandırın."
+    },
+    "694": {
+      "source": "KP:Songpyeon-inspired rice cakes",
+      "name": "Sonqpyon üslubunda düyü kökələri",
+      "ingredients": "düyü unu, su, küncüt, şəkər",
+      "preparation": "Düyü xəmirini küncüt və şəkərlə doldurun, bağlayıb tam bişənədək buxarda saxlayın."
+    },
+    "695": {
+      "source": "BY:Machanka",
+      "name": "Maçanka – souslu donuz əti",
+      "ingredients": "donuz əti, soğan, un, xama",
+      "preparation": "Əti yumşalıb təhlükəsiz bişənədək qaynadın, sousu un və xama ilə qatılaşdırıb tam bişirin."
+    },
+    "696": {
+      "source": "BY:Kartofelnaya babka",
+      "name": "Kartof babkası",
+      "ingredients": "kartof, soğan, yumurta, bişmiş bekon",
+      "preparation": "Rəndələnmiş kartofu soğan, yumurta və bekonla qarışdırın, kartof yumşalanadək və ortası 71 °C-yə çatanadək sobada bişirin."
+    },
+    "697": {
+      "source": "BY:Kolduny",
+      "name": "Koldunı – ətli kartof kökələri",
+      "ingredients": "kartof, çəkilmiş donuz əti, soğan, nişasta",
+      "preparation": "Ədviyyatlı əti rəndələnmiş kartof qarışığının içində bağlayın, içlik 71 °C-yə çatanadək vam odda qızardın."
+    },
+    "698": {
+      "source": "BY:Krambambula-inspired spiced tea",
+      "name": "Krambambula üslubunda ədviyyatlı çay",
+      "ingredients": "çay, bal, darçın, mixək",
+      "preparation": "Çayı ədviyyatlarla dəmləyin, süzüb bal əlavə edin. Alkoqolsuz variantdır."
+    },
+    "699": {
+      "source": "RU:Shchi",
+      "name": "Şi – kələm şorbası",
+      "ingredients": "kələm, kartof, yerkökü, soğan, bulyon",
+      "preparation": "Doğranmış tərəvəzləri bulyonda yumşalanadək qaynadın."
     }
   }
 };
