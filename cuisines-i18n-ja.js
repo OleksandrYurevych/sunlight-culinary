@@ -1,4 +1,4 @@
-/* Japanese translation: 100/1000; not yet enabled in the UI. */
+/* Japanese translation: 200/1000; not yet enabled in the UI. */
 window.SUNLIGHT_CUISINES_JA={
   "labels": [
     "世界の料理",
@@ -612,6 +612,606 @@ window.SUNLIGHT_CUISINES_JA={
       "name": "ロマザヴァ風煮込み",
       "ingredients": "牛肉、食用葉野菜、トマト、しょうが",
       "preparation": "牛肉をトマトとしょうがで柔らかく煮込み、洗った食用葉野菜を加えて十分に加熱する。"
+    },
+    "100": {
+      "source": "US:Cornbread",
+      "name": "コーンブレッド",
+      "ingredients": "とうもろこし粉、小麦粉、牛乳、卵、ベーキングパウダー",
+      "preparation": "粉類と液体の材料を混ぜ、200°Cで中心が固まるまで焼く。"
+    },
+    "101": {
+      "source": "CA:Poutine",
+      "name": "プーティン",
+      "ingredients": "じゃがいも、チーズカード、グレービーソース",
+      "preparation": "細切りのじゃがいもを焼くか揚げ、殺菌済みチーズカードと熱いグレービーソースをかける。"
+    },
+    "102": {
+      "source": "CU:Moros y cristianos",
+      "name": "キューバ風黒豆ご飯",
+      "ingredients": "米、加熱済み黒豆、玉ねぎ、クミン",
+      "preparation": "玉ねぎとクミンを炒め、米、煮豆、水を加え、米が柔らかくなるまで煮る。"
+    },
+    "103": {
+      "source": "JM:Rice and peas",
+      "name": "ジャマイカ風豆とココナッツのご飯",
+      "ingredients": "米、加熱済み赤いんげん豆、ココナッツミルク、タイム",
+      "preparation": "米を煮豆、ココナッツミルク、タイムと柔らかくなるまで煮る。"
+    },
+    "104": {
+      "source": "DO:Mangú",
+      "name": "マングー",
+      "ingredients": "青いプランテン、玉ねぎ、油、酢",
+      "preparation": "皮をむいたプランテンをゆで、少量のゆで汁でつぶし、柔らかく炒めた玉ねぎと酢を添える。"
+    },
+    "105": {
+      "source": "CR:Gallo pinto",
+      "name": "ガジョ・ピント",
+      "ingredients": "炊いたご飯、加熱済み豆、玉ねぎ、パクチー",
+      "preparation": "玉ねぎを炒め、炊きたてまたは安全に冷蔵したご飯と豆を加え、十分に加熱してパクチーを加える。"
+    },
+    "106": {
+      "source": "CL:Porotos granados",
+      "name": "ポロトス・グラナドス",
+      "ingredients": "加熱済み豆、とうもろこし、かぼちゃ、バジル",
+      "preparation": "かぼちゃととうもろこしを柔らかく煮て、煮豆とバジルを加え、十分に温める。"
+    },
+    "107": {
+      "source": "EC:Llapingachos",
+      "name": "ジャピンガチョス",
+      "ingredients": "じゃがいも、チーズ、玉ねぎ、アチョーテ油",
+      "preparation": "ゆでたじゃがいもを加熱した玉ねぎとつぶし、チーズを包んで丸く成形し、中心まで十分熱くなるように焼く。"
+    },
+    "108": {
+      "source": "BO:Sopa de maní",
+      "name": "ボリビア風ピーナッツスープ",
+      "ingredients": "粉砕ピーナッツ、じゃがいも、にんじん、牛肉、だし",
+      "preparation": "牛肉と野菜をだしで煮込み、ピーナッツを加え、すべての材料に十分火を通す。"
+    },
+    "109": {
+      "source": "PY:Sopa paraguaya",
+      "name": "ソパ・パラグアージャ",
+      "ingredients": "とうもろこし粉、チーズ、牛乳、卵、玉ねぎ",
+      "preparation": "柔らかく炒めた玉ねぎにとうもろこし粉、チーズ、牛乳、卵を混ぜ、180°Cで固まるまで焼く。"
+    },
+    "110": {
+      "source": "AU:Damper",
+      "name": "ダンパーブレッド",
+      "ingredients": "小麦粉、ベーキングパウダー、牛乳、バター",
+      "preparation": "バターを粉類にすり混ぜ、牛乳を加えてパンの形にし、200°Cで中まで焼く。"
+    },
+    "111": {
+      "source": "NZ:Kūmara mash",
+      "name": "クマラのマッシュ",
+      "ingredients": "さつまいも、バター、牛乳",
+      "preparation": "さつまいもの皮をむいて柔らかくゆで、水気を切り、バターと温かい牛乳を加えてつぶす。"
+    },
+    "112": {
+      "source": "FJ:Rourou-style spinach",
+      "name": "ロウロウ風ほうれん草",
+      "ingredients": "ほうれん草、ココナッツミルク、玉ねぎ、にんにく",
+      "preparation": "ほうれん草を洗い、柔らかく炒めた玉ねぎ、にんにく、ココナッツミルクと煮る。タロイモの葉の代わりにほうれん草を使うアレンジ。"
+    },
+    "113": {
+      "source": "WS:Sapasui",
+      "name": "サパスイ",
+      "ingredients": "春雨、鶏肉、しょうゆ、玉ねぎ、にんにく",
+      "preparation": "鶏肉を玉ねぎとにんにくとともに中心74°Cまで加熱し、準備した春雨としょうゆを加えて十分に温める。"
+    },
+    "114": {
+      "source": "TO:Faikakai topai",
+      "name": "ファイカカイ・トパイ",
+      "ingredients": "小麦粉、水、ココナッツミルク、砂糖",
+      "preparation": "小麦粉と水を混ぜて団子生地を作り、小さな団子を中までゆでる。弱火で作ったココナッツキャラメルソースを添える。"
+    },
+    "115": {
+      "source": "PG:Mumu-inspired baked vegetables",
+      "name": "ムム風焼き野菜",
+      "ingredients": "さつまいも、かぼちゃ、調理用バナナ、ココナッツミルク",
+      "preparation": "皮をむいた野菜とココナッツミルクをふた付き耐熱皿に入れ、柔らかく焼く。オーブンを使うアレンジ。"
+    },
+    "116": {
+      "source": "VU:Laplap-inspired baked yam",
+      "name": "ラップラップ風焼きヤムイモ",
+      "ingredients": "食用ヤムイモ、ココナッツミルク、塩",
+      "preparation": "皮をむいた食用ヤムイモをすりおろし、ココナッツミルクと混ぜ、ふたをして中まで焼く。簡易オーブン版。"
+    },
+    "117": {
+      "source": "SB:Fish with coconut milk",
+      "name": "魚のココナッツミルク煮",
+      "ingredients": "魚、ココナッツミルク、玉ねぎ、ライム",
+      "preparation": "魚をココナッツミルクと玉ねぎで中心63°Cまで煮て、ライムを加える。"
+    },
+    "118": {
+      "source": "BN:Ambuyat",
+      "name": "アンブヤット",
+      "ingredients": "食用サゴでんぷん、水、つけだれ",
+      "preparation": "袋の表示に従いサゴでんぷんを水で加熱し、糊化して火が通ったらつけだれを添える。"
+    },
+    "119": {
+      "source": "TL:Batar daan",
+      "name": "バタル・ダアン",
+      "ingredients": "とうもろこし、かぼちゃ、加熱済み緑豆、玉ねぎ",
+      "preparation": "とうもろこし、かぼちゃ、玉ねぎを柔らかく煮て、煮た緑豆を加えて十分に温める。"
+    },
+    "120": {
+      "source": "BT:Ema datshi",
+      "name": "エマ・ダツィ",
+      "ingredients": "唐辛子、殺菌済みチーズ、玉ねぎ、バター",
+      "preparation": "切った唐辛子と玉ねぎを少量の水で煮て、チーズとバターを加えて溶かす。"
+    },
+    "121": {
+      "source": "MV:Mas huni",
+      "name": "マスフニ",
+      "ingredients": "ツナ缶、すりおろしたココナッツ、玉ねぎ、ライム",
+      "preparation": "ツナの汁気を切り、ココナッツ、刻んだ玉ねぎ、ライムを混ぜる。作りたてを平焼きパンと供する。"
+    },
+    "122": {
+      "source": "AF:Borani banjan",
+      "name": "ボラニ・バンジャン",
+      "ingredients": "なす、トマト、にんにく、ヨーグルト、油",
+      "preparation": "なすを柔らかく焼くか揚げ、トマトと煮込み、殺菌済みヨーグルトのにんにくソースを添える。"
+    },
+    "123": {
+      "source": "TM:Dogroma-inspired bread and lamb soup",
+      "name": "ドグロマ風羊肉とパンのスープ",
+      "ingredients": "羊肉、平焼きパン、玉ねぎ、だし",
+      "preparation": "羊肉を柔らかく安全に加熱し、ほぐす。ちぎったパンと玉ねぎに熱い煮汁を合わせる。"
+    },
+    "124": {
+      "source": "KP:Pyongyang-style cold noodles",
+      "name": "平壌風冷麺",
+      "ingredients": "そば粉の麺、加熱済み牛肉、きゅうり、冷やしただし",
+      "preparation": "麺をゆで、冷たい飲用水で洗い、適切に冷やしただしと加熱済み牛肉を加えてすぐに供する。"
+    },
+    "125": {
+      "source": "BY:Draniki",
+      "name": "ドラニキ",
+      "ingredients": "じゃがいも、玉ねぎ、卵、小麦粉、油",
+      "preparation": "すりおろしたじゃがいもに玉ねぎ、卵、小麦粉を混ぜ、薄いパンケーキにして中まで焼く。"
+    },
+    "126": {
+      "source": "RU:Buckwheat kasha",
+      "name": "そばの実のカーシャ",
+      "ingredients": "そばの実、水、バター",
+      "preparation": "そばの実を洗い、袋の表示に従って水で柔らかく煮る。好みでバターを加える。"
+    },
+    "127": {
+      "source": "AD:Trinxat",
+      "name": "トリンシャット",
+      "ingredients": "じゃがいも、キャベツ、にんにく、ベーコン",
+      "preparation": "じゃがいもとキャベツをゆでてつぶし、にんにくと十分加熱したベーコンとこんがり焼く。"
+    },
+    "128": {
+      "source": "MC:Barbagiuan",
+      "name": "バルバジュアン",
+      "ingredients": "パイ生地、スイスチャード、リコッタチーズ、玉ねぎ",
+      "preparation": "刻んだ葉野菜と玉ねぎを加熱し、リコッタと混ぜ、小さな生地に包んで生地が熟すまで揚げる。"
+    },
+    "129": {
+      "source": "SM:Piadina",
+      "name": "ピアディーナ",
+      "ingredients": "小麦粉、水、オリーブ油、塩",
+      "preparation": "柔らかい生地をこね、休ませて薄い円形に伸ばし、熱したフライパンで両面を焼く。"
+    },
+    "130": {
+      "source": "LI:Käsknöpfle",
+      "name": "ケーシュクネプフレ",
+      "ingredients": "小麦粉、卵、水、チーズ、玉ねぎ",
+      "preparation": "濃い卵生地を専用器具で熱湯に押し出してゆで、水気を切り、チーズと炒めた玉ねぎを和える。"
+    },
+    "131": {
+      "source": "VA:Roman-style cacio e pepe",
+      "name": "ローマ風カチョ・エ・ペペ",
+      "ingredients": "パスタ、ペコリーノチーズ、黒こしょう",
+      "preparation": "パスタをゆで、火を止めて細かく削ったチーズ、こしょう、少量のゆで汁を和える。バチカン独自ではなくローマの郷土料理。"
+    },
+    "132": {
+      "source": "UY:Tortas fritas",
+      "name": "トルタス・フリタス",
+      "ingredients": "小麦粉、水、塩、ベーキングパウダー、油",
+      "preparation": "生地をこね、薄い円盤状にし、こんがりして中まで火が通るように揚げる。"
+    },
+    "133": {
+      "source": "VE:Cachapas",
+      "name": "カチャパ",
+      "ingredients": "スイートコーン、牛乳、とうもろこし粉、チーズ",
+      "preparation": "とうもろこしを牛乳と粉でミキサーにかけ、厚めのパンケーキにして焼き、チーズを挟んで折る。"
+    },
+    "134": {
+      "source": "GY:Cook-up rice",
+      "name": "ガイアナ風ココナッツ豆ご飯",
+      "ingredients": "米、加熱済み黒目豆、ココナッツミルク、玉ねぎ、タイム",
+      "preparation": "米をココナッツミルク、玉ねぎ、タイム、煮豆と柔らかくなるまで煮る。"
+    },
+    "135": {
+      "source": "SR:Nasi goreng",
+      "name": "スリナム風ナシゴレン",
+      "ingredients": "炊いたご飯、しょうゆ、玉ねぎ、にんにく、卵",
+      "preparation": "玉ねぎとにんにくを炒め、卵に十分火を通し、炊きたてまたは安全に冷蔵したご飯としょうゆを加えて十分に加熱する。"
+    },
+    "136": {
+      "source": "PA:Sancocho",
+      "name": "パナマ風サンコチョ",
+      "ingredients": "鶏肉、食用ヤムイモ、玉ねぎ、オオバコエンドロ、だし",
+      "preparation": "鶏肉と皮をむいたヤムイモを玉ねぎ、ハーブと煮て、ヤムイモが柔らかくなり鶏肉が74°Cになるまで加熱する。"
+    },
+    "137": {
+      "source": "NI:Güirilas",
+      "name": "ギリラス",
+      "ingredients": "新鮮なスイートコーン、塩、チーズ",
+      "preparation": "とうもろこしをすりつぶして濃い生地にし、パンケーキに成形して中まで焼き、チーズを添える。"
+    },
+    "138": {
+      "source": "HN:Baleadas",
+      "name": "バレアダ",
+      "ingredients": "小麦粉のトルティーヤ、加熱済み豆、チーズ、サワークリーム",
+      "preparation": "トルティーヤとつぶした煮豆を温め、豆、チーズ、殺菌済みサワークリームを挟み、折って供する。"
+    },
+    "139": {
+      "source": "SV:Pupusas",
+      "name": "ププサ",
+      "ingredients": "マサ粉、水、チーズ、加熱済み豆",
+      "preparation": "マサ粉を水と混ぜ、チーズまたは煮豆を包んだ円盤にし、生地に十分火が通るまで焼く。"
+    },
+    "140": {
+      "source": "GT:Rellenitos de plátano",
+      "name": "プランテンの豆あん包み",
+      "ingredients": "熟したプランテン、加熱済み黒豆、砂糖、油",
+      "preparation": "皮をむいたプランテンをゆでてつぶし、つぶした煮豆を包んで成形し、こんがり揚げる。"
+    },
+    "141": {
+      "source": "BZ:Rice and beans",
+      "name": "ベリーズ風豆ご飯",
+      "ingredients": "米、加熱済み赤いんげん豆、ココナッツミルク、玉ねぎ、タイム",
+      "preparation": "米を煮豆、ココナッツミルク、調味料と柔らかくなるまで煮る。"
+    },
+    "142": {
+      "source": "HT:Soup joumou",
+      "name": "スープ・ジュムー",
+      "ingredients": "かぼちゃ、牛肉、にんじん、キャベツ、じゃがいも、パスタ",
+      "preparation": "牛肉を柔らかく煮て、かぼちゃのピューレと野菜を加え、スープの中でパスタを煮る。"
+    },
+    "143": {
+      "source": "BS:Peas and rice",
+      "name": "バハマ風キマメご飯",
+      "ingredients": "米、加熱済みキマメ、トマト、玉ねぎ、タイム",
+      "preparation": "玉ねぎとトマトを炒め、米、煮豆、タイム、水を加えて米が柔らかくなるまで煮る。"
+    },
+    "144": {
+      "source": "BB:Cou-cou",
+      "name": "クークー",
+      "ingredients": "とうもろこし粉、オクラ、水、バター",
+      "preparation": "切ったオクラを煮て、とうもろこし粉を徐々に混ぜ、なめらかで十分火が通るまで加熱する。"
+    },
+    "145": {
+      "source": "TT:Doubles-inspired chickpea flatbread",
+      "name": "ダブルス風ひよこ豆の平焼きパン",
+      "ingredients": "小麦粉、イースト、ターメリック、加熱済みひよこ豆、カレー粉",
+      "preparation": "小さな発酵生地の平焼きパンを作って揚げ、ひよこ豆をカレー粉と煮てパンで挟む。"
+    },
+    "146": {
+      "source": "GD:Oil down-inspired vegetable stew",
+      "name": "オイルダウン風野菜煮込み",
+      "ingredients": "パンノキの実、かぼちゃ、ココナッツミルク、ターメリック、葉野菜",
+      "preparation": "皮をむいた食用パンノキの実とかぼちゃをココナッツミルクとターメリックで煮る。洗った葉野菜を加えて柔らかく煮る。肉を使わないアレンジ。"
+    },
+    "147": {
+      "source": "LC:Green fig and saltfish",
+      "name": "青バナナと塩漬け魚",
+      "ingredients": "青い調理用バナナ、塩漬けタラ、玉ねぎ、トマト",
+      "preparation": "袋の表示に従って冷蔵庫内で魚の塩抜きをし、十分加熱してほぐす。ゆでた皮なしバナナと炒め野菜を添える。"
+    },
+    "148": {
+      "source": "VC:Roasted breadfruit and fish",
+      "name": "焼きパンノキの実と魚",
+      "ingredients": "食用パンノキの実、魚、ライム、油",
+      "preparation": "処理したパンノキの実を柔らかく焼き、魚を中心63°Cまで加熱してライムを添える。"
+    },
+    "149": {
+      "source": "AG:Fungee",
+      "name": "ファンジー",
+      "ingredients": "とうもろこし粉、オクラ、水",
+      "preparation": "切ったオクラをゆで、とうもろこし粉を徐々に混ぜて濃くなり十分火が通るまで煮る。"
+    },
+    "150": {
+      "source": "DM:Callaloo-style soup",
+      "name": "カラルー風スープ",
+      "ingredients": "ほうれん草、ココナッツミルク、玉ねぎ、オクラ",
+      "preparation": "洗ったほうれん草、玉ねぎ、オクラをココナッツミルクで柔らかく煮る。好みでミキサーにかける。ほうれん草を使うアレンジ。"
+    },
+    "151": {
+      "source": "KN:Coconut dumplings",
+      "name": "ココナッツ団子",
+      "ingredients": "小麦粉、すりおろしたココナッツ、水、塩",
+      "preparation": "材料を混ぜて硬めの生地を作り、小さな団子にして中までゆでる。"
+    },
+    "152": {
+      "source": "CM:Ndolé-inspired greens",
+      "name": "ンドレ風葉野菜",
+      "ingredients": "ほうれん草、粉砕ピーナッツ、玉ねぎ、加熱済みえび",
+      "preparation": "洗った葉野菜を玉ねぎとピーナッツで十分に煮て、加熱済みえびを加えて温める。ほうれん草を使うアレンジ。"
+    },
+    "153": {
+      "source": "CI:Alloco",
+      "name": "アロコ",
+      "ingredients": "熟したプランテン、油、塩",
+      "preparation": "プランテンの皮をむいて切り、こんがり柔らかく揚げ、油を切って味を調える。"
+    },
+    "154": {
+      "source": "BJ:Amiwo",
+      "name": "アミウォ",
+      "ingredients": "とうもろこし粉、トマト、玉ねぎ、油、だし",
+      "preparation": "トマトと玉ねぎを油で炒め、だしを加えてとうもろこし粉を徐々に混ぜ、濃くなるまで十分に加熱する。"
+    },
+    "155": {
+      "source": "TG:Djenkoume",
+      "name": "ジェンクメ",
+      "ingredients": "とうもろこし粉、トマト、玉ねぎ、だし、油",
+      "preparation": "トマトと玉ねぎをだしで煮て、とうもろこし粉を混ぜ、固まり十分に火が通るまで加熱する。"
+    },
+    "156": {
+      "source": "BF:Riz gras",
+      "name": "リ・グラ",
+      "ingredients": "米、トマト、玉ねぎ、ピーマン、鶏肉",
+      "preparation": "鶏肉と野菜を加熱し、鶏肉の中心を74°Cにする。米とだしを加えて柔らかく煮る。"
+    },
+    "157": {
+      "source": "ML:Tiguadege na",
+      "name": "ティガデゲナ",
+      "ingredients": "牛肉、ピーナッツペースト、トマト、玉ねぎ、にんじん",
+      "preparation": "牛肉をトマトと野菜で煮込み、ピーナッツペーストを混ぜ、肉が柔らかくなるまで加熱する。"
+    },
+    "158": {
+      "source": "NE:Dambou",
+      "name": "ダンブー",
+      "ingredients": "キビのクスクス、モリンガの葉、玉ねぎ、油",
+      "preparation": "表示に従ってキビのクスクスを準備し、食用モリンガの葉と玉ねぎに十分火を通して混ぜる。"
+    },
+    "159": {
+      "source": "TD:Daraba",
+      "name": "ダラバ",
+      "ingredients": "オクラ、葉野菜、さつまいも、トマト、ピーナッツペースト",
+      "preparation": "下処理した野菜を柔らかく煮て、ピーナッツペーストを混ぜ、十分に加熱する。"
+    },
+    "160": {
+      "source": "GN:Poulet yassa",
+      "name": "ギニア風チキンヤッサ",
+      "ingredients": "鶏肉、玉ねぎ、レモン、マスタード、油",
+      "preparation": "鶏肉をレモンとマスタードで冷蔵庫内で漬け込み、玉ねぎと中心74°Cまで加熱する。"
+    },
+    "161": {
+      "source": "SL:Groundnut stew",
+      "name": "ピーナッツチキンシチュー",
+      "ingredients": "ピーナッツペースト、鶏肉、トマト、玉ねぎ、ピーマン",
+      "preparation": "鶏肉を野菜とピーナッツペーストで煮込み、中心が74°Cになるようにする。"
+    },
+    "162": {
+      "source": "LR:Palava sauce-inspired greens",
+      "name": "パラバソース風葉野菜",
+      "ingredients": "ほうれん草、玉ねぎ、トマト、パーム油、加熱済み魚",
+      "preparation": "玉ねぎ、トマト、洗ったほうれん草を柔らかく煮て、加熱済み魚を加えて十分に温める。簡易版。"
+    },
+    "163": {
+      "source": "GM:Domoda",
+      "name": "ドモダ",
+      "ingredients": "ピーナッツペースト、かぼちゃ、トマト、玉ねぎ、鶏肉",
+      "preparation": "かぼちゃ、トマト、玉ねぎ、鶏肉をピーナッツペーストと煮て、野菜が柔らかくなり鶏肉が74°Cになるまで加熱する。"
+    },
+    "164": {
+      "source": "GW:Caldo de mancarra",
+      "name": "カルド・デ・マンカラ",
+      "ingredients": "粉砕ピーナッツペースト、鶏肉、玉ねぎ、トマト、米",
+      "preparation": "鶏肉を玉ねぎ、トマト、ピーナッツペーストと中心74°Cまで煮て、ご飯にかける。"
+    },
+    "165": {
+      "source": "CV:Cachupa",
+      "name": "カチューパ",
+      "ingredients": "アルカリ処理とうもろこし、加熱済み豆、さつまいも、玉ねぎ、魚",
+      "preparation": "処理済みとうもろこしを柔らかく煮て、豆と野菜を加え、魚を中心63°Cまで加熱する。"
+    },
+    "166": {
+      "source": "MR:Fish and rice",
+      "name": "モーリタニア風魚とご飯",
+      "ingredients": "魚、米、トマト、にんじん、玉ねぎ",
+      "preparation": "米と野菜をだしで柔らかく煮る。魚は別に63°Cまで加熱し、一緒に供する。"
+    },
+    "167": {
+      "source": "RW:Isombe-inspired greens",
+      "name": "イソンベ風葉野菜",
+      "ingredients": "ほうれん草、ピーナッツペースト、玉ねぎ、にんにく",
+      "preparation": "洗ったほうれん草を玉ねぎとにんにくで加熱し、ピーナッツペーストを加えて煮る。キャッサバの葉を使わないアレンジ。"
+    },
+    "168": {
+      "source": "BI:Ibiharage",
+      "name": "イビハラゲ",
+      "ingredients": "加熱済み赤豆、玉ねぎ、にんにく、トマト、油",
+      "preparation": "玉ねぎとにんにくを炒め、トマトと十分に煮た豆を加え、味がなじむまで煮る。"
+    },
+    "169": {
+      "source": "MW:Nsima",
+      "name": "ンシマ",
+      "ingredients": "とうもろこし粉、水",
+      "preparation": "熱湯にとうもろこし粉を徐々に混ぜ、かき混ぜながら濃くなり十分火が通るまで煮る。"
+    },
+    "170": {
+      "source": "AO:Funje",
+      "name": "フンジェ",
+      "ingredients": "市販の食用キャッサバ粉、水",
+      "preparation": "市販の加工済み食用キャッサバ粉を使い、袋の表示に従って水で濃くなるまで煮る。"
+    },
+    "171": {
+      "source": "MZ:Matapa-inspired spinach",
+      "name": "マタパ風ほうれん草",
+      "ingredients": "ほうれん草、ココナッツミルク、ピーナッツ、にんにく",
+      "preparation": "洗ったほうれん草をココナッツミルク、粉砕ピーナッツ、にんにくで十分に煮る。キャッサバの葉の代替版。"
+    },
+    "172": {
+      "source": "NA:Mahangu porridge",
+      "name": "マハング粥",
+      "ingredients": "トウジンビエ粉、水",
+      "preparation": "粉を熱湯に混ぜ、袋の表示に従って加熱する。"
+    },
+    "173": {
+      "source": "BW:Seswaa",
+      "name": "セスワ",
+      "ingredients": "牛肉、水、塩",
+      "preparation": "牛肉を十分に加熱し非常に柔らかくなるまで煮て、骨を除きほぐす。"
+    },
+    "174": {
+      "source": "LS:Papa and moroho",
+      "name": "パパとモロホ",
+      "ingredients": "とうもろこし粉、葉野菜、玉ねぎ",
+      "preparation": "とうもろこし粉を袋の表示に従って加熱し、洗った葉野菜を玉ねぎと柔らかく炒める。"
+    },
+    "175": {
+      "source": "SZ:Sishwala",
+      "name": "シシュワラ",
+      "ingredients": "とうもろこし粉、水、加熱済み豆",
+      "preparation": "とうもろこし粥を濃くなり十分火が通るまで煮て、温かい煮豆を添える。"
+    },
+    "176": {
+      "source": "CD:Pondu-inspired spinach",
+      "name": "ポンドゥ風ほうれん草",
+      "ingredients": "ほうれん草、玉ねぎ、なす、パーム油",
+      "preparation": "洗ったほうれん草、玉ねぎ、なすを油で柔らかく煮る。キャッサバの葉の代替版。"
+    },
+    "177": {
+      "source": "CG:Saka-saka-inspired stew",
+      "name": "サカサカ風煮込み",
+      "ingredients": "ほうれん草、玉ねぎ、トマト、ピーナッツペースト",
+      "preparation": "玉ねぎとトマトを加熱し、洗ったほうれん草とピーナッツペーストを加えて柔らかく煮る。ほうれん草を使うアレンジ。"
+    },
+    "178": {
+      "source": "GA:Poulet nyembwe",
+      "name": "プーレ・ニェンブウェ",
+      "ingredients": "鶏肉、市販のパームナッツソース、玉ねぎ、にんにく",
+      "preparation": "鶏肉を玉ねぎ、にんにく、ソースと煮込み、鶏肉の中心が74°Cになるまで加熱する。"
+    },
+    "179": {
+      "source": "GQ:Fish in peanut sauce",
+      "name": "魚のピーナッツソース煮",
+      "ingredients": "魚、ピーナッツペースト、トマト、玉ねぎ",
+      "preparation": "玉ねぎとトマトをピーナッツペーストで煮て、魚を加え中心63°Cまで加熱する。"
+    },
+    "180": {
+      "source": "CF:Kanda",
+      "name": "カンダ",
+      "ingredients": "牛ひき肉、かぼちゃの種、玉ねぎ、トマト",
+      "preparation": "牛ひき肉を粉砕した種と玉ねぎと混ぜ、肉団子にしてトマトソースで中心71°Cまで煮る。"
+    },
+    "181": {
+      "source": "ST:Calulu-inspired fish stew",
+      "name": "カルル風魚の煮込み",
+      "ingredients": "魚、オクラ、トマト、玉ねぎ、ほうれん草",
+      "preparation": "洗った野菜を柔らかく煮て、魚を加え中心63°Cまで加熱する。簡易版。"
+    },
+    "182": {
+      "source": "SS:Kisra-inspired flatbread",
+      "name": "キスラ風平焼きパン",
+      "ingredients": "ソルガム粉、水、ベーキングパウダー",
+      "preparation": "生地を混ぜ、熱した鉄板に薄く広げて十分に焼く。発酵させないアレンジ。"
+    },
+    "183": {
+      "source": "ER:Shiro",
+      "name": "シロ",
+      "ingredients": "ひよこ豆粉、玉ねぎ、トマト、ベルベレ",
+      "preparation": "玉ねぎ、トマト、香辛料を炒め、ひよこ豆粉と水を混ぜて十分に加熱する。"
+    },
+    "184": {
+      "source": "DJ:Skoudehkaris",
+      "name": "スクデカリス",
+      "ingredients": "米、羊肉、玉ねぎ、トマト、カルダモン",
+      "preparation": "羊肉を野菜と香辛料で柔らかく煮て、米とだしを加えて炊き上げる。"
+    },
+    "185": {
+      "source": "SO:Bariis iskukaris",
+      "name": "バリース・イスクカリス",
+      "ingredients": "米、玉ねぎ、トマト、クミン、カルダモン",
+      "preparation": "玉ねぎと香辛料を炒め、トマト、米、だしを加えて柔らかく煮る。"
+    },
+    "186": {
+      "source": "KM:Coconut fish curry",
+      "name": "コモロ風ココナッツフィッシュカレー",
+      "ingredients": "魚、ココナッツミルク、玉ねぎ、ターメリック、ライム",
+      "preparation": "玉ねぎと香辛料をココナッツミルクで煮て、魚を加え63°Cまで加熱し、ライムを加える。"
+    },
+    "187": {
+      "source": "MU:Rougaille",
+      "name": "ルガイユ",
+      "ingredients": "トマト、玉ねぎ、にんにく、しょうが、タイム",
+      "preparation": "玉ねぎ、にんにく、しょうがを炒め、トマトとタイムを加え、濃いソースになるまで煮る。"
+    },
+    "188": {
+      "source": "SC:Creole fish curry",
+      "name": "クレオール風フィッシュカレー",
+      "ingredients": "魚、ココナッツミルク、カレー香辛料、玉ねぎ",
+      "preparation": "玉ねぎと香辛料をココナッツミルクで煮て、魚を加え中心63°Cまで加熱する。"
+    },
+    "189": {
+      "source": "KI:Fish with coconut and rice",
+      "name": "ココナッツ魚煮とご飯",
+      "ingredients": "魚、ココナッツミルク、米、ライム",
+      "preparation": "米を炊き、魚をココナッツミルクで中心63°Cまで煮て、ライムを加える。"
+    },
+    "190": {
+      "source": "TV:Coconut breadfruit",
+      "name": "パンノキの実のココナッツ煮",
+      "ingredients": "食用パンノキの実、ココナッツミルク、水",
+      "preparation": "パンノキの実の皮と芯を取り、柔らかくゆでてココナッツミルクで煮る。"
+    },
+    "191": {
+      "source": "NR:Grilled fish with coconut",
+      "name": "ココナッツ添え焼き魚",
+      "ingredients": "魚、ココナッツ、ライム、油",
+      "preparation": "魚を中心63°Cまで焼き、すりおろしたココナッツとライムを添える。"
+    },
+    "192": {
+      "source": "PW:Taro with coconut milk",
+      "name": "タロイモのココナッツミルク煮",
+      "ingredients": "市販の食用タロイモ、ココナッツミルク、水",
+      "preparation": "食用タロイモの皮をむき、完全に柔らかくなるまで十分にゆで、ゆで汁を捨て、ココナッツミルクで煮る。生食はしない。"
+    },
+    "193": {
+      "source": "FM:Breadfruit and coconut mash",
+      "name": "パンノキの実とココナッツのマッシュ",
+      "ingredients": "食用パンノキの実、ココナッツミルク、塩",
+      "preparation": "パンノキの実の皮と芯を取り、柔らかく加熱して温かいココナッツミルクとつぶす。"
+    },
+    "194": {
+      "source": "MH:Fish and breadfruit",
+      "name": "魚とパンノキの実",
+      "ingredients": "魚、食用パンノキの実、ココナッツミルク",
+      "preparation": "皮と芯を除いたパンノキの実を柔らかく加熱し、魚をココナッツミルクで中心63°Cまで煮る。"
+    },
+    "195": {
+      "source": "UA:Varenyky with cherries",
+      "name": "チェリーのヴァレーニキ",
+      "ingredients": "小麦粉、水、種を除いたチェリー、砂糖",
+      "preparation": "小麦粉と水をこね、丸い生地にチェリーと砂糖を包み、閉じて生地に火が通るまでゆでる。"
+    },
+    "196": {
+      "source": "UA:Holubtsi",
+      "name": "ホルブツィ",
+      "ingredients": "キャベツ、豚または牛ひき肉、米、トマト、玉ねぎ",
+      "preparation": "キャベツの葉を柔らかくし、炊いた米とひき肉を包んで巻き、トマトソースで中身が71°Cになるまで煮る。"
+    },
+    "197": {
+      "source": "UA:Syrnyky",
+      "name": "シルニキ",
+      "ingredients": "カッテージチーズ、卵、小麦粉、砂糖、油",
+      "preparation": "チーズ、卵、砂糖、小麦粉を混ぜ、小さな円盤に成形し、中火で中まで十分に焼く。"
+    },
+    "198": {
+      "source": "UA:Banosh",
+      "name": "バノシュ",
+      "ingredients": "とうもろこし粉、サワークリーム、水、ブリンザチーズ",
+      "preparation": "水で薄めたサワークリームを温め、とうもろこし粉を混ぜて弱火で柔らかく煮る。チーズをのせる。"
+    },
+    "199": {
+      "source": "MD:Plăcinte with cheese",
+      "name": "チーズのプラチンタ",
+      "ingredients": "小麦粉、水、油、カッテージチーズ、ディル",
+      "preparation": "柔らかい生地をこねて休ませ、薄く伸ばし、チーズとディルを包んで折りたたみ、生地に十分火が通るまで焼く。"
     }
   }
 };
