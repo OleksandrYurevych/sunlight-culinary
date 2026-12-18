@@ -1,4 +1,4 @@
-/* Dutch translation in progress: 600/1000. Not enabled until complete. */
+/* Dutch translation in progress: 700/1000. Not enabled until complete. */
 window.SUNLIGHT_CUISINES_NL={
   "labels": [
     "Wereldkeukens",
@@ -3612,6 +3612,606 @@ window.SUNLIGHT_CUISINES_NL={
       "name": "Tourtière",
       "ingredients": "taartdeeg, varkensgehakt, ui, aardappel, specerijen",
       "preparation": "Gaar gehakt met ui en aardappel tot 71 °C, omsluit met deeg en bak gaar."
+    },
+    "600": {
+      "source": "CA:Butter tarts",
+      "name": "Butter tarts – botertaartjes",
+      "ingredients": "gebakdeeg, boter, bruine suiker, ei",
+      "preparation": "Vul deegbakjes met een mengsel van boter, suiker en ei en bak tot de vulling 71 °C bereikt."
+    },
+    "601": {
+      "source": "CA:Split pea soup",
+      "name": "Spliterwtensoep",
+      "ingredients": "spliterwten, wortel, ui, gekookte ham",
+      "preparation": "Laat erwten en groenten sudderen tot ze zacht zijn, voeg ham toe en verwarm goed door."
+    },
+    "602": {
+      "source": "CA:Maple baked beans",
+      "name": "Gebakken bonen met ahornsiroop",
+      "ingredients": "gekookte witte bonen, ahornsiroop, ui, mosterd",
+      "preparation": "Meng gekookte bonen met ui, siroop en mosterd en bak afgedekt tot het gerecht borrelt."
+    },
+    "603": {
+      "source": "CU:Ropa vieja",
+      "name": "Ropa vieja",
+      "ingredients": "rundvlees, tomaat, paprika, ui, komijn",
+      "preparation": "Laat rundvlees sudderen tot het mals is, trek uit elkaar en stoof met tomaat, paprika en ui."
+    },
+    "604": {
+      "source": "CU:Picadillo",
+      "name": "Picadillo",
+      "ingredients": "rundergehakt, tomaat, ui, olijven, rozijnen",
+      "preparation": "Gaar gehakt tot 71 °C, voeg tomaat, ui, olijven en rozijnen toe en laat sudderen."
+    },
+    "605": {
+      "source": "CU:Tostones",
+      "name": "Tostones",
+      "ingredients": "groene bakbananen, olie, zout",
+      "preparation": "Bak stukken geschilde bakbanaan tot ze zacht zijn, druk plat en bak opnieuw krokant."
+    },
+    "606": {
+      "source": "CU:Flan cubano",
+      "name": "Flan cubano",
+      "ingredients": "eieren, gecondenseerde melk, melk, suiker",
+      "preparation": "Giet het ei-melkmengsel over karamel in een vorm, bak au bain-marie tot 71 °C in de kern en koel snel."
+    },
+    "607": {
+      "source": "JM:Jerk chicken",
+      "name": "Jerk chicken",
+      "ingredients": "kip, piment, tijm, chilipeper, bosui",
+      "preparation": "Marineer kip met specerijen in de koelkast, rooster of gril tot 74 °C in de kern."
+    },
+    "608": {
+      "source": "JM:Jamaican beef patty",
+      "name": "Jamaicaans gehaktpasteitje",
+      "ingredients": "gebakdeeg, rundergehakt, ui, kerriespecerijen",
+      "preparation": "Gaar gehakt met specerijen tot 71 °C, vul deegrondjes en bak gaar."
+    },
+    "609": {
+      "source": "JM:Festival",
+      "name": "Festival",
+      "ingredients": "bloem, maïsmeel, suiker, bakpoeder, water",
+      "preparation": "Meng deeg, vorm langwerpige stukjes en frituur tot de binnenkant gaar is."
+    },
+    "610": {
+      "source": "JM:Callaloo-style greens",
+      "name": "Bladgroenten in callaloo-stijl",
+      "ingredients": "spinazie, tomaat, ui, tijm",
+      "preparation": "Bak gewassen spinazie met ui, tomaat en tijm tot alles zacht is. Spinazievariant."
+    },
+    "611": {
+      "source": "DO:Sancocho dominicano",
+      "name": "Sancocho dominicano",
+      "ingredients": "kip, rundvlees, pompoen, bakbanaan, aardappel",
+      "preparation": "Laat rundvlees sudderen tot het mals is, voeg kip en groenten toe en kook tot kip 74 °C bereikt en groenten zacht zijn."
+    },
+    "612": {
+      "source": "DO:Habichuelas guisadas",
+      "name": "Habichuelas guisadas",
+      "ingredients": "gekookte bonen, tomaat, ui, knoflook, oregano",
+      "preparation": "Laat gekookte bonen met gefruite smaakmakers en tomaat sudderen tot het mengsel dik is."
+    },
+    "613": {
+      "source": "DO:Pollo guisado",
+      "name": "Pollo guisado",
+      "ingredients": "kip, tomaat, paprika, ui, oregano",
+      "preparation": "Braad kip bruin, voeg groenten toe en laat sudderen tot het vlees 74 °C bereikt."
+    },
+    "614": {
+      "source": "DO:Habichuelas con dulce",
+      "name": "Habichuelas con dulce",
+      "ingredients": "gekookte rode bonen, melk, kokosmelk, suiker, kaneel",
+      "preparation": "Pureer gekookte bonen met melk, laat met kokosmelk, suiker en kaneel sudderen tot het mengsel romig is."
+    },
+    "615": {
+      "source": "CR:Olla de carne",
+      "name": "Olla de carne",
+      "ingredients": "rundvlees, maïs, aardappel, wortel, pompoen",
+      "preparation": "Laat rundvlees sudderen tot het mals is, voeg groenten toe en kook tot ze zacht zijn."
+    },
+    "616": {
+      "source": "CR:Chorreadas",
+      "name": "Chorreadas",
+      "ingredients": "verse maïs, bloem, melk, olie",
+      "preparation": "Pureer maïs met bloem en melk en bak kleine pannenkoeken gaar."
+    },
+    "617": {
+      "source": "CR:Picadillo de chayote",
+      "name": "Picadillo de chayote",
+      "ingredients": "chayote, ui, rundergehakt, knoflook",
+      "preparation": "Gaar rundvlees tot 71 °C, voeg blokjes geschilde chayote en ui toe en laat sudderen tot ze zacht zijn."
+    },
+    "618": {
+      "source": "CR:Arroz con pollo",
+      "name": "Arroz con pollo",
+      "ingredients": "rijst, kip, wortel, paprika, erwten",
+      "preparation": "Gaar kip tot 74 °C, trek uit elkaar en meng met rijst en groenten die in bouillon zijn gekookt."
+    },
+    "619": {
+      "source": "CL:Pastel de choclo",
+      "name": "Pastel de choclo",
+      "ingredients": "maïs, melk, rundergehakt, ui",
+      "preparation": "Gaar gehakt met ui tot 71 °C, bedek met gare maïspuree en bak tot het gerecht heet en goudbruin is."
+    },
+    "620": {
+      "source": "CL:Cazuela de ave",
+      "name": "Cazuela de ave",
+      "ingredients": "kip, aardappel, pompoen, maïs, rijst",
+      "preparation": "Laat kip met groenten en rijst sudderen tot alles zacht is en kip 74 °C bereikt."
+    },
+    "621": {
+      "source": "CL:Sopaipillas",
+      "name": "Sopaipillas",
+      "ingredients": "bloem, gekookte pompoen, boter, olie",
+      "preparation": "Kneed deeg van pompoen en bloem, steek rondjes uit en frituur volledig gaar."
+    },
+    "622": {
+      "source": "CL:Leche asada",
+      "name": "Leche asada",
+      "ingredients": "melk, eieren, suiker, vanille",
+      "preparation": "Klop ingrediënten, bak in een schaal tot het midden 71 °C bereikt en koel snel."
+    },
+    "623": {
+      "source": "EC:Locro de papa",
+      "name": "Locro de papa",
+      "ingredients": "aardappel, melk, ui, kaas, annatto",
+      "preparation": "Laat aardappelen met ui en annatto sudderen, prak gedeeltelijk, voeg melk en kaas toe en verwarm goed door."
+    },
+    "624": {
+      "source": "EC:Encebollado",
+      "name": "Encebollado",
+      "ingredients": "tonijn, commercieel geschilde eetbare cassave, tomaat, ui, limoen",
+      "preparation": "Gebruik commercieel verwerkte eetbare cassave die volgens de aanwijzingen is bereid; laat tonijn in tomatenbouillon sudderen tot 63 °C, voeg cassave en een garnering van limoen en ui toe."
+    },
+    "625": {
+      "source": "EC:Bolón de verde",
+      "name": "Bolón de verde",
+      "ingredients": "groene bakbananen, kaas, olie",
+      "preparation": "Kook geschilde bakbananen zacht, prak met kaas, vorm ballen en bak tot ze door en door heet zijn."
+    },
+    "626": {
+      "source": "EC:Arroz con menestra",
+      "name": "Arroz con menestra",
+      "ingredients": "rijst, linzen, tomaat, ui, komijn",
+      "preparation": "Laat linzen met groenten sudderen tot ze zacht zijn en serveer met gekookte rijst."
+    },
+    "627": {
+      "source": "BO:Silpancho",
+      "name": "Silpancho",
+      "ingredients": "runderschnitzel, paneermeel, rijst, aardappel, ei",
+      "preparation": "Haal de hele runderschnitzel door paneermeel, bak tot 63 °C en laat drie minuten rusten; serveer met gare rijst, aardappelen en volledig gaar ei."
+    },
+    "628": {
+      "source": "BO:Salteñas-inspired pastry",
+      "name": "Pasteitje in salteñas-stijl",
+      "ingredients": "gebakdeeg, rundergehakt, aardappel, erwten, ui",
+      "preparation": "Gaar de rundvleesvulling met groenten tot 71 °C, koel snel, vul deeg en bak gaar."
+    },
+    "629": {
+      "source": "BO:Majadito",
+      "name": "Majadito",
+      "ingredients": "rijst, gaar rundvlees, ui, tomaat, ei",
+      "preparation": "Kook rijst met tomaat en ui, voeg uit elkaar getrokken gaar rundvlees toe en verwarm goed door; serveer met gaar ei."
+    },
+    "630": {
+      "source": "BO:Humintas al horno",
+      "name": "Humintas al horno",
+      "ingredients": "verse maïs, kaas, boter, anijs",
+      "preparation": "Maal maïs, meng met kaas, boter en anijs en bak in kleine schaaltjes tot het stevig is."
+    },
+    "631": {
+      "source": "PY:Chipa",
+      "name": "Chipa",
+      "ingredients": "commercieel eetbaar cassavezetmeel, kaas, ei, boter",
+      "preparation": "Meng deeg, vorm ringen en bak volledig gaar."
+    },
+    "632": {
+      "source": "PY:Mbejú",
+      "name": "Mbejú",
+      "ingredients": "commercieel eetbaar cassavezetmeel, kaas, boter, melk",
+      "preparation": "Meng kruimelig deeg, druk in een koekenpan en bak beide kanten volledig gaar."
+    },
+    "633": {
+      "source": "PY:Bori bori",
+      "name": "Bori bori",
+      "ingredients": "kip, bouillon, maïsmeel, kaas, groenten",
+      "preparation": "Laat kip en groenten sudderen tot kip 74 °C in de kern bereikt, voeg kleine maïsmeel-kaasknoedels toe en gaar volledig."
+    },
+    "634": {
+      "source": "PY:Chipa guasu",
+      "name": "Chipa guasu",
+      "ingredients": "verse maïs, melk, kaas, eieren, ui",
+      "preparation": "Pureer maïs met melk, voeg gefruite ui, kaas en eieren toe en bak tot 71 °C in de kern."
+    },
+    "635": {
+      "source": "AU:Lamingtons",
+      "name": "Lamingtons",
+      "ingredients": "biscuitgebak, cacao, poedersuiker, kokos",
+      "preparation": "Snijd gaar biscuitgebak in blokjes, doop in cacaoglazuur en wentel door kokos."
+    },
+    "636": {
+      "source": "AU:Australian meat pie",
+      "name": "Australische vleestaart",
+      "ingredients": "gebakdeeg, rundergehakt, ui, jus",
+      "preparation": "Gaar gehakt met ui en jus tot 71 °C, vul deeg en bak gaar."
+    },
+    "637": {
+      "source": "AU:ANZAC biscuits",
+      "name": "ANZAC-koekjes",
+      "ingredients": "havervlokken, bloem, kokos, golden syrup, boter",
+      "preparation": "Meng droge ingrediënten met gesmolten boter en siroop, vorm koekjes en bak gaar."
+    },
+    "638": {
+      "source": "AU:Pumpkin soup",
+      "name": "Pompoensoep",
+      "ingredients": "pompoen, ui, bouillon, room",
+      "preparation": "Laat pompoen en ui in bouillon sudderen tot ze zacht zijn, pureer, voeg room toe en verwarm goed door."
+    },
+    "639": {
+      "source": "NZ:Hāngī-inspired oven meal",
+      "name": "Ovenmaaltijd in hāngī-stijl",
+      "ingredients": "kip, zoete aardappel, pompoen, kool",
+      "preparation": "Rooster kip en groenten in een afgedekte schaal tot de groenten zacht zijn en de kip 74 °C bereikt. Ovenvariant."
+    },
+    "640": {
+      "source": "NZ:Pavlova",
+      "name": "Pavlova",
+      "ingredients": "eiwitten, suiker, maïszetmeel, room, fruit",
+      "preparation": "Gebruik gepasteuriseerde eiwitten, klop met suiker, bak meringue tot hij stevig is, laat afkoelen en garneer met slagroom en gewassen fruit."
+    },
+    "641": {
+      "source": "NZ:Afghan biscuits",
+      "name": "Afghan-koekjes",
+      "ingredients": "bloem, boter, cacao, cornflakes, chocolade",
+      "preparation": "Meng deeg met cornflakes, bak kleine koekjes gaar, laat afkoelen en garneer met chocoladeglazuur."
+    },
+    "642": {
+      "source": "NZ:Māori fry bread",
+      "name": "Māori-gebakken brood",
+      "ingredients": "bloem, gist, water, zout, olie",
+      "preparation": "Laat gistdeeg rijzen, vorm kleine stukken en frituur tot de binnenkant volledig gaar is."
+    },
+    "643": {
+      "source": "FJ:Fish lolo",
+      "name": "Fish lolo",
+      "ingredients": "vis, kokosmelk, ui, tomaat",
+      "preparation": "Laat vis met groenten en kokosmelk sudderen tot 63 °C in de kern."
+    },
+    "644": {
+      "source": "FJ:Fijian chicken curry",
+      "name": "Fijische kipcurry",
+      "ingredients": "kip, aardappel, ui, knoflook, kerriespecerijen",
+      "preparation": "Laat kip en aardappelen met specerijen sudderen tot de aardappelen zacht zijn en het vlees 74 °C bereikt."
+    },
+    "645": {
+      "source": "FJ:Vakalolo-inspired coconut pudding",
+      "name": "Kokospudding in vakalolo-stijl",
+      "ingredients": "commercieel eetbaar cassavemeel, kokosmelk, suiker",
+      "preparation": "Gebruik commercieel verwerkt cassavemeel en bereid volgens de verpakking met kokosmelk en suiker tot het volledig gaar is. Variant."
+    },
+    "646": {
+      "source": "FJ:Lovo-inspired roasted vegetables",
+      "name": "Geroosterde groenten in lovo-stijl",
+      "ingredients": "zoete aardappel, pompoen, kookbanaan, kokosmelk",
+      "preparation": "Bak geschilde groenten in een afgedekte schaal met kokosmelk tot ze zacht zijn. Ovenvariant."
+    },
+    "647": {
+      "source": "WS:Pani popo",
+      "name": "Pani popo",
+      "ingredients": "bloem, gist, water, kokosmelk, suiker",
+      "preparation": "Vorm broodjes van gerezen deeg, giet gezoete kokosmelk eromheen en bak gaar."
+    },
+    "648": {
+      "source": "WS:Fa'alifu fa'i",
+      "name": "Fa’alifu fa’i",
+      "ingredients": "groene kookbananen, kokosmelk, ui",
+      "preparation": "Kook geschilde bananen zacht, giet af en laat met kokosmelk en ui sudderen."
+    },
+    "649": {
+      "source": "WS:Koko alaisa",
+      "name": "Koko alaisa",
+      "ingredients": "rijst, cacao, kokosmelk, suiker",
+      "preparation": "Kook rijst zacht, roer cacao, kokosmelk en suiker erdoor en laat sudderen tot het romig is."
+    },
+    "650": {
+      "source": "WS:Palusami-inspired spinach",
+      "name": "Spinazie in palusami-stijl",
+      "ingredients": "spinazie, kokosroom, ui",
+      "preparation": "Bak gewassen spinazie en ui met kokosroom in een afgedekte schaal tot alles zacht is. Spinazievariant."
+    },
+    "651": {
+      "source": "TO:Lu pulu-inspired beef",
+      "name": "Rundvlees in lu pulu-stijl",
+      "ingredients": "gare cornedbeef, spinazie, kokosmelk, ui",
+      "preparation": "Bak gaar rundvlees, gewassen spinazie en ui met kokosmelk tot alles gloeiend heet is. Spinazievariant."
+    },
+    "652": {
+      "source": "TO:'Otai",
+      "name": "’Otai",
+      "ingredients": "watermeloen, kokosmelk, limoen",
+      "preparation": "Was de meloenschil voor het aansnijden, prak het vruchtvlees met gekoelde kokosmelk en limoen en serveer direct."
+    },
+    "653": {
+      "source": "TO:Topai",
+      "name": "Topai",
+      "ingredients": "bloem, water, bakpoeder, kokosmelk",
+      "preparation": "Meng deeg, kook kleine knoedels door en door gaar en serveer met verwarmde kokosmelk."
+    },
+    "654": {
+      "source": "TO:Faikakai mei",
+      "name": "Faikakai mei",
+      "ingredients": "eetbare broodvrucht, kokosmelk, suiker",
+      "preparation": "Schil de broodvrucht, verwijder de kern, kook zacht en serveer met zachtjes gekookte kokossuikersaus."
+    },
+    "655": {
+      "source": "PG:Kaukau with coconut",
+      "name": "Kaukau met kokos",
+      "ingredients": "zoete aardappel, kokosmelk, zout",
+      "preparation": "Laat geschilde zoete aardappel in kokosmelk sudderen tot hij zacht is."
+    },
+    "656": {
+      "source": "PG:Saksak-inspired dumplings",
+      "name": "Knoedels in saksak-stijl",
+      "ingredients": "commercieel sagozetmeel, banaan, kokosmelk",
+      "preparation": "Meng geprakte banaan met sagozetmeel, stoom kleine porties volledig gaar en serveer met verwarmde kokosmelk."
+    },
+    "657": {
+      "source": "PG:Coconut fish stew",
+      "name": "Visstoofpot met kokosmelk",
+      "ingredients": "vis, kokosmelk, tomaat, ui",
+      "preparation": "Laat groenten in kokosmelk sudderen, voeg vis toe en gaar tot 63 °C in de kern."
+    },
+    "658": {
+      "source": "PG:Pumpkin and greens",
+      "name": "Pompoen met bladgroenten",
+      "ingredients": "pompoen, spinazie, kokosmelk",
+      "preparation": "Laat pompoen sudderen tot hij zacht is, voeg gewassen spinazie en kokosmelk toe en gaar volledig."
+    },
+    "659": {
+      "source": "VU:Tuluk-inspired parcels",
+      "name": "Deegpakketjes in tuluk-stijl",
+      "ingredients": "commercieel eetbaar cassavemeel, rundergehakt, ui, kokosmelk",
+      "preparation": "Bereid cassavedeeg volgens de verpakking, vul met gaar rundvlees en ui en stoom tot het deeg gaar is en de vulling 74 °C bereikt."
+    },
+    "660": {
+      "source": "VU:Simboro-inspired rolls",
+      "name": "Rolletjes in simboro-stijl",
+      "ingredients": "zoete aardappel, koolbladeren, kokosmelk",
+      "preparation": "Wikkel geraspte zoete aardappel in geblancheerde koolbladeren en laat in kokosmelk sudderen tot alles zacht is."
+    },
+    "661": {
+      "source": "VU:Island fish parcels",
+      "name": "Vispakketjes van de eilanden",
+      "ingredients": "vis, kokosmelk, limoen, bananenbladeren geschikt voor voedsel",
+      "preparation": "Wikkel vis met kokosmelk in schoongemaakte bladeren, stoom tot 63 °C in de kern en voeg limoen toe."
+    },
+    "662": {
+      "source": "VU:Breadfruit with coconut",
+      "name": "Broodvrucht met kokosmelk",
+      "ingredients": "eetbare broodvrucht, kokosmelk, zout",
+      "preparation": "Schil broodvrucht, verwijder de kern, kook zacht, voeg kokosmelk toe en verwarm."
+    },
+    "663": {
+      "source": "SB:Coconut sweet potato mash",
+      "name": "Zoeteaardappelpuree met kokos",
+      "ingredients": "zoete aardappel, kokosroom, zout",
+      "preparation": "Kook geschilde zoete aardappel, prak met kokosroom en verwarm goed door."
+    },
+    "664": {
+      "source": "SB:Baked plantains",
+      "name": "Gebakken bakbananen",
+      "ingredients": "rijpe bakbananen, kokosmelk",
+      "preparation": "Schil en snijd bakbananen in plakjes en bak met kokosmelk in de oven tot ze zacht zijn."
+    },
+    "665": {
+      "source": "SB:Tuna and pumpkin soup",
+      "name": "Tonijn-pompoensoep",
+      "ingredients": "tonijn, pompoen, ui, kokosmelk",
+      "preparation": "Laat pompoen en ui sudderen tot ze zacht zijn, voeg tonijn en kokosmelk toe en gaar vis tot 63 °C in de kern."
+    },
+    "666": {
+      "source": "SB:Island greens with coconut",
+      "name": "Bladgroenten van de eilanden met kokos",
+      "ingredients": "spinazie, ui, kokosmelk",
+      "preparation": "Laat gewassen spinazie en ui in kokosmelk sudderen tot ze zacht zijn."
+    },
+    "667": {
+      "source": "BN:Nasi katok",
+      "name": "Nasi katok",
+      "ingredients": "rijst, kip, chilipeper, ui",
+      "preparation": "Kook rijst, bak of rooster kip tot 74 °C in de kern en serveer met gare chili-uiensaus."
+    },
+    "668": {
+      "source": "BN:Kelupis",
+      "name": "Kelupis",
+      "ingredients": "kleefrijst, kokosmelk, bananenbladeren geschikt voor voedsel",
+      "preparation": "Wikkel geweekte rijst met kokosmelk in schoongemaakte bladeren en stoom tot de rijst zacht is."
+    },
+    "669": {
+      "source": "BN:Pulut panggang",
+      "name": "Pulut panggang",
+      "ingredients": "kleefrijst, gekookte garnalen, kokos, bananenbladeren",
+      "preparation": "Vul gekookte kleefrijst met gekookte garnalen en kokos, wikkel in schone voor voedsel geschikte bladeren en gril tot alles gloeiend heet is."
+    },
+    "670": {
+      "source": "BN:Kuih cincin",
+      "name": "Kuih cincin",
+      "ingredients": "rijstmeel, palmsuiker, water, olie",
+      "preparation": "Meng meel met opgeloste suiker, vorm kleine ringen en frituur volledig gaar."
+    },
+    "671": {
+      "source": "TL:Ikan sabuko-inspired fish",
+      "name": "Vis in ikan sabuko-stijl",
+      "ingredients": "vis, tamarinde, chilipeper, knoflook",
+      "preparation": "Kruid vis met tamarinde en specerijen en gril tot 63 °C in de kern."
+    },
+    "672": {
+      "source": "TL:Feijoada",
+      "name": "Feijoada",
+      "ingredients": "gekookte bonen, varkensvlees, tomaat, ui",
+      "preparation": "Laat varkensvlees met groenten sudderen tot het veilig gaar en mals is, voeg bonen toe en verwarm goed door."
+    },
+    "673": {
+      "source": "TL:Bibinka-inspired coconut cake",
+      "name": "Kokoscake in bibinka-stijl",
+      "ingredients": "rijstmeel, kokosmelk, ei, suiker",
+      "preparation": "Klop beslag en bak tot het volledig gestold is en het midden 71 °C bereikt."
+    },
+    "674": {
+      "source": "TL:Corn and pumpkin soup",
+      "name": "Maïs-pompoensoep",
+      "ingredients": "maïs, pompoen, ui, bouillon",
+      "preparation": "Laat groenten in bouillon sudderen tot ze zacht zijn."
+    },
+    "675": {
+      "source": "BT:Kewa datshi",
+      "name": "Kewa datshi",
+      "ingredients": "aardappelen, kaas, chilipeper, boter",
+      "preparation": "Laat aardappelplakjes met chilipeper sudderen tot ze gaar zijn, voeg gepasteuriseerde kaas toe en laat smelten."
+    },
+    "676": {
+      "source": "BT:Shamu datshi",
+      "name": "Shamu datshi",
+      "ingredients": "gekweekte paddenstoelen, kaas, chilipeper, ui",
+      "preparation": "Gaar paddenstoelen met ui en chilipeper grondig, voeg kaas toe en laat smelten."
+    },
+    "677": {
+      "source": "BT:Jasha maru",
+      "name": "Jasha maru",
+      "ingredients": "kip, gember, tomaat, knoflook, chilipeper",
+      "preparation": "Laat kipblokjes met groenten en specerijen sudderen tot de kip 74 °C bereikt."
+    },
+    "678": {
+      "source": "BT:Hoentay-inspired dumplings",
+      "name": "Knoedels in hoentay-stijl",
+      "ingredients": "boekweitmeel, raapstelen, kaas, ui",
+      "preparation": "Vul boekweitdeeg met gare eetbare bladgroenten en kaas en stoom volledig gaar."
+    },
+    "679": {
+      "source": "MV:Garudhiya",
+      "name": "Garudhiya",
+      "ingredients": "tonijn, water, zout, limoen, ui",
+      "preparation": "Laat tonijn sudderen tot 63 °C in de kern en serveer de bouillon met limoen en ui."
+    },
+    "680": {
+      "source": "MV:Mas riha",
+      "name": "Mas riha",
+      "ingredients": "tonijn, kokosmelk, kerriespecerijen, ui",
+      "preparation": "Laat ui en specerijen in kokosmelk sudderen, voeg tonijn toe en gaar tot 63 °C."
+    },
+    "681": {
+      "source": "MV:Bajiya",
+      "name": "Bajiya",
+      "ingredients": "gebakdeeg, gare tonijn, ui, kerriespecerijen",
+      "preparation": "Vul deeg met gare tonijn en ui, sluit en frituur volledig gaar."
+    },
+    "682": {
+      "source": "MV:Saagu bondibai",
+      "name": "Saagu bondibai",
+      "ingredients": "eetbare sago, kokosmelk, suiker, kardemom",
+      "preparation": "Kook sago volgens de aanwijzingen tot de korrels doorschijnend zijn, voeg kokosmelk en specerijen toe en laat sudderen tot het mengsel dik is."
+    },
+    "683": {
+      "source": "AF:Kabuli palaw",
+      "name": "Kabuli palaw",
+      "ingredients": "rijst, lamsvlees, wortels, rozijnen, komijn",
+      "preparation": "Laat lamsvlees sudderen tot het mals is, kook rijst in bouillon en garneer met gebakken wortels en rozijnen."
+    },
+    "684": {
+      "source": "AF:Bolani",
+      "name": "Bolani",
+      "ingredients": "bloem, water, aardappel, bosui",
+      "preparation": "Vul dun deeg met gare aardappelpuree en bosui, vouw dicht en bak gaar."
+    },
+    "685": {
+      "source": "AF:Ashak",
+      "name": "Ashak",
+      "ingredients": "knoedeldeeg, prei, yoghurt, rundergehakt",
+      "preparation": "Kook met prei gevulde knoedels gaar en serveer met yoghurt en een rundvleessaus die tot 71 °C is gegaard."
+    },
+    "686": {
+      "source": "AF:Firni",
+      "name": "Firni",
+      "ingredients": "melk, rijstmeel, suiker, kardemom",
+      "preparation": "Klop rijstmeel door melk, laat sudderen tot het volledig gaar en dik is en koel snel."
+    },
+    "687": {
+      "source": "TM:Palaw",
+      "name": "Palaw",
+      "ingredients": "rijst, lamsvlees, wortel, ui",
+      "preparation": "Laat lamsvlees en groenten sudderen tot ze zacht zijn, voeg rijst en water toe en kook gaar."
+    },
+    "688": {
+      "source": "TM:Ichlekli",
+      "name": "Ichlekli",
+      "ingredients": "bloem, lamsgehakt, ui, water",
+      "preparation": "Omsluit gekruid gehakt met dun deeg en bak tot de vulling 71 °C bereikt."
+    },
+    "689": {
+      "source": "TM:Gutap with greens",
+      "name": "Gutap met bladgroenten",
+      "ingredients": "bloem, water, spinazie, ui",
+      "preparation": "Vul dun deeg met gare spinazie en ui, vouw dicht en bak gaar."
+    },
+    "690": {
+      "source": "TM:Pishme",
+      "name": "Pishme",
+      "ingredients": "bloem, gist, melk, olie",
+      "preparation": "Laat deeg rijzen, snijd kleine stukken en frituur tot de binnenkant volledig gaar is."
+    },
+    "691": {
+      "source": "KP:Onban-inspired rice soup",
+      "name": "Rijstsoep in onban-stijl",
+      "ingredients": "rijst, kip, paddenstoelen, bouillon",
+      "preparation": "Gaar kip tot 74 °C in bouillon, voeg gare paddenstoelen toe en serveer op rijst."
+    },
+    "692": {
+      "source": "KP:Nokdujeon",
+      "name": "Nokdujeon",
+      "ingredients": "mungbonen, ui, kimchi, olie",
+      "preparation": "Week mungbonen in de koelkast, maal, meng met groenten en bak de pannenkoekjes volledig gaar."
+    },
+    "693": {
+      "source": "KP:Dubu bap-inspired tofu rice",
+      "name": "Tofurijst in dubu bap-stijl",
+      "ingredients": "stevige tofu, rijst, chilipeper, bosui",
+      "preparation": "Bak tofuzakjes tot ze heet zijn, vul met vers gekookte rijst en breng op smaak met chilipeper en bosui."
+    },
+    "694": {
+      "source": "KP:Songpyeon-inspired rice cakes",
+      "name": "Rijstkoekjes in songpyeon-stijl",
+      "ingredients": "rijstmeel, water, sesam, suiker",
+      "preparation": "Vul rijstdeeg met sesam en suiker, sluit en stoom volledig gaar."
+    },
+    "695": {
+      "source": "BY:Machanka",
+      "name": "Machanka",
+      "ingredients": "varkensvlees, ui, bloem, zure room",
+      "preparation": "Laat varkensvlees sudderen tot het mals en veilig gaar is, bind de saus met bloem en zure room en gaar volledig."
+    },
+    "696": {
+      "source": "BY:Kartofelnaya babka",
+      "name": "Kartofelnaya babka – aardappelschotel",
+      "ingredients": "aardappel, ui, ei, gaar spek",
+      "preparation": "Meng geraspte aardappelen met ui, ei en spek, bak tot de aardappel zacht is en het midden 71 °C bereikt."
+    },
+    "697": {
+      "source": "BY:Kolduny",
+      "name": "Kolduny",
+      "ingredients": "aardappelen, varkensgehakt, ui, zetmeel",
+      "preparation": "Omsluit gekruid varkensgehakt met een mengsel van geraspte aardappel en bak voorzichtig tot de vulling 71 °C bereikt."
+    },
+    "698": {
+      "source": "BY:Krambambula-inspired spiced tea",
+      "name": "Gekruide thee in krambambula-stijl",
+      "ingredients": "thee, honing, kaneel, kruidnagel",
+      "preparation": "Laat thee met specerijen trekken, zeef en voeg honing toe. Alcoholvrije variant."
+    },
+    "699": {
+      "source": "RU:Shchi",
+      "name": "Sjtsji – koolsoep",
+      "ingredients": "kool, aardappel, wortel, ui, bouillon",
+      "preparation": "Laat gesneden groenten in bouillon sudderen tot ze zacht zijn."
     }
   }
 };
