@@ -1,4 +1,4 @@
-/* Dutch translation in progress: 900/1000. Not enabled until complete. */
+/* Complete Dutch translation: 1000/1000. */
 window.SUNLIGHT_CUISINES_NL={
   "labels": [
     "Wereldkeukens",
@@ -5412,6 +5412,606 @@ window.SUNLIGHT_CUISINES_NL={
       "name": "Bsissa",
       "ingredients": "commercieel geroosterd meelmengsel van granen en peulvruchten, olijfolie, honing",
       "preparation": "Gebruik kant-en-klaar bsissameel, meng met olijfolie en honing tot een dikke pasta en serveer vers."
+    },
+    "900": {
+      "source": "DZ:Kesra",
+      "name": "Kesra",
+      "ingredients": "griesmeel, olie, water, zout",
+      "preparation": "Wrijf de olie door het griesmeel, voeg water toe, vorm een platbrood en bak het aan beide kanten tot het helemaal gaar is."
+    },
+    "901": {
+      "source": "ET:Azifa",
+      "name": "Azifa",
+      "ingredients": "linzen, ui, mosterd, citroen, groene chilipeper",
+      "preparation": "Kook de linzen gaar, laat ze snel afkoelen en meng ze met gesnipperde ui, mosterd, citroen en chilipeper."
+    },
+    "902": {
+      "source": "NG:Puff puff",
+      "name": "Puff puff",
+      "ingredients": "bloem, gist, suiker, water, olie",
+      "preparation": "Meng het gistbeslag, laat rijzen en frituur kleine lepels beslag tot ze goudbruin en vanbinnen gaar zijn."
+    },
+    "903": {
+      "source": "GH:Tatale",
+      "name": "Tatale",
+      "ingredients": "rijpe bakbananen, bloem, ui, gember, olie",
+      "preparation": "Prak de bakbananen, meng met bloem, geraspte ui en gember en bak kleine pannenkoekjes tot ze helemaal gaar zijn."
+    },
+    "904": {
+      "source": "KE:Mahamri",
+      "name": "Mahamri",
+      "ingredients": "bloem, kokosmelk, gist, suiker, kardemom, olie",
+      "preparation": "Kneed het gistdeeg met kokosmelk, laat rijzen, snijd driehoekjes en frituur ze tot ze goudbruin en vanbinnen gaar zijn."
+    },
+    "905": {
+      "source": "TZ:Kachori with potatoes",
+      "name": "Kachori met aardappelen",
+      "ingredients": "aardappelen, kikkererwtenmeel, chilipeper, koriander, olie",
+      "preparation": "Prak gekookte aardappelen met de specerijen, vorm balletjes, haal ze door kikkererwtenbeslag en frituur tot ze helemaal gaar zijn."
+    },
+    "906": {
+      "source": "UG:Katogo with beans",
+      "name": "Katogo met bonen",
+      "ingredients": "groene bakbananen, gekookte bonen, ui, tomaat",
+      "preparation": "Schil de bananen, laat ze met ui en tomaat sudderen tot ze zacht zijn, voeg volledig gekookte bonen toe en verhit het geheel goed."
+    },
+    "907": {
+      "source": "ZA:Vetkoek",
+      "name": "Vetkoek",
+      "ingredients": "bloem, gist, water, zout, olie",
+      "preparation": "Kneed het gistdeeg, laat rijzen, verdeel in kleine stukken en frituur tot ze goudbruin en door en door gaar zijn."
+    },
+    "908": {
+      "source": "ZA:Soetkoekies",
+      "name": "Soetkoekies",
+      "ingredients": "bloem, boter, suiker, ei, kaneel, gember",
+      "preparation": "Meng het gekruide koekjesdeeg, laat koelen, rol uit, steek vormen uit en bak op 175 °C tot ze gaar zijn."
+    },
+    "909": {
+      "source": "IT:Pasta aglio e olio",
+      "name": "Pasta aglio e olio",
+      "ingredients": "pasta, knoflook, olijfolie, chilipeper",
+      "preparation": "Kook de pasta, fruit de knoflook en chilipeper zachtjes in olie en meng met de pasta en wat kookwater."
+    },
+    "910": {
+      "source": "IT:Pasta e fagioli",
+      "name": "Pasta e fagioli",
+      "ingredients": "pasta, gekookte bonen, tomaat, ui, rozemarijn",
+      "preparation": "Laat de bonen met tomaat en ui sudderen, voeg pasta en water toe en kook tot alles gaar is."
+    },
+    "911": {
+      "source": "IT:Farinata",
+      "name": "Farinata",
+      "ingredients": "kikkererwtenmeel, water, olijfolie, zout",
+      "preparation": "Laat een dun beslag rusten, giet het in een ingevette bakvorm en bak op hoge temperatuur tot het volledig stevig is."
+    },
+    "912": {
+      "source": "IT:Gnocchi di patate",
+      "name": "Gnocchi di patate",
+      "ingredients": "aardappelen, bloem, ei, zout",
+      "preparation": "Prak de gekookte aardappelen, meng met bloem en ei, vorm kleine deegkussentjes en kook ze gaar."
+    },
+    "913": {
+      "source": "FR:Madeleines",
+      "name": "Madeleines",
+      "ingredients": "bloem, boter, eieren, suiker, citroenrasp",
+      "preparation": "Klop eieren met suiker, spatel bloem, boter en citroenrasp erdoor en bak in vormpjes tot ze gaar zijn."
+    },
+    "914": {
+      "source": "FR:Pain perdu",
+      "name": "Wentelteefjes",
+      "ingredients": "brood, eieren, melk, suiker, boter",
+      "preparation": "Haal het brood door het mengsel van ei en melk en bak aan beide kanten tot het helemaal gaar is."
+    },
+    "915": {
+      "source": "FR:Carottes râpées",
+      "name": "Carottes râpées (geraspte wortels)",
+      "ingredients": "wortels, citroen, olie, peterselie",
+      "preparation": "Was en rasp de wortels en meng ze met citroensap, olie en peterselie."
+    },
+    "916": {
+      "source": "ES:Papas arrugadas",
+      "name": "Papas arrugadas",
+      "ingredients": "kleine aardappelen, zout, water",
+      "preparation": "Kook de gewassen aardappelen in gezouten water gaar, giet af en laat kort in de hete pan droogstomen."
+    },
+    "917": {
+      "source": "ES:Espinacas con garbanzos",
+      "name": "Spinazie met kikkererwten",
+      "ingredients": "spinazie, gekookte kikkererwten, knoflook, brood, komijn",
+      "preparation": "Fruit de knoflook en het brood, stamp fijn met komijn, voeg spinazie en kikkererwten toe en verhit goed."
+    },
+    "918": {
+      "source": "ES:Churros",
+      "name": "Churros",
+      "ingredients": "bloem, water, zout, olie, suiker",
+      "preparation": "Roer de bloem door heet gezouten water, spuit korte reepjes, frituur tot ze helemaal gaar zijn en bestrooi met suiker."
+    },
+    "919": {
+      "source": "PT:Pão de ló",
+      "name": "Pão de ló",
+      "ingredients": "eieren, suiker, bloem",
+      "preparation": "Klop eieren met suiker luchtig, spatel de bloem erdoor en bak tot het midden volledig gestold is."
+    },
+    "920": {
+      "source": "PT:Salada de grão",
+      "name": "Kikkererwtensalade",
+      "ingredients": "gekookte kikkererwten, ui, peterselie, olijfolie, azijn",
+      "preparation": "Meng de afgekoelde kikkererwten met fijngesneden ui, peterselie, olie en azijn."
+    },
+    "921": {
+      "source": "GR:Fakes soupa",
+      "name": "Fakes soupa (linzensoep)",
+      "ingredients": "linzen, ui, wortel, knoflook, tomaat, laurierblad",
+      "preparation": "Laat de afgespoelde linzen met de groenten en het laurierblad sudderen tot ze gaar zijn, verwijder het blad en breng op smaak."
+    },
+    "922": {
+      "source": "GR:Kolokithokeftedes",
+      "name": "Kolokithokeftedes",
+      "ingredients": "courgette, feta, ei, bloem, dille",
+      "preparation": "Knijp de geraspte courgette uit, meng met feta, ei, bloem en dille en bak kleine koekjes tot ze gaar zijn."
+    },
+    "923": {
+      "source": "TR:Sütlaç",
+      "name": "Sütlaç",
+      "ingredients": "rijst, melk, suiker, zetmeel",
+      "preparation": "Kook de rijst zacht, voeg melk en suiker toe, bind met aangeroerd zetmeel en laat afkoelen in de koelkast."
+    },
+    "924": {
+      "source": "TR:Mücver",
+      "name": "Mücver",
+      "ingredients": "courgette, eieren, bloem, dille, lente-ui",
+      "preparation": "Knijp de geraspte courgette uit, meng met eieren, bloem en kruiden en bak kleine koekjes gaar."
+    },
+    "925": {
+      "source": "UA:Shulyky",
+      "name": "Shulyky",
+      "ingredients": "bloem, water, olie, maanzaad, honing",
+      "preparation": "Bak dun ongerezen platbrood, breek in stukken en week kort in een mengsel van gemalen maanzaad en honing."
+    },
+    "926": {
+      "source": "UA:Kulesh",
+      "name": "Kulesh",
+      "ingredients": "gierst, aardappelen, ui, wortels, olie",
+      "preparation": "Laat afgespoelde gierst en aardappelblokjes in water sudderen, voeg gefruite ui en wortel toe en kook tot alles gaar is."
+    },
+    "927": {
+      "source": "MD:Mucenici moldovenești",
+      "name": "Mucenici moldovenești",
+      "ingredients": "bloem, gist, melk, suiker, honing, walnoten",
+      "preparation": "Vorm het gerezen zoete deeg tot achten, bak gaar en bestrijk met honing en walnoten."
+    },
+    "928": {
+      "source": "GE:Gozinaki",
+      "name": "Gozinaki",
+      "ingredients": "walnoten, honing, suiker",
+      "preparation": "Rooster gehakte walnoten, roer door dikke hete honingsiroop, verdeel voorzichtig over bakpapier en laat afkoelen voordat je snijdt."
+    },
+    "929": {
+      "source": "AM:Anoush abour",
+      "name": "Anoush abour",
+      "ingredients": "tarwekorrels, gedroogde abrikozen, rozijnen, suiker, noten",
+      "preparation": "Kook de geweekte tarwe heel zacht, voeg gedroogd fruit en suiker toe, laat sudderen en garneer met noten."
+    },
+    "930": {
+      "source": "JP:Goma-ae",
+      "name": "Goma-ae",
+      "ingredients": "spinazie, sesamzaad, sojasaus, suiker",
+      "preparation": "Blancheer de spinazie, laat uitlekken, knijp uit en meng met gemalen geroosterd sesamzaad, sojasaus en suiker."
+    },
+    "931": {
+      "source": "JP:Dorayaki",
+      "name": "Dorayaki",
+      "ingredients": "bloem, eieren, suiker, bakpoeder, zoete adzukibonenpasta",
+      "preparation": "Bak kleine zoete pannenkoekjes gaar en leg er telkens twee op elkaar met de bereide bonenpasta ertussen."
+    },
+    "932": {
+      "source": "JP:Korokke",
+      "name": "Korokke",
+      "ingredients": "aardappelen, ui, bloem, ei, panko",
+      "preparation": "Prak gekookte aardappelen met gefruite ui, vorm kroketten, haal door bloem, ei en panko en frituur gaar."
+    },
+    "933": {
+      "source": "IN:Dhokla",
+      "name": "Dhokla",
+      "ingredients": "kikkererwtenmeel, water, yoghurt, rijsmiddel, mosterdzaad",
+      "preparation": "Meng het beslag met rijsmiddel, stoom in een ondiepe schaal tot het volledig stevig is en garneer met in olie verhit mosterdzaad."
+    },
+    "934": {
+      "source": "IN:Rajma",
+      "name": "Rajma",
+      "ingredients": "volledig gekookte kidneybonen, ui, tomaten, gember, specerijen",
+      "preparation": "Kook ui, gember, tomaten en specerijen tot een saus, voeg volledig gekookte bonen toe en laat sudderen."
+    },
+    "935": {
+      "source": "IN:Carrot halwa",
+      "name": "Wortelhalwa",
+      "ingredients": "wortels, melk, ghee, suiker, kardemom",
+      "preparation": "Laat geraspte wortels in melk sudderen tot ze zacht zijn, voeg ghee en suiker toe en kook tot het mengsel dik is."
+    },
+    "936": {
+      "source": "CN:Congee with pumpkin",
+      "name": "Rijstpap met pompoen",
+      "ingredients": "rijst, pompoen, water",
+      "preparation": "Laat afgespoelde rijst en pompoenblokjes in ruim water sudderen tot beide heel zacht zijn."
+    },
+    "937": {
+      "source": "CN:Garlic bok choy",
+      "name": "Paksoi met knoflook",
+      "ingredients": "paksoi, knoflook, olie, sojasaus",
+      "preparation": "Was de bladeren en haal ze los, roerbak de knoflook en stelen, voeg het blad toe en bak tot het zacht is."
+    },
+    "938": {
+      "source": "CN:Steamed egg custard",
+      "name": "Gestoomde eiercustard",
+      "ingredients": "eieren, water, zout, sesamolie",
+      "preparation": "Klop eieren met water, zeef en stoom zachtjes tot alles volledig gestold is en de kerntemperatuur 71 °C bedraagt."
+    },
+    "939": {
+      "source": "KR:Gamja jorim",
+      "name": "Gamja jorim",
+      "ingredients": "aardappelen, sojasaus, suiker, knoflook, sesam",
+      "preparation": "Laat aardappelblokjes met sojasaus, suiker en knoflook sudderen tot ze gaar en glanzend geglaceerd zijn."
+    },
+    "940": {
+      "source": "KR:Sigeumchi namul",
+      "name": "Sigeumchi namul",
+      "ingredients": "spinazie, knoflook, sesamolie, sojasaus",
+      "preparation": "Blancheer de gewassen spinazie, knijp uit en breng op smaak met knoflook, sesamolie en sojasaus."
+    },
+    "941": {
+      "source": "TH:Khanom chan",
+      "name": "Khanom chan",
+      "ingredients": "tapiocazetmeel, rijstmeel, kokosmelk, suiker, pandan",
+      "preparation": "Meng het beslag, verdeel het en breng één deel op smaak met pandan. Stoom achtereenvolgens dunne lagen tot ze volledig gaar zijn."
+    },
+    "942": {
+      "source": "TH:Khao niao sangkhaya",
+      "name": "Khao niao sangkhaya",
+      "ingredients": "kleefrijst, kokosmelk, eieren, palmsuiker",
+      "preparation": "Stoom de geweekte rijst gaar; stoom de kokoseiercustard apart tot deze geheel gestold is bij 71 °C en serveer samen."
+    },
+    "943": {
+      "source": "VN:Chè đậu xanh",
+      "name": "Chè đậu xanh",
+      "ingredients": "gespleten mungbonen, kokosmelk, suiker, water",
+      "preparation": "Kook de geweekte mungbonen zacht, voeg kokosmelk en suiker toe en laat sudderen tot het romig is."
+    },
+    "944": {
+      "source": "VN:Bánh khoai lang",
+      "name": "Bánh khoai lang",
+      "ingredients": "zoete aardappel, bloem, water, suiker, olie",
+      "preparation": "Haal dunne reepjes zoete aardappel door licht beslag en frituur kleine porties tot ze zacht en helemaal gaar zijn."
+    },
+    "945": {
+      "source": "MX:Sopa de fideo",
+      "name": "Sopa de fideo",
+      "ingredients": "dunne noedels, tomaat, ui, knoflook, bouillon",
+      "preparation": "Rooster de noedels in olie, voeg gepureerde tomaten en bouillon toe en laat sudderen tot de noedels gaar zijn."
+    },
+    "946": {
+      "source": "MX:Molletes",
+      "name": "Molletes",
+      "ingredients": "broodjes, gebakken bonenpuree van gekookte bonen, kaas, salsa",
+      "preparation": "Halveer de broodjes, bestrijk met bonenpuree, beleg met kaas en bak tot ze heet zijn en de kaas gesmolten is; voeg salsa toe."
+    },
+    "947": {
+      "source": "BR:Canjica",
+      "name": "Canjica",
+      "ingredients": "witte hominy (bewerkte maïskorrels), melk, kokosmelk, suiker, kaneel",
+      "preparation": "Week en kook de hominy volgens de verpakking tot hij zacht is, voeg beide soorten melk en suiker toe en laat sudderen."
+    },
+    "948": {
+      "source": "BR:Bolo de fubá",
+      "name": "Bolo de fubá",
+      "ingredients": "maïsmeel, bloem, eieren, melk, suiker, bakpoeder",
+      "preparation": "Meng het cakebeslag en bak op 180 °C tot een prikker er schoon uitkomt."
+    },
+    "949": {
+      "source": "AR:Chimichurri",
+      "name": "Chimichurri",
+      "ingredients": "peterselie, knoflook, oregano, azijn, olie",
+      "preparation": "Hak de gewassen kruiden en knoflook, meng met azijn en olie, bewaar in de koelkast en gebruik snel."
+    },
+    "950": {
+      "source": "PE:Mazamorra morada",
+      "name": "Mazamorra morada",
+      "ingredients": "paarse maïs, ananas, kaneel, suiker, zetmeel",
+      "preparation": "Kook de paarse maïs met specerijen, zeef, voeg gehakte ananas en suiker toe en bind met zetmeel."
+    },
+    "951": {
+      "source": "US:Coleslaw",
+      "name": "Koolsalade",
+      "ingredients": "kool, wortels, mayonaise, azijn, suiker",
+      "preparation": "Snijd de gewassen groenten in dunne reepjes, meng met de dressing en bewaar in de koelkast tot het serveren."
+    },
+    "952": {
+      "source": "US:Pumpkin pie",
+      "name": "Pompoentaart",
+      "ingredients": "taartdeeg, pompoenpuree, eieren, melk, suiker, specerijen",
+      "preparation": "Vul het taartdeeg met het pompoenmengsel en bak tot de vulling volledig gestold is en de kern 71 °C bereikt."
+    },
+    "953": {
+      "source": "CA:BeaverTails-style pastry",
+      "name": "Gebak in BeaverTails-stijl",
+      "ingredients": "bloem, gist, melk, suiker, olie, kaneel",
+      "preparation": "Vorm het gerezen deeg tot dunne ovalen, frituur tot ze helemaal gaar zijn en bestrooi met kaneelsuiker."
+    },
+    "954": {
+      "source": "AU:Vanilla slice",
+      "name": "Vanillegebak met bladerdeeg",
+      "ingredients": "bladerdeeg, melk, custardpoeder, suiker, vanille",
+      "preparation": "Bak de bladerdeegvellen krokant, bereid dikke custard volgens de aanwijzingen, leg in lagen en laat in de koelkast opstijven."
+    },
+    "955": {
+      "source": "NZ:Hokey pokey",
+      "name": "Hokey pokey",
+      "ingredients": "suiker, golden syrup, zuiveringszout",
+      "preparation": "Kook suiker en siroop tot het hardebreukstadium, neem van het vuur, roer het zuiveringszout erdoor en giet voorzichtig op bakpapier om af te koelen."
+    },
+    "956": {
+      "source": "PL:Sernik",
+      "name": "Sernik",
+      "ingredients": "verse kaas, eieren, suiker, boter, zetmeel",
+      "preparation": "Meng de kaas met eieren en suiker, voeg boter en zetmeel toe en bak tot de taart gestold is en de kern 71 °C bereikt."
+    },
+    "957": {
+      "source": "DE:Ofenschlupfer",
+      "name": "Ofenschlupfer",
+      "ingredients": "brood, appels, melk, eieren, suiker",
+      "preparation": "Leg brood en appels in lagen, giet het ei-melkmengsel erover en bak tot de kern 71 °C bereikt."
+    },
+    "958": {
+      "source": "GB:Rock cakes",
+      "name": "Rock cakes",
+      "ingredients": "bloem, boter, gedroogd fruit, suiker, ei, bakpoeder",
+      "preparation": "Wrijf de boter door de bloem, voeg fruit, suiker en ei toe, leg grillige hoopjes op een bakplaat en bak gaar."
+    },
+    "959": {
+      "source": "IE:Brown bread",
+      "name": "Bruinbrood",
+      "ingredients": "volkorenmeel, karnemelk, zuiveringszout, zout",
+      "preparation": "Meng de ingrediënten kort, vorm een brood en bak op 200 °C tot het volledig gaar is."
+    },
+    "960": {
+      "source": "RO:Griș cu lapte",
+      "name": "Griș cu lapte (griesmeelpap)",
+      "ingredients": "griesmeel, melk, suiker, vanille, jam",
+      "preparation": "Klop het griesmeel door hete melk, kook tot de pap dik is, zoet naar smaak en serveer met jam."
+    },
+    "961": {
+      "source": "HU:Mákos guba",
+      "name": "Mákos guba",
+      "ingredients": "broodjes, melk, gemalen maanzaad, suiker",
+      "preparation": "Week gesneden broodjes in warme melk, meng met gemalen maanzaad en suiker en bak kort tot alles heet is."
+    },
+    "962": {
+      "source": "IT:Pasta alla puttanesca",
+      "name": "Pasta alla puttanesca",
+      "ingredients": "pasta, tomaten, olijven, kappertjes, knoflook, ansjovis",
+      "preparation": "Laat de tomaten met knoflook, olijven, kappertjes en ansjovis sudderen en meng met gekookte pasta."
+    },
+    "963": {
+      "source": "IT:Crostini ai funghi",
+      "name": "Crostini met paddenstoelen",
+      "ingredients": "brood, gekweekte paddenstoelen, knoflook, peterselie, olie",
+      "preparation": "Bak de gehakte paddenstoelen met knoflook gaar, breng op smaak met peterselie en schep op geroosterd brood."
+    },
+    "964": {
+      "source": "FR:Financiers",
+      "name": "Financiers",
+      "ingredients": "amandelmeel, tarwebloem, eiwitten, boter, suiker",
+      "preparation": "Meng beide meelsoorten en suiker met eiwitten en gebruinde boter en bak in kleine vormpjes tot ze gaar zijn."
+    },
+    "965": {
+      "source": "FR:Purée de carottes",
+      "name": "Wortelpuree",
+      "ingredients": "wortels, boter, room, zout",
+      "preparation": "Kook de wortels zacht, giet af en pureer met boter en warme room."
+    },
+    "966": {
+      "source": "ES:Ajo blanco",
+      "name": "Ajo blanco",
+      "ingredients": "geblancheerde amandelen, brood, knoflook, olijfolie, azijn, water",
+      "preparation": "Pureer amandelen, geweekt brood en knoflook met water, olie en azijn tot een glad mengsel en laat in de koelkast afkoelen."
+    },
+    "967": {
+      "source": "ES:Pimientos de Padrón",
+      "name": "Padrón-pepers",
+      "ingredients": "Padrón-pepers, olijfolie, grof zout",
+      "preparation": "Was en droog de pepers, bak in de pan tot ze blaren hebben en zacht zijn en bestrooi met zout."
+    },
+    "968": {
+      "source": "PT:Sopa de pedra-style bean soup",
+      "name": "Bonensoep in sopa de pedra-stijl",
+      "ingredients": "gekookte kidneybonen, aardappelen, wortels, gare worst, ui",
+      "preparation": "Laat de groenten sudderen tot ze gaar zijn, voeg gekookte bonen en gare worst toe, verhit alles goed en breng op smaak."
+    },
+    "969": {
+      "source": "GR:Fava Santorinis-style purée",
+      "name": "Puree in fava Santorinis-stijl",
+      "ingredients": "gele spliterwten, ui, olijfolie, citroen",
+      "preparation": "Laat de spliterwten met ui sudderen tot ze heel zacht zijn, pureer en serveer met citroen en olijfolie."
+    },
+    "970": {
+      "source": "TR:Zeytinyağlı taze fasulye",
+      "name": "Zeytinyağlı taze fasulye",
+      "ingredients": "sperziebonen, tomaten, ui, olijfolie",
+      "preparation": "Fruit de ui, voeg schoongemaakte bonen en tomaten toe, dek af en laat sudderen tot de bonen volledig gaar zijn."
+    },
+    "971": {
+      "source": "UA:Varenyky with potatoes",
+      "name": "Varenyky met aardappelen",
+      "ingredients": "bloem, water, aardappelen, ui, olie",
+      "preparation": "Vul dunne deegrondjes met aardappelpuree en gebakken ui, sluit ze goed en kook tot het deeg gaar is."
+    },
+    "972": {
+      "source": "UA:Yabluchnyk",
+      "name": "Yabluchnyk",
+      "ingredients": "appels, bloem, eieren, suiker, boter",
+      "preparation": "Leg schijfjes appel in een ovenschaal, bedek met cakebeslag en bak op 180 °C tot alles gaar is."
+    },
+    "973": {
+      "source": "MD:Plăcintă with potatoes",
+      "name": "Plăcintă met aardappelen",
+      "ingredients": "bloem, water, olie, aardappelen, ui",
+      "preparation": "Vul het uitgerekte deeg met gekookte aardappelpuree en gefruite ui, vouw dicht en bak in de pan tot het gaar is."
+    },
+    "974": {
+      "source": "GE:Lobiani",
+      "name": "Lobiani",
+      "ingredients": "bloem, gist, water, volledig gekookte kidneybonen, ui",
+      "preparation": "Vul het gerezen deeg met geprakte gekookte bonen en gefruite ui, druk plat en bak tot het deeg gaar is."
+    },
+    "975": {
+      "source": "AM:Tahn",
+      "name": "Tahn",
+      "ingredients": "gepasteuriseerde naturel yoghurt, koud drinkwater, zout",
+      "preparation": "Klop de yoghurt met koud water en een beetje zout tot een glad mengsel en serveer gekoeld."
+    },
+    "976": {
+      "source": "JP:Daigaku imo",
+      "name": "Daigaku imo",
+      "ingredients": "zoete aardappel, olie, suiker, sojasaus, sesam",
+      "preparation": "Bak de stukjes zoete aardappel gaar en goudbruin, meng met een glazuur van suiker en sojasaus en bestrooi met sesam."
+    },
+    "977": {
+      "source": "JP:Satsumaimo gohan",
+      "name": "Satsumaimo gohan",
+      "ingredients": "rijst, zoete aardappel, water, zout",
+      "preparation": "Spoel de rijst, voeg blokjes zoete aardappel en water toe en kook afgedekt tot beide gaar zijn."
+    },
+    "978": {
+      "source": "IN:Khichdi with mung dal",
+      "name": "Khichdi met mung dal",
+      "ingredients": "rijst, gespleten mungbonen, kurkuma, komijn, ghee",
+      "preparation": "Spoel rijst en dal af, laat met kurkuma sudderen tot alles heel zacht is en werk af met in ghee gebakken komijn."
+    },
+    "979": {
+      "source": "IN:Kanda bhaji",
+      "name": "Kanda bhaji",
+      "ingredients": "ui, kikkererwtenmeel, chilipeper, komijn, olie",
+      "preparation": "Meng gesneden uien met meel en specerijen, voeg een beetje water toe en frituur kleine porties tot ze helemaal gaar zijn."
+    },
+    "980": {
+      "source": "CN:Tangyuan with sesame",
+      "name": "Tangyuan met sesam",
+      "ingredients": "kleefrijstmeel, water, gemalen sesamzaad, suiker",
+      "preparation": "Omsluit de zoete sesamvulling met balletjes rijstdeeg en laat zachtjes koken tot deeg en vulling heet en volledig gaar zijn."
+    },
+    "981": {
+      "source": "CN:Snow peas with garlic",
+      "name": "Peultjes met knoflook",
+      "ingredients": "peultjes, knoflook, olie, zout",
+      "preparation": "Was de eetbare peulen, verwijder de uiteinden, roerbak met knoflook tot ze beetgaar zijn en breng op smaak."
+    },
+    "982": {
+      "source": "KR:Dubu jorim",
+      "name": "Dubu jorim",
+      "ingredients": "stevige tofu, sojasaus, knoflook, lente-ui, chilipeper",
+      "preparation": "Bak plakjes tofu in de pan, voeg sojasaus, knoflook, chilipeper en water toe en laat sudderen tot ze heet en geglaceerd zijn."
+    },
+    "983": {
+      "source": "KR:Hobakjuk",
+      "name": "Hobakjuk",
+      "ingredients": "pompoen, kleefrijstmeel, water, zout",
+      "preparation": "Kook de pompoen zacht, pureer, klop het aangeroerde rijstmeel erdoor en laat sudderen tot het meel helemaal gaar is."
+    },
+    "984": {
+      "source": "TH:Pad pak bung",
+      "name": "Pad pak bung",
+      "ingredients": "gekweekte waterspinazie, knoflook, chilipeper, sojasaus, olie",
+      "preparation": "Was de gekweekte groenten grondig, blancheer en roerbak met knoflook, chilipeper en saus tot ze gaar zijn."
+    },
+    "985": {
+      "source": "VN:Chè bắp",
+      "name": "Chè bắp",
+      "ingredients": "suikermaïs, water, suiker, tapiocazetmeel, kokosmelk",
+      "preparation": "Laat de maïs sudderen tot hij zacht is, zoet en bind met aangeroerd zetmeel en serveer met verwarmde kokosmelk."
+    },
+    "986": {
+      "source": "MX:Arroz rojo",
+      "name": "Arroz rojo",
+      "ingredients": "rijst, tomaat, ui, knoflook, bouillon",
+      "preparation": "Rooster de rijst kort in olie, voeg gepureerde tomaten, ui en bouillon toe, dek af en kook gaar."
+    },
+    "987": {
+      "source": "BR:Cocada",
+      "name": "Cocada",
+      "ingredients": "geraspte kokos, suiker, water",
+      "preparation": "Laat de kokos met suiker en water sudderen tot het mengsel dik is, schep porties op bakpapier en laat afkoelen."
+    },
+    "988": {
+      "source": "AR:Tortilla de papas argentina",
+      "name": "Argentijnse aardappeltortilla",
+      "ingredients": "aardappelen, eieren, ui, olie",
+      "preparation": "Bak gesneden aardappelen en ui, meng met geklopte eieren en bak aan beide kanten tot de tortilla volledig gestold is."
+    },
+    "989": {
+      "source": "PE:Quinua atamalada",
+      "name": "Quinua atamalada",
+      "ingredients": "quinoa, ui, knoflook, gele chilipasta, kaas",
+      "preparation": "Spoel de quinoa, laat met gefruite smaakmakers en water sudderen tot hij gaar is en roer de kaas erdoor."
+    },
+    "990": {
+      "source": "US:Peach cobbler",
+      "name": "Perzikcobbler",
+      "ingredients": "perziken, bloem, boter, melk, suiker, bakpoeder",
+      "preparation": "Leg gesneden perziken in een schaal, bedek met beslag en bak tot het fruit zacht is en de bovenlaag gaar is."
+    },
+    "991": {
+      "source": "US:Boston baked beans",
+      "name": "Boston baked beans",
+      "ingredients": "volledig gekookte kleine witte bonen, ui, melasse, mosterd",
+      "preparation": "Meng de gekookte bonen met ui, melasse, mosterd en water en bak afgedekt tot alles heet is en de smaken goed vermengd zijn."
+    },
+    "992": {
+      "source": "CA:Maple walnut fudge",
+      "name": "Esdoorn-walnotenfudge",
+      "ingredients": "ahornsiroop, room, boter, walnoten",
+      "preparation": "Verhit siroop en room tot het zachtebalstadium, laat iets afkoelen, klop met boter, meng de noten erdoor en laat opstijven."
+    },
+    "993": {
+      "source": "AU:Pumpkin scones",
+      "name": "Pompoenscones",
+      "ingredients": "pompoenpuree, bloem, boter, bakpoeder, melk",
+      "preparation": "Meng bloem en bakpoeder met boter, voeg pompoen en melk toe tot een deeg, steek rondjes uit en bak gaar."
+    },
+    "994": {
+      "source": "NZ:Ginger crunch",
+      "name": "Ginger crunch",
+      "ingredients": "bloem, boter, suiker, gemalen gember, golden syrup",
+      "preparation": "Bak een bodem van gemberzanddeeg, bedek met warme gemberglazuur van boter en siroop en laat afkoelen voordat je snijdt."
+    },
+    "995": {
+      "source": "PL:Kompot z suszu",
+      "name": "Kompot z suszu",
+      "ingredients": "gedroogde appels, peren, pruimen, kaneel, water",
+      "preparation": "Spoel het gedroogde fruit, laat met kaneel sudderen tot het zacht is, dek af en laat trekken voor het serveren."
+    },
+    "996": {
+      "source": "DE:Quarkkeulchen",
+      "name": "Quarkkeulchen",
+      "ingredients": "gekookte aardappelen, kwark, ei, bloem, suiker",
+      "preparation": "Prak de aardappelen, meng met kwark, ei en bloem, vorm kleine koekjes en bak tot ze gaar zijn."
+    },
+    "997": {
+      "source": "GB:Flapjacks",
+      "name": "Flapjacks",
+      "ingredients": "havervlokken, boter, golden syrup, bruine suiker",
+      "preparation": "Smelt de boter met siroop en suiker, roer de havervlokken erdoor, druk in een bakvorm en bak goudbruin."
+    },
+    "998": {
+      "source": "IE:Coddle",
+      "name": "Coddle",
+      "ingredients": "aardappelen, uien, varkensworstjes, bouillon",
+      "preparation": "Leg aardappelen, ui en worstjes in lagen, voeg bouillon toe en laat sudderen tot de aardappelen gaar zijn en de worstjes een kerntemperatuur van 71 °C bereiken."
+    },
+    "999": {
+      "source": "RO:Mâncare de mazăre",
+      "name": "Mâncare de mazăre",
+      "ingredients": "doperwten, wortels, ui, tomaat, dille",
+      "preparation": "Fruit ui en wortels, voeg erwten, tomaat en water toe, laat sudderen tot alles gaar is en werk af met dille."
     }
   }
 };
