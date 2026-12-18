@@ -1,4 +1,4 @@
-/* Dutch translation in progress: 500/1000. Not enabled until complete. */
+/* Dutch translation in progress: 600/1000. Not enabled until complete. */
 window.SUNLIGHT_CUISINES_NL={
   "labels": [
     "Wereldkeukens",
@@ -3012,6 +3012,606 @@ window.SUNLIGHT_CUISINES_NL={
       "name": "Ghormeh sabzi",
       "ingredients": "rundvlees, peterselie, koriander, fenegriek, gekookte kidneybonen, gedroogde limoen",
       "preparation": "Bak gewassen kruiden, laat rundvlees met kruiden en gedroogde limoen sudderen tot het mals is, voeg gekookte bonen toe en verwarm goed door."
+    },
+    "500": {
+      "source": "IR:Fesenjan",
+      "name": "Fesenjan",
+      "ingredients": "kip, gemalen walnoten, granaatappelmelasse, ui",
+      "preparation": "Laat kip met uien, gemalen walnoten en granaatappelmelasse sudderen tot het vlees 74 °C bereikt en de saus indikt."
+    },
+    "501": {
+      "source": "IR:Kuku sabzi",
+      "name": "Kuku sabzi",
+      "ingredients": "eieren, peterselie, koriander, dille, bosui",
+      "preparation": "Meng losgeklopte eieren met gewassen gehakte kruiden, gaar zachtjes tot het ei volledig gestold is en de kern 71 °C bereikt."
+    },
+    "502": {
+      "source": "IR:Adas polo",
+      "name": "Adas polo",
+      "ingredients": "rijst, linzen, ui, rozijnen, saffraan",
+      "preparation": "Kook rijst en linzen gaar en meng met gefruite ui, rozijnen en saffraan."
+    },
+    "503": {
+      "source": "IQ:Tashreeb",
+      "name": "Tashreeb",
+      "ingredients": "lamsvlees, platbrood, tomaat, ui, gekookte kikkererwten",
+      "preparation": "Laat lamsvlees en groenten sudderen tot ze gaar zijn, voeg kikkererwten toe en serveer de hete stoofpot op gescheurd brood."
+    },
+    "504": {
+      "source": "IQ:Tepsi baytinijan",
+      "name": "Tepsi baytinijan",
+      "ingredients": "aubergine, aardappel, tomaat, ui, rundergehakt",
+      "preparation": "Leg groenten en kleine rundergehaktkoekjes in lagen, voeg tomatensaus toe en bak tot de groenten zacht zijn en het gehakt 71 °C bereikt."
+    },
+    "505": {
+      "source": "IQ:Kleicha with dates",
+      "name": "Kleicha met dadels",
+      "ingredients": "bloem, boter, gist, dadelpasta, kardemom",
+      "preparation": "Maak deeg, vul met dadelpasta en kardemom, rol op en bak door en door gaar."
+    },
+    "506": {
+      "source": "IQ:Kubba hamuth-inspired soup",
+      "name": "Soep in kubba hamuth-stijl",
+      "ingredients": "fijne bulgur, rundergehakt, ui, tomaat, citroen",
+      "preparation": "Bereid het bulguromhulsel volgens de verpakking, vul met gekruid gehakt en laat kleine knoedels in tomaten-citroenbouillon sudderen tot de vulling 71 °C bereikt."
+    },
+    "507": {
+      "source": "JO:Mansaf-inspired lamb rice",
+      "name": "Lamsrijst in mansaf-stijl",
+      "ingredients": "lamsvlees, rijst, gepasteuriseerde yoghurt, platbrood, amandelen",
+      "preparation": "Laat lamsvlees sudderen tot het mals is, bereid rijst en zacht verwarmde yoghurtsaus en serveer op brood met amandelen. Yoghurtvariant van jameedsaus."
+    },
+    "508": {
+      "source": "JO:Galayet bandora",
+      "name": "Galayet bandora",
+      "ingredients": "tomaten, knoflook, olijfolie, chilipeper",
+      "preparation": "Fruit knoflook en chilipeper, voeg gehakte tomaten toe en laat inkoken tot een dikke saus."
+    },
+    "509": {
+      "source": "JO:Maqluba",
+      "name": "Maqluba",
+      "ingredients": "rijst, kip, aubergine, bloemkool, bouillon",
+      "preparation": "Gaar kip tot 74 °C en rooster de groenten, leg met rijst en bouillon in lagen, laat sudderen tot de rijst gaar is en keer voorzichtig om."
+    },
+    "510": {
+      "source": "JO:Lentil and bulgur soup",
+      "name": "Linzen-bulgursoep",
+      "ingredients": "rode linzen, bulgur, ui, komijn, citroen",
+      "preparation": "Laat afgespoelde linzen en bulgur met ui en komijn sudderen tot ze zacht zijn en werk af met citroen."
+    },
+    "511": {
+      "source": "OM:Omani harees",
+      "name": "Omaanse harees",
+      "ingredients": "tarwekorrels, kip, water, ghee",
+      "preparation": "Laat tarwe en kip sudderen tot de tarwe zeer zacht is en de kip 74 °C bereikt, verwijder botten, trek het vlees uit elkaar en roer tot een romige pap."
+    },
+    "512": {
+      "source": "OM:Mashuai-inspired fish rice",
+      "name": "Vis met rijst in mashuai-stijl",
+      "ingredients": "vis, rijst, citroen, komijn, knoflook",
+      "preparation": "Kruid vis met knoflook en komijn, rooster tot 63 °C in de kern en serveer met gare citroenrijst."
+    },
+    "513": {
+      "source": "OM:Khubz ragag",
+      "name": "Khubz ragag",
+      "ingredients": "bloem, water, zout",
+      "preparation": "Meng glad dun deeg, spreid een dun laagje uit op een hete bakplaat en bak krokant en volledig gaar."
+    },
+    "514": {
+      "source": "OM:Omani halwa-inspired dessert",
+      "name": "Dessert in Omaanse halwa-stijl",
+      "ingredients": "maïszetmeel, suiker, ghee, kardemom, rozenwater, noten",
+      "preparation": "Los zetmeel op in water, laat al roerend met suiker sudderen, voeg ghee, eetbaar rozenwater en specerijen toe, kook dik en doorschijnend en garneer met noten."
+    },
+    "515": {
+      "source": "SA:Jareesh",
+      "name": "Jareesh",
+      "ingredients": "gebroken tarwe, kip, ui, yoghurt",
+      "preparation": "Laat tarwe en kip sudderen tot het graan zacht is en het vlees 74 °C bereikt; trek het graat- en botloze vlees uit elkaar en roer yoghurt erdoor."
+    },
+    "516": {
+      "source": "SA:Saleeg",
+      "name": "Saleeg",
+      "ingredients": "rijst, kip, melk, bouillon",
+      "preparation": "Gaar kip tot 74 °C in bouillon, kook rijst romig in bouillon en melk en serveer samen."
+    },
+    "517": {
+      "source": "SA:Mutabbaq",
+      "name": "Mutabbaq",
+      "ingredients": "dun gebakdeeg, rundergehakt, ei, bosui",
+      "preparation": "Gaar gehakt tot 71 °C, meng met ei en bosui, vouw in deeg en bak tot ei en deeg gaar zijn."
+    },
+    "518": {
+      "source": "SA:Maamoul with dates",
+      "name": "Maamoul met dadels",
+      "ingredients": "griesmeel, bloem, boter, dadelpasta",
+      "preparation": "Maak zacht deeg, omsluit kleine porties dadelpasta en bak volledig gaar."
+    },
+    "519": {
+      "source": "AE:Thareed",
+      "name": "Thareed",
+      "ingredients": "lamsvlees, aardappelen, wortels, tomaat, platbrood",
+      "preparation": "Laat lamsvlees en groenten sudderen tot ze zacht en veilig gaar zijn en serveer de stoofpot op gescheurd platbrood."
+    },
+    "520": {
+      "source": "AE:Chebab",
+      "name": "Chebab",
+      "ingredients": "bloem, gist, melk, ei, kardemom",
+      "preparation": "Laat beslag rijzen, bak kleine pannenkoekjes aan beide kanten tot ze volledig gestold zijn."
+    },
+    "521": {
+      "source": "AE:Harees",
+      "name": "Harees",
+      "ingredients": "tarwekorrels, kip, water, ghee",
+      "preparation": "Laat tarwe en kip sudderen tot ze zeer zacht zijn en de kip 74 °C bereikt, verwijder botten en stamp samen."
+    },
+    "522": {
+      "source": "AE:Khameer bread",
+      "name": "Khameerbrood",
+      "ingredients": "bloem, gist, melk, kardemom, sesam",
+      "preparation": "Kneed deeg, laat rijzen, vorm rondjes, bestrooi met sesam en bak gaar."
+    },
+    "523": {
+      "source": "QA:Chicken machboos",
+      "name": "Machboos met kip",
+      "ingredients": "kip, rijst, gedroogde limoen, tomaat, specerijen",
+      "preparation": "Laat kip met specerijen en tomaat sudderen tot de kip 74 °C in de kern bereikt en kook rijst in gekruide bouillon."
+    },
+    "524": {
+      "source": "QA:Madrouba",
+      "name": "Madrouba",
+      "ingredients": "rijst, kip, melk, ui, specerijen",
+      "preparation": "Laat rijst en kip sudderen tot de rijst zeer zacht is en het vlees 74 °C bereikt; trek vlees uit elkaar en stamp met melk."
+    },
+    "525": {
+      "source": "QA:Sago pudding",
+      "name": "Sagopudding",
+      "ingredients": "eetbare sagoparels, suiker, saffraan, rozenwater",
+      "preparation": "Kook sago volgens de verpakking tot de korrels zacht en doorschijnend zijn, voeg suiker, saffraan en eetbaar rozenwater toe."
+    },
+    "526": {
+      "source": "QA:Regag bread",
+      "name": "Regagbrood",
+      "ingredients": "bloem, water, zout",
+      "preparation": "Spreid een dun laagje glad deeg uit op een hete bakplaat en bak krokant en gaar."
+    },
+    "527": {
+      "source": "BH:Muhammar",
+      "name": "Muhammar",
+      "ingredients": "rijst, suiker, kardemom, saffraan, boter",
+      "preparation": "Kook rijst gaar, breng op smaak met opgeloste suiker, specerijen en boter, stoom kort en serveer."
+    },
+    "528": {
+      "source": "BH:Bahraini saloona",
+      "name": "Bahreinse saloona",
+      "ingredients": "kip, aardappel, courgette, tomaat, specerijen",
+      "preparation": "Laat kip en groenten met specerijen sudderen tot groenten zacht zijn en kip 74 °C bereikt."
+    },
+    "529": {
+      "source": "BH:Khanfaroosh",
+      "name": "Khanfaroosh",
+      "ingredients": "rijstmeel, tarwebloem, ei, suiker, kardemom",
+      "preparation": "Meng beslag en frituur kleine porties door en door gaar."
+    },
+    "530": {
+      "source": "BH:Balaleet",
+      "name": "Balaleet",
+      "ingredients": "vermicelli, eieren, suiker, kardemom",
+      "preparation": "Kook vermicelli met suiker en kardemom en garneer met een volledig gare omelet."
+    },
+    "531": {
+      "source": "KW:Marag bamya",
+      "name": "Marag bamya",
+      "ingredients": "okra, lamsvlees, tomaat, knoflook, ui",
+      "preparation": "Laat lamsvlees in tomatensaus sudderen tot het mals is, voeg okra toe en gaar volledig."
+    },
+    "532": {
+      "source": "KW:Chicken murabyan-inspired rice",
+      "name": "Kiprijst in murabyan-stijl",
+      "ingredients": "rijst, kip, ui, dille, specerijen",
+      "preparation": "Gaar kip met ui en specerijen tot 74 °C, voeg rijst en bouillon toe en kook tot de rijst gaar is. Een kipvariant van garnalenrijst."
+    },
+    "533": {
+      "source": "KW:Gers ogaily",
+      "name": "Gers ogaily",
+      "ingredients": "bloem, eieren, suiker, kardemom, saffraan, sesam",
+      "preparation": "Klop eieren met suiker, spatel bloem en specerijen erdoor en bak in een met sesam beklede vorm gaar."
+    },
+    "534": {
+      "source": "KW:Darabeel-inspired pastry",
+      "name": "Gebak in darabeel-stijl",
+      "ingredients": "dun gebakdeeg, boter, suiker, kaneel",
+      "preparation": "Bestrijk deeg met boter, bestrooi met kaneelsuiker, rol op en bak krokant."
+    },
+    "535": {
+      "source": "YE:Saltah-inspired stew",
+      "name": "Stoofpot in saltah-stijl",
+      "ingredients": "rundvlees, tomaat, ui, aardappel, fenegriek",
+      "preparation": "Laat rundvlees met groenten sudderen tot het mals is, kruid met een kleine culinaire hoeveelheid fenegriek en serveer heet."
+    },
+    "536": {
+      "source": "YE:Chicken mandi",
+      "name": "Mandi met kip",
+      "ingredients": "kip, rijst, kardemom, komijn, bouillon",
+      "preparation": "Rooster gekruide kip tot 74 °C in de kern, kook rijst in gekruide bouillon en serveer samen. Ovenvariant."
+    },
+    "537": {
+      "source": "YE:Bint al-sahn",
+      "name": "Bint al-sahn",
+      "ingredients": "bloem, eieren, gist, ghee, honing",
+      "preparation": "Leg dunne vellen gerezen deeg met ghee in lagen, bak volledig gaar en besprenkel met honing."
+    },
+    "538": {
+      "source": "YE:Shafout",
+      "name": "Shafout",
+      "ingredients": "platbrood, yoghurt, munt, koriander, knoflook",
+      "preparation": "Leg gaar platbrood met gepasteuriseerde yoghurt en gewassen kruiden in lagen, bewaar gekoeld tot het serveren."
+    },
+    "539": {
+      "source": "SY:Muhammara",
+      "name": "Muhammara",
+      "ingredients": "rode paprika, walnoten, paneermeel, granaatappelmelasse",
+      "preparation": "Rooster paprika’s, schil en pureer met walnoten, paneermeel en melasse en bewaar gekoeld."
+    },
+    "540": {
+      "source": "SY:Kibbeh bil sanieh",
+      "name": "Kibbeh bil sanieh",
+      "ingredients": "bulgur, rundergehakt, ui, pijnboompitten",
+      "preparation": "Bereid bulgur, meng met gehakt en leg in lagen met ui en pitten; bak tot het midden 71 °C bereikt."
+    },
+    "541": {
+      "source": "SY:Shish barak",
+      "name": "Shish barak",
+      "ingredients": "bloem, rundergehakt, ui, yoghurt",
+      "preparation": "Vul kleine deegrondjes met gehakt, sluit en laat in zacht verwarmde yoghurtsaus sudderen tot de vulling 71 °C bereikt."
+    },
+    "542": {
+      "source": "SY:Harak osbao",
+      "name": "Harak osbao",
+      "ingredients": "linzen, pasta, ui, tamarinde, koriander",
+      "preparation": "Kook linzen en pasta gaar, breng op smaak met tamarinde en werk af met gebakken ui en kruiden."
+    },
+    "543": {
+      "source": "PS:Maftoul",
+      "name": "Maftoul",
+      "ingredients": "maftoulkorrels, kip, gekookte kikkererwten, ui, bouillon",
+      "preparation": "Gaar kip in bouillon tot 74 °C in de kern, bereid maftoul volgens de verpakking en serveer met hete kikkererwten en kip."
+    },
+    "544": {
+      "source": "PS:Sumaghiyyeh-inspired stew",
+      "name": "Stoofpot in sumaghiyyeh-stijl",
+      "ingredients": "rundvlees, snijbiet, gekookte kikkererwten, sumak, tahin",
+      "preparation": "Laat rundvlees sudderen tot het mals is, voeg gewassen snijbiet en kikkererwten toe, kruid met sumak en tahin en gaar volledig."
+    },
+    "545": {
+      "source": "PS:Qidreh",
+      "name": "Qidreh",
+      "ingredients": "rijst, lamsvlees, gekookte kikkererwten, knoflook, kurkuma",
+      "preparation": "Laat lamsvlees sudderen tot het mals is, meng met rijst, kikkererwten en gekruide bouillon en kook tot de rijst zacht is."
+    },
+    "546": {
+      "source": "PS:Qatayef with walnuts",
+      "name": "Qatayef met walnoten",
+      "ingredients": "bloem, griesmeel, gist, walnoten, suikersiroop",
+      "preparation": "Bak kleine beslagrondjes, vul met walnoten, sluit en bak volledig gaar; besprenkel met siroop."
+    },
+    "547": {
+      "source": "DZ:Rechta",
+      "name": "Rechta",
+      "ingredients": "noedels, kip, raap, gekookte kikkererwten, kaneel",
+      "preparation": "Laat kip en groenten sudderen tot de kip 74 °C in de kern bereikt, voeg kikkererwten toe en serveer met gare noedels."
+    },
+    "548": {
+      "source": "DZ:Mhajeb",
+      "name": "Mhajeb",
+      "ingredients": "griesmeel, bloem, ui, tomaat, olie",
+      "preparation": "Maak zacht deeg, rek dun uit, vul met gare ui en tomaat, vouw en bak gaar."
+    },
+    "549": {
+      "source": "DZ:Tajine zitoune",
+      "name": "Tajine zitoune",
+      "ingredients": "kip, olijven, wortel, ui, citroen",
+      "preparation": "Laat kip en groenten sudderen tot de kip 74 °C bereikt, voeg olijven en citroen toe en verwarm goed door."
+    },
+    "550": {
+      "source": "DZ:Kalb el louz",
+      "name": "Kalb el louz",
+      "ingredients": "grof griesmeel, suiker, boter, amandelen, oranjebloesemwater",
+      "preparation": "Meng griesmeel met boter en suiker, bak gaar en goudbruin en doordrenk met siroop op smaak gebracht met eetbaar oranjebloesemwater."
+    },
+    "551": {
+      "source": "LY:Bazeen",
+      "name": "Bazeen",
+      "ingredients": "gerstemeel, water, lamsvlees, tomaat, aardappel",
+      "preparation": "Kook gerstemeel in water tot het volledig gaar en dik is; serveer met mals lamsvlees en tomaten-aardappelstoofpot."
+    },
+    "552": {
+      "source": "LY:Shorba libiya",
+      "name": "Shorba libiya",
+      "ingredients": "lamsvlees, tomaat, orzo, gekookte kikkererwten, munt",
+      "preparation": "Laat lamsvlees in tomatenbouillon sudderen tot het mals is, voeg orzo en kikkererwten toe, kook de pasta zacht en kruid met munt."
+    },
+    "553": {
+      "source": "LY:Mbakbaka",
+      "name": "Mbakbaka",
+      "ingredients": "pasta, kip, tomaat, ui, chilipeper",
+      "preparation": "Laat kip in tomatensaus sudderen tot 74 °C in de kern, voeg pasta en water toe en kook de pasta gaar."
+    },
+    "554": {
+      "source": "LY:Asida with date syrup",
+      "name": "Asida met dadelsiroop",
+      "ingredients": "tarwebloem, water, boter, dadelsiroop",
+      "preparation": "Klop bloem door water en kook al roerend tot het mengsel volledig gaar en glad is; serveer met boter en dadelsiroop."
+    },
+    "555": {
+      "source": "SD:Ful sudani",
+      "name": "Ful sudani",
+      "ingredients": "gekookte tuinbonen, tomaat, ui, citroen, sesamolie",
+      "preparation": "Verwarm bonen, prak licht en voeg gewassen groenten, citroen en olie toe. Vermijd tuinbonen bij G6PD-deficiëntie."
+    },
+    "556": {
+      "source": "SD:Salata aswad",
+      "name": "Salata aswad",
+      "ingredients": "aubergine, pindakaas, tomaat, knoflook, citroen",
+      "preparation": "Rooster aubergine zacht en prak met pindakaas, gewassen gesneden tomaat, knoflook en citroen."
+    },
+    "557": {
+      "source": "SD:Bamia stew",
+      "name": "Bamia-stoofpot",
+      "ingredients": "okra, rundvlees, tomaat, ui, knoflook",
+      "preparation": "Laat rundvlees met ui en tomaat sudderen tot het mals is, voeg okra en knoflook toe en gaar volledig."
+    },
+    "558": {
+      "source": "SD:Basbousa",
+      "name": "Basbousa",
+      "ingredients": "griesmeel, yoghurt, boter, suiker, siroop",
+      "preparation": "Meng griesmeel met yoghurt, boter en suiker, bak op 180 °C gaar en doordrenk met siroop."
+    },
+    "559": {
+      "source": "KE:Githeri",
+      "name": "Githeri",
+      "ingredients": "gekookte maïs, gekookte bonen, ui, tomaat",
+      "preparation": "Fruit ui en tomaat, voeg gekookte maïs en bonen toe en laat sudderen tot alles door en door heet is."
+    },
+    "560": {
+      "source": "KE:Irio",
+      "name": "Irio",
+      "ingredients": "aardappelen, groene erwten, maïs, boter",
+      "preparation": "Kook aardappelen en erwten gaar, stamp met boter en meng met gekookte maïs."
+    },
+    "561": {
+      "source": "KE:Kachumbari",
+      "name": "Kachumbari",
+      "ingredients": "tomaten, ui, chilipeper, citroen, koriander",
+      "preparation": "Was verse ingrediënten, snijd tomaten en gepelde ui, meng met chilipeper, koriander en citroen en serveer vers."
+    },
+    "562": {
+      "source": "KE:Mandazi",
+      "name": "Mandazi",
+      "ingredients": "bloem, gist, kokosmelk, suiker, kardemom",
+      "preparation": "Kneed deeg, laat rijzen, snijd driehoekjes en frituur tot de binnenkant volledig gaar is."
+    },
+    "563": {
+      "source": "TZ:Mchuzi wa samaki",
+      "name": "Mchuzi wa samaki",
+      "ingredients": "vis, kokosmelk, tomaat, ui, kurkuma",
+      "preparation": "Laat groenten met kurkuma in kokosmelk sudderen, voeg vis toe en gaar tot 63 °C in de kern."
+    },
+    "564": {
+      "source": "TZ:Chipsi mayai",
+      "name": "Chipsi mayai",
+      "ingredients": "aardappelen, eieren, olie, zout",
+      "preparation": "Bak aardappelreepjes gaar, giet losgeklopte eieren erover en gaar tot ze volledig gestold zijn."
+    },
+    "565": {
+      "source": "TZ:Maharage ya nazi",
+      "name": "Maharage ya nazi",
+      "ingredients": "gekookte bonen, kokosmelk, ui, tomaat",
+      "preparation": "Fruit ui en tomaat, voeg gekookte bonen en kokosmelk toe en laat inkoken tot een dikke saus."
+    },
+    "566": {
+      "source": "TZ:Vitumbua",
+      "name": "Vitumbua",
+      "ingredients": "rijstmeel, kokosmelk, gist, suiker, kardemom",
+      "preparation": "Laat beslag rijzen, bak in een pan met kleine ronde holtes en draai tot alles volledig gaar is."
+    },
+    "567": {
+      "source": "UG:Rolex",
+      "name": "Rolex",
+      "ingredients": "chapati, eieren, kool, tomaat, ui",
+      "preparation": "Bak een omelet met gewassen gesneden groenten tot het ei gestold is en rol in een warme chapati."
+    },
+    "568": {
+      "source": "UG:Groundnut sauce",
+      "name": "Pindasaus",
+      "ingredients": "pindapasta, ui, tomaat, water",
+      "preparation": "Laat ui en tomaat sudderen, klop pindapasta en water erdoor en kook tot een gladde dikke saus."
+    },
+    "569": {
+      "source": "UG:Posho",
+      "name": "Posho",
+      "ingredients": "maïsmeel, water",
+      "preparation": "Roer geleidelijk maïsmeel door heet water en kook volgens de verpakking tot het dik en volledig gaar is."
+    },
+    "570": {
+      "source": "UG:Luwombo-inspired chicken",
+      "name": "Kip in luwombo-stijl",
+      "ingredients": "kip, pindapasta, tomaat, ui, bananenbladeren",
+      "preparation": "Wikkel kip en saus in schone voor voedsel geschikte bananenbladeren en stoom tot de kip overal 74 °C bereikt."
+    },
+    "571": {
+      "source": "GH:Waakye",
+      "name": "Waakye",
+      "ingredients": "rijst, gekookte zwarteoogbonen, water, zout",
+      "preparation": "Laat rijst met gekookte bonen sudderen tot de rijst gaar is. Vereenvoudigde versie zonder sorghumbladeren."
+    },
+    "572": {
+      "source": "GH:Kelewele",
+      "name": "Kelewele",
+      "ingredients": "rijpe bakbananen, gember, chilipeper, olie",
+      "preparation": "Schil en snijd bakbananen in blokjes, kruid met gember en chilipeper en bak goudbruin en zacht."
+    },
+    "573": {
+      "source": "GH:Kontomire-inspired stew",
+      "name": "Stoofpot in kontomire-stijl",
+      "ingredients": "spinazie, tomaat, ui, gekookte eieren, palmolie",
+      "preparation": "Gaar gewassen spinazie met tomaat en ui, voeg gekookte eieren toe en verwarm goed door. Spinazievariant."
+    },
+    "574": {
+      "source": "GH:Nkatenkwan",
+      "name": "Nkatenkwan",
+      "ingredients": "kip, pindapasta, tomaat, ui, bouillon",
+      "preparation": "Laat kip met groenten en pindapasta sudderen tot het vlees 74 °C bereikt en de soep indikt."
+    },
+    "575": {
+      "source": "SN:Ceebu jën-inspired fish rice",
+      "name": "Visrijst in ceebu jën-stijl",
+      "ingredients": "vis, rijst, tomaat, wortel, kool",
+      "preparation": "Kook groenten en rijst in tomatenbouillon, gaar vis tot 63 °C in de kern en serveer samen."
+    },
+    "576": {
+      "source": "SN:Mafé",
+      "name": "Mafé",
+      "ingredients": "rundvlees, pindapasta, tomaat, zoete aardappel, ui",
+      "preparation": "Laat rundvlees met ui en tomaat sudderen tot het mals is, voeg zoete aardappel en pindapasta toe en gaar volledig."
+    },
+    "577": {
+      "source": "SN:Pastels with fish",
+      "name": "Pastels met vis",
+      "ingredients": "bloem, water, gare vis, ui, peterselie",
+      "preparation": "Vul deegrondjes met gare graatloze vis in stukjes en gare ui, sluit en bak tot het deeg gaar is."
+    },
+    "578": {
+      "source": "SN:Thiakry",
+      "name": "Thiakry",
+      "ingredients": "gierstcouscous, yoghurt, suiker, vanille",
+      "preparation": "Kook gierstcouscous volgens de verpakking, koel snel, meng met gepasteuriseerde yoghurt en suiker en koel."
+    },
+    "579": {
+      "source": "ZA:Bobotie",
+      "name": "Bobotie",
+      "ingredients": "rundergehakt, ui, kerriepoeder, brood, melk, eieren",
+      "preparation": "Gaar gehakt met ui en specerijen tot 71 °C, meng met geweekt brood, bedek met ei en melk en bak tot de bovenlaag 71 °C bereikt."
+    },
+    "580": {
+      "source": "ZA:Bunny chow",
+      "name": "Bunny chow",
+      "ingredients": "brood, kip, aardappel, tomaat, kerriespecerijen",
+      "preparation": "Laat kipcurry sudderen tot de aardappelen zacht zijn en de kip 74 °C bereikt; serveer in uitgehold brood."
+    },
+    "581": {
+      "source": "ZA:Melktert",
+      "name": "Melktert",
+      "ingredients": "gebakdeeg, melk, eieren, suiker, bloem, kaneel",
+      "preparation": "Vul deeg met melkpudding, bak tot het midden 71 °C bereikt, koel snel en bestrooi met kaneel."
+    },
+    "582": {
+      "source": "ZA:Malva pudding",
+      "name": "Malvapudding",
+      "ingredients": "bloem, ei, suiker, abrikozenjam, room, boter",
+      "preparation": "Meng beslag met jam, bak door en door gaar en giet er warme room-botersaus over."
+    },
+    "583": {
+      "source": "ZW:Muriwo une dovi",
+      "name": "Muriwo une dovi",
+      "ingredients": "bladgroenten, pindakaas, ui, tomaat",
+      "preparation": "Laat gewassen bladgroenten met ui en tomaat sudderen, voeg pindakaas toe en kook tot alles zacht is."
+    },
+    "584": {
+      "source": "ZW:Dovi chicken",
+      "name": "Dovi met kip",
+      "ingredients": "kip, pindakaas, tomaat, ui",
+      "preparation": "Laat kip met tomaat, ui en pindakaas sudderen tot de kip 74 °C in de kern bereikt."
+    },
+    "585": {
+      "source": "ZW:Mupunga une dovi",
+      "name": "Mupunga une dovi",
+      "ingredients": "rijst, pindakaas, water, zout",
+      "preparation": "Kook rijst gaar, roer verdunde pindakaas erdoor en verwarm grondig."
+    },
+    "586": {
+      "source": "ZW:Mutakura",
+      "name": "Mutakura",
+      "ingredients": "gekookte maïs, gekookte bonen, gekookte pinda’s",
+      "preparation": "Meng volledig gare maïs, bonen en pinda’s en laat in water sudderen tot alles gloeiend heet en zacht is."
+    },
+    "587": {
+      "source": "ZM:Nshima",
+      "name": "Nshima",
+      "ingredients": "maïsmeel, water",
+      "preparation": "Roer maïsmeel door heet water en kook volgens de verpakking tot een glad en stevig mengsel."
+    },
+    "588": {
+      "source": "ZM:Chikanda-inspired peanut loaf",
+      "name": "Pindabrood in chikanda-stijl",
+      "ingredients": "gemalen pinda’s, aardappelzetmeel, water, chilipeper",
+      "preparation": "Kook het mengsel van pinda’s en zetmeel al roerend volledig gaar en dik en koel in een schaal. Variant zonder wilde orchideeënknollen."
+    },
+    "589": {
+      "source": "ZM:Kapenta-style dried fish stew",
+      "name": "Gedroogde visstoofpot in kapenta-stijl",
+      "ingredients": "commercieel gedroogde kleine vis, tomaat, ui, olie",
+      "preparation": "Bereid de vis volgens de verpakking, laat met ui en tomaat sudderen tot alles volledig gaar is en controleer op harde graten."
+    },
+    "590": {
+      "source": "ZM:Chibwabwa with groundnuts",
+      "name": "Chibwabwa met pinda’s",
+      "ingredients": "eetbare pompoenbladeren van voedselkwaliteit, pindapasta, tomaat, ui",
+      "preparation": "Was eetbare bladeren en verwijder taaie stelen, laat met ui, tomaat en pindapasta sudderen tot alles volledig zacht is."
+    },
+    "591": {
+      "source": "MG:Ravitoto-inspired greens",
+      "name": "Bladgroenten in ravitoto-stijl",
+      "ingredients": "spinazie, varkensvlees, knoflook, ui",
+      "preparation": "Laat varkensvlees sudderen tot het mals en veilig gaar is, voeg gewassen gehakte spinazie en knoflook toe en gaar volledig. Variant met spinazie in plaats van cassavebladeren."
+    },
+    "592": {
+      "source": "MG:Akoho sy voanio",
+      "name": "Akoho sy voanio",
+      "ingredients": "kip, kokosmelk, tomaat, ui, gember",
+      "preparation": "Laat kip met kokosmelk, groenten en gember sudderen tot het vlees 74 °C in de kern bereikt."
+    },
+    "593": {
+      "source": "MG:Mofo gasy",
+      "name": "Mofo gasy",
+      "ingredients": "rijstmeel, gist, suiker, water",
+      "preparation": "Laat beslag rijzen, bak kleine porties in een pan met ronde holtes tot ze aan beide kanten volledig gaar zijn."
+    },
+    "594": {
+      "source": "MG:Lasary voatabia",
+      "name": "Lasary voatabia",
+      "ingredients": "tomaten, ui, limoen, zout",
+      "preparation": "Was tomaten, snijd met gepelde ui, breng op smaak met limoen en serveer vers."
+    },
+    "595": {
+      "source": "US:Mac and cheese",
+      "name": "Mac and cheese",
+      "ingredients": "pasta, melk, bloem, cheddar",
+      "preparation": "Kook pasta, maak een saus van melk en bloem, laat kaas erin smelten en meng met pasta."
+    },
+    "596": {
+      "source": "US:Blueberry pancakes",
+      "name": "Bosbessenpannenkoekjes",
+      "ingredients": "bloem, melk, ei, bosbessen, bakpoeder",
+      "preparation": "Meng beslag, spatel gewassen bessen erdoor en bak kleine pannenkoekjes door en door gaar."
+    },
+    "597": {
+      "source": "US:New England clam chowder",
+      "name": "New England clam chowder",
+      "ingredients": "gekookte venusschelpen, aardappelen, ui, melk, room",
+      "preparation": "Laat aardappelen en ui sudderen tot ze zacht zijn, voeg melk, room en gare schelpdieren toe en verwarm grondig."
+    },
+    "598": {
+      "source": "US:Apple pie",
+      "name": "Amerikaanse appeltaart",
+      "ingredients": "taartdeeg, appels, suiker, kaneel",
+      "preparation": "Vul deeg met appelplakjes en kaneelsuiker, bedek met deeg en bak gaar."
+    },
+    "599": {
+      "source": "CA:Tourtière",
+      "name": "Tourtière",
+      "ingredients": "taartdeeg, varkensgehakt, ui, aardappel, specerijen",
+      "preparation": "Gaar gehakt met ui en aardappel tot 71 °C, omsluit met deeg en bak gaar."
     }
   }
 };
