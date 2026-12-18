@@ -5411,6 +5411,606 @@ window.SUNLIGHT_CUISINES_KO={
       "name": "브시사",
       "ingredients": "시판 볶은 곡물과 콩 가루 혼합물, 올리브유, 꿀",
       "preparation": "바로 먹을 수 있는 브시사 가루에 올리브유와 꿀을 섞어 걸쭉한 반죽으로 만들어 신선할 때 낸다."
+    },
+    "900": {
+      "source": "DZ:Kesra",
+      "name": "케스라",
+      "ingredients": "세몰리나, 기름, 물, 소금",
+      "preparation": "기름을 세몰리나에 비벼 섞고 물을 넣어 납작빵으로 빚은 뒤 양면 완전히 익도록 굽는다."
+    },
+    "901": {
+      "source": "ET:Azifa",
+      "name": "아지파",
+      "ingredients": "렌틸콩, 양파, 머스터드, 레몬, 녹색 고추",
+      "preparation": "렌틸콩을 부드럽게 익혀 신속히 식히고 다진 양파, 머스터드, 레몬, 고추와 버무린다."
+    },
+    "902": {
+      "source": "NG:Puff puff",
+      "name": "퍼프퍼프",
+      "ingredients": "밀가루, 효모, 설탕, 물, 기름",
+      "preparation": "발효 반죽을 섞어 부풀리고 작은 숟가락 분량씩 노릇하고 속까지 익도록 튀긴다."
+    },
+    "903": {
+      "source": "GH:Tatale",
+      "name": "타탈레",
+      "ingredients": "잘 익은 플랜틴, 밀가루, 양파, 생강, 기름",
+      "preparation": "플랜틴을 으깨 밀가루, 간 양파와 생강을 섞어 작은 전을 속까지 익도록 부친다."
+    },
+    "904": {
+      "source": "KE:Mahamri",
+      "name": "마함리",
+      "ingredients": "밀가루, 코코넛 밀크, 효모, 설탕, 카다몸, 기름",
+      "preparation": "코코넛 발효 반죽을 치대어 부풀리고 삼각형으로 잘라 노릇하고 속까지 완전히 익도록 튀긴다."
+    },
+    "905": {
+      "source": "TZ:Kachori with potatoes",
+      "name": "감자 카초리",
+      "ingredients": "감자, 병아리콩 가루, 고추, 고수, 기름",
+      "preparation": "익힌 감자를 향신료와 으깨 공 모양으로 빚고 병아리콩 반죽을 입혀 완전히 익도록 튀긴다."
+    },
+    "906": {
+      "source": "UG:Katogo with beans",
+      "name": "콩 카토고",
+      "ingredients": "녹색 조리용 바나나, 익힌 콩, 양파, 토마토",
+      "preparation": "바나나의 껍질을 벗겨 양파와 토마토에 부드럽게 끓인 뒤 완전히 익힌 콩을 넣어 충분히 가열한다."
+    },
+    "907": {
+      "source": "ZA:Vetkoek",
+      "name": "벳쿡",
+      "ingredients": "밀가루, 효모, 물, 소금, 기름",
+      "preparation": "발효 반죽을 치대어 부풀린 후 작은 조각으로 나누어 노릇하고 속까지 익도록 튀긴다."
+    },
+    "908": {
+      "source": "ZA:Soetkoekies",
+      "name": "수트쿠키스",
+      "ingredients": "밀가루, 버터, 설탕, 달걀, 계피, 생강",
+      "preparation": "향신료 쿠키 반죽을 섞고 냉장한 뒤 밀어 모양을 잘라 175°C에서 익도록 굽는다."
+    },
+    "909": {
+      "source": "IT:Pasta aglio e olio",
+      "name": "파스타 알리오 올리오",
+      "ingredients": "파스타, 마늘, 올리브유, 고추",
+      "preparation": "파스타를 삶고 마늘과 고추를 기름에 약하게 볶아 파스타 및 면수와 섞는다."
+    },
+    "910": {
+      "source": "IT:Pasta e fagioli",
+      "name": "파스타 에 파졸리",
+      "ingredients": "파스타, 익힌 콩, 토마토, 양파, 로즈마리",
+      "preparation": "콩을 토마토와 양파에 끓인 뒤 파스타와 물을 넣고 부드럽게 익힌다."
+    },
+    "911": {
+      "source": "IT:Farinata",
+      "name": "파리나타",
+      "ingredients": "병아리콩 가루, 물, 올리브유, 소금",
+      "preparation": "묽은 반죽을 휴지시킨 뒤 기름칠한 팬에 부어 뜨거운 오븐에서 완전히 굳도록 굽는다."
+    },
+    "912": {
+      "source": "IT:Gnocchi di patate",
+      "name": "감자 뇨키",
+      "ingredients": "감자, 밀가루, 달걀, 소금",
+      "preparation": "익힌 감자를 으깨 밀가루와 달걀을 섞어 작은 경단으로 빚고 익도록 삶는다."
+    },
+    "913": {
+      "source": "FR:Madeleines",
+      "name": "마들렌",
+      "ingredients": "밀가루, 버터, 달걀, 설탕, 레몬 제스트",
+      "preparation": "달걀과 설탕을 휘핑하고 밀가루, 버터, 레몬 제스트를 섞어 틀에서 익도록 굽는다."
+    },
+    "914": {
+      "source": "FR:Pain perdu",
+      "name": "팽 페르뒤",
+      "ingredients": "빵, 달걀, 우유, 설탕, 버터",
+      "preparation": "빵을 달걀과 우유 혼합물에 담갔다가 양면 속까지 익도록 부친다."
+    },
+    "915": {
+      "source": "FR:Carottes râpées",
+      "name": "카로트 라페",
+      "ingredients": "당근, 레몬, 기름, 파슬리",
+      "preparation": "당근을 씻어 갈고 레몬즙, 기름, 파슬리에 버무린다."
+    },
+    "916": {
+      "source": "ES:Papas arrugadas",
+      "name": "파파스 아루가다스",
+      "ingredients": "작은 감자, 소금, 물",
+      "preparation": "씻은 감자를 소금물에 부드럽게 삶아 물을 빼고 뜨거운 냄비에서 잠시 말린다."
+    },
+    "917": {
+      "source": "ES:Espinacas con garbanzos",
+      "name": "시금치 병아리콩 볶음",
+      "ingredients": "시금치, 익힌 병아리콩, 마늘, 빵, 쿠민",
+      "preparation": "마늘과 빵을 볶아 쿠민과 으깨고 시금치와 병아리콩을 넣어 뜨거워질 때까지 익힌다."
+    },
+    "918": {
+      "source": "ES:Churros",
+      "name": "추로스",
+      "ingredients": "밀가루, 물, 소금, 기름, 설탕",
+      "preparation": "뜨거운 소금물에 밀가루를 저어 넣고 짧은 띠 모양으로 짜서 완전히 익도록 튀긴 뒤 설탕을 뿌린다."
+    },
+    "919": {
+      "source": "PT:Pão de ló",
+      "name": "팡 드 로",
+      "ingredients": "달걀, 설탕, 밀가루",
+      "preparation": "달걀과 설탕을 폭신하게 휘핑하고 밀가루를 섞어 가운데가 완전히 굳도록 굽는다."
+    },
+    "920": {
+      "source": "PT:Salada de grão",
+      "name": "살라다 데 그랑",
+      "ingredients": "익힌 병아리콩, 양파, 파슬리, 올리브유, 식초",
+      "preparation": "식힌 병아리콩을 잘게 다진 양파, 파슬리, 기름, 식초와 버무린다."
+    },
+    "921": {
+      "source": "GR:Fakes soupa",
+      "name": "파케스 수파",
+      "ingredients": "렌틸콩, 양파, 당근, 마늘, 토마토, 월계수 잎",
+      "preparation": "씻은 렌틸콩과 채소, 월계수 잎을 부드럽게 끓이고 잎을 제거한 후 간한다."
+    },
+    "922": {
+      "source": "GR:Kolokithokeftedes",
+      "name": "콜로키토케프테데스",
+      "ingredients": "주키니, 페타 치즈, 달걀, 밀가루, 딜",
+      "preparation": "간 주키니의 물기를 짜서 페타, 달걀, 밀가루, 딜을 섞어 패티로 빚고 익도록 부친다."
+    },
+    "923": {
+      "source": "TR:Sütlaç",
+      "name": "쉬틀라치",
+      "ingredients": "쌀, 우유, 설탕, 전분",
+      "preparation": "쌀을 부드럽게 익히고 우유와 설탕을 넣어 전분물로 걸쭉하게 만든 뒤 차게 한다."
+    },
+    "924": {
+      "source": "TR:Mücver",
+      "name": "뮈즈베르",
+      "ingredients": "주키니, 달걀, 밀가루, 딜, 쪽파",
+      "preparation": "간 주키니의 물기를 짜고 달걀, 밀가루, 허브와 섞어 작은 전을 익도록 부친다."
+    },
+    "925": {
+      "source": "UA:Shulyky",
+      "name": "슐리키",
+      "ingredients": "밀가루, 물, 기름, 양귀비 씨, 꿀",
+      "preparation": "얇은 무발효 납작빵을 구워 조각으로 부수고 간 양귀비 씨와 꿀을 섞은 혼합물에 잠깐 담근다."
+    },
+    "926": {
+      "source": "UA:Kulesh",
+      "name": "쿨레시",
+      "ingredients": "기장, 감자, 양파, 당근, 기름",
+      "preparation": "씻은 기장과 깍둑썬 감자를 물에 끓이고 볶은 양파와 당근을 넣어 부드럽게 익힌다."
+    },
+    "927": {
+      "source": "MD:Mucenici moldovenești",
+      "name": "무체니치 몰도베네슈티",
+      "ingredients": "밀가루, 효모, 우유, 설탕, 꿀, 호두",
+      "preparation": "부풀린 달콤한 반죽을 숫자 8 모양으로 빚어 익도록 굽고 꿀과 견과류를 바른다."
+    },
+    "928": {
+      "source": "GE:Gozinaki",
+      "name": "고지나키",
+      "ingredients": "호두, 꿀, 설탕",
+      "preparation": "다진 호두를 볶아 뜨겁고 걸쭉한 꿀 시럽에 섞고 종이 호일에 조심스럽게 펴 식힌 뒤 자른다."
+    },
+    "929": {
+      "source": "AM:Anoush abour",
+      "name": "아누시 아부르",
+      "ingredients": "통밀 알곡, 말린 살구, 건포도, 설탕, 견과류",
+      "preparation": "불린 밀을 매우 부드럽게 익히고 말린 과일과 설탕을 넣어 끓인 뒤 견과류를 올린다."
+    },
+    "930": {
+      "source": "JP:Goma-ae",
+      "name": "고마아에",
+      "ingredients": "시금치, 참깨, 간장, 설탕",
+      "preparation": "시금치를 데쳐 물기를 빼고 짠 다음 볶아 간 참깨와 간장, 설탕에 버무린다."
+    },
+    "931": {
+      "source": "JP:Dorayaki",
+      "name": "도라야키",
+      "ingredients": "밀가루, 달걀, 설탕, 베이킹파우더, 단팥 앙금",
+      "preparation": "작은 달콤한 팬케이크를 익도록 부치고 준비한 팥 앙금을 사이에 넣는다."
+    },
+    "932": {
+      "source": "JP:Korokke",
+      "name": "고로케",
+      "ingredients": "감자, 양파, 밀가루, 달걀, 빵가루",
+      "preparation": "삶은 감자를 볶은 양파와 으깨 빚은 뒤 밀가루, 달걀, 빵가루를 입혀 익도록 튀긴다."
+    },
+    "933": {
+      "source": "IN:Dhokla",
+      "name": "도클라",
+      "ingredients": "병아리콩 가루, 물, 요구르트, 팽창제, 겨자씨",
+      "preparation": "반죽에 팽창제를 섞고 얕은 용기에 부어 완전히 굳도록 찐 뒤 기름에 볶은 겨자씨를 올린다."
+    },
+    "934": {
+      "source": "IN:Rajma",
+      "name": "라즈마",
+      "ingredients": "완전히 익힌 강낭콩, 양파, 토마토, 생강, 향신료",
+      "preparation": "양파, 생강, 토마토, 향신료를 소스로 익혀 완전히 익힌 콩을 넣고 끓인다."
+    },
+    "935": {
+      "source": "IN:Carrot halwa",
+      "name": "당근 할와",
+      "ingredients": "당근, 우유, 기, 설탕, 카다몸",
+      "preparation": "간 당근을 우유에 부드럽게 끓이고 기와 설탕을 넣어 걸쭉하게 익힌다."
+    },
+    "936": {
+      "source": "CN:Congee with pumpkin",
+      "name": "호박 쌀죽",
+      "ingredients": "쌀, 호박, 물",
+      "preparation": "씻은 쌀과 깍둑썬 호박을 넉넉한 물에 둘 다 매우 부드러워질 때까지 끓인다."
+    },
+    "937": {
+      "source": "CN:Garlic bok choy",
+      "name": "마늘 청경채 볶음",
+      "ingredients": "청경채, 마늘, 기름, 간장",
+      "preparation": "잎을 씻어 분리하고 마늘과 줄기를 볶다가 잎을 넣어 부드럽게 익힌다."
+    },
+    "938": {
+      "source": "CN:Steamed egg custard",
+      "name": "계란찜",
+      "ingredients": "달걀, 물, 소금, 참기름",
+      "preparation": "달걀에 물을 섞어 풀고 체에 걸러 가운데가 완전히 굳고 71°C에 이를 때까지 약하게 찐다."
+    },
+    "939": {
+      "source": "KR:Gamja jorim",
+      "name": "감자조림",
+      "ingredients": "감자, 간장, 설탕, 마늘, 참깨",
+      "preparation": "깍둑썬 감자를 간장, 설탕, 마늘과 부드럽고 윤기가 날 때까지 끓인다."
+    },
+    "940": {
+      "source": "KR:Sigeumchi namul",
+      "name": "시금치나물",
+      "ingredients": "시금치, 마늘, 참기름, 간장",
+      "preparation": "씻은 시금치를 데쳐 물기를 짠 뒤 마늘, 참기름, 간장으로 간한다."
+    },
+    "941": {
+      "source": "TH:Khanom chan",
+      "name": "카놈 찬",
+      "ingredients": "타피오카 전분, 쌀가루, 코코넛 밀크, 설탕, 판단 잎",
+      "preparation": "반죽을 섞어 나누고 한 분량에 판단 향을 더해 얇은 층을 차례로 완전히 익도록 찐다."
+    },
+    "942": {
+      "source": "TH:Khao niao sangkhaya",
+      "name": "카오 니아오 상카야",
+      "ingredients": "찹쌀, 코코넛 밀크, 달걀, 팜슈거",
+      "preparation": "불린 찹쌀을 부드럽게 찌고 코코넛 달걀 커스터드를 따로 71°C에서 완전히 굳도록 쪄 함께 낸다."
+    },
+    "943": {
+      "source": "VN:Chè đậu xanh",
+      "name": "쩨 더우 싸인",
+      "ingredients": "쪼갠 녹두, 코코넛 밀크, 설탕, 물",
+      "preparation": "불린 녹두를 부드럽게 익히고 코코넛 밀크와 설탕을 넣어 크리미하게 끓인다."
+    },
+    "944": {
+      "source": "VN:Bánh khoai lang",
+      "name": "반 코아이 랑",
+      "ingredients": "고구마, 밀가루, 물, 설탕, 기름",
+      "preparation": "얇게 썬 고구마에 묽은 반죽을 입혀 소량씩 부드럽고 완전히 익도록 튀긴다."
+    },
+    "945": {
+      "source": "MX:Sopa de fideo",
+      "name": "소파 데 피데오",
+      "ingredients": "얇은 국수, 토마토, 양파, 마늘, 육수",
+      "preparation": "국수를 기름에 볶고 간 토마토와 육수를 넣어 국수가 부드러워질 때까지 끓인다."
+    },
+    "946": {
+      "source": "MX:Molletes",
+      "name": "몰레테스",
+      "ingredients": "롤빵, 익혀 으깬 볶은 콩, 치즈, 살사",
+      "preparation": "롤빵을 반으로 갈라 콩을 바르고 치즈를 올려 뜨겁게 녹을 때까지 구운 뒤 살사를 넣는다."
+    },
+    "947": {
+      "source": "BR:Canjica",
+      "name": "칸지카",
+      "ingredients": "흰 호미니 옥수수, 우유, 코코넛 밀크, 설탕, 계피",
+      "preparation": "호미니를 포장 지침대로 불려 부드럽게 익히고 두 종류의 밀크와 설탕을 넣어 끓인다."
+    },
+    "948": {
+      "source": "BR:Bolo de fubá",
+      "name": "볼루 데 푸바",
+      "ingredients": "옥수수 가루, 밀가루, 달걀, 우유, 설탕, 베이킹파우더",
+      "preparation": "케이크 반죽을 섞고 180°C에서 꼬치를 찔렀을 때 깨끗이 나올 때까지 굽는다."
+    },
+    "949": {
+      "source": "AR:Chimichurri",
+      "name": "치미추리",
+      "ingredients": "파슬리, 마늘, 오레가노, 식초, 기름",
+      "preparation": "씻은 허브와 마늘을 다져 식초 및 기름과 섞고 냉장하여 신속히 먹는다."
+    },
+    "950": {
+      "source": "PE:Mazamorra morada",
+      "name": "마사모라 모라다",
+      "ingredients": "보라색 옥수수, 파인애플, 계피, 설탕, 전분",
+      "preparation": "보라색 옥수수를 향신료에 끓여 거른 뒤 썬 파인애플과 설탕을 넣고 전분으로 걸쭉하게 만든다."
+    },
+    "951": {
+      "source": "US:Coleslaw",
+      "name": "코울슬로",
+      "ingredients": "양배추, 당근, 마요네즈, 식초, 설탕",
+      "preparation": "씻은 채소를 채 썰어 드레싱에 섞고 내기 전까지 냉장한다."
+    },
+    "952": {
+      "source": "US:Pumpkin pie",
+      "name": "호박 파이",
+      "ingredients": "페이스트리 반죽, 호박 퓌레, 달걀, 우유, 설탕, 향신료",
+      "preparation": "반죽에 호박 커스터드를 채워 완전히 굳고 중심 온도가 71°C에 이를 때까지 굽는다."
+    },
+    "953": {
+      "source": "CA:BeaverTails-style pastry",
+      "name": "비버테일식 페이스트리",
+      "ingredients": "밀가루, 효모, 우유, 설탕, 기름, 계피",
+      "preparation": "부풀린 반죽을 얇은 타원형으로 빚어 속까지 익도록 튀긴 뒤 계피 설탕을 뿌린다."
+    },
+    "954": {
+      "source": "AU:Vanilla slice",
+      "name": "바닐라 슬라이스",
+      "ingredients": "퍼프 페이스트리, 우유, 커스터드 가루, 설탕, 바닐라",
+      "preparation": "반죽 시트를 바삭하게 굽고 지침대로 걸쭉한 커스터드를 준비해 겹겹이 담아 굳을 때까지 냉장한다."
+    },
+    "955": {
+      "source": "NZ:Hokey pokey",
+      "name": "호키 포키",
+      "ingredients": "설탕, 골든 시럽, 베이킹소다",
+      "preparation": "설탕과 시럽을 단단하게 깨지는 단계까지 끓여 불을 끄고 베이킹소다를 섞는다. 종이 호일에 조심스럽게 부어 식힌다."
+    },
+    "956": {
+      "source": "PL:Sernik",
+      "name": "세르니크",
+      "ingredients": "신선한 치즈, 달걀, 설탕, 버터, 전분",
+      "preparation": "치즈를 달걀과 설탕에 갈아 버터와 전분을 넣고 가운데가 71°C에서 굳을 때까지 굽는다."
+    },
+    "957": {
+      "source": "DE:Ofenschlupfer",
+      "name": "오펜슐루퍼",
+      "ingredients": "빵, 사과, 우유, 달걀, 설탕",
+      "preparation": "빵과 사과를 층층이 담고 달걀 우유 혼합물을 부어 중심 온도가 71°C에 이를 때까지 굽는다."
+    },
+    "958": {
+      "source": "GB:Rock cakes",
+      "name": "록 케이크",
+      "ingredients": "밀가루, 버터, 말린 과일, 설탕, 달걀, 베이킹파우더",
+      "preparation": "버터를 밀가루에 비벼 섞고 과일, 설탕, 달걀을 넣어 거친 덩어리로 오븐 트레이에 올려 익도록 굽는다."
+    },
+    "959": {
+      "source": "IE:Brown bread",
+      "name": "통밀 빵",
+      "ingredients": "통밀가루, 버터밀크, 베이킹소다, 소금",
+      "preparation": "재료를 짧게 섞어 빵 모양을 만들고 200°C에서 속까지 완전히 익도록 굽는다."
+    },
+    "960": {
+      "source": "RO:Griș cu lapte",
+      "name": "그리슈 쿠 라프테",
+      "ingredients": "세몰리나, 우유, 설탕, 바닐라, 잼",
+      "preparation": "뜨거운 우유에 세몰리나를 풀고 걸쭉하게 익혀 단맛을 더하고 잼과 낸다."
+    },
+    "961": {
+      "source": "HU:Mákos guba",
+      "name": "마코시 구바",
+      "ingredients": "롤빵, 우유, 간 양귀비 씨, 설탕",
+      "preparation": "썬 롤빵을 따뜻한 우유에 부드럽게 적시고 간 양귀비 씨와 설탕을 섞어 뜨거워질 때까지 잠깐 굽는다."
+    },
+    "962": {
+      "source": "IT:Pasta alla puttanesca",
+      "name": "파스타 알라 푸타네스카",
+      "ingredients": "파스타, 토마토, 올리브, 케이퍼, 마늘, 안초비",
+      "preparation": "토마토를 마늘, 올리브, 케이퍼, 안초비와 끓인 뒤 익힌 파스타와 버무린다."
+    },
+    "963": {
+      "source": "IT:Crostini ai funghi",
+      "name": "크로스티니 아이 풍기",
+      "ingredients": "빵, 재배 버섯, 마늘, 파슬리, 기름",
+      "preparation": "다진 버섯을 마늘과 부드럽게 익혀 파슬리로 간하고 구운 빵 위에 올린다."
+    },
+    "964": {
+      "source": "FR:Financiers",
+      "name": "피낭시에",
+      "ingredients": "아몬드 가루, 밀가루, 달걀흰자, 버터, 설탕",
+      "preparation": "가루와 설탕에 달걀흰자와 갈색으로 가열한 버터를 섞어 작은 틀에 넣어 익도록 굽는다."
+    },
+    "965": {
+      "source": "FR:Purée de carottes",
+      "name": "당근 퓌레",
+      "ingredients": "당근, 버터, 크림, 소금",
+      "preparation": "당근을 부드럽게 삶아 물기를 빼고 버터 및 따뜻한 크림과 함께 간다."
+    },
+    "966": {
+      "source": "ES:Ajo blanco",
+      "name": "아호 블랑코",
+      "ingredients": "껍질 벗긴 아몬드, 빵, 마늘, 올리브유, 식초, 물",
+      "preparation": "아몬드, 부드럽게 적신 빵, 마늘을 물, 기름, 식초와 곱게 갈아 차게 한다."
+    },
+    "967": {
+      "source": "ES:Pimientos de Padrón",
+      "name": "파드론 고추",
+      "ingredients": "파드론 고추, 올리브유, 굵은 소금",
+      "preparation": "고추를 씻어 물기를 제거하고 껍질이 부풀어 부드러워질 때까지 팬에 볶은 후 소금을 뿌린다."
+    },
+    "968": {
+      "source": "PT:Sopa de pedra-style bean soup",
+      "name": "소파 데 페드라식 콩 수프",
+      "ingredients": "익힌 강낭콩, 감자, 당근, 익힌 소시지, 양파",
+      "preparation": "채소를 부드럽게 끓이고 익힌 콩과 소시지를 넣어 충분히 가열한 뒤 간한다."
+    },
+    "969": {
+      "source": "GR:Fava Santorinis-style purée",
+      "name": "산토리니식 파바 퓌레",
+      "ingredients": "쪼갠 노란 완두콩, 양파, 올리브유, 레몬",
+      "preparation": "쪼갠 완두콩을 양파와 매우 부드럽게 끓여 갈고 레몬과 올리브유를 곁들인다."
+    },
+    "970": {
+      "source": "TR:Zeytinyağlı taze fasulye",
+      "name": "제이틴야을르 타제 파술예",
+      "ingredients": "그린빈, 토마토, 양파, 올리브유",
+      "preparation": "양파를 볶고 손질한 그린빈과 토마토를 넣어 덮은 뒤 완전히 부드러워질 때까지 끓인다."
+    },
+    "971": {
+      "source": "UA:Varenyky with potatoes",
+      "name": "감자 바레니키",
+      "ingredients": "밀가루, 물, 감자, 양파, 기름",
+      "preparation": "얇고 둥근 반죽에 으깬 감자와 볶은 양파를 채워 봉하고 반죽이 익도록 삶는다."
+    },
+    "972": {
+      "source": "UA:Yabluchnyk",
+      "name": "야블루치니크",
+      "ingredients": "사과, 밀가루, 달걀, 설탕, 버터",
+      "preparation": "썬 사과를 오븐 용기에 담고 케이크 반죽으로 덮어 180°C에서 익도록 굽는다."
+    },
+    "973": {
+      "source": "MD:Plăcintă with potatoes",
+      "name": "감자 플러친터",
+      "ingredients": "밀가루, 물, 기름, 감자, 양파",
+      "preparation": "늘여 편 반죽에 익혀 으깬 감자와 볶은 양파를 채워 접고 팬에서 익도록 부친다."
+    },
+    "974": {
+      "source": "GE:Lobiani",
+      "name": "로비아니",
+      "ingredients": "밀가루, 효모, 물, 완전히 익힌 강낭콩, 양파",
+      "preparation": "부풀린 반죽에 으깬 익힌 콩과 볶은 양파를 채워 납작하게 펴고 반죽이 익도록 굽는다."
+    },
+    "975": {
+      "source": "AM:Tahn",
+      "name": "탄",
+      "ingredients": "저온살균 플레인 요구르트, 차가운 식수, 소금",
+      "preparation": "요구르트에 찬물과 약간의 소금을 넣고 매끄럽게 휘저어 차게 낸다."
+    },
+    "976": {
+      "source": "JP:Daigaku imo",
+      "name": "다이가쿠이모",
+      "ingredients": "고구마, 기름, 설탕, 간장, 참깨",
+      "preparation": "고구마 조각을 부드럽고 노릇하게 익혀 설탕 간장 글레이즈와 섞고 참깨를 뿌린다."
+    },
+    "977": {
+      "source": "JP:Satsumaimo gohan",
+      "name": "사쓰마이모 고한",
+      "ingredients": "쌀, 고구마, 물, 소금",
+      "preparation": "쌀을 씻어 깍둑썬 고구마와 물을 넣고 덮은 채 모두 부드러워질 때까지 익힌다."
+    },
+    "978": {
+      "source": "IN:Khichdi with mung dal",
+      "name": "녹두 키치디",
+      "ingredients": "쌀, 쪼갠 녹두, 강황, 쿠민, 기",
+      "preparation": "쌀과 녹두를 씻고 강황과 매우 부드럽게 끓인 뒤 기에 볶은 쿠민을 넣는다."
+    },
+    "979": {
+      "source": "IN:Kanda bhaji",
+      "name": "칸다 바지",
+      "ingredients": "양파, 병아리콩 가루, 고추, 쿠민, 기름",
+      "preparation": "썬 양파와 가루, 향신료를 섞고 물을 조금 넣어 소량씩 완전히 익도록 튀긴다."
+    },
+    "980": {
+      "source": "CN:Tangyuan with sesame",
+      "name": "참깨 탕위안",
+      "ingredients": "찹쌀가루, 물, 간 참깨, 설탕",
+      "preparation": "달콤한 참깨 소를 쌀 반죽 공에 싸서 반죽과 속이 뜨겁고 완전히 익도록 끓인다."
+    },
+    "981": {
+      "source": "CN:Snow peas with garlic",
+      "name": "마늘 스노피 볶음",
+      "ingredients": "스노피, 마늘, 기름, 소금",
+      "preparation": "먹을 수 있는 꼬투리를 씻고 손질해 마늘과 부드럽고 아삭하게 볶아 간한다."
+    },
+    "982": {
+      "source": "KR:Dubu jorim",
+      "name": "두부조림",
+      "ingredients": "단단한 두부, 간장, 마늘, 쪽파, 고추",
+      "preparation": "두부 조각을 팬에 부친 뒤 간장, 마늘, 고추와 물을 넣어 뜨겁고 윤기가 날 때까지 끓인다."
+    },
+    "983": {
+      "source": "KR:Hobakjuk",
+      "name": "호박죽",
+      "ingredients": "호박, 찹쌀가루, 물, 소금",
+      "preparation": "호박을 부드럽게 삶아 갈고 찹쌀가루 물을 저어 넣어 가루가 완전히 익도록 끓인다."
+    },
+    "984": {
+      "source": "TH:Pad pak bung",
+      "name": "팟 팍붕",
+      "ingredients": "재배 공심채, 마늘, 고추, 간장, 기름",
+      "preparation": "재배한 잎채소를 깨끗이 씻어 데친 뒤 마늘, 고추, 소스와 익도록 볶는다."
+    },
+    "985": {
+      "source": "VN:Chè bắp",
+      "name": "쩨 밥",
+      "ingredients": "단옥수수, 물, 설탕, 타피오카 전분, 코코넛 밀크",
+      "preparation": "옥수수를 부드럽게 끓이고 단맛을 더해 전분물로 걸쭉하게 만든 후 데운 코코넛 밀크와 낸다."
+    },
+    "986": {
+      "source": "MX:Arroz rojo",
+      "name": "아로스 로호",
+      "ingredients": "쌀, 토마토, 양파, 마늘, 육수",
+      "preparation": "쌀을 기름에 잠시 볶고 간 토마토와 양파, 육수를 넣어 덮어 부드럽게 익힌다."
+    },
+    "987": {
+      "source": "BR:Cocada",
+      "name": "코카다",
+      "ingredients": "간 코코넛, 설탕, 물",
+      "preparation": "코코넛을 설탕과 물에 걸쭉하게 끓여 종이 호일에 분량별로 떠서 식힌다."
+    },
+    "988": {
+      "source": "AR:Tortilla de papas argentina",
+      "name": "아르헨티나식 감자 토르티야",
+      "ingredients": "감자, 달걀, 양파, 기름",
+      "preparation": "썬 감자와 양파를 익히고 푼 달걀을 섞어 양면 완전히 굳도록 부친다."
+    },
+    "989": {
+      "source": "PE:Quinua atamalada",
+      "name": "키누아 아타말라다",
+      "ingredients": "퀴노아, 양파, 마늘, 노란 고추 페이스트, 치즈",
+      "preparation": "퀴노아를 씻어 볶은 향신 채소와 물에 부드럽게 끓이고 치즈를 섞는다."
+    },
+    "990": {
+      "source": "US:Peach cobbler",
+      "name": "복숭아 코블러",
+      "ingredients": "복숭아, 밀가루, 버터, 우유, 설탕, 베이킹파우더",
+      "preparation": "썬 복숭아를 용기에 담아 반죽을 올리고 과일이 부드럽고 토핑이 익도록 굽는다."
+    },
+    "991": {
+      "source": "US:Boston baked beans",
+      "name": "보스턴 베이크드 빈스",
+      "ingredients": "완전히 익힌 흰강낭콩, 양파, 당밀, 머스터드",
+      "preparation": "익힌 콩에 양파, 당밀, 머스터드, 물을 섞어 덮은 채 뜨겁고 맛이 어우러질 때까지 굽는다."
+    },
+    "992": {
+      "source": "CA:Maple walnut fudge",
+      "name": "메이플 호두 퍼지",
+      "ingredients": "메이플 시럽, 크림, 버터, 호두",
+      "preparation": "시럽과 크림을 부드러운 공이 되는 단계까지 가열하고 조금 식혀 버터를 넣어 휘핑한 뒤 견과류를 섞어 굳힌다."
+    },
+    "993": {
+      "source": "AU:Pumpkin scones",
+      "name": "호박 스콘",
+      "ingredients": "호박 퓌레, 밀가루, 버터, 베이킹파우더, 우유",
+      "preparation": "밀가루와 팽창제를 버터에 섞고 호박과 우유를 넣어 반죽한다. 둥글게 잘라 익도록 굽는다."
+    },
+    "994": {
+      "source": "NZ:Ginger crunch",
+      "name": "진저 크런치",
+      "ingredients": "밀가루, 버터, 설탕, 간 생강, 골든 시럽",
+      "preparation": "생강 쇼트브레드 베이스를 구워 따뜻한 버터 시럽 생강 아이싱을 덮고 식힌 뒤 자른다."
+    },
+    "995": {
+      "source": "PL:Kompot z suszu",
+      "name": "콤포트 즈 수슈",
+      "ingredients": "말린 사과, 배, 푸룬, 계피, 물",
+      "preparation": "말린 과일을 씻어 계피와 부드럽게 끓이고 덮어 우린 뒤 낸다."
+    },
+    "996": {
+      "source": "DE:Quarkkeulchen",
+      "name": "크바르크코일헨",
+      "ingredients": "익힌 감자, 크바르크 치즈, 달걀, 밀가루, 설탕",
+      "preparation": "감자를 으깨 크바르크, 달걀, 밀가루를 섞어 패티를 만들고 익도록 부친다."
+    },
+    "997": {
+      "source": "GB:Flapjacks",
+      "name": "플랩잭",
+      "ingredients": "압착 귀리, 버터, 골든 시럽, 황설탕",
+      "preparation": "버터를 시럽과 설탕으로 녹이고 귀리를 섞어 틀에 눌러 담은 후 노릇하게 굽는다."
+    },
+    "998": {
+      "source": "IE:Coddle",
+      "name": "코들",
+      "ingredients": "감자, 양파, 돼지고기 소시지, 육수",
+      "preparation": "감자와 양파, 소시지를 층층이 담아 육수를 넣고 감자가 부드럽고 소시지가 71°C에 이를 때까지 끓인다."
+    },
+    "999": {
+      "source": "RO:Mâncare de mazăre",
+      "name": "믄카레 데 마저레",
+      "ingredients": "녹색 완두콩, 당근, 양파, 토마토, 딜",
+      "preparation": "양파와 당근을 볶고 완두콩, 토마토, 물을 넣어 부드럽게 끓인 뒤 딜을 넣는다."
     }
   }
 };
