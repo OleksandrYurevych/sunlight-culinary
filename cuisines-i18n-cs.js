@@ -1,4 +1,4 @@
-/* Czech translation in progress: 300/1000. Not enabled until complete. */
+/* Czech translation in progress: 400/1000. Not enabled until complete. */
 window.SUNLIGHT_CUISINES_CS={
   "labels": [
     "Světové kuchyně",
@@ -1812,6 +1812,606 @@ window.SUNLIGHT_CUISINES_CS={
       "name": "Banitsa",
       "ingredients": "těsto filo, sýr sirene, vejce, jogurt, olej",
       "preparation": "Pláty filo naplňte sýrem, vejci a jogurtem, srolujte do zapékací nádoby a pečte při 180 °C dozlatova a do vnitřní teploty náplně 71 °C."
+    },
+    "300": {
+      "source": "BG:Tarator",
+      "name": "Tarator",
+      "ingredients": "jogurt, okurka, česnek, kopr, vlašské ořechy, voda",
+      "preparation": "Smíchejte nakrájenou omytou okurku s jogurtem, pitnou vodou, česnekem, koprem a ořechy, před podáváním vychlaďte."
+    },
+    "301": {
+      "source": "BG:Mish-mash",
+      "name": "Mish-mash",
+      "ingredients": "vejce, papriky, rajčata, sýr sirene, cibule",
+      "preparation": "Orestujte zeleninu doměkka, přidejte sýr a rozšlehaná vejce a vařte do úplného ztuhnutí vajec."
+    },
+    "302": {
+      "source": "BG:Bob chorba",
+      "name": "Bob chorba",
+      "ingredients": "uvařené bílé fazole, mrkev, cibule, rajčata, máta",
+      "preparation": "Zeleninu vařte doměkka, přidejte uvařené fazole a mátu, přiveďte k mírnému varu a důkladně prohřejte."
+    },
+    "303": {
+      "source": "RS:Proja",
+      "name": "Proja",
+      "ingredients": "kukuřičná krupice, jogurt, vejce, olej, kypřicí prášek",
+      "preparation": "Smíchejte suroviny na těsto, nalijte do vymazané formy a pečte při 190 °C do ztuhnutí středu."
+    },
+    "304": {
+      "source": "RS:Ajvar",
+      "name": "Ajvar",
+      "ingredients": "červené papriky, lilek, česnek, olej, ocet",
+      "preparation": "Upečte zeleninu doměkka, oloupejte, rozmixujte a povařte s česnekem, olejem a octem. Uchovávejte v lednici; nejde o recept na trvanlivou zavařeninu."
+    },
+    "305": {
+      "source": "RS:Ćevapi",
+      "name": "Ćevapi",
+      "ingredients": "mleté hovězí a jehněčí maso, sůl, pepř, cibule",
+      "preparation": "Ochuťte maso, vytvarujte malé válečky a grilujte do vnitřní teploty 71 °C; podávejte s cibulí."
+    },
+    "306": {
+      "source": "RS:Gibanica",
+      "name": "Gibanica",
+      "ingredients": "těsto filo, čerstvý sýr, vejce, jogurt, olej",
+      "preparation": "Smíchejte sýr, vejce a jogurt, vrstvěte s pomačkanými pláty těsta do vymazané nádoby a pečte při 180 °C do vnitřní teploty náplně 71 °C."
+    },
+    "307": {
+      "source": "HR:Crni rižot",
+      "name": "Crni rižot",
+      "ingredients": "rýže, sépie, potravinářský kalamáří inkoust, cibule, vývar",
+      "preparation": "Orestujte připravené sépie a cibuli, přidejte rýži a postupně vývar, vmíchejte inkoust a vařte, dokud nejsou mořské plody úplně uvařené a rýže měkká."
+    },
+    "308": {
+      "source": "HR:Soparnik",
+      "name": "Soparnik",
+      "ingredients": "mouka, voda, mangold, cibule, olivový olej, česnek",
+      "preparation": "Vyválejte dva tenké pláty těsta, naplňte omytým nasekaným mangoldem a cibulí, uzavřete a pečte do úplného propečení těsta i náplně; potřete česnekovým olejem."
+    },
+    "309": {
+      "source": "HR:Fritule",
+      "name": "Fritule",
+      "ingredients": "mouka, jogurt, vejce, cukr, kypřicí prášek, rozinky",
+      "preparation": "Smíchejte husté těsto, smažte malé lžíce těsta dozlatova a do úplného propečení, nechte okapat a podávejte."
+    },
+    "310": {
+      "source": "HR:Maneštra",
+      "name": "Maneštra",
+      "ingredients": "uvařené fazole, kukuřice, brambory, mrkev, cibule",
+      "preparation": "Nakrájenou zeleninu a kukuřici vařte doměkka, přidejte uvařené fazole a důkladně prohřejte."
+    },
+    "311": {
+      "source": "GB:Shepherd's pie",
+      "name": "Pastýřský koláč",
+      "ingredients": "mleté jehněčí maso, brambory, mrkev, cibule, hrášek, vývar",
+      "preparation": "Tepelně upravte jehněčí se zeleninou a vývarem na 71 °C, zakryjte bramborovou kaší a pečte, dokud není celý pokrm důkladně prohřátý."
+    },
+    "312": {
+      "source": "GB:Yorkshire pudding",
+      "name": "Yorkshirský pudink",
+      "ingredients": "mouka, mléko, vejce, olej",
+      "preparation": "Vyšlehejte těsto, opatrně nalijte do předehřáté vymazané formy na muffiny a pečte při 220 °C, až těsto vyběhne a zcela ztuhne."
+    },
+    "313": {
+      "source": "GB:Apple crumble",
+      "name": "Jablečný crumble",
+      "ingredients": "jablka, mouka, máslo, cukr, skořice",
+      "preparation": "Do nádoby vložte plátky jablek, z másla, mouky a cukru připravte drobenku, posypte jí jablka a pečte při 180 °C do změknutí jablek a propečení drobenky."
+    },
+    "314": {
+      "source": "GB:Welsh rarebit",
+      "name": "Welsh rarebit",
+      "ingredients": "chléb, čedar, mléko, mouka, hořčice",
+      "preparation": "Uvařte hustou omáčku z mléka a mouky, vmíchejte sýr a hořčici, rozetřete na toast a zapékejte pod grilem, až směs začne bublat."
+    },
+    "315": {
+      "source": "IE:Irish stew",
+      "name": "Irský guláš",
+      "ingredients": "jehněčí maso, brambory, mrkev, cibule, vývar",
+      "preparation": "Duste jehněčí s cibulí a vývarem doměkka, přidejte brambory a mrkev a důkladně uvařte."
+    },
+    "316": {
+      "source": "IE:Soda bread",
+      "name": "Sodový chléb",
+      "ingredients": "mouka, podmáslí, jedlá soda, sůl",
+      "preparation": "Smíchejte suché suroviny s podmáslím na měkké těsto, vytvarujte a pečte při 200 °C do úplného propečení."
+    },
+    "317": {
+      "source": "IE:Boxty",
+      "name": "Boxty",
+      "ingredients": "syrové brambory, bramborová kaše, mouka, mléko, máslo",
+      "preparation": "Smíchejte nastrouhané syrové brambory s kaší, moukou a mlékem; smažte malé placky do úplného propečení."
+    },
+    "318": {
+      "source": "IE:Champ",
+      "name": "Champ",
+      "ingredients": "brambory, jarní cibulka, mléko, máslo",
+      "preparation": "Uvařte a rozmačkejte brambory, nasekanou jarní cibulku zahřejte v mléce a vmíchejte do kaše s máslem."
+    },
+    "319": {
+      "source": "NL:Erwtensoep",
+      "name": "Erwtensoep",
+      "ingredients": "půlený hrách, pórek, mrkev, bulvový celer, tepelně upravená uzená klobása",
+      "preparation": "Propláchnutý hrách vařte s nakrájenou zeleninou do zhoustnutí a změknutí, přidejte klobásu a důkladně prohřejte."
+    },
+    "320": {
+      "source": "NL:Poffertjes",
+      "name": "Poffertjes",
+      "ingredients": "pohanková mouka, pšeničná mouka, droždí, mléko, máslo",
+      "preparation": "Nechte kynuté těsto vykynout, malé lívanečky upečte v pánvi na poffertjes do úplného propečení a podávejte s máslem."
+    },
+    "321": {
+      "source": "NL:Hutspot",
+      "name": "Hutspot",
+      "ingredients": "brambory, mrkev, cibule, máslo",
+      "preparation": "Uvařte brambory, mrkev a cibuli doměkka, sceďte a rozmačkejte s máslem."
+    },
+    "322": {
+      "source": "NL:Appeltaart",
+      "name": "Appeltaart",
+      "ingredients": "mouka, máslo, cukr, vejce, jablka, skořice",
+      "preparation": "Připravte těsto, vyložte formu, naplňte plátky jablek a skořicí, překryjte proužky těsta a pečte při 180 °C do propečení."
+    },
+    "323": {
+      "source": "SE:Köttbullar",
+      "name": "Köttbullar",
+      "ingredients": "mleté hovězí a vepřové maso, strouhanka, mléko, cibule, vejce",
+      "preparation": "Smíchejte maso s namočenou strouhankou, cibulí a vejcem, vytvarujte kuličky a smažte do vnitřní teploty 71 °C."
+    },
+    "324": {
+      "source": "SE:Raggmunk",
+      "name": "Raggmunk",
+      "ingredients": "brambory, mouka, mléko, vejce, máslo",
+      "preparation": "Smíchejte nastrouhané brambory s těstem, smažte tenké placky z obou stran, dokud nejsou brambory i těsto hotové."
+    },
+    "325": {
+      "source": "SE:Kanelbullar",
+      "name": "Kanelbullar",
+      "ingredients": "mouka, droždí, mléko, máslo, cukr, skořice",
+      "preparation": "Připravte kynuté těsto, nechte vykynout, rozválené těsto potřete máslem a posypte cukrem se skořicí, srolujte, nakrájejte a pečte při 200 °C do propečení."
+    },
+    "326": {
+      "source": "SE:Pytt i panna",
+      "name": "Pytt i panna",
+      "ingredients": "vařené brambory, vařené hovězí maso, cibule, vejce",
+      "preparation": "Brambory a hovězí nakrájejte na kostičky, opečte s cibulí do důkladného prohřátí a podávejte se zcela tepelně upraveným vejcem."
+    },
+    "327": {
+      "source": "FI:Karjalanpiirakka",
+      "name": "Karjalanpiirakka",
+      "ingredients": "žitná mouka, voda, rýže, mléko, máslo",
+      "preparation": "Uvařte rýži v mléce, vyválejte žitné těsto na tenké ovály, naplňte a zvlněte okraje, upečte do propečení těsta a potřete máslem."
+    },
+    "328": {
+      "source": "FI:Pannukakku",
+      "name": "Pannukakku",
+      "ingredients": "mléko, vejce, mouka, cukr, máslo",
+      "preparation": "Vyšlehejte těsto, nalijte do máslem vymazané zapékací nádoby a pečte při 200 °C do úplného ztuhnutí a zezlátnutí."
+    },
+    "329": {
+      "source": "FI:Mustikkapiirakka",
+      "name": "Mustikkapiirakka",
+      "ingredients": "mouka, máslo, borůvky, zakysaná smetana, vejce, cukr",
+      "preparation": "Vyložte formu těstem, přidejte borůvky a směs zakysané smetany s vejcem, pečte při 180 °C, dokud náplň neztuhne a nedosáhne alespoň 71 °C."
+    },
+    "330": {
+      "source": "FI:Kaalilaatikko",
+      "name": "Kaalilaatikko",
+      "ingredients": "zelí, mleté hovězí maso, vařená rýže, cibule, vývar",
+      "preparation": "Tepelně upravte mleté hovězí na 71 °C, poduste zelí a cibuli doměkka, smíchejte s rýží a vývarem a pečte do důkladného prohřátí."
+    },
+    "331": {
+      "source": "NO:Fårikål",
+      "name": "Fårikål",
+      "ingredients": "jehněčí maso, zelí, celý černý pepř, voda",
+      "preparation": "Vrstvěte jehněčí se zelím a pepřem, přidejte vodu a duste zakryté, dokud maso není bezpečně tepelně upravené a měkké."
+    },
+    "332": {
+      "source": "NO:Fiskekaker",
+      "name": "Fiskekaker",
+      "ingredients": "bílá ryba, mléko, bramborový škrob, sůl",
+      "preparation": "Rozmixujte vychlazenou rybu bez kostí s mlékem a škrobem, vytvarujte placičky a smažte do vnitřní teploty 63 °C."
+    },
+    "333": {
+      "source": "NO:Lefse",
+      "name": "Lefse",
+      "ingredients": "vařené brambory, mouka, máslo, smetana",
+      "preparation": "Rozmačkejte vychladlé brambory s máslem, smetanou a moukou, vyválejte natenko a opečte na horké plotýnce do propečení."
+    },
+    "334": {
+      "source": "NO:Lapskaus",
+      "name": "Lapskaus",
+      "ingredients": "hovězí maso, brambory, mrkev, tuřín, cibule, vývar",
+      "preparation": "Duste hovězí nakrájené na kostky ve vývaru doměkka, přidejte kostky zeleniny a pokračujte, dokud není vše uvařené."
+    },
+    "335": {
+      "source": "AZ:Qutab with greens",
+      "name": "Qutab s listovou zeleninou",
+      "ingredients": "mouka, voda, špenát, kopr, koriandr, máslo",
+      "preparation": "Vyválejte tenká kolečka těsta, naplňte omytou nasekanou listovou zeleninou, přeložte a opečte na pánvi z obou stran do úplného propečení."
+    },
+    "336": {
+      "source": "AZ:Kükü",
+      "name": "Kükü",
+      "ingredients": "vejce, petržel, koriandr, kopr, jarní cibulka",
+      "preparation": "Smíchejte rozšlehaná vejce s omytou nasekanou zelení, připravujte zakryté na mírném ohni do úplného ztuhnutí."
+    },
+    "337": {
+      "source": "AZ:Piti-inspired lamb stew",
+      "name": "Jehněčí guláš inspirovaný piti",
+      "ingredients": "jehněčí maso, uvařená cizrna, brambory, cibule, šafrán",
+      "preparation": "Duste jehněčí s cibulí doměkka, přidejte brambory a uvařenou cizrnu, důkladně uvařte a ochuťte šafránem."
+    },
+    "338": {
+      "source": "AZ:Şəkərbura",
+      "name": "Şəkərbura",
+      "ingredients": "mouka, máslo, mléko, vejce, lískové ořechy, cukr",
+      "preparation": "Připravte měkké těsto, malá kolečka naplňte mletými lískovými ořechy a cukrem, uzavřete a upečte do propečení těsta."
+    },
+    "339": {
+      "source": "UZ:Manti",
+      "name": "Manti",
+      "ingredients": "mouka, voda, mleté jehněčí maso, cibule, sůl",
+      "preparation": "Vypracujte těsto, vyválejte tenké čtverečky, naplňte ochuceným masem a cibulí, uzavřete a vařte v páře do vnitřní teploty náplně 71 °C."
+    },
+    "340": {
+      "source": "UZ:Samsa with pumpkin",
+      "name": "Samsa s dýní",
+      "ingredients": "těsto na pečivo, dýně, cibule, římský kmín, olej",
+      "preparation": "Kolečka těsta naplňte dýní nakrájenou na kostky, cibulí a římským kmínem, uzavřete do trojúhelníků a pečte při 200 °C do propečení těsta a změknutí dýně."
+    },
+    "341": {
+      "source": "UZ:Shurpa",
+      "name": "Šurpa",
+      "ingredients": "jehněčí maso, brambory, mrkev, cibule, rajčata",
+      "preparation": "Jehněčí vařte doměkka, přidejte velké kusy zeleniny a vařte, dokud maso i zelenina nejsou hotové."
+    },
+    "342": {
+      "source": "UZ:Achichuk",
+      "name": "Achichuk",
+      "ingredients": "rajčata, cibule, chilli, sůl",
+      "preparation": "Omyjte rajčata a chilli, rajčata a oloupanou cibuli nakrájejte na tenké plátky, promíchejte a dochuťte těsně před podáváním."
+    },
+    "343": {
+      "source": "IL:Shakshuka",
+      "name": "Šakšuka",
+      "ingredients": "vejce, rajčata, paprika, cibule, římský kmín",
+      "preparation": "Zeleninu s římským kmínem poduste na hustou omáčku, rozklepněte do ní vejce a vařte zakryté, dokud bílky i žloutky neztuhnou."
+    },
+    "344": {
+      "source": "IL:Sabich",
+      "name": "Sabich",
+      "ingredients": "pita, lilek, vejce natvrdo, okurka, tahini",
+      "preparation": "Lilek upečte nebo usmažte doměkka, pitu naplňte lilkem, vařeným vejcem, omytou okurkou a tahini."
+    },
+    "345": {
+      "source": "IL:Ptitim",
+      "name": "Ptitim",
+      "ingredients": "izraelský kuskus, cibule, olivový olej, vývar",
+      "preparation": "Krátce orestujte cibuli a ptitim, přidejte vývar a vařte podle návodu doměkka."
+    },
+    "346": {
+      "source": "IL:Challah",
+      "name": "Chala",
+      "ingredients": "mouka, droždí, voda, vejce, olej, cukr",
+      "preparation": "Vypracujte obohacené kynuté těsto, nechte vykynout, spleťte a potřete vejcem, pečte při 180 °C do úplného propečení."
+    },
+    "347": {
+      "source": "MA:Harira",
+      "name": "Harira",
+      "ingredients": "rajčata, čočka, uvařená cizrna, cibule, celer, koriandr",
+      "preparation": "Rajčata, zeleninu a čočku vařte doměkka, přidejte uvařenou cizrnu a omytý koriandr, důkladně prohřejte."
+    },
+    "348": {
+      "source": "MA:Chicken tagine with olives",
+      "name": "Kuřecí tajine s olivami",
+      "ingredients": "kuřecí maso, cibule, olivy, nakládaný citron, zázvor, kurkuma",
+      "preparation": "Duste kuře s cibulí, kořením a trochou vody do vnitřní teploty 74 °C, přidejte olivy a komerčně nakládaný citron a důkladně prohřejte."
+    },
+    "349": {
+      "source": "MA:Couscous with vegetables",
+      "name": "Kuskus se zeleninou",
+      "ingredients": "kuskus, mrkev, cuketa, dýně, uvařená cizrna, vývar",
+      "preparation": "Zeleninu vařte v ochuceném vývaru, přidejte uvařenou cizrnu, připravte kuskus podle návodu a podávejte společně."
+    },
+    "350": {
+      "source": "MA:Baghrir",
+      "name": "Baghrir",
+      "ingredients": "jemná krupice, mouka, droždí, voda, kypřicí prášek",
+      "preparation": "Rozmixujte těsto, nechte vykynout, nalévejte malé dávky na pánev a pečte z jedné strany do úplného ztuhnutí povrchu i středu."
+    },
+    "351": {
+      "source": "TN:Ojja",
+      "name": "Ojja",
+      "ingredients": "vejce, rajčata, papriky, česnek, harissa",
+      "preparation": "Rajčata, papriky, česnek a harissu povařte do zhoustnutí, přidejte vejce a vařte do úplného ztuhnutí."
+    },
+    "352": {
+      "source": "TN:Salade méchouia",
+      "name": "Salade méchouia",
+      "ingredients": "papriky, rajčata, cibule, česnek, olivový olej, kmín",
+      "preparation": "Zeleninu upečte doměkka, oloupejte papriky, nasekejte a ochuťte olejem, česnekem a kmínem; rychle zchlaďte."
+    },
+    "353": {
+      "source": "TN:Brik with potato and egg",
+      "name": "Brik s bramborami a vejcem",
+      "ingredients": "tenké pláty těsta, vařené brambory, vejce, petržel, olej",
+      "preparation": "Těsto naplňte bramborovou kaší, petrželí a vejcem, přeložte a mírně smažte, dokud těsto není křupavé a vejce důkladně uvařené."
+    },
+    "354": {
+      "source": "TN:Makroudh",
+      "name": "Makroudh",
+      "ingredients": "krupice, máslo, datlová pasta, skořice, sirup",
+      "preparation": "Připravte krupicové těsto, uzavřete do něj datlovou pastu se skořicí, nakrájejte kosočtverce, upečte do propečení a namočte do sirupu."
+    },
+    "355": {
+      "source": "ET:Atkilt wat",
+      "name": "Atkilt wat",
+      "ingredients": "zelí, mrkev, brambory, kurkuma",
+      "preparation": "Nakrájenou zeleninu duste s kurkumou a trochou vody doměkka."
+    },
+    "356": {
+      "source": "ET:Kik alicha",
+      "name": "Kik alicha",
+      "ingredients": "půlený hrách, cibule, kurkuma, česnek",
+      "preparation": "Hrách vařte se změklou cibulí, česnekem a kurkumou úplně doměkka."
+    },
+    "357": {
+      "source": "ET:Gomen",
+      "name": "Gomen",
+      "ingredients": "listová kapusta, cibule, česnek, zázvor",
+      "preparation": "Omyjte a nasekejte listovou zeleninu; orestujte s cibulí, česnekem a zázvorem doměkka."
+    },
+    "358": {
+      "source": "ET:Doro wat",
+      "name": "Doro wat",
+      "ingredients": "kuřecí maso, cibule, berbere, vařená vejce",
+      "preparation": "Nechte cibuli změknout, přidejte koření a kuře a duste do vnitřní teploty kuřete 74 °C; přidejte vařená vejce."
+    },
+    "359": {
+      "source": "NG:Moi moi",
+      "name": "Moi moi",
+      "ingredients": "loupané fazole černé oko, paprika, cibule, olej",
+      "preparation": "Namočte fazole v lednici, rozmixujte se zeleninou a vodou, vařte v páře v malých žáruvzdorných nádobkách do úplného uvaření."
+    },
+    "360": {
+      "source": "NG:Akara",
+      "name": "Akara",
+      "ingredients": "loupané fazole černé oko, cibule, paprika, olej",
+      "preparation": "Fazole namočené v lednici rozmixujte s cibulí a paprikou; smažte malé placičky do úplného propečení uvnitř."
+    },
+    "361": {
+      "source": "NG:Egusi soup",
+      "name": "Polévka egusi",
+      "ingredients": "potravinářská semena egusi, špenát, cibule, hovězí maso, vývar",
+      "preparation": "Hovězí vařte doměkka, přidejte mletá semena a omytý špenát a důkladně uvařte."
+    },
+    "362": {
+      "source": "NG:Nigerian fried rice",
+      "name": "Nigerijská smažená rýže",
+      "ingredients": "rýže, mrkev, hrášek, paprika, kari koření",
+      "preparation": "Uvařte rýži, orestujte zeleninu s kari kořením, spojte s horkou rýží a důkladně prohřejte."
+    },
+    "363": {
+      "source": "TH:Pad see ew",
+      "name": "Pad see ew",
+      "ingredients": "rýžové nudle, vejce, čínská brokolice, sójová omáčka",
+      "preparation": "Restujte brokolici a vejce, dokud nejsou hotové, přidejte připravené nudle a sójovou omáčku a důkladně prohřejte."
+    },
+    "364": {
+      "source": "TH:Tom kha gai",
+      "name": "Tom kha gai",
+      "ingredients": "kuřecí maso, kokosové mléko, galangal, citronová tráva, limetka",
+      "preparation": "Kokosové mléko povařte s aromatickými přísadami a kuřetem do vnitřní teploty masa 74 °C, dokončete limetkou."
+    },
+    "365": {
+      "source": "TH:Khao pad",
+      "name": "Khao pad",
+      "ingredients": "uvařená rýže, vejce, cibule, rybí omáčka, jarní cibulka",
+      "preparation": "Tepelně upravte vejce a cibuli, přidejte čerstvě uvařenou nebo bezpečně zchlazenou rýži a omáčku, restujte do důkladného prohřátí."
+    },
+    "366": {
+      "source": "TH:Pad krapow gai",
+      "name": "Pad krapow gai",
+      "ingredients": "mleté kuřecí maso, bazalka posvátná, česnek, chilli, sójová omáčka",
+      "preparation": "Orestujte česnek a chilli s kuřetem do vnitřní teploty 74 °C, přidejte omáčku a omytou bazalku."
+    },
+    "367": {
+      "source": "VN:Canh chua",
+      "name": "Canh chua",
+      "ingredients": "ryba, ananas, rajčata, tamarind, bylinky",
+      "preparation": "Povařte ananas, rajčata a tamarind ve vývaru, přidejte rybu a tepelně upravte na vnitřní teplotu 63 °C."
+    },
+    "368": {
+      "source": "VN:Cơm tấm-style pork rice",
+      "name": "Rýže s vepřovým ve stylu cơm tấm",
+      "ingredients": "lámaná rýže, vepřové kotlety, rybí omáčka, okurka",
+      "preparation": "Uvařte rýži, grilujte vepřové na vnitřní teplotu alespoň 63 °C a nechte tři minuty odpočinout, podávejte s omytou okurkou a omáčkou."
+    },
+    "369": {
+      "source": "VN:Bánh xèo",
+      "name": "Bánh xèo",
+      "ingredients": "rýžová mouka, kurkuma, kokosové mléko, vařené krevety, fazolové klíčky",
+      "preparation": "Připravte řídké těsto, smažte s vařenými krevetami a klíčky, dokud těsto i klíčky nejsou důkladně tepelně upravené."
+    },
+    "370": {
+      "source": "VN:Cháo gà",
+      "name": "Cháo gà",
+      "ingredients": "rýže, kuřecí maso, zázvor, vývar",
+      "preparation": "Rýži a kuře vařte se zázvorem, dokud rýže nezměkne a kuře uvnitř nedosáhne 74 °C, pak maso natrhejte."
+    },
+    "371": {
+      "source": "ID:Nasi goreng",
+      "name": "Nasi goreng",
+      "ingredients": "uvařená rýže, vejce, česnek, šalotka, sladká sójová omáčka",
+      "preparation": "Tepelně upravte vejce, orestujte aromatické přísady, přidejte čerstvou nebo bezpečně zchlazenou rýži a omáčku a důkladně prohřejte."
+    },
+    "372": {
+      "source": "ID:Sayur lodeh",
+      "name": "Sayur lodeh",
+      "ingredients": "lilek, zelí, zelené fazolky, kokosové mléko, koření",
+      "preparation": "Nakrájenou zeleninu duste v kokosovém mléce s kořením, dokud není veškerá zelenina úplně uvařená."
+    },
+    "373": {
+      "source": "ID:Tempeh kecap",
+      "name": "Tempeh kecap",
+      "ingredients": "tempeh, sladká sójová omáčka, česnek, šalotka, olej",
+      "preparation": "Komerčně připravený tempeh nakrájejte a smažte do úplného propečení, přidejte změklé aromatické přísady a omáčku."
+    },
+    "374": {
+      "source": "ID:Soto ayam",
+      "name": "Soto ayam",
+      "ingredients": "kuřecí maso, kurkuma, zázvor, nudle, vývar",
+      "preparation": "Kuře s kořením vařte ve vývaru do vnitřní teploty kuřete 74 °C, natrhejte maso a podávejte s uvařenými nudlemi."
+    },
+    "375": {
+      "source": "PH:Sinigang",
+      "name": "Sinigang",
+      "ingredients": "vepřové maso, tamarind, rajčata, ředkev, listová zelenina",
+      "preparation": "Vepřové duste doměkka, přidejte zeleninu a tamarind a důkladně uvařte."
+    },
+    "376": {
+      "source": "PH:Pancit bihon",
+      "name": "Pancit bihon",
+      "ingredients": "rýžové nudle, kuřecí maso, zelí, mrkev, sójová omáčka",
+      "preparation": "Tepelně upravte kuře na 74 °C, orestujte zeleninu, přidejte připravené nudle a omáčku a důkladně prohřejte."
+    },
+    "377": {
+      "source": "PH:Tortang talong",
+      "name": "Tortang talong",
+      "ingredients": "lilek, vejce, olej",
+      "preparation": "Lilek upečte doměkka, oloupejte a zploštěte, namočte do rozšlehaného vejce a smažte do úplného ztuhnutí vejce."
+    },
+    "378": {
+      "source": "PH:Champorado",
+      "name": "Champorado",
+      "ingredients": "lepkavá rýže, kakao, cukr, mléko",
+      "preparation": "Rýži vařte ve vodě doměkka, vmíchejte kakao a cukr, podávejte s mlékem."
+    },
+    "379": {
+      "source": "PK:Aloo keema",
+      "name": "Aloo keema",
+      "ingredients": "mleté hovězí maso, brambory, cibule, rajčata, římský kmín",
+      "preparation": "Mleté maso tepelně upravte na 71 °C, přidejte brambory, rajčata a koření a duste do změknutí brambor."
+    },
+    "380": {
+      "source": "PK:Chicken karahi",
+      "name": "Kuřecí karahi",
+      "ingredients": "kuřecí maso, rajčata, zázvor, česnek, chilli",
+      "preparation": "Kuře vařte s aromatickými přísadami a rajčaty, dokud omáčka nezhoustne a maso nedosáhne 74 °C."
+    },
+    "381": {
+      "source": "PK:Chana chaat",
+      "name": "Chana chaat",
+      "ingredients": "uvařená cizrna, brambory, cibule, rajčata, citron",
+      "preparation": "Uvařte brambory, rychle zchlaďte, smíchejte s uvařenou cizrnou a omytou zeleninou a dochuťte citronem."
+    },
+    "382": {
+      "source": "PK:Kheer",
+      "name": "Kheer",
+      "ingredients": "rýže, mléko, kardamom, cukr",
+      "preparation": "Rýži vařte v mléce do krémové konzistence a změknutí, přidejte cukr a kardamom; při skladování rychle zchlaďte."
+    },
+    "383": {
+      "source": "AR:Locro",
+      "name": "Locro",
+      "ingredients": "kukuřice hominy, uvařené fazole, dýně, hovězí maso, cibule",
+      "preparation": "Připravenou kukuřici hominy a hovězí vařte doměkka, přidejte fazole a dýni a vařte do zhoustnutí."
+    },
+    "384": {
+      "source": "AR:Empanadas de carne",
+      "name": "Empanadas de carne",
+      "ingredients": "těsto na pečivo, mleté hovězí maso, cibule, mletá paprika",
+      "preparation": "Mleté maso s cibulí tepelně upravte na 71 °C, naplňte kolečka těsta, uzavřete a upečte do úplného propečení těsta."
+    },
+    "385": {
+      "source": "AR:Provoleta",
+      "name": "Provoleta",
+      "ingredients": "sýr provolone, oregano, olej",
+      "preparation": "Silné plátky sýra zapékejte pod grilem v malé žáruvzdorné pánvi, dokud nezačnou bublat, posypte oreganem."
+    },
+    "386": {
+      "source": "AR:Alfajores de maicena",
+      "name": "Alfajores de maicena",
+      "ingredients": "kukuřičný škrob, mouka, máslo, žloutky, dulce de leche",
+      "preparation": "Připravte sušenkové těsto, vykrojte kolečka, upečte do propečení a nechte vychladnout, slepte krémem dulce de leche."
+    },
+    "387": {
+      "source": "PE:Lomo saltado",
+      "name": "Lomo saltado",
+      "ingredients": "hovězí nudličky, cibule, rajčata, sójová omáčka, brambory",
+      "preparation": "Restujte hovězí a zeleninu do bezpečného tepelného zpracování masa, ochuťte sójovou omáčkou a podávejte s tepelně upravenými bramborovými hranolky."
+    },
+    "388": {
+      "source": "PE:Ají de gallina",
+      "name": "Ají de gallina",
+      "ingredients": "kuřecí maso, chléb, mléko, žluté chilli, vlašské ořechy",
+      "preparation": "Kuře tepelně upravte na 74 °C, natrhejte a poduste v rozmixované omáčce z chleba, mléka, chilli a ořechů."
+    },
+    "389": {
+      "source": "PE:Arroz chaufa",
+      "name": "Arroz chaufa",
+      "ingredients": "uvařená rýže, vejce, jarní cibulka, sójová omáčka, vařené kuřecí maso",
+      "preparation": "Tepelně upravte vejce, přidejte čerstvou nebo bezpečně zchlazenou rýži a kuře, restujte s omáčkou do důkladného prohřátí."
+    },
+    "390": {
+      "source": "PE:Chupe de camarones",
+      "name": "Chupe de camarones",
+      "ingredients": "krevety, brambory, kukuřice, mléko, cibule, vývar",
+      "preparation": "Zeleninu vařte doměkka, přidejte mléko a krevety a vařte, dokud krevety nejsou neprůhledné a nejsou zcela uvařené."
+    },
+    "391": {
+      "source": "CO:Ajiaco",
+      "name": "Ajiaco",
+      "ingredients": "kuřecí maso, brambory, kukuřice, guascas, vývar",
+      "preparation": "Kuře a zeleninu vařte s bylinkami, dokud brambory nezměknou a kuře nedosáhne 74 °C."
+    },
+    "392": {
+      "source": "CO:Patacones",
+      "name": "Patacones",
+      "ingredients": "zelené plantainy, olej, sůl",
+      "preparation": "Kousky oloupaných plantainů usmažte do změknutí, zploštěte a znovu smažte dokřupava a do úplného propečení."
+    },
+    "393": {
+      "source": "CO:Changua",
+      "name": "Changua",
+      "ingredients": "mléko, voda, vejce, jarní cibulka, koriandr",
+      "preparation": "Povařte mléko a vodu s jarní cibulkou, přidejte vejce a vařte do ztuhnutí bílků i žloutků, dokončete koriandrem."
+    },
+    "394": {
+      "source": "CO:Arroz con coco",
+      "name": "Arroz con coco",
+      "ingredients": "rýže, kokosové mléko, voda, sůl",
+      "preparation": "Kokosové mléko mírně zredukujte, přidejte rýži, vodu a sůl a vařte doměkka."
+    },
+    "395": {
+      "source": "DK:Frikadeller",
+      "name": "Frikadeller",
+      "ingredients": "mleté vepřové maso, cibule, vejce, mouka",
+      "preparation": "Smíchejte suroviny, vytvarujte placičky a smažte do vnitřní teploty 71 °C."
+    },
+    "396": {
+      "source": "DK:Rødgrød",
+      "name": "Rødgrød",
+      "ingredients": "červené bobulové ovoce, cukr, bramborový škrob",
+      "preparation": "Povařte ovoce s cukrem, vmíchejte rozmíchaný škrob a zahřívejte do zhoustnutí."
+    },
+    "397": {
+      "source": "DK:Æbleskiver",
+      "name": "Æbleskiver",
+      "ingredients": "mouka, vejce, podmáslí, kypřicí prášek",
+      "preparation": "Vyšlehejte těsto a pečte v pánvi s kulatými důlky, obracejte do úplného propečení."
+    },
+    "398": {
+      "source": "DK:Brændende kærlighed",
+      "name": "Brændende kærlighed",
+      "ingredients": "brambory, mléko, máslo, slanina, cibule",
+      "preparation": "Rozmačkejte vařené brambory s mlékem a máslem; navrch dejte důkladně tepelně upravenou slaninu a cibuli."
+    },
+    "399": {
+      "source": "BE:Waterzooi",
+      "name": "Waterzooi",
+      "ingredients": "kuřecí maso, pórek, mrkev, smetana, vývar",
+      "preparation": "Kuře a zeleninu vařte ve vývaru, dokud kuře nedosáhne 74 °C; přidejte smetanu."
     }
   }
 };
