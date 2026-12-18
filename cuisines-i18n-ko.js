@@ -1811,6 +1811,606 @@ window.SUNLIGHT_CUISINES_KO={
       "name": "바니차",
       "ingredients": "필로 반죽, 시레네 치즈, 달걀, 요구르트, 기름",
       "preparation": "필로 반죽에 치즈, 달걀, 요구르트를 채워 말아 오븐 용기에 담는다. 180°C에서 노릇하며 속이 71°C가 될 때까지 굽는다."
+    },
+    "300": {
+      "source": "BG:Tarator",
+      "name": "타라토르",
+      "ingredients": "요구르트, 오이, 마늘, 딜, 호두, 물",
+      "preparation": "씻어 다진 오이에 요구르트, 식수, 마늘, 딜, 호두를 섞고 차게 해서 낸다."
+    },
+    "301": {
+      "source": "BG:Mish-mash",
+      "name": "미쉬매쉬",
+      "ingredients": "달걀, 피망, 토마토, 시레네 치즈, 양파",
+      "preparation": "채소를 부드럽게 볶고 치즈와 푼 달걀을 넣어 달걀이 완전히 굳을 때까지 익힌다."
+    },
+    "302": {
+      "source": "BG:Bob chorba",
+      "name": "봅 초르바",
+      "ingredients": "익힌 흰콩, 당근, 양파, 토마토, 민트",
+      "preparation": "채소를 부드럽게 끓이고 익힌 콩과 민트를 넣어 다시 끓여 충분히 가열한다."
+    },
+    "303": {
+      "source": "RS:Proja",
+      "name": "프로야",
+      "ingredients": "옥수수 가루, 요구르트, 달걀, 기름, 베이킹파우더",
+      "preparation": "재료를 섞어 반죽하고 기름칠한 틀에 부어 190°C에서 가운데가 굳을 때까지 굽는다."
+    },
+    "304": {
+      "source": "RS:Ajvar",
+      "name": "아이바르",
+      "ingredients": "붉은 피망, 가지, 마늘, 기름, 식초",
+      "preparation": "채소를 부드럽게 구워 껍질을 벗기고 갈아 마늘, 기름, 식초와 끓인다. 냉장 보관하며 상온 보존용 통조림 레시피가 아니다."
+    },
+    "305": {
+      "source": "RS:Ćevapi",
+      "name": "체바피",
+      "ingredients": "다진 소고기와 양고기, 소금, 후추, 양파",
+      "preparation": "고기에 간을 하고 작은 소시지 모양으로 빚어 중심 온도 71°C까지 구워 양파와 낸다."
+    },
+    "306": {
+      "source": "RS:Gibanica",
+      "name": "기바니차",
+      "ingredients": "필로 반죽, 신선한 치즈, 달걀, 요구르트, 기름",
+      "preparation": "치즈, 달걀, 요구르트를 섞어 기름칠한 용기에 구긴 필로와 겹겹이 담고 180°C에서 속이 71°C에 이를 때까지 굽는다."
+    },
+    "307": {
+      "source": "HR:Crni rižot",
+      "name": "츠르니 리조트",
+      "ingredients": "쌀, 갑오징어, 식용 오징어 먹물, 양파, 육수",
+      "preparation": "손질한 갑오징어와 양파를 볶고 쌀과 육수를 조금씩 넣는다. 먹물을 섞고 해산물이 완전히 익고 쌀이 부드러워질 때까지 끓인다."
+    },
+    "308": {
+      "source": "HR:Soparnik",
+      "name": "소파르니크",
+      "ingredients": "밀가루, 물, 근대, 양파, 올리브유, 마늘",
+      "preparation": "반죽 두 장을 얇게 밀고 씻어 다진 근대와 양파를 채워 봉한다. 반죽과 속이 익도록 구운 뒤 마늘 기름을 바른다."
+    },
+    "309": {
+      "source": "HR:Fritule",
+      "name": "프리툴레",
+      "ingredients": "밀가루, 요구르트, 달걀, 설탕, 베이킹파우더, 건포도",
+      "preparation": "되직하게 반죽해 작은 숟가락 분량씩 노릇하고 속까지 익도록 튀겨 기름을 빼고 낸다."
+    },
+    "310": {
+      "source": "HR:Maneštra",
+      "name": "마네슈트라",
+      "ingredients": "익힌 콩, 옥수수, 감자, 당근, 양파",
+      "preparation": "썬 채소와 옥수수를 부드럽게 끓인 뒤 익힌 콩을 넣어 충분히 가열한다."
+    },
+    "311": {
+      "source": "GB:Shepherd's pie",
+      "name": "셰퍼드 파이",
+      "ingredients": "다진 양고기, 감자, 당근, 양파, 완두콩, 육수",
+      "preparation": "다진 양고기를 채소와 육수에 71°C까지 익히고 으깬 감자로 덮어 속까지 매우 뜨거워지도록 굽는다."
+    },
+    "312": {
+      "source": "GB:Yorkshire pudding",
+      "name": "요크셔 푸딩",
+      "ingredients": "밀가루, 우유, 달걀, 기름",
+      "preparation": "반죽을 섞어 기름칠하고 예열한 머핀 틀에 조심스럽게 부어 220°C에서 부풀어 완전히 굳을 때까지 굽는다."
+    },
+    "313": {
+      "source": "GB:Apple crumble",
+      "name": "애플 크럼블",
+      "ingredients": "사과, 밀가루, 버터, 설탕, 계피",
+      "preparation": "썬 사과를 용기에 담고 버터를 밀가루와 설탕에 비벼 만든 부스러기를 위에 뿌린다. 180°C에서 사과와 토핑이 익도록 굽는다."
+    },
+    "314": {
+      "source": "GB:Welsh rarebit",
+      "name": "웨일스 레어빗",
+      "ingredients": "빵, 체더 치즈, 우유, 밀가루, 머스터드",
+      "preparation": "우유와 밀가루로 걸쭉한 소스를 끓여 치즈와 머스터드를 섞고 토스트에 발라 보글보글 끓을 때까지 굽는다."
+    },
+    "315": {
+      "source": "IE:Irish stew",
+      "name": "아이리시 스튜",
+      "ingredients": "양고기, 감자, 당근, 양파, 육수",
+      "preparation": "양고기를 양파와 육수에 부드럽게 끓이고 감자와 당근을 넣어 완전히 익힌다."
+    },
+    "316": {
+      "source": "IE:Soda bread",
+      "name": "소다 브레드",
+      "ingredients": "밀가루, 버터밀크, 베이킹소다, 소금",
+      "preparation": "마른 재료와 버터밀크를 섞어 부드럽게 반죽하고 모양을 빚어 200°C에서 속까지 익도록 굽는다."
+    },
+    "317": {
+      "source": "IE:Boxty",
+      "name": "복스티",
+      "ingredients": "생감자, 으깬 감자, 밀가루, 우유, 버터",
+      "preparation": "간 생감자에 으깬 감자, 밀가루, 우유를 섞어 작은 전을 속까지 익도록 부친다."
+    },
+    "318": {
+      "source": "IE:Champ",
+      "name": "챔프",
+      "ingredients": "감자, 쪽파, 우유, 버터",
+      "preparation": "감자를 삶아 으깨고 다진 쪽파를 우유에 데워 버터와 함께 으깬 감자에 섞는다."
+    },
+    "319": {
+      "source": "NL:Erwtensoep",
+      "name": "에르텐수프",
+      "ingredients": "쪼갠 완두콩, 리크, 당근, 셀러리 뿌리, 익힌 훈제 소시지",
+      "preparation": "씻은 완두콩과 썬 채소를 걸쭉하고 부드럽게 끓이고 소시지를 넣어 충분히 가열한다."
+    },
+    "320": {
+      "source": "NL:Poffertjes",
+      "name": "포퍼처스",
+      "ingredients": "메밀가루, 밀가루, 효모, 우유, 버터",
+      "preparation": "발효 반죽을 부풀려 포퍼처스 팬에서 작은 팬케이크를 속까지 익힌 뒤 버터와 낸다."
+    },
+    "321": {
+      "source": "NL:Hutspot",
+      "name": "휫스폿",
+      "ingredients": "감자, 당근, 양파, 버터",
+      "preparation": "감자, 당근, 양파를 부드럽게 삶아 물기를 빼고 버터와 으깬다."
+    },
+    "322": {
+      "source": "NL:Appeltaart",
+      "name": "아펠타르트",
+      "ingredients": "밀가루, 버터, 설탕, 달걀, 사과, 계피",
+      "preparation": "반죽을 만들어 틀에 깔고 썬 사과와 계피를 채운 뒤 반죽 띠로 덮어 180°C에서 익을 때까지 굽는다."
+    },
+    "323": {
+      "source": "SE:Köttbullar",
+      "name": "셰트불라르",
+      "ingredients": "다진 소고기와 돼지고기, 빵가루, 우유, 양파, 달걀",
+      "preparation": "고기와 불린 빵가루, 양파, 달걀을 섞고 공 모양으로 빚어 중심 온도 71°C까지 부친다."
+    },
+    "324": {
+      "source": "SE:Raggmunk",
+      "name": "라그뭉크",
+      "ingredients": "감자, 밀가루, 우유, 달걀, 버터",
+      "preparation": "간 감자와 반죽을 섞고 감자와 반죽이 모두 익도록 얇은 전을 양면 부친다."
+    },
+    "325": {
+      "source": "SE:Kanelbullar",
+      "name": "카넬불라르",
+      "ingredients": "밀가루, 효모, 우유, 버터, 설탕, 계피",
+      "preparation": "발효 반죽을 만들어 부풀리고 밀어 편 반죽에 버터, 설탕, 계피를 바른다. 말아 자르고 200°C에서 익을 때까지 굽는다."
+    },
+    "326": {
+      "source": "SE:Pytt i panna",
+      "name": "퓌트 이 판나",
+      "ingredients": "익힌 감자, 익힌 소고기, 양파, 달걀",
+      "preparation": "익힌 감자와 소고기를 깍둑썰어 양파와 속까지 뜨겁게 볶고 완전히 익힌 달걀과 낸다."
+    },
+    "327": {
+      "source": "FI:Karjalanpiirakka",
+      "name": "카리알란피라카",
+      "ingredients": "호밀가루, 물, 쌀, 우유, 버터",
+      "preparation": "쌀을 우유에 익히고 호밀 반죽을 얇은 타원형으로 밀어 채운 뒤 가장자리를 주름 잡는다. 반죽이 익도록 구워 버터를 바른다."
+    },
+    "328": {
+      "source": "FI:Pannukakku",
+      "name": "판누카쿠",
+      "ingredients": "우유, 달걀, 밀가루, 설탕, 버터",
+      "preparation": "반죽을 섞어 버터칠한 오븐 용기에 붓고 200°C에서 완전히 굳고 노릇해질 때까지 굽는다."
+    },
+    "329": {
+      "source": "FI:Mustikkapiirakka",
+      "name": "무스티카피라카",
+      "ingredients": "밀가루, 버터, 블루베리, 사워크림, 달걀, 설탕",
+      "preparation": "틀에 반죽을 깔고 블루베리와 달걀을 섞은 사워크림을 넣어 180°C에서 속이 굳고 최소 71°C에 이를 때까지 굽는다."
+    },
+    "330": {
+      "source": "FI:Kaalilaatikko",
+      "name": "칼리라티코",
+      "ingredients": "양배추, 다진 소고기, 익힌 밥, 양파, 육수",
+      "preparation": "다진 소고기를 71°C까지 익히고 양배추와 양파를 부드럽게 익힌다. 밥과 육수에 섞어 속까지 뜨거워지도록 굽는다."
+    },
+    "331": {
+      "source": "NO:Fårikål",
+      "name": "포리콜",
+      "ingredients": "양고기, 양배추, 통후추, 물",
+      "preparation": "양고기와 양배추를 후추와 겹겹이 담아 물을 부은 뒤 덮어서 고기가 안전하고 부드럽게 익을 때까지 끓인다."
+    },
+    "332": {
+      "source": "NO:Fiskekaker",
+      "name": "피스케카케르",
+      "ingredients": "흰살생선, 우유, 감자 전분, 소금",
+      "preparation": "차갑게 보관한 뼈 없는 생선을 우유, 전분과 갈아 패티로 빚고 중심 온도 63°C까지 부친다."
+    },
+    "333": {
+      "source": "NO:Lefse",
+      "name": "레프세",
+      "ingredients": "익힌 감자, 밀가루, 버터, 크림",
+      "preparation": "식힌 감자에 버터, 크림, 밀가루를 넣어 으깨고 얇게 밀어 뜨거운 팬에서 익힌다."
+    },
+    "334": {
+      "source": "NO:Lapskaus",
+      "name": "랍스카우스",
+      "ingredients": "소고기, 감자, 당근, 루타바가, 양파, 육수",
+      "preparation": "깍둑썬 소고기를 육수에 부드럽게 끓이고 깍둑썬 채소를 넣어 모두 익을 때까지 끓인다."
+    },
+    "335": {
+      "source": "AZ:Qutab with greens",
+      "name": "잎채소 쿠탑",
+      "ingredients": "밀가루, 물, 시금치, 딜, 고수, 버터",
+      "preparation": "반죽을 얇고 둥글게 밀어 씻어 다진 잎채소를 채우고 접은 뒤 양면 완전히 익도록 팬에 굽는다."
+    },
+    "336": {
+      "source": "AZ:Kükü",
+      "name": "퀴퀴",
+      "ingredients": "달걀, 파슬리, 고수, 딜, 쪽파",
+      "preparation": "푼 달걀에 씻어 다진 잎채소를 섞어 뚜껑을 덮고 약불에서 완전히 굳도록 익힌다."
+    },
+    "337": {
+      "source": "AZ:Piti-inspired lamb stew",
+      "name": "피티식 양고기 스튜",
+      "ingredients": "양고기, 익힌 병아리콩, 감자, 양파, 사프란",
+      "preparation": "양고기와 양파를 고기가 부드러워질 때까지 끓이고 감자와 익힌 병아리콩을 넣어 완전히 익힌 뒤 사프란으로 간한다."
+    },
+    "338": {
+      "source": "AZ:Şəkərbura",
+      "name": "셰케르부라",
+      "ingredients": "밀가루, 버터, 우유, 달걀, 헤이즐넛, 설탕",
+      "preparation": "부드러운 반죽을 만들어 작은 원형에 간 헤이즐넛과 설탕을 채워 봉하고 반죽이 익을 때까지 굽는다."
+    },
+    "339": {
+      "source": "UZ:Manti",
+      "name": "만티",
+      "ingredients": "밀가루, 물, 다진 양고기, 양파, 소금",
+      "preparation": "반죽을 얇은 사각형으로 밀고 양념한 고기와 양파를 채워 봉한 뒤 속 온도 71°C까지 찐다."
+    },
+    "340": {
+      "source": "UZ:Samsa with pumpkin",
+      "name": "호박 삼사",
+      "ingredients": "페이스트리 반죽, 호박, 양파, 쿠민, 기름",
+      "preparation": "둥근 반죽에 깍둑썬 호박, 양파, 쿠민을 채워 삼각형으로 봉하고 200°C에서 반죽과 호박이 익도록 굽는다."
+    },
+    "341": {
+      "source": "UZ:Shurpa",
+      "name": "슈르파",
+      "ingredients": "양고기, 감자, 당근, 양파, 토마토",
+      "preparation": "양고기를 부드럽게 끓이고 크게 썬 채소를 넣어 고기와 채소가 모두 익을 때까지 끓인다."
+    },
+    "342": {
+      "source": "UZ:Achichuk",
+      "name": "아치추크",
+      "ingredients": "토마토, 양파, 고추, 소금",
+      "preparation": "토마토와 고추를 씻고 토마토와 껍질 벗긴 양파를 얇게 썰어 내기 직전에 섞어 간한다."
+    },
+    "343": {
+      "source": "IL:Shakshuka",
+      "name": "샥슈카",
+      "ingredients": "달걀, 토마토, 피망, 양파, 쿠민",
+      "preparation": "채소와 쿠민을 걸쭉한 소스로 끓이고 달걀을 깨 넣어 덮은 뒤 흰자와 노른자가 굳을 때까지 익힌다."
+    },
+    "344": {
+      "source": "IL:Sabich",
+      "name": "사비흐",
+      "ingredients": "피타, 가지, 완숙 달걀, 오이, 타히니",
+      "preparation": "가지를 부드럽게 굽거나 튀겨 피타에 가지, 익힌 달걀, 씻은 오이, 타히니를 채운다."
+    },
+    "345": {
+      "source": "IL:Ptitim",
+      "name": "프티팀",
+      "ingredients": "이스라엘식 쿠스쿠스, 양파, 올리브유, 육수",
+      "preparation": "양파와 프티팀을 잠깐 볶고 육수를 넣어 포장 지침대로 부드러워질 때까지 끓인다."
+    },
+    "346": {
+      "source": "IL:Challah",
+      "name": "할라",
+      "ingredients": "밀가루, 효모, 물, 달걀, 기름, 설탕",
+      "preparation": "달걀과 기름을 넣은 발효 반죽을 치대어 부풀리고 땋은 뒤 달걀물을 발라 180°C에서 속까지 익도록 굽는다."
+    },
+    "347": {
+      "source": "MA:Harira",
+      "name": "하리라",
+      "ingredients": "토마토, 렌틸콩, 익힌 병아리콩, 양파, 셀러리, 고수",
+      "preparation": "토마토, 채소, 렌틸콩을 부드럽게 끓이고 익힌 병아리콩과 씻은 고수를 넣어 충분히 가열한다."
+    },
+    "348": {
+      "source": "MA:Chicken tagine with olives",
+      "name": "올리브 치킨 타진",
+      "ingredients": "닭고기, 양파, 올리브, 절인 레몬, 생강, 강황",
+      "preparation": "닭고기를 양파, 향신료, 약간의 물에 74°C까지 끓이고 올리브와 시판 절인 레몬을 넣어 충분히 가열한다."
+    },
+    "349": {
+      "source": "MA:Couscous with vegetables",
+      "name": "채소 쿠스쿠스",
+      "ingredients": "쿠스쿠스, 당근, 주키니, 호박, 익힌 병아리콩, 육수",
+      "preparation": "채소를 양념한 육수에 끓여 익힌 병아리콩을 넣는다. 쿠스쿠스를 지침대로 준비해 함께 낸다."
+    },
+    "350": {
+      "source": "MA:Baghrir",
+      "name": "바그리르",
+      "ingredients": "고운 세몰리나, 밀가루, 효모, 물, 베이킹파우더",
+      "preparation": "반죽을 갈아 발효시키고 소량씩 팬에 부어 표면과 가운데가 완전히 굳을 때까지 한쪽 면을 익힌다."
+    },
+    "351": {
+      "source": "TN:Ojja",
+      "name": "오자",
+      "ingredients": "달걀, 토마토, 피망, 마늘, 하리사",
+      "preparation": "토마토, 피망, 마늘, 하리사를 걸쭉하게 끓여 달걀을 넣고 완전히 굳도록 익힌다."
+    },
+    "352": {
+      "source": "TN:Salade méchouia",
+      "name": "살라드 메슈이아",
+      "ingredients": "피망, 토마토, 양파, 마늘, 올리브유, 캐러웨이",
+      "preparation": "채소를 부드럽게 굽고 피망 껍질을 벗겨 다진 뒤 기름, 마늘, 캐러웨이로 간하여 신속히 냉장한다."
+    },
+    "353": {
+      "source": "TN:Brik with potato and egg",
+      "name": "감자와 달걀 브릭",
+      "ingredients": "얇은 페이스트리 반죽, 익힌 감자, 달걀, 파슬리, 기름",
+      "preparation": "반죽에 으깬 감자, 파슬리, 달걀을 채워 접고 반죽이 바삭하고 달걀이 완전히 익도록 약하게 튀긴다."
+    },
+    "354": {
+      "source": "TN:Makroudh",
+      "name": "마크루드",
+      "ingredients": "세몰리나, 버터, 대추야자 페이스트, 계피, 시럽",
+      "preparation": "세몰리나 반죽을 만들어 계피와 대추야자 페이스트를 감싸 마름모로 잘라 익을 때까지 굽고 시럽에 담근다."
+    },
+    "355": {
+      "source": "ET:Atkilt wat",
+      "name": "아트킬트 와트",
+      "ingredients": "양배추, 당근, 감자, 강황",
+      "preparation": "썬 채소를 강황과 약간의 물에 부드러워질 때까지 끓인다."
+    },
+    "356": {
+      "source": "ET:Kik alicha",
+      "name": "키크 알리차",
+      "ingredients": "쪼갠 완두콩, 양파, 강황, 마늘",
+      "preparation": "완두콩을 부드럽게 익힌 양파, 마늘, 강황과 완전히 부드러워질 때까지 끓인다."
+    },
+    "357": {
+      "source": "ET:Gomen",
+      "name": "고멘",
+      "ingredients": "콜라드 그린, 양파, 마늘, 생강",
+      "preparation": "잎채소를 씻어 다진 뒤 양파, 마늘, 생강과 부드러워질 때까지 볶는다."
+    },
+    "358": {
+      "source": "ET:Doro wat",
+      "name": "도로 와트",
+      "ingredients": "닭고기, 양파, 베르베레, 익힌 달걀",
+      "preparation": "양파를 부드럽게 익히고 향신료와 닭고기를 넣어 중심 온도 74°C까지 끓인 뒤 삶은 달걀을 넣는다."
+    },
+    "359": {
+      "source": "NG:Moi moi",
+      "name": "모이 모이",
+      "ingredients": "껍질 벗긴 동부콩, 피망, 양파, 기름",
+      "preparation": "콩을 냉장 상태에서 불려 채소와 물에 갈고 작은 내열 컵에 담아 완전히 익도록 찐다."
+    },
+    "360": {
+      "source": "NG:Akara",
+      "name": "아카라",
+      "ingredients": "껍질 벗긴 동부콩, 양파, 피망, 기름",
+      "preparation": "냉장 상태에서 불린 콩을 양파와 피망에 갈아 작은 튀김으로 빚고 속까지 익도록 튀긴다."
+    },
+    "361": {
+      "source": "NG:Egusi soup",
+      "name": "에구시 수프",
+      "ingredients": "식용 에구시 씨, 시금치, 양파, 소고기, 육수",
+      "preparation": "소고기를 부드럽게 끓이고 간 씨앗과 씻은 시금치를 넣어 충분히 익힌다."
+    },
+    "362": {
+      "source": "NG:Nigerian fried rice",
+      "name": "나이지리아식 볶음밥",
+      "ingredients": "쌀, 당근, 완두콩, 피망, 카레 가루",
+      "preparation": "밥을 짓고 채소를 카레 가루에 볶아 뜨거운 밥과 섞어 충분히 가열한다."
+    },
+    "363": {
+      "source": "TH:Pad see ew",
+      "name": "팟시유",
+      "ingredients": "쌀국수, 달걀, 카이란, 간장",
+      "preparation": "카이란과 달걀을 익도록 볶고 준비한 국수와 간장을 넣어 충분히 가열한다."
+    },
+    "364": {
+      "source": "TH:Tom kha gai",
+      "name": "똠카가이",
+      "ingredients": "닭고기, 코코넛 밀크, 갈랑갈, 레몬그라스, 라임",
+      "preparation": "코코넛 밀크에 향신 재료와 닭고기를 넣어 고기 중심 온도 74°C까지 끓이고 라임을 넣는다."
+    },
+    "365": {
+      "source": "TH:Khao pad",
+      "name": "카오팟",
+      "ingredients": "익힌 밥, 달걀, 양파, 피시소스, 쪽파",
+      "preparation": "달걀과 양파를 익히고 갓 지었거나 안전하게 냉장한 밥과 소스를 넣어 매우 뜨거워질 때까지 볶는다."
+    },
+    "366": {
+      "source": "TH:Pad krapow gai",
+      "name": "팟끄라파오가이",
+      "ingredients": "다진 닭고기, 홀리 바질, 마늘, 고추, 간장",
+      "preparation": "마늘, 고추를 닭고기와 중심 온도 74°C까지 볶고 소스와 씻은 바질을 넣는다."
+    },
+    "367": {
+      "source": "VN:Canh chua",
+      "name": "깐쭈어",
+      "ingredients": "생선, 파인애플, 토마토, 타마린드, 허브",
+      "preparation": "파인애플, 토마토, 타마린드를 육수에 끓이고 생선을 넣어 중심 온도 63°C까지 익힌다."
+    },
+    "368": {
+      "source": "VN:Cơm tấm-style pork rice",
+      "name": "껌떰식 돼지고기 덮밥",
+      "ingredients": "쇄미, 돼지고기 찹, 피시소스, 오이",
+      "preparation": "밥을 짓고 돼지고기를 최소 63°C까지 구워 3분간 둔 후 씻은 오이와 소스를 곁들인다."
+    },
+    "369": {
+      "source": "VN:Bánh xèo",
+      "name": "반쎄오",
+      "ingredients": "쌀가루, 강황, 코코넛 밀크, 익힌 새우, 숙주",
+      "preparation": "묽은 반죽을 만들어 익힌 새우와 숙주를 넣고 반죽 및 숙주가 완전히 익도록 부친다."
+    },
+    "370": {
+      "source": "VN:Cháo gà",
+      "name": "짜오가",
+      "ingredients": "쌀, 닭고기, 생강, 육수",
+      "preparation": "쌀과 닭고기를 생강과 끓여 쌀이 부드럽고 닭고기가 74°C에 이르면 고기를 찢는다."
+    },
+    "371": {
+      "source": "ID:Nasi goreng",
+      "name": "나시고렝",
+      "ingredients": "익힌 밥, 달걀, 마늘, 샬롯, 단 간장",
+      "preparation": "달걀을 익히고 향신 채소를 볶은 뒤 갓 지었거나 안전하게 냉장한 밥과 소스를 넣어 매우 뜨거워질 때까지 가열한다."
+    },
+    "372": {
+      "source": "ID:Sayur lodeh",
+      "name": "사유르 로데",
+      "ingredients": "가지, 양배추, 그린빈, 코코넛 밀크, 향신료",
+      "preparation": "썬 채소를 코코넛 밀크와 향신료에 모든 채소가 완전히 익을 때까지 끓인다."
+    },
+    "373": {
+      "source": "ID:Tempeh kecap",
+      "name": "템페 케찹",
+      "ingredients": "템페, 단 간장, 마늘, 샬롯, 기름",
+      "preparation": "시판 템페를 썰어 완전히 익도록 튀긴 뒤 부드럽게 익힌 향신 채소와 소스를 넣는다."
+    },
+    "374": {
+      "source": "ID:Soto ayam",
+      "name": "소토 아얌",
+      "ingredients": "닭고기, 강황, 생강, 국수, 육수",
+      "preparation": "닭고기와 향신료를 육수에 닭고기 중심 온도 74°C까지 끓이고 고기를 찢어 익힌 국수와 낸다."
+    },
+    "375": {
+      "source": "PH:Sinigang",
+      "name": "시니강",
+      "ingredients": "돼지고기, 타마린드, 토마토, 무, 잎채소",
+      "preparation": "돼지고기를 부드럽게 끓이고 채소와 타마린드를 넣어 완전히 익힌다."
+    },
+    "376": {
+      "source": "PH:Pancit bihon",
+      "name": "판싯 비혼",
+      "ingredients": "쌀국수, 닭고기, 양배추, 당근, 간장",
+      "preparation": "닭고기를 74°C까지 익히고 채소를 볶은 뒤 준비한 면과 소스를 넣어 충분히 가열한다."
+    },
+    "377": {
+      "source": "PH:Tortang talong",
+      "name": "토르탕 탈롱",
+      "ingredients": "가지, 달걀, 기름",
+      "preparation": "가지를 부드럽게 구워 껍질을 벗기고 납작하게 눌러 푼 달걀에 담갔다가 달걀이 완전히 굳도록 부친다."
+    },
+    "378": {
+      "source": "PH:Champorado",
+      "name": "참포라도",
+      "ingredients": "찹쌀, 코코아, 설탕, 우유",
+      "preparation": "쌀을 물에 부드럽게 끓이고 코코아와 설탕을 섞어 우유와 낸다."
+    },
+    "379": {
+      "source": "PK:Aloo keema",
+      "name": "알루 키마",
+      "ingredients": "다진 소고기, 감자, 양파, 토마토, 쿠민",
+      "preparation": "다진 고기를 71°C까지 익히고 감자, 토마토, 향신료를 넣어 감자가 부드러워질 때까지 끓인다."
+    },
+    "380": {
+      "source": "PK:Chicken karahi",
+      "name": "치킨 카라히",
+      "ingredients": "닭고기, 토마토, 생강, 마늘, 고추",
+      "preparation": "닭고기를 향신 채소와 토마토에 넣어 소스가 걸쭉하고 고기가 74°C에 이를 때까지 익힌다."
+    },
+    "381": {
+      "source": "PK:Chana chaat",
+      "name": "차나 차트",
+      "ingredients": "익힌 병아리콩, 감자, 양파, 토마토, 레몬",
+      "preparation": "감자를 삶아 신속히 식히고 익힌 병아리콩과 씻은 채소를 섞어 레몬으로 간한다."
+    },
+    "382": {
+      "source": "PK:Kheer",
+      "name": "키르",
+      "ingredients": "쌀, 우유, 카다몸, 설탕",
+      "preparation": "쌀을 우유에 부드럽고 크리미해질 때까지 끓이고 설탕과 카다몸을 넣는다. 보관 시 즉시 냉장한다."
+    },
+    "383": {
+      "source": "AR:Locro",
+      "name": "로크로",
+      "ingredients": "호미니 옥수수, 익힌 콩, 호박, 소고기, 양파",
+      "preparation": "준비한 호미니와 소고기를 부드럽게 끓이고 콩과 호박을 넣어 걸쭉하게 익힌다."
+    },
+    "384": {
+      "source": "AR:Empanadas de carne",
+      "name": "고기 엠파나다",
+      "ingredients": "페이스트리 반죽, 다진 소고기, 양파, 파프리카 가루",
+      "preparation": "다진 고기를 양파와 함께 71°C까지 익힌다. 둥근 반죽에 채워 봉한 뒤 반죽이 완전히 익도록 굽는다."
+    },
+    "385": {
+      "source": "AR:Provoleta",
+      "name": "프로볼레타",
+      "ingredients": "프로볼로네 치즈, 오레가노, 기름",
+      "preparation": "두꺼운 치즈 조각을 작은 내열 팬에 담아 보글보글 끓을 때까지 굽고 오레가노를 뿌린다."
+    },
+    "386": {
+      "source": "AR:Alfajores de maicena",
+      "name": "옥수수 전분 알파호레스",
+      "ingredients": "옥수수 전분, 밀가루, 버터, 달걀노른자, 둘세 데 레체",
+      "preparation": "쿠키 반죽을 만들어 원형으로 자르고 익을 때까지 구운 뒤 식혀 둘세 데 레체를 사이에 바른다."
+    },
+    "387": {
+      "source": "PE:Lomo saltado",
+      "name": "로모 살타도",
+      "ingredients": "소고기 채, 양파, 토마토, 간장, 감자",
+      "preparation": "소고기와 채소를 안전하게 익도록 볶고 간장으로 간해 익힌 감자채를 곁들인다."
+    },
+    "388": {
+      "source": "PE:Ají de gallina",
+      "name": "아히 데 가이나",
+      "ingredients": "닭고기, 빵, 우유, 노란 고추, 호두",
+      "preparation": "닭고기를 74°C까지 익혀 찢고 빵, 우유, 고추, 호두를 간 소스에 끓인다."
+    },
+    "389": {
+      "source": "PE:Arroz chaufa",
+      "name": "아로스 차우파",
+      "ingredients": "익힌 밥, 달걀, 쪽파, 간장, 익힌 닭고기",
+      "preparation": "달걀을 익히고 갓 지었거나 안전하게 냉장한 밥과 닭고기를 넣어 소스와 매우 뜨거워질 때까지 볶는다."
+    },
+    "390": {
+      "source": "PE:Chupe de camarones",
+      "name": "추페 데 카마로네스",
+      "ingredients": "새우, 감자, 옥수수, 우유, 양파, 육수",
+      "preparation": "채소를 부드럽게 끓이고 우유와 새우를 넣어 새우가 불투명해지고 완전히 익도록 끓인다."
+    },
+    "391": {
+      "source": "CO:Ajiaco",
+      "name": "아히아코",
+      "ingredients": "닭고기, 감자, 옥수수, 과스카스 허브, 육수",
+      "preparation": "닭고기와 채소를 허브에 끓여 감자가 부드러워지고 닭고기가 74°C에 이르게 한다."
+    },
+    "392": {
+      "source": "CO:Patacones",
+      "name": "파타코네스",
+      "ingredients": "녹색 플랜틴, 기름, 소금",
+      "preparation": "껍질 벗긴 플랜틴 조각을 부드럽게 튀겨 납작하게 누르고 바삭하고 완전히 익도록 다시 튀긴다."
+    },
+    "393": {
+      "source": "CO:Changua",
+      "name": "창구아",
+      "ingredients": "우유, 물, 달걀, 쪽파, 고수",
+      "preparation": "우유와 물을 쪽파와 끓이고 달걀을 넣어 흰자와 노른자가 굳도록 익힌 뒤 고수를 넣는다."
+    },
+    "394": {
+      "source": "CO:Arroz con coco",
+      "name": "아로스 콘 코코",
+      "ingredients": "쌀, 코코넛 밀크, 물, 소금",
+      "preparation": "코코넛 밀크를 약불에서 졸이고 쌀, 물, 소금을 넣어 부드럽게 익힌다."
+    },
+    "395": {
+      "source": "DK:Frikadeller",
+      "name": "프리카델러",
+      "ingredients": "다진 돼지고기, 양파, 달걀, 밀가루",
+      "preparation": "재료를 섞어 패티를 빚고 중심 온도 71°C까지 부친다."
+    },
+    "396": {
+      "source": "DK:Rødgrød",
+      "name": "뢰드그뢰드",
+      "ingredients": "붉은 베리류, 설탕, 감자 전분",
+      "preparation": "베리를 설탕과 끓이고 희석한 전분을 섞어 걸쭉해질 때까지 가열한다."
+    },
+    "397": {
+      "source": "DK:Æbleskiver",
+      "name": "에블레스키버",
+      "ingredients": "밀가루, 달걀, 버터밀크, 베이킹파우더",
+      "preparation": "반죽을 섞고 둥근 팬케이크 팬에서 뒤집어 가며 완전히 익힌다."
+    },
+    "398": {
+      "source": "DK:Brændende kærlighed",
+      "name": "브레넨데 케를리헤드",
+      "ingredients": "감자, 우유, 버터, 베이컨, 양파",
+      "preparation": "삶은 감자를 우유와 버터에 으깨 완전히 익힌 베이컨과 양파를 올린다."
+    },
+    "399": {
+      "source": "BE:Waterzooi",
+      "name": "바테르조이",
+      "ingredients": "닭고기, 리크, 당근, 크림, 육수",
+      "preparation": "닭고기와 채소를 육수에 닭고기가 74°C에 이를 때까지 끓이고 크림을 넣는다."
     }
   }
 };
