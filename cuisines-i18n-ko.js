@@ -3611,6 +3611,606 @@ window.SUNLIGHT_CUISINES_KO={
       "name": "투르티에르",
       "ingredients": "파이 반죽, 다진 돼지고기, 양파, 감자, 향신료",
       "preparation": "다진 돼지고기를 양파와 감자에 71°C까지 익혀 반죽으로 감싸고 완전히 익도록 굽는다."
+    },
+    "600": {
+      "source": "CA:Butter tarts",
+      "name": "버터 타르트",
+      "ingredients": "페이스트리 반죽, 버터, 황설탕, 달걀",
+      "preparation": "반죽 컵에 버터, 설탕, 달걀 혼합물을 채워 속 온도가 71°C가 될 때까지 굽는다."
+    },
+    "601": {
+      "source": "CA:Split pea soup",
+      "name": "쪼갠 완두콩 수프",
+      "ingredients": "쪼갠 완두콩, 당근, 양파, 익힌 햄",
+      "preparation": "완두콩과 채소를 부드럽게 끓이고 햄을 넣어 충분히 가열한다."
+    },
+    "602": {
+      "source": "CA:Maple baked beans",
+      "name": "메이플 베이크드 빈스",
+      "ingredients": "익힌 흰강낭콩, 메이플 시럽, 양파, 머스터드",
+      "preparation": "익힌 콩에 양파, 시럽, 머스터드를 섞고 덮어서 보글보글 끓을 때까지 굽는다."
+    },
+    "603": {
+      "source": "CU:Ropa vieja",
+      "name": "로파 비에하",
+      "ingredients": "소고기, 토마토, 피망, 양파, 쿠민",
+      "preparation": "소고기를 부드럽게 끓여 찢고 토마토, 피망, 양파와 함께 끓인다."
+    },
+    "604": {
+      "source": "CU:Picadillo",
+      "name": "피카디요",
+      "ingredients": "다진 소고기, 토마토, 양파, 올리브, 건포도",
+      "preparation": "다진 고기를 71°C까지 익히고 토마토, 양파, 올리브, 건포도를 넣어 끓인다."
+    },
+    "605": {
+      "source": "CU:Tostones",
+      "name": "토스토네스",
+      "ingredients": "녹색 플랜틴, 기름, 소금",
+      "preparation": "껍질 벗긴 플랜틴 조각을 부드럽게 튀기고 납작하게 눌러 바삭해질 때까지 다시 튀긴다."
+    },
+    "606": {
+      "source": "CU:Flan cubano",
+      "name": "쿠바식 플란",
+      "ingredients": "달걀, 연유, 우유, 설탕",
+      "preparation": "틀의 캐러멜 위에 달걀과 우유 혼합물을 붓고 중탕으로 중심 온도 71°C까지 구워 신속히 냉장한다."
+    },
+    "607": {
+      "source": "JM:Jerk chicken",
+      "name": "저크 치킨",
+      "ingredients": "닭고기, 올스파이스, 타임, 고추, 쪽파",
+      "preparation": "닭고기를 향신료에 냉장 상태로 재워 중심 온도 74°C까지 오븐이나 그릴에서 굽는다."
+    },
+    "608": {
+      "source": "JM:Jamaican beef patty",
+      "name": "자메이카식 소고기 패티",
+      "ingredients": "페이스트리 반죽, 다진 소고기, 양파, 카레 향신료",
+      "preparation": "다진 고기를 향신료와 71°C까지 익히고 둥근 반죽에 채워 익도록 굽는다."
+    },
+    "609": {
+      "source": "JM:Festival",
+      "name": "페스티벌",
+      "ingredients": "밀가루, 옥수수 가루, 설탕, 베이킹파우더, 물",
+      "preparation": "반죽을 섞어 작은 길쭉한 모양으로 빚고 속까지 익도록 튀긴다."
+    },
+    "610": {
+      "source": "JM:Callaloo-style greens",
+      "name": "칼랄루식 잎채소",
+      "ingredients": "시금치, 토마토, 양파, 타임",
+      "preparation": "씻은 시금치를 양파, 토마토, 타임과 부드럽게 볶는다. 시금치를 사용한 응용 요리다."
+    },
+    "611": {
+      "source": "DO:Sancocho dominicano",
+      "name": "도미니카식 산코초",
+      "ingredients": "닭고기, 소고기, 호박, 플랜틴, 감자",
+      "preparation": "소고기를 부드럽게 끓이고 닭고기와 채소를 넣어 닭고기가 74°C에 이르고 채소가 부드러워질 때까지 익힌다."
+    },
+    "612": {
+      "source": "DO:Habichuelas guisadas",
+      "name": "아비추엘라스 기사다스",
+      "ingredients": "익힌 콩, 토마토, 양파, 마늘, 오레가노",
+      "preparation": "익힌 콩을 볶은 향신 채소와 토마토에 걸쭉하게 끓인다."
+    },
+    "613": {
+      "source": "DO:Pollo guisado",
+      "name": "포요 기사도",
+      "ingredients": "닭고기, 토마토, 피망, 양파, 오레가노",
+      "preparation": "닭고기를 노릇하게 볶고 채소를 넣어 고기가 74°C에 이를 때까지 끓인다."
+    },
+    "614": {
+      "source": "DO:Habichuelas con dulce",
+      "name": "아비추엘라스 콘 둘세",
+      "ingredients": "익힌 붉은콩, 우유, 코코넛 밀크, 설탕, 계피",
+      "preparation": "익힌 콩을 우유와 갈고 코코넛 밀크, 설탕, 계피와 크리미해질 때까지 끓인다."
+    },
+    "615": {
+      "source": "CR:Olla de carne",
+      "name": "오야 데 카르네",
+      "ingredients": "소고기, 옥수수, 감자, 당근, 호박",
+      "preparation": "소고기를 부드럽게 끓인 뒤 채소를 넣어 부드러워질 때까지 익힌다."
+    },
+    "616": {
+      "source": "CR:Chorreadas",
+      "name": "초레아다스",
+      "ingredients": "신선한 옥수수, 밀가루, 우유, 기름",
+      "preparation": "옥수수를 밀가루와 우유에 갈아 작은 팬케이크로 익도록 부친다."
+    },
+    "617": {
+      "source": "CR:Picadillo de chayote",
+      "name": "차요테 피카디요",
+      "ingredients": "차요테, 양파, 다진 소고기, 마늘",
+      "preparation": "소고기를 71°C까지 익히고 껍질 벗겨 깍둑썬 차요테와 양파를 넣어 부드럽게 끓인다."
+    },
+    "618": {
+      "source": "CR:Arroz con pollo",
+      "name": "아로스 콘 포요",
+      "ingredients": "쌀, 닭고기, 당근, 피망, 완두콩",
+      "preparation": "닭고기를 74°C까지 익혀 찢고 육수에 익힌 쌀과 채소를 섞는다."
+    },
+    "619": {
+      "source": "CL:Pastel de choclo",
+      "name": "파스텔 데 초클로",
+      "ingredients": "옥수수, 우유, 다진 소고기, 양파",
+      "preparation": "소고기와 양파를 71°C까지 익히고 익힌 옥수수 퓌레로 덮어 뜨겁고 노릇해질 때까지 굽는다."
+    },
+    "620": {
+      "source": "CL:Cazuela de ave",
+      "name": "카수엘라 데 아베",
+      "ingredients": "닭고기, 감자, 호박, 옥수수, 쌀",
+      "preparation": "닭고기와 채소 및 쌀을 부드럽고 닭고기가 74°C에 이를 때까지 끓인다."
+    },
+    "621": {
+      "source": "CL:Sopaipillas",
+      "name": "소파이피야스",
+      "ingredients": "밀가루, 익힌 호박, 버터, 기름",
+      "preparation": "호박과 밀가루로 반죽을 치대어 둥글게 자르고 완전히 익도록 튀긴다."
+    },
+    "622": {
+      "source": "CL:Leche asada",
+      "name": "레체 아사다",
+      "ingredients": "우유, 달걀, 설탕, 바닐라",
+      "preparation": "재료를 휘저어 섞고 용기에 담아 중심 온도 71°C까지 구워 신속히 식힌다."
+    },
+    "623": {
+      "source": "EC:Locro de papa",
+      "name": "로크로 데 파파",
+      "ingredients": "감자, 우유, 양파, 치즈, 아치오테",
+      "preparation": "감자를 양파와 아치오테에 끓이고 일부를 으깬 뒤 우유와 치즈를 넣어 충분히 가열한다."
+    },
+    "624": {
+      "source": "EC:Encebollado",
+      "name": "엔세보야도",
+      "ingredients": "참치, 시판 껍질 벗긴 식용 카사바, 토마토, 양파, 라임",
+      "preparation": "가공된 식용 카사바를 지침대로 준비하고 참치를 토마토 육수에 63°C까지 끓인다. 카사바와 라임 양파 토핑을 넣는다."
+    },
+    "625": {
+      "source": "EC:Bolón de verde",
+      "name": "볼론 데 베르데",
+      "ingredients": "녹색 플랜틴, 치즈, 기름",
+      "preparation": "껍질 벗긴 플랜틴을 부드럽게 익혀 치즈와 으깨고 공 모양으로 빚어 속까지 뜨겁게 튀긴다."
+    },
+    "626": {
+      "source": "EC:Arroz con menestra",
+      "name": "아로스 콘 메네스트라",
+      "ingredients": "쌀, 렌틸콩, 토마토, 양파, 쿠민",
+      "preparation": "렌틸콩과 채소를 부드럽게 끓여 밥과 낸다."
+    },
+    "627": {
+      "source": "BO:Silpancho",
+      "name": "실판초",
+      "ingredients": "소고기 커틀릿, 빵가루, 쌀, 감자, 달걀",
+      "preparation": "통고기 커틀릿에 빵가루를 입혀 63°C까지 튀기고 3분간 둔다. 밥, 익힌 감자, 완전히 익힌 달걀과 낸다."
+    },
+    "628": {
+      "source": "BO:Salteñas-inspired pastry",
+      "name": "살테냐스식 페이스트리",
+      "ingredients": "페이스트리 반죽, 다진 소고기, 감자, 완두콩, 양파",
+      "preparation": "고기 소를 채소와 71°C까지 익혀 즉시 식힌 뒤 반죽에 채워 익을 때까지 굽는다."
+    },
+    "629": {
+      "source": "BO:Majadito",
+      "name": "마하디토",
+      "ingredients": "쌀, 익힌 소고기, 양파, 토마토, 달걀",
+      "preparation": "쌀을 토마토와 양파에 익히고 찢은 익힌 소고기를 넣어 충분히 가열한 뒤 익힌 달걀과 낸다."
+    },
+    "630": {
+      "source": "BO:Humintas al horno",
+      "name": "우민타스 알 오르노",
+      "ingredients": "신선한 옥수수, 치즈, 버터, 아니스",
+      "preparation": "옥수수를 갈아 치즈, 버터, 아니스와 섞고 작은 용기에 담아 굳을 때까지 굽는다."
+    },
+    "631": {
+      "source": "PY:Chipa",
+      "name": "치파",
+      "ingredients": "시판 식용 카사바 전분, 치즈, 달걀, 버터",
+      "preparation": "반죽을 섞어 고리 모양으로 빚고 완전히 익도록 굽는다."
+    },
+    "632": {
+      "source": "PY:Mbejú",
+      "name": "음베후",
+      "ingredients": "시판 식용 카사바 전분, 치즈, 버터, 우유",
+      "preparation": "부슬부슬한 반죽으로 섞어 팬에 눌러 담고 양면을 완전히 익힌다."
+    },
+    "633": {
+      "source": "PY:Bori bori",
+      "name": "보리 보리",
+      "ingredients": "닭고기, 육수, 옥수수 가루, 치즈, 채소",
+      "preparation": "닭고기와 채소를 닭고기의 중심 온도가 74°C에 이를 때까지 끓인 뒤 옥수수 가루와 치즈로 만든 작은 경단을 넣어 완전히 익힌다."
+    },
+    "634": {
+      "source": "PY:Chipa guasu",
+      "name": "치파 과수",
+      "ingredients": "신선한 옥수수, 우유, 치즈, 달걀, 양파",
+      "preparation": "옥수수를 우유에 갈고 부드럽게 볶은 양파, 치즈, 달걀을 넣어 중심 온도 71°C까지 굽는다."
+    },
+    "635": {
+      "source": "AU:Lamingtons",
+      "name": "래밍턴",
+      "ingredients": "스펀지 케이크, 코코아, 슈거파우더, 코코넛",
+      "preparation": "익힌 스펀지 케이크를 큐브로 잘라 코코아 아이싱에 담그고 코코넛을 묻힌다."
+    },
+    "636": {
+      "source": "AU:Australian meat pie",
+      "name": "호주식 미트 파이",
+      "ingredients": "페이스트리 반죽, 다진 소고기, 양파, 그레이비",
+      "preparation": "소고기를 양파와 그레이비에 71°C까지 익힌 뒤 반죽에 채워 익도록 굽는다."
+    },
+    "637": {
+      "source": "AU:ANZAC biscuits",
+      "name": "앤잭 비스킷",
+      "ingredients": "압착 귀리, 밀가루, 코코넛, 골든 시럽, 버터",
+      "preparation": "마른 재료에 녹인 버터와 시럽을 섞어 비스킷 모양을 만들어 익도록 굽는다."
+    },
+    "638": {
+      "source": "AU:Pumpkin soup",
+      "name": "호박 수프",
+      "ingredients": "호박, 양파, 육수, 크림",
+      "preparation": "호박과 양파를 육수에 부드럽게 끓여 갈고 크림을 넣어 충분히 가열한다."
+    },
+    "639": {
+      "source": "NZ:Hāngī-inspired oven meal",
+      "name": "항이식 오븐 요리",
+      "ingredients": "닭고기, 고구마, 호박, 양배추",
+      "preparation": "닭고기와 채소를 덮개 있는 용기에 담아 채소가 부드럽고 닭고기가 74°C에 이를 때까지 굽는다. 오븐식 응용 요리다."
+    },
+    "640": {
+      "source": "NZ:Pavlova",
+      "name": "파블로바",
+      "ingredients": "달걀흰자, 설탕, 옥수수 전분, 크림, 과일",
+      "preparation": "저온살균한 흰자를 설탕과 휘핑해 머랭을 굳도록 굽고 식혀 휘핑크림과 씻은 과일을 올린다."
+    },
+    "641": {
+      "source": "NZ:Afghan biscuits",
+      "name": "아프간 비스킷",
+      "ingredients": "밀가루, 버터, 코코아, 콘플레이크, 초콜릿",
+      "preparation": "반죽에 콘플레이크를 섞어 작은 비스킷으로 구워 익힌 뒤 식히고 초콜릿 아이싱을 올린다."
+    },
+    "642": {
+      "source": "NZ:Māori fry bread",
+      "name": "마오리식 튀긴 빵",
+      "ingredients": "밀가루, 효모, 물, 소금, 기름",
+      "preparation": "발효 반죽을 부풀리고 작은 조각을 빚어 속까지 완전히 익도록 튀긴다."
+    },
+    "643": {
+      "source": "FJ:Fish lolo",
+      "name": "피시 로로",
+      "ingredients": "생선, 코코넛 밀크, 양파, 토마토",
+      "preparation": "생선을 채소와 코코넛 밀크에 중심 온도 63°C까지 끓인다."
+    },
+    "644": {
+      "source": "FJ:Fijian chicken curry",
+      "name": "피지식 치킨 커리",
+      "ingredients": "닭고기, 감자, 양파, 마늘, 카레 향신료",
+      "preparation": "닭고기와 감자를 향신료에 감자가 부드럽고 고기가 74°C에 이를 때까지 끓인다."
+    },
+    "645": {
+      "source": "FJ:Vakalolo-inspired coconut pudding",
+      "name": "바칼로로식 코코넛 푸딩",
+      "ingredients": "시판 식용 카사바 가루, 코코넛 밀크, 설탕",
+      "preparation": "가공된 식용 카사바 가루를 사용해 포장 지침에 따라 코코넛 밀크와 설탕으로 완전히 익힌다. 응용 요리다."
+    },
+    "646": {
+      "source": "FJ:Lovo-inspired roasted vegetables",
+      "name": "로보식 구운 채소",
+      "ingredients": "고구마, 호박, 조리용 바나나, 코코넛 밀크",
+      "preparation": "껍질 벗긴 채소를 코코넛 밀크와 덮개 있는 용기에 담아 부드러워질 때까지 굽는다. 오븐식 응용 요리다."
+    },
+    "647": {
+      "source": "WS:Pani popo",
+      "name": "파니 포포",
+      "ingredients": "밀가루, 효모, 물, 코코넛 밀크, 설탕",
+      "preparation": "부풀린 반죽을 빵 모양으로 빚고 가당 코코넛 밀크를 주변에 부어 익도록 굽는다."
+    },
+    "648": {
+      "source": "WS:Fa'alifu fa'i",
+      "name": "파알리푸 파이",
+      "ingredients": "녹색 조리용 바나나, 코코넛 밀크, 양파",
+      "preparation": "껍질 벗긴 바나나를 부드럽게 삶아 물기를 빼고 코코넛 밀크와 양파에 끓인다."
+    },
+    "649": {
+      "source": "WS:Koko alaisa",
+      "name": "코코 알라이사",
+      "ingredients": "쌀, 코코아, 코코넛 밀크, 설탕",
+      "preparation": "쌀을 부드럽게 익히고 코코아, 코코넛 밀크, 설탕을 섞어 크리미해질 때까지 끓인다."
+    },
+    "650": {
+      "source": "WS:Palusami-inspired spinach",
+      "name": "팔루사미식 시금치",
+      "ingredients": "시금치, 코코넛 크림, 양파",
+      "preparation": "씻은 시금치와 양파를 코코넛 크림과 덮개 있는 용기에 넣어 부드럽게 굽는다. 시금치를 사용한 응용 요리다."
+    },
+    "651": {
+      "source": "TO:Lu pulu-inspired beef",
+      "name": "루 풀루식 소고기",
+      "ingredients": "익힌 콘비프, 시금치, 코코넛 밀크, 양파",
+      "preparation": "익힌 소고기, 씻은 시금치와 양파를 코코넛 밀크와 속까지 매우 뜨겁도록 굽는다. 시금치를 사용한 응용 요리다."
+    },
+    "652": {
+      "source": "TO:'Otai",
+      "name": "오타이",
+      "ingredients": "수박, 코코넛 밀크, 라임",
+      "preparation": "수박을 자르기 전에 껍질을 씻고 과육을 차가운 코코넛 밀크와 라임에 으깨 바로 낸다."
+    },
+    "653": {
+      "source": "TO:Topai",
+      "name": "토파이",
+      "ingredients": "밀가루, 물, 베이킹파우더, 코코넛 밀크",
+      "preparation": "반죽을 섞어 작은 경단을 속까지 익도록 삶고 데운 코코넛 밀크와 낸다."
+    },
+    "654": {
+      "source": "TO:Faikakai mei",
+      "name": "파이카카이 메이",
+      "ingredients": "식용 빵나무 열매, 코코넛 밀크, 설탕",
+      "preparation": "빵나무 열매의 껍질과 심을 제거하고 부드럽게 삶아 약불로 익힌 코코넛 설탕 소스와 낸다."
+    },
+    "655": {
+      "source": "PG:Kaukau with coconut",
+      "name": "코코넛 카우카우",
+      "ingredients": "고구마, 코코넛 밀크, 소금",
+      "preparation": "껍질 벗긴 고구마를 코코넛 밀크에 부드러워질 때까지 끓인다."
+    },
+    "656": {
+      "source": "PG:Saksak-inspired dumplings",
+      "name": "삭삭식 경단",
+      "ingredients": "시판 사고 전분, 바나나, 코코넛 밀크",
+      "preparation": "으깬 바나나와 사고 전분을 섞어 작은 분량씩 완전히 익도록 찐 다음 데운 코코넛 밀크와 낸다."
+    },
+    "657": {
+      "source": "PG:Coconut fish stew",
+      "name": "코코넛 생선 스튜",
+      "ingredients": "생선, 코코넛 밀크, 토마토, 양파",
+      "preparation": "채소를 코코넛 밀크에 끓인 뒤 생선을 넣어 중심 온도 63°C까지 익힌다."
+    },
+    "658": {
+      "source": "PG:Pumpkin and greens",
+      "name": "호박과 잎채소",
+      "ingredients": "호박, 시금치, 코코넛 밀크",
+      "preparation": "호박을 부드럽게 끓이고 씻은 시금치와 코코넛 밀크를 넣어 완전히 익힌다."
+    },
+    "659": {
+      "source": "VU:Tuluk-inspired parcels",
+      "name": "툴룩식 쌈",
+      "ingredients": "시판 식용 카사바 가루, 다진 소고기, 양파, 코코넛 밀크",
+      "preparation": "포장 지침에 따라 카사바 반죽을 준비해 익힌 소고기와 양파를 채우고 반죽이 익으며 속이 74°C에 이를 때까지 찐다."
+    },
+    "660": {
+      "source": "VU:Simboro-inspired rolls",
+      "name": "심보로식 롤",
+      "ingredients": "고구마, 양배추 잎, 코코넛 밀크",
+      "preparation": "간 고구마를 데친 양배추 잎에 싸서 코코넛 밀크에 부드러워질 때까지 끓인다."
+    },
+    "661": {
+      "source": "VU:Island fish parcels",
+      "name": "섬 지역식 생선 쌈",
+      "ingredients": "생선, 코코넛 밀크, 라임, 식용 바나나 잎",
+      "preparation": "생선을 코코넛 밀크와 깨끗이 손질한 잎에 싸서 중심 온도 63°C까지 찌고 라임을 넣는다."
+    },
+    "662": {
+      "source": "VU:Breadfruit with coconut",
+      "name": "코코넛 빵나무 열매",
+      "ingredients": "식용 빵나무 열매, 코코넛 밀크, 소금",
+      "preparation": "빵나무 열매의 껍질과 심을 제거해 부드럽게 삶고 코코넛 밀크를 넣어 가열한다."
+    },
+    "663": {
+      "source": "SB:Coconut sweet potato mash",
+      "name": "코코넛 고구마 매시",
+      "ingredients": "고구마, 코코넛 크림, 소금",
+      "preparation": "껍질 벗긴 고구마를 삶아 코코넛 크림과 으깬 뒤 충분히 가열한다."
+    },
+    "664": {
+      "source": "SB:Baked plantains",
+      "name": "구운 플랜틴",
+      "ingredients": "잘 익은 플랜틴, 코코넛 밀크",
+      "preparation": "플랜틴의 껍질을 벗겨 썰고 코코넛 밀크와 부드러워질 때까지 굽는다."
+    },
+    "665": {
+      "source": "SB:Tuna and pumpkin soup",
+      "name": "참치와 호박 수프",
+      "ingredients": "참치, 호박, 양파, 코코넛 밀크",
+      "preparation": "호박과 양파를 부드럽게 끓인 후 참치와 코코넛 밀크를 넣어 생선 중심 온도 63°C까지 익힌다."
+    },
+    "666": {
+      "source": "SB:Island greens with coconut",
+      "name": "코코넛 섬 지역 잎채소",
+      "ingredients": "시금치, 양파, 코코넛 밀크",
+      "preparation": "씻은 시금치와 양파를 코코넛 밀크에 부드러워질 때까지 끓인다."
+    },
+    "667": {
+      "source": "BN:Nasi katok",
+      "name": "나시 카톡",
+      "ingredients": "쌀, 닭고기, 고추, 양파",
+      "preparation": "밥을 짓고 닭고기를 중심 온도 74°C까지 튀기거나 구워 익힌 고추 양파 소스와 낸다."
+    },
+    "668": {
+      "source": "BN:Kelupis",
+      "name": "켈루피스",
+      "ingredients": "찹쌀, 코코넛 밀크, 식용 바나나 잎",
+      "preparation": "불린 쌀을 코코넛 밀크와 깨끗이 손질한 잎에 싸서 쌀이 부드러워질 때까지 찐다."
+    },
+    "669": {
+      "source": "BN:Pulut panggang",
+      "name": "풀룻 팡강",
+      "ingredients": "찹쌀, 익힌 새우, 코코넛, 바나나 잎",
+      "preparation": "익힌 찹쌀에 익힌 새우와 코코넛을 채워 깨끗이 손질한 식용 잎에 싸고 속까지 뜨겁게 굽는다."
+    },
+    "670": {
+      "source": "BN:Kuih cincin",
+      "name": "쿠이 친친",
+      "ingredients": "쌀가루, 팜슈거, 물, 기름",
+      "preparation": "가루와 녹인 설탕을 섞어 작은 고리 모양으로 빚고 완전히 익도록 튀긴다."
+    },
+    "671": {
+      "source": "TL:Ikan sabuko-inspired fish",
+      "name": "이칸 사부코식 생선",
+      "ingredients": "생선, 타마린드, 고추, 마늘",
+      "preparation": "생선을 타마린드와 향신료로 간해 중심 온도 63°C까지 굽는다."
+    },
+    "672": {
+      "source": "TL:Feijoada",
+      "name": "페이조아다",
+      "ingredients": "익힌 콩, 돼지고기, 토마토, 양파",
+      "preparation": "돼지고기를 채소와 안전하고 부드럽게 익도록 끓인 뒤 콩을 넣어 충분히 가열한다."
+    },
+    "673": {
+      "source": "TL:Bibinka-inspired coconut cake",
+      "name": "비빙카식 코코넛 케이크",
+      "ingredients": "쌀가루, 코코넛 밀크, 달걀, 설탕",
+      "preparation": "반죽을 휘저어 섞고 완전히 굳고 중심 온도가 71°C에 이를 때까지 굽는다."
+    },
+    "674": {
+      "source": "TL:Corn and pumpkin soup",
+      "name": "옥수수 호박 수프",
+      "ingredients": "옥수수, 호박, 양파, 육수",
+      "preparation": "채소를 육수에 부드러워질 때까지 끓인다."
+    },
+    "675": {
+      "source": "BT:Kewa datshi",
+      "name": "케와 닷시",
+      "ingredients": "감자, 치즈, 고추, 버터",
+      "preparation": "썬 감자를 고추와 부드럽게 끓여 저온살균 치즈를 넣고 녹인다."
+    },
+    "676": {
+      "source": "BT:Shamu datshi",
+      "name": "샤무 닷시",
+      "ingredients": "재배 버섯, 치즈, 고추, 양파",
+      "preparation": "버섯을 양파와 고추에 충분히 익히고 치즈를 넣어 녹인다."
+    },
+    "677": {
+      "source": "BT:Jasha maru",
+      "name": "자샤 마루",
+      "ingredients": "닭고기, 생강, 토마토, 마늘, 고추",
+      "preparation": "깍둑썬 닭고기를 채소와 향신료에 닭고기가 74°C에 이를 때까지 끓인다."
+    },
+    "678": {
+      "source": "BT:Hoentay-inspired dumplings",
+      "name": "횐테이식 만두",
+      "ingredients": "메밀가루, 순무 잎, 치즈, 양파",
+      "preparation": "메밀 반죽에 익힌 식용 잎채소와 치즈를 채워 완전히 익도록 찐다."
+    },
+    "679": {
+      "source": "MV:Garudhiya",
+      "name": "가루디야",
+      "ingredients": "참치, 물, 소금, 라임, 양파",
+      "preparation": "참치를 중심 온도 63°C까지 끓이고 육수를 라임과 양파와 낸다."
+    },
+    "680": {
+      "source": "MV:Mas riha",
+      "name": "마스 리하",
+      "ingredients": "참치, 코코넛 밀크, 카레 향신료, 양파",
+      "preparation": "양파와 향신료를 코코넛 밀크에 끓이고 참치를 넣어 63°C까지 익힌다."
+    },
+    "681": {
+      "source": "MV:Bajiya",
+      "name": "바지야",
+      "ingredients": "페이스트리 반죽, 익힌 참치, 양파, 카레 향신료",
+      "preparation": "반죽에 익힌 참치와 양파를 채워 봉하고 완전히 익도록 튀긴다."
+    },
+    "682": {
+      "source": "MV:Saagu bondibai",
+      "name": "사구 본디바이",
+      "ingredients": "식용 사고, 코코넛 밀크, 설탕, 카다몸",
+      "preparation": "사고를 지침대로 투명해질 때까지 익혀 코코넛 밀크와 향신료를 넣고 걸쭉하게 끓인다."
+    },
+    "683": {
+      "source": "AF:Kabuli palaw",
+      "name": "카불리 팔라오",
+      "ingredients": "쌀, 양고기, 당근, 건포도, 쿠민",
+      "preparation": "양고기를 부드럽게 끓이고 육수에 쌀을 익혀 볶은 당근과 건포도를 올린다."
+    },
+    "684": {
+      "source": "AF:Bolani",
+      "name": "볼라니",
+      "ingredients": "밀가루, 물, 감자, 쪽파",
+      "preparation": "얇은 반죽에 익혀 으깬 감자와 쪽파를 채워 접고 익도록 부친다."
+    },
+    "685": {
+      "source": "AF:Ashak",
+      "name": "아샤크",
+      "ingredients": "만두 반죽, 리크, 요구르트, 다진 소고기",
+      "preparation": "리크를 채운 만두를 익을 때까지 삶아 요구르트와 71°C까지 익힌 소고기 소스를 곁들인다."
+    },
+    "686": {
+      "source": "AF:Firni",
+      "name": "피르니",
+      "ingredients": "우유, 쌀가루, 설탕, 카다몸",
+      "preparation": "쌀가루를 우유에 풀고 완전히 익어 걸쭉해질 때까지 끓인 뒤 신속히 냉장한다."
+    },
+    "687": {
+      "source": "TM:Palaw",
+      "name": "팔라오",
+      "ingredients": "쌀, 양고기, 당근, 양파",
+      "preparation": "양고기와 채소를 부드럽게 끓이고 쌀과 물을 넣어 부드럽게 익힌다."
+    },
+    "688": {
+      "source": "TM:Ichlekli",
+      "name": "이츨레클리",
+      "ingredients": "밀가루, 다진 양고기, 양파, 물",
+      "preparation": "양념한 고기를 얇은 반죽으로 감싸 속 온도가 71°C에 이를 때까지 굽는다."
+    },
+    "689": {
+      "source": "TM:Gutap with greens",
+      "name": "잎채소 구탑",
+      "ingredients": "밀가루, 물, 시금치, 양파",
+      "preparation": "얇은 반죽에 익힌 시금치와 양파를 채워 접고 익도록 부친다."
+    },
+    "690": {
+      "source": "TM:Pishme",
+      "name": "피슈메",
+      "ingredients": "밀가루, 효모, 우유, 기름",
+      "preparation": "반죽을 부풀리고 작은 조각으로 잘라 속까지 완전히 익도록 튀긴다."
+    },
+    "691": {
+      "source": "KP:Onban-inspired rice soup",
+      "name": "온반식 밥국",
+      "ingredients": "쌀, 닭고기, 버섯, 육수",
+      "preparation": "닭고기를 육수에 74°C까지 익히고 익힌 버섯을 넣어 밥 위에 낸다."
+    },
+    "692": {
+      "source": "KP:Nokdujeon",
+      "name": "녹두전",
+      "ingredients": "녹두, 양파, 김치, 기름",
+      "preparation": "녹두를 냉장 상태에서 불려 갈고 채소와 섞어 전을 완전히 익도록 부친다."
+    },
+    "693": {
+      "source": "KP:Dubu bap-inspired tofu rice",
+      "name": "두부밥식 요리",
+      "ingredients": "단단한 두부, 쌀, 고추, 쪽파",
+      "preparation": "두부 주머니를 뜨겁게 튀겨 갓 지은 밥을 채우고 고추와 쪽파로 간한다."
+    },
+    "694": {
+      "source": "KP:Songpyeon-inspired rice cakes",
+      "name": "송편식 떡",
+      "ingredients": "쌀가루, 물, 참깨, 설탕",
+      "preparation": "쌀 반죽에 참깨와 설탕을 채워 봉하고 완전히 익도록 찐다."
+    },
+    "695": {
+      "source": "BY:Machanka",
+      "name": "마찬카",
+      "ingredients": "돼지고기, 양파, 밀가루, 사워크림",
+      "preparation": "돼지고기를 안전하고 부드럽게 익히고 밀가루와 사워크림으로 소스를 걸쭉하게 만들어 완전히 익힌다."
+    },
+    "696": {
+      "source": "BY:Kartofelnaya babka",
+      "name": "카르토펠나야 밥카",
+      "ingredients": "감자, 양파, 달걀, 익힌 베이컨",
+      "preparation": "간 감자에 양파, 달걀, 베이컨을 섞어 감자가 부드럽고 중심 온도가 71°C에 이를 때까지 굽는다."
+    },
+    "697": {
+      "source": "BY:Kolduny",
+      "name": "콜두니",
+      "ingredients": "감자, 다진 돼지고기, 양파, 전분",
+      "preparation": "간 감자 혼합물에 양념한 돼지고기를 감싸고 속 온도가 71°C에 이를 때까지 약불로 부친다."
+    },
+    "698": {
+      "source": "BY:Krambambula-inspired spiced tea",
+      "name": "크람밤불라식 향신료 차",
+      "ingredients": "차, 꿀, 계피, 정향",
+      "preparation": "차에 향신료를 넣어 우린 뒤 거르고 꿀을 넣는다. 무알코올 응용 요리다."
+    },
+    "699": {
+      "source": "RU:Shchi",
+      "name": "시치",
+      "ingredients": "양배추, 감자, 당근, 양파, 육수",
+      "preparation": "썬 채소를 육수에 부드러워질 때까지 끓인다."
     }
   }
 };
