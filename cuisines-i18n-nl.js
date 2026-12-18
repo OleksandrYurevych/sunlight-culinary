@@ -1,4 +1,4 @@
-/* Dutch translation in progress: 800/1000. Not enabled until complete. */
+/* Dutch translation in progress: 900/1000. Not enabled until complete. */
 window.SUNLIGHT_CUISINES_NL={
   "labels": [
     "Wereldkeukens",
@@ -4812,6 +4812,606 @@ window.SUNLIGHT_CUISINES_NL={
       "name": "Debesmanna",
       "ingredients": "cranberry’s, griesmeel, water, suiker",
       "preparation": "Kook cranberry’s in water, zeef desgewenst, voeg griesmeel toe en kook. Laat afkoelen en klop luchtig."
+    },
+    "800": {
+      "source": "LT:Kepta duona",
+      "name": "Kepta duona",
+      "ingredients": "roggebrood, olie, knoflook, zout",
+      "preparation": "Snijd brood in reepjes, bak krokant en wrijf in met knoflook. Breng licht op smaak."
+    },
+    "801": {
+      "source": "GB:Pease pudding",
+      "name": "Pease pudding – erwtenpuree",
+      "ingredients": "gele spliterwten, ui, boter, zout",
+      "preparation": "Laat afgespoelde spliterwten met ui sudderen tot ze zeer zacht zijn, giet overtollig water af en prak met boter."
+    },
+    "802": {
+      "source": "IE:Barmbrack",
+      "name": "Barmbrack",
+      "ingredients": "bloem, rozijnen, thee, suiker, ei, bakpoeder",
+      "preparation": "Week rozijnen in thee, meng met bloem, ei en bakpoeder en bak op 170 °C door en door gaar."
+    },
+    "803": {
+      "source": "ID:Perkedel kentang",
+      "name": "Perkedel kentang",
+      "ingredients": "aardappelen, sjalotten, knoflook, ei, olie",
+      "preparation": "Prak gekookte aardappelen met gebakken sjalotten en knoflook, vorm koekjes, haal door ei en bak gaar."
+    },
+    "804": {
+      "source": "PH:Ginataang kalabasa",
+      "name": "Ginataang kalabasa",
+      "ingredients": "pompoen, kokosmelk, knoflook, ui, sperziebonen",
+      "preparation": "Fruit smaakmakers, voeg pompoen en kokosmelk toe en laat met bonen sudderen tot alle groenten gaar zijn."
+    },
+    "805": {
+      "source": "MY:Kuih ketayap",
+      "name": "Kuih ketayap",
+      "ingredients": "bloem, ei, kokosmelk, pandan, geraspte kokos, palmsuiker",
+      "preparation": "Bak dunne pandanpannenkoekjes. Laat kokos met suiker sudderen, vul de pannenkoekjes en rol op."
+    },
+    "806": {
+      "source": "SG:Tau suan",
+      "name": "Tau suan",
+      "ingredients": "gespleten mungbonen, water, suiker, zetmeel, pandan",
+      "preparation": "Kook geweekte mungbonen zacht, voeg pandansiroop toe en bind met een zetmeelpapje."
+    },
+    "807": {
+      "source": "PK:Aloo palak",
+      "name": "Aloo palak",
+      "ingredients": "aardappelen, spinazie, ui, knoflook, komijn, kurkuma",
+      "preparation": "Fruit ui en specerijen, voeg aardappelen en water toe, laat sudderen tot ze gaar zijn, roer spinazie erdoor en gaar."
+    },
+    "808": {
+      "source": "BD:Begun bhaja",
+      "name": "Begun bhaja",
+      "ingredients": "aubergine, kurkuma, zout, olie",
+      "preparation": "Snijd aubergine in plakjes, kruid met kurkuma en zout en bak aan beide kanten zacht."
+    },
+    "809": {
+      "source": "LK:Seeni sambol",
+      "name": "Seeni sambol",
+      "ingredients": "uien, chilipeper, tamarinde, suiker, olie",
+      "preparation": "Bak gesneden uien langzaam met chili en olie, voeg tamarinde en suiker toe en laat inkoken tot ze gekaramelliseerd zijn."
+    },
+    "810": {
+      "source": "NP:Aloo achar",
+      "name": "Aloo achar",
+      "ingredients": "gekookte aardappelen, sesamzaad, citroen, chilipeper, kurkuma",
+      "preparation": "Meng blokjes gekookte aardappel met geroosterd gemalen sesamzaad, citroen en in olie verhitte specerijen."
+    },
+    "811": {
+      "source": "IR:Shirazi salad",
+      "name": "Shirazisalade",
+      "ingredients": "komkommer, tomaat, ui, gedroogde munt, citroen",
+      "preparation": "Snijd gewassen groenten in fijne blokjes en meng met citroensap, gedroogde munt en zout."
+    },
+    "812": {
+      "source": "IQ:Timman bagilla",
+      "name": "Timman bagilla",
+      "ingredients": "rijst, tuinbonen, dille, olie, zout",
+      "preparation": "Kook tuinbonen gaar, meng met rijst en dille en stoom tot de rijst volledig gaar is."
+    },
+    "813": {
+      "source": "JO:Rummaniyeh-style lentils",
+      "name": "Linzen in rummaniyeh-stijl",
+      "ingredients": "linzen, aubergine, knoflook, granaatappelmelasse, komijn",
+      "preparation": "Kook linzen en aubergineblokjes zacht; breng op smaak met knoflook, komijn en granaatappelmelasse. Variant in Levantijnse stijl."
+    },
+    "814": {
+      "source": "TN:Slata tounsia",
+      "name": "Slata tounsia",
+      "ingredients": "komkommer, tomaat, ui, munt, citroen, olijfolie",
+      "preparation": "Snijd gewassen groenten in blokjes, meng met munt, citroen en olie en serveer vers."
+    },
+    "815": {
+      "source": "GH:Oto",
+      "name": "Oto",
+      "ingredients": "yam, palmolie, ui, gekookt ei",
+      "preparation": "Schil eetbare yam en kook zacht, prak met gare ui en olie en serveer met hardgekookt ei."
+    },
+    "816": {
+      "source": "SN:Ngalakh",
+      "name": "Ngalakh",
+      "ingredients": "gierstcouscous, pindakaas, baobabpoeder, suiker, water",
+      "preparation": "Stoom gierstcouscous gaar, koel en meng met pindakaas, eetbaar baobabpoeder en water. Bewaar gekoeld."
+    },
+    "817": {
+      "source": "TZ:Mchicha",
+      "name": "Mchicha",
+      "ingredients": "gekweekte amarantbladeren, ui, tomaat, kokosmelk",
+      "preparation": "Was eetbare bladeren, fruit ui en tomaten, voeg bladgroenten en kokosmelk toe en kook zacht."
+    },
+    "818": {
+      "source": "UG:Kabalagala",
+      "name": "Kabalagala",
+      "ingredients": "rijpe bananen, commercieel verwerkt cassavemeel, olie",
+      "preparation": "Prak bananen met eetbaar cassavemeel, vorm kleine schijven en bak door en door gaar."
+    },
+    "819": {
+      "source": "CO:Hogao",
+      "name": "Hogao",
+      "ingredients": "tomaten, bosui, knoflook, komijn, olie",
+      "preparation": "Fruit bosui en knoflook, voeg tomatenblokjes en komijn toe en laat inkoken tot een dikke saus."
+    },
+    "820": {
+      "source": "CL:Ensalada chilena",
+      "name": "Ensalada chilena",
+      "ingredients": "tomaten, ui, koriander, olie, zout",
+      "preparation": "Snijd gewassen tomaten en ui, spoel ui om de smaak te verzachten en meng met koriander en olie."
+    },
+    "821": {
+      "source": "EC:Mote pillo",
+      "name": "Mote pillo",
+      "ingredients": "gekookte hominy-maïs, eieren, bosui, melk, annatto-olie",
+      "preparation": "Fruit bosui in annatto-olie, voeg gare hominy en losgeklopte eieren met melk toe en roer tot de eieren gestold zijn."
+    },
+    "822": {
+      "source": "CU:Yuca con mojo",
+      "name": "Yuca con mojo",
+      "ingredients": "commercieel bereide diepgevroren zoete cassave, knoflook, limoen, olie",
+      "preparation": "Kook bereide cassave volgens de verpakking gaar, gooi kookwater en vezelige kern weg en breng op smaak met knoflook, limoen en olie."
+    },
+    "823": {
+      "source": "JM:Coconut drops",
+      "name": "Coconut drops",
+      "ingredients": "kokosblokjes, bruine suiker, gember, water",
+      "preparation": "Laat kokos met suiker, gember en water sudderen tot de siroop indikt, schep op bakpapier en laat afkoelen."
+    },
+    "824": {
+      "source": "DO:Arepitas de maíz",
+      "name": "Arepitas de maíz",
+      "ingredients": "maïsmeel, ei, melk, anijs, suiker, olie",
+      "preparation": "Meng dik beslag en frituur kleine porties goudbruin en door en door gaar."
+    },
+    "825": {
+      "source": "CR:Enyucados",
+      "name": "Enyucados",
+      "ingredients": "commercieel bereide gekookte zoete cassave, kaas, olie",
+      "preparation": "Prak volledig gare cassave, vorm rond kaas en frituur tot de buitenkant goudbruin en de binnenkant heet is."
+    },
+    "826": {
+      "source": "BO:Api morado",
+      "name": "Api morado",
+      "ingredients": "paars maïsmeel, water, kaneel, kruidnagels, suiker",
+      "preparation": "Klop meel door water, laat met specerijen en suiker sudderen tot het mengsel dik is en meel volledig gaar."
+    },
+    "827": {
+      "source": "PY:Kivevé",
+      "name": "Kivevé",
+      "ingredients": "pompoen, maïsmeel, melk, kaas, suiker",
+      "preparation": "Kook en prak pompoen, voeg geleidelijk melk en maïsmeel toe, roer tot het gaar is en werk af met kaas."
+    },
+    "828": {
+      "source": "IT:Caponata",
+      "name": "Caponata",
+      "ingredients": "aubergine, bleekselderij, tomaat, olijven, kappertjes, azijn",
+      "preparation": "Bak aubergine en bleekselderij, voeg tomaten, olijven en kappertjes toe, laat sudderen en breng op smaak met azijn."
+    },
+    "829": {
+      "source": "IT:Polenta",
+      "name": "Polenta",
+      "ingredients": "maïsmeel, water, zout, boter",
+      "preparation": "Klop maïsmeel door kokend gezouten water en laat al roerend sudderen tot het volledig gaar is. Voeg boter toe."
+    },
+    "830": {
+      "source": "IT:Ribollita",
+      "name": "Ribollita",
+      "ingredients": "gekookte witte bonen, boerenkool, wortel, tomaat, oud brood",
+      "preparation": "Laat groenten en bonen sudderen tot ze zacht zijn, voeg brood toe en verwarm opnieuw tot de soep dik is."
+    },
+    "831": {
+      "source": "FR:Aligot",
+      "name": "Aligot",
+      "ingredients": "aardappelen, kaas, room, knoflook",
+      "preparation": "Prak gekookte aardappelen met warme room en knoflook en roer geraspte smeltkaas erdoor tot het glad en elastisch is."
+    },
+    "832": {
+      "source": "FR:Gougères",
+      "name": "Gougères",
+      "ingredients": "bloem, boter, water, eieren, kaas",
+      "preparation": "Kook water en boter, roer bloem erdoor, laat iets afkoelen en klop eieren en kaas erdoor. Bak kleine porties op 190 °C gaar."
+    },
+    "833": {
+      "source": "ES:Salmorejo",
+      "name": "Salmorejo",
+      "ingredients": "tomaten, brood, knoflook, olijfolie, gekookt ei",
+      "preparation": "Pureer gewassen tomaten met brood, knoflook en olie tot een gladde soep. Koel en serveer met hardgekookt ei."
+    },
+    "834": {
+      "source": "ES:Escalivada",
+      "name": "Escalivada",
+      "ingredients": "aubergine, rode paprika’s, ui, olijfolie",
+      "preparation": "Rooster groenten zacht, schil paprika’s en aubergine, snijd in plakjes en besprenkel met olijfolie."
+    },
+    "835": {
+      "source": "PT:Bolo de arroz",
+      "name": "Bolo de arroz",
+      "ingredients": "rijstmeel, tarwebloem, boter, eieren, suiker, melk",
+      "preparation": "Klop boter en suiker romig, voeg eieren, meel en melk toe en bak op 180 °C gaar in muffinvormen."
+    },
+    "836": {
+      "source": "GR:Prasorizo",
+      "name": "Prasorizo",
+      "ingredients": "prei, rijst, olijfolie, citroen, dille",
+      "preparation": "Fruit gesneden prei, voeg rijst en water toe, laat sudderen tot de rijst gaar is en werk af met citroen en dille."
+    },
+    "837": {
+      "source": "TR:Mercimek köftesi",
+      "name": "Mercimek köftesi",
+      "ingredients": "rode linzen, fijne bulgur, ui, tomatenpuree, peterselie",
+      "preparation": "Kook linzen zacht, roer bulgur erdoor en laat volledig wellen. Meng met gare ui en kruiden en vorm porties."
+    },
+    "838": {
+      "source": "UA:Hrechanyky",
+      "name": "Hrechanyky",
+      "ingredients": "gekookte boekweit, rundergehakt, ui, ei",
+      "preparation": "Meng afgekoelde boekweit met gehakt, ui en ei, vorm koekjes en bak tot het midden 71 °C bereikt."
+    },
+    "839": {
+      "source": "UA:Lazy varenyky",
+      "name": "Luie varenyky",
+      "ingredients": "verse kaas, bloem, ei, zout",
+      "preparation": "Meng kaas, ei en bloem tot zacht deeg, snijd kleine stukjes en kook volledig gaar."
+    },
+    "840": {
+      "source": "MD:Plăcintă with cabbage",
+      "name": "Plăcintă met kool",
+      "ingredients": "bloem, water, olie, kool, ui",
+      "preparation": "Gaar fijngesneden kool met ui, laat afkoelen, wikkel in dun deeg en bak tot beide kanten en het deeg gaar zijn."
+    },
+    "841": {
+      "source": "GE:Mchadi",
+      "name": "Mchadi",
+      "ingredients": "maïsmeel, water, zout, olie",
+      "preparation": "Meng maïsmeel met warm water, vorm platte koekjes en bak of braad door en door gaar."
+    },
+    "842": {
+      "source": "AM:Topik",
+      "name": "Topik",
+      "ingredients": "gekookte kikkererwten, aardappelen, tahin, uien, rozijnen",
+      "preparation": "Prak kikkererwten en gekookte aardappel, omsluit gekaramelliseerde uien met tahin en rozijnen en koel."
+    },
+    "843": {
+      "source": "JP:Yaki onigiri",
+      "name": "Yaki onigiri",
+      "ingredients": "vers gekookte rijst, sojasaus, olie",
+      "preparation": "Vorm driehoekjes van warme rijst, gril beide kanten, bestrijk met sojasaus en gril opnieuw kort."
+    },
+    "844": {
+      "source": "JP:Kabocha no nimono",
+      "name": "Kabocha no nimono",
+      "ingredients": "kabochapompoen, dashi, sojasaus, mirin",
+      "preparation": "Laat pompoenstukken in gekruide dashi sudderen tot ze zacht zijn zonder uit elkaar te vallen."
+    },
+    "845": {
+      "source": "IN:Vegetable upma",
+      "name": "Groente-upma",
+      "ingredients": "griesmeel, ui, wortel, erwten, mosterdzaad",
+      "preparation": "Rooster griesmeel, fruit groenten en specerijen, voeg water en griesmeel toe en roer tot het gaar en dik is."
+    },
+    "846": {
+      "source": "IN:Aloo jeera",
+      "name": "Aloo jeera",
+      "ingredients": "aardappelen, komijn, kurkuma, olie, koriander",
+      "preparation": "Kook aardappelen, snijd in blokjes, bak met komijn en kurkuma goudbruin en voeg koriander toe."
+    },
+    "847": {
+      "source": "CN:Dry-fried green beans",
+      "name": "Drooggebakken sperziebonen",
+      "ingredients": "sperziebonen, knoflook, gember, chilipeper, olie",
+      "preparation": "Kook afgehaalde bonen volledig zacht, giet af en roerbak met knoflook, gember en chili."
+    },
+    "848": {
+      "source": "KR:Kongnamul muchim",
+      "name": "Kongnamul muchim",
+      "ingredients": "sojascheuten, knoflook, sesamolie, bosui, zout",
+      "preparation": "Kook scheuten grondig gaar, giet af en kruid met knoflook, olie en bosui."
+    },
+    "849": {
+      "source": "TH:Khao tom",
+      "name": "Khao tom",
+      "ingredients": "rijst, bouillon, gember, knoflook, bosui",
+      "preparation": "Laat rijst in bouillon met gember sudderen tot hij zacht is en garneer met gare knoflook en bosui."
+    },
+    "850": {
+      "source": "VN:Bánh chuối nướng",
+      "name": "Bánh chuối nướng",
+      "ingredients": "bananen, brood, kokosmelk, suiker",
+      "preparation": "Week brood in kokosmelk, leg in lagen met banaanplakjes en bak op 175 °C tot het stevig en goudbruin is."
+    },
+    "851": {
+      "source": "MX:Esquites",
+      "name": "Esquites",
+      "ingredients": "maïskorrels, limoen, chilipeper, kaas, mayonaise",
+      "preparation": "Kook maïs zacht, giet af en meng vlak voor serveren met limoen, chili, kaas en mayonaise."
+    },
+    "852": {
+      "source": "BR:Romeu e Julieta",
+      "name": "Romeu e Julieta",
+      "ingredients": "guavepasta, verse gepasteuriseerde kaas",
+      "preparation": "Snijd guavepasta en kaas, combineer gelijke stukken en serveer gekoeld."
+    },
+    "853": {
+      "source": "AR:Fainá",
+      "name": "Fainá",
+      "ingredients": "kikkererwtenmeel, water, olijfolie, zout",
+      "preparation": "Klop meel met water en olie, laat beslag rusten, giet in een hete ingevette pan en bak tot het volledig gestold is."
+    },
+    "854": {
+      "source": "PE:Choclo con queso",
+      "name": "Choclo con queso",
+      "ingredients": "maïs met grote korrels, verse kaas",
+      "preparation": "Kook maïs gaar en serveer warm met gepasteuriseerde verse kaas."
+    },
+    "855": {
+      "source": "US:Buttermilk biscuits",
+      "name": "Karnemelkbroodjes",
+      "ingredients": "bloem, karnemelk, boter, bakpoeder",
+      "preparation": "Wrijf koude boter door bloem en bakpoeder, voeg karnemelk toe, steek rondjes uit en bak op 220 °C gaar."
+    },
+    "856": {
+      "source": "CA:Pouding chômeur",
+      "name": "Pouding chômeur",
+      "ingredients": "bloem, melk, boter, bakpoeder, ahornsiroop",
+      "preparation": "Maak cakebeslag, giet een warme ahornsiroopsaus eromheen en bak op 180 °C tot de cake volledig gaar is."
+    },
+    "857": {
+      "source": "AU:Fairy bread",
+      "name": "Fairy bread",
+      "ingredients": "witbrood, boter, gekleurde suikerstrooisels",
+      "preparation": "Besmeer brood met boter, bedek met suikerstrooisels en snijd in driehoekjes."
+    },
+    "858": {
+      "source": "NZ:Lolly cake",
+      "name": "Lolly cake",
+      "ingredients": "moutkoekjes, boter, gecondenseerde melk, zachte snoepjes, kokos",
+      "preparation": "Meng verkruimelde koekjes met gesmolten boter en gecondenseerde melk, spatel snoepjes erdoor, rol door kokos en koel tot het stevig is."
+    },
+    "859": {
+      "source": "PL:Kluski śląskie",
+      "name": "Kluski śląskie",
+      "ingredients": "aardappelen, aardappelzetmeel, zout",
+      "preparation": "Meng geprakte gekookte aardappelen met zetmeel, vorm balletjes met een kuiltje en kook gaar."
+    },
+    "860": {
+      "source": "PL:Zupa ogórkowa",
+      "name": "Zupa ogórkowa",
+      "ingredients": "zure augurken, aardappelen, wortels, bouillon, zure room",
+      "preparation": "Kook aardappel- en wortelblokjes in bouillon, voeg geraspte augurken toe, laat sudderen en werk af met zure room."
+    },
+    "861": {
+      "source": "RO:Dovlecei pane",
+      "name": "Dovlecei pane",
+      "ingredients": "courgette, bloem, ei, paneermeel, olie",
+      "preparation": "Haal courgetteplakjes door bloem, ei en paneermeel en bak zacht en goudbruin."
+    },
+    "862": {
+      "source": "RO:Ciorbă de fasole",
+      "name": "Ciorbă de fasole",
+      "ingredients": "gekookte witte bonen, ui, wortel, bleekselderij, tomaat",
+      "preparation": "Laat groenten met water sudderen tot ze zacht zijn, voeg gekookte bonen en tomaten toe en verwarm goed door."
+    },
+    "863": {
+      "source": "DE:Bratkartoffeln",
+      "name": "Bratkartoffeln",
+      "ingredients": "gekookte aardappelen, ui, olie, zout",
+      "preparation": "Snijd afgekoelde aardappelen in plakjes en bak met ui tot ze krokant en door en door heet zijn."
+    },
+    "864": {
+      "source": "DE:Grießbrei",
+      "name": "Grießbrei",
+      "ingredients": "melk, griesmeel, suiker, vanille",
+      "preparation": "Klop griesmeel door hete melk en laat sudderen tot het dik is, voeg suiker en vanille toe."
+    },
+    "865": {
+      "source": "AT:Topfenknödel",
+      "name": "Topfenknödel",
+      "ingredients": "verse kaas, ei, griesmeel, boter, paneermeel",
+      "preparation": "Meng kaas met ei en griesmeel, laat gekoeld rusten, vorm knoedels en laat sudderen tot ze volledig gaar zijn. Wentel door geroosterd paneermeel."
+    },
+    "866": {
+      "source": "CZ:Květákové placičky",
+      "name": "Květákové placičky",
+      "ingredients": "bloemkool, ei, bloem, paneermeel, olie",
+      "preparation": "Kook bloemkool, prak en meng met ei en bloem, vorm koekjes en bak gaar."
+    },
+    "867": {
+      "source": "SK:Demikát",
+      "name": "Demikát",
+      "ingredients": "bryndzakaas, aardappelen, ui, water, paprikapoeder",
+      "preparation": "Kook aardappelen en ui zacht, prak licht, roer kaas en paprikapoeder erdoor en verwarm zachtjes."
+    },
+    "868": {
+      "source": "HU:Káposztás tészta",
+      "name": "Káposztás tészta",
+      "ingredients": "pasta, kool, olie, zout, zwarte peper",
+      "preparation": "Bak fijngesneden kool langzaam goudbruin en zacht en meng met gare pasta en peper."
+    },
+    "869": {
+      "source": "BG:Sirene po shopski",
+      "name": "Sirene po shopski",
+      "ingredients": "pekelkaas, tomaten, ei, boter, paprikapoeder",
+      "preparation": "Bak kaas en tomaten in een kleine ovenschaal, voeg ei toe en bak verder tot het ei volledig gestold is."
+    },
+    "870": {
+      "source": "RS:Popara",
+      "name": "Popara",
+      "ingredients": "oud brood, water, boter, kaas",
+      "preparation": "Laat broodstukken in water sudderen tot ze zacht zijn en roer boter en verkruimelde kaas erdoor."
+    },
+    "871": {
+      "source": "AZ:Badambura",
+      "name": "Badambura",
+      "ingredients": "bloem, boter, melk, amandelen, suiker, kardemom",
+      "preparation": "Leg dun deeg met boter in lagen, vul porties met gemalen amandelen en suiker en bak gaar."
+    },
+    "872": {
+      "source": "UZ:Tuxum barak",
+      "name": "Tuxum barak",
+      "ingredients": "bloem, water, eieren, melk, olie",
+      "preparation": "Maak dunne deegzakjes, vul met losgeklopte eieren en melk, sluit en laat zachtjes koken tot deeg en vulling volledig gaar zijn."
+    },
+    "873": {
+      "source": "KZ:Irimshik",
+      "name": "Irimshik",
+      "ingredients": "gepasteuriseerde melk, gefermenteerde melk",
+      "preparation": "Verwarm melk en voeg gefermenteerde melk toe zodat de wrongel zich afscheidt; giet af door een schone doek, koel snel en bewaar gekoeld."
+    },
+    "874": {
+      "source": "KG:Kattama",
+      "name": "Kattama",
+      "ingredients": "bloem, water, olie, ui, zout",
+      "preparation": "Rol dun deeg uit met olie en fijngesneden ui, rol tot een spiraal, druk plat en bak door en door gaar."
+    },
+    "875": {
+      "source": "TJ:Non",
+      "name": "Non",
+      "ingredients": "bloem, water, gist, zout",
+      "preparation": "Kneed gistdeeg, laat rijzen, vorm rond platbrood, prik het midden in en bak op 220 °C gaar."
+    },
+    "876": {
+      "source": "MN:Bantan",
+      "name": "Bantan",
+      "ingredients": "rundergehakt, bloem, ui, water, zout",
+      "preparation": "Laat gehakt en ui in water sudderen tot het vlees 71 °C bereikt; wrijf bloem met wat water tot kruimels en laat gaar koken."
+    },
+    "877": {
+      "source": "IR:Kashk-e bademjan",
+      "name": "Kashk-e bademjan",
+      "ingredients": "aubergine, ui, knoflook, munt, gepasteuriseerde kashk",
+      "preparation": "Rooster aubergine, prak met gebakken ui en knoflook, voeg kashk volgens de verpakking toe en garneer met munt."
+    },
+    "878": {
+      "source": "IR:Shole zard",
+      "name": "Shole zard",
+      "ingredients": "rijst, saffraan, suiker, rozenwater, amandelen",
+      "preparation": "Kook rijst in ruim water zeer zacht, voeg saffraan en suiker toe, laat inkoken tot het dik is en werk af met rozenwater."
+    },
+    "879": {
+      "source": "AF:Sabzi chalaw",
+      "name": "Sabzi chalaw",
+      "ingredients": "rijst, spinazie, ui, knoflook, dille",
+      "preparation": "Kook rijst apart, fruit ui en knoflook, voeg spinazie en dille toe en stoof zacht. Serveer samen."
+    },
+    "880": {
+      "source": "PK:Sooji halwa",
+      "name": "Sooji halwa",
+      "ingredients": "griesmeel, ghee, suiker, water, kardemom",
+      "preparation": "Rooster griesmeel in ghee, voeg voorzichtig hete suikersiroop toe en roer tot het volledig gaar en dik is."
+    },
+    "881": {
+      "source": "BD:Cholar dal",
+      "name": "Cholar dal",
+      "ingredients": "gespleten kikkererwten, kokos, gember, komijn, kurkuma",
+      "preparation": "Kook geweekte gespleten kikkererwten zacht, voeg geroosterde kokos en in olie verhitte specerijen toe."
+    },
+    "882": {
+      "source": "NP:Gundruk soup",
+      "name": "Gundruksoep",
+      "ingredients": "commercieel bereide gundruk, tomaat, ui, knoflook, water",
+      "preparation": "Gebruik commercieel bereide bladgroenten, spoel volgens de aanwijzingen en laat met gefruite ui, tomaat en knoflook sudderen tot ze zacht zijn."
+    },
+    "883": {
+      "source": "LK:Wambatu moju",
+      "name": "Wambatu moju",
+      "ingredients": "aubergine, ui, azijn, mosterd, suiker, olie",
+      "preparation": "Bak aubergine zacht, kook ui met azijn en specerijen, combineer en koel. Niet geschikt om ongekoeld te bewaren."
+    },
+    "884": {
+      "source": "ID:Bubur sumsum",
+      "name": "Bubur sumsum",
+      "ingredients": "rijstmeel, kokosmelk, pandan, palmsuiker",
+      "preparation": "Klop meel door kokosmelk en kook al roerend tot het dik en volledig gaar is. Serveer met palmsuikersiroop."
+    },
+    "885": {
+      "source": "PH:Pandesal",
+      "name": "Pandesal",
+      "ingredients": "bloem, gist, melk, suiker, olie, paneermeel",
+      "preparation": "Kneed zacht gistdeeg, laat rijzen, vorm broodjes, wentel door paneermeel en bak op 180 °C gaar."
+    },
+    "886": {
+      "source": "MY:Kuih sago",
+      "name": "Kuih sago",
+      "ingredients": "kleine sagoparels, suiker, water, geraspte kokos",
+      "preparation": "Kook sago in water tot de parels doorschijnend en zacht zijn, zoet, laat afkoelen in een schaal en wentel porties door kokos."
+    },
+    "887": {
+      "source": "SG:Red bean soup",
+      "name": "Rodebonensoep",
+      "ingredients": "adzukibonen, water, suiker, pandan",
+      "preparation": "Week adzukibonen, giet af en kook in vers water volledig zacht; voeg suiker en pandan toe."
+    },
+    "888": {
+      "source": "KH:Num krok",
+      "name": "Num krok",
+      "ingredients": "rijstmeel, kokosmelk, bosui, olie",
+      "preparation": "Meng beslag en bak kleine koekjes in een ingevette pan met ronde holtes tot de binnenkant volledig gestold is."
+    },
+    "889": {
+      "source": "LA:Khao nom kok",
+      "name": "Khao nom kok",
+      "ingredients": "rijstmeel, kokosmelk, suiker, bosui",
+      "preparation": "Klop beslag, giet in een ingevette holtepan, bestrooi met bosui en bak tot het stevig is."
+    },
+    "890": {
+      "source": "MM:Mont lone yay paw",
+      "name": "Mont lone yay paw",
+      "ingredients": "kleefrijstmeel, palmsuiker, kokos, water",
+      "preparation": "Wikkel kleine suikerstukjes in rijstdeeg, kook volledig gaar en serveer met kokos."
+    },
+    "891": {
+      "source": "SA:Areeka",
+      "name": "Areeka",
+      "ingredients": "volkoren tarwemeel, water, dadels, ghee, honing",
+      "preparation": "Bak tarweplatbrood grondig gaar, scheur en prak met zachte dadels en serveer met ghee en honing."
+    },
+    "892": {
+      "source": "AE:Khabeesa",
+      "name": "Khabeesa",
+      "ingredients": "griesmeel, ghee, suiker, water, kardemom, saffraan",
+      "preparation": "Rooster griesmeel, roer voorzichtig hete gekruide siroop erdoor en kook tot het dik en glad is."
+    },
+    "893": {
+      "source": "OM:Omani date porridge",
+      "name": "Omaanse dadelpap",
+      "ingredients": "dadels, volkoren tarwemeel, water, ghee, kardemom",
+      "preparation": "Laat ontpitte dadels sudderen tot ze zacht zijn, klop meel erdoor en kook grondig; werk af met ghee en kardemom."
+    },
+    "894": {
+      "source": "SY:Yalanji",
+      "name": "Yalanji",
+      "ingredients": "druivenbladeren, rijst, tomaat, peterselie, citroen, olijfolie",
+      "preparation": "Wikkel rijst en kruiden losjes in voorbereide druivenbladeren, laat afgedekt met water en citroen sudderen tot rijst gaar is."
+    },
+    "895": {
+      "source": "PS:Rummaniyeh",
+      "name": "Rummaniyeh",
+      "ingredients": "linzen, aubergine, knoflook, granaatappelmelasse, olijfolie",
+      "preparation": "Laat linzen met aubergineblokjes sudderen tot ze zacht zijn, kruid met gebakken knoflook en granaatappelmelasse."
+    },
+    "896": {
+      "source": "IL:Malabi",
+      "name": "Malabi",
+      "ingredients": "melk, maïszetmeel, suiker, rozenwater, pistachenoten",
+      "preparation": "Klop zetmeel door koude melk, verwarm al roerend tot het dik is, voeg rozenwater toe, koel en garneer met noten."
+    },
+    "897": {
+      "source": "LB:Mouhalabieh",
+      "name": "Mouhalabieh",
+      "ingredients": "melk, rijstmeel, suiker, oranjebloesemwater",
+      "preparation": "Kook melk en rijstmeel al roerend tot het dik is en meel volledig gaar, voeg oranjebloesemwater toe en koel."
+    },
+    "898": {
+      "source": "MA:Batbout",
+      "name": "Batbout",
+      "ingredients": "bloem, griesmeel, gist, water, zout",
+      "preparation": "Kneed gistdeeg, laat rijzen, rol uit, steek rondjes uit, laat opnieuw rijzen en bak gaar in een hete droge pan."
+    },
+    "899": {
+      "source": "TN:Bsissa",
+      "name": "Bsissa",
+      "ingredients": "commercieel geroosterd meelmengsel van granen en peulvruchten, olijfolie, honing",
+      "preparation": "Gebruik kant-en-klaar bsissameel, meng met olijfolie en honing tot een dikke pasta en serveer vers."
     }
   }
 };
