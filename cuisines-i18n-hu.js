@@ -1,4 +1,4 @@
-/* Hungarian translation in progress: 900/1000. Not enabled until complete. */
+/* Complete Hungarian translation: 1000/1000 world cuisines recipes. */
 window.SUNLIGHT_CUISINES_HU={
   "labels": [
     "A világ konyhái",
@@ -5412,6 +5412,606 @@ window.SUNLIGHT_CUISINES_HU={
       "name": "Bsissa – gabonás-hüvelyes krém",
       "ingredients": "kereskedelmi forgalomban kapható pirított gabona- és hüvelyesliszt-keverék, olívaolaj, méz",
       "preparation": "Használj fogyasztásra kész bsissa lisztet, keverd olívaolajjal és mézzel sűrű pasztává, és frissen tálald."
+    },
+    "900": {
+      "source": "DZ:Kesra",
+      "name": "Kesra – algériai daralepény",
+      "ingredients": "búzadara, olaj, víz, só",
+      "preparation": "Morzsold el az olajat a darával, adj hozzá vizet, formázz lapos kenyeret, és mindkét oldalát süsd teljesen készre."
+    },
+    "901": {
+      "source": "ET:Azifa",
+      "name": "Azifa – etióp lencsesaláta",
+      "ingredients": "lencse, hagyma, mustár, citrom, zöld csili",
+      "preparation": "Főzd puhára a lencsét, gyorsan hűtsd le, majd forgasd össze az apróra vágott hagymával, mustárral, citrommal és csilivel."
+    },
+    "902": {
+      "source": "NG:Puff puff",
+      "name": "Puff puff – afrikai fánk",
+      "ingredients": "liszt, élesztő, cukor, víz, olaj",
+      "preparation": "Keverj élesztős tésztát, keleszd, és kis kanálnyi adagokban süsd aranybarnára, amíg a belseje is átsül."
+    },
+    "903": {
+      "source": "GH:Tatale",
+      "name": "Tatale – főzőbanános lepény",
+      "ingredients": "érett főzőbanán, liszt, hagyma, gyömbér, olaj",
+      "preparation": "Törd össze a főzőbanánt, keverd össze liszttel, reszelt hagymával és gyömbérrel, majd süss kis lepényeket teljesen készre."
+    },
+    "904": {
+      "source": "KE:Mahamri",
+      "name": "Mahamri – kókuszos fánk",
+      "ingredients": "liszt, kókusztej, élesztő, cukor, kardamom, olaj",
+      "preparation": "Dagaszd meg a kókusztejes élesztős tésztát, keleszd, vágd háromszögekre, és süsd aranybarnára, amíg belül is teljesen átsül."
+    },
+    "905": {
+      "source": "TZ:Kachori with potatoes",
+      "name": "Burgonyás kachori",
+      "ingredients": "burgonya, csicseriborsóliszt, csili, koriander, olaj",
+      "preparation": "Törd össze a főtt burgonyát a fűszerekkel, formázz golyókat, mártsd csicseriborsólisztes tésztába, és süsd teljesen készre."
+    },
+    "906": {
+      "source": "UG:Katogo with beans",
+      "name": "Katogo babbal",
+      "ingredients": "zöld főzőbanán, főtt bab, hagyma, paradicsom",
+      "preparation": "Hámozd meg a banánt, főzd puhára hagymával és paradicsommal, add hozzá a teljesen megfőtt babot, és forrósítsd át."
+    },
+    "907": {
+      "source": "ZA:Vetkoek",
+      "name": "Vetkoek – dél-afrikai olajban sült kenyér",
+      "ingredients": "liszt, élesztő, víz, só, olaj",
+      "preparation": "Dagaszd meg az élesztős tésztát, keleszd, oszd kis darabokra, és süsd aranybarnára, amíg teljesen átsül."
+    },
+    "908": {
+      "source": "ZA:Soetkoekies",
+      "name": "Soetkoekies – fűszeres keksz",
+      "ingredients": "liszt, vaj, cukor, tojás, fahéj, gyömbér",
+      "preparation": "Keverj fűszeres keksztésztát, hűtsd le, nyújtsd ki, szaggasd ki, és süsd 175 °C-on készre."
+    },
+    "909": {
+      "source": "IT:Pasta aglio e olio",
+      "name": "Pasta aglio e olio – fokhagymás-olívaolajos tészta",
+      "ingredients": "tészta, fokhagyma, olívaolaj, csili",
+      "preparation": "Főzd meg a tésztát. Kíméletesen pirítsd meg a fokhagymát és a csilit olajon, majd keverd össze a tésztával és kevés főzővízzel."
+    },
+    "910": {
+      "source": "IT:Pasta e fagioli",
+      "name": "Pasta e fagioli – babos tészta",
+      "ingredients": "tészta, főtt bab, paradicsom, hagyma, rozmaring",
+      "preparation": "Főzd össze a babot paradicsommal és hagymával, add hozzá a tésztát és vizet, majd főzd puhára."
+    },
+    "911": {
+      "source": "IT:Farinata",
+      "name": "Farinata – csicseriborsólisztes lepény",
+      "ingredients": "csicseriborsóliszt, víz, olívaolaj, só",
+      "preparation": "Pihentesd a híg tésztát, öntsd olajozott tepsibe, és forró sütőben süsd, amíg teljesen megszilárdul."
+    },
+    "912": {
+      "source": "IT:Gnocchi di patate",
+      "name": "Gnocchi di patate – burgonyanudli",
+      "ingredients": "burgonya, liszt, tojás, só",
+      "preparation": "Törd össze a főtt burgonyát, keverd össze liszttel és tojással, formázz kis nudlikat, és főzd készre."
+    },
+    "913": {
+      "source": "FR:Madeleines",
+      "name": "Madeleine – francia kagyló alakú sütemény",
+      "ingredients": "liszt, vaj, tojás, cukor, citromhéj",
+      "preparation": "Verd habosra a tojást és cukrot, forgasd bele a lisztet, vajat és citromhéjat, majd formákban süsd készre."
+    },
+    "914": {
+      "source": "FR:Pain perdu",
+      "name": "Pain perdu – édes bundás kenyér",
+      "ingredients": "kenyér, tojás, tej, cukor, vaj",
+      "preparation": "Mártsd a kenyeret a tojásos-tejes keverékbe, majd mindkét oldalát süsd teljesen át."
+    },
+    "915": {
+      "source": "FR:Carottes râpées",
+      "name": "Carottes râpées – reszelt sárgarépasaláta",
+      "ingredients": "sárgarépa, citrom, olaj, petrezselyem",
+      "preparation": "Mosd meg és reszeld le a sárgarépát, forgasd össze citromlével, olajjal és petrezselyemmel."
+    },
+    "916": {
+      "source": "ES:Papas arrugadas",
+      "name": "Papas arrugadas – ráncos sós burgonya",
+      "ingredients": "kis burgonyák, só, víz",
+      "preparation": "Főzd puhára a megmosott burgonyákat sós vízben, szűrd le, majd rövid ideig szárítsd a forró edényben."
+    },
+    "917": {
+      "source": "ES:Espinacas con garbanzos",
+      "name": "Espinacas con garbanzos – spenót csicseriborsóval",
+      "ingredients": "spenót, főtt csicseriborsó, fokhagyma, kenyér, római kömény",
+      "preparation": "Pirítsd meg a fokhagymát és a kenyeret, törd össze római köménnyel, add hozzá a spenótot és a csicseriborsót, majd főzd, amíg minden átforrósodik."
+    },
+    "918": {
+      "source": "ES:Churros",
+      "name": "Churros – spanyol fánkrúd",
+      "ingredients": "liszt, víz, só, olaj, cukor",
+      "preparation": "Keverd a lisztet forró sós vízbe, nyomj belőle rövid csíkokat, süsd teljesen készre, és szórd meg cukorral."
+    },
+    "919": {
+      "source": "PT:Pão de ló",
+      "name": "Pão de ló – portugál piskóta",
+      "ingredients": "tojás, cukor, liszt",
+      "preparation": "Verd habosra a tojást és a cukrot, óvatosan forgasd bele a lisztet, és süsd, amíg a közepe teljesen megszilárdul."
+    },
+    "920": {
+      "source": "PT:Salada de grão",
+      "name": "Salada de grão – csicseriborsó-saláta",
+      "ingredients": "főtt csicseriborsó, hagyma, petrezselyem, olívaolaj, ecet",
+      "preparation": "Forgasd össze a lehűtött csicseriborsót apróra vágott hagymával, petrezselyemmel, olajjal és ecettel."
+    },
+    "921": {
+      "source": "GR:Fakes soupa",
+      "name": "Fakes soupa – görög lencseleves",
+      "ingredients": "lencse, hagyma, sárgarépa, fokhagyma, paradicsom, babérlevél",
+      "preparation": "Főzd puhára az átöblített lencsét a zöldségekkel és babérlevéllel, távolítsd el a babérlevelet, és ízesítsd."
+    },
+    "922": {
+      "source": "GR:Kolokithokeftedes",
+      "name": "Kolokithokeftedes – görög cukkinifasírt",
+      "ingredients": "cukkini, feta, tojás, liszt, kapor",
+      "preparation": "Nyomkodd ki a reszelt cukkinit, keverd össze fetával, tojással, liszttel és kaporral, majd süss pogácsákat készre."
+    },
+    "923": {
+      "source": "TR:Sütlaç",
+      "name": "Sütlaç – török rizspuding",
+      "ingredients": "rizs, tej, cukor, keményítő",
+      "preparation": "Főzd puhára a rizst, add hozzá a tejet és cukrot, sűrítsd vízben elkevert keményítővel, majd hűtsd le."
+    },
+    "924": {
+      "source": "TR:Mücver",
+      "name": "Mücver – török cukkinilepény",
+      "ingredients": "cukkini, tojás, liszt, kapor, újhagyma",
+      "preparation": "Nyomkodd ki a reszelt cukkinit, keverd össze tojással, liszttel és zöldfűszerekkel, majd süss kis lepényeket teljesen készre."
+    },
+    "925": {
+      "source": "UA:Shulyky",
+      "name": "Shulyky – mézes-mákos lepénytörmelék",
+      "ingredients": "liszt, víz, olaj, mák, méz",
+      "preparation": "Süss vékony, kelesztés nélküli lepényt, törd darabokra, és röviden áztasd darált mák és méz keverékébe."
+    },
+    "926": {
+      "source": "UA:Kulesh",
+      "name": "Kulesh – köleskása",
+      "ingredients": "köles, burgonya, hagyma, sárgarépa, olaj",
+      "preparation": "Főzd vízben az átöblített kölest és kockázott burgonyát, add hozzá a pirított hagymát és sárgarépát, majd főzd puhára."
+    },
+    "927": {
+      "source": "MD:Mucenici moldovenești",
+      "name": "Mucenici moldovenești – moldvai mézes kalács",
+      "ingredients": "liszt, élesztő, tej, cukor, méz, dió",
+      "preparation": "Formázz nyolcasokat a megkelt édes tésztából, süsd készre, majd kend meg mézzel és szórd meg dióval."
+    },
+    "928": {
+      "source": "GE:Gozinaki",
+      "name": "Gozinaki – grúz mézes dió",
+      "ingredients": "dió, méz, cukor",
+      "preparation": "Pirítsd meg az aprított diót, keverd a sűrű, forró mézszirupba, óvatosan terítsd sütőpapírra, és szeletelés előtt hűtsd le."
+    },
+    "929": {
+      "source": "AM:Anoush abour",
+      "name": "Anoush abour – örmény édes búzakása",
+      "ingredients": "egész búzaszemek, aszalt sárgabarack, mazsola, cukor, diófélék",
+      "preparation": "Főzd egészen puhára a beáztatott búzát, add hozzá az aszalt gyümölcsöket és cukrot, főzd össze, majd díszítsd diófélékkel."
+    },
+    "930": {
+      "source": "JP:Goma-ae",
+      "name": "Goma-ae – japán szezámos spenót",
+      "ingredients": "spenót, szezámmag, szójaszósz, cukor",
+      "preparation": "Blansírozd a spenótot, szűrd le, nyomkodd ki, majd keverd össze darált pirított szezámmaggal, szójaszósszal és cukorral."
+    },
+    "931": {
+      "source": "JP:Dorayaki",
+      "name": "Dorayaki – japán babkrémes palacsinta",
+      "ingredients": "liszt, tojás, cukor, sütőpor, édes adzukibabkrém",
+      "preparation": "Süss kis édes palacsintákat teljesen készre, és párosával töltsd meg őket kész babkrémmel."
+    },
+    "932": {
+      "source": "JP:Korokke",
+      "name": "Korokke – japán burgonyakrokett",
+      "ingredients": "burgonya, hagyma, liszt, tojás, panko morzsa",
+      "preparation": "Törd össze a főtt burgonyát pirított hagymával, formázd meg, forgasd lisztbe, tojásba és panko morzsába, majd süsd teljesen át."
+    },
+    "933": {
+      "source": "IN:Dhokla",
+      "name": "Dhokla – gőzölt csicseriborsós sütemény",
+      "ingredients": "csicseriborsóliszt, víz, joghurt, lazítószer, mustármag",
+      "preparation": "Keverd össze a tésztát a lazítószerrel, gőzöld lapos tálban, amíg teljesen megszilárdul, majd díszítsd olajban megpirított mustármaggal."
+    },
+    "934": {
+      "source": "IN:Rajma",
+      "name": "Rajma – fűszeres vörösbab",
+      "ingredients": "teljesen megfőtt vesebab, hagyma, paradicsom, gyömbér, fűszerek",
+      "preparation": "Főzz szószt hagymából, gyömbérből, paradicsomból és fűszerekből, add hozzá a teljesen megfőtt babot, és főzd össze."
+    },
+    "935": {
+      "source": "IN:Carrot halwa",
+      "name": "Sárgarépa-halva",
+      "ingredients": "sárgarépa, tej, ghí, cukor, kardamom",
+      "preparation": "Főzd puhára a reszelt sárgarépát tejben, add hozzá a ghít és cukrot, majd főzd sűrűre."
+    },
+    "936": {
+      "source": "CN:Congee with pumpkin",
+      "name": "Sütőtökös rizskása",
+      "ingredients": "rizs, sütőtök, víz",
+      "preparation": "Főzd az átöblített rizst és kockázott sütőtököt bő vízben, amíg mindkettő egészen puha lesz."
+    },
+    "937": {
+      "source": "CN:Garlic bok choy",
+      "name": "Fokhagymás pak choi",
+      "ingredients": "pak choi, fokhagyma, olaj, szójaszósz",
+      "preparation": "Mosd meg és válaszd szét a leveleket, pirítsd meg a fokhagymát és a levélnyeleket, add hozzá a leveleket, és főzd puhára."
+    },
+    "938": {
+      "source": "CN:Steamed egg custard",
+      "name": "Gőzölt tojáskrém",
+      "ingredients": "tojás, víz, só, szezámolaj",
+      "preparation": "Verd fel a tojást vízzel, szűrd át, és kíméletesen gőzöld, amíg teljesen megszilárdul, és a közepén eléri a 71 °C-ot."
+    },
+    "939": {
+      "source": "KR:Gamja jorim",
+      "name": "Gamja jorim – szójaszószos burgonya",
+      "ingredients": "burgonya, szójaszósz, cukor, fokhagyma, szezámmag",
+      "preparation": "Főzd a burgonyakockákat szójaszósszal, cukorral és fokhagymával, amíg megpuhulnak, és fényes bevonat képződik rajtuk."
+    },
+    "940": {
+      "source": "KR:Sigeumchi namul",
+      "name": "Sigeumchi namul – koreai spenótsaláta",
+      "ingredients": "spenót, fokhagyma, szezámolaj, szójaszósz",
+      "preparation": "Blansírozd a megmosott spenótot, nyomkodd ki, majd ízesítsd fokhagymával, szezámolajjal és szójaszósszal."
+    },
+    "941": {
+      "source": "TH:Khanom chan",
+      "name": "Khanom chan – thai réteges desszert",
+      "ingredients": "tápiókakeményítő, rizsliszt, kókusztej, cukor, pandán",
+      "preparation": "Keverd össze a tésztát, oszd két részre, és az egyiket ízesítsd pandánnal. Egymás után gőzöld készre a vékony rétegeket."
+    },
+    "942": {
+      "source": "TH:Khao niao sangkhaya",
+      "name": "Khao niao sangkhaya – ragacsos rizs tojáskrémmel",
+      "ingredients": "ragacsos rizs, kókusztej, tojás, pálmacukor",
+      "preparation": "Gőzöld puhára a beáztatott rizst. A kókuszos tojáskrémet külön gőzöld, amíg teljesen megszilárdul és eléri a 71 °C-ot. Együtt tálald."
+    },
+    "943": {
+      "source": "VN:Chè đậu xanh",
+      "name": "Chè đậu xanh – édes mungóbabkrém",
+      "ingredients": "hántolt feles mungóbab, kókusztej, cukor, víz",
+      "preparation": "Főzd puhára a beáztatott mungóbabot, add hozzá a kókusztejet és cukrot, majd főzd krémesre."
+    },
+    "944": {
+      "source": "VN:Bánh khoai lang",
+      "name": "Bánh khoai lang – édesburgonyafánk",
+      "ingredients": "édesburgonya, liszt, víz, cukor, olaj",
+      "preparation": "Mártsd a vékony édesburgonya-csíkokat könnyű tésztába, és kis adagokban süsd puhára, teljesen átsütve."
+    },
+    "945": {
+      "source": "MX:Sopa de fideo",
+      "name": "Sopa de fideo – mexikói tésztaleves",
+      "ingredients": "vékony tészta, paradicsom, hagyma, fokhagyma, alaplé",
+      "preparation": "Pirítsd meg a tésztát olajon, add hozzá a turmixolt paradicsomot és alaplevet, majd főzd puhára a tésztát."
+    },
+    "946": {
+      "source": "MX:Molletes",
+      "name": "Molletes – babos-sajtos zsemle",
+      "ingredients": "zsemle, főtt és áttört pirított bab, sajt, salsa",
+      "preparation": "Vágd félbe a zsemléket, kend meg babbal, szórd meg sajttal, és süsd, amíg átforrósodnak és a sajt megolvad. Adj hozzá salsát."
+    },
+    "947": {
+      "source": "BR:Canjica",
+      "name": "Canjica – brazil kukoricadesszert",
+      "ingredients": "fehér hántolt kukorica (hominy), tej, kókusztej, cukor, fahéj",
+      "preparation": "Áztasd be a kukoricát, és főzd puhára a csomagolás utasítása szerint, majd add hozzá a tejet, kókusztejet és cukrot, és főzd össze."
+    },
+    "948": {
+      "source": "BR:Bolo de fubá",
+      "name": "Bolo de fubá – brazil kukoricás sütemény",
+      "ingredients": "kukoricadara, liszt, tojás, tej, cukor, sütőpor",
+      "preparation": "Keverd össze a süteménytésztát, és süsd 180 °C-on, amíg a beleszúrt tű tisztán jön ki."
+    },
+    "949": {
+      "source": "AR:Chimichurri",
+      "name": "Chimichurri – zöldfűszeres öntet",
+      "ingredients": "petrezselyem, fokhagyma, oregánó, ecet, olaj",
+      "preparation": "Aprítsd fel a megmosott zöldfűszereket és fokhagymát, keverd össze ecettel és olajjal, tárold hűtőben, és rövid időn belül használd fel."
+    },
+    "950": {
+      "source": "PE:Mazamorra morada",
+      "name": "Mazamorra morada – perui lila kukoricapuding",
+      "ingredients": "lila kukorica, ananász, fahéj, cukor, keményítő",
+      "preparation": "Főzd a lila kukoricát fűszerekkel, szűrd le, add hozzá az aprított ananászt és cukrot, majd sűrítsd keményítővel."
+    },
+    "951": {
+      "source": "US:Coleslaw",
+      "name": "Coleslaw – káposztasaláta",
+      "ingredients": "káposzta, sárgarépa, majonéz, ecet, cukor",
+      "preparation": "Reszeld le a megmosott zöldségeket, forgasd össze az öntettel, és tálalásig tartsd hűtőben."
+    },
+    "952": {
+      "source": "US:Pumpkin pie",
+      "name": "Sütőtökös pite",
+      "ingredients": "pitealap, sütőtökpüré, tojás, tej, cukor, fűszerek",
+      "preparation": "Töltsd meg a pitealapot sütőtökös krémmel, és süsd, amíg teljesen megszilárdul, és a közepe eléri a 71 °C-ot."
+    },
+    "953": {
+      "source": "CA:BeaverTails-style pastry",
+      "name": "BeaverTails jellegű sült tészta",
+      "ingredients": "liszt, élesztő, tej, cukor, olaj, fahéj",
+      "preparation": "A megkelt tésztából formázz vékony ovális lepényeket, süsd teljesen át, majd szórd meg fahéjas cukorral."
+    },
+    "954": {
+      "source": "AU:Vanilla slice",
+      "name": "Vaníliás krémes",
+      "ingredients": "leveles tészta, tej, pudingpor, cukor, vanília",
+      "preparation": "Süsd ropogósra a tésztalapokat, készíts sűrű pudingot az utasítás szerint, rétegezd a lapok közé, és hűtsd megszilárdulásig."
+    },
+    "955": {
+      "source": "NZ:Hokey pokey",
+      "name": "Hokey pokey – ropogós habkaramella",
+      "ingredients": "cukor, aranyszirup, szódabikarbóna",
+      "preparation": "Főzd a cukrot és a szirupot a kemény, törékeny karamella állapotáig, vedd le a tűzről, keverd bele a szódabikarbónát, majd óvatosan öntsd sütőpapírra és hűtsd le."
+    },
+    "956": {
+      "source": "PL:Sernik",
+      "name": "Sernik – lengyel túrótorta",
+      "ingredients": "túró, tojás, cukor, vaj, keményítő",
+      "preparation": "Keverd simára a túrót tojással és cukorral, add hozzá a vajat és keményítőt, majd süsd, amíg megszilárdul, és a közepe eléri a 71 °C-ot."
+    },
+    "957": {
+      "source": "DE:Ofenschlupfer",
+      "name": "Ofenschlupfer – almás kenyérpuding",
+      "ingredients": "kenyér, alma, tej, tojás, cukor",
+      "preparation": "Rétegezd a kenyeret és almát, öntsd le a tojásos-tejes keverékkel, és süsd, amíg a közepe eléri a 71 °C-ot."
+    },
+    "958": {
+      "source": "GB:Rock cakes",
+      "name": "Rock cakes – aszalt gyümölcsös sütemény",
+      "ingredients": "liszt, vaj, aszalt gyümölcs, cukor, tojás, sütőpor",
+      "preparation": "Morzsold el a vajat a liszttel, add hozzá a gyümölcsöt, cukrot és tojást, kanalazz szabálytalan halmokat egy tepsire, és süsd készre."
+    },
+    "959": {
+      "source": "IE:Brown bread",
+      "name": "Barna ír kenyér",
+      "ingredients": "teljes kiőrlésű liszt, író, szódabikarbóna, só",
+      "preparation": "Röviden keverd össze az alapanyagokat, formázz cipót, és süsd 200 °C-on teljesen készre."
+    },
+    "960": {
+      "source": "RO:Griș cu lapte",
+      "name": "Griș cu lapte – román tejbegríz",
+      "ingredients": "búzadara, tej, cukor, vanília, lekvár",
+      "preparation": "Keverd a búzadarát forró tejbe, főzd sűrűre, édesítsd, és lekvárral tálald."
+    },
+    "961": {
+      "source": "HU:Mákos guba",
+      "name": "Mákos guba",
+      "ingredients": "kifli vagy zsemle, tej, darált mák, cukor",
+      "preparation": "Puhítsd meg a felszeletelt péksüteményt meleg tejben, keverd össze darált mákkal és cukorral, majd rövid ideig süsd, amíg átforrósodik."
+    },
+    "962": {
+      "source": "IT:Pasta alla puttanesca",
+      "name": "Pasta alla puttanesca – olajbogyós-kapris tészta",
+      "ingredients": "tészta, paradicsom, olajbogyó, kapribogyó, fokhagyma, szardella",
+      "preparation": "Főzd össze a paradicsomot fokhagymával, olajbogyóval, kapribogyóval és szardellával, majd keverd össze a főtt tésztával."
+    },
+    "963": {
+      "source": "IT:Crostini ai funghi",
+      "name": "Crostini ai funghi – gombás pirítós",
+      "ingredients": "kenyér, termesztett gomba, fokhagyma, petrezselyem, olaj",
+      "preparation": "Pirítsd puhára az apróra vágott gombát fokhagymával, ízesítsd petrezselyemmel, és kanalazd pirított kenyérre."
+    },
+    "964": {
+      "source": "FR:Financiers",
+      "name": "Financiers – mandulás sütemény",
+      "ingredients": "mandulaliszt, búzaliszt, tojásfehérje, vaj, cukor",
+      "preparation": "Keverd össze a liszteket és a cukrot a tojásfehérjével és barnított vajjal, majd kis formákban süsd készre."
+    },
+    "965": {
+      "source": "FR:Purée de carottes",
+      "name": "Sárgarépapüré",
+      "ingredients": "sárgarépa, vaj, tejszín, só",
+      "preparation": "Főzd puhára a sárgarépát, szűrd le, és turmixold össze vajjal és meleg tejszínnel."
+    },
+    "966": {
+      "source": "ES:Ajo blanco",
+      "name": "Ajo blanco – hideg mandulaleves",
+      "ingredients": "hántolt mandula, kenyér, fokhagyma, olívaolaj, ecet, víz",
+      "preparation": "Turmixold simára a mandulát, megpuhított kenyeret és fokhagymát vízzel, olajjal és ecettel, majd hűtsd le."
+    },
+    "967": {
+      "source": "ES:Pimientos de Padrón",
+      "name": "Pimientos de Padrón – sült padrón paprika",
+      "ingredients": "padrón paprika, olívaolaj, durva szemű só",
+      "preparation": "Mosd meg és szárítsd meg a paprikákat, serpenyőben süsd hólyagosra és puhára, majd szórd meg sóval."
+    },
+    "968": {
+      "source": "PT:Sopa de pedra-style bean soup",
+      "name": "Sopa de pedra jellegű bableves",
+      "ingredients": "főtt vesebab, burgonya, sárgarépa, főtt kolbász, hagyma",
+      "preparation": "Főzd puhára a zöldségeket, add hozzá a főtt babot és kolbászt, forrósítsd át, és ízesítsd."
+    },
+    "969": {
+      "source": "GR:Fava Santorinis-style purée",
+      "name": "Fava Santorinis jellegű borsópüré",
+      "ingredients": "sárga felesborsó, hagyma, olívaolaj, citrom",
+      "preparation": "Főzd a felesborsót hagymával egészen puhára, turmixold simára, és tálald citrommal és olívaolajjal."
+    },
+    "970": {
+      "source": "TR:Zeytinyağlı taze fasulye",
+      "name": "Zeytinyağlı taze fasulye – török olívaolajos zöldbab",
+      "ingredients": "zöldbab, paradicsom, hagyma, olívaolaj",
+      "preparation": "Pirítsd meg a hagymát, add hozzá a megtisztított babot és a paradicsomot, fedd le, és főzd teljesen puhára."
+    },
+    "971": {
+      "source": "UA:Varenyky with potatoes",
+      "name": "Burgonyás vareniki",
+      "ingredients": "liszt, víz, burgonya, hagyma, olaj",
+      "preparation": "Töltsd meg a vékony tésztakorongokat tört burgonyával és pirított hagymával, zárd le, és főzd, amíg a tészta teljesen megfő."
+    },
+    "972": {
+      "source": "UA:Yabluchnyk",
+      "name": "Yabluchnyk – ukrán almás sütemény",
+      "ingredients": "alma, liszt, tojás, cukor, vaj",
+      "preparation": "Rendezd a szeletelt almát sütőtálba, öntsd rá a süteménytésztát, és süsd 180 °C-on készre."
+    },
+    "973": {
+      "source": "MD:Plăcintă with potatoes",
+      "name": "Burgonyás plăcintă",
+      "ingredients": "liszt, víz, olaj, burgonya, hagyma",
+      "preparation": "Töltsd meg a kihúzott tésztát főtt, tört burgonyával és pirított hagymával, hajtsd össze, majd serpenyőben süsd készre."
+    },
+    "974": {
+      "source": "GE:Lobiani",
+      "name": "Lobiani – grúz babos lepény",
+      "ingredients": "liszt, élesztő, víz, teljesen megfőtt vesebab, hagyma",
+      "preparation": "Töltsd meg a megkelt tésztát áttört főtt babbal és pirított hagymával, lapítsd ki, és süsd, amíg a tészta teljesen átsül."
+    },
+    "975": {
+      "source": "AM:Tahn",
+      "name": "Tahn – örmény joghurtital",
+      "ingredients": "pasztőrözött natúr joghurt, hideg ivóvíz, só",
+      "preparation": "Keverd simára a joghurtot hideg vízzel és kevés sóval, hűtve tálald."
+    },
+    "976": {
+      "source": "JP:Daigaku imo",
+      "name": "Daigaku imo – mázas japán édesburgonya",
+      "ingredients": "édesburgonya, olaj, cukor, szójaszósz, szezámmag",
+      "preparation": "Süsd az édesburgonya-darabokat puhára és aranybarnára, forgasd cukros-szójaszószos mázba, és szórd meg szezámmaggal."
+    },
+    "977": {
+      "source": "JP:Satsumaimo gohan",
+      "name": "Satsumaimo gohan – japán édesburgonyás rizs",
+      "ingredients": "rizs, édesburgonya, víz, só",
+      "preparation": "Öblítsd le a rizst, add hozzá a kockázott édesburgonyát és vizet, majd fedő alatt főzd, amíg mindkettő megpuhul."
+    },
+    "978": {
+      "source": "IN:Khichdi with mung dal",
+      "name": "Khichdi mungóbabbal",
+      "ingredients": "rizs, hántolt feles mungóbab, kurkuma, római kömény, ghí",
+      "preparation": "Öblítsd le a rizst és a mungóbabot, főzd kurkumával egészen puhára, végül ízesítsd ghín megpirított római köménnyel."
+    },
+    "979": {
+      "source": "IN:Kanda bhaji",
+      "name": "Kanda bhaji – indiai hagymafánk",
+      "ingredients": "hagyma, csicseriborsóliszt, csili, római kömény, olaj",
+      "preparation": "Keverd össze a szeletelt hagymát liszttel és fűszerekkel, adj hozzá kevés vizet, és kis adagokban süsd teljesen át."
+    },
+    "980": {
+      "source": "CN:Tangyuan with sesame",
+      "name": "Szezámos tangyuan – töltött rizsgombóc",
+      "ingredients": "ragacsos rizsliszt, víz, őrölt szezámmag, cukor",
+      "preparation": "Csomagold az édes szezámos tölteléket rizstésztagolyókba, főzd, amíg a tészta és a töltelék is teljesen megfő és átforrósodik."
+    },
+    "981": {
+      "source": "CN:Snow peas with garlic",
+      "name": "Fokhagymás cukorborsó",
+      "ingredients": "hüvelyes cukorborsó, fokhagyma, olaj, só",
+      "preparation": "Mosd meg és tisztítsd meg az ehető hüvelyeket, pirítsd fokhagymával, amíg megpuhulnak, de még roppanósak, majd ízesítsd."
+    },
+    "982": {
+      "source": "KR:Dubu jorim",
+      "name": "Dubu jorim – koreai párolt tofu",
+      "ingredients": "kemény tofu, szójaszósz, fokhagyma, újhagyma, csili",
+      "preparation": "Pirítsd meg a tofuszeleteket serpenyőben, add hozzá a szójaszószt, fokhagymát, csilit és vizet, majd főzd, amíg átforrósodik és fényes máz borítja."
+    },
+    "983": {
+      "source": "KR:Hobakjuk",
+      "name": "Hobakjuk – koreai tökkása",
+      "ingredients": "sütőtök, ragacsos rizsliszt, víz, só",
+      "preparation": "Főzd puhára a tököt, turmixold össze, keverd bele a vízzel elkevert rizslisztet, és főzd, amíg a liszt teljesen megfő."
+    },
+    "984": {
+      "source": "TH:Pad pak bung",
+      "name": "Pad pak bung – pirított vízi spenót",
+      "ingredients": "termesztett vízi spenót, fokhagyma, csili, szójaszósz, olaj",
+      "preparation": "Alaposan mosd meg a termesztett zöldséget, blansírozd, majd fokhagymával, csilivel és szósszal pirítsd teljesen készre."
+    },
+    "985": {
+      "source": "VN:Chè bắp",
+      "name": "Chè bắp – vietnámi kukoricadesszert",
+      "ingredients": "csemegekukorica, víz, cukor, tápiókakeményítő, kókusztej",
+      "preparation": "Főzd puhára a kukoricát, édesítsd, sűrítsd vízzel elkevert keményítővel, és melegített kókusztejjel tálald."
+    },
+    "986": {
+      "source": "MX:Arroz rojo",
+      "name": "Arroz rojo – mexikói paradicsomos rizs",
+      "ingredients": "rizs, paradicsom, hagyma, fokhagyma, alaplé",
+      "preparation": "Pirítsd röviden a rizst olajon, add hozzá a turmixolt paradicsomot, hagymát és alaplevet, fedd le, és főzd puhára."
+    },
+    "987": {
+      "source": "BR:Cocada",
+      "name": "Cocada – kókuszcukorka",
+      "ingredients": "reszelt kókusz, cukor, víz",
+      "preparation": "Főzd a kókuszt cukorral és vízzel sűrűre, kanalazz adagokat sütőpapírra, és hagyd kihűlni."
+    },
+    "988": {
+      "source": "AR:Tortilla de papas argentina",
+      "name": "Argentin burgonyás omlett",
+      "ingredients": "burgonya, tojás, hagyma, olaj",
+      "preparation": "Párold készre a felszeletelt burgonyát és hagymát, keverd össze felvert tojással, majd mindkét oldalát süsd, amíg teljesen megszilárdul."
+    },
+    "989": {
+      "source": "PE:Quinua atamalada",
+      "name": "Quinua atamalada – sajtos perui quinoa",
+      "ingredients": "quinoa, hagyma, fokhagyma, sárga csilipaszta, sajt",
+      "preparation": "Öblítsd le a quinoát, főzd puhára a megpirított hagymával, fokhagymával, csilipasztával és vízzel, majd keverd hozzá a sajtot."
+    },
+    "990": {
+      "source": "US:Peach cobbler",
+      "name": "Őszibarackos cobbler",
+      "ingredients": "őszibarack, liszt, vaj, tej, cukor, sütőpor",
+      "preparation": "Helyezd a felszeletelt barackot egy sütőtálba, fedd le tésztával, és süsd, amíg a gyümölcs megpuhul és a tészta átsül."
+    },
+    "991": {
+      "source": "US:Boston baked beans",
+      "name": "Bostoni sült bab",
+      "ingredients": "teljesen megfőtt apró fehérbab, hagyma, melasz, mustár",
+      "preparation": "Keverd össze a főtt babot hagymával, melasszal, mustárral és vízzel, majd fedve süsd, amíg átforrósodik és összeérnek az ízek."
+    },
+    "992": {
+      "source": "CA:Maple walnut fudge",
+      "name": "Juharszirupos-diós tejkaramella",
+      "ingredients": "juharszirup, tejszín, vaj, dió",
+      "preparation": "Melegítsd a szirupot és tejszínt a puha golyó állapotáig, kissé hűtsd le, verd fel vajjal, forgasd bele a diót, és hagyd megszilárdulni."
+    },
+    "993": {
+      "source": "AU:Pumpkin scones",
+      "name": "Sütőtökös scone",
+      "ingredients": "sütőtökpüré, liszt, vaj, sütőpor, tej",
+      "preparation": "Morzsold el a lisztet és sütőport a vajjal, adj hozzá tököt és tejet, készíts tésztát, szaggass korongokat, és süsd készre."
+    },
+    "994": {
+      "source": "NZ:Ginger crunch",
+      "name": "Ginger crunch – gyömbéres omlós sütemény",
+      "ingredients": "liszt, vaj, cukor, őrölt gyömbér, aranyszirup",
+      "preparation": "Süss gyömbéres omlós tésztaalapot, vond be meleg gyömbéres vajas-szirupos mázzal, és szeletelés előtt hűtsd le."
+    },
+    "995": {
+      "source": "PL:Kompot z suszu",
+      "name": "Kompot z suszu – lengyel aszaltgyümölcs-kompót",
+      "ingredients": "aszalt alma, körte, szilva, fahéj, víz",
+      "preparation": "Öblítsd le az aszalt gyümölcsöket, főzd puhára fahéjjal, majd lefedve hagyd állni tálalás előtt."
+    },
+    "996": {
+      "source": "DE:Quarkkeulchen",
+      "name": "Quarkkeulchen – német túrós burgonyalepény",
+      "ingredients": "főtt burgonya, túró, tojás, liszt, cukor",
+      "preparation": "Törd össze a burgonyát, keverd össze túróval, tojással és liszttel, formázz pogácsákat, és süsd készre."
+    },
+    "997": {
+      "source": "GB:Flapjacks",
+      "name": "Flapjacks – brit zabszelet",
+      "ingredients": "zabpehely, vaj, aranyszirup, barna cukor",
+      "preparation": "Olvaszd össze a vajat a sziruppal és cukorral, keverd bele a zabpelyhet, nyomkodd sütőformába, és süsd aranybarnára."
+    },
+    "998": {
+      "source": "IE:Coddle",
+      "name": "Coddle – ír kolbászos egytálétel",
+      "ingredients": "burgonya, hagyma, sertéskolbász, alaplé",
+      "preparation": "Rétegezd a burgonyát és hagymát a kolbásszal, add hozzá az alaplevet, és főzd, amíg a burgonya megpuhul, a kolbász pedig eléri a 71 °C-ot."
+    },
+    "999": {
+      "source": "RO:Mâncare de mazăre",
+      "name": "Mâncare de mazăre – román zöldborsóragu",
+      "ingredients": "zöldborsó, sárgarépa, hagyma, paradicsom, kapor",
+      "preparation": "Pirítsd meg a hagymát és sárgarépát, add hozzá a borsót, paradicsomot és vizet, főzd puhára, majd ízesítsd kaporral."
     }
   }
 };
