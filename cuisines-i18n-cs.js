@@ -1,4 +1,4 @@
-/* Czech translation in progress: 900/1000. Not enabled until complete. */
+/* Complete Czech translation: 1000/1000. */
 window.SUNLIGHT_CUISINES_CS={
   "labels": [
     "Světové kuchyně",
@@ -5412,6 +5412,606 @@ window.SUNLIGHT_CUISINES_CS={
       "name": "Bsissa",
       "ingredients": "komerční směs pražené obilné a luštěninové mouky, olivový olej, med",
       "preparation": "Použijte mouku bsissa určenou k přímé konzumaci, smíchejte s olivovým olejem a medem na hustou pastu a podávejte čerstvou."
+    },
+    "900": {
+      "source": "DZ:Kesra",
+      "name": "Kesra",
+      "ingredients": "krupice, olej, voda, sůl",
+      "preparation": "Vetřete olej do krupice, přidejte vodu, vytvarujte placku a opečte z obou stran do úplného propečení."
+    },
+    "901": {
+      "source": "ET:Azifa",
+      "name": "Azifa",
+      "ingredients": "čočka, cibule, hořčice, citron, zelené chilli",
+      "preparation": "Čočku uvařte doměkka, rychle zchlaďte a promíchejte s nasekanou cibulí, hořčicí, citronem a chilli."
+    },
+    "902": {
+      "source": "NG:Puff puff",
+      "name": "Puff puff",
+      "ingredients": "mouka, droždí, cukr, voda, olej",
+      "preparation": "Smíchejte kynuté těsto, nechte vykynout a smažte malé lžíce těsta dozlatova a do úplného propečení uvnitř."
+    },
+    "903": {
+      "source": "GH:Tatale",
+      "name": "Tatale",
+      "ingredients": "zralé plantainy, mouka, cibule, zázvor, olej",
+      "preparation": "Plantainy rozmačkejte, smíchejte s moukou, strouhanou cibulí a zázvorem a smažte malé placky do úplného propečení."
+    },
+    "904": {
+      "source": "KE:Mahamri",
+      "name": "Mahamri",
+      "ingredients": "mouka, kokosové mléko, droždí, cukr, kardamom, olej",
+      "preparation": "Vypracujte kynuté těsto s kokosovým mlékem, nechte vykynout, nakrájejte trojúhelníky a smažte dozlatova a do úplného propečení uvnitř."
+    },
+    "905": {
+      "source": "TZ:Kachori with potatoes",
+      "name": "Kachori s bramborami",
+      "ingredients": "brambory, cizrnová mouka, chilli, koriandr, olej",
+      "preparation": "Vařené brambory rozmačkejte s kořením, vytvarujte kuličky, obalte v cizrnovém těstíčku a smažte do úplného propečení."
+    },
+    "906": {
+      "source": "UG:Katogo with beans",
+      "name": "Katogo s fazolemi",
+      "ingredients": "zelené banány na vaření, uvařené fazole, cibule, rajčata",
+      "preparation": "Banány oloupejte, duste s cibulí a rajčaty doměkka, přidejte zcela uvařené fazole a důkladně prohřejte."
+    },
+    "907": {
+      "source": "ZA:Vetkoek",
+      "name": "Vetkoek",
+      "ingredients": "mouka, droždí, voda, sůl, olej",
+      "preparation": "Vypracujte kynuté těsto, nechte vykynout, rozdělte na malé kousky a smažte do úplného propečení a zezlátnutí."
+    },
+    "908": {
+      "source": "ZA:Soetkoekies",
+      "name": "Soetkoekies",
+      "ingredients": "mouka, máslo, cukr, vejce, skořice, zázvor",
+      "preparation": "Připravte kořeněné sušenkové těsto, vychlaďte, vyválejte a vykrojte tvary, pečte při 175 °C do propečení."
+    },
+    "909": {
+      "source": "IT:Pasta aglio e olio",
+      "name": "Pasta aglio e olio",
+      "ingredients": "těstoviny, česnek, olivový olej, chilli",
+      "preparation": "Uvařte těstoviny; česnek a chilli mírně orestujte na oleji, promíchejte s těstovinami a vodou z vaření."
+    },
+    "910": {
+      "source": "IT:Pasta e fagioli",
+      "name": "Pasta e fagioli",
+      "ingredients": "těstoviny, uvařené fazole, rajčata, cibule, rozmarýn",
+      "preparation": "Fazole povařte s rajčaty a cibulí, přidejte těstoviny a vodu a vařte doměkka."
+    },
+    "911": {
+      "source": "IT:Farinata",
+      "name": "Farinata",
+      "ingredients": "cizrnová mouka, voda, olivový olej, sůl",
+      "preparation": "Řídké těsto nechte odpočinout, nalijte do vymazané nádoby a pečte při vysoké teplotě do úplného ztuhnutí."
+    },
+    "912": {
+      "source": "IT:Gnocchi di patate",
+      "name": "Bramborové gnocchi",
+      "ingredients": "brambory, mouka, vejce, sůl",
+      "preparation": "Vařené brambory rozmačkejte, smíchejte s moukou a vejcem, vytvarujte malé noky a uvařte."
+    },
+    "913": {
+      "source": "FR:Madeleines",
+      "name": "Madeleines",
+      "ingredients": "mouka, máslo, vejce, cukr, citronová kůra",
+      "preparation": "Vyšlehejte vejce s cukrem, vmíchejte mouku, máslo a citronovou kůru a pečte ve formičkách do propečení."
+    },
+    "914": {
+      "source": "FR:Pain perdu",
+      "name": "Francouzský toast (pain perdu)",
+      "ingredients": "chléb, vejce, mléko, cukr, máslo",
+      "preparation": "Chléb namočte do směsi vajec a mléka a smažte z obou stran do úplného propečení."
+    },
+    "915": {
+      "source": "FR:Carottes râpées",
+      "name": "Salát ze strouhané mrkve",
+      "ingredients": "mrkev, citron, olej, petržel",
+      "preparation": "Mrkev omyjte a nastrouhejte, promíchejte s citronovou šťávou, olejem a petrželí."
+    },
+    "916": {
+      "source": "ES:Papas arrugadas",
+      "name": "Papas arrugadas",
+      "ingredients": "malé brambory, sůl, voda",
+      "preparation": "Omyté brambory vařte v osolené vodě doměkka, sceďte a krátce nechte oschnout v horkém hrnci."
+    },
+    "917": {
+      "source": "ES:Espinacas con garbanzos",
+      "name": "Špenát s cizrnou",
+      "ingredients": "špenát, uvařená cizrna, česnek, chléb, římský kmín",
+      "preparation": "Orestujte česnek a chléb, rozmačkejte s římským kmínem, přidejte špenát a cizrnu a důkladně prohřejte."
+    },
+    "918": {
+      "source": "ES:Churros",
+      "name": "Churros",
+      "ingredients": "mouka, voda, sůl, olej, cukr",
+      "preparation": "Vmíchejte mouku do horké osolené vody, vytlačte krátké proužky a smažte do úplného propečení, posypte cukrem."
+    },
+    "919": {
+      "source": "PT:Pão de ló",
+      "name": "Pão de ló",
+      "ingredients": "vejce, cukr, mouka",
+      "preparation": "Vejce s cukrem vyšlehejte do nadýchané pěny, vmíchejte mouku a pečte do úplného ztuhnutí středu."
+    },
+    "920": {
+      "source": "PT:Salada de grão",
+      "name": "Cizrnový salát",
+      "ingredients": "uvařená cizrna, cibule, petržel, olivový olej, ocet",
+      "preparation": "Vychladlou cizrnu promíchejte s nadrobno nasekanou cibulí, petrželí, olejem a octem."
+    },
+    "921": {
+      "source": "GR:Fakes soupa",
+      "name": "Fakes soupa",
+      "ingredients": "čočka, cibule, mrkev, česnek, rajčata, bobkový list",
+      "preparation": "Propláchnutou čočku vařte se zeleninou a bobkovým listem doměkka, vyjměte list a dochuťte."
+    },
+    "922": {
+      "source": "GR:Kolokithokeftedes",
+      "name": "Kolokithokeftedes",
+      "ingredients": "cuketa, feta, vejce, mouka, kopr",
+      "preparation": "Nastrouhanou cuketu vymačkejte, smíchejte s fetou, vejcem, moukou a koprem a smažte placičky do propečení."
+    },
+    "923": {
+      "source": "TR:Sütlaç",
+      "name": "Sütlaç",
+      "ingredients": "rýže, mléko, cukr, škrob",
+      "preparation": "Rýži uvařte doměkka, přidejte mléko a cukr, zahustěte rozmíchaným škrobem a vychlaďte."
+    },
+    "924": {
+      "source": "TR:Mücver",
+      "name": "Mücver",
+      "ingredients": "cuketa, vejce, mouka, kopr, jarní cibulka",
+      "preparation": "Nastrouhanou cuketu vymačkejte, smíchejte s vejci, moukou a bylinkami a smažte malé placičky do propečení."
+    },
+    "925": {
+      "source": "UA:Shulyky",
+      "name": "Šulyky",
+      "ingredients": "mouka, voda, olej, mák, med",
+      "preparation": "Upečte tenkou nekynutou placku, nalámejte na kousky a krátce namočte do směsi mletého máku a medu."
+    },
+    "926": {
+      "source": "UA:Kulesh",
+      "name": "Kuleš",
+      "ingredients": "jáhly, brambory, cibule, mrkev, olej",
+      "preparation": "Propláchnuté jáhly a brambory nakrájené na kostky vařte ve vodě, přidejte orestovanou cibuli a mrkev a vařte doměkka."
+    },
+    "927": {
+      "source": "MD:Mucenici moldovenești",
+      "name": "Mucenici moldovenești",
+      "ingredients": "mouka, droždí, mléko, cukr, med, vlašské ořechy",
+      "preparation": "Z vykynutého sladkého těsta vytvarujte osmičky, upečte do propečení, potřete medem a posypte ořechy."
+    },
+    "928": {
+      "source": "GE:Gozinaki",
+      "name": "Gozinaki",
+      "ingredients": "vlašské ořechy, med, cukr",
+      "preparation": "Nasekané ořechy opražte, vmíchejte do hustého horkého medového sirupu, opatrně rozetřete na pečicí papír a před krájením nechte vychladnout."
+    },
+    "929": {
+      "source": "AM:Anoush abour",
+      "name": "Anoush abour",
+      "ingredients": "pšeničná zrna, sušené meruňky, rozinky, cukr, ořechy",
+      "preparation": "Namočenou pšenici uvařte úplně doměkka, přidejte sušené ovoce a cukr, povařte a ozdobte ořechy."
+    },
+    "930": {
+      "source": "JP:Goma-ae",
+      "name": "Goma-ae",
+      "ingredients": "špenát, sezamová semínka, sójová omáčka, cukr",
+      "preparation": "Špenát spařte, sceďte, vymačkejte a promíchejte s mletým opraženým sezamem, sójovou omáčkou a cukrem."
+    },
+    "931": {
+      "source": "JP:Dorayaki",
+      "name": "Dorayaki",
+      "ingredients": "mouka, vejce, cukr, kypřicí prášek, sladká pasta z fazolí adzuki",
+      "preparation": "Upečte malé sladké lívance do propečení a po dvou je slepte připravenou fazolovou pastou."
+    },
+    "932": {
+      "source": "JP:Korokke",
+      "name": "Korokke",
+      "ingredients": "brambory, cibule, mouka, vejce, panko",
+      "preparation": "Vařené brambory rozmačkejte s orestovanou cibulí, vytvarujte krokety, obalte v mouce, vejci a panko a smažte do propečení."
+    },
+    "933": {
+      "source": "IN:Dhokla",
+      "name": "Dhokla",
+      "ingredients": "cizrnová mouka, voda, jogurt, kypřidlo, hořčičná semínka",
+      "preparation": "Smíchejte těsto s kypřidlem, vařte v páře v mělké nádobě do úplného ztuhnutí a ozdobte hořčičnými semínky rozvoněnými na oleji."
+    },
+    "934": {
+      "source": "IN:Rajma",
+      "name": "Rajma",
+      "ingredients": "zcela uvařené červené fazole, cibule, rajčata, zázvor, koření",
+      "preparation": "Cibuli, zázvor, rajčata a koření povařte na omáčku, přidejte zcela uvařené fazole a poduste."
+    },
+    "935": {
+      "source": "IN:Carrot halwa",
+      "name": "Mrkvová halwa",
+      "ingredients": "mrkev, mléko, ghí, cukr, kardamom",
+      "preparation": "Nastrouhanou mrkev vařte v mléce doměkka, přidejte ghí a cukr a vařte do zhoustnutí."
+    },
+    "936": {
+      "source": "CN:Congee with pumpkin",
+      "name": "Rýžová kaše s dýní",
+      "ingredients": "rýže, dýně, voda",
+      "preparation": "Propláchnutou rýži a dýni nakrájenou na kostky vařte v dostatku vody, dokud obojí zcela nezměkne."
+    },
+    "937": {
+      "source": "CN:Garlic bok choy",
+      "name": "Pak choi s česnekem",
+      "ingredients": "pak choi, česnek, olej, sójová omáčka",
+      "preparation": "Listy omyjte a oddělte, orestujte česnek a stonky, přidejte listy a vařte doměkka."
+    },
+    "938": {
+      "source": "CN:Steamed egg custard",
+      "name": "Vaječný krém v páře",
+      "ingredients": "vejce, voda, sůl, sezamový olej",
+      "preparation": "Vejce rozšlehejte s vodou, sceďte a mírně vařte v páře do úplného ztuhnutí a teploty středu 71 °C."
+    },
+    "939": {
+      "source": "KR:Gamja jorim",
+      "name": "Gamja jorim",
+      "ingredients": "brambory, sójová omáčka, cukr, česnek, sezam",
+      "preparation": "Kostky brambor duste se sójovou omáčkou, cukrem a česnekem doměkka a do vytvoření glazury."
+    },
+    "940": {
+      "source": "KR:Sigeumchi namul",
+      "name": "Sigeumchi namul",
+      "ingredients": "špenát, česnek, sezamový olej, sójová omáčka",
+      "preparation": "Omytý špenát spařte, vymačkejte a ochuťte česnekem, sezamovým olejem a sójovou omáčkou."
+    },
+    "941": {
+      "source": "TH:Khanom chan",
+      "name": "Khanom chan",
+      "ingredients": "tapiokový škrob, rýžová mouka, kokosové mléko, cukr, pandan",
+      "preparation": "Smíchejte těsto, rozdělte a jednu část ochuťte pandanem; postupně vařte tenké vrstvy v páře do úplného uvaření."
+    },
+    "942": {
+      "source": "TH:Khao niao sangkhaya",
+      "name": "Khao niao sangkhaya",
+      "ingredients": "lepkavá rýže, kokosové mléko, vejce, palmový cukr",
+      "preparation": "Namočenou rýži uvařte v páře doměkka; kokosový vaječný krém vařte v páře zvlášť do úplného ztuhnutí při 71 °C, podávejte společně."
+    },
+    "943": {
+      "source": "VN:Chè đậu xanh",
+      "name": "Chè đậu xanh",
+      "ingredients": "půlené fazole mungo, kokosové mléko, cukr, voda",
+      "preparation": "Namočené mungo uvařte doměkka, přidejte kokosové mléko a cukr a povařte do krémové konzistence."
+    },
+    "944": {
+      "source": "VN:Bánh khoai lang",
+      "name": "Bánh khoai lang",
+      "ingredients": "batáty, mouka, voda, cukr, olej",
+      "preparation": "Tenké proužky batátů obalte v lehkém těstíčku a smažte malé porce doměkka a do úplného propečení."
+    },
+    "945": {
+      "source": "MX:Sopa de fideo",
+      "name": "Sopa de fideo",
+      "ingredients": "tenké nudle, rajčata, cibule, česnek, vývar",
+      "preparation": "Nudle opražte na oleji, přidejte rozmixovaná rajčata a vývar a vařte do změknutí nudlí."
+    },
+    "946": {
+      "source": "MX:Molletes",
+      "name": "Molletes",
+      "ingredients": "housky, vařené restované fazole, sýr, salsa",
+      "preparation": "Housky rozkrojte, potřete fazolemi, posypte sýrem a pečte do důkladného prohřátí a rozpuštění sýra; přidejte salsu."
+    },
+    "947": {
+      "source": "BR:Canjica",
+      "name": "Canjica",
+      "ingredients": "bílá kukuřice hominy, mléko, kokosové mléko, cukr, skořice",
+      "preparation": "Kukuřici hominy namočte a uvařte podle návodu na obalu doměkka, přidejte oba druhy mléka a cukr a povařte."
+    },
+    "948": {
+      "source": "BR:Bolo de fubá",
+      "name": "Bolo de fubá",
+      "ingredients": "kukuřičná krupice, mouka, vejce, mléko, cukr, kypřicí prášek",
+      "preparation": "Smíchejte koláčové těsto a pečte při 180 °C, dokud špejle zapíchnutá do středu nevyjde čistá."
+    },
+    "949": {
+      "source": "AR:Chimichurri",
+      "name": "Chimichurri",
+      "ingredients": "petržel, česnek, oregano, ocet, olej",
+      "preparation": "Omyté bylinky a česnek nasekejte, smíchejte s octem a olejem, uchovávejte v lednici a brzy spotřebujte."
+    },
+    "950": {
+      "source": "PE:Mazamorra morada",
+      "name": "Mazamorra morada",
+      "ingredients": "fialová kukuřice, ananas, skořice, cukr, škrob",
+      "preparation": "Fialovou kukuřici povařte s kořením, sceďte, přidejte nakrájený ananas a cukr a zahustěte škrobem."
+    },
+    "951": {
+      "source": "US:Coleslaw",
+      "name": "Coleslaw",
+      "ingredients": "zelí, mrkev, majonéza, ocet, cukr",
+      "preparation": "Omytou zeleninu nakrouhejte, promíchejte se zálivkou a do podávání uchovávejte v lednici."
+    },
+    "952": {
+      "source": "US:Pumpkin pie",
+      "name": "Dýňový koláč",
+      "ingredients": "koláčové těsto, dýňové pyré, vejce, mléko, cukr, koření",
+      "preparation": "Těsto naplňte dýňovým krémem a pečte do úplného ztuhnutí a teploty středu 71 °C."
+    },
+    "953": {
+      "source": "CA:BeaverTails-style pastry",
+      "name": "Pečivo ve stylu BeaverTails",
+      "ingredients": "mouka, droždí, mléko, cukr, olej, skořice",
+      "preparation": "Vykynuté těsto vytvarujte do tenkých oválů, smažte do úplného propečení a posypte skořicovým cukrem."
+    },
+    "954": {
+      "source": "AU:Vanilla slice",
+      "name": "Vanilkové řezy",
+      "ingredients": "listové těsto, mléko, pudinkový prášek, cukr, vanilka",
+      "preparation": "Pláty těsta upečte dokřupava, připravte hustý pudink podle návodu, navrstvěte a nechte ztuhnout v lednici."
+    },
+    "955": {
+      "source": "NZ:Hokey pokey",
+      "name": "Hokey pokey",
+      "ingredients": "cukr, zlatý sirup, jedlá soda",
+      "preparation": "Cukr a sirup vařte do stadia tvrdého lomu, odstavte, vmíchejte jedlou sodu a opatrně nalijte na pečicí papír, kde směs vychladne."
+    },
+    "956": {
+      "source": "PL:Sernik",
+      "name": "Sernik",
+      "ingredients": "čerstvý sýr, vejce, cukr, máslo, škrob",
+      "preparation": "Sýr rozmixujte s vejci a cukrem, přidejte máslo a škrob a pečte do ztuhnutí a teploty středu 71 °C."
+    },
+    "957": {
+      "source": "DE:Ofenschlupfer",
+      "name": "Ofenschlupfer",
+      "ingredients": "chléb, jablka, mléko, vejce, cukr",
+      "preparation": "Navrstvěte chléb a jablka, přelijte směsí vajec a mléka a pečte, dokud střed nedosáhne 71 °C."
+    },
+    "958": {
+      "source": "GB:Rock cakes",
+      "name": "Rock cakes",
+      "ingredients": "mouka, máslo, sušené ovoce, cukr, vejce, kypřicí prášek",
+      "preparation": "Vetřete máslo do mouky, přidejte ovoce, cukr a vejce, na plech dávejte nepravidelné hromádky a pečte do propečení."
+    },
+    "959": {
+      "source": "IE:Brown bread",
+      "name": "Celozrnný chléb",
+      "ingredients": "celozrnná mouka, podmáslí, jedlá soda, sůl",
+      "preparation": "Suroviny krátce promíchejte, vytvarujte bochník a pečte při 200 °C do úplného propečení."
+    },
+    "960": {
+      "source": "RO:Griș cu lapte",
+      "name": "Griș cu lapte",
+      "ingredients": "krupice, mléko, cukr, vanilka, džem",
+      "preparation": "Krupici zašlehejte do horkého mléka, vařte do zhoustnutí, oslaďte a podávejte s džemem."
+    },
+    "961": {
+      "source": "HU:Mákos guba",
+      "name": "Mákos guba",
+      "ingredients": "rohlíky, mléko, mletý mák, cukr",
+      "preparation": "Nakrájené rohlíky změkčete v teplém mléce, smíchejte s mletým mákem a cukrem a krátce pečte do prohřátí."
+    },
+    "962": {
+      "source": "IT:Pasta alla puttanesca",
+      "name": "Pasta alla puttanesca",
+      "ingredients": "těstoviny, rajčata, olivy, kapary, česnek, ančovičky",
+      "preparation": "Rajčata povařte s česnekem, olivami, kapary a ančovičkami; promíchejte s uvařenými těstovinami."
+    },
+    "963": {
+      "source": "IT:Crostini ai funghi",
+      "name": "Crostini s houbami",
+      "ingredients": "chléb, pěstované houby, česnek, petržel, olej",
+      "preparation": "Nasekané houby tepelně upravte s česnekem doměkka, dochuťte petrželí a naneste na opečený chléb."
+    },
+    "964": {
+      "source": "FR:Financiers",
+      "name": "Financiers",
+      "ingredients": "mandlová mouka, pšeničná mouka, bílky, máslo, cukr",
+      "preparation": "Smíchejte obě mouky a cukr s bílky a zhnědlým máslem, pečte v malých formičkách do propečení."
+    },
+    "965": {
+      "source": "FR:Purée de carottes",
+      "name": "Mrkvové pyré",
+      "ingredients": "mrkev, máslo, smetana, sůl",
+      "preparation": "Mrkev uvařte doměkka, sceďte a rozmixujte s máslem a teplou smetanou."
+    },
+    "966": {
+      "source": "ES:Ajo blanco",
+      "name": "Ajo blanco",
+      "ingredients": "spařené mandle, chléb, česnek, olivový olej, ocet, voda",
+      "preparation": "Mandle, změklý chléb a česnek rozmixujte s vodou, olejem a octem dohladka; vychlaďte."
+    },
+    "967": {
+      "source": "ES:Pimientos de Padrón",
+      "name": "Pimientos de Padrón",
+      "ingredients": "papričky Padrón, olivový olej, hrubá sůl",
+      "preparation": "Papričky omyjte a osušte, smažte na pánvi, dokud nezměknou a nevytvoří se na nich puchýřky, posypte solí."
+    },
+    "968": {
+      "source": "PT:Sopa de pedra-style bean soup",
+      "name": "Fazolová polévka ve stylu sopa de pedra",
+      "ingredients": "uvařené červené fazole, brambory, mrkev, tepelně upravená klobása, cibule",
+      "preparation": "Zeleninu vařte doměkka, přidejte uvařené fazole a klobásu, důkladně prohřejte a dochuťte."
+    },
+    "969": {
+      "source": "GR:Fava Santorinis-style purée",
+      "name": "Hrachové pyré ve stylu fava Santorinis",
+      "ingredients": "žlutý půlený hrách, cibule, olivový olej, citron",
+      "preparation": "Půlený hrách vařte s cibulí úplně doměkka, rozmixujte a podávejte s citronem a olivovým olejem."
+    },
+    "970": {
+      "source": "TR:Zeytinyağlı taze fasulye",
+      "name": "Zeytinyağlı taze fasulye",
+      "ingredients": "zelené fazolky, rajčata, cibule, olivový olej",
+      "preparation": "Orestujte cibuli, přidejte očištěné fazolky a rajčata, zakryjte a duste do úplného změknutí."
+    },
+    "971": {
+      "source": "UA:Varenyky with potatoes",
+      "name": "Varenyky s bramborami",
+      "ingredients": "mouka, voda, brambory, cibule, olej",
+      "preparation": "Tenká kolečka těsta naplňte bramborovou kaší a osmaženou cibulí, uzavřete a vařte do uvaření těsta."
+    },
+    "972": {
+      "source": "UA:Yabluchnyk",
+      "name": "Jablučnyk",
+      "ingredients": "jablka, mouka, vejce, cukr, máslo",
+      "preparation": "Nakrájená jablka rozložte do zapékací nádoby, přelijte koláčovým těstem a pečte při 180 °C do propečení."
+    },
+    "973": {
+      "source": "MD:Plăcintă with potatoes",
+      "name": "Plăcintă s bramborami",
+      "ingredients": "mouka, voda, olej, brambory, cibule",
+      "preparation": "Roztažené těsto naplňte vařenými rozmačkanými bramborami a orestovanou cibulí, přeložte a smažte na pánvi do propečení."
+    },
+    "974": {
+      "source": "GE:Lobiani",
+      "name": "Lobiani",
+      "ingredients": "mouka, droždí, voda, zcela uvařené červené fazole, cibule",
+      "preparation": "Vykynuté těsto naplňte rozmačkanými uvařenými fazolemi a orestovanou cibulí, zploštěte a pečte do propečení těsta."
+    },
+    "975": {
+      "source": "AM:Tahn",
+      "name": "Tahn",
+      "ingredients": "pasterizovaný bílý jogurt, studená pitná voda, sůl",
+      "preparation": "Jogurt vyšlehejte se studenou vodou a trochou soli dohladka, podávejte vychlazený."
+    },
+    "976": {
+      "source": "JP:Daigaku imo",
+      "name": "Daigaku imo",
+      "ingredients": "batáty, olej, cukr, sójová omáčka, sezam",
+      "preparation": "Kousky batátů tepelně upravte doměkka a dozlatova, promíchejte v glazuře z cukru a sójové omáčky a posypte sezamem."
+    },
+    "977": {
+      "source": "JP:Satsumaimo gohan",
+      "name": "Satsumaimo gohan",
+      "ingredients": "rýže, batáty, voda, sůl",
+      "preparation": "Rýži propláchněte, přidejte batáty nakrájené na kostky a vodu a vařte zakryté, dokud obojí nezměkne."
+    },
+    "978": {
+      "source": "IN:Khichdi with mung dal",
+      "name": "Khichdi s mung dal",
+      "ingredients": "rýže, půlené fazole mungo, kurkuma, římský kmín, ghí",
+      "preparation": "Rýži a mungo propláchněte, vařte s kurkumou úplně doměkka a dokončete římským kmínem rozvoněným na ghí."
+    },
+    "979": {
+      "source": "IN:Kanda bhaji",
+      "name": "Kanda bhaji",
+      "ingredients": "cibule, cizrnová mouka, chilli, římský kmín, olej",
+      "preparation": "Nakrájenou cibuli smíchejte s moukou a kořením, přidejte trochu vody a smažte malé porce do úplného propečení."
+    },
+    "980": {
+      "source": "CN:Tangyuan with sesame",
+      "name": "Tangyuan se sezamem",
+      "ingredients": "mouka z lepkavé rýže, voda, mletý sezam, cukr",
+      "preparation": "Sladkou sezamovou náplň zabalte do kuliček z rýžového těsta, vařte, dokud těsto i náplň nejsou horké a úplně uvařené."
+    },
+    "981": {
+      "source": "CN:Snow peas with garlic",
+      "name": "Cukrový hrášek s česnekem",
+      "ingredients": "cukrový hrášek, česnek, olej, sůl",
+      "preparation": "Jedlé lusky omyjte a očistěte, orestujte s česnekem do změknutí při zachování křupavosti a dochuťte."
+    },
+    "982": {
+      "source": "KR:Dubu jorim",
+      "name": "Dubu jorim",
+      "ingredients": "pevné tofu, sójová omáčka, česnek, jarní cibulka, chilli",
+      "preparation": "Plátky tofu opečte na pánvi, přidejte sójovou omáčku, česnek, chilli a vodu a duste do prohřátí a vytvoření glazury."
+    },
+    "983": {
+      "source": "KR:Hobakjuk",
+      "name": "Hobakjuk",
+      "ingredients": "dýně, mouka z lepkavé rýže, voda, sůl",
+      "preparation": "Dýni uvařte doměkka, rozmixujte, zašlehejte rozmíchanou rýžovou mouku a vařte do úplného uvaření mouky."
+    },
+    "984": {
+      "source": "TH:Pad pak bung",
+      "name": "Pad pak bung",
+      "ingredients": "pěstovaný vodní špenát, česnek, chilli, sójová omáčka, olej",
+      "preparation": "Pěstovanou listovou zeleninu důkladně omyjte, spařte a orestujte s česnekem, chilli a omáčkou do úplného uvaření."
+    },
+    "985": {
+      "source": "VN:Chè bắp",
+      "name": "Chè bắp",
+      "ingredients": "sladká kukuřice, voda, cukr, tapiokový škrob, kokosové mléko",
+      "preparation": "Kukuřici vařte doměkka, oslaďte a zahustěte rozmíchaným škrobem, podávejte s ohřátým kokosovým mlékem."
+    },
+    "986": {
+      "source": "MX:Arroz rojo",
+      "name": "Arroz rojo",
+      "ingredients": "rýže, rajčata, cibule, česnek, vývar",
+      "preparation": "Rýži krátce opražte na oleji, přidejte rozmixovaná rajčata, cibuli a vývar, zakryjte a vařte doměkka."
+    },
+    "987": {
+      "source": "BR:Cocada",
+      "name": "Cocada",
+      "ingredients": "strouhaný kokos, cukr, voda",
+      "preparation": "Kokos vařte s cukrem a vodou do zhoustnutí, lžící klaďte porce na pečicí papír a nechte vychladnout."
+    },
+    "988": {
+      "source": "AR:Tortilla de papas argentina",
+      "name": "Argentinská bramborová tortilla",
+      "ingredients": "brambory, vejce, cibule, olej",
+      "preparation": "Nakrájené brambory a cibuli tepelně upravte, smíchejte s rozšlehanými vejci a smažte z obou stran do úplného ztuhnutí."
+    },
+    "989": {
+      "source": "PE:Quinua atamalada",
+      "name": "Quinua atamalada",
+      "ingredients": "quinoa, cibule, česnek, žlutá chilli pasta, sýr",
+      "preparation": "Quinou propláchněte, vařte s orestovanými aromatickými přísadami a vodou doměkka, vmíchejte sýr."
+    },
+    "990": {
+      "source": "US:Peach cobbler",
+      "name": "Broskvový cobbler",
+      "ingredients": "broskve, mouka, máslo, mléko, cukr, kypřicí prášek",
+      "preparation": "Nakrájené broskve vložte do nádoby, překryjte těstem a pečte do změknutí ovoce a propečení vrchní vrstvy."
+    },
+    "991": {
+      "source": "US:Boston baked beans",
+      "name": "Bostonské pečené fazole",
+      "ingredients": "zcela uvařené drobné bílé fazole, cibule, melasa, hořčice",
+      "preparation": "Uvařené fazole smíchejte s cibulí, melasou, hořčicí a vodou, pečte zakryté, dokud není směs horká a chutě se nepropojí."
+    },
+    "992": {
+      "source": "CA:Maple walnut fudge",
+      "name": "Javorový fudge s vlašskými ořechy",
+      "ingredients": "javorový sirup, smetana, máslo, vlašské ořechy",
+      "preparation": "Sirup se smetanou zahřejte do stadia měkké kuličky, nechte mírně vychladnout, vyšlehejte s máslem, vmíchejte ořechy a nechte ztuhnout."
+    },
+    "993": {
+      "source": "AU:Pumpkin scones",
+      "name": "Dýňové scones",
+      "ingredients": "dýňové pyré, mouka, máslo, kypřicí prášek, mléko",
+      "preparation": "Mouku s kypřicím práškem smíchejte s máslem, přidejte dýni a mléko a vytvořte těsto, vykrojte kolečka a upečte do propečení."
+    },
+    "994": {
+      "source": "NZ:Ginger crunch",
+      "name": "Ginger crunch",
+      "ingredients": "mouka, máslo, cukr, mletý zázvor, zlatý sirup",
+      "preparation": "Upečte základ ze zázvorového křehkého těsta, přelijte teplou zázvorovou polevou z másla a sirupu a před krájením nechte vychladnout."
+    },
+    "995": {
+      "source": "PL:Kompot z suszu",
+      "name": "Kompot ze sušeného ovoce",
+      "ingredients": "sušená jablka, hrušky, švestky, skořice, voda",
+      "preparation": "Sušené ovoce propláchněte, vařte se skořicí doměkka, zakryjte a před podáváním nechte vylouhovat."
+    },
+    "996": {
+      "source": "DE:Quarkkeulchen",
+      "name": "Quarkkeulchen",
+      "ingredients": "vařené brambory, tvaroh, vejce, mouka, cukr",
+      "preparation": "Brambory rozmačkejte, smíchejte s tvarohem, vejcem a moukou, vytvarujte placičky a smažte do propečení."
+    },
+    "997": {
+      "source": "GB:Flapjacks",
+      "name": "Flapjacks",
+      "ingredients": "ovesné vločky, máslo, zlatý sirup, hnědý cukr",
+      "preparation": "Rozpusťte máslo se sirupem a cukrem, vmíchejte vločky, vtlačte do formy a pečte dozlatova."
+    },
+    "998": {
+      "source": "IE:Coddle",
+      "name": "Coddle",
+      "ingredients": "brambory, cibule, vepřové klobásy, vývar",
+      "preparation": "Navrstvěte brambory a cibuli s klobásami, přidejte vývar a vařte, dokud brambory nezměknou a klobásy nedosáhnou 71 °C."
+    },
+    "999": {
+      "source": "RO:Mâncare de mazăre",
+      "name": "Mâncare de mazăre",
+      "ingredients": "zelený hrášek, mrkev, cibule, rajčata, kopr",
+      "preparation": "Orestujte cibuli a mrkev, přidejte hrášek, rajčata a vodu, duste doměkka a dokončete koprem."
     }
   }
 };
