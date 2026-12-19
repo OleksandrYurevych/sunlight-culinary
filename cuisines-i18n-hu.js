@@ -1,4 +1,4 @@
-/* Hungarian translation in progress: 300/1000. Not enabled until complete. */
+/* Hungarian translation in progress: 400/1000. Not enabled until complete. */
 window.SUNLIGHT_CUISINES_HU={
   "labels": [
     "A világ konyhái",
@@ -1812,6 +1812,606 @@ window.SUNLIGHT_CUISINES_HU={
       "name": "Banitsa",
       "ingredients": "rétestészta, sirene sajt, tojás, joghurt, olaj",
       "preparation": "A tésztalapokat töltse meg sajttal, tojással és joghurttal, tekerje fel és helyezze sütőedénybe, 180 °C-on süsse aranybarnára és a töltelék 71 °C-os hőmérsékletéig."
+    },
+    "300": {
+      "source": "BG:Tarator",
+      "name": "Tarator",
+      "ingredients": "joghurt, uborka, fokhagyma, kapor, dió, víz",
+      "preparation": "A megmosott, felaprított uborkát keverje össze joghurttal, ivóvízzel, fokhagymával, kaporral és dióval; tálalás előtt hűtse le."
+    },
+    "301": {
+      "source": "BG:Mish-mash",
+      "name": "Mish-mash",
+      "ingredients": "tojás, paprika, paradicsom, sirene sajt, hagyma",
+      "preparation": "A zöldségeket pirítsa puhára, adja hozzá a sajtot és felvert tojást, főzze a tojás teljes megszilárdulásáig."
+    },
+    "302": {
+      "source": "BG:Bob chorba",
+      "name": "Bob chorba",
+      "ingredients": "főtt fehérbab, sárgarépa, hagyma, paradicsom, menta",
+      "preparation": "A zöldségeket főzze puhára, adja hozzá a főtt babot és mentát, forralja össze és forrósítsa át."
+    },
+    "303": {
+      "source": "RS:Proja",
+      "name": "Proja",
+      "ingredients": "kukoricadara, joghurt, tojás, olaj, sütőpor",
+      "preparation": "A hozzávalókat keverje tésztává, öntse olajozott formába és 190 °C-on süsse, amíg a közepe megszilárdul."
+    },
+    "304": {
+      "source": "RS:Ajvar",
+      "name": "Ajvár",
+      "ingredients": "piros paprika, padlizsán, fokhagyma, olaj, ecet",
+      "preparation": "A zöldségeket süsse puhára, hámozza meg, turmixolja és főzze össze fokhagymával, olajjal és ecettel. Hűtőben tárolja; nem szobahőmérsékleten eltartható befőtt."
+    },
+    "305": {
+      "source": "RS:Ćevapi",
+      "name": "Ćevapi",
+      "ingredients": "darált marha- és bárányhús, só, bors, hagyma",
+      "preparation": "A húst fűszerezze, formázzon kis kolbászokat és grillezze 71 °C-os belső hőmérsékletig; hagymával tálalja."
+    },
+    "306": {
+      "source": "RS:Gibanica",
+      "name": "Gibanica",
+      "ingredients": "rétestészta, friss sajt, tojás, joghurt, olaj",
+      "preparation": "A sajtot, tojást és joghurtot keverje össze, rétegezze gyűrt rétestésztával olajozott edénybe, 180 °C-on süsse a töltelék 71 °C-os hőmérsékletéig."
+    },
+    "307": {
+      "source": "HR:Crni rižot",
+      "name": "Fekete rizottó",
+      "ingredients": "rizs, szépia, étkezési tintahalpigment, hagyma, alaplé",
+      "preparation": "Az előkészített szépiát és hagymát pirítsa, adja hozzá a rizst és fokozatosan az alaplevet, keverje bele a tintát és főzze, amíg a tengeri állat teljesen megfő, a rizs pedig megpuhul."
+    },
+    "308": {
+      "source": "HR:Soparnik",
+      "name": "Soparnik",
+      "ingredients": "liszt, víz, mángold, hagyma, olívaolaj, fokhagyma",
+      "preparation": "Nyújtson két vékony tésztalapot, töltse meg mosott aprított mángolddal és hagymával, zárja le, süsse a tészta és töltelék elkészültéig; kenje meg fokhagymás olajjal."
+    },
+    "309": {
+      "source": "HR:Fritule",
+      "name": "Fritule",
+      "ingredients": "liszt, joghurt, tojás, cukor, sütőpor, mazsola",
+      "preparation": "Keverjen sűrű tésztát, kis kanálnyi adagokat süssön aranybarnára és belül teljesen át, csepegtesse le és tálalja."
+    },
+    "310": {
+      "source": "HR:Maneštra",
+      "name": "Maneštra",
+      "ingredients": "főtt bab, kukorica, burgonya, sárgarépa, hagyma",
+      "preparation": "Az aprított zöldségeket és kukoricát főzze puhára, adja hozzá a főtt babot és alaposan forrósítsa át."
+    },
+    "311": {
+      "source": "GB:Shepherd's pie",
+      "name": "Pásztorpite",
+      "ingredients": "darált bárányhús, burgonya, sárgarépa, hagyma, borsó, alaplé",
+      "preparation": "A darált bárányhúst zöldségekkel és alaplével főzze 71 °C-ig, fedje be burgonyapürével és süsse mindenütt forróra."
+    },
+    "312": {
+      "source": "GB:Yorkshire pudding",
+      "name": "Yorkshire pudding",
+      "ingredients": "liszt, tej, tojás, olaj",
+      "preparation": "Keverje ki a tésztát, óvatosan öntse előmelegített, olajozott muffinformába, 220 °C-on süsse, amíg megemelkedik és teljesen megszilárdul."
+    },
+    "313": {
+      "source": "GB:Apple crumble",
+      "name": "Almás morzsasüti",
+      "ingredients": "alma, liszt, vaj, cukor, fahéj",
+      "preparation": "A felszeletelt almát tegye egy edénybe, morzsolja a vajat a liszttel és cukorral, szórja rá a morzsát és 180 °C-on süsse, amíg az alma megpuhul és a teteje átsül."
+    },
+    "314": {
+      "source": "GB:Welsh rarebit",
+      "name": "Walesi sajtos pirítós",
+      "ingredients": "kenyér, cheddar, tej, liszt, mustár",
+      "preparation": "Főzzön sűrű tej-liszt mártást, keverje bele a sajtot és mustárt, kenje pirítósra és grillezze bugyogásig."
+    },
+    "315": {
+      "source": "IE:Irish stew",
+      "name": "Ír bárányragu",
+      "ingredients": "bárányhús, burgonya, sárgarépa, hagyma, alaplé",
+      "preparation": "A bárányhúst hagymával és alaplével főzze puhára, adja hozzá a burgonyát és sárgarépát, főzze készre."
+    },
+    "316": {
+      "source": "IE:Soda bread",
+      "name": "Szódás kenyér",
+      "ingredients": "liszt, író, szódabikarbóna, só",
+      "preparation": "A száraz hozzávalókat íróval keverje lágy tésztává, formázza és 200 °C-on süsse teljesen át."
+    },
+    "317": {
+      "source": "IE:Boxty",
+      "name": "Boxty",
+      "ingredients": "nyers burgonya, burgonyapüré, liszt, tej, vaj",
+      "preparation": "A reszelt nyers burgonyát keverje össze a pürével, liszttel és tejjel; a kis lepényeket süsse teljesen át."
+    },
+    "318": {
+      "source": "IE:Champ",
+      "name": "Champ",
+      "ingredients": "burgonya, újhagyma, tej, vaj",
+      "preparation": "A burgonyát főzze meg és törje össze, az aprított újhagymát melegítse tejben, vajjal együtt keverje a pürébe."
+    },
+    "319": {
+      "source": "NL:Erwtensoep",
+      "name": "Erwtensoep",
+      "ingredients": "hántolt borsó, póréhagyma, sárgarépa, zellergumó, főtt füstölt kolbász",
+      "preparation": "A leöblített hántolt borsót aprított zöldségekkel főzze sűrűre és puhára, adja hozzá a kolbászt és forrósítsa át."
+    },
+    "320": {
+      "source": "NL:Poffertjes",
+      "name": "Poffertjes",
+      "ingredients": "hajdinaliszt, búzaliszt, élesztő, tej, vaj",
+      "preparation": "A kelt tésztát hagyja megkelni, a kis palacsintákat poffertjes sütőben süsse teljesen át, vajjal tálalja."
+    },
+    "321": {
+      "source": "NL:Hutspot",
+      "name": "Hutspot",
+      "ingredients": "burgonya, sárgarépa, hagyma, vaj",
+      "preparation": "A burgonyát, sárgarépát és hagymát főzze puhára, szűrje le és vajjal törje össze."
+    },
+    "322": {
+      "source": "NL:Appeltaart",
+      "name": "Holland almás pite",
+      "ingredients": "liszt, vaj, cukor, tojás, alma, fahéj",
+      "preparation": "Készítsen tésztát, béleljen ki vele egy formát, töltse meg szeletelt almával és fahéjjal, fedje tésztacsíkokkal, és 180 °C-on süsse át."
+    },
+    "323": {
+      "source": "SE:Köttbullar",
+      "name": "Svéd húsgolyók",
+      "ingredients": "darált marha- és sertéshús, zsemlemorzsa, tej, hagyma, tojás",
+      "preparation": "A húst keverje össze megpuhított zsemlemorzsával, hagymával és tojással, formázzon golyókat és süsse 71 °C-os belső hőmérsékletig."
+    },
+    "324": {
+      "source": "SE:Raggmunk",
+      "name": "Raggmunk",
+      "ingredients": "burgonya, liszt, tej, tojás, vaj",
+      "preparation": "Keverje a reszelt burgonyát a tésztába, süsse a vékony lepényeket mindkét oldalon, amíg a burgonya és a tészta elkészül."
+    },
+    "325": {
+      "source": "SE:Kanelbullar",
+      "name": "Fahéjas csiga",
+      "ingredients": "liszt, élesztő, tej, vaj, cukor, fahéj",
+      "preparation": "Készítsen kelt tésztát, hagyja megkelni, a kinyújtott tésztát kenje meg vajjal, szórja meg cukorral és fahéjjal, tekerje fel, szeletelje és 200 °C-on süsse át."
+    },
+    "326": {
+      "source": "SE:Pytt i panna",
+      "name": "Pytt i panna",
+      "ingredients": "főtt burgonya, főtt marhahús, hagyma, tojás",
+      "preparation": "A főtt burgonyát és marhahúst kockázza fel, hagymával süsse mindenütt forróra, teljesen átsült tojással tálalja."
+    },
+    "327": {
+      "source": "FI:Karjalanpiirakka",
+      "name": "Karéliai pirog",
+      "ingredients": "rozsliszt, víz, rizs, tej, vaj",
+      "preparation": "A rizst főzze meg tejben, a rozstésztát nyújtsa vékony oválisokra, töltse meg, csipkedje össze a széleit, süsse a tészta átsüléséig és kenje meg vajjal."
+    },
+    "328": {
+      "source": "FI:Pannukakku",
+      "name": "Finn tepsis palacsinta",
+      "ingredients": "tej, tojás, liszt, cukor, vaj",
+      "preparation": "Keverje ki a tésztát, öntse kivajazott sütőedénybe és 200 °C-on süsse teljesen szilárdra és aranybarnára."
+    },
+    "329": {
+      "source": "FI:Mustikkapiirakka",
+      "name": "Finn áfonyás pite",
+      "ingredients": "liszt, vaj, áfonya, tejföl, tojás, cukor",
+      "preparation": "Béleljen ki egy formát tésztával, adja hozzá az áfonyát és tojásos tejfölkeveréket, 180 °C-on süsse a töltelék megszilárdulásáig és legalább 71 °C-ig."
+    },
+    "330": {
+      "source": "FI:Kaalilaatikko",
+      "name": "Finn káposztás rakott étel",
+      "ingredients": "káposzta, darált marhahús, főtt rizs, hagyma, alaplé",
+      "preparation": "A darált marhahúst főzze 71 °C-ig, puhítsa meg a káposztát és hagymát, keverje össze rizzsel és alaplével, süsse teljesen forróra."
+    },
+    "331": {
+      "source": "NO:Fårikål",
+      "name": "Fårikål",
+      "ingredients": "bárányhús, káposzta, egész fekete bors, víz",
+      "preparation": "Rétegezze a bárányhúst és káposztát borssal, adjon hozzá vizet és fedve párolja biztonságosan készre és puhára."
+    },
+    "332": {
+      "source": "NO:Fiskekaker",
+      "name": "Norvég halpogácsa",
+      "ingredients": "fehér húsú hal, tej, burgonyakeményítő, só",
+      "preparation": "A lehűtött, szálkamentes halat turmixolja tejjel és keményítővel, formázzon pogácsákat és süsse 63 °C-os belső hőmérsékletig."
+    },
+    "333": {
+      "source": "NO:Lefse",
+      "name": "Lefse",
+      "ingredients": "főtt burgonya, liszt, vaj, tejszín",
+      "preparation": "A kihűlt burgonyát törje össze vajjal, tejszínnel és liszttel, nyújtsa vékonyra és forró sütőlapon süsse készre."
+    },
+    "334": {
+      "source": "NO:Lapskaus",
+      "name": "Lapskaus",
+      "ingredients": "marhahús, burgonya, sárgarépa, karórépa, hagyma, alaplé",
+      "preparation": "A felkockázott marhahúst alaplében főzze puhára, adja hozzá a kockázott zöldségeket, és főzze, amíg minden elkészül."
+    },
+    "335": {
+      "source": "AZ:Qutab with greens",
+      "name": "Zöldfűszeres qutab",
+      "ingredients": "liszt, víz, spenót, kapor, koriander, vaj",
+      "preparation": "Nyújtson vékony tésztakorongokat, töltse meg mosott aprított levelekkel, hajtsa félbe, és serpenyőben mindkét oldalát süsse teljesen át."
+    },
+    "336": {
+      "source": "AZ:Kükü",
+      "name": "Kükü",
+      "ingredients": "tojás, petrezselyem, koriander, kapor, újhagyma",
+      "preparation": "A felvert tojást keverje össze megmosott aprított zöldfűszerekkel, fedve kis lángon süsse teljesen szilárdra."
+    },
+    "337": {
+      "source": "AZ:Piti-inspired lamb stew",
+      "name": "Piti jellegű bárányragu",
+      "ingredients": "bárányhús, főtt csicseriborsó, burgonya, hagyma, sáfrány",
+      "preparation": "A bárányhúst és hagymát főzze a hús puhulásáig, adja hozzá a burgonyát és főtt csicseriborsót, főzze készre és sáfránnyal ízesítse."
+    },
+    "338": {
+      "source": "AZ:Şəkərbura",
+      "name": "Şəkərbura",
+      "ingredients": "liszt, vaj, tej, tojás, mogyoró, cukor",
+      "preparation": "Készítsen lágy tésztát, a kis korongokat töltse őrölt mogyoróval és cukorral, zárja le és süsse a tészta átsüléséig."
+    },
+    "339": {
+      "source": "UZ:Manti",
+      "name": "Manti",
+      "ingredients": "liszt, víz, darált bárányhús, hagyma, só",
+      "preparation": "Gyúrjon tésztát, nyújtson vékony négyzeteket, töltse fűszerezett hússal és hagymával, zárja le és gőzölje a töltelék 71 °C-os hőmérsékletéig."
+    },
+    "340": {
+      "source": "UZ:Samsa with pumpkin",
+      "name": "Sütőtökös samsa",
+      "ingredients": "tészta, sütőtök, hagyma, római kömény, olaj",
+      "preparation": "A tésztakorongokat töltse felkockázott sütőtökkel, hagymával és római köménnyel, zárja háromszög alakúra és 200 °C-on süsse, amíg a tészta és a tök elkészül."
+    },
+    "341": {
+      "source": "UZ:Shurpa",
+      "name": "Shurpa",
+      "ingredients": "bárányhús, burgonya, sárgarépa, hagyma, paradicsom",
+      "preparation": "A bárányhúst főzze puhára, adja hozzá a nagy darabokra vágott zöldségeket és főzze a hús és zöldségek elkészültéig."
+    },
+    "342": {
+      "source": "UZ:Achichuk",
+      "name": "Achichuk",
+      "ingredients": "paradicsom, hagyma, chili, só",
+      "preparation": "A paradicsomot és chilit mossa meg, a paradicsomot és a hámozott hagymát szeletelje vékonyra, közvetlenül tálalás előtt keverje össze és ízesítse."
+    },
+    "343": {
+      "source": "IL:Shakshuka",
+      "name": "Shakshuka",
+      "ingredients": "tojás, paradicsom, paprika, hagyma, római kömény",
+      "preparation": "A zöldségeket és római köményt főzze sűrű mártássá, üsse bele a tojásokat és fedve főzze, amíg a fehérje és a sárgája megszilárdul."
+    },
+    "344": {
+      "source": "IL:Sabich",
+      "name": "Sabich",
+      "ingredients": "pita, padlizsán, kemény tojás, uborka, tahini",
+      "preparation": "A padlizsánt süsse puhára sütőben vagy serpenyőben, a pitát töltse padlizsánnal, főtt tojással, mosott uborkával és tahinivel."
+    },
+    "345": {
+      "source": "IL:Ptitim",
+      "name": "Ptitim",
+      "ingredients": "izraeli kuszkusz, hagyma, olívaolaj, alaplé",
+      "preparation": "A hagymát és ptitimet röviden pirítsa, adjon hozzá alaplevet és a csomagolás szerint főzze puhára."
+    },
+    "346": {
+      "source": "IL:Challah",
+      "name": "Challah",
+      "ingredients": "liszt, élesztő, víz, tojás, olaj, cukor",
+      "preparation": "Gyúrjon gazdag kelt tésztát, hagyja megkelni, fonja össze és kenje meg tojással, 180 °C-on süsse teljesen át."
+    },
+    "347": {
+      "source": "MA:Harira",
+      "name": "Harira",
+      "ingredients": "paradicsom, lencse, főtt csicseriborsó, hagyma, zellerszár, koriander",
+      "preparation": "A paradicsomot, zöldségeket és lencsét főzze puhára, adja hozzá a főtt csicseriborsót és megmosott koriandert, forrósítsa át."
+    },
+    "348": {
+      "source": "MA:Chicken tagine with olives",
+      "name": "Olívás csirketagine",
+      "ingredients": "csirkehús, hagyma, olajbogyó, tartósított citrom, gyömbér, kurkuma",
+      "preparation": "A csirkehúst párolja hagymával, fűszerekkel és kevés vízzel, amíg eléri a 74 °C-ot, adja hozzá az olajbogyót és a kereskedelmi forgalomban kapható tartósított citromot, forrósítsa át."
+    },
+    "349": {
+      "source": "MA:Couscous with vegetables",
+      "name": "Kuszkusz zöldségekkel",
+      "ingredients": "kuszkusz, sárgarépa, cukkini, tök, főtt csicseriborsó, alaplé",
+      "preparation": "A zöldségeket fűszerezett alaplében párolja, adja hozzá a főtt csicseriborsót, a kuszkuszt készítse el az utasítás szerint és tálalja együtt."
+    },
+    "350": {
+      "source": "MA:Baghrir",
+      "name": "Baghrir",
+      "ingredients": "finom búzadara, liszt, élesztő, víz, sütőpor",
+      "preparation": "Turmixolja össze a tésztát, hagyja megkelni, öntsön kis adagokat serpenyőbe, és egy oldalon süsse, amíg a felület és a közepe teljesen megszilárdul."
+    },
+    "351": {
+      "source": "TN:Ojja",
+      "name": "Ojja",
+      "ingredients": "tojás, paradicsom, paprika, fokhagyma, harissa",
+      "preparation": "A paradicsomot, paprikát, fokhagymát és harissát főzze sűrűre, adja hozzá a tojásokat és süsse teljesen szilárdra."
+    },
+    "352": {
+      "source": "TN:Salade méchouia",
+      "name": "Salade méchouia",
+      "ingredients": "paprika, paradicsom, hagyma, fokhagyma, olívaolaj, kömény",
+      "preparation": "A zöldségeket süsse puhára, a paprikát hámozza meg, aprítsa fel és ízesítse olajjal, fokhagymával és köménnyel; gyorsan hűtse le."
+    },
+    "353": {
+      "source": "TN:Brik with potato and egg",
+      "name": "Burgonyás-tojásos brik",
+      "ingredients": "vékony tésztalapok, főtt burgonya, tojás, petrezselyem, olaj",
+      "preparation": "A tésztát töltse tört burgonyával, petrezselyemmel és tojással, hajtsa össze és óvatosan süsse, amíg a tészta ropogós, a tojás pedig teljesen átsült."
+    },
+    "354": {
+      "source": "TN:Makroudh",
+      "name": "Makroudh",
+      "ingredients": "búzadara, vaj, datolyapaszta, fahéj, szirup",
+      "preparation": "Készítsen búzadarás tésztát, zárja bele a fahéjas datolyapasztát, vágjon rombuszokat és süsse át, majd mártsa szirupba."
+    },
+    "355": {
+      "source": "ET:Atkilt wat",
+      "name": "Atkilt wat",
+      "ingredients": "káposzta, sárgarépa, burgonya, kurkuma",
+      "preparation": "Az aprított zöldségeket kurkumával és kevés vízzel párolja puhára."
+    },
+    "356": {
+      "source": "ET:Kik alicha",
+      "name": "Kik alicha",
+      "ingredients": "hántolt borsó, hagyma, kurkuma, fokhagyma",
+      "preparation": "A borsót megpuhított hagymával, fokhagymával és kurkumával főzze teljesen puhára."
+    },
+    "357": {
+      "source": "ET:Gomen",
+      "name": "Gomen",
+      "ingredients": "leveles káposzta, hagyma, fokhagyma, gyömbér",
+      "preparation": "A leveleket mossa meg és aprítsa fel; hagymával, fokhagymával és gyömbérrel pirítsa puhára."
+    },
+    "358": {
+      "source": "ET:Doro wat",
+      "name": "Doro wat",
+      "ingredients": "csirkehús, hagyma, berbere, főtt tojás",
+      "preparation": "A hagymát puhítsa meg, adja hozzá a fűszereket és csirkehúst, párolja 74 °C-os belső hőmérsékletig; adja hozzá a főtt tojásokat."
+    },
+    "359": {
+      "source": "NG:Moi moi",
+      "name": "Moi moi",
+      "ingredients": "hámozott feketeszemű bab, paprika, hagyma, olaj",
+      "preparation": "A babot hűtőben áztassa, turmixolja össze zöldségekkel és vízzel, kis hőálló csészékben gőzölje teljesen készre."
+    },
+    "360": {
+      "source": "NG:Akara",
+      "name": "Akara",
+      "ingredients": "hámozott feketeszemű bab, hagyma, paprika, olaj",
+      "preparation": "A hűtőben beáztatott babot turmixolja hagymával és paprikával; a kis pogácsákat süsse belül teljesen át."
+    },
+    "361": {
+      "source": "NG:Egusi soup",
+      "name": "Egusi leves",
+      "ingredients": "étkezési egusimag, spenót, hagyma, marhahús, alaplé",
+      "preparation": "A marhahúst főzze puhára, adja hozzá az őrölt magvakat és megmosott spenótot, alaposan főzze meg."
+    },
+    "362": {
+      "source": "NG:Nigerian fried rice",
+      "name": "Nigériai pirított rizs",
+      "ingredients": "rizs, sárgarépa, borsó, paprika, currypor",
+      "preparation": "Főzze meg a rizst, a zöldségeket curryporral pirítsa, keverje össze a forró rizzsel és forrósítsa át."
+    },
+    "363": {
+      "source": "TH:Pad see ew",
+      "name": "Pad see ew",
+      "ingredients": "rizstészta, tojás, kínai brokkoli, szójaszósz",
+      "preparation": "A brokkolit és tojást pirítsa készre, adja hozzá az előkészített tésztát és szójaszószt, forrósítsa át."
+    },
+    "364": {
+      "source": "TH:Tom kha gai",
+      "name": "Tom kha gai",
+      "ingredients": "csirkehús, kókusztej, galangál, citromfű, lime",
+      "preparation": "A kókusztejet főzze össze az aromás hozzávalókkal és csirkével, amíg a hús belső hőmérséklete eléri a 74 °C-ot, végül ízesítse lime-mal."
+    },
+    "365": {
+      "source": "TH:Khao pad",
+      "name": "Khao pad",
+      "ingredients": "főtt rizs, tojás, hagyma, halszósz, újhagyma",
+      "preparation": "A tojást és hagymát készítse el, adja hozzá a frissen főtt vagy biztonságosan lehűtött rizst és szószt, pirítsa teljesen forróra."
+    },
+    "366": {
+      "source": "TH:Pad krapow gai",
+      "name": "Pad krapow gai",
+      "ingredients": "darált csirkehús, szent bazsalikom, fokhagyma, chili, szójaszósz",
+      "preparation": "A fokhagymát és chilit csirkével pirítsa 74 °C-os belső hőmérsékletig, adja hozzá a szószt és megmosott bazsalikomot."
+    },
+    "367": {
+      "source": "VN:Canh chua",
+      "name": "Canh chua",
+      "ingredients": "hal, ananász, paradicsom, tamarind, zöldfűszerek",
+      "preparation": "Az ananászt, paradicsomot és tamarindot főzze alaplében, adja hozzá a halat és főzze 63 °C-os belső hőmérsékletig."
+    },
+    "368": {
+      "source": "VN:Cơm tấm-style pork rice",
+      "name": "Cơm tấm jellegű sertéshúsos rizs",
+      "ingredients": "tört rizs, sertéskaraj, halszósz, uborka",
+      "preparation": "A rizst főzze meg, a sertéshúst grillezze legalább 63 °C-ig, majd pihentesse három percig; megmosott uborkával és szósszal tálalja."
+    },
+    "369": {
+      "source": "VN:Bánh xèo",
+      "name": "Bánh xèo",
+      "ingredients": "rizsliszt, kurkuma, kókusztej, főtt garnélarák, babcsíra",
+      "preparation": "Készítsen híg tésztát, süsse főtt garnélával és csírával, amíg a tészta és a csíra teljesen elkészül."
+    },
+    "370": {
+      "source": "VN:Cháo gà",
+      "name": "Cháo gà",
+      "ingredients": "rizs, csirkehús, gyömbér, alaplé",
+      "preparation": "A rizst és csirkehúst főzze gyömbérrel, amíg a rizs megpuhul és a hús eléri a 74 °C-ot, a húst tépje szálakra."
+    },
+    "371": {
+      "source": "ID:Nasi goreng",
+      "name": "Nasi goreng",
+      "ingredients": "főtt rizs, tojás, fokhagyma, salotta, édes szójaszósz",
+      "preparation": "Süsse meg a tojást, pirítsa meg az aromás hozzávalókat, adja hozzá a friss vagy biztonságosan lehűtött rizst és szószt, melegítse teljesen forróra."
+    },
+    "372": {
+      "source": "ID:Sayur lodeh",
+      "name": "Sayur lodeh",
+      "ingredients": "padlizsán, káposzta, zöldbab, kókusztej, fűszerek",
+      "preparation": "Az aprított zöldségeket kókusztejben és fűszerekkel főzze, amíg minden zöldség teljesen megfő."
+    },
+    "373": {
+      "source": "ID:Tempeh kecap",
+      "name": "Tempeh kecap",
+      "ingredients": "tempeh, édes szójaszósz, fokhagyma, salotta, olaj",
+      "preparation": "A kereskedelmi forgalomban kapható kész tempeht szeletelve süsse teljesen át, adja hozzá a megpuhított aromás hozzávalókat és szószt."
+    },
+    "374": {
+      "source": "ID:Soto ayam",
+      "name": "Soto ayam",
+      "ingredients": "csirkehús, kurkuma, gyömbér, tészta, alaplé",
+      "preparation": "A csirkehúst és fűszereket alaplében főzze 74 °C-os belső hőmérsékletig, a húst tépje szálakra és főtt tésztával tálalja."
+    },
+    "375": {
+      "source": "PH:Sinigang",
+      "name": "Sinigang",
+      "ingredients": "sertéshús, tamarind, paradicsom, retek, leveles zöldségek",
+      "preparation": "A sertéshúst főzze puhára, adja hozzá a zöldségeket és tamarindot, főzze készre."
+    },
+    "376": {
+      "source": "PH:Pancit bihon",
+      "name": "Pancit bihon",
+      "ingredients": "rizstészta, csirkehús, káposzta, sárgarépa, szójaszósz",
+      "preparation": "A csirkét főzze 74 °C-ig, a zöldségeket pirítsa meg, adja hozzá az elkészített tésztát és szószt, forrósítsa át."
+    },
+    "377": {
+      "source": "PH:Tortang talong",
+      "name": "Tortang talong",
+      "ingredients": "padlizsán, tojás, olaj",
+      "preparation": "A padlizsánt süsse puhára, hámozza meg és lapítsa ki, mártsa felvert tojásba és süsse a tojás teljes megszilárdulásáig."
+    },
+    "378": {
+      "source": "PH:Champorado",
+      "name": "Champorado",
+      "ingredients": "ragacsos rizs, kakaó, cukor, tej",
+      "preparation": "A rizst vízben főzze puhára, keverje bele a kakaót és cukrot, tejjel tálalja."
+    },
+    "379": {
+      "source": "PK:Aloo keema",
+      "name": "Aloo keema",
+      "ingredients": "darált marhahús, burgonya, hagyma, paradicsom, római kömény",
+      "preparation": "A darált húst főzze 71 °C-ig, adja hozzá a burgonyát, paradicsomot és fűszereket, párolja a burgonya puhulásáig."
+    },
+    "380": {
+      "source": "PK:Chicken karahi",
+      "name": "Csirke karahi",
+      "ingredients": "csirkehús, paradicsom, gyömbér, fokhagyma, chili",
+      "preparation": "A csirkehúst főzze az aromás hozzávalókkal és paradicsommal, amíg a mártás besűrűsödik és a hús eléri a 74 °C-ot."
+    },
+    "381": {
+      "source": "PK:Chana chaat",
+      "name": "Chana chaat",
+      "ingredients": "főtt csicseriborsó, burgonya, hagyma, paradicsom, citrom",
+      "preparation": "A burgonyát főzze meg, gyorsan hűtse le, keverje össze főtt csicseriborsóval és megmosott zöldségekkel, citrommal ízesítse."
+    },
+    "382": {
+      "source": "PK:Kheer",
+      "name": "Kheer",
+      "ingredients": "rizs, tej, kardamom, cukor",
+      "preparation": "A rizst tejben főzze krémesre és puhára, adja hozzá a cukrot és kardamomot; tárolás esetén gyorsan hűtse le."
+    },
+    "383": {
+      "source": "AR:Locro",
+      "name": "Locro",
+      "ingredients": "hántolt hominy kukorica, főtt bab, tök, marhahús, hagyma",
+      "preparation": "Az előkészített kukoricát és marhahúst főzze puhára, adja hozzá a babot és tököt, főzze sűrűre."
+    },
+    "384": {
+      "source": "AR:Empanadas de carne",
+      "name": "Húsos empanada",
+      "ingredients": "tészta, darált marhahús, hagyma, őrölt paprika",
+      "preparation": "A darált húst hagymával főzze 71 °C-ig, töltse meg a tésztakorongokat, zárja le és süsse a tészta teljes átsüléséig."
+    },
+    "385": {
+      "source": "AR:Provoleta",
+      "name": "Provoleta",
+      "ingredients": "provolone sajt, oregánó, olaj",
+      "preparation": "A vastag sajtszeleteket kis hőálló serpenyőben grillezze bugyogásig, szórja meg oregánóval."
+    },
+    "386": {
+      "source": "AR:Alfajores de maicena",
+      "name": "Kukoricakeményítős alfajores",
+      "ingredients": "kukoricakeményítő, liszt, vaj, tojássárgája, dulce de leche",
+      "preparation": "Készítsen süteménytésztát, szaggasson korongokat, süsse át és hűtse le, ragassza össze páronként dulce de leche krémmel."
+    },
+    "387": {
+      "source": "PE:Lomo saltado",
+      "name": "Lomo saltado",
+      "ingredients": "marhahúscsíkok, hagyma, paradicsom, szójaszósz, burgonya",
+      "preparation": "A marhahúst és zöldségeket pirítsa biztonságosan készre, ízesítse szójaszósszal és elkészített burgonyacsíkokkal tálalja."
+    },
+    "388": {
+      "source": "PE:Ají de gallina",
+      "name": "Ají de gallina",
+      "ingredients": "csirkehús, kenyér, tej, sárga chili, dió",
+      "preparation": "A csirkét főzze 74 °C-ig, tépje szálakra, és főzze össze kenyérből, tejből, chiliből és dióból turmixolt mártásban."
+    },
+    "389": {
+      "source": "PE:Arroz chaufa",
+      "name": "Arroz chaufa",
+      "ingredients": "főtt rizs, tojás, újhagyma, szójaszósz, főtt csirkehús",
+      "preparation": "Süsse meg a tojást, adja hozzá a friss vagy biztonságosan lehűtött rizst és csirkehúst, szósszal pirítsa teljesen forróra."
+    },
+    "390": {
+      "source": "PE:Chupe de camarones",
+      "name": "Chupe de camarones",
+      "ingredients": "garnélarák, burgonya, kukorica, tej, hagyma, alaplé",
+      "preparation": "A zöldségeket főzze puhára, adja hozzá a tejet és garnélát, főzze, amíg a garnéla átlátszatlan és teljesen megfőtt."
+    },
+    "391": {
+      "source": "CO:Ajiaco",
+      "name": "Ajiaco",
+      "ingredients": "csirkehús, burgonya, kukorica, guascas, alaplé",
+      "preparation": "A csirkét és zöldségeket zöldfűszerekkel főzze, amíg a burgonya megpuhul és a csirkehús eléri a 74 °C-ot."
+    },
+    "392": {
+      "source": "CO:Patacones",
+      "name": "Patacones",
+      "ingredients": "zöld főzőbanán, olaj, só",
+      "preparation": "A meghámozott banándarabokat süsse puhára, lapítsa ki, süsse újra ropogósra és teljesen készre."
+    },
+    "393": {
+      "source": "CO:Changua",
+      "name": "Changua",
+      "ingredients": "tej, víz, tojás, újhagyma, koriander",
+      "preparation": "A tejet és vizet főzze újhagymával, adja hozzá a tojást és főzze, amíg a fehérje és sárgája megszilárdul, végül adja hozzá a koriandert."
+    },
+    "394": {
+      "source": "CO:Arroz con coco",
+      "name": "Kókuszos rizs",
+      "ingredients": "rizs, kókusztej, víz, só",
+      "preparation": "A kókusztejet óvatosan sűrítse be, adjon hozzá rizst, vizet és sót, főzze puhára."
+    },
+    "395": {
+      "source": "DK:Frikadeller",
+      "name": "Frikadeller",
+      "ingredients": "darált sertéshús, hagyma, tojás, liszt",
+      "preparation": "A hozzávalókat keverje össze, formázzon pogácsákat és süsse 71 °C-os belső hőmérsékletig."
+    },
+    "396": {
+      "source": "DK:Rødgrød",
+      "name": "Rødgrød",
+      "ingredients": "piros bogyós gyümölcsök, cukor, burgonyakeményítő",
+      "preparation": "A gyümölcsöket cukorral főzze össze, keverje bele a hígított keményítőt és melegítse sűrűre."
+    },
+    "397": {
+      "source": "DK:Æbleskiver",
+      "name": "Æbleskiver",
+      "ingredients": "liszt, tojás, író, sütőpor",
+      "preparation": "Keverje ki a tésztát, félgömb alakú mélyedésekkel ellátott palacsintasütőben forgatva süsse teljesen át."
+    },
+    "398": {
+      "source": "DK:Brændende kærlighed",
+      "name": "Brændende kærlighed",
+      "ingredients": "burgonya, tej, vaj, szalonna, hagyma",
+      "preparation": "A főtt burgonyát törje össze tejjel és vajjal; tegyen rá teljesen átsült szalonnát és hagymát."
+    },
+    "399": {
+      "source": "BE:Waterzooi",
+      "name": "Waterzooi",
+      "ingredients": "csirkehús, póréhagyma, sárgarépa, tejszín, alaplé",
+      "preparation": "A csirkehúst és zöldségeket alaplében főzze, amíg a csirke eléri a 74 °C-ot; adja hozzá a tejszínt."
     }
   }
 };
