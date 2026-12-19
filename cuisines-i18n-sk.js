@@ -1,4 +1,4 @@
-/* Slovak translation in progress: 900/1000. Not enabled until complete. */
+/* Slovak translation: 1000/1000 world cuisines recipes. */
 window.SUNLIGHT_CUISINES_SK={
   "labels": [
     "Svetové kuchyne",
@@ -5412,6 +5412,606 @@ window.SUNLIGHT_CUISINES_SK={
       "name": "Bsissa",
       "ingredients": "kupovaná zmes praženej obilnej a strukovinovej múky, olivový olej, med",
       "preparation": "Múku bsissa určenú na priamu konzumáciu zmiešajte s olivovým olejom a medom na hustú pastu a podávajte čerstvé."
+    },
+    "900": {
+      "source": "DZ:Kesra",
+      "name": "Kesra",
+      "ingredients": "krupica, olej, voda, soľ",
+      "preparation": "Olej zapracujte do krupice, pridajte vodu, vytvarujte plochý chlieb a pečte z oboch strán do úplného prepečenia."
+    },
+    "901": {
+      "source": "ET:Azifa",
+      "name": "Azifa",
+      "ingredients": "šošovica, cibuľa, horčica, citrón, zelené čili",
+      "preparation": "Šošovicu uvarte domäkka, rýchlo vychlaďte a premiešajte s nakrájanou cibuľou, horčicou, citrónom a čili."
+    },
+    "902": {
+      "source": "NG:Puff puff",
+      "name": "Puff puff",
+      "ingredients": "múka, droždie, cukor, voda, olej",
+      "preparation": "Vymiešajte kysnuté cesto, nechajte vykysnúť a malé lyžice cesta smažte dozlatista a do úplného prepečenia."
+    },
+    "903": {
+      "source": "GH:Tatale",
+      "name": "Tatale",
+      "ingredients": "zrelé plantajny, múka, cibuľa, zázvor, olej",
+      "preparation": "Plantajny roztlačte, zmiešajte s múkou, strúhanou cibuľou a zázvorom a malé placky smažte do úplného prepečenia."
+    },
+    "904": {
+      "source": "KE:Mahamri",
+      "name": "Mahamri",
+      "ingredients": "múka, kokosové mlieko, droždie, cukor, kardamóm, olej",
+      "preparation": "Vymieste kokosové kysnuté cesto, nechajte vykysnúť, nakrájajte trojuholníky a smažte dozlatista a do úplného prepečenia."
+    },
+    "905": {
+      "source": "TZ:Kachori with potatoes",
+      "name": "Kachori so zemiakmi",
+      "ingredients": "zemiaky, cícerová múka, čili, koriander, olej",
+      "preparation": "Uvarené zemiaky roztlačte s korením, vytvarujte guľky, obaľte v cícerovom ceste a smažte do úplného prepečenia."
+    },
+    "906": {
+      "source": "UG:Katogo with beans",
+      "name": "Katogo s fazuľou",
+      "ingredients": "zelené banány na varenie, uvarená fazuľa, cibuľa, paradajka",
+      "preparation": "Banány ošúpte a duste s cibuľou a paradajkou domäkka, pridajte úplne uvarenú fazuľu a dôkladne prehrejte."
+    },
+    "907": {
+      "source": "ZA:Vetkoek",
+      "name": "Vetkoek",
+      "ingredients": "múka, droždie, voda, soľ, olej",
+      "preparation": "Vymieste kysnuté cesto, nechajte vykysnúť, rozdeľte na malé kúsky a smažte do prepečenia a zozlatnutia."
+    },
+    "908": {
+      "source": "ZA:Soetkoekies",
+      "name": "Soetkoekies",
+      "ingredients": "múka, maslo, cukor, vajce, škorica, zázvor",
+      "preparation": "Vymiešajte korenené sušienkové cesto, vychlaďte, vyvaľkajte a vykrojte tvary, pečte pri 175 °C do prepečenia."
+    },
+    "909": {
+      "source": "IT:Pasta aglio e olio",
+      "name": "Pasta aglio e olio",
+      "ingredients": "cestoviny, cesnak, olivový olej, čili",
+      "preparation": "Cestoviny uvarte; cesnak a čili jemne orestujte na oleji, premiešajte s cestovinami a vodou z varenia."
+    },
+    "910": {
+      "source": "IT:Pasta e fagioli",
+      "name": "Pasta e fagioli",
+      "ingredients": "cestoviny, uvarená fazuľa, paradajka, cibuľa, rozmarín",
+      "preparation": "Fazuľu povarte s paradajkou a cibuľou, pridajte cestoviny a vodu a varte domäkka."
+    },
+    "911": {
+      "source": "IT:Farinata",
+      "name": "Farinata",
+      "ingredients": "cícerová múka, voda, olivový olej, soľ",
+      "preparation": "Riedke cesto z múky nechajte odstáť, nalejte do vymastenej nádoby a pečte pri vysokej teplote do úplného stuhnutia."
+    },
+    "912": {
+      "source": "IT:Gnocchi di patate",
+      "name": "Zemiakové gnocchi",
+      "ingredients": "zemiaky, múka, vajce, soľ",
+      "preparation": "Uvarené zemiaky roztlačte, zmiešajte s múkou a vajcom, vytvarujte malé knedličky a uvarte do hotova."
+    },
+    "913": {
+      "source": "FR:Madeleines",
+      "name": "Madeleines",
+      "ingredients": "múka, maslo, vajcia, cukor, citrónová kôra",
+      "preparation": "Vajcia vyšľahajte s cukrom, vmiešajte múku, maslo a kôru, pečte vo formičkách do prepečenia."
+    },
+    "914": {
+      "source": "FR:Pain perdu",
+      "name": "Pain perdu",
+      "ingredients": "chlieb, vajcia, mlieko, cukor, maslo",
+      "preparation": "Chlieb namočte do zmesi vajec a mlieka a smažte z oboch strán do úplného prepečenia."
+    },
+    "915": {
+      "source": "FR:Carottes râpées",
+      "name": "Strúhaná mrkva",
+      "ingredients": "mrkva, citrón, olej, petržlenová vňať",
+      "preparation": "Mrkvu umyte a nastrúhajte, premiešajte s citrónovou šťavou, olejom a petržlenovou vňaťou."
+    },
+    "916": {
+      "source": "ES:Papas arrugadas",
+      "name": "Papas arrugadas",
+      "ingredients": "malé zemiaky, soľ, voda",
+      "preparation": "Umyté zemiaky uvarte v osolenej vode domäkka, sceďte a krátko osušte v horúcom hrnci."
+    },
+    "917": {
+      "source": "ES:Espinacas con garbanzos",
+      "name": "Špenát s cícerom",
+      "ingredients": "špenát, uvarený cícer, cesnak, chlieb, rímska rasca",
+      "preparation": "Cesnak a chlieb orestujte, roztlačte s rímskou rascou, pridajte špenát a cícer a varte do dôkladného prehriatia."
+    },
+    "918": {
+      "source": "ES:Churros",
+      "name": "Churros",
+      "ingredients": "múka, voda, soľ, olej, cukor",
+      "preparation": "Múku vmiešajte do horúcej osolenej vody, cukrárskym vreckom vytlačte krátke pásiky a smažte do úplného prepečenia, posypte cukrom."
+    },
+    "919": {
+      "source": "PT:Pão de ló",
+      "name": "Pão de ló",
+      "ingredients": "vajcia, cukor, múka",
+      "preparation": "Vajcia s cukrom vyšľahajte do nadýchanej konzistencie, vmiešajte múku a pečte do úplného stuhnutia stredu."
+    },
+    "920": {
+      "source": "PT:Salada de grão",
+      "name": "Salada de grão",
+      "ingredients": "uvarený cícer, cibuľa, petržlenová vňať, olivový olej, ocot",
+      "preparation": "Vychladnutý cícer premiešajte s nadrobno nakrájanou cibuľou, petržlenovou vňaťou, olejom a octom."
+    },
+    "921": {
+      "source": "GR:Fakes soupa",
+      "name": "Fakes soupa",
+      "ingredients": "šošovica, cibuľa, mrkva, cesnak, paradajka, bobkový list",
+      "preparation": "Prepláchnutú šošovicu varte so zeleninou a bobkovým listom domäkka, list odstráňte a ochuťte."
+    },
+    "922": {
+      "source": "GR:Kolokithokeftedes",
+      "name": "Kolokithokeftedes",
+      "ingredients": "cuketa, feta, vajce, múka, kôpor",
+      "preparation": "Nastrúhanú cuketu vyžmýkajte, zmiešajte s fetou, vajcom, múkou a kôprom, placky smažte do prepečenia."
+    },
+    "923": {
+      "source": "TR:Sütlaç",
+      "name": "Sütlaç",
+      "ingredients": "ryža, mlieko, cukor, škrob",
+      "preparation": "Ryžu uvarte domäkka, pridajte mlieko a cukor, zahustite škrobom rozmiešaným vo vode a vychlaďte."
+    },
+    "924": {
+      "source": "TR:Mücver",
+      "name": "Mücver",
+      "ingredients": "cuketa, vajcia, múka, kôpor, jarná cibuľka",
+      "preparation": "Nastrúhanú cuketu vyžmýkajte, zmiešajte s vajcami, múkou a bylinkami, malé placky smažte do prepečenia."
+    },
+    "925": {
+      "source": "UA:Shulyky",
+      "name": "Shulyky",
+      "ingredients": "múka, voda, olej, mak, med",
+      "preparation": "Tenký nekysnutý plochý chlieb upečte, nalámte a krátko namočte do zmesi mletého maku a medu."
+    },
+    "926": {
+      "source": "UA:Kulesh",
+      "name": "Kuleš",
+      "ingredients": "proso, zemiaky, cibuľa, mrkva, olej",
+      "preparation": "Prepláchnuté proso a zemiaky nakrájané na kocky varte vo vode, pridajte orestovanú cibuľu a mrkvu a varte domäkka."
+    },
+    "927": {
+      "source": "MD:Mucenici moldovenești",
+      "name": "Moldavské mucenici",
+      "ingredients": "múka, droždie, mlieko, cukor, med, vlašské orechy",
+      "preparation": "Vykysnuté sladké cesto vytvarujte do osmičiek, upečte do prepečenia, potrite medom a posypte orechmi."
+    },
+    "928": {
+      "source": "GE:Gozinaki",
+      "name": "Gozinaki",
+      "ingredients": "vlašské orechy, med, cukor",
+      "preparation": "Nasekané orechy opražte, vmiešajte do hustého horúceho medového sirupu, opatrne rozotrite na papier na pečenie a pred krájaním vychlaďte."
+    },
+    "929": {
+      "source": "AM:Anoush abour",
+      "name": "Anoush abour",
+      "ingredients": "pšeničné zrná, sušené marhule, hrozienka, cukor, orechy",
+      "preparation": "Namočenú pšenicu uvarte do úplného zmäknutia, pridajte sušené ovocie a cukor, povarte a ozdobte orechmi."
+    },
+    "930": {
+      "source": "JP:Goma-ae",
+      "name": "Goma-ae",
+      "ingredients": "špenát, sezamové semienka, sójová omáčka, cukor",
+      "preparation": "Špenát blanšírujte, sceďte, vyžmýkajte a premiešajte s mletým opraženým sezamom, sójovou omáčkou a cukrom."
+    },
+    "931": {
+      "source": "JP:Dorayaki",
+      "name": "Dorayaki",
+      "ingredients": "múka, vajcia, cukor, kypriaci prášok, sladká pasta z adzuki",
+      "preparation": "Malé sladké lievance upečte do prepečenia a spojte po dvoch pripravenou fazuľovou pastou."
+    },
+    "932": {
+      "source": "JP:Korokke",
+      "name": "Korokke",
+      "ingredients": "zemiaky, cibuľa, múka, vajce, panko",
+      "preparation": "Uvarené zemiaky roztlačte s orestovanou cibuľou, vytvarujte, obaľte v múke, vajci a panko strúhanke a smažte do prepečenia."
+    },
+    "933": {
+      "source": "IN:Dhokla",
+      "name": "Dhokla",
+      "ingredients": "cícerová múka, voda, jogurt, kypridlo, horčičné semienka",
+      "preparation": "Vymiešajte cesto s kypridlom, varte v pare v plytkej nádobe do úplného stuhnutia, ozdobte horčičnými semienkami opraženými na oleji."
+    },
+    "934": {
+      "source": "IN:Rajma",
+      "name": "Rajma",
+      "ingredients": "úplne uvarená červená fazuľa, cibuľa, paradajky, zázvor, korenie",
+      "preparation": "Cibuľu, zázvor, paradajky a korenie povarte na omáčku, pridajte úplne uvarenú fazuľu a poduste."
+    },
+    "935": {
+      "source": "IN:Carrot halwa",
+      "name": "Mrkvová halwa",
+      "ingredients": "mrkva, mlieko, ghí, cukor, kardamóm",
+      "preparation": "Nastrúhanú mrkvu varte v mlieku domäkka, pridajte ghí a cukor a varte do zhustnutia."
+    },
+    "936": {
+      "source": "CN:Congee with pumpkin",
+      "name": "Congee s tekvicou",
+      "ingredients": "ryža, tekvica, voda",
+      "preparation": "Prepláchnutú ryžu a tekvicu nakrájanú na kocky varte v dostatku vody do úplného zmäknutia."
+    },
+    "937": {
+      "source": "CN:Garlic bok choy",
+      "name": "Pak choi s cesnakom",
+      "ingredients": "pak choi, cesnak, olej, sójová omáčka",
+      "preparation": "Listy umyte a oddeľte, cesnak a stonky prudko orestujte, pridajte listy a varte domäkka."
+    },
+    "938": {
+      "source": "CN:Steamed egg custard",
+      "name": "Vaječný krém varený v pare",
+      "ingredients": "vajcia, voda, soľ, sezamový olej",
+      "preparation": "Vajcia rozšľahajte s vodou, preceďte a mierne varte v pare do úplného stuhnutia a teploty stredu 71 °C."
+    },
+    "939": {
+      "source": "KR:Gamja jorim",
+      "name": "Gamja jorim",
+      "ingredients": "zemiaky, sójová omáčka, cukor, cesnak, sezam",
+      "preparation": "Zemiakové kocky duste so sójovou omáčkou, cukrom a cesnakom do zmäknutia a lesklej glazúry."
+    },
+    "940": {
+      "source": "KR:Sigeumchi namul",
+      "name": "Sigeumchi namul",
+      "ingredients": "špenát, cesnak, sezamový olej, sójová omáčka",
+      "preparation": "Umytý špenát blanšírujte, vyžmýkajte a ochuťte cesnakom, sezamovým olejom a sójovou omáčkou."
+    },
+    "941": {
+      "source": "TH:Khanom chan",
+      "name": "Khanom chan",
+      "ingredients": "tapiokový škrob, ryžová múka, kokosové mlieko, cukor, pandan",
+      "preparation": "Vymiešajte cesto, rozdeľte ho a jednu časť ochuťte pandanom; postupne varte tenké vrstvy v pare do úplného uvarenia."
+    },
+    "942": {
+      "source": "TH:Khao niao sangkhaya",
+      "name": "Khao niao sangkhaya",
+      "ingredients": "lepkavá ryža, kokosové mlieko, vajcia, palmový cukor",
+      "preparation": "Namočenú ryžu varte v pare domäkka; kokosovo-vaječný krém varte v pare osobitne do úplného stuhnutia pri 71 °C a podávajte spolu."
+    },
+    "943": {
+      "source": "VN:Chè đậu xanh",
+      "name": "Chè đậu xanh",
+      "ingredients": "lúpaná fazuľa mungo, kokosové mlieko, cukor, voda",
+      "preparation": "Namočenú fazuľu mungo uvarte domäkka, pridajte kokosové mlieko a cukor, varte do krémovej konzistencie."
+    },
+    "944": {
+      "source": "VN:Bánh khoai lang",
+      "name": "Bánh khoai lang",
+      "ingredients": "sladký zemiak, múka, voda, cukor, olej",
+      "preparation": "Tenké pásiky sladkého zemiaka obaľte v ľahkom ceste a v malých dávkach smažte domäkka a do úplného prepečenia."
+    },
+    "945": {
+      "source": "MX:Sopa de fideo",
+      "name": "Sopa de fideo",
+      "ingredients": "tenké rezance, paradajka, cibuľa, cesnak, vývar",
+      "preparation": "Rezance opražte na oleji, pridajte rozmixované paradajky a vývar a varte do zmäknutia rezancov."
+    },
+    "946": {
+      "source": "MX:Molletes",
+      "name": "Molletes",
+      "ingredients": "žemle, uvarená smažená fazuľová kaša, syr, salsa",
+      "preparation": "Žemle rozpoľte, natrite fazuľovou kašou, navrch dajte syr a pečte do prehriatia a roztopenia syra; pridajte salsu."
+    },
+    "947": {
+      "source": "BR:Canjica",
+      "name": "Canjica",
+      "ingredients": "biela lúpaná kukurica hominy, mlieko, kokosové mlieko, cukor, škorica",
+      "preparation": "Kukuricu namočte a uvarte podľa návodu domäkka, pridajte oba druhy mlieka a cukor a povarte."
+    },
+    "948": {
+      "source": "BR:Bolo de fubá",
+      "name": "Bolo de fubá",
+      "ingredients": "kukuričná múka, múka, vajcia, mlieko, cukor, kypriaci prášok",
+      "preparation": "Vymiešajte koláčové cesto a pečte pri 180 °C, kým špajdľa zapichnutá do cesta nevyjde čistá."
+    },
+    "949": {
+      "source": "AR:Chimichurri",
+      "name": "Chimichurri",
+      "ingredients": "petržlenová vňať, cesnak, oregano, ocot, olej",
+      "preparation": "Umyté bylinky a cesnak nasekajte, zmiešajte s octom a olejom, uchovávajte v chladničke a čoskoro spotrebujte."
+    },
+    "950": {
+      "source": "PE:Mazamorra morada",
+      "name": "Mazamorra morada",
+      "ingredients": "fialová kukurica, ananás, škorica, cukor, škrob",
+      "preparation": "Fialovú kukuricu uvarte s korením, preceďte, pridajte nakrájaný ananás a cukor, zahustite škrobom."
+    },
+    "951": {
+      "source": "US:Coleslaw",
+      "name": "Coleslaw",
+      "ingredients": "kapusta, mrkva, majonéza, ocot, cukor",
+      "preparation": "Umytú zeleninu nastrúhajte, premiešajte so zálievkou a do podávania uchovávajte v chladničke."
+    },
+    "952": {
+      "source": "US:Pumpkin pie",
+      "name": "Tekvicový koláč",
+      "ingredients": "koláčové cesto, tekvicové pyré, vajcia, mlieko, cukor, korenie",
+      "preparation": "Cesto naplňte tekvicovým krémom a pečte do úplného stuhnutia a teploty stredu 71 °C."
+    },
+    "953": {
+      "source": "CA:BeaverTails-style pastry",
+      "name": "Pečivo na spôsob BeaverTails",
+      "ingredients": "múka, droždie, mlieko, cukor, olej, škorica",
+      "preparation": "Vykysnuté cesto vytvarujte do tenkých oválov, smažte do úplného prepečenia a posypte škoricovým cukrom."
+    },
+    "954": {
+      "source": "AU:Vanilla slice",
+      "name": "Vanilkové rezy",
+      "ingredients": "lístkové cesto, mlieko, pudingový prášok, cukor, vanilka",
+      "preparation": "Pláty cesta upečte do chrumkava, pripravte hustý puding podľa návodu, navrstvite a nechajte stuhnúť v chladničke."
+    },
+    "955": {
+      "source": "NZ:Hokey pokey",
+      "name": "Hokey pokey",
+      "ingredients": "cukor, zlatý sirup, sóda bikarbóna",
+      "preparation": "Cukor a sirup varte do štádia tvrdého lomu, odstavte, vmiešajte sódu a opatrne nalejte na papier na pečenie, aby zmes vychladla."
+    },
+    "956": {
+      "source": "PL:Sernik",
+      "name": "Sernik",
+      "ingredients": "čerstvý tvaroh, vajcia, cukor, maslo, škrob",
+      "preparation": "Tvaroh rozmixujte s vajcami a cukrom, pridajte maslo a škrob, pečte do stuhnutia a teploty stredu 71 °C."
+    },
+    "957": {
+      "source": "DE:Ofenschlupfer",
+      "name": "Ofenschlupfer",
+      "ingredients": "chlieb, jablká, mlieko, vajcia, cukor",
+      "preparation": "Chlieb a jablká navrstvite, prelejte zmesou vajec a mlieka a pečte, kým stred nedosiahne 71 °C."
+    },
+    "958": {
+      "source": "GB:Rock cakes",
+      "name": "Rock cakes",
+      "ingredients": "múka, maslo, sušené ovocie, cukor, vajce, kypriaci prášok",
+      "preparation": "Maslo zapracujte do múky, pridajte ovocie, cukor a vajce, na plech ukladajte nepravidelné kôpky cesta a pečte do prepečenia."
+    },
+    "959": {
+      "source": "IE:Brown bread",
+      "name": "Celozrnný chlieb",
+      "ingredients": "celozrnná múka, cmar, sóda bikarbóna, soľ",
+      "preparation": "Suroviny krátko premiešajte, vytvarujte bochník a pečte pri 200 °C do úplného prepečenia."
+    },
+    "960": {
+      "source": "RO:Griș cu lapte",
+      "name": "Krupicová kaša s džemom",
+      "ingredients": "krupica, mlieko, cukor, vanilka, džem",
+      "preparation": "Krupicu zašľahajte do horúceho mlieka, varte do zhustnutia, oslaďte a podávajte s džemom."
+    },
+    "961": {
+      "source": "HU:Mákos guba",
+      "name": "Mákos guba",
+      "ingredients": "žemle, mlieko, mletý mak, cukor",
+      "preparation": "Nakrájané žemle zmäkčite v teplom mlieku, zmiešajte s mletým makom a cukrom, krátko zapečte do prehriatia."
+    },
+    "962": {
+      "source": "IT:Pasta alla puttanesca",
+      "name": "Pasta alla puttanesca",
+      "ingredients": "cestoviny, paradajky, olivy, kapary, cesnak, ančovičky",
+      "preparation": "Paradajky povarte s cesnakom, olivami, kaparami a ančovičkami; premiešajte s uvarenými cestovinami."
+    },
+    "963": {
+      "source": "IT:Crostini ai funghi",
+      "name": "Crostini s hubami",
+      "ingredients": "chlieb, pestované huby, cesnak, petržlenová vňať, olej",
+      "preparation": "Nakrájané huby pripravte s cesnakom domäkka, ochuťte petržlenovou vňaťou a lyžicou naneste na opečený chlieb."
+    },
+    "964": {
+      "source": "FR:Financiers",
+      "name": "Financiers",
+      "ingredients": "mandľová múka, pšeničná múka, vaječné bielky, maslo, cukor",
+      "preparation": "Obe múky a cukor zmiešajte s bielkami a zhnednutým maslom, pečte v malých formičkách do prepečenia."
+    },
+    "965": {
+      "source": "FR:Purée de carottes",
+      "name": "Mrkvové pyré",
+      "ingredients": "mrkva, maslo, smotana, soľ",
+      "preparation": "Mrkvu uvarte domäkka, sceďte a rozmixujte s maslom a teplou smotanou."
+    },
+    "966": {
+      "source": "ES:Ajo blanco",
+      "name": "Ajo blanco",
+      "ingredients": "blanšírované mandle, chlieb, cesnak, olivový olej, ocot, voda",
+      "preparation": "Mandle, zmäknutý chlieb a cesnak rozmixujte s vodou, olejom a octom dohladka; vychlaďte."
+    },
+    "967": {
+      "source": "ES:Pimientos de Padrón",
+      "name": "Papricky Padrón",
+      "ingredients": "papričky Padrón, olivový olej, hrubozrnná soľ",
+      "preparation": "Papričky umyte a osušte, opečte na panvici do pľuzgierikov a zmäknutia, posypte soľou."
+    },
+    "968": {
+      "source": "PT:Sopa de pedra-style bean soup",
+      "name": "Fazuľová polievka na spôsob sopa de pedra",
+      "ingredients": "uvarená červená fazuľa, zemiaky, mrkva, uvarená klobása, cibuľa",
+      "preparation": "Zeleninu varte domäkka, pridajte uvarenú fazuľu a klobásu, dôkladne prehrejte a ochuťte."
+    },
+    "969": {
+      "source": "GR:Fava Santorinis-style purée",
+      "name": "Pyré na spôsob fava Santorinis",
+      "ingredients": "žltý lúpaný hrach, cibuľa, olivový olej, citrón",
+      "preparation": "Lúpaný hrach varte s cibuľou do úplného zmäknutia, rozmixujte a podávajte s citrónom a olivovým olejom."
+    },
+    "970": {
+      "source": "TR:Zeytinyağlı taze fasulye",
+      "name": "Zeytinyağlı taze fasulye",
+      "ingredients": "zelené fazuľky, paradajky, cibuľa, olivový olej",
+      "preparation": "Cibuľu orestujte, pridajte očistené fazuľky a paradajky, prikryte a duste do úplného zmäknutia."
+    },
+    "971": {
+      "source": "UA:Varenyky with potatoes",
+      "name": "Varenyky so zemiakmi",
+      "ingredients": "múka, voda, zemiaky, cibuľa, olej",
+      "preparation": "Tenké kruhy cesta naplňte zemiakovou kašou a smaženou cibuľou, uzavrite a varte do uvarenia cesta."
+    },
+    "972": {
+      "source": "UA:Yabluchnyk",
+      "name": "Yabluchnyk",
+      "ingredients": "jablká, múka, vajcia, cukor, maslo",
+      "preparation": "Nakrájané jablká poukladajte do zapekacej nádoby, zalejte koláčovým cestom a pečte pri 180 °C do prepečenia."
+    },
+    "973": {
+      "source": "MD:Plăcintă with potatoes",
+      "name": "Plăcintă so zemiakmi",
+      "ingredients": "múka, voda, olej, zemiaky, cibuľa",
+      "preparation": "Natiahnuté cesto naplňte uvarenými roztlačenými zemiakmi a orestovanou cibuľou, preložte a smažte na panvici do prepečenia."
+    },
+    "974": {
+      "source": "GE:Lobiani",
+      "name": "Lobiani",
+      "ingredients": "múka, droždie, voda, úplne uvarená červená fazuľa, cibuľa",
+      "preparation": "Vykysnuté cesto naplňte roztlačenou uvarenou fazuľou a orestovanou cibuľou, sploštite a upečte do prepečenia cesta."
+    },
+    "975": {
+      "source": "AM:Tahn",
+      "name": "Tahn",
+      "ingredients": "pasterizovaný biely jogurt, studená pitná voda, soľ",
+      "preparation": "Jogurt rozšľahajte so studenou vodou a trochou soli dohladka, podávajte vychladený."
+    },
+    "976": {
+      "source": "JP:Daigaku imo",
+      "name": "Daigaku imo",
+      "ingredients": "sladký zemiak, olej, cukor, sójová omáčka, sezam",
+      "preparation": "Kúsky sladkého zemiaka pripravte domäkka a dozlatista, premiešajte v glazúre z cukru a sójovej omáčky a posypte sezamom."
+    },
+    "977": {
+      "source": "JP:Satsumaimo gohan",
+      "name": "Satsumaimo gohan",
+      "ingredients": "ryža, sladký zemiak, voda, soľ",
+      "preparation": "Ryžu prepláchnite, pridajte sladký zemiak nakrájaný na kocky a vodu, varte prikryté do zmäknutia oboch surovín."
+    },
+    "978": {
+      "source": "IN:Khichdi with mung dal",
+      "name": "Khichdi s fazuľou mungo",
+      "ingredients": "ryža, lúpaná fazuľa mungo, kurkuma, rímska rasca, ghí",
+      "preparation": "Ryžu a fazuľu prepláchnite, varte s kurkumou do úplného zmäknutia, dochuťte rímskou rascou rozvoňanou na ghí."
+    },
+    "979": {
+      "source": "IN:Kanda bhaji",
+      "name": "Kanda bhaji",
+      "ingredients": "cibuľa, cícerová múka, čili, rímska rasca, olej",
+      "preparation": "Nakrájanú cibuľu zmiešajte s múkou a korením, pridajte trochu vody a malé dávky smažte do úplného prepečenia."
+    },
+    "980": {
+      "source": "CN:Tangyuan with sesame",
+      "name": "Tangyuan so sezamom",
+      "ingredients": "múka z lepkavej ryže, voda, mletý sezam, cukor",
+      "preparation": "Sladkú sezamovú plnku zabaľte do guľôčok z ryžového cesta a varte, kým cesto aj plnka nie sú horúce a úplne uvarené."
+    },
+    "981": {
+      "source": "CN:Snow peas with garlic",
+      "name": "Cukrový hrášok s cesnakom",
+      "ingredients": "struky cukrového hrášku, cesnak, olej, soľ",
+      "preparation": "Jedlé struky umyte a očistite, prudko orestujte s cesnakom do krehko-mäkkej konzistencie a ochuťte."
+    },
+    "982": {
+      "source": "KR:Dubu jorim",
+      "name": "Dubu jorim",
+      "ingredients": "pevné tofu, sójová omáčka, cesnak, jarná cibuľka, čili",
+      "preparation": "Plátky tofu opečte na panvici, pridajte sójovú omáčku, cesnak, čili a vodu a duste do prehriatia a glazúry."
+    },
+    "983": {
+      "source": "KR:Hobakjuk",
+      "name": "Hobakjuk",
+      "ingredients": "tekvica, múka z lepkavej ryže, voda, soľ",
+      "preparation": "Tekvicu uvarte domäkka, rozmixujte, zašľahajte ryžovú múku rozmiešanú vo vode a varte do úplného uvarenia múky."
+    },
+    "984": {
+      "source": "TH:Pad pak bung",
+      "name": "Pad pak bung",
+      "ingredients": "pestovaný vodný špenát, cesnak, čili, sójová omáčka, olej",
+      "preparation": "Pestovanú zeleninu dôkladne umyte, blanšírujte a prudko orestujte s cesnakom, čili a omáčkou do uvarenia."
+    },
+    "985": {
+      "source": "VN:Chè bắp",
+      "name": "Chè bắp",
+      "ingredients": "sladká kukurica, voda, cukor, tapiokový škrob, kokosové mlieko",
+      "preparation": "Kukuricu varte domäkka, oslaďte a zahustite škrobom rozmiešaným vo vode, podávajte so zohriatym kokosovým mliekom."
+    },
+    "986": {
+      "source": "MX:Arroz rojo",
+      "name": "Arroz rojo",
+      "ingredients": "ryža, paradajka, cibuľa, cesnak, vývar",
+      "preparation": "Ryžu krátko opražte na oleji, pridajte rozmixované paradajky, cibuľu a vývar, prikryte a uvarte domäkka."
+    },
+    "987": {
+      "source": "BR:Cocada",
+      "name": "Cocada",
+      "ingredients": "strúhaný kokos, cukor, voda",
+      "preparation": "Kokos varte s cukrom a vodou do zhustnutia, lyžicou nanášajte jednotlivé porcie na papier na pečenie a nechajte vychladnúť."
+    },
+    "988": {
+      "source": "AR:Tortilla de papas argentina",
+      "name": "Argentínska zemiaková tortilla",
+      "ingredients": "zemiaky, vajcia, cibuľa, olej",
+      "preparation": "Nakrájané zemiaky a cibuľu uvarte, zmiešajte s rozšľahanými vajcami a smažte z oboch strán do úplného stuhnutia."
+    },
+    "989": {
+      "source": "PE:Quinua atamalada",
+      "name": "Quinua atamalada",
+      "ingredients": "quinoa, cibuľa, cesnak, pasta zo žltého čili, syr",
+      "preparation": "Quinou prepláchnite, varte s orestovanými aromatickými prísadami a vodou domäkka, vmiešajte syr."
+    },
+    "990": {
+      "source": "US:Peach cobbler",
+      "name": "Broskyňový cobbler",
+      "ingredients": "broskyne, múka, maslo, mlieko, cukor, kypriaci prášok",
+      "preparation": "Nakrájané broskyne vložte do nádoby, prikryte cestom a pečte, kým ovocie nezmäkne a vrchná vrstva sa neprepečie."
+    },
+    "991": {
+      "source": "US:Boston baked beans",
+      "name": "Bostonská pečená fazuľa",
+      "ingredients": "úplne uvarená drobná biela fazuľa, cibuľa, melasa, horčica",
+      "preparation": "Uvarenú fazuľu zmiešajte s cibuľou, melasou, horčicou a vodou, pečte prikryté do dôkladného prehriatia a spojenia chutí."
+    },
+    "992": {
+      "source": "CA:Maple walnut fudge",
+      "name": "Javorové fudge s vlašskými orechmi",
+      "ingredients": "javorový sirup, smotana, maslo, vlašské orechy",
+      "preparation": "Sirup a smotanu zahrievajte do štádia mäkkej guľôčky, mierne ochlaďte, vyšľahajte s maslom, vmiešajte orechy a nechajte stuhnúť."
+    },
+    "993": {
+      "source": "AU:Pumpkin scones",
+      "name": "Tekvicové scones",
+      "ingredients": "tekvicové pyré, múka, maslo, kypriaci prášok, mlieko",
+      "preparation": "Múku a kypriaci prášok zmiešajte s maslom, pridajte tekvicu a mlieko na vytvorenie cesta, vykrojte kruhy a upečte do prepečenia."
+    },
+    "994": {
+      "source": "NZ:Ginger crunch",
+      "name": "Ginger crunch",
+      "ingredients": "múka, maslo, cukor, mletý zázvor, zlatý sirup",
+      "preparation": "Upečte zázvorový krehký základ, pokryte teplou maslovo-sirupovou zázvorovou polevou a pred krájaním vychlaďte."
+    },
+    "995": {
+      "source": "PL:Kompot z suszu",
+      "name": "Kompót zo sušeného ovocia",
+      "ingredients": "sušené jablká, hrušky, slivky, škorica, voda",
+      "preparation": "Sušené ovocie prepláchnite, varte so škoricou domäkka, prikryte a pred podávaním nechajte vylúhovať."
+    },
+    "996": {
+      "source": "DE:Quarkkeulchen",
+      "name": "Quarkkeulchen",
+      "ingredients": "uvarené zemiaky, tvaroh, vajce, múka, cukor",
+      "preparation": "Zemiaky roztlačte, zmiešajte s tvarohom, vajcom a múkou, vytvarujte placky a smažte do prepečenia."
+    },
+    "997": {
+      "source": "GB:Flapjacks",
+      "name": "Flapjacks",
+      "ingredients": "ovsené vločky, maslo, zlatý sirup, hnedý cukor",
+      "preparation": "Maslo rozpustite so sirupom a cukrom, vmiešajte vločky, natlačte do formy a pečte dozlatista."
+    },
+    "998": {
+      "source": "IE:Coddle",
+      "name": "Coddle",
+      "ingredients": "zemiaky, cibuľa, bravčové klobásy, vývar",
+      "preparation": "Zemiaky a cibuľu navrstvite s klobásami, pridajte vývar a duste, kým zemiaky nezmäknú a klobásy nedosiahnu 71 °C."
+    },
+    "999": {
+      "source": "RO:Mâncare de mazăre",
+      "name": "Mâncare de mazăre",
+      "ingredients": "zelený hrášok, mrkva, cibuľa, paradajka, kôpor",
+      "preparation": "Cibuľu a mrkvu orestujte, pridajte hrášok, paradajku a vodu, duste domäkka a dochuťte kôprom."
     }
   }
 };
