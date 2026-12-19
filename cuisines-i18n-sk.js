@@ -1,4 +1,4 @@
-/* Slovak translation in progress: 800/1000. Not enabled until complete. */
+/* Slovak translation in progress: 900/1000. Not enabled until complete. */
 window.SUNLIGHT_CUISINES_SK={
   "labels": [
     "Svetové kuchyne",
@@ -4812,6 +4812,606 @@ window.SUNLIGHT_CUISINES_SK={
       "name": "Debesmanna",
       "ingredients": "kľukva, krupica, voda, cukor",
       "preparation": "Kľukvu uvarte vo vode, podľa želania preceďte, pridajte krupicu a povarte. Vychlaďte a vyšľahajte."
+    },
+    "800": {
+      "source": "LT:Kepta duona",
+      "name": "Kepta duona",
+      "ingredients": "ražný chlieb, olej, cesnak, soľ",
+      "preparation": "Chlieb nakrájajte na pásiky, smažte do chrumkava a potrite cesnakom. Zľahka ochuťte."
+    },
+    "801": {
+      "source": "GB:Pease pudding",
+      "name": "Hrachová kaša",
+      "ingredients": "žltý lúpaný hrach, cibuľa, maslo, soľ",
+      "preparation": "Prepláchnutý lúpaný hrach varte s cibuľou do úplného zmäknutia, sceďte prebytočnú vodu a roztlačte s maslom."
+    },
+    "802": {
+      "source": "IE:Barmbrack",
+      "name": "Barmbrack",
+      "ingredients": "múka, hrozienka, čaj, cukor, vajce, kypriaci prášok",
+      "preparation": "Hrozienka namočte do čaju, zmiešajte s múkou, vajcom a kypriacim práškom, pečte pri 170 °C do úplného prepečenia."
+    },
+    "803": {
+      "source": "ID:Perkedel kentang",
+      "name": "Perkedel kentang",
+      "ingredients": "zemiaky, šalotka, cesnak, vajce, olej",
+      "preparation": "Uvarené zemiaky roztlačte s osmaženou šalotkou a cesnakom, vytvarujte placky, namočte do vajca a smažte do prepečenia."
+    },
+    "804": {
+      "source": "PH:Ginataang kalabasa",
+      "name": "Ginataang kalabasa",
+      "ingredients": "tekvica, kokosové mlieko, cesnak, cibuľa, zelené fazuľky",
+      "preparation": "Orestujte aromatické prísady, pridajte tekvicu a kokosové mlieko, duste s fazuľkami, kým všetka zelenina nezmäkne."
+    },
+    "805": {
+      "source": "MY:Kuih ketayap",
+      "name": "Kuih ketayap",
+      "ingredients": "múka, vajce, kokosové mlieko, pandan, strúhaný kokos, palmový cukor",
+      "preparation": "Upečte tenké pandanové palacinky. Kokos povarte s cukrom, palacinky naplňte a zrolujte."
+    },
+    "806": {
+      "source": "SG:Tau suan",
+      "name": "Tau suan",
+      "ingredients": "lúpaná fazuľa mungo, voda, cukor, škrob, pandan",
+      "preparation": "Namočenú fazuľu mungo uvarte domäkka, pridajte pandanový sirup a zahustite škrobom rozmiešaným vo vode."
+    },
+    "807": {
+      "source": "PK:Aloo palak",
+      "name": "Aloo palak",
+      "ingredients": "zemiaky, špenát, cibuľa, cesnak, rímska rasca, kurkuma",
+      "preparation": "Cibuľu a korenie orestujte, pridajte zemiaky a vodu, duste domäkka, vmiešajte špenát a dovarte."
+    },
+    "808": {
+      "source": "BD:Begun bhaja",
+      "name": "Begun bhaja",
+      "ingredients": "baklažán, kurkuma, soľ, olej",
+      "preparation": "Baklažán nakrájajte na plátky, ochuťte kurkumou a soľou, smažte z oboch strán domäkka."
+    },
+    "809": {
+      "source": "LK:Seeni sambol",
+      "name": "Seeni sambol",
+      "ingredients": "cibuľa, čili, tamarind, cukor, olej",
+      "preparation": "Nakrájanú cibuľu pomaly varte s čili a olejom, pridajte tamarind a cukor a redukujte do skaramelizovania."
+    },
+    "810": {
+      "source": "NP:Aloo achar",
+      "name": "Aloo achar",
+      "ingredients": "varené zemiaky, sezamové semienka, citrón, čili, kurkuma",
+      "preparation": "Uvarené zemiaky nakrájané na kocky premiešajte s opraženým mletým sezamom, citrónom a korením rozvoňaným na oleji."
+    },
+    "811": {
+      "source": "IR:Shirazi salad",
+      "name": "Šalát Shirazi",
+      "ingredients": "uhorka, paradajka, cibuľa, sušená mäta, citrón",
+      "preparation": "Umytú zeleninu nakrájajte na malé kocky a premiešajte s citrónovou šťavou, sušenou mätou a soľou."
+    },
+    "812": {
+      "source": "IQ:Timman bagilla",
+      "name": "Timman bagilla",
+      "ingredients": "ryža, bôb, kôpor, olej, soľ",
+      "preparation": "Bôb uvarte domäkka, zmiešajte s ryžou a kôprom a varte v pare, kým ryža nie je úplne uvarená."
+    },
+    "813": {
+      "source": "JO:Rummaniyeh-style lentils",
+      "name": "Šošovica na spôsob rummaniyeh",
+      "ingredients": "šošovica, baklažán, cesnak, melasa z granátového jablka, rímska rasca",
+      "preparation": "Šošovicu a baklažán nakrájaný na kocky uvarte domäkka; ochuťte cesnakom, rímskou rascou a melasou z granátového jablka. Levantská verzia."
+    },
+    "814": {
+      "source": "TN:Slata tounsia",
+      "name": "Slata tounsia",
+      "ingredients": "uhorka, paradajka, cibuľa, mäta, citrón, olivový olej",
+      "preparation": "Umytú zeleninu nakrájajte na kocky, premiešajte s mätou, citrónom a olejom, podávajte čerstvé."
+    },
+    "815": {
+      "source": "GH:Oto",
+      "name": "Oto",
+      "ingredients": "jam, palmový olej, cibuľa, varené vajce",
+      "preparation": "Jedlý jam ošúpte a uvarte domäkka, roztlačte s uvarenou cibuľou a olejom a podávajte s vajcom natvrdo."
+    },
+    "816": {
+      "source": "SN:Ngalakh",
+      "name": "Ngalakh",
+      "ingredients": "prosový kuskus, arašidové maslo, baobabový prášok, cukor, voda",
+      "preparation": "Prosový kuskus uvarte v pare, nechajte vychladnúť a zmiešajte s arašidovým maslom, jedlým baobabovým práškom a vodou. Uchovávajte v chladničke."
+    },
+    "817": {
+      "source": "TZ:Mchicha",
+      "name": "Mchicha",
+      "ingredients": "pestované listy amarantu, cibuľa, paradajka, kokosové mlieko",
+      "preparation": "Jedlé listy umyte, cibuľu a paradajky orestujte, pridajte listy a kokosové mlieko a varte domäkka."
+    },
+    "818": {
+      "source": "UG:Kabalagala",
+      "name": "Kabalagala",
+      "ingredients": "zrelé banány, priemyselne spracovaná manioková múka, olej",
+      "preparation": "Banány roztlačte s jedlou maniokovou múkou, vytvarujte malé placky a smažte do úplného prepečenia."
+    },
+    "819": {
+      "source": "CO:Hogao",
+      "name": "Hogao",
+      "ingredients": "paradajky, jarná cibuľka, cesnak, rímska rasca, olej",
+      "preparation": "Jarnú cibuľku a cesnak orestujte, pridajte nakrájané paradajky a rímsku rascu a varte do zhustnutia."
+    },
+    "820": {
+      "source": "CL:Ensalada chilena",
+      "name": "Čilský šalát",
+      "ingredients": "paradajky, cibuľa, koriander, olej, soľ",
+      "preparation": "Umyté paradajky a cibuľu nakrájajte na plátky, cibuľu prepláchnite na zjemnenie chuti, premiešajte s koriandrom a olejom."
+    },
+    "821": {
+      "source": "EC:Mote pillo",
+      "name": "Mote pillo",
+      "ingredients": "uvarená lúpaná kukurica hominy, vajcia, jarná cibuľka, mlieko, olej s achiote",
+      "preparation": "Jarnú cibuľku orestujte na oleji s achiote, pridajte uvarenú kukuricu a rozšľahané vajcia s mliekom, miešajte do stuhnutia vajec."
+    },
+    "822": {
+      "source": "CU:Yuca con mojo",
+      "name": "Yuca con mojo",
+      "ingredients": "kupovaný pripravený mrazený sladký maniok, cesnak, limetka, olej",
+      "preparation": "Pripravený maniok uvarte podľa návodu domäkka, vodu z varenia a vláknité jadro odstráňte, ochuťte cesnakom, limetkou a olejom."
+    },
+    "823": {
+      "source": "JM:Coconut drops",
+      "name": "Kokosové hrudky",
+      "ingredients": "kokos nakrájaný na kocky, hnedý cukor, zázvor, voda",
+      "preparation": "Kokos varte s cukrom, zázvorom a vodou, kým sirup nezhustne, lyžicou naneste na papier na pečenie a nechajte vychladnúť."
+    },
+    "824": {
+      "source": "DO:Arepitas de maíz",
+      "name": "Kukuričné arepitas",
+      "ingredients": "kukuričná múka, vajce, mlieko, aníz, cukor, olej",
+      "preparation": "Vymiešajte husté cesto a malé dávky smažte dozlatista a do prepečenia."
+    },
+    "825": {
+      "source": "CR:Enyucados",
+      "name": "Enyucados",
+      "ingredients": "kupovaný pripravený uvarený sladký maniok, syr, olej",
+      "preparation": "Úplne uvarený maniok roztlačte, vytvarujte okolo syra a smažte dozlatista a do dôkladného prehriatia."
+    },
+    "826": {
+      "source": "BO:Api morado",
+      "name": "Api morado",
+      "ingredients": "múka z fialovej kukurice, voda, škorica, klinčeky, cukor",
+      "preparation": "Múku zašľahajte do vody, varte s korením a cukrom do zhustnutia a úplného uvarenia múky."
+    },
+    "827": {
+      "source": "PY:Kivevé",
+      "name": "Kivevé",
+      "ingredients": "tekvica, kukuričná múka, mlieko, syr, cukor",
+      "preparation": "Tekvicu uvarte a roztlačte, postupne pridávajte mlieko a kukuričnú múku, miešajte do uvarenia a nakoniec pridajte syr."
+    },
+    "828": {
+      "source": "IT:Caponata",
+      "name": "Caponata",
+      "ingredients": "baklažán, stopkový zeler, paradajka, olivy, kapary, ocot",
+      "preparation": "Baklažán a zeler orestujte, pridajte paradajky, olivy a kapary, poduste a ochuťte octom."
+    },
+    "829": {
+      "source": "IT:Polenta",
+      "name": "Polenta",
+      "ingredients": "kukuričná múka, voda, soľ, maslo",
+      "preparation": "Kukuričnú múku zašľahajte do vriacej osolenej vody a varte za miešania do úplného uvarenia. Pridajte maslo."
+    },
+    "830": {
+      "source": "IT:Ribollita",
+      "name": "Ribollita",
+      "ingredients": "uvarená biela fazuľa, kel, mrkva, paradajka, starší chlieb",
+      "preparation": "Zeleninu a fazuľu varte domäkka, pridajte chlieb a znovu prehrejte do zhustnutia."
+    },
+    "831": {
+      "source": "FR:Aligot",
+      "name": "Aligot",
+      "ingredients": "zemiaky, syr, smotana, cesnak",
+      "preparation": "Uvarené zemiaky roztlačte s teplou smotanou a cesnakom, vmiešajte nastrúhaný dobre taviteľný syr do hladkej a ťahavej konzistencie."
+    },
+    "832": {
+      "source": "FR:Gougères",
+      "name": "Gougères",
+      "ingredients": "múka, maslo, voda, vajcia, syr",
+      "preparation": "Vodu s maslom priveďte do varu, vmiešajte múku, mierne ochlaďte a zašľahajte vajcia a syr. Malé dávky pečte pri 190 °C do prepečenia."
+    },
+    "833": {
+      "source": "ES:Salmorejo",
+      "name": "Salmorejo",
+      "ingredients": "paradajky, chlieb, cesnak, olivový olej, varené vajce",
+      "preparation": "Umyté paradajky rozmixujte s chlebom, cesnakom a olejom dohladka. Vychlaďte a podávajte s vajcom natvrdo."
+    },
+    "834": {
+      "source": "ES:Escalivada",
+      "name": "Escalivada",
+      "ingredients": "baklažán, červená paprika, cibuľa, olivový olej",
+      "preparation": "Zeleninu upečte domäkka, papriku a baklažán ošúpte, nakrájajte na plátky a ochuťte olivovým olejom."
+    },
+    "835": {
+      "source": "PT:Bolo de arroz",
+      "name": "Bolo de arroz",
+      "ingredients": "ryžová múka, pšeničná múka, maslo, vajcia, cukor, mlieko",
+      "preparation": "Maslo s cukrom vyšľahajte, pridajte vajcia, múky a mlieko, pečte vo formách na muffiny pri 180 °C do prepečenia."
+    },
+    "836": {
+      "source": "GR:Prasorizo",
+      "name": "Prasorizo",
+      "ingredients": "pór, ryža, olivový olej, citrón, kôpor",
+      "preparation": "Nakrájaný pór orestujte, pridajte ryžu a vodu, varte domäkka a dochuťte citrónom a kôprom."
+    },
+    "837": {
+      "source": "TR:Mercimek köftesi",
+      "name": "Mercimek köftesi",
+      "ingredients": "červená šošovica, jemný bulgur, cibuľa, paradajkový pretlak, petržlenová vňať",
+      "preparation": "Šošovicu uvarte domäkka, vmiešajte bulgur a nechajte úplne napučať. Zmiešajte s uvarenou cibuľou a bylinkami, vytvarujte porcie."
+    },
+    "838": {
+      "source": "UA:Hrechanyky",
+      "name": "Hrečanyky",
+      "ingredients": "uvarená pohánka, mleté hovädzie mäso, cibuľa, vajce",
+      "preparation": "Vychladnutú pohánku zmiešajte s hovädzím mäsom, cibuľou a vajcom, vytvarujte placky a tepelne upravte do teploty stredu 71 °C."
+    },
+    "839": {
+      "source": "UA:Lazy varenyky",
+      "name": "Lenivé varenyky",
+      "ingredients": "čerstvý syr, múka, vajce, soľ",
+      "preparation": "Syr, vajce a múku zmiešajte na mäkké cesto, nakrájajte malé kúsky a varte do úplného uvarenia."
+    },
+    "840": {
+      "source": "MD:Plăcintă with cabbage",
+      "name": "Plăcintă s kapustou",
+      "ingredients": "múka, voda, olej, kapusta, cibuľa",
+      "preparation": "Nastrúhanú kapustu uvarte s cibuľou, vychlaďte, zabaľte do tenkého cesta a pečte na panvici, kým sú obe strany aj cesto hotové."
+    },
+    "841": {
+      "source": "GE:Mchadi",
+      "name": "Mchadi",
+      "ingredients": "kukuričná múka, voda, soľ, olej",
+      "preparation": "Kukuričnú múku zmiešajte s teplou vodou, vytvarujte ploché placky a smažte alebo pečte do úplného prepečenia."
+    },
+    "842": {
+      "source": "AM:Topik",
+      "name": "Topik",
+      "ingredients": "uvarený cícer, zemiaky, tahini, cibuľa, hrozienka",
+      "preparation": "Cícer a varený zemiak roztlačte, obaľte skaramelizovanú cibuľu s tahini a hrozienkami, vychlaďte."
+    },
+    "843": {
+      "source": "JP:Yaki onigiri",
+      "name": "Yaki onigiri",
+      "ingredients": "čerstvo uvarená ryža, sójová omáčka, olej",
+      "preparation": "Teplú ryžu vytvarujte do trojuholníkov, grilujte z oboch strán, potrite sójovou omáčkou a znova krátko grilujte."
+    },
+    "844": {
+      "source": "JP:Kabocha no nimono",
+      "name": "Kabocha no nimono",
+      "ingredients": "tekvica kabocha, daši, sójová omáčka, mirin",
+      "preparation": "Kúsky tekvice varte v ochutenom daši domäkka tak, aby sa nerozpadli."
+    },
+    "845": {
+      "source": "IN:Vegetable upma",
+      "name": "Zeleninová upma",
+      "ingredients": "krupica, cibuľa, mrkva, hrášok, horčičné semienka",
+      "preparation": "Krupicu opražte, zeleninu a korenie orestujte, pridajte vodu a krupicu, miešajte do uvarenia a zhustnutia."
+    },
+    "846": {
+      "source": "IN:Aloo jeera",
+      "name": "Aloo jeera",
+      "ingredients": "zemiaky, rímska rasca, kurkuma, olej, koriander",
+      "preparation": "Zemiaky uvarte, nakrájajte na kocky a orestujte s rímskou rascou a kurkumou dozlatista. Pridajte koriander."
+    },
+    "847": {
+      "source": "CN:Dry-fried green beans",
+      "name": "Zelené fazuľky opekané nasucho",
+      "ingredients": "zelené fazuľky, cesnak, zázvor, čili, olej",
+      "preparation": "Očistené fazuľky uvarte do úplného zmäknutia, sceďte a potom prudko orestujte s cesnakom, zázvorom a čili."
+    },
+    "848": {
+      "source": "KR:Kongnamul muchim",
+      "name": "Kongnamul muchim",
+      "ingredients": "sójové klíčky, cesnak, sezamový olej, jarná cibuľka, soľ",
+      "preparation": "Klíčky dôkladne uvarte, sceďte a ochuťte cesnakom, olejom a jarnou cibuľkou."
+    },
+    "849": {
+      "source": "TH:Khao tom",
+      "name": "Khao tom",
+      "ingredients": "ryža, vývar, zázvor, cesnak, jarná cibuľka",
+      "preparation": "Ryžu varte vo vývare so zázvorom domäkka, ozdobte uvareným cesnakom a jarnou cibuľkou."
+    },
+    "850": {
+      "source": "VN:Bánh chuối nướng",
+      "name": "Bánh chuối nướng",
+      "ingredients": "banány, chlieb, kokosové mlieko, cukor",
+      "preparation": "Chlieb namočte do kokosového mlieka, vrstvite s nakrájanými banánmi a pečte pri 175 °C do stuhnutia a zozlatnutia."
+    },
+    "851": {
+      "source": "MX:Esquites",
+      "name": "Esquites",
+      "ingredients": "kukuričné zrná, limetka, čili, syr, majonéza",
+      "preparation": "Kukuricu uvarte domäkka, sceďte a tesne pred podávaním premiešajte s limetkou, čili, syrom a majonézou."
+    },
+    "852": {
+      "source": "BR:Romeu e Julieta",
+      "name": "Romeu e Julieta",
+      "ingredients": "guavová pasta, čerstvý pasterizovaný syr",
+      "preparation": "Guavovú pastu a syr nakrájajte na plátky, spojte rovnaké kúsky a podávajte vychladené."
+    },
+    "853": {
+      "source": "AR:Fainá",
+      "name": "Fainá",
+      "ingredients": "cícerová múka, voda, olivový olej, soľ",
+      "preparation": "Múku rozšľahajte s vodou a olejom, cesto nechajte odstáť, nalejte do horúcej vymastenej nádoby a pečte do úplného stuhnutia."
+    },
+    "854": {
+      "source": "PE:Choclo con queso",
+      "name": "Choclo con queso",
+      "ingredients": "veľkozrnná kukurica, čerstvý syr",
+      "preparation": "Kukuricu uvarte domäkka a podávajte teplú s pasterizovaným čerstvým syrom."
+    },
+    "855": {
+      "source": "US:Buttermilk biscuits",
+      "name": "Cmarové bochníčky",
+      "ingredients": "múka, cmar, maslo, kypriaci prášok",
+      "preparation": "Studené maslo zapracujte do múky s kypriacim práškom, pridajte cmar, vykrojte kruhy a pečte pri 220 °C do prepečenia."
+    },
+    "856": {
+      "source": "CA:Pouding chômeur",
+      "name": "Pouding chômeur",
+      "ingredients": "múka, mlieko, maslo, kypriaci prášok, javorový sirup",
+      "preparation": "Pripravte koláčové cesto, nalejte okolo neho teplú omáčku z javorového sirupu a pečte pri 180 °C do úplného prepečenia koláča."
+    },
+    "857": {
+      "source": "AU:Fairy bread",
+      "name": "Fairy bread",
+      "ingredients": "biely chlieb, maslo, farebné cukrové zdobenie",
+      "preparation": "Chlieb natrite maslom, posypte cukrovým zdobením a nakrájajte na trojuholníky."
+    },
+    "858": {
+      "source": "NZ:Lolly cake",
+      "name": "Lolly cake",
+      "ingredients": "sladové sušienky, maslo, kondenzované mlieko, mäkké cukríky, kokos",
+      "preparation": "Rozdrvené sušienky zmiešajte s rozpusteným maslom a kondenzovaným mliekom, vmiešajte cukríky, zrolujte v kokose a nechajte v chladničke stuhnúť."
+    },
+    "859": {
+      "source": "PL:Kluski śląskie",
+      "name": "Sliezske knedličky",
+      "ingredients": "zemiaky, zemiakový škrob, soľ",
+      "preparation": "Roztlačené varené zemiaky zmiešajte so škrobom, vytvarujte guľky s priehlbinou a uvarte do hotova."
+    },
+    "860": {
+      "source": "PL:Zupa ogórkowa",
+      "name": "Poľská uhorková polievka",
+      "ingredients": "nakladané uhorky, zemiaky, mrkva, vývar, kyslá smotana",
+      "preparation": "Zemiaky a mrkvu nakrájané na kocky uvarte vo vývare, pridajte strúhané nakladané uhorky, povarte a dochuťte kyslou smotanou."
+    },
+    "861": {
+      "source": "RO:Dovlecei pane",
+      "name": "Obaľovaná cuketa",
+      "ingredients": "cuketa, múka, vajce, strúhanka, olej",
+      "preparation": "Plátky cukety obaľte v múke, vajci a strúhanke a smažte domäkka a dozlatista."
+    },
+    "862": {
+      "source": "RO:Ciorbă de fasole",
+      "name": "Ciorbă de fasole",
+      "ingredients": "uvarená biela fazuľa, cibuľa, mrkva, zeler, paradajka",
+      "preparation": "Zeleninu varte vo vode domäkka, pridajte uvarenú fazuľu a paradajky a dôkladne prehrejte."
+    },
+    "863": {
+      "source": "DE:Bratkartoffeln",
+      "name": "Opekané zemiaky",
+      "ingredients": "varené zemiaky, cibuľa, olej, soľ",
+      "preparation": "Vychladnuté zemiaky nakrájajte na plátky a smažte s cibuľou do chrumkava a dôkladného prehriatia."
+    },
+    "864": {
+      "source": "DE:Grießbrei",
+      "name": "Krupicová kaša",
+      "ingredients": "mlieko, krupica, cukor, vanilka",
+      "preparation": "Krupicu zašľahajte do horúceho mlieka a varte do zhustnutia, pridajte cukor a vanilku."
+    },
+    "865": {
+      "source": "AT:Topfenknödel",
+      "name": "Tvarohové knedličky",
+      "ingredients": "čerstvý tvaroh, vajce, krupica, maslo, strúhanka",
+      "preparation": "Tvaroh zmiešajte s vajcom a krupicou, nechajte odpočinúť v chlade, vytvarujte knedličky a mierne varte do úplného uvarenia. Obaľte v opraženej strúhanke."
+    },
+    "866": {
+      "source": "CZ:Květákové placičky",
+      "name": "Karfiolové placky",
+      "ingredients": "karfiol, vajce, múka, strúhanka, olej",
+      "preparation": "Karfiol uvarte, roztlačte a zmiešajte s vajcom a múkou, vytvarujte placky a smažte do prepečenia."
+    },
+    "867": {
+      "source": "SK:Demikát",
+      "name": "Demikát",
+      "ingredients": "bryndza, zemiaky, cibuľa, voda, mletá paprika",
+      "preparation": "Zemiaky a cibuľu uvarte domäkka, zľahka roztlačte, vmiešajte bryndzu a mletú papriku a mierne zohrejte."
+    },
+    "868": {
+      "source": "HU:Káposztás tészta",
+      "name": "Kapustové cestoviny",
+      "ingredients": "cestoviny, kapusta, olej, soľ, čierne korenie",
+      "preparation": "Nastrúhanú kapustu pomaly restujte dozlatista a domäkka, premiešajte s uvarenými cestovinami a korením."
+    },
+    "869": {
+      "source": "BG:Sirene po shopski",
+      "name": "Sirene po shopski",
+      "ingredients": "syr v slanom náleve, paradajky, vajce, maslo, mletá paprika",
+      "preparation": "Syr a paradajky upečte v malej nádobe, pridajte vajce a pokračujte v pečení, kým vajce úplne nestuhne."
+    },
+    "870": {
+      "source": "RS:Popara",
+      "name": "Popara",
+      "ingredients": "starší chlieb, voda, maslo, syr",
+      "preparation": "Kúsky chleba povarte vo vode do zmäknutia, vmiešajte maslo a rozdrobený syr."
+    },
+    "871": {
+      "source": "AZ:Badambura",
+      "name": "Badambura",
+      "ingredients": "múka, maslo, mlieko, mandle, cukor, kardamóm",
+      "preparation": "Tenké cesto vrstvite s maslom, jednotlivé porcie naplňte mletými mandľami a cukrom a pečte do prepečenia."
+    },
+    "872": {
+      "source": "UZ:Tuxum barak",
+      "name": "Tuxum barak",
+      "ingredients": "múka, voda, vajcia, mlieko, olej",
+      "preparation": "Vytvorte tenké kapsy z cesta, naplňte rozšľahanými vajcami s mliekom, uzavrite a varte, kým cesto aj plnka nie sú úplne uvarené."
+    },
+    "873": {
+      "source": "KZ:Irimshik",
+      "name": "Irimshik",
+      "ingredients": "pasterizované mlieko, kyslomliečny výrobok",
+      "preparation": "Mlieko zohrejte a pridajte kyslomliečny výrobok, aby sa oddelila zrazenina; sceďte cez čisté plátno, rýchlo ochlaďte a uchovávajte v chladničke."
+    },
+    "874": {
+      "source": "KG:Kattama",
+      "name": "Kattama",
+      "ingredients": "múka, voda, olej, cibuľa, soľ",
+      "preparation": "Tenké cesto zrolujte s olejom a nadrobno nakrájanou cibuľou, stočte, sploštite a smažte na panvici do úplného prepečenia."
+    },
+    "875": {
+      "source": "TJ:Non",
+      "name": "Non",
+      "ingredients": "múka, voda, droždie, soľ",
+      "preparation": "Vymieste kysnuté cesto, nechajte vykysnúť, vytvarujte okrúhly plochý chlieb, popichajte stred a pečte pri 220 °C do prepečenia."
+    },
+    "876": {
+      "source": "MN:Bantan",
+      "name": "Bantan",
+      "ingredients": "mleté hovädzie mäso, múka, cibuľa, voda, soľ",
+      "preparation": "Hovädzie mäso a cibuľu varte vo vode, kým mäso nedosiahne 71 °C, múku s trochou vody rozotrite na drobky a povarte do uvarenia."
+    },
+    "877": {
+      "source": "IR:Kashk-e bademjan",
+      "name": "Kashk-e bademjan",
+      "ingredients": "baklažán, cibuľa, cesnak, mäta, pasterizovaný kashk",
+      "preparation": "Baklažán upečte, roztlačte s orestovanou cibuľou a cesnakom, pridajte kashk podľa návodu a ozdobte mätou."
+    },
+    "878": {
+      "source": "IR:Shole zard",
+      "name": "Shole zard",
+      "ingredients": "ryža, šafran, cukor, ružová voda, mandle",
+      "preparation": "Ryžu varte v dostatku vody do úplného zmäknutia, pridajte šafran a cukor, varte do zhustnutia a dochuťte ružovou vodou."
+    },
+    "879": {
+      "source": "AF:Sabzi chalaw",
+      "name": "Sabzi chalaw",
+      "ingredients": "ryža, špenát, cibuľa, cesnak, kôpor",
+      "preparation": "Ryžu uvarte osobitne, cibuľu a cesnak orestujte, pridajte špenát a kôpor a duste domäkka. Podávajte spolu."
+    },
+    "880": {
+      "source": "PK:Sooji halwa",
+      "name": "Sooji halwa",
+      "ingredients": "krupica, ghí, cukor, voda, kardamóm",
+      "preparation": "Krupicu opražte na ghí, opatrne pridajte horúci cukrový sirup a miešajte do úplného uvarenia a zhustnutia."
+    },
+    "881": {
+      "source": "BD:Cholar dal",
+      "name": "Cholar dal",
+      "ingredients": "lúpaný cícer, kokos, zázvor, rímska rasca, kurkuma",
+      "preparation": "Namočený lúpaný cícer uvarte domäkka, pridajte opražený kokos a korenie rozvoňané na oleji."
+    },
+    "882": {
+      "source": "NP:Gundruk soup",
+      "name": "Polievka gundruk",
+      "ingredients": "kupovaný gundruk, paradajka, cibuľa, cesnak, voda",
+      "preparation": "Použite kupovanú pripravenú listovú zeleninu, prepláchnite podľa návodu a varte s orestovanou cibuľou, paradajkou a cesnakom domäkka."
+    },
+    "883": {
+      "source": "LK:Wambatu moju",
+      "name": "Wambatu moju",
+      "ingredients": "baklažán, cibuľa, ocot, horčica, cukor, olej",
+      "preparation": "Baklažán osmažte domäkka, cibuľu povarte s octom a korením, zmiešajte a uložte do chladničky. Nejde o trvanlivú zaváraninu."
+    },
+    "884": {
+      "source": "ID:Bubur sumsum",
+      "name": "Bubur sumsum",
+      "ingredients": "ryžová múka, kokosové mlieko, pandan, palmový cukor",
+      "preparation": "Múku zašľahajte do kokosového mlieka a varte za miešania do zhustnutia a úplného uvarenia. Podávajte so sirupom z palmového cukru."
+    },
+    "885": {
+      "source": "PH:Pandesal",
+      "name": "Pandesal",
+      "ingredients": "múka, droždie, mlieko, cukor, olej, strúhanka",
+      "preparation": "Vymieste mäkké kysnuté cesto, nechajte vykysnúť, vytvarujte žemle, obaľte v strúhanke a pečte pri 180 °C do prepečenia."
+    },
+    "886": {
+      "source": "MY:Kuih sago",
+      "name": "Kuih sago",
+      "ingredients": "malé ságové perly, cukor, voda, strúhaný kokos",
+      "preparation": "Ságo varte vo vode do priesvitnosti a zmäknutia, oslaďte, vychlaďte v nádobe a jednotlivé porcie obaľte v kokose."
+    },
+    "887": {
+      "source": "SG:Red bean soup",
+      "name": "Polievka z červenej fazule",
+      "ingredients": "fazuľa adzuki, voda, cukor, pandan",
+      "preparation": "Fazuľu adzuki namočte, sceďte a uvarte v čerstvej vode do úplného zmäknutia, pridajte cukor a pandan."
+    },
+    "888": {
+      "source": "KH:Num krok",
+      "name": "Num krok",
+      "ingredients": "ryžová múka, kokosové mlieko, jarná cibuľka, olej",
+      "preparation": "Vymiešajte cesto a pečte malé koláčiky vo vymastenej panvici s okrúhlymi priehlbinami, kým ich stred úplne nestuhne."
+    },
+    "889": {
+      "source": "LA:Khao nom kok",
+      "name": "Khao nom kok",
+      "ingredients": "ryžová múka, kokosové mlieko, cukor, jarná cibuľka",
+      "preparation": "Rozšľahajte cesto, nalejte do vymastených priehlbín panvice, posypte jarnou cibuľkou a pečte do stuhnutia."
+    },
+    "890": {
+      "source": "MM:Mont lone yay paw",
+      "name": "Mont lone yay paw",
+      "ingredients": "múka z lepkavej ryže, palmový cukor, kokos, voda",
+      "preparation": "Malé kúsky cukru zabaľte do ryžového cesta, varte do úplného uvarenia a podávajte s kokosom."
+    },
+    "891": {
+      "source": "SA:Areeka",
+      "name": "Areeka",
+      "ingredients": "celozrnná pšeničná múka, voda, datle, ghí, med",
+      "preparation": "Pšeničný plochý chlieb dôkladne upečte, natrhajte a roztlačte so zmäknutými datľami, podávajte s ghí a medom."
+    },
+    "892": {
+      "source": "AE:Khabeesa",
+      "name": "Khabeesa",
+      "ingredients": "krupica, ghí, cukor, voda, kardamóm, šafran",
+      "preparation": "Krupicu opražte, opatrne vmiešajte horúci korenený sirup a varte do hustej a hladkej konzistencie."
+    },
+    "893": {
+      "source": "OM:Omani date porridge",
+      "name": "Ománska datľová kaša",
+      "ingredients": "datle, celozrnná pšeničná múka, voda, ghí, kardamóm",
+      "preparation": "Vykôstkované datle povarte domäkka, zašľahajte múku a dôkladne uvarte, nakoniec pridajte ghí a kardamóm."
+    },
+    "894": {
+      "source": "SY:Yalanji",
+      "name": "Yalanji",
+      "ingredients": "vínne listy, ryža, paradajka, petržlenová vňať, citrón, olivový olej",
+      "preparation": "Ryžu a bylinky voľne zabaľte do pripravených vínnych listov, duste prikryté s vodou a citrónom do zmäknutia ryže."
+    },
+    "895": {
+      "source": "PS:Rummaniyeh",
+      "name": "Rummaniyeh",
+      "ingredients": "šošovica, baklažán, cesnak, melasa z granátového jablka, olivový olej",
+      "preparation": "Šošovicu varte s baklažánom nakrájaným na kocky domäkka, ochuťte osmaženým cesnakom a melasou z granátového jablka."
+    },
+    "896": {
+      "source": "IL:Malabi",
+      "name": "Malabi",
+      "ingredients": "mlieko, kukuričný škrob, cukor, ružová voda, pistácie",
+      "preparation": "Škrob zašľahajte do studeného mlieka, zohrievajte za miešania do zhustnutia, pridajte ružovú vodu, vychlaďte a ozdobte orechmi."
+    },
+    "897": {
+      "source": "LB:Mouhalabieh",
+      "name": "Mouhalabieh",
+      "ingredients": "mlieko, ryžová múka, cukor, voda z pomarančových kvetov",
+      "preparation": "Mlieko s ryžovou múkou varte za miešania do zhustnutia a úplného uvarenia múky, pridajte kvetovú vodu a vychlaďte."
+    },
+    "898": {
+      "source": "MA:Batbout",
+      "name": "Batbout",
+      "ingredients": "múka, krupica, droždie, voda, soľ",
+      "preparation": "Vymieste kysnuté cesto, nechajte vykysnúť, vyvaľkajte a vykrojte kruhy, nechajte znova vykysnúť a pečte na horúcej suchej panvici do prepečenia."
+    },
+    "899": {
+      "source": "TN:Bsissa",
+      "name": "Bsissa",
+      "ingredients": "kupovaná zmes praženej obilnej a strukovinovej múky, olivový olej, med",
+      "preparation": "Múku bsissa určenú na priamu konzumáciu zmiešajte s olivovým olejom a medom na hustú pastu a podávajte čerstvé."
     }
   }
 };
