@@ -1,4 +1,4 @@
-/* Slovak translation in progress: 100/1000. Not enabled until complete. */
+/* Slovak translation in progress: 200/1000. Not enabled until complete. */
 window.SUNLIGHT_CUISINES_SK={
   "labels": [
     "Svetové kuchyne",
@@ -612,6 +612,606 @@ window.SUNLIGHT_CUISINES_SK={
       "name": "Dusené mäso v štýle romazava",
       "ingredients": "hovädzie mäso, jedlá listová zelenina, paradajky, zázvor",
       "preparation": "Hovädzie duste s paradajkami a zázvorom domäkka; pridajte umytú jedlú listovú zeleninu a dôkladne povarte."
+    },
+    "100": {
+      "source": "US:Cornbread",
+      "name": "Kukuričný chlieb",
+      "ingredients": "kukuričná krupica, múka, mlieko, vajce, kypriaci prášok",
+      "preparation": "Spojte suché a tekuté suroviny a pečte pri 200 °C, kým stred nestuhne."
+    },
+    "101": {
+      "source": "CA:Poutine",
+      "name": "Poutine",
+      "ingredients": "zemiaky, čerstvé syrové hrudky, mäsová omáčka",
+      "preparation": "Zemiakové hranolčeky upečte alebo usmažte, posypte pasterizovanými syrovými hrudkami a polejte horúcou omáčkou."
+    },
+    "102": {
+      "source": "CU:Moros y cristianos",
+      "name": "Moros y cristianos",
+      "ingredients": "ryža, uvarená čierna fazuľa, cibuľa, rímska rasca",
+      "preparation": "Orestujte cibuľu a rímsku rascu, pridajte ryžu, uvarenú fazuľu a vodu a varte do zmäknutia ryže."
+    },
+    "103": {
+      "source": "JM:Rice and peas",
+      "name": "Ryža s fazuľou",
+      "ingredients": "ryža, uvarená červená fazuľa, kokosové mlieko, tymian",
+      "preparation": "Ryžu varte s uvarenou fazuľou, kokosovým mliekom a tymianom domäkka."
+    },
+    "104": {
+      "source": "DO:Mangú",
+      "name": "Mangú",
+      "ingredients": "zelené plantainy, cibuľa, olej, ocot",
+      "preparation": "Ošúpané plantainy uvarte, roztlačte s trochou vody z varenia, navrch dajte zmäknutú cibuľu a ocot."
+    },
+    "105": {
+      "source": "CR:Gallo pinto",
+      "name": "Gallo pinto",
+      "ingredients": "uvarená ryža, uvarená fazuľa, cibuľa, koriander",
+      "preparation": "Orestujte cibuľu, pridajte čerstvo uvarenú alebo bezpečne schladenú ryžu a fazuľu, dôkladne prehrejte a pridajte koriander."
+    },
+    "106": {
+      "source": "CL:Porotos granados",
+      "name": "Porotos granados",
+      "ingredients": "uvarená fazuľa, kukurica, tekvica, bazalka",
+      "preparation": "Tekvicu a kukuricu varte domäkka, pridajte uvarenú fazuľu a bazalku a dôkladne prehrejte."
+    },
+    "107": {
+      "source": "EC:Llapingachos",
+      "name": "Llapingachos",
+      "ingredients": "zemiaky, syr, cibuľa, olej achiote",
+      "preparation": "Uvarené zemiaky roztlačte s tepelne upravenou cibuľou, vytvarujte placky plnené syrom a opekajte na platni, kým nie sú horúce aj vnútri."
+    },
+    "108": {
+      "source": "BO:Sopa de maní",
+      "name": "Sopa de maní",
+      "ingredients": "mleté arašidy, zemiaky, mrkva, hovädzie mäso, vývar",
+      "preparation": "Hovädzie a zeleninu varte vo vývare, pridajte arašidy a všetky suroviny dôkladne uvarte."
+    },
+    "109": {
+      "source": "PY:Sopa paraguaya",
+      "name": "Sopa paraguaya",
+      "ingredients": "kukuričná krupica, syr, mlieko, vajcia, cibuľa",
+      "preparation": "Zmäknutú cibuľu zmiešajte s krupicou, syrom, mliekom a vajcami; pečte pri 180 °C do stuhnutia."
+    },
+    "110": {
+      "source": "AU:Damper",
+      "name": "Damper",
+      "ingredients": "múka, kypriaci prášok, mlieko, maslo",
+      "preparation": "Maslo votrite do múky s kypriacim práškom, pridajte mlieko, vytvarujte bochník a pečte pri 200 °C do prepečenia vnútra."
+    },
+    "111": {
+      "source": "NZ:Kūmara mash",
+      "name": "Kaša z kūmary",
+      "ingredients": "bataty, maslo, mlieko",
+      "preparation": "Bataty ošúpte a uvarte domäkka, sceďte a roztlačte s maslom a teplým mliekom."
+    },
+    "112": {
+      "source": "FJ:Rourou-style spinach",
+      "name": "Špenát v štýle rourou",
+      "ingredients": "špenát, kokosové mlieko, cibuľa, cesnak",
+      "preparation": "Špenát umyte a duste so zmäknutou cibuľou, cesnakom a kokosovým mliekom. Táto verzia používa špenát namiesto listov tara."
+    },
+    "113": {
+      "source": "WS:Sapasui",
+      "name": "Sapasui",
+      "ingredients": "sklenené rezance, kuracie mäso, sójová omáčka, cibuľa, cesnak",
+      "preparation": "Kuracie s cibuľou a cesnakom tepelne upravte na vnútornú teplotu 74 °C, pridajte pripravené rezance a sójovú omáčku a dôkladne prehrejte."
+    },
+    "114": {
+      "source": "TO:Faikakai topai",
+      "name": "Faikakai topai",
+      "ingredients": "múka, voda, kokosové mlieko, cukor",
+      "preparation": "Z múky a vody pripravte cesto na knedličky, malé knedličky úplne uvarte aj vnútri a podávajte s mierne varenou kokosovou karamelovou omáčkou."
+    },
+    "115": {
+      "source": "PG:Mumu-inspired baked vegetables",
+      "name": "Pečená zelenina inšpirovaná mumu",
+      "ingredients": "bataty, tekvica, banány na varenie, kokosové mlieko",
+      "preparation": "Ošúpanú zeleninu vložte do prikrytej zapekacej nádoby s kokosovým mliekom a pečte domäkka. Ide o verziu pre rúru."
+    },
+    "116": {
+      "source": "VU:Laplap-inspired baked yam",
+      "name": "Pečený jam inšpirovaný laplap",
+      "ingredients": "jedlý jam, kokosové mlieko, soľ",
+      "preparation": "Ošúpaný jedlý jam nastrúhajte, spojte s kokosovým mliekom a pečte prikryté do úplného uvarenia. Zjednodušená verzia pre rúru."
+    },
+    "117": {
+      "source": "SB:Fish with coconut milk",
+      "name": "Ryba s kokosovým mliekom",
+      "ingredients": "ryba, kokosové mlieko, cibuľa, limetka",
+      "preparation": "Rybu duste s kokosovým mliekom a cibuľou do vnútornej teploty 63 °C, dokončite limetkou."
+    },
+    "118": {
+      "source": "BN:Ambuyat",
+      "name": "Ambuyat",
+      "ingredients": "potravinársky ságový škrob, voda, omáčka na namáčanie",
+      "preparation": "Škrob pripravte s vodou podľa návodu na obale, kým nezmazovatie a nie je uvarený; podávajte s omáčkou na namáčanie."
+    },
+    "119": {
+      "source": "TL:Batar daan",
+      "name": "Batar daan",
+      "ingredients": "kukurica, tekvica, uvarené mungo, cibuľa",
+      "preparation": "Kukuricu a tekvicu varte s cibuľou domäkka, pridajte uvarené mungo a dôkladne prehrejte."
+    },
+    "120": {
+      "source": "BT:Ema datshi",
+      "name": "Ema datshi",
+      "ingredients": "čili papričky, pasterizovaný syr, cibuľa, maslo",
+      "preparation": "Nakrájané papričky a cibuľu poduste v troche vody, vmiešajte syr a maslo a nechajte roztopiť."
+    },
+    "121": {
+      "source": "MV:Mas huni",
+      "name": "Mas huni",
+      "ingredients": "konzervovaný tuniak, strúhaný kokos, cibuľa, limetka",
+      "preparation": "Tuniaka sceďte, zmiešajte s kokosom, nasekanou cibuľou a limetkou; podávajte čerstvé s plochým chlebom."
+    },
+    "122": {
+      "source": "AF:Borani banjan",
+      "name": "Borani banjan",
+      "ingredients": "baklažán, paradajky, cesnak, jogurt, olej",
+      "preparation": "Baklažán upečte alebo usmažte domäkka, poduste s paradajkami a podávajte s pasterizovaným cesnakovým jogurtom."
+    },
+    "123": {
+      "source": "TM:Dogroma-inspired bread and lamb soup",
+      "name": "Chlebová polievka s jahňacím inšpirovaná dogroma",
+      "ingredients": "jahňacie mäso, plochý chlieb, cibuľa, vývar",
+      "preparation": "Jahňacie varte domäkka a bezpečne tepelne upravte, mäso natrhajte, natrhaný chlieb a cibuľu spojte s horúcim vývarom."
+    },
+    "124": {
+      "source": "KP:Pyongyang-style cold noodles",
+      "name": "Studené rezance v štýle Pchjongjangu",
+      "ingredients": "pohánkové rezance, uvarené hovädzie mäso, uhorka, schladený vývar",
+      "preparation": "Rezance uvarte, opláchnite studenou pitnou vodou, pridajte riadne schladený vývar a uvarené hovädzie a ihneď podávajte."
+    },
+    "125": {
+      "source": "BY:Draniki",
+      "name": "Draniki",
+      "ingredients": "zemiaky, cibuľa, vajce, múka, olej",
+      "preparation": "Nastrúhané zemiaky zmiešajte s cibuľou, vajcom a múkou; tenké placky smažte do úplného prepečenia."
+    },
+    "126": {
+      "source": "RU:Buckwheat kasha",
+      "name": "Pohánková kaša",
+      "ingredients": "pohánkové krúpy, voda, maslo",
+      "preparation": "Pohánku prepláchnite, varte vo vode podľa návodu domäkka a podľa chuti pridajte maslo."
+    },
+    "127": {
+      "source": "AD:Trinxat",
+      "name": "Trinxat",
+      "ingredients": "zemiaky, kapusta, cesnak, slanina",
+      "preparation": "Zemiaky a kapustu uvarte, spoločne roztlačte a osmažte s cesnakom a úplne tepelne upravenou slaninou dozlatista."
+    },
+    "128": {
+      "source": "MC:Barbagiuan",
+      "name": "Barbagiuan",
+      "ingredients": "cesto na pečivo, mangold, ricotta, cibuľa",
+      "preparation": "Nasekaný mangold a cibuľu poduste, zmiešajte s ricottou, naplňte malé taštičky a smažte do prepečenia cesta."
+    },
+    "129": {
+      "source": "SM:Piadina",
+      "name": "Piadina",
+      "ingredients": "múka, voda, olivový olej, soľ",
+      "preparation": "Vypracujte mäkké cesto, nechajte odpočívať, vyvaľkajte tenké kruhy a opečte na horúcej panvici z oboch strán."
+    },
+    "130": {
+      "source": "LI:Käsknöpfle",
+      "name": "Käsknöpfle",
+      "ingredients": "múka, vajcia, voda, syr, cibuľa",
+      "preparation": "Husté vaječné cesto pretlačte cez haluškáreň do vriacej vody; dôkladne uvarte, sceďte a premiešajte so syrom a osmaženou cibuľou."
+    },
+    "131": {
+      "source": "VA:Roman-style cacio e pepe",
+      "name": "Rímske cacio e pepe",
+      "ingredients": "cestoviny, syr pecorino, čierne korenie",
+      "preparation": "Cestoviny uvarte, mimo ohňa premiešajte s najemno nastrúhaným syrom, korením a trochou vody z cestovín. Ide o rímske regionálne jedlo, nie o osobitnú vatikánsku tradíciu."
+    },
+    "132": {
+      "source": "UY:Tortas fritas",
+      "name": "Tortas fritas",
+      "ingredients": "múka, voda, soľ, kypriaci prášok, olej",
+      "preparation": "Vypracujte cesto, vytvarujte tenké placky a smažte na oleji dozlatista a do úplného prepečenia."
+    },
+    "133": {
+      "source": "VE:Cachapas",
+      "name": "Cachapas",
+      "ingredients": "sladká kukurica, mlieko, kukuričná múka, syr",
+      "preparation": "Kukuricu rozmixujte s mliekom a múkou, na panvici upečte hrubšie placky do prepečenia a preložte ich cez syr."
+    },
+    "134": {
+      "source": "GY:Cook-up rice",
+      "name": "Cook-up rice",
+      "ingredients": "ryža, uvarená fazuľa čierne oko, kokosové mlieko, cibuľa, tymian",
+      "preparation": "Ryžu varte s kokosovým mliekom, cibuľou, tymianom a uvarenou fazuľou domäkka."
+    },
+    "135": {
+      "source": "SR:Nasi goreng",
+      "name": "Nasi goreng",
+      "ingredients": "uvarená ryža, sójová omáčka, cibuľa, cesnak, vajce",
+      "preparation": "Orestujte cibuľu a cesnak, vajce úplne tepelne upravte, pridajte čerstvo uvarenú alebo bezpečne schladenú ryžu a sójovú omáčku a dôkladne prehrejte."
+    },
+    "136": {
+      "source": "PA:Sancocho",
+      "name": "Sancocho",
+      "ingredients": "kuracie mäso, jedlý jam, cibuľa, culantro, vývar",
+      "preparation": "Kuracie a ošúpaný jam duste s cibuľou a bylinkami, kým jam nezmäkne a kuracie nedosiahne 74 °C."
+    },
+    "137": {
+      "source": "NI:Güirilas",
+      "name": "Güirilas",
+      "ingredients": "čerstvá sladká kukurica, soľ, syr",
+      "preparation": "Kukuricu rozomeľte na husté cesto, vytvarujte placky a opečte na panvici do úplného prepečenia; podávajte so syrom."
+    },
+    "138": {
+      "source": "HN:Baleadas",
+      "name": "Baleadas",
+      "ingredients": "pšeničné tortilly, uvarená fazuľa, syr, kyslá smotana",
+      "preparation": "Zohrejte tortilly a roztlačenú uvarenú fazuľu, naplňte fazuľou, syrom a pasterizovanou kyslou smotanou, preložte a podávajte."
+    },
+    "139": {
+      "source": "SV:Pupusas",
+      "name": "Pupusas",
+      "ingredients": "kukuričná múka masa harina, voda, syr, uvarená fazuľa",
+      "preparation": "Masa harina zmiešajte s vodou, vytvarujte placky plnené syrom alebo uvarenou fazuľou a opečte na platni do úplného prepečenia cesta."
+    },
+    "140": {
+      "source": "GT:Rellenitos de plátano",
+      "name": "Rellenitos de plátano",
+      "ingredients": "zrelé plantainy, uvarená čierna fazuľa, cukor, olej",
+      "preparation": "Ošúpané plantainy uvarte, roztlačte, naplňte roztlačenou uvarenou fazuľou, vytvarujte a smažte dozlatista."
+    },
+    "141": {
+      "source": "BZ:Rice and beans",
+      "name": "Ryža a fazuľa",
+      "ingredients": "ryža, uvarená červená fazuľa, kokosové mlieko, cibuľa, tymian",
+      "preparation": "Ryžu varte s uvarenou fazuľou, kokosovým mliekom a korením domäkka."
+    },
+    "142": {
+      "source": "HT:Soup joumou",
+      "name": "Soup joumou",
+      "ingredients": "tekvica, hovädzie mäso, mrkva, kapusta, zemiaky, cestoviny",
+      "preparation": "Hovädzie varte domäkka, pridajte tekvicové pyré a zeleninu, cestoviny uvarte v polievke."
+    },
+    "143": {
+      "source": "BS:Peas and rice",
+      "name": "Ryža s kajanom",
+      "ingredients": "ryža, uvarený kajan, paradajky, cibuľa, tymian",
+      "preparation": "Orestujte cibuľu a paradajky, pridajte ryžu, uvarený kajan, tymian a vodu; varte do zmäknutia ryže."
+    },
+    "144": {
+      "source": "BB:Cou-cou",
+      "name": "Cou-cou",
+      "ingredients": "kukuričná krupica, okra, voda, maslo",
+      "preparation": "Nakrájanú okru povarte, postupne vmiešajte kukuričnú krupicu a varte do hladkej konzistencie a úplného uvarenia."
+    },
+    "145": {
+      "source": "TT:Doubles-inspired chickpea flatbread",
+      "name": "Cícerové placky inšpirované doubles",
+      "ingredients": "múka, droždie, kurkuma, uvarený cícer, karí korenie",
+      "preparation": "Pripravte malé kysnuté placky a usmažte do prepečenia; cícer poduste s karí a podávajte medzi plackami."
+    },
+    "146": {
+      "source": "GD:Oil down-inspired vegetable stew",
+      "name": "Dusená zelenina inšpirovaná oil down",
+      "ingredients": "chlebovník, tekvica, kokosové mlieko, kurkuma, listová zelenina",
+      "preparation": "Ošúpaný jedlý chlebovník a tekvicu duste s kokosovým mliekom a kurkumou, pridajte umytú listovú zeleninu a varte domäkka. Bezmäsitá verzia."
+    },
+    "147": {
+      "source": "LC:Green fig and saltfish",
+      "name": "Zelené banány so solenou treskou",
+      "ingredients": "zelené banány na varenie, solená treska, cibuľa, paradajky",
+      "preparation": "Rybu odsoľte v chladničke podľa návodu na obale, dôkladne uvarte a rozdeľte na kúsky; podávajte s varenými ošúpanými banánmi a restovanou zeleninou."
+    },
+    "148": {
+      "source": "VC:Roasted breadfruit and fish",
+      "name": "Pečený chlebovník s rybou",
+      "ingredients": "jedlý chlebovník, ryba, limetka, olej",
+      "preparation": "Pripravený chlebovník upečte domäkka; rybu tepelne upravte na vnútornú teplotu 63 °C a podávajte s limetkou."
+    },
+    "149": {
+      "source": "AG:Fungee",
+      "name": "Fungee",
+      "ingredients": "kukuričná krupica, okra, voda",
+      "preparation": "Nakrájanú okru uvarte, postupne vmiešajte kukuričnú krupicu a varte do zhustnutia a úplného uvarenia."
+    },
+    "150": {
+      "source": "DM:Callaloo-style soup",
+      "name": "Polievka v štýle callaloo",
+      "ingredients": "špenát, kokosové mlieko, cibuľa, okra",
+      "preparation": "Umytý špenát, cibuľu a okru varte s kokosovým mliekom domäkka; podľa chuti rozmixujte. Verzia so špenátom."
+    },
+    "151": {
+      "source": "KN:Coconut dumplings",
+      "name": "Kokosové knedličky",
+      "ingredients": "múka, strúhaný kokos, voda, soľ",
+      "preparation": "Suroviny zmiešajte na pevné cesto, vytvarujte malé knedličky a dôkladne uvarte aj vnútri."
+    },
+    "152": {
+      "source": "CM:Ndolé-inspired greens",
+      "name": "Listová zelenina inšpirovaná ndolé",
+      "ingredients": "špenát, mleté arašidy, cibuľa, uvarené krevety",
+      "preparation": "Umytú listovú zeleninu duste s cibuľou a mletými arašidmi do úplného uvarenia, pridajte uvarené krevety a dôkladne prehrejte. Verzia so špenátom."
+    },
+    "153": {
+      "source": "CI:Alloco",
+      "name": "Alloco",
+      "ingredients": "zrelé plantainy, olej, soľ",
+      "preparation": "Zrelé plantainy ošúpte a nakrájajte, usmažte na oleji dozlatista a domäkka, nechajte odkvapkať a dochuťte."
+    },
+    "154": {
+      "source": "BJ:Amiwo",
+      "name": "Amiwo",
+      "ingredients": "kukuričná múka, paradajky, cibuľa, olej, vývar",
+      "preparation": "Paradajky a cibuľu orestujte na oleji, pridajte vývar a postupne vmiešajte kukuričnú múku; dôkladne varte do zhustnutia."
+    },
+    "155": {
+      "source": "TG:Djenkoume",
+      "name": "Djenkoume",
+      "ingredients": "kukuričná múka, paradajky, cibuľa, vývar, olej",
+      "preparation": "Paradajky a cibuľu povarte s vývarom, zašľahajte kukuričnú múku a varte do stuhnutia a úplného uvarenia."
+    },
+    "156": {
+      "source": "BF:Riz gras",
+      "name": "Riz gras",
+      "ingredients": "ryža, paradajky, cibuľa, paprika, kuracie mäso",
+      "preparation": "Kuracie so zeleninou tepelne upravte na vnútornú teplotu 74 °C, pridajte ryžu a vývar a varte ryžu domäkka."
+    },
+    "157": {
+      "source": "ML:Tiguadege na",
+      "name": "Tiguadege na",
+      "ingredients": "hovädzie mäso, arašidová pasta, paradajky, cibuľa, mrkva",
+      "preparation": "Hovädzie duste s paradajkami a zeleninou, vmiešajte arašidovú pastu a varte mäso domäkka."
+    },
+    "158": {
+      "source": "NE:Dambou",
+      "name": "Dambou",
+      "ingredients": "pšenový kuskus, listy moringy, cibuľa, olej",
+      "preparation": "Pšenový kuskus pripravte podľa návodu, potravinárske listy moringy a cibuľu dôkladne tepelne upravte, zmiešajte a podávajte."
+    },
+    "159": {
+      "source": "TD:Daraba",
+      "name": "Daraba",
+      "ingredients": "okra, listová zelenina, bataty, paradajky, arašidová pasta",
+      "preparation": "Pripravenú zeleninu duste domäkka, vmiešajte arašidovú pastu a dôkladne prehrejte."
+    },
+    "160": {
+      "source": "GN:Poulet yassa",
+      "name": "Poulet yassa",
+      "ingredients": "kuracie mäso, cibuľa, citrón, horčica, olej",
+      "preparation": "Kuracie marinujte v chladničke s citrónom a horčicou, tepelne upravte s cibuľou na vnútornú teplotu 74 °C."
+    },
+    "161": {
+      "source": "SL:Groundnut stew",
+      "name": "Arašidový guláš",
+      "ingredients": "arašidová pasta, kuracie mäso, paradajky, cibuľa, paprika",
+      "preparation": "Kuracie duste so zeleninou a arašidovou pastou, kým vnútorná teplota mäsa nedosiahne 74 °C."
+    },
+    "162": {
+      "source": "LR:Palava sauce-inspired greens",
+      "name": "Listová zelenina inšpirovaná omáčkou palava",
+      "ingredients": "špenát, cibuľa, paradajky, palmový olej, varená ryba",
+      "preparation": "Cibuľu, paradajky a umytý špenát duste domäkka, pridajte varenú rybu a dôkladne prehrejte. Zjednodušená verzia."
+    },
+    "163": {
+      "source": "GM:Domoda",
+      "name": "Domoda",
+      "ingredients": "arašidová pasta, tekvica, paradajky, cibuľa, kuracie mäso",
+      "preparation": "Tekvicu, paradajky, cibuľu a kuracie duste s arašidovou pastou, kým zelenina nezmäkne a kuracie nedosiahne 74 °C."
+    },
+    "164": {
+      "source": "GW:Caldo de mancarra",
+      "name": "Caldo de mancarra",
+      "ingredients": "pasta z mletých arašidov, kuracie mäso, cibuľa, paradajky, ryža",
+      "preparation": "Kuracie duste s cibuľou, paradajkami a arašidovou pastou do vnútornej teploty 74 °C; podávajte na uvarenej ryži."
+    },
+    "165": {
+      "source": "CV:Cachupa",
+      "name": "Cachupa",
+      "ingredients": "upravené kukuričné zrná hominy, uvarená fazuľa, bataty, cibuľa, ryba",
+      "preparation": "Pripravenú kukuricu hominy uvarte domäkka, pridajte fazuľu a zeleninu, potom pridajte rybu a tepelne upravte na vnútornú teplotu 63 °C."
+    },
+    "166": {
+      "source": "MR:Fish and rice",
+      "name": "Ryba s ryžou",
+      "ingredients": "ryba, ryža, paradajky, mrkva, cibuľa",
+      "preparation": "Ryžu a zeleninu varte vo vývare domäkka; rybu pripravte samostatne na vnútornú teplotu 63 °C a podávajte spolu."
+    },
+    "167": {
+      "source": "RW:Isombe-inspired greens",
+      "name": "Listová zelenina inšpirovaná isombe",
+      "ingredients": "špenát, arašidová pasta, cibuľa, cesnak",
+      "preparation": "Umytý špenát varte s cibuľou a cesnakom, pridajte arašidovú pastu a povarte. Táto verzia nepoužíva listy manioku."
+    },
+    "168": {
+      "source": "BI:Ibiharage",
+      "name": "Ibiharage",
+      "ingredients": "uvarená červená fazuľa, cibuľa, cesnak, paradajky, olej",
+      "preparation": "Orestujte cibuľu a cesnak, pridajte paradajky a úplne uvarenú fazuľu a povarte, aby sa chute spojili."
+    },
+    "169": {
+      "source": "MW:Nsima",
+      "name": "Nsima",
+      "ingredients": "kukuričná krupica, voda",
+      "preparation": "Krupicu postupne zašľahávajte do horúcej vody a za miešania varte do zhustnutia a úplného uvarenia."
+    },
+    "170": {
+      "source": "AO:Funje",
+      "name": "Funje",
+      "ingredients": "komerčne spracovaná jedlá manioková múka, voda",
+      "preparation": "Použite komerčne spracovanú jedlú maniokovú múku; varte vo vode podľa návodu na obale do zhustnutia."
+    },
+    "171": {
+      "source": "MZ:Matapa-inspired spinach",
+      "name": "Špenát inšpirovaný matapa",
+      "ingredients": "špenát, kokosové mlieko, arašidy, cesnak",
+      "preparation": "Umytý špenát duste s kokosovým mliekom, mletými arašidmi a cesnakom do úplného uvarenia. Verzia nahrádzajúca listy manioku."
+    },
+    "172": {
+      "source": "NA:Mahangu porridge",
+      "name": "Kaša mahangu",
+      "ingredients": "múka z perlového prosa, voda",
+      "preparation": "Múku vmiešajte do horúcej vody a varte podľa návodu na obale."
+    },
+    "173": {
+      "source": "BW:Seswaa",
+      "name": "Seswaa",
+      "ingredients": "hovädzie mäso, voda, soľ",
+      "preparation": "Hovädzie varte do úplného uvarenia a úplného zmäknutia, odstráňte kosti a mäso natrhajte."
+    },
+    "174": {
+      "source": "LS:Papa and moroho",
+      "name": "Papa a moroho",
+      "ingredients": "kukuričná krupica, listová zelenina, cibuľa",
+      "preparation": "Kukuričnú krupicu uvarte podľa návodu; umytú listovú zeleninu orestujte s cibuľou domäkka."
+    },
+    "175": {
+      "source": "SZ:Sishwala",
+      "name": "Sishwala",
+      "ingredients": "kukuričná krupica, voda, uvarená fazuľa",
+      "preparation": "Kukuričnú kašu varte do zhustnutia a úplného uvarenia; podávajte s horúcou uvarenou fazuľou."
+    },
+    "176": {
+      "source": "CD:Pondu-inspired spinach",
+      "name": "Špenát inšpirovaný pondu",
+      "ingredients": "špenát, cibuľa, baklažán, palmový olej",
+      "preparation": "Umytý špenát, cibuľu a baklažán duste na oleji domäkka. Verzia nahrádzajúca listy manioku."
+    },
+    "177": {
+      "source": "CG:Saka-saka-inspired stew",
+      "name": "Dusený pokrm inšpirovaný saka-saka",
+      "ingredients": "špenát, cibuľa, paradajky, arašidová pasta",
+      "preparation": "Poduste cibuľu a paradajky, pridajte umytý špenát a arašidovú pastu a varte domäkka. Verzia so špenátom."
+    },
+    "178": {
+      "source": "GA:Poulet nyembwe",
+      "name": "Poulet nyembwe",
+      "ingredients": "kuracie mäso, hotová omáčka z plodov palmy olejnej, cibuľa, cesnak",
+      "preparation": "Kuracie duste s cibuľou, cesnakom a omáčkou, kým vnútorná teplota mäsa nedosiahne 74 °C."
+    },
+    "179": {
+      "source": "GQ:Fish in peanut sauce",
+      "name": "Ryba v arašidovej omáčke",
+      "ingredients": "ryba, arašidová pasta, paradajky, cibuľa",
+      "preparation": "Cibuľu a paradajky povarte s arašidovou pastou, pridajte rybu a tepelne upravte na vnútornú teplotu 63 °C."
+    },
+    "180": {
+      "source": "CF:Kanda",
+      "name": "Kanda",
+      "ingredients": "mleté hovädzie mäso, tekvicové semienka, cibuľa, paradajky",
+      "preparation": "Hovädzie zmiešajte s mletými semienkami a cibuľou, vytvarujte guľky a duste v paradajkovej omáčke do vnútornej teploty 71 °C."
+    },
+    "181": {
+      "source": "ST:Calulu-inspired fish stew",
+      "name": "Dusená ryba inšpirovaná calulu",
+      "ingredients": "ryba, okra, paradajky, cibuľa, špenát",
+      "preparation": "Umytú zeleninu duste domäkka, pridajte rybu a tepelne upravte na vnútornú teplotu 63 °C. Zjednodušená verzia."
+    },
+    "182": {
+      "source": "SS:Kisra-inspired flatbread",
+      "name": "Plochý chlieb inšpirovaný kisra",
+      "ingredients": "ciroková múka, voda, kypriaci prášok",
+      "preparation": "Zmiešajte cesto, rozotrite v tenkej vrstve na horúcu platňu a dôkladne prepečte. Nekvasená verzia."
+    },
+    "183": {
+      "source": "ER:Shiro",
+      "name": "Shiro",
+      "ingredients": "cícerová múka, cibuľa, paradajky, berbere",
+      "preparation": "Orestujte cibuľu, paradajky a korenie; zašľahajte cícerovú múku a vodu a dôkladne uvarte."
+    },
+    "184": {
+      "source": "DJ:Skoudehkaris",
+      "name": "Skoudehkaris",
+      "ingredients": "ryža, jahňacie mäso, cibuľa, paradajky, kardamóm",
+      "preparation": "Jahňacie duste so zeleninou a korením domäkka, pridajte ryžu a vývar a varte do úplného uvarenia."
+    },
+    "185": {
+      "source": "SO:Bariis iskukaris",
+      "name": "Bariis iskukaris",
+      "ingredients": "ryža, cibuľa, paradajky, rímska rasca, kardamóm",
+      "preparation": "Orestujte cibuľu a korenie, pridajte paradajky, ryžu a vývar a varte ryžu domäkka."
+    },
+    "186": {
+      "source": "KM:Coconut fish curry",
+      "name": "Rybie karí s kokosovým mliekom",
+      "ingredients": "ryba, kokosové mlieko, cibuľa, kurkuma, limetka",
+      "preparation": "Cibuľu a korenie povarte v kokosovom mlieku, pridajte rybu a tepelne upravte na 63 °C; dokončite limetkou."
+    },
+    "187": {
+      "source": "MU:Rougaille",
+      "name": "Rougaille",
+      "ingredients": "paradajky, cibuľa, cesnak, zázvor, tymian",
+      "preparation": "Orestujte cibuľu, cesnak a zázvor, pridajte paradajky a tymian a varte na hustú omáčku."
+    },
+    "188": {
+      "source": "SC:Creole fish curry",
+      "name": "Kreolské rybie karí",
+      "ingredients": "ryba, kokosové mlieko, karí korenie, cibuľa",
+      "preparation": "Cibuľu a korenie povarte s kokosovým mliekom, pridajte rybu a duste do vnútornej teploty 63 °C."
+    },
+    "189": {
+      "source": "KI:Fish with coconut and rice",
+      "name": "Ryba s kokosom a ryžou",
+      "ingredients": "ryba, kokosové mlieko, ryža, limetka",
+      "preparation": "Ryžu uvarte, rybu poduste v kokosovom mlieku do vnútornej teploty 63 °C a dokončite limetkou."
+    },
+    "190": {
+      "source": "TV:Coconut breadfruit",
+      "name": "Chlebovník s kokosom",
+      "ingredients": "jedlý chlebovník, kokosové mlieko, voda",
+      "preparation": "Chlebovník ošúpte, odstráňte stred, uvarte domäkka a poduste s kokosovým mliekom."
+    },
+    "191": {
+      "source": "NR:Grilled fish with coconut",
+      "name": "Grilovaná ryba s kokosom",
+      "ingredients": "ryba, kokos, limetka, olej",
+      "preparation": "Rybu grilujte do vnútornej teploty 63 °C a podávajte so strúhaným kokosom a limetkou."
+    },
+    "192": {
+      "source": "PW:Taro with coconut milk",
+      "name": "Taro s kokosovým mliekom",
+      "ingredients": "komerčne predávané jedlé taro, kokosové mlieko, voda",
+      "preparation": "Jedlé taro ošúpte, dôkladne uvarte úplne domäkka, vodu zlejte a poduste s kokosovým mliekom. Taro nikdy nejedzte surové."
+    },
+    "193": {
+      "source": "FM:Breadfruit and coconut mash",
+      "name": "Kaša z chlebovníka a kokosu",
+      "ingredients": "jedlý chlebovník, kokosové mlieko, soľ",
+      "preparation": "Chlebovník ošúpte, odstráňte stred, uvarte domäkka a roztlačte s teplým kokosovým mliekom."
+    },
+    "194": {
+      "source": "MH:Fish and breadfruit",
+      "name": "Ryba s chlebovníkom",
+      "ingredients": "ryba, jedlý chlebovník, kokosové mlieko",
+      "preparation": "Ošúpaný chlebovník bez stredu uvarte domäkka; rybu duste v kokosovom mlieku do vnútornej teploty 63 °C."
+    },
+    "195": {
+      "source": "UA:Varenyky with cherries",
+      "name": "Varenyky s čerešňami",
+      "ingredients": "múka, voda, vykôstkované čerešne, cukor",
+      "preparation": "Z múky a vody vypracujte cesto, kolieska naplňte čerešňami a cukrom, uzavrite a varte do uvarenia cesta."
+    },
+    "196": {
+      "source": "UA:Holubtsi",
+      "name": "Holubci",
+      "ingredients": "kapusta, mleté bravčové alebo hovädzie mäso, ryža, paradajky, cibuľa",
+      "preparation": "Kapustové listy zmäkčite, naplňte uvarenou ryžou a mletým mäsom, zrolujte a duste v paradajkovej omáčke do vnútornej teploty plnky 71 °C."
+    },
+    "197": {
+      "source": "UA:Syrnyky",
+      "name": "Syrnyky",
+      "ingredients": "tvaroh, vajce, múka, cukor, olej",
+      "preparation": "Tvaroh zmiešajte s vajcom, cukrom a múkou, vytvarujte malé placky a smažte na strednom ohni do úplného prepečenia vnútra."
+    },
+    "198": {
+      "source": "UA:Banosh",
+      "name": "Banoš",
+      "ingredients": "kukuričná krupica, kyslá smotana, voda, bryndza",
+      "preparation": "Zohrejte kyslú smotanu zriedenú vodou, vmiešajte krupicu a mierne varte domäkka; posypte syrom."
+    },
+    "199": {
+      "source": "MD:Plăcinte with cheese",
+      "name": "Plăcinte so syrom",
+      "ingredients": "múka, voda, olej, tvaroh, kôpor",
+      "preparation": "Vypracujte mäkké cesto, nechajte odpočívať, vyvaľkajte natenko, naplňte tvarohom a kôprom, preložte a smažte na panvici do úplného prepečenia cesta."
     }
   }
 };
