@@ -1,4 +1,4 @@
-/* Croatian translation in progress: 300/1000. Not enabled until complete. */
+/* Croatian translation in progress: 400/1000. Not enabled until complete. */
 window.SUNLIGHT_CUISINES_HR={
   "labels": [
     "Svjetske kuhinje",
@@ -1812,6 +1812,606 @@ window.SUNLIGHT_CUISINES_HR={
       "name": "Banica",
       "ingredients": "kore za pitu, sir sirene, jaja, jogurt, ulje",
       "preparation": "Napunite kore sirom, jajima i jogurtom, zarolajte u posudu za pečenje i pecite na 180°C dok ne porumeni i nadjev ne dosegne 71°C."
+    },
+    "300": {
+      "source": "BG:Tarator",
+      "name": "Tarator",
+      "ingredients": "jogurt, krastavac, češnjak, kopar, orasi, voda",
+      "preparation": "Pomiješajte nasjeckani oprani krastavac s jogurtom, pitkom vodom, češnjakom, koprom i orasima, ohladite prije posluživanja."
+    },
+    "301": {
+      "source": "BG:Mish-mash",
+      "name": "Mish-mash",
+      "ingredients": "jaja, paprike, rajčica, sir sirene, luk",
+      "preparation": "Propirjajte povrće dok ne omekša, dodajte sir i umućena jaja i kuhajte dok se jaja potpuno ne stisnu."
+    },
+    "302": {
+      "source": "BG:Bob chorba",
+      "name": "Bob čorba",
+      "ingredients": "kuhani bijeli grah, mrkva, luk, rajčica, metvica",
+      "preparation": "Kuhajte povrće dok ne omekša, dodajte kuhani grah i metvicu, pustite da lagano zakipi i dobro zagrijte."
+    },
+    "303": {
+      "source": "RS:Proja",
+      "name": "Proja",
+      "ingredients": "kukuruzna krupica, jogurt, jaja, ulje, prašak za pecivo",
+      "preparation": "Pomiješajte sastojke u smjesu, ulijte u nauljeni kalup i pecite na 190°C dok se sredina ne stisne."
+    },
+    "304": {
+      "source": "RS:Ajvar",
+      "name": "Ajvar",
+      "ingredients": "crvene paprike, patlidžan, češnjak, ulje, ocat",
+      "preparation": "Ispecite povrće dok ne omekša, ogulite, izmiksajte i kuhajte s češnjakom, uljem i octom. Čuvajte u hladnjaku; ovo nije recept za konzerviranje na sobnoj temperaturi."
+    },
+    "305": {
+      "source": "RS:Ćevapi",
+      "name": "Ćevapi",
+      "ingredients": "mljevena govedina i janjetina, sol, papar, luk",
+      "preparation": "Začinite meso, oblikujte male valjke i pecite na roštilju dok unutarnja temperatura ne dosegne 71°C; poslužite s lukom."
+    },
+    "306": {
+      "source": "RS:Gibanica",
+      "name": "Gibanica",
+      "ingredients": "kore za pitu, svježi sir, jaja, jogurt, ulje",
+      "preparation": "Pomiješajte sir, jaja i jogurt, slažite s naboranim korama u nauljenoj posudi, pecite na 180°C dok nadjev ne dosegne 71°C."
+    },
+    "307": {
+      "source": "HR:Crni rižot",
+      "name": "Crni rižot",
+      "ingredients": "riža, sipa, jestivo crnilo lignje, luk, temeljac",
+      "preparation": "Propirjajte pripremljenu sipu i luk, postupno dodajte rižu i temeljac, umiješajte crnilo i kuhajte dok morski plodovi ne budu potpuno kuhani, a riža mekana."
+    },
+    "308": {
+      "source": "HR:Soparnik",
+      "name": "Soparnik",
+      "ingredients": "brašno, voda, blitva, luk, maslinovo ulje, češnjak",
+      "preparation": "Razvaljajte dva tanka lista tijesta, napunite opranom nasjeckanom blitvom i lukom, zatvorite i pecite dok tijesto i nadjev ne budu gotovi; premažite uljem s češnjakom."
+    },
+    "309": {
+      "source": "HR:Fritule",
+      "name": "Fritule",
+      "ingredients": "brašno, jogurt, jaje, šećer, prašak za pecivo, grožđice",
+      "preparation": "Pomiješajte gustu smjesu, pržite male žlice smjese dok ne porumene i ispeku se iznutra, ocijedite i poslužite."
+    },
+    "310": {
+      "source": "HR:Maneštra",
+      "name": "Maneštra",
+      "ingredients": "kuhani grah, kukuruz, krumpir, mrkva, luk",
+      "preparation": "Kuhajte nasjeckano povrće i kukuruz dok ne omekšaju, dodajte kuhani grah i dobro zagrijte."
+    },
+    "311": {
+      "source": "GB:Shepherd's pie",
+      "name": "Pastirska pita",
+      "ingredients": "mljevena janjetina, krumpir, mrkva, luk, grašak, temeljac",
+      "preparation": "Skuhajte mljevenu janjetinu do 71°C s povrćem i temeljcem, prekrijte pireom od krumpira i pecite dok cijelo jelo ne bude vrelo."
+    },
+    "312": {
+      "source": "GB:Yorkshire pudding",
+      "name": "Yorkshire puding",
+      "ingredients": "brašno, mlijeko, jaja, ulje",
+      "preparation": "Umutite smjesu, pažljivo ulijte u prethodno zagrijani nauljeni kalup za muffine, pecite na 220°C dok ne naraste i potpuno se stisne."
+    },
+    "313": {
+      "source": "GB:Apple crumble",
+      "name": "Mrvičasti kolač od jabuka",
+      "ingredients": "jabuke, brašno, maslac, šećer, cimet",
+      "preparation": "Stavite narezane jabuke u posudu, utrljajte maslac u brašno i šećer, pospite mrvicama i pecite na 180°C dok jabuke ne omekšaju i gornji sloj se ne ispeče."
+    },
+    "314": {
+      "source": "GB:Welsh rarebit",
+      "name": "Welsh rarebit",
+      "ingredients": "kruh, cheddar, mlijeko, brašno, senf",
+      "preparation": "Skuhajte gusti umak od mlijeka i brašna, umiješajte sir i senf, premažite tost i zapecite dok umak ne zakipi."
+    },
+    "315": {
+      "source": "IE:Irish stew",
+      "name": "Irsko varivo",
+      "ingredients": "janjetina, krumpir, mrkva, luk, temeljac",
+      "preparation": "Kuhajte janjetinu s lukom i temeljcem dok ne omekša, dodajte krumpir i mrkvu i dobro skuhajte."
+    },
+    "316": {
+      "source": "IE:Soda bread",
+      "name": "Soda kruh",
+      "ingredients": "brašno, mlaćenica, soda bikarbona, sol",
+      "preparation": "Pomiješajte suhe sastojke s mlaćenicom u mekano tijesto, oblikujte i pecite na 200°C dok se potpuno ne ispeče."
+    },
+    "317": {
+      "source": "IE:Boxty",
+      "name": "Boxty",
+      "ingredients": "sirovi krumpir, pire od krumpira, brašno, mlijeko, maslac",
+      "preparation": "Pomiješajte naribani sirovi krumpir s pireom, brašnom i mlijekom; pržite male palačinke dok se potpuno ne ispeku."
+    },
+    "318": {
+      "source": "IE:Champ",
+      "name": "Champ",
+      "ingredients": "krumpir, mladi luk, mlijeko, maslac",
+      "preparation": "Skuhajte i zgnječite krumpir, zagrijte nasjeckani mladi luk u mlijeku, umiješajte u pire s maslacem."
+    },
+    "319": {
+      "source": "NL:Erwtensoep",
+      "name": "Erwtensoep",
+      "ingredients": "suhi prepolovljeni grašak, poriluk, mrkva, korijen celera, kuhana dimljena kobasica",
+      "preparation": "Kuhajte isprani grašak s nasjeckanim povrćem dok ne postane gust i mekan, dodajte kobasicu i dobro zagrijte."
+    },
+    "320": {
+      "source": "NL:Poffertjes",
+      "name": "Poffertjes",
+      "ingredients": "heljdino brašno, pšenično brašno, kvasac, mlijeko, maslac",
+      "preparation": "Ostavite smjesu s kvascem da naraste, pecite male palačinke u tavi za poffertjes dok se iznutra ne ispeku, poslužite s maslacem."
+    },
+    "321": {
+      "source": "NL:Hutspot",
+      "name": "Hutspot",
+      "ingredients": "krumpir, mrkva, luk, maslac",
+      "preparation": "Skuhajte krumpir, mrkvu i luk dok ne omekšaju, ocijedite i zgnječite s maslacem."
+    },
+    "322": {
+      "source": "NL:Appeltaart",
+      "name": "Nizozemska pita od jabuka",
+      "ingredients": "brašno, maslac, šećer, jaje, jabuke, cimet",
+      "preparation": "Pripremite tijesto, obložite kalup, napunite narezanim jabukama i cimetom, prekrijte trakama tijesta i pecite na 180°C dok se ne ispeče."
+    },
+    "323": {
+      "source": "SE:Köttbullar",
+      "name": "Švedske mesne okruglice",
+      "ingredients": "mljevena govedina i svinjetina, krušne mrvice, mlijeko, luk, jaje",
+      "preparation": "Pomiješajte meso s omekšalim mrvicama, lukom i jajetom, oblikujte okruglice i pržite do unutarnje temperature od 71°C."
+    },
+    "324": {
+      "source": "SE:Raggmunk",
+      "name": "Raggmunk",
+      "ingredients": "krumpir, brašno, mlijeko, jaje, maslac",
+      "preparation": "Pomiješajte naribani krumpir sa smjesom, pržite tanke palačinke s obje strane dok krumpir i smjesa ne budu pečeni."
+    },
+    "325": {
+      "source": "SE:Kanelbullar",
+      "name": "Kanelbullar",
+      "ingredients": "brašno, kvasac, mlijeko, maslac, šećer, cimet",
+      "preparation": "Napravite tijesto s kvascem, ostavite da naraste, razvaljajte i premažite maslacem, šećerom i cimetom, zarolajte i narežite, pecite na 200°C dok se ne ispeče."
+    },
+    "326": {
+      "source": "SE:Pytt i panna",
+      "name": "Pytt i panna",
+      "ingredients": "kuhani krumpir, kuhana govedina, luk, jaje",
+      "preparation": "Narežite kuhani krumpir i govedinu na kockice, pržite s lukom dok ne budu potpuno vreli, poslužite s potpuno pečenim jajetom."
+    },
+    "327": {
+      "source": "FI:Karjalanpiirakka",
+      "name": "Karjalanpiirakka",
+      "ingredients": "raženo brašno, voda, riža, mlijeko, maslac",
+      "preparation": "Skuhajte rižu u mlijeku, razvaljajte raženo tijesto u tanke ovale, napunite i naborajte rubove, pecite dok se tijesto ne ispeče i premažite maslacem."
+    },
+    "328": {
+      "source": "FI:Pannukakku",
+      "name": "Pannukakku",
+      "ingredients": "mlijeko, jaja, brašno, šećer, maslac",
+      "preparation": "Umutite smjesu, ulijte u posudu premazanu maslacem i pecite na 200°C dok se potpuno ne stisne i porumeni."
+    },
+    "329": {
+      "source": "FI:Mustikkapiirakka",
+      "name": "Mustikkapiirakka",
+      "ingredients": "brašno, maslac, borovnice, kiselo vrhnje, jaje, šećer",
+      "preparation": "Obložite kalup tijestom, dodajte borovnice i smjesu kiselog vrhnja s jajetom, pecite na 180°C dok se nadjev ne stisne i dosegne najmanje 71°C."
+    },
+    "330": {
+      "source": "FI:Kaalilaatikko",
+      "name": "Kaalilaatikko",
+      "ingredients": "kupus, mljevena govedina, kuhana riža, luk, temeljac",
+      "preparation": "Ispecite mljevenu govedinu do 71°C, omekšajte kupus i luk, pomiješajte s rižom i temeljcem i pecite dok sve ne bude vrelo."
+    },
+    "331": {
+      "source": "NO:Fårikål",
+      "name": "Fårikål",
+      "ingredients": "janjetina, kupus, cijela zrna crnog papra, voda",
+      "preparation": "Složite janjetinu i kupus s paprom, dodajte vodu i poklopljeno kuhajte dok meso ne omekša i bude sigurno termički obrađeno."
+    },
+    "332": {
+      "source": "NO:Fiskekaker",
+      "name": "Fiskekaker",
+      "ingredients": "bijela riba, mlijeko, krumpirov škrob, sol",
+      "preparation": "Izmiksajte ohlađenu ribu bez kostiju s mlijekom i škrobom, oblikujte popečke i pržite dok unutarnja temperatura ne dosegne 63°C."
+    },
+    "333": {
+      "source": "NO:Lefse",
+      "name": "Lefse",
+      "ingredients": "kuhani krumpir, brašno, maslac, vrhnje",
+      "preparation": "Zgnječite ohlađeni krumpir s maslacem, vrhnjem i brašnom, tanko razvaljajte i pecite na vrućoj ploči dok ne bude gotovo."
+    },
+    "334": {
+      "source": "NO:Lapskaus",
+      "name": "Lapskaus",
+      "ingredients": "govedina, krumpir, mrkva, podzemna koraba, luk, temeljac",
+      "preparation": "Kuhajte kockice govedine u temeljcu dok ne omekšaju, dodajte povrće narezano na kockice i nastavite kuhati dok sve ne bude gotovo."
+    },
+    "335": {
+      "source": "AZ:Qutab with greens",
+      "name": "Qutab sa zelenilom",
+      "ingredients": "brašno, voda, špinat, kopar, korijandar, maslac",
+      "preparation": "Razvaljajte tanke krugove tijesta, napunite opranim nasjeckanim zelenilom, preklopite i pecite s obje strane na tavi dok se potpuno ne ispeku."
+    },
+    "336": {
+      "source": "AZ:Kükü",
+      "name": "Kükü",
+      "ingredients": "jaja, peršin, korijandar, kopar, mladi luk",
+      "preparation": "Pomiješajte umućena jaja s opranim nasjeckanim zelenilom, kuhajte poklopljeno na laganoj vatri dok se potpuno ne stisnu."
+    },
+    "337": {
+      "source": "AZ:Piti-inspired lamb stew",
+      "name": "Janjeće varivo u stilu pitija",
+      "ingredients": "janjetina, kuhani slanutak, krumpir, luk, šafran",
+      "preparation": "Kuhajte janjetinu i luk dok meso ne omekša, dodajte krumpir i kuhani slanutak, dobro skuhajte i začinite šafranom."
+    },
+    "338": {
+      "source": "AZ:Şəkərbura",
+      "name": "Şəkərbura",
+      "ingredients": "brašno, maslac, mlijeko, jaje, lješnjaci, šećer",
+      "preparation": "Napravite mekano tijesto, napunite male krugove mljevenim lješnjacima i šećerom, zatvorite i pecite dok se tijesto ne ispeče."
+    },
+    "339": {
+      "source": "UZ:Manti",
+      "name": "Manti",
+      "ingredients": "brašno, voda, mljevena janjetina, luk, sol",
+      "preparation": "Umijesite tijesto, razvaljajte u tanke kvadrate, napunite začinjenim mesom i lukom, zatvorite i kuhajte na pari dok nadjev ne dosegne 71°C."
+    },
+    "340": {
+      "source": "UZ:Samsa with pumpkin",
+      "name": "Samsa s bundevom",
+      "ingredients": "tijesto za pite, bundeva, luk, kumin, ulje",
+      "preparation": "Napunite krugove tijesta bundevom narezanom na kockice, lukom i kuminom, zatvorite u trokute i pecite na 200°C dok se tijesto i bundeva ne ispeku."
+    },
+    "341": {
+      "source": "UZ:Shurpa",
+      "name": "Šurpa",
+      "ingredients": "janjetina, krumpir, mrkva, luk, rajčica",
+      "preparation": "Kuhajte janjetinu dok ne omekša, dodajte velike komade povrća i kuhajte dok meso i povrće ne budu gotovi."
+    },
+    "342": {
+      "source": "UZ:Achichuk",
+      "name": "Ačičuk",
+      "ingredients": "rajčice, luk, čili, sol",
+      "preparation": "Operite rajčice i čili, tanko narežite rajčice i oguljeni luk, pomiješajte i začinite neposredno prije posluživanja."
+    },
+    "343": {
+      "source": "IL:Shakshuka",
+      "name": "Shakshuka",
+      "ingredients": "jaja, rajčica, paprika, luk, kumin",
+      "preparation": "Kuhajte povrće i kumin u gusti umak, razbijte jaja u umak i poklopljeno kuhajte dok se bjelanjci i žumanjci ne stisnu."
+    },
+    "344": {
+      "source": "IL:Sabich",
+      "name": "Sabich",
+      "ingredients": "pita kruh, patlidžan, tvrdo kuhano jaje, krastavac, tahini",
+      "preparation": "Ispecite ili ispržite patlidžan dok ne omekša, napunite pita kruh patlidžanom, kuhanim jajetom, opranim krastavcem i tahinijem."
+    },
+    "345": {
+      "source": "IL:Ptitim",
+      "name": "Ptitim",
+      "ingredients": "izraelski kus-kus, luk, maslinovo ulje, temeljac",
+      "preparation": "Kratko propirjajte luk i ptitim, dodajte temeljac i kuhajte prema uputama na pakiranju dok ne omekša."
+    },
+    "346": {
+      "source": "IL:Challah",
+      "name": "Challah",
+      "ingredients": "brašno, kvasac, voda, jaja, ulje, šećer",
+      "preparation": "Umijesite obogaćeno tijesto s kvascem, ostavite da naraste, ispletite pletenicu i premažite jajetom, pecite na 180°C dok se potpuno ne ispeče."
+    },
+    "347": {
+      "source": "MA:Harira",
+      "name": "Harira",
+      "ingredients": "rajčica, leća, kuhani slanutak, luk, celer, korijandar",
+      "preparation": "Kuhajte rajčicu, povrće i leću dok ne omekšaju, dodajte kuhani slanutak i oprani korijandar, dobro zagrijte."
+    },
+    "348": {
+      "source": "MA:Chicken tagine with olives",
+      "name": "Pileći tajine s maslinama",
+      "ingredients": "piletina, luk, masline, konzervirani limun, đumbir, kurkuma",
+      "preparation": "Kuhajte piletinu s lukom, začinima i malo vode dok piletina ne dosegne 74°C, dodajte masline i komercijalno konzervirani limun te dobro zagrijte."
+    },
+    "349": {
+      "source": "MA:Couscous with vegetables",
+      "name": "Kus-kus s povrćem",
+      "ingredients": "kus-kus, mrkva, tikvice, bundeva, kuhani slanutak, temeljac",
+      "preparation": "Kuhajte povrće u začinjenom temeljcu, dodajte kuhani slanutak, pripremite kus-kus prema uputama i poslužite zajedno."
+    },
+    "350": {
+      "source": "MA:Baghrir",
+      "name": "Baghrir",
+      "ingredients": "sitni griz, brašno, kvasac, voda, prašak za pecivo",
+      "preparation": "Izmiksajte smjesu, ostavite da naraste, ulijevajte male porcije u tavu i pecite s jedne strane dok se površina i sredina potpuno ne stisnu."
+    },
+    "351": {
+      "source": "TN:Ojja",
+      "name": "Ojja",
+      "ingredients": "jaja, rajčice, paprike, češnjak, harissa",
+      "preparation": "Kuhajte rajčice, paprike, češnjak i harissu dok se ne zgusnu, dodajte jaja i kuhajte dok se potpuno ne stisnu."
+    },
+    "352": {
+      "source": "TN:Salade méchouia",
+      "name": "Salata méchouia",
+      "ingredients": "paprike, rajčice, luk, češnjak, maslinovo ulje, kim",
+      "preparation": "Ispecite povrće dok ne omekša, ogulite paprike, nasjeckajte i začinite uljem, češnjakom i kimom; brzo ohladite."
+    },
+    "353": {
+      "source": "TN:Brik with potato and egg",
+      "name": "Brik s krumpirom i jajetom",
+      "ingredients": "tanke kore za pitu, kuhani krumpir, jaje, peršin, ulje",
+      "preparation": "Napunite kore zgnječenim krumpirom, peršinom i jajetom, preklopite i lagano pržite dok tijesto ne postane hrskavo, a jaje potpuno pečeno."
+    },
+    "354": {
+      "source": "TN:Makroudh",
+      "name": "Makroudh",
+      "ingredients": "griz, maslac, pasta od datulja, cimet, sirup",
+      "preparation": "Napravite tijesto od griza, omotajte oko paste od datulja s cimetom, izrežite rombove i pecite dok se ne ispeku, umočite u sirup."
+    },
+    "355": {
+      "source": "ET:Atkilt wat",
+      "name": "Atkilt wat",
+      "ingredients": "kupus, mrkva, krumpir, kurkuma",
+      "preparation": "Kuhajte nasjeckano povrće s kurkumom i malo vode dok ne omekša."
+    },
+    "356": {
+      "source": "ET:Kik alicha",
+      "name": "Kik alicha",
+      "ingredients": "prepolovljeni suhi grašak, luk, kurkuma, češnjak",
+      "preparation": "Kuhajte grašak s omekšalim lukom, češnjakom i kurkumom dok potpuno ne omekša."
+    },
+    "357": {
+      "source": "ET:Gomen",
+      "name": "Gomen",
+      "ingredients": "raštika, luk, češnjak, đumbir",
+      "preparation": "Operite i nasjeckajte zelenilo; propirjajte s lukom, češnjakom i đumbirom dok ne omekša."
+    },
+    "358": {
+      "source": "ET:Doro wat",
+      "name": "Doro wat",
+      "ingredients": "piletina, luk, berbere, kuhana jaja",
+      "preparation": "Omekšajte luk, dodajte začine i piletinu, kuhajte dok piletina iznutra ne dosegne 74°C; dodajte kuhana jaja."
+    },
+    "359": {
+      "source": "NG:Moi moi",
+      "name": "Moi moi",
+      "ingredients": "oguljeni crnooki grah, paprika, luk, ulje",
+      "preparation": "Namočite grah u hladnjaku, izmiksajte s povrćem i vodom, kuhajte na pari u malim vatrostalnim šalicama dok se potpuno ne skuha."
+    },
+    "360": {
+      "source": "NG:Akara",
+      "name": "Akara",
+      "ingredients": "oguljeni crnooki grah, luk, paprika, ulje",
+      "preparation": "Izmiksajte grah namočen u hladnjaku s lukom i paprikom; pržite male popečke dok se iznutra potpuno ne ispeku."
+    },
+    "361": {
+      "source": "NG:Egusi soup",
+      "name": "Egusi juha",
+      "ingredients": "jestive egusi sjemenke, špinat, luk, govedina, temeljac",
+      "preparation": "Kuhajte govedinu dok ne omekša, dodajte mljevene sjemenke i oprani špinat te dobro skuhajte."
+    },
+    "362": {
+      "source": "NG:Nigerian fried rice",
+      "name": "Nigerijska pržena riža",
+      "ingredients": "riža, mrkva, grašak, paprika, curry prah",
+      "preparation": "Skuhajte rižu, propirjajte povrće s curry prahom, pomiješajte s vrućom rižom i dobro zagrijte."
+    },
+    "363": {
+      "source": "TH:Pad see ew",
+      "name": "Pad see ew",
+      "ingredients": "rižini rezanci, jaja, kineska brokula, sojin umak",
+      "preparation": "Pržite brokulu i jaja dok se ne ispeku, dodajte pripremljene rezance i sojin umak te dobro zagrijte."
+    },
+    "364": {
+      "source": "TH:Tom kha gai",
+      "name": "Tom kha gai",
+      "ingredients": "piletina, kokosovo mlijeko, galangal, limunska trava, limeta",
+      "preparation": "Kuhajte kokosovo mlijeko s aromatičnim sastojcima i piletinom dok meso iznutra ne dosegne 74°C, dodajte limetu."
+    },
+    "365": {
+      "source": "TH:Khao pad",
+      "name": "Khao pad",
+      "ingredients": "kuhana riža, jaje, luk, riblji umak, mladi luk",
+      "preparation": "Ispecite jaje i luk, dodajte svježe kuhanu ili sigurno ohlađenu rižu i umak, pržite dok sve ne bude vrelo."
+    },
+    "366": {
+      "source": "TH:Pad krapow gai",
+      "name": "Pad krapow gai",
+      "ingredients": "mljevena piletina, sveti bosiljak, češnjak, čili, sojin umak",
+      "preparation": "Pržite češnjak i čili s piletinom dok iznutra ne dosegne 74°C, dodajte umak i oprani bosiljak."
+    },
+    "367": {
+      "source": "VN:Canh chua",
+      "name": "Canh chua",
+      "ingredients": "riba, ananas, rajčica, tamarind, začinsko bilje",
+      "preparation": "Kuhajte ananas, rajčicu i tamarind u temeljcu, dodajte ribu i kuhajte do 63°C iznutra."
+    },
+    "368": {
+      "source": "VN:Cơm tấm-style pork rice",
+      "name": "Riža sa svinjetinom u stilu cơm tấma",
+      "ingredients": "lomljena riža, svinjski kotleti, riblji umak, krastavac",
+      "preparation": "Skuhajte rižu, pecite svinjetinu na žaru do najmanje 63°C i ostavite tri minute da odstoji, poslužite s opranim krastavcem i umakom."
+    },
+    "369": {
+      "source": "VN:Bánh xèo",
+      "name": "Bánh xèo",
+      "ingredients": "rižino brašno, kurkuma, kokosovo mlijeko, kuhani škampi, klice graha",
+      "preparation": "Napravite rijetku smjesu, pržite s kuhanim škampima i klicama dok smjesa i klice ne budu potpuno termički obrađene."
+    },
+    "370": {
+      "source": "VN:Cháo gà",
+      "name": "Cháo gà",
+      "ingredients": "riža, piletina, đumbir, temeljac",
+      "preparation": "Kuhajte rižu i piletinu s đumbirom dok riža ne omekša i piletina ne dosegne 74°C, usitnite meso."
+    },
+    "371": {
+      "source": "ID:Nasi goreng",
+      "name": "Nasi goreng",
+      "ingredients": "kuhana riža, jaje, češnjak, ljutika, slatki sojin umak",
+      "preparation": "Ispecite jaje, propirjajte aromatične sastojke, dodajte svježe kuhanu ili sigurno ohlađenu rižu i umak, zagrijte dok sve ne bude vrelo."
+    },
+    "372": {
+      "source": "ID:Sayur lodeh",
+      "name": "Sayur lodeh",
+      "ingredients": "patlidžan, kupus, mahune, kokosovo mlijeko, začini",
+      "preparation": "Kuhajte nasjeckano povrće u kokosovom mlijeku sa začinima dok sve povrće ne bude potpuno kuhano."
+    },
+    "373": {
+      "source": "ID:Tempeh kecap",
+      "name": "Tempeh kecap",
+      "ingredients": "tempeh, slatki sojin umak, češnjak, ljutika, ulje",
+      "preparation": "Pržite narezani komercijalno pripremljeni tempeh dok se potpuno ne ispeče, dodajte omekšale aromatične sastojke i umak."
+    },
+    "374": {
+      "source": "ID:Soto ayam",
+      "name": "Soto ayam",
+      "ingredients": "piletina, kurkuma, đumbir, rezanci, temeljac",
+      "preparation": "Kuhajte piletinu i začine u temeljcu dok piletina iznutra ne dosegne 74°C, usitnite meso i poslužite s kuhanim rezancima."
+    },
+    "375": {
+      "source": "PH:Sinigang",
+      "name": "Sinigang",
+      "ingredients": "svinjetina, tamarind, rajčica, rotkva, zelenilo",
+      "preparation": "Kuhajte svinjetinu dok ne omekša, dodajte povrće i tamarind te dobro skuhajte."
+    },
+    "376": {
+      "source": "PH:Pancit bihon",
+      "name": "Pancit bihon",
+      "ingredients": "rižini rezanci, piletina, kupus, mrkva, sojin umak",
+      "preparation": "Ispecite piletinu do 74°C, propirjajte povrće, dodajte pripremljene rezance i umak, dobro zagrijte."
+    },
+    "377": {
+      "source": "PH:Tortang talong",
+      "name": "Tortang talong",
+      "ingredients": "patlidžan, jaja, ulje",
+      "preparation": "Ispecite patlidžan dok ne omekša, ogulite i spljoštite, umočite u umućeno jaje i pržite dok se jaje potpuno ne stisne."
+    },
+    "378": {
+      "source": "PH:Champorado",
+      "name": "Champorado",
+      "ingredients": "ljepljiva riža, kakao, šećer, mlijeko",
+      "preparation": "Kuhajte rižu u vodi dok ne omekša, umiješajte kakao i šećer, poslužite s mlijekom."
+    },
+    "379": {
+      "source": "PK:Aloo keema",
+      "name": "Aloo keema",
+      "ingredients": "mljevena govedina, krumpir, luk, rajčica, kumin",
+      "preparation": "Ispecite mljeveno meso do 71°C, dodajte krumpir, rajčicu i začine, kuhajte dok krumpir ne omekša."
+    },
+    "380": {
+      "source": "PK:Chicken karahi",
+      "name": "Pileći karahi",
+      "ingredients": "piletina, rajčica, đumbir, češnjak, čili",
+      "preparation": "Kuhajte piletinu s aromatičnim sastojcima i rajčicama dok se umak ne zgusne i meso ne dosegne 74°C."
+    },
+    "381": {
+      "source": "PK:Chana chaat",
+      "name": "Chana chaat",
+      "ingredients": "kuhani slanutak, krumpir, luk, rajčica, limun",
+      "preparation": "Skuhajte krumpir, brzo ohladite, pomiješajte s kuhanim slanutkom i opranim povrćem, začinite limunom."
+    },
+    "382": {
+      "source": "PK:Kheer",
+      "name": "Kheer",
+      "ingredients": "riža, mlijeko, kardamom, šećer",
+      "preparation": "Kuhajte rižu u mlijeku dok ne postane kremasta i mekana, dodajte šećer i kardamom; brzo ohladite ako spremate za kasnije."
+    },
+    "383": {
+      "source": "AR:Locro",
+      "name": "Locro",
+      "ingredients": "obrađena zrna kukuruza, kuhani grah, bundeva, govedina, luk",
+      "preparation": "Kuhajte pripremljeni kukuruz i govedinu dok ne omekšaju, dodajte grah i bundevu, kuhajte dok se ne zgusne."
+    },
+    "384": {
+      "source": "AR:Empanadas de carne",
+      "name": "Empanade s mesom",
+      "ingredients": "tijesto za pite, mljevena govedina, luk, mljevena paprika",
+      "preparation": "Ispecite mljeveno meso s lukom do 71°C, napunite krugove tijesta, zatvorite i pecite dok se tijesto potpuno ne ispeče."
+    },
+    "385": {
+      "source": "AR:Provoleta",
+      "name": "Provoleta",
+      "ingredients": "provolone sir, origano, ulje",
+      "preparation": "Pecite debele ploške sira u maloj vatrostalnoj tavi dok ne zakipe, pospite origanom."
+    },
+    "386": {
+      "source": "AR:Alfajores de maicena",
+      "name": "Alfajores de maicena",
+      "ingredients": "kukuruzni škrob, brašno, maslac, žumanjci, dulce de leche",
+      "preparation": "Napravite tijesto za kekse, izrežite krugove, ispecite do kraja i ohladite, spojite kremom dulce de leche."
+    },
+    "387": {
+      "source": "PE:Lomo saltado",
+      "name": "Lomo saltado",
+      "ingredients": "trakice govedine, luk, rajčica, sojin umak, krumpir",
+      "preparation": "Pržite govedinu i povrće dok meso ne bude sigurno termički obrađeno, začinite sojinim umakom i poslužite s pečenim trakicama krumpira."
+    },
+    "388": {
+      "source": "PE:Ají de gallina",
+      "name": "Ají de gallina",
+      "ingredients": "piletina, kruh, mlijeko, žuti čili, orasi",
+      "preparation": "Skuhajte piletinu do 74°C, usitnite i kuhajte u izmiksanom umaku od kruha, mlijeka, čilija i oraha."
+    },
+    "389": {
+      "source": "PE:Arroz chaufa",
+      "name": "Arroz chaufa",
+      "ingredients": "kuhana riža, jaje, mladi luk, sojin umak, kuhana piletina",
+      "preparation": "Ispecite jaje, dodajte svježe kuhanu ili sigurno ohlađenu rižu i piletinu, pržite s umakom dok sve ne bude vrelo."
+    },
+    "390": {
+      "source": "PE:Chupe de camarones",
+      "name": "Chupe de camarones",
+      "ingredients": "škampi, krumpir, kukuruz, mlijeko, luk, temeljac",
+      "preparation": "Kuhajte povrće dok ne omekša, dodajte mlijeko i škampe i kuhajte dok škampi ne postanu neprozirni i potpuno kuhani."
+    },
+    "391": {
+      "source": "CO:Ajiaco",
+      "name": "Ajiaco",
+      "ingredients": "piletina, krumpir, kukuruz, guascas, temeljac",
+      "preparation": "Kuhajte piletinu i povrće s biljem dok krumpir ne omekša i piletina ne dosegne 74°C."
+    },
+    "392": {
+      "source": "CO:Patacones",
+      "name": "Patacones",
+      "ingredients": "zelene banane za kuhanje, ulje, sol",
+      "preparation": "Pržite komade oguljenih banana dok ne omekšaju, spljoštite i ponovno pržite dok ne postanu hrskavi i potpuno pečeni."
+    },
+    "393": {
+      "source": "CO:Changua",
+      "name": "Changua",
+      "ingredients": "mlijeko, voda, jaja, mladi luk, korijandar",
+      "preparation": "Kuhajte mlijeko i vodu s mladim lukom, dodajte jaja i kuhajte dok se bjelanjci i žumanjci ne stisnu, završite korijandrom."
+    },
+    "394": {
+      "source": "CO:Arroz con coco",
+      "name": "Arroz con coco",
+      "ingredients": "riža, kokosovo mlijeko, voda, sol",
+      "preparation": "Lagano reducirajte kokosovo mlijeko, dodajte rižu, vodu i sol i kuhajte dok ne omekša."
+    },
+    "395": {
+      "source": "DK:Frikadeller",
+      "name": "Frikadeller",
+      "ingredients": "mljevena svinjetina, luk, jaje, brašno",
+      "preparation": "Pomiješajte sastojke, oblikujte popečke i pržite do 71°C iznutra."
+    },
+    "396": {
+      "source": "DK:Rødgrød",
+      "name": "Rødgrød",
+      "ingredients": "crveno bobičasto voće, šećer, krumpirov škrob",
+      "preparation": "Kuhajte bobice sa šećerom, umiješajte razrijeđeni škrob i zagrijavajte dok se ne zgusne."
+    },
+    "397": {
+      "source": "DK:Æbleskiver",
+      "name": "Æbleskiver",
+      "ingredients": "brašno, jaja, mlaćenica, prašak za pecivo",
+      "preparation": "Umutite smjesu i pecite u tavi s okruglim udubljenjima za palačinke, okrećući dok se potpuno ne ispeku."
+    },
+    "398": {
+      "source": "DK:Brændende kærlighed",
+      "name": "Brændende kærlighed",
+      "ingredients": "krumpir, mlijeko, maslac, slanina, luk",
+      "preparation": "Zgnječite kuhani krumpir s mlijekom i maslacem; dodajte potpuno pečenu slaninu i luk."
+    },
+    "399": {
+      "source": "BE:Waterzooi",
+      "name": "Waterzooi",
+      "ingredients": "piletina, poriluk, mrkva, vrhnje, temeljac",
+      "preparation": "Kuhajte piletinu i povrće u temeljcu dok piletina ne dosegne 74°C; dodajte vrhnje."
     }
   }
 };
