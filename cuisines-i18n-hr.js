@@ -1,4 +1,4 @@
-/* Croatian translation in progress: 800/1000. Not enabled until complete. */
+/* Croatian translation in progress: 900/1000. Not enabled until complete. */
 window.SUNLIGHT_CUISINES_HR={
   "labels": [
     "Svjetske kuhinje",
@@ -4812,6 +4812,606 @@ window.SUNLIGHT_CUISINES_HR={
       "name": "Debesmanna",
       "ingredients": "brusnice, griz, voda, šećer",
       "preparation": "Kuhajte brusnice u vodi, po želji procijedite, dodajte griz i skuhajte. Ohladite i istucite."
+    },
+    "800": {
+      "source": "LT:Kepta duona",
+      "name": "Kepta duona",
+      "ingredients": "raženi kruh, ulje, češnjak, sol",
+      "preparation": "Narežite kruh na trakice, pržite dok ne postane hrskav i natrljajte češnjakom. Blago posolite."
+    },
+    "801": {
+      "source": "GB:Pease pudding",
+      "name": "Pease pudding",
+      "ingredients": "žuti prepolovljeni suhi grašak, luk, maslac, sol",
+      "preparation": "Kuhajte isprani grašak s lukom dok dobro ne omekša, ocijedite višak vode i zgnječite s maslacem."
+    },
+    "802": {
+      "source": "IE:Barmbrack",
+      "name": "Barmbrack",
+      "ingredients": "brašno, grožđice, čaj, šećer, jaje, prašak za pecivo",
+      "preparation": "Namočite grožđice u čaju, pomiješajte s brašnom, jajetom i praškom za pecivo, pecite na 170°C dok se potpuno ne ispeče."
+    },
+    "803": {
+      "source": "ID:Perkedel kentang",
+      "name": "Perkedel kentang",
+      "ingredients": "krumpir, ljutika, češnjak, jaje, ulje",
+      "preparation": "Zgnječite kuhani krumpir s prženom ljutikom i češnjakom, oblikujte popečke, umočite u jaje i pržite dok se ne ispeku."
+    },
+    "804": {
+      "source": "PH:Ginataang kalabasa",
+      "name": "Ginataang kalabasa",
+      "ingredients": "bundeva, kokosovo mlijeko, češnjak, luk, mahune",
+      "preparation": "Propirjajte aromatične sastojke, dodajte bundevu i kokosovo mlijeko, kuhajte s mahunama dok sve povrće ne omekša."
+    },
+    "805": {
+      "source": "MY:Kuih ketayap",
+      "name": "Kuih ketayap",
+      "ingredients": "brašno, jaje, kokosovo mlijeko, pandan, naribani kokos, palmin šećer",
+      "preparation": "Ispecite tanke palačinke s pandanom. Kuhajte kokos sa šećerom, napunite palačinke i zarolajte."
+    },
+    "806": {
+      "source": "SG:Tau suan",
+      "name": "Tau suan",
+      "ingredients": "prepolovljeni mung grah, voda, šećer, škrob, pandan",
+      "preparation": "Kuhajte namočeni mung grah dok ne omekša, dodajte sirup od pandana i zgusnite škrobom razmućenim u vodi."
+    },
+    "807": {
+      "source": "PK:Aloo palak",
+      "name": "Aloo palak",
+      "ingredients": "krumpir, špinat, luk, češnjak, kumin, kurkuma",
+      "preparation": "Propirjajte luk i začine, dodajte krumpir i vodu, kuhajte dok ne omekša, umiješajte špinat i skuhajte."
+    },
+    "808": {
+      "source": "BD:Begun bhaja",
+      "name": "Begun bhaja",
+      "ingredients": "patlidžan, kurkuma, sol, ulje",
+      "preparation": "Narežite patlidžan na ploške, začinite kurkumom i soli, pržite s obje strane dok ne omekša."
+    },
+    "809": {
+      "source": "LK:Seeni sambol",
+      "name": "Seeni sambol",
+      "ingredients": "luk, čili, tamarind, šećer, ulje",
+      "preparation": "Polako pirjajte narezani luk s čilijem i uljem, dodajte tamarind i šećer i reducirajte dok se ne karamelizira."
+    },
+    "810": {
+      "source": "NP:Aloo achar",
+      "name": "Aloo achar",
+      "ingredients": "kuhani krumpir, sezam, limun, čili, kurkuma",
+      "preparation": "Pomiješajte kockice kuhanog krumpira s preprženim mljevenim sezamom, limunom i začinima poprženim na ulju."
+    },
+    "811": {
+      "source": "IR:Shirazi salad",
+      "name": "Shirazi salata",
+      "ingredients": "krastavac, rajčica, luk, sušena metvica, limun",
+      "preparation": "Sitno narežite oprano povrće na kockice i pomiješajte s limunovim sokom, sušenom metvicom i soli."
+    },
+    "812": {
+      "source": "IQ:Timman bagilla",
+      "name": "Timman bagilla",
+      "ingredients": "riža, bob, kopar, ulje, sol",
+      "preparation": "Skuhajte bob dok ne omekša, pomiješajte s rižom i koprom, kuhajte na pari dok riža ne bude potpuno kuhana."
+    },
+    "813": {
+      "source": "JO:Rummaniyeh-style lentils",
+      "name": "Leća u stilu rummaniyeha",
+      "ingredients": "leća, patlidžan, češnjak, melasa od nara, kumin",
+      "preparation": "Kuhajte leću i patlidžan narezan na kockice dok ne omekšaju; začinite češnjakom, kuminom i melasom od nara. Inačica u levantinskom stilu."
+    },
+    "814": {
+      "source": "TN:Slata tounsia",
+      "name": "Tuniška salata",
+      "ingredients": "krastavac, rajčica, luk, metvica, limun, maslinovo ulje",
+      "preparation": "Narežite oprano povrće na kockice, pomiješajte s metvicom, limunom i uljem, poslužite svježe."
+    },
+    "815": {
+      "source": "GH:Oto",
+      "name": "Oto",
+      "ingredients": "jam, palmino ulje, luk, kuhano jaje",
+      "preparation": "Ogulite i skuhajte jestivi jam dok ne omekša, zgnječite s kuhanim lukom i uljem, poslužite s tvrdo kuhanim jajetom."
+    },
+    "816": {
+      "source": "SN:Ngalakh",
+      "name": "Ngalakh",
+      "ingredients": "kus-kus od prosa, maslac od kikirikija, prah baobaba, šećer, voda",
+      "preparation": "Kuhajte kus-kus od prosa na pari dok ne bude gotov, ohladite i pomiješajte s maslacem od kikirikija, jestivim prahom baobaba i vodom. Spremite u hladnjak."
+    },
+    "817": {
+      "source": "TZ:Mchicha",
+      "name": "Mchicha",
+      "ingredients": "uzgojeni listovi amaranta, luk, rajčica, kokosovo mlijeko",
+      "preparation": "Operite jestive listove, propirjajte luk i rajčice, dodajte zelenilo i kokosovo mlijeko, kuhajte dok ne omekša."
+    },
+    "818": {
+      "source": "UG:Kabalagala",
+      "name": "Kabalagala",
+      "ingredients": "zrele banane, komercijalno prerađeno brašno od manioke, ulje",
+      "preparation": "Zgnječite banane s jestivim brašnom od manioke, oblikujte male pločice i pržite dok se potpuno ne ispeku."
+    },
+    "819": {
+      "source": "CO:Hogao",
+      "name": "Hogao",
+      "ingredients": "rajčice, mladi luk, češnjak, kumin, ulje",
+      "preparation": "Propirjajte mladi luk i češnjak, dodajte rajčice narezane na kockice i kumin, kuhajte dok se ne zgusne."
+    },
+    "820": {
+      "source": "CL:Ensalada chilena",
+      "name": "Čileanska salata",
+      "ingredients": "rajčice, luk, korijandar, ulje, sol",
+      "preparation": "Narežite oprane rajčice i luk, isperite luk kako biste ublažili njegov okus, pomiješajte s korijandrom i uljem."
+    },
+    "821": {
+      "source": "EC:Mote pillo",
+      "name": "Mote pillo",
+      "ingredients": "kuhana obrađena zrna kukuruza, jaja, mladi luk, mlijeko, achiote ulje",
+      "preparation": "Propirjajte mladi luk na achiote ulju, dodajte kuhani kukuruz i umućena jaja s mlijekom, miješajte dok se jaja ne stisnu."
+    },
+    "822": {
+      "source": "CU:Yuca con mojo",
+      "name": "Yuca con mojo",
+      "ingredients": "komercijalno pripremljena zamrznuta slatka manioka, češnjak, limeta, ulje",
+      "preparation": "Skuhajte pripremljenu manioku prema uputama na pakiranju dok ne omekša, bacite vodu od kuhanja i vlaknastu jezgru, začinite češnjakom, limetom i uljem."
+    },
+    "823": {
+      "source": "JM:Coconut drops",
+      "name": "Kokosove kapljice",
+      "ingredients": "kokos narezan na kockice, smeđi šećer, đumbir, voda",
+      "preparation": "Kuhajte kokos sa šećerom, đumbirom i vodom dok se sirup ne zgusne, žlicom rasporedite na papir za pečenje i ohladite."
+    },
+    "824": {
+      "source": "DO:Arepitas de maíz",
+      "name": "Kukuruzne arepice",
+      "ingredients": "kukuruzna krupica, jaje, mlijeko, anis, šećer, ulje",
+      "preparation": "Pomiješajte gustu smjesu i pržite male porcije dok ne porumene i potpuno se ispeku."
+    },
+    "825": {
+      "source": "CR:Enyucados",
+      "name": "Enyucados",
+      "ingredients": "komercijalno pripremljena kuhana slatka manioka, sir, ulje",
+      "preparation": "Zgnječite potpuno kuhanu manioku, oblikujte oko sira i pržite dok ne porumeni i iznutra se dobro zagrije."
+    },
+    "826": {
+      "source": "BO:Api morado",
+      "name": "Api morado",
+      "ingredients": "ljubičasto kukuruzno brašno, voda, cimet, klinčići, šećer",
+      "preparation": "Umutite brašno u vodu, kuhajte sa začinima i šećerom dok se ne zgusne i brašno potpuno skuha."
+    },
+    "827": {
+      "source": "PY:Kivevé",
+      "name": "Kivevé",
+      "ingredients": "bundeva, kukuruzna krupica, mlijeko, sir, šećer",
+      "preparation": "Skuhajte i zgnječite bundevu, postupno dodajte mlijeko i kukuruznu krupicu, miješajte dok se ne skuha i dodajte sir."
+    },
+    "828": {
+      "source": "IT:Caponata",
+      "name": "Caponata",
+      "ingredients": "patlidžan, celer, rajčica, masline, kapari, ocat",
+      "preparation": "Propirjajte patlidžan i celer, dodajte rajčice, masline i kapare, kuhajte i začinite octom."
+    },
+    "829": {
+      "source": "IT:Polenta",
+      "name": "Palenta",
+      "ingredients": "kukuruzna krupica, voda, sol, maslac",
+      "preparation": "Umutite kukuruznu krupicu u kipuću posoljenu vodu i kuhajte uz miješanje dok se potpuno ne skuha. Dodajte maslac."
+    },
+    "830": {
+      "source": "IT:Ribollita",
+      "name": "Ribollita",
+      "ingredients": "kuhani bijeli grah, kelj, mrkva, rajčica, stari kruh",
+      "preparation": "Kuhajte povrće i grah dok ne omekšaju, dodajte kruh i ponovno zagrijte dok se ne zgusne."
+    },
+    "831": {
+      "source": "FR:Aligot",
+      "name": "Aligot",
+      "ingredients": "krumpir, sir, vrhnje, češnjak",
+      "preparation": "Zgnječite kuhani krumpir s toplim vrhnjem i češnjakom, umiješajte naribani topljivi sir dok smjesa ne postane glatka i rastezljiva."
+    },
+    "832": {
+      "source": "FR:Gougères",
+      "name": "Gougères",
+      "ingredients": "brašno, maslac, voda, jaja, sir",
+      "preparation": "Zakuhajte vodu i maslac, umiješajte brašno, malo ohladite i umiješajte jaja i sir. Pecite male porcije na 190°C dok se ne ispeku."
+    },
+    "833": {
+      "source": "ES:Salmorejo",
+      "name": "Salmorejo",
+      "ingredients": "rajčice, kruh, češnjak, maslinovo ulje, kuhano jaje",
+      "preparation": "Izmiksajte oprane rajčice s kruhom, češnjakom i uljem dok smjesa ne postane glatka. Ohladite i poslužite s tvrdo kuhanim jajetom."
+    },
+    "834": {
+      "source": "ES:Escalivada",
+      "name": "Escalivada",
+      "ingredients": "patlidžan, crvene paprike, luk, maslinovo ulje",
+      "preparation": "Ispecite povrće dok ne omekša, ogulite paprike i patlidžan, narežite i prelijte maslinovim uljem."
+    },
+    "835": {
+      "source": "PT:Bolo de arroz",
+      "name": "Bolo de arroz",
+      "ingredients": "rižino brašno, pšenično brašno, maslac, jaja, šećer, mlijeko",
+      "preparation": "Pjenasto umutite maslac i šećer, dodajte jaja, obje vrste brašna i mlijeko, pecite u kalupima za muffine na 180°C dok se ne ispeku."
+    },
+    "836": {
+      "source": "GR:Prasorizo",
+      "name": "Prasorizo",
+      "ingredients": "poriluk, riža, maslinovo ulje, limun, kopar",
+      "preparation": "Propirjajte narezani poriluk, dodajte rižu i vodu, kuhajte dok ne omekša i završite limunom i koprom."
+    },
+    "837": {
+      "source": "TR:Mercimek köftesi",
+      "name": "Mercimek köftesi",
+      "ingredients": "crvena leća, sitni bulgur, luk, koncentrat rajčice, peršin",
+      "preparation": "Skuhajte leću dok ne omekša, umiješajte bulgur i ostavite da potpuno upije tekućinu. Pomiješajte s pirjanim lukom i biljem, oblikujte porcije."
+    },
+    "838": {
+      "source": "UA:Hrechanyky",
+      "name": "Hrečanjiki",
+      "ingredients": "kuhana heljda, mljevena govedina, luk, jaje",
+      "preparation": "Pomiješajte ohlađenu heljdu s govedinom, lukom i jajetom, oblikujte popečke i pecite dok sredina ne dosegne 71°C."
+    },
+    "839": {
+      "source": "UA:Lazy varenyky",
+      "name": "Lijeni vareniki",
+      "ingredients": "svježi sir, brašno, jaje, sol",
+      "preparation": "Pomiješajte sir, jaje i brašno u mekano tijesto, izrežite male komade i kuhajte dok se potpuno ne skuhaju."
+    },
+    "840": {
+      "source": "MD:Plăcintă with cabbage",
+      "name": "Plăcintă s kupusom",
+      "ingredients": "brašno, voda, ulje, kupus, luk",
+      "preparation": "Skuhajte nasjeckani kupus s lukom, ohladite, zamotajte u tanko tijesto i pecite u tavi dok obje strane i tijesto ne budu gotovi."
+    },
+    "841": {
+      "source": "GE:Mchadi",
+      "name": "Mchadi",
+      "ingredients": "kukuruzna krupica, voda, sol, ulje",
+      "preparation": "Pomiješajte kukuruznu krupicu s toplom vodom, oblikujte plosnate pogačice i pržite ili pecite dok se potpuno ne ispeku."
+    },
+    "842": {
+      "source": "AM:Topik",
+      "name": "Topik",
+      "ingredients": "kuhani slanutak, krumpir, tahini, luk, grožđice",
+      "preparation": "Zgnječite slanutak i kuhani krumpir, omotajte oko karameliziranog luka s tahinijem i grožđicama, ohladite."
+    },
+    "843": {
+      "source": "JP:Yaki onigiri",
+      "name": "Yaki onigiri",
+      "ingredients": "svježe kuhana riža, sojin umak, ulje",
+      "preparation": "Oblikujte toplu rižu u trokute, pecite na žaru s obje strane, premažite sojinim umakom i ponovno kratko zapecite."
+    },
+    "844": {
+      "source": "JP:Kabocha no nimono",
+      "name": "Kabocha no nimono",
+      "ingredients": "kabocha bundeva, dashi, sojin umak, mirin",
+      "preparation": "Kuhajte komade bundeve u začinjenom dashiju dok ne omekšaju, ali se ne raspadnu."
+    },
+    "845": {
+      "source": "IN:Vegetable upma",
+      "name": "Upma s povrćem",
+      "ingredients": "griz, luk, mrkva, grašak, sjemenke gorušice",
+      "preparation": "Prepržite griz, propirjajte povrće i začine, dodajte vodu i griz, miješajte dok se ne skuha i zgusne."
+    },
+    "846": {
+      "source": "IN:Aloo jeera",
+      "name": "Aloo jeera",
+      "ingredients": "krumpir, kumin, kurkuma, ulje, korijandar",
+      "preparation": "Skuhajte krumpir, narežite na kockice i pržite s kuminom i kurkumom dok ne porumeni. Dodajte korijandar."
+    },
+    "847": {
+      "source": "CN:Dry-fried green beans",
+      "name": "Pržene mahune",
+      "ingredients": "mahune, češnjak, đumbir, čili, ulje",
+      "preparation": "Skuhajte očišćene mahune dok potpuno ne omekšaju, ocijedite, zatim propirjajte s češnjakom, đumbirom i čilijem."
+    },
+    "848": {
+      "source": "KR:Kongnamul muchim",
+      "name": "Kongnamul muchim",
+      "ingredients": "klice soje, češnjak, sezamovo ulje, mladi luk, sol",
+      "preparation": "Temeljito skuhajte klice, ocijedite i začinite češnjakom, uljem i mladim lukom."
+    },
+    "849": {
+      "source": "TH:Khao tom",
+      "name": "Khao tom",
+      "ingredients": "riža, temeljac, đumbir, češnjak, mladi luk",
+      "preparation": "Kuhajte rižu u temeljcu s đumbirom dok ne omekša, ukrasite kuhanim češnjakom i mladim lukom."
+    },
+    "850": {
+      "source": "VN:Bánh chuối nướng",
+      "name": "Bánh chuối nướng",
+      "ingredients": "banane, kruh, kokosovo mlijeko, šećer",
+      "preparation": "Namočite kruh u kokosovom mlijeku, slažite s narezanim bananama i pecite na 175°C dok se ne stisne i porumeni."
+    },
+    "851": {
+      "source": "MX:Esquites",
+      "name": "Esquites",
+      "ingredients": "zrna kukuruza, limeta, čili, sir, majoneza",
+      "preparation": "Skuhajte kukuruz dok ne omekša, ocijedite i pomiješajte s limetom, čilijem, sirom i majonezom neposredno prije posluživanja."
+    },
+    "852": {
+      "source": "BR:Romeu e Julieta",
+      "name": "Romeu e Julieta",
+      "ingredients": "pasta od guave, svježi pasterizirani sir",
+      "preparation": "Narežite pastu od guave i sir, spojite jednako velike komade i poslužite hladno."
+    },
+    "853": {
+      "source": "AR:Fainá",
+      "name": "Fainá",
+      "ingredients": "brašno od slanutka, voda, maslinovo ulje, sol",
+      "preparation": "Umutite brašno s vodom i uljem, ostavite smjesu da odstoji, ulijte u vrući nauljeni lim i pecite dok se potpuno ne stisne."
+    },
+    "854": {
+      "source": "PE:Choclo con queso",
+      "name": "Choclo con queso",
+      "ingredients": "kukuruz velikog zrna, svježi sir",
+      "preparation": "Skuhajte kukuruz dok ne omekša i poslužite toplo s pasteriziranim svježim sirom."
+    },
+    "855": {
+      "source": "US:Buttermilk biscuits",
+      "name": "Pogačice s mlaćenicom",
+      "ingredients": "brašno, mlaćenica, maslac, prašak za pecivo",
+      "preparation": "Utrljajte hladni maslac u brašno i prašak za pecivo, dodajte mlaćenicu, izrežite krugove i pecite na 220°C dok se ne ispeku."
+    },
+    "856": {
+      "source": "CA:Pouding chômeur",
+      "name": "Pouding chômeur",
+      "ingredients": "brašno, mlijeko, maslac, prašak za pecivo, javorov sirup",
+      "preparation": "Pripremite smjesu za kolač, ulijte topli umak od javorova sirupa oko smjese i pecite na 180°C dok se kolač potpuno ne ispeče."
+    },
+    "857": {
+      "source": "AU:Fairy bread",
+      "name": "Vilinski kruh",
+      "ingredients": "bijeli kruh, maslac, šarene šećerne mrvice",
+      "preparation": "Namažite kruh maslacem, pospite šećernim mrvicama i izrežite na trokute."
+    },
+    "858": {
+      "source": "NZ:Lolly cake",
+      "name": "Lolly cake",
+      "ingredients": "keksi od slada, maslac, kondenzirano mlijeko, mekani bomboni, kokos",
+      "preparation": "Pomiješajte usitnjene kekse s otopljenim maslacem i kondenziranim mlijekom, umiješajte bombone, uvaljajte u kokos i držite u hladnjaku dok se ne stisne."
+    },
+    "859": {
+      "source": "PL:Kluski śląskie",
+      "name": "Šleske okruglice",
+      "ingredients": "krumpir, krumpirov škrob, sol",
+      "preparation": "Pomiješajte zgnječeni kuhani krumpir sa škrobom, oblikujte kuglice s udubljenjem i kuhajte dok ne budu gotove."
+    },
+    "860": {
+      "source": "PL:Zupa ogórkowa",
+      "name": "Juha od kiselih krastavaca",
+      "ingredients": "kiseli krastavci, krumpir, mrkva, temeljac, kiselo vrhnje",
+      "preparation": "Kuhajte kockice krumpira i mrkve u temeljcu, dodajte naribane kisele krastavce, kuhajte i završite kiselim vrhnjem."
+    },
+    "861": {
+      "source": "RO:Dovlecei pane",
+      "name": "Pohane tikvice",
+      "ingredients": "tikvice, brašno, jaje, krušne mrvice, ulje",
+      "preparation": "Obložite ploške tikvica brašnom, jajetom i mrvicama, pržite dok ne omekšaju i porumene."
+    },
+    "862": {
+      "source": "RO:Ciorbă de fasole",
+      "name": "Ciorbă de fasole",
+      "ingredients": "kuhani bijeli grah, luk, mrkva, celer, rajčica",
+      "preparation": "Kuhajte povrće s vodom dok ne omekša, dodajte kuhani grah i rajčice i dobro zagrijte."
+    },
+    "863": {
+      "source": "DE:Bratkartoffeln",
+      "name": "Prženi krumpir",
+      "ingredients": "kuhani krumpir, luk, ulje, sol",
+      "preparation": "Narežite ohlađeni krumpir i pržite s lukom dok ne postane hrskav i potpuno se zagrije."
+    },
+    "864": {
+      "source": "DE:Grießbrei",
+      "name": "Griz na mlijeku",
+      "ingredients": "mlijeko, griz, šećer, vanilija",
+      "preparation": "Umutite griz u vruće mlijeko i kuhajte dok se ne zgusne, dodajte šećer i vaniliju."
+    },
+    "865": {
+      "source": "AT:Topfenknödel",
+      "name": "Okruglice od svježeg sira",
+      "ingredients": "svježi sir, jaje, griz, maslac, krušne mrvice",
+      "preparation": "Pomiješajte sir s jajetom i grizom, ostavite na hladnom da odstoji, oblikujte okruglice i kuhajte dok se potpuno ne skuhaju. Uvaljajte u prepržene mrvice."
+    },
+    "866": {
+      "source": "CZ:Květákové placičky",
+      "name": "Popečci od cvjetače",
+      "ingredients": "cvjetača, jaje, brašno, krušne mrvice, ulje",
+      "preparation": "Skuhajte cvjetaču, zgnječite i pomiješajte s jajetom i brašnom, oblikujte popečke i pržite dok se ne ispeku."
+    },
+    "867": {
+      "source": "SK:Demikát",
+      "name": "Demikát",
+      "ingredients": "sir brinza, krumpir, luk, voda, mljevena paprika",
+      "preparation": "Skuhajte krumpir i luk dok ne omekšaju, lagano zgnječite, umiješajte sir i papriku i lagano zagrijte."
+    },
+    "868": {
+      "source": "HU:Káposztás tészta",
+      "name": "Tjestenina s kupusom",
+      "ingredients": "tjestenina, kupus, ulje, sol, crni papar",
+      "preparation": "Polako pirjajte nasjeckani kupus dok ne porumeni i omekša, pomiješajte s kuhanom tjesteninom i paprom."
+    },
+    "869": {
+      "source": "BG:Sirene po shopski",
+      "name": "Sirene po šopski",
+      "ingredients": "sir iz salamure, rajčice, jaje, maslac, mljevena paprika",
+      "preparation": "Pecite sir i rajčice u maloj posudi, dodajte jaje i nastavite peći dok se jaje potpuno ne stisne."
+    },
+    "870": {
+      "source": "RS:Popara",
+      "name": "Popara",
+      "ingredients": "stari kruh, voda, maslac, sir",
+      "preparation": "Kuhajte komade kruha u vodi dok ne omekšaju, umiješajte maslac i izmrvljeni sir."
+    },
+    "871": {
+      "source": "AZ:Badambura",
+      "name": "Badambura",
+      "ingredients": "brašno, maslac, mlijeko, bademi, šećer, kardamom",
+      "preparation": "Slažite tanko tijesto s maslacem, napunite porcije mljevenim bademima i šećerom, pecite dok se ne ispeku."
+    },
+    "872": {
+      "source": "UZ:Tuxum barak",
+      "name": "Tuxum barak",
+      "ingredients": "brašno, voda, jaja, mlijeko, ulje",
+      "preparation": "Napravite tanke džepove od tijesta, napunite umućenim jajima i mlijekom, zatvorite i kuhajte dok tijesto i nadjev ne budu potpuno kuhani."
+    },
+    "873": {
+      "source": "KZ:Irimshik",
+      "name": "Irimshik",
+      "ingredients": "pasterizirano mlijeko, fermentirano mlijeko",
+      "preparation": "Zagrijte mlijeko i dodajte fermentirano mlijeko da se izdvoji gruš; ocijedite kroz čistu tkaninu, brzo ohladite i spremite u hladnjak."
+    },
+    "874": {
+      "source": "KG:Kattama",
+      "name": "Kattama",
+      "ingredients": "brašno, voda, ulje, luk, sol",
+      "preparation": "Razvaljajte tanko tijesto s uljem i sitno nasjeckanim lukom, zavijte u spiralu, spljoštite i pržite dok se potpuno ne ispeče."
+    },
+    "875": {
+      "source": "TJ:Non",
+      "name": "Non",
+      "ingredients": "brašno, voda, kvasac, sol",
+      "preparation": "Umijesite tijesto s kvascem, ostavite da naraste, oblikujte okruglu pogaču, izbockajte sredinu i pecite na 220°C dok ne bude gotova."
+    },
+    "876": {
+      "source": "MN:Bantan",
+      "name": "Bantan",
+      "ingredients": "mljevena govedina, brašno, luk, voda, sol",
+      "preparation": "Kuhajte govedinu i luk u vodi dok govedina ne dosegne 71°C, utrljajte malo vode u brašno da nastanu mrvice i kuhajte dok se ne skuhaju."
+    },
+    "877": {
+      "source": "IR:Kashk-e bademjan",
+      "name": "Kashk-e bademjan",
+      "ingredients": "patlidžan, luk, češnjak, metvica, pasterizirani kashk",
+      "preparation": "Ispecite patlidžan, zgnječite s prženim lukom i češnjakom, dodajte kashk prema uputama na pakiranju i ukrasite metvicom."
+    },
+    "878": {
+      "source": "IR:Shole zard",
+      "name": "Shole zard",
+      "ingredients": "riža, šafran, šećer, ružina vodica, bademi",
+      "preparation": "Kuhajte rižu u mnogo vode dok dobro ne omekša, dodajte šafran i šećer, kuhajte dok se ne zgusne i završite ružinom vodicom."
+    },
+    "879": {
+      "source": "AF:Sabzi chalaw",
+      "name": "Sabzi chalaw",
+      "ingredients": "riža, špinat, luk, češnjak, kopar",
+      "preparation": "Skuhajte rižu odvojeno, propirjajte luk i češnjak, dodajte špinat i kopar i pirjajte dok ne omekšaju. Poslužite zajedno."
+    },
+    "880": {
+      "source": "PK:Sooji halwa",
+      "name": "Sooji halwa",
+      "ingredients": "griz, ghee, šećer, voda, kardamom",
+      "preparation": "Prepržite griz na pročišćenom maslacu, pažljivo dodajte vrući šećerni sirup i miješajte dok se potpuno ne skuha i zgusne."
+    },
+    "881": {
+      "source": "BD:Cholar dal",
+      "name": "Cholar dal",
+      "ingredients": "prepolovljeni slanutak, kokos, đumbir, kumin, kurkuma",
+      "preparation": "Kuhajte namočeni prepolovljeni slanutak dok ne omekša, dodajte preprženi kokos i začine popržene na ulju."
+    },
+    "882": {
+      "source": "NP:Gundruk soup",
+      "name": "Gundruk juha",
+      "ingredients": "komercijalno pripremljeni gundruk, rajčica, luk, češnjak, voda",
+      "preparation": "Upotrijebite komercijalno pripremljeno zelenilo, isperite prema uputama, kuhajte s pirjanim lukom, rajčicom i češnjakom dok ne omekša."
+    },
+    "883": {
+      "source": "LK:Wambatu moju",
+      "name": "Wambatu moju",
+      "ingredients": "patlidžan, luk, ocat, gorušica, šećer, ulje",
+      "preparation": "Pržite patlidžan dok ne omekša, kuhajte luk s octom i začinima, pomiješajte i spremite u hladnjak. Nije zimnica za čuvanje na sobnoj temperaturi."
+    },
+    "884": {
+      "source": "ID:Bubur sumsum",
+      "name": "Bubur sumsum",
+      "ingredients": "rižino brašno, kokosovo mlijeko, pandan, palmin šećer",
+      "preparation": "Umutite brašno u kokosovo mlijeko i kuhajte uz miješanje dok se ne zgusne i potpuno skuha. Poslužite sa sirupom od palmina šećera."
+    },
+    "885": {
+      "source": "PH:Pandesal",
+      "name": "Pandesal",
+      "ingredients": "brašno, kvasac, mlijeko, šećer, ulje, krušne mrvice",
+      "preparation": "Umijesite mekano tijesto s kvascem, ostavite da naraste, oblikujte peciva, uvaljajte u mrvice i pecite na 180°C dok se ne ispeku."
+    },
+    "886": {
+      "source": "MY:Kuih sago",
+      "name": "Kuih sago",
+      "ingredients": "sitne sago perle, šećer, voda, naribani kokos",
+      "preparation": "Kuhajte sago u vodi dok ne postane proziran i mekan, zasladite, ohladite u posudi i uvaljajte porcije u kokos."
+    },
+    "887": {
+      "source": "SG:Red bean soup",
+      "name": "Juha od crvenog graha",
+      "ingredients": "adzuki grah, voda, šećer, pandan",
+      "preparation": "Namočite adzuki grah, ocijedite i kuhajte u svježoj vodi dok potpuno ne omekša, dodajte šećer i pandan."
+    },
+    "888": {
+      "source": "KH:Num krok",
+      "name": "Num krok",
+      "ingredients": "rižino brašno, kokosovo mlijeko, mladi luk, ulje",
+      "preparation": "Pomiješajte smjesu i pecite male kolačiće u namašćenoj tavi s okruglim udubljenjima dok se sredine potpuno ne stisnu."
+    },
+    "889": {
+      "source": "LA:Khao nom kok",
+      "name": "Khao nom kok",
+      "ingredients": "rižino brašno, kokosovo mlijeko, šećer, mladi luk",
+      "preparation": "Umutite smjesu, ulijte u namašćenu tavu s udubljenjima, pospite mladim lukom i pecite dok se ne stisne."
+    },
+    "890": {
+      "source": "MM:Mont lone yay paw",
+      "name": "Mont lone yay paw",
+      "ingredients": "brašno od ljepljive riže, palmin šećer, kokos, voda",
+      "preparation": "Zamotajte male komade šećera u rižino tijesto, kuhajte dok se potpuno ne skuha i poslužite s kokosom."
+    },
+    "891": {
+      "source": "SA:Areeka",
+      "name": "Areeka",
+      "ingredients": "integralno pšenično brašno, voda, datulje, ghee, med",
+      "preparation": "Dobro ispecite pšeničnu pogaču, natrgajte i zgnječite s omekšalim datuljama, poslužite s pročišćenim maslacem i medom."
+    },
+    "892": {
+      "source": "AE:Khabeesa",
+      "name": "Khabeesa",
+      "ingredients": "griz, ghee, šećer, voda, kardamom, šafran",
+      "preparation": "Prepržite griz, pažljivo umiješajte začinjeni vrući sirup i kuhajte dok ne postane gust i gladak."
+    },
+    "893": {
+      "source": "OM:Omani date porridge",
+      "name": "Omanska kaša od datulja",
+      "ingredients": "datulje, integralno pšenično brašno, voda, ghee, kardamom",
+      "preparation": "Kuhajte datulje bez koštica dok ne omekšaju, umiješajte brašno i dobro skuhajte, dodajte pročišćeni maslac i kardamom."
+    },
+    "894": {
+      "source": "SY:Yalanji",
+      "name": "Yalanji",
+      "ingredients": "listovi vinove loze, riža, rajčica, peršin, limun, maslinovo ulje",
+      "preparation": "Labavo zamotajte rižu i bilje u pripremljene listove vinove loze, kuhajte poklopljeno s vodom i limunom dok riža ne omekša."
+    },
+    "895": {
+      "source": "PS:Rummaniyeh",
+      "name": "Rummaniyeh",
+      "ingredients": "leća, patlidžan, češnjak, melasa od nara, maslinovo ulje",
+      "preparation": "Kuhajte leću s kockicama patlidžana dok ne omekšaju, začinite prženim češnjakom i melasom od nara."
+    },
+    "896": {
+      "source": "IL:Malabi",
+      "name": "Malabi",
+      "ingredients": "mlijeko, kukuruzni škrob, šećer, ružina vodica, pistacije",
+      "preparation": "Umutite škrob u hladno mlijeko, zagrijavajte uz miješanje dok se ne zgusne, dodajte ružinu vodicu, ohladite i ukrasite pistacijama."
+    },
+    "897": {
+      "source": "LB:Mouhalabieh",
+      "name": "Mouhalabieh",
+      "ingredients": "mlijeko, rižino brašno, šećer, vodica cvijeta naranče",
+      "preparation": "Kuhajte mlijeko i rižino brašno uz miješanje dok se ne zgusne i brašno potpuno skuha, dodajte cvjetnu vodicu i ohladite."
+    },
+    "898": {
+      "source": "MA:Batbout",
+      "name": "Batbout",
+      "ingredients": "brašno, griz, kvasac, voda, sol",
+      "preparation": "Umijesite tijesto s kvascem, ostavite da naraste, razvaljajte i izrežite krugove, ostavite da ponovno narastu i pecite na vrućoj suhoj tavi dok ne budu gotovi."
+    },
+    "899": {
+      "source": "TN:Bsissa",
+      "name": "Bsissa",
+      "ingredients": "komercijalna mješavina brašna od prženih žitarica i mahunarki, maslinovo ulje, med",
+      "preparation": "Upotrijebite gotovo bsissa brašno spremno za jelo, pomiješajte s maslinovim uljem i medom u gustu pastu i poslužite svježe."
     }
   }
 };
