@@ -1,4 +1,4 @@
-/* Swedish translation in progress: 100/1000. Not enabled until complete. */
+/* Swedish translation in progress: 200/1000. Not enabled until complete. */
 window.SUNLIGHT_CUISINES_SV={
   "labels": [
     "Världens kök",
@@ -612,6 +612,606 @@ window.SUNLIGHT_CUISINES_SV={
       "name": "Gryta i romazava-stil",
       "ingredients": "nötkött, ätliga bladgrönsaker, tomat, ingefära",
       "preparation": "Sjud nötköttet med tomat och ingefära tills det är mört; tillsätt sköljda ätliga bladgrönsaker och tillaga färdigt."
+    },
+    "100": {
+      "source": "US:Cornbread",
+      "name": "Majsbröd",
+      "ingredients": "majsmjöl, vetemjöl, mjölk, ägg, bakpulver",
+      "preparation": "Blanda torra och våta ingredienser och grädda i 200°C tills mitten har stelnat."
+    },
+    "101": {
+      "source": "CA:Poutine",
+      "name": "Poutine",
+      "ingredients": "potatis, färska ostkorn, köttsås",
+      "preparation": "Ugnsbaka eller fritera potatisstavar, toppa med pastöriserade ostkorn och varm köttsås."
+    },
+    "102": {
+      "source": "CU:Moros y cristianos",
+      "name": "Moros y cristianos",
+      "ingredients": "ris, kokta svarta bönor, lök, spiskummin",
+      "preparation": "Fräs lök och spiskummin, tillsätt ris, kokta bönor och vatten, sjud tills riset är mjukt."
+    },
+    "103": {
+      "source": "JM:Rice and peas",
+      "name": "Ris med bönor",
+      "ingredients": "ris, kokta kidneybönor, kokosmjölk, timjan",
+      "preparation": "Sjud ris med kokta bönor, kokosmjölk och timjan tills riset är mjukt."
+    },
+    "104": {
+      "source": "DO:Mangú",
+      "name": "Mangú",
+      "ingredients": "gröna matbananer, lök, olja, vinäger",
+      "preparation": "Koka skalade matbananer, mosa med lite kokvatten, toppa med mjukstekt lök och vinäger."
+    },
+    "105": {
+      "source": "CR:Gallo pinto",
+      "name": "Gallo pinto",
+      "ingredients": "kokt ris, kokta bönor, lök, koriander",
+      "preparation": "Fräs lök, tillsätt nykokt eller säkert kylt ris och bönor, värm ordentligt och tillsätt koriander."
+    },
+    "106": {
+      "source": "CL:Porotos granados",
+      "name": "Porotos granados",
+      "ingredients": "kokta bönor, majs, pumpa, basilika",
+      "preparation": "Sjud pumpa och majs tills de är mjuka, tillsätt kokta bönor och basilika och värm igenom."
+    },
+    "107": {
+      "source": "EC:Llapingachos",
+      "name": "Llapingachos",
+      "ingredients": "potatis, ost, lök, achioteolja",
+      "preparation": "Mosa kokt potatis med tillagad lök, forma ostfyllda biffar och stek på häll tills de är varma rakt igenom."
+    },
+    "108": {
+      "source": "BO:Sopa de maní",
+      "name": "Sopa de maní",
+      "ingredients": "malda jordnötter, potatis, morot, nötkött, buljong",
+      "preparation": "Sjud nötkött och grönsaker i buljong, tillsätt jordnötter och tillaga alla ingredienser ordentligt."
+    },
+    "109": {
+      "source": "PY:Sopa paraguaya",
+      "name": "Sopa paraguaya",
+      "ingredients": "majsmjöl, ost, mjölk, ägg, lök",
+      "preparation": "Blanda mjukstekt lök med majsmjöl, ost, mjölk och ägg; grädda i 180°C tills smeten stelnat."
+    },
+    "110": {
+      "source": "AU:Damper",
+      "name": "Damper",
+      "ingredients": "mjöl, bakpulver, mjölk, smör",
+      "preparation": "Nyp ihop smör med mjöl och bakpulver, tillsätt mjölk, forma en limpa och grädda i 200°C tills den är genomgräddad."
+    },
+    "111": {
+      "source": "NZ:Kūmara mash",
+      "name": "Kūmara-mos",
+      "ingredients": "sötpotatis, smör, mjölk",
+      "preparation": "Skala och koka sötpotatisen mjuk, häll av vattnet och mosa med smör och varm mjölk."
+    },
+    "112": {
+      "source": "FJ:Rourou-style spinach",
+      "name": "Spenat i rourou-stil",
+      "ingredients": "spenat, kokosmjölk, lök, vitlök",
+      "preparation": "Skölj spenaten och sjud med mjukstekt lök, vitlök och kokosmjölk. Denna variant använder spenat i stället för taroblad."
+    },
+    "113": {
+      "source": "WS:Sapasui",
+      "name": "Sapasui",
+      "ingredients": "glasnudlar, kyckling, sojasås, lök, vitlök",
+      "preparation": "Tillaga kycklingen med lök och vitlök till 74°C i innertemperatur, tillsätt färdigberedda nudlar och sojasås, värm igenom."
+    },
+    "114": {
+      "source": "TO:Faikakai topai",
+      "name": "Faikakai topai",
+      "ingredients": "mjöl, vatten, kokosmjölk, socker",
+      "preparation": "Blanda mjöl och vatten till deg, koka små degklumpar tills de är genomkokta, servera med försiktigt kokad kokoskaramellsås."
+    },
+    "115": {
+      "source": "PG:Mumu-inspired baked vegetables",
+      "name": "Ugnsbakade grönsaker i mumu-stil",
+      "ingredients": "sötpotatis, pumpa, matbananer, kokosmjölk",
+      "preparation": "Lägg skalade grönsaker i en täckt ugnsform med kokosmjölk och baka tills de är mjuka. Detta är en ugnsanpassad variant."
+    },
+    "116": {
+      "source": "VU:Laplap-inspired baked yam",
+      "name": "Ugnsbakad jams i laplap-stil",
+      "ingredients": "ätlig jams, kokosmjölk, salt",
+      "preparation": "Riv skalad jams av livsmedelskvalitet, blanda med kokosmjölk, baka under lock tills den är helt tillagad. Förenklad ugnsvariant."
+    },
+    "117": {
+      "source": "SB:Fish with coconut milk",
+      "name": "Fisk med kokosmjölk",
+      "ingredients": "fisk, kokosmjölk, lök, lime",
+      "preparation": "Sjud fisk med kokosmjölk och lök tills innertemperaturen är 63°C, avsluta med lime."
+    },
+    "118": {
+      "source": "BN:Ambuyat",
+      "name": "Ambuyat",
+      "ingredients": "sagostärkelse av livsmedelskvalitet, vatten, dippsås",
+      "preparation": "Tillaga sagostärkelsen med vatten enligt förpackningen tills den gelatiniserats och är genomkokt; servera med dippsås."
+    },
+    "119": {
+      "source": "TL:Batar daan",
+      "name": "Batar daan",
+      "ingredients": "majs, pumpa, kokta mungbönor, lök",
+      "preparation": "Sjud majs och pumpa med lök tills de är mjuka, tillsätt kokta mungbönor och värm igenom."
+    },
+    "120": {
+      "source": "BT:Ema datshi",
+      "name": "Ema datshi",
+      "ingredients": "chilipeppar, pastöriserad ost, lök, smör",
+      "preparation": "Sjud skivad chili och lök i lite vatten, rör ner ost och smör tills de smält."
+    },
+    "121": {
+      "source": "MV:Mas huni",
+      "name": "Mas huni",
+      "ingredients": "tonfisk på burk, riven kokos, lök, lime",
+      "preparation": "Låt tonfisken rinna av, blanda med kokos, hackad lök och lime; servera nygjord med tunnbröd."
+    },
+    "122": {
+      "source": "AF:Borani banjan",
+      "name": "Borani banjan",
+      "ingredients": "aubergine, tomat, vitlök, yoghurt, olja",
+      "preparation": "Ugnsbaka eller stek auberginen mjuk, sjud med tomat, servera med pastöriserad vitlöksyoghurt."
+    },
+    "123": {
+      "source": "TM:Dogroma-inspired bread and lamb soup",
+      "name": "Bröd- och lammsoppa i dogroma-stil",
+      "ingredients": "lammkött, tunnbröd, lök, buljong",
+      "preparation": "Sjud lammköttet tills det är mört och säkert tillagat, riv isär köttet, blanda brödbitar och lök med varm buljong."
+    },
+    "124": {
+      "source": "KP:Pyongyang-style cold noodles",
+      "name": "Kalla nudlar i Pyongyang-stil",
+      "ingredients": "bovetenudlar, kokt nötkött, gurka, kyld buljong",
+      "preparation": "Koka nudlarna, skölj med kallt dricksvatten, tillsätt ordentligt kyld buljong och kokt nötkött, servera genast."
+    },
+    "125": {
+      "source": "BY:Draniki",
+      "name": "Draniki",
+      "ingredients": "potatis, lök, ägg, mjöl, olja",
+      "preparation": "Blanda riven potatis med lök, ägg och mjöl; stek tunna plättar tills de är genomstekta."
+    },
+    "126": {
+      "source": "RU:Buckwheat kasha",
+      "name": "Bovetegröt",
+      "ingredients": "bovetegryn, vatten, smör",
+      "preparation": "Skölj grynen, sjud i vatten enligt förpackningen tills de är mjuka, tillsätt smör om så önskas."
+    },
+    "127": {
+      "source": "AD:Trinxat",
+      "name": "Trinxat",
+      "ingredients": "potatis, vitkål, vitlök, bacon",
+      "preparation": "Koka potatis och kål, mosa tillsammans, stek med vitlök och genomstekt bacon tills blandningen är gyllene."
+    },
+    "128": {
+      "source": "MC:Barbagiuan",
+      "name": "Barbagiuan",
+      "ingredients": "pajdeg, mangold, ricotta, lök",
+      "preparation": "Tillaga hackad mangold och lök, blanda med ricotta, fyll små degfickor och fritera tills degen är genomstekt."
+    },
+    "129": {
+      "source": "SM:Piadina",
+      "name": "Piadina",
+      "ingredients": "mjöl, vatten, olivolja, salt",
+      "preparation": "Knåda en mjuk deg, låt vila, kavla till tunna rundlar och stek i het panna tills de är färdiga på båda sidor."
+    },
+    "130": {
+      "source": "LI:Käsknöpfle",
+      "name": "Käsknöpfle",
+      "ingredients": "mjöl, ägg, vatten, ost, lök",
+      "preparation": "Pressa tjock äggsmet genom ett spätzleverktyg i kokande vatten; koka färdigt, låt rinna av, blanda med ost och stekt lök."
+    },
+    "131": {
+      "source": "VA:Roman-style cacio e pepe",
+      "name": "Cacio e pepe i romersk stil",
+      "ingredients": "pasta, pecorinoost, svartpeppar",
+      "preparation": "Koka pastan, blanda av värmen med finriven ost, peppar och lite pastavatten. En romersk regional rätt, inte en särskild Vatikansk tradition."
+    },
+    "132": {
+      "source": "UY:Tortas fritas",
+      "name": "Tortas fritas",
+      "ingredients": "mjöl, vatten, salt, bakpulver, olja",
+      "preparation": "Knåda degen, forma tunna rundlar och fritera i olja tills de är gyllene och genomstekta."
+    },
+    "133": {
+      "source": "VE:Cachapas",
+      "name": "Cachapas",
+      "ingredients": "sockermajs, mjölk, majsmjöl, ost",
+      "preparation": "Mixa majs med mjölk och mjöl, stek tjocka pannkakor i panna tills de är färdiga, vik runt ost."
+    },
+    "134": {
+      "source": "GY:Cook-up rice",
+      "name": "Cook-up rice",
+      "ingredients": "ris, kokta svartögda bönor, kokosmjölk, lök, timjan",
+      "preparation": "Sjud ris med kokosmjölk, lök, timjan och kokta bönor tills riset är mjukt."
+    },
+    "135": {
+      "source": "SR:Nasi goreng",
+      "name": "Nasi goreng",
+      "ingredients": "kokt ris, sojasås, lök, vitlök, ägg",
+      "preparation": "Fräs lök och vitlök, tillaga ägget helt, tillsätt nykokt eller säkert kylt ris och sojasås, värm ordentligt."
+    },
+    "136": {
+      "source": "PA:Sancocho",
+      "name": "Sancocho",
+      "ingredients": "kyckling, ätlig jams, lök, culantro, buljong",
+      "preparation": "Sjud kyckling och skalad jams med lök och örter tills jamsen är mjuk och kycklingen når 74°C."
+    },
+    "137": {
+      "source": "NI:Güirilas",
+      "name": "Güirilas",
+      "ingredients": "färsk sockermajs, salt, ost",
+      "preparation": "Mal majsen till en tjock smet, forma plättar och stek i panna tills de är genomstekta; servera med ost."
+    },
+    "138": {
+      "source": "HN:Baleadas",
+      "name": "Baleadas",
+      "ingredients": "vetetortillas, kokta bönor, ost, gräddfil",
+      "preparation": "Värm tortillas och mosade kokta bönor, fyll med bönor, ost och pastöriserad gräddfil, vik ihop och servera."
+    },
+    "139": {
+      "source": "SV:Pupusas",
+      "name": "Pupusas",
+      "ingredients": "masa harina, vatten, ost, kokta bönor",
+      "preparation": "Blanda masamjölet med vatten, forma fyllda rundlar med ost eller kokta bönor, stek på häll tills degen är genomstekt."
+    },
+    "140": {
+      "source": "GT:Rellenitos de plátano",
+      "name": "Rellenitos de plátano",
+      "ingredients": "mogna matbananer, kokta svarta bönor, socker, olja",
+      "preparation": "Koka skalade matbananer, mosa, fyll med mosade kokta bönor, forma och fritera tills de är gyllene."
+    },
+    "141": {
+      "source": "BZ:Rice and beans",
+      "name": "Ris och bönor",
+      "ingredients": "ris, kokta kidneybönor, kokosmjölk, lök, timjan",
+      "preparation": "Sjud ris med kokta bönor, kokosmjölk och kryddor tills riset är mjukt."
+    },
+    "142": {
+      "source": "HT:Soup joumou",
+      "name": "Soup joumou",
+      "ingredients": "pumpa, nötkött, morot, vitkål, potatis, pasta",
+      "preparation": "Sjud nötköttet tills det är mört, tillsätt pumpapuré och grönsaker, koka pastan i soppan tills den är färdig."
+    },
+    "143": {
+      "source": "BS:Peas and rice",
+      "name": "Ris med duvärter",
+      "ingredients": "ris, kokta duvärter, tomat, lök, timjan",
+      "preparation": "Fräs lök och tomat, tillsätt ris, kokta ärter, timjan och vatten; sjud tills riset är mjukt."
+    },
+    "144": {
+      "source": "BB:Cou-cou",
+      "name": "Cou-cou",
+      "ingredients": "majsmjöl, okra, vatten, smör",
+      "preparation": "Sjud skivad okra, rör gradvis ner majsmjöl och koka tills gröten är slät och genomkokt."
+    },
+    "145": {
+      "source": "TT:Doubles-inspired chickpea flatbread",
+      "name": "Kikärtsfyllda tunnbröd i doubles-stil",
+      "ingredients": "mjöl, jäst, gurkmeja, kokta kikärter, currypulver",
+      "preparation": "Gör små jästa tunnbröd och fritera dem tills de är färdiga; sjud kikärter med curry och servera mellan bröden."
+    },
+    "146": {
+      "source": "GD:Oil down-inspired vegetable stew",
+      "name": "Grönsaksgryta i oil down-stil",
+      "ingredients": "brödfrukt, pumpa, kokosmjölk, gurkmeja, bladgrönsaker",
+      "preparation": "Sjud skalad ätlig brödfrukt och pumpa med kokosmjölk och gurkmeja, tillsätt sköljda bladgrönsaker och koka mjuka. Köttfri variant."
+    },
+    "147": {
+      "source": "LC:Green fig and saltfish",
+      "name": "Gröna matbananer med saltfisk",
+      "ingredients": "gröna matbananer, saltad torsk, lök, tomat",
+      "preparation": "Avsalta fisken i kylskåp enligt förpackningen, tillaga ordentligt och dela i bitar; servera med kokta skalade bananer och frästa grönsaker."
+    },
+    "148": {
+      "source": "VC:Roasted breadfruit and fish",
+      "name": "Ugnsbakad brödfrukt med fisk",
+      "ingredients": "ätlig brödfrukt, fisk, lime, olja",
+      "preparation": "Ugnsbaka beredd brödfrukt tills den är mjuk; tillaga fisken till 63°C i innertemperatur och servera med lime."
+    },
+    "149": {
+      "source": "AG:Fungee",
+      "name": "Fungee",
+      "ingredients": "majsmjöl, okra, vatten",
+      "preparation": "Koka skivad okra, rör gradvis ner majsmjöl och koka tills gröten är tjock och genomkokt."
+    },
+    "150": {
+      "source": "DM:Callaloo-style soup",
+      "name": "Soppa i callaloo-stil",
+      "ingredients": "spenat, kokosmjölk, lök, okra",
+      "preparation": "Sjud sköljd spenat, lök och okra med kokosmjölk tills allt är mjukt; mixa om så önskas. Spenatvariant."
+    },
+    "151": {
+      "source": "KN:Coconut dumplings",
+      "name": "Kokosdumplings",
+      "ingredients": "mjöl, riven kokos, vatten, salt",
+      "preparation": "Blanda ingredienserna till en fast deg, forma små dumplings och koka tills de är genomkokta."
+    },
+    "152": {
+      "source": "CM:Ndolé-inspired greens",
+      "name": "Bladgrönsaker i ndolé-stil",
+      "ingredients": "spenat, malda jordnötter, lök, kokta räkor",
+      "preparation": "Sjud sköljda bladgrönsaker med lök och malda jordnötter tills allt är färdigt, tillsätt kokta räkor och värm igenom. Spenatvariant."
+    },
+    "153": {
+      "source": "CI:Alloco",
+      "name": "Alloco",
+      "ingredients": "mogna matbananer, olja, salt",
+      "preparation": "Skala och skiva mogna matbananer, stek i olja tills de är gyllene och mjuka, låt rinna av och krydda."
+    },
+    "154": {
+      "source": "BJ:Amiwo",
+      "name": "Amiwo",
+      "ingredients": "majsmjöl, tomat, lök, olja, buljong",
+      "preparation": "Fräs tomat och lök i olja, tillsätt buljong och rör gradvis ner majsmjöl; koka ordentligt tills blandningen tjocknar."
+    },
+    "155": {
+      "source": "TG:Djenkoume",
+      "name": "Djenkoume",
+      "ingredients": "majsmjöl, tomat, lök, buljong, olja",
+      "preparation": "Sjud tomat och lök med buljong, vispa ner majsmjöl och koka tills blandningen är fast och genomkokt."
+    },
+    "156": {
+      "source": "BF:Riz gras",
+      "name": "Riz gras",
+      "ingredients": "ris, tomat, lök, paprika, kyckling",
+      "preparation": "Tillaga kycklingen med grönsaker till 74°C i innertemperatur, tillsätt ris och buljong och sjud tills riset är mjukt."
+    },
+    "157": {
+      "source": "ML:Tiguadege na",
+      "name": "Tiguadege na",
+      "ingredients": "nötkött, jordnötspasta, tomat, lök, morot",
+      "preparation": "Sjud nötkött med tomat och grönsaker, rör ner jordnötspasta och koka tills köttet är mört."
+    },
+    "158": {
+      "source": "NE:Dambou",
+      "name": "Dambou",
+      "ingredients": "hirscouscous, moringablad, lök, olja",
+      "preparation": "Tillaga hirscouscous enligt anvisningarna, tillaga ätliga moringablad och lök ordentligt, blanda och servera."
+    },
+    "159": {
+      "source": "TD:Daraba",
+      "name": "Daraba",
+      "ingredients": "okra, bladgrönsaker, sötpotatis, tomat, jordnötspasta",
+      "preparation": "Sjud de beredda grönsakerna tills de är mjuka, rör ner jordnötspasta och värm ordentligt."
+    },
+    "160": {
+      "source": "GN:Poulet yassa",
+      "name": "Poulet yassa",
+      "ingredients": "kyckling, lök, citron, senap, olja",
+      "preparation": "Marinera kycklingen i kylskåp med citron och senap, tillaga med lök till 74°C i innertemperatur."
+    },
+    "161": {
+      "source": "SL:Groundnut stew",
+      "name": "Jordnötsgryta",
+      "ingredients": "jordnötspasta, kyckling, tomat, lök, paprika",
+      "preparation": "Sjud kycklingen med grönsaker och jordnötspasta, se till att kycklingen når 74°C i innertemperatur."
+    },
+    "162": {
+      "source": "LR:Palava sauce-inspired greens",
+      "name": "Bladgrönsaker i palava-stil",
+      "ingredients": "spenat, lök, tomat, palmolja, tillagad fisk",
+      "preparation": "Sjud lök, tomat och sköljd spenat tills allt är mjukt, tillsätt tillagad fisk och värm igenom. Förenklad variant."
+    },
+    "163": {
+      "source": "GM:Domoda",
+      "name": "Domoda",
+      "ingredients": "jordnötspasta, pumpa, tomat, lök, kyckling",
+      "preparation": "Sjud pumpa, tomat, lök och kyckling med jordnötspasta tills grönsakerna är mjuka och kycklingen når 74°C."
+    },
+    "164": {
+      "source": "GW:Caldo de mancarra",
+      "name": "Caldo de mancarra",
+      "ingredients": "pasta av malda jordnötter, kyckling, lök, tomat, ris",
+      "preparation": "Sjud kyckling med lök, tomat och jordnötspasta till 74°C i innertemperatur; servera över kokt ris."
+    },
+    "165": {
+      "source": "CV:Cachupa",
+      "name": "Cachupa",
+      "ingredients": "hominymajs, kokta bönor, sötpotatis, lök, fisk",
+      "preparation": "Koka beredd hominymajs mjuk, tillsätt bönor och grönsaker, tillaga sedan fisken till 63°C i innertemperatur."
+    },
+    "166": {
+      "source": "MR:Fish and rice",
+      "name": "Fisk med ris",
+      "ingredients": "fisk, ris, tomat, morot, lök",
+      "preparation": "Sjud ris och grönsaker i buljong tills de är mjuka; tillaga fisken separat till 63°C och servera tillsammans."
+    },
+    "167": {
+      "source": "RW:Isombe-inspired greens",
+      "name": "Bladgrönsaker i isombe-stil",
+      "ingredients": "spenat, jordnötspasta, lök, vitlök",
+      "preparation": "Tillaga sköljd spenat med lök och vitlök, tillsätt jordnötspasta och sjud. Denna variant använder inte kassavablad."
+    },
+    "168": {
+      "source": "BI:Ibiharage",
+      "name": "Ibiharage",
+      "ingredients": "kokta röda bönor, lök, vitlök, tomat, olja",
+      "preparation": "Fräs lök och vitlök, tillsätt tomat och helt genomkokta bönor, sjud tills smakerna förenas."
+    },
+    "169": {
+      "source": "MW:Nsima",
+      "name": "Nsima",
+      "ingredients": "majsgryn, vatten",
+      "preparation": "Vispa gradvis ner majsgryn i hett vatten och koka under omrörning tills gröten är tjock och genomkokt."
+    },
+    "170": {
+      "source": "AO:Funje",
+      "name": "Funje",
+      "ingredients": "kommersiellt framställt ätligt kassavamjöl, vatten",
+      "preparation": "Använd kommersiellt bearbetat ätligt kassavamjöl; koka i vatten enligt förpackningen tills gröten tjocknar."
+    },
+    "171": {
+      "source": "MZ:Matapa-inspired spinach",
+      "name": "Spenat i matapa-stil",
+      "ingredients": "spenat, kokosmjölk, jordnötter, vitlök",
+      "preparation": "Sjud sköljd spenat med kokosmjölk, malda jordnötter och vitlök tills allt är färdigt. Variant där kassavablad ersatts."
+    },
+    "172": {
+      "source": "NA:Mahangu porridge",
+      "name": "Mahangu-gröt",
+      "ingredients": "pärlhirsmjöl, vatten",
+      "preparation": "Rör ner mjölet i hett vatten och tillaga enligt förpackningens anvisningar."
+    },
+    "173": {
+      "source": "BW:Seswaa",
+      "name": "Seswaa",
+      "ingredients": "nötkött, vatten, salt",
+      "preparation": "Sjud nötköttet tills det är färdigt och mycket mört, ta bort benen och riv isär köttet."
+    },
+    "174": {
+      "source": "LS:Papa and moroho",
+      "name": "Papa och moroho",
+      "ingredients": "majsgryn, bladgrönsaker, lök",
+      "preparation": "Tillaga majsgryn enligt förpackningen; fräs sköljda bladgrönsaker med lök tills de är mjuka."
+    },
+    "175": {
+      "source": "SZ:Sishwala",
+      "name": "Sishwala",
+      "ingredients": "majsgryn, vatten, kokta bönor",
+      "preparation": "Koka majsgröten tills den är tjock och genomkokt; servera med varma kokta bönor."
+    },
+    "176": {
+      "source": "CD:Pondu-inspired spinach",
+      "name": "Spenat i pondu-stil",
+      "ingredients": "spenat, lök, aubergine, palmolja",
+      "preparation": "Sjud sköljd spenat, lök och aubergine i olja tills allt är mjukt. Variant där kassavablad ersatts."
+    },
+    "177": {
+      "source": "CG:Saka-saka-inspired stew",
+      "name": "Gryta i saka-saka-stil",
+      "ingredients": "spenat, lök, tomat, jordnötspasta",
+      "preparation": "Tillaga lök och tomat, tillsätt sköljd spenat och jordnötspasta, sjud tills allt är mjukt. Spenatvariant."
+    },
+    "178": {
+      "source": "GA:Poulet nyembwe",
+      "name": "Poulet nyembwe",
+      "ingredients": "kyckling, färdig palmnötssås, lök, vitlök",
+      "preparation": "Sjud kycklingen med lök, vitlök och sås tills kycklingen når 74°C i innertemperatur."
+    },
+    "179": {
+      "source": "GQ:Fish in peanut sauce",
+      "name": "Fisk i jordnötssås",
+      "ingredients": "fisk, jordnötspasta, tomat, lök",
+      "preparation": "Sjud lök och tomat med jordnötspasta, tillsätt fisk och tillaga till 63°C i innertemperatur."
+    },
+    "180": {
+      "source": "CF:Kanda",
+      "name": "Kanda",
+      "ingredients": "nötfärs, pumpafrön, lök, tomat",
+      "preparation": "Blanda nötfärs med malda frön och lök, forma bollar och sjud i tomatsås till 71°C i innertemperatur."
+    },
+    "181": {
+      "source": "ST:Calulu-inspired fish stew",
+      "name": "Fiskgryta i calulu-stil",
+      "ingredients": "fisk, okra, tomat, lök, spenat",
+      "preparation": "Sjud sköljda grönsaker tills de är mjuka, tillsätt fisk och tillaga till 63°C i innertemperatur. Förenklad variant."
+    },
+    "182": {
+      "source": "SS:Kisra-inspired flatbread",
+      "name": "Tunnbröd i kisra-stil",
+      "ingredients": "sorghummjöl, vatten, bakpulver",
+      "preparation": "Blanda till en smet, bred ut tunt på en het häll och tillaga ordentligt. Ojäst variant."
+    },
+    "183": {
+      "source": "ER:Shiro",
+      "name": "Shiro",
+      "ingredients": "kikärtsmjöl, lök, tomat, berbere",
+      "preparation": "Fräs lök, tomat och kryddor; vispa ner kikärtsmjöl och vatten och koka ordentligt."
+    },
+    "184": {
+      "source": "DJ:Skoudehkaris",
+      "name": "Skoudehkaris",
+      "ingredients": "ris, lammkött, lök, tomat, kardemumma",
+      "preparation": "Sjud lammköttet med grönsaker och kryddor tills det är mört, tillsätt ris och buljong och koka färdigt."
+    },
+    "185": {
+      "source": "SO:Bariis iskukaris",
+      "name": "Bariis iskukaris",
+      "ingredients": "ris, lök, tomat, spiskummin, kardemumma",
+      "preparation": "Fräs lök och kryddor, tillsätt tomat, ris och buljong, sjud tills riset är mjukt."
+    },
+    "186": {
+      "source": "KM:Coconut fish curry",
+      "name": "Fiskcurry med kokos",
+      "ingredients": "fisk, kokosmjölk, lök, gurkmeja, lime",
+      "preparation": "Sjud lök och kryddor i kokosmjölk, tillsätt fisk och tillaga till 63°C; avsluta med lime."
+    },
+    "187": {
+      "source": "MU:Rougaille",
+      "name": "Rougaille",
+      "ingredients": "tomater, lök, vitlök, ingefära, timjan",
+      "preparation": "Fräs lök, vitlök och ingefära, tillsätt tomater och timjan, sjud till en tjock sås."
+    },
+    "188": {
+      "source": "SC:Creole fish curry",
+      "name": "Kreolsk fiskcurry",
+      "ingredients": "fisk, kokosmjölk, currykryddor, lök",
+      "preparation": "Tillaga lök och kryddor med kokosmjölk, tillsätt fisk och sjud till 63°C i innertemperatur."
+    },
+    "189": {
+      "source": "KI:Fish with coconut and rice",
+      "name": "Fisk med kokos och ris",
+      "ingredients": "fisk, kokosmjölk, ris, lime",
+      "preparation": "Koka riset, sjud fisken i kokosmjölk till 63°C i innertemperatur, avsluta med lime."
+    },
+    "190": {
+      "source": "TV:Coconut breadfruit",
+      "name": "Brödfrukt med kokos",
+      "ingredients": "ätlig brödfrukt, kokosmjölk, vatten",
+      "preparation": "Skala och kärna ur brödfrukten, koka den mjuk och sjud med kokosmjölk."
+    },
+    "191": {
+      "source": "NR:Grilled fish with coconut",
+      "name": "Grillad fisk med kokos",
+      "ingredients": "fisk, kokos, lime, olja",
+      "preparation": "Grilla fisken till 63°C i innertemperatur och servera med riven kokos och lime."
+    },
+    "192": {
+      "source": "PW:Taro with coconut milk",
+      "name": "Taro med kokosmjölk",
+      "ingredients": "kommersiellt såld ätlig taro, kokosmjölk, vatten",
+      "preparation": "Skala ätlig taro, koka ordentligt tills den är helt mjuk, häll bort kokvattnet och sjud med kokosmjölk. Ät aldrig rå taro."
+    },
+    "193": {
+      "source": "FM:Breadfruit and coconut mash",
+      "name": "Brödfruktsmos med kokos",
+      "ingredients": "ätlig brödfrukt, kokosmjölk, salt",
+      "preparation": "Skala och kärna ur brödfrukten, koka mjuk, mosa med varm kokosmjölk."
+    },
+    "194": {
+      "source": "MH:Fish and breadfruit",
+      "name": "Fisk och brödfrukt",
+      "ingredients": "fisk, ätlig brödfrukt, kokosmjölk",
+      "preparation": "Koka skalad och urkärnad brödfrukt mjuk; sjud fisken i kokosmjölk till 63°C i innertemperatur."
+    },
+    "195": {
+      "source": "UA:Varenyky with cherries",
+      "name": "Varenyky med körsbär",
+      "ingredients": "mjöl, vatten, urkärnade körsbär, socker",
+      "preparation": "Knåda mjöl och vatten till en deg, fyll rundlar med körsbär och socker, förslut och koka tills degen är genomkokt."
+    },
+    "196": {
+      "source": "UA:Holubtsi",
+      "name": "Holubtsi",
+      "ingredients": "vitkål, fläsk- eller nötfärs, ris, tomat, lök",
+      "preparation": "Mjukgör kålbladen, fyll med kokt ris och färs, rulla och sjud i tomatsås tills fyllningen når 71°C."
+    },
+    "197": {
+      "source": "UA:Syrnyky",
+      "name": "Syrnyky",
+      "ingredients": "färskost av kvargtyp, ägg, mjöl, socker, olja",
+      "preparation": "Blanda ost, ägg, socker och mjöl, forma små biffar och stek på medelvärme tills de är genomstekta."
+    },
+    "198": {
+      "source": "UA:Banosh",
+      "name": "Banosh",
+      "ingredients": "majsgryn, gräddfil, vatten, brynzaost",
+      "preparation": "Värm gräddfil utspädd med vatten, rör ner majsgryn och koka försiktigt tills de är mjuka; toppa med ost."
+    },
+    "199": {
+      "source": "MD:Plăcinte with cheese",
+      "name": "Plăcinte med ost",
+      "ingredients": "mjöl, vatten, olja, färskost av kvargtyp, dill",
+      "preparation": "Knåda en mjuk deg, låt vila, kavla tunt, fyll med ost och dill, vik ihop och stek i panna tills degen är genomstekt."
     }
   }
 };
