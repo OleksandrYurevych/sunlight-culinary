@@ -1,5 +1,5 @@
 /* Light of the Sun — shared mobile UI baseline. Keep project-specific art, colors and game controls. */
-@media (max-width: 760px) {
+@media screen and (max-width: 1024px) {
   html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
   :where(body, main, header, footer, section, article, nav, form, fieldset) { min-inline-size: 0; max-inline-size: 100%; }
   :where(button, input, select, textarea, a[role="button"], a.btn, a.button, a.link, summary) {
@@ -54,4 +54,71 @@
 @media (max-width: 380px) {
   :where(.actions,.toolbar,.button-row,.btn-row,.form-actions,.report-actions,.export-actions,.header-actions,.account-controls,.account-bar,.topnav,.topbar,.quicknav,.support-links,.audio-actions,.center-tabs,.chat-identity) { gap: 6px; }
   :where(.actions,.toolbar,.button-row,.btn-row,.form-actions,.report-actions,.export-actions,.header-actions,.account-controls,.account-bar,.topnav,.topbar,.quicknav,.support-links,.audio-actions,.center-tabs) > :where(button,a[role="button"],a.btn,a.button,a.link) { padding-inline: 9px; }
+}
+
+/* Responsive layout audit: December 30. Geometry only, no application behavior. */
+@media screen {
+  main, main>header, main>header>* {box-sizing:border-box;min-inline-size:0;max-inline-size:100%}
+  main :is(.grid,.fields,.stats,.macros,.targets,.day-grid,.recipe-list,.articles,.generate-actions,.controls,.filters,.panel,.card,.stat,.food-guide-group,.favorite-list)>* {min-inline-size:0;max-inline-size:100%}
+  main :is(h1,h2,h3,h4,p,li,summary,label,.card,.stat,.macro,.food-guide-row,.favorite-list,.preserve-recipe,.honey-article) {overflow-wrap:anywhere}
+  main :is(img,video,iframe){max-inline-size:100%}
+  main :is(.fields,.controls,.filters,dialog) :is(input:not([type=radio]):not([type=checkbox]),select,textarea){box-sizing:border-box;min-inline-size:0;max-inline-size:100%}
+  main :is(.actions,.controls,.filters,.tabs,.mode-switch,.menu-actions,.quick-share-actions,.honey-actions,.food-guide-tools,.culinary-community-links) {min-inline-size:0;max-inline-size:100%;flex-wrap:wrap}
+  main :is(.actions,.controls,.filters,.tabs,.mode-switch,.menu-actions,.quick-share-actions,.honey-actions,.food-guide-tools,.culinary-community-links)>* {max-inline-size:100%;min-inline-size:0}
+  main .layout {grid-template-columns:repeat(2,minmax(0,1fr))}
+  main .macros {grid-template-columns:repeat(3,minmax(0,1fr))}
+  main .event span {min-inline-size:0;overflow-wrap:anywhere}
+  main .recipe-step {grid-template-columns:48px minmax(0,1fr)}
+  main .recipe-step>* {min-inline-size:0}
+  main .food-guide-row {flex-wrap:wrap}
+  main .food-guide-row strong {white-space:normal;overflow-wrap:anywhere}
+  main .sunlight-share-brand {flex-wrap:wrap;min-inline-size:0}
+  main .sunlight-share-brand>div {flex:1 1 170px}
+  main .sunlight-share-brand canvas {flex:0 0 auto;max-inline-size:100%}
+  main .daily-dish-body {min-inline-size:0}
+  #dailyDishExports {max-inline-size:100%;flex-wrap:wrap}
+  #dailyDishExports button {max-inline-size:100%;white-space:normal;overflow-wrap:anywhere}
+  #mealPlannerHome,#mealPlannerFrame {max-inline-size:100%;min-inline-size:0;box-sizing:border-box}
+  :is(dialog,#info-dialog)[open] {box-sizing:border-box;max-inline-size:calc(100vw - 20px);max-block-size:calc(100dvh - 20px);overflow:auto;overscroll-behavior:contain;overflow-wrap:anywhere}
+  :is(dialog,#info-dialog) :is(button,select,textarea,input:not([type=radio]):not([type=checkbox])) {box-sizing:border-box;max-inline-size:100%;min-inline-size:0;overflow-wrap:anywhere}
+}
+@media screen and (max-width:1024px){
+  main>header {gap:8px;flex-wrap:wrap}
+  main>header :is(button,select,a,summary) {max-inline-size:100%;overflow-wrap:anywhere}
+  main .filters input,main .controls input[type=search] {flex:1 1 12rem;min-inline-size:0}
+  main .filters select,main .controls select {flex:1 1 10rem;min-inline-size:0}
+  main .generate-actions,html[data-meal-embed="1"] main .generate-actions {grid-template-columns:repeat(2,minmax(0,1fr))}
+  main .generate-actions #generate,html[data-meal-embed="1"] main .generate-actions #generate {grid-column:1/-1;min-block-size:52px}
+  main .generate-actions>button {min-block-size:68px}
+  main :is(.mode-switch,.tabs,.menu-actions,.quick-share-actions,.honey-actions,.food-guide-tools)>button{flex:1 1 8rem;min-block-size:44px}
+  main :is(.fields,.controls,.filters) :is(select,input:not([type=radio]):not([type=checkbox]),textarea){font-size:16px}
+}
+@media screen and (max-width:820px){
+  main .layout {grid-template-columns:minmax(0,1fr)}
+}
+@media screen and (max-width:520px){
+  main .sunlight-share-brand {justify-content:center}
+  main .sunlight-share-brand>div {flex:1 1 100%}
+  main .sunlight-share-brand canvas {inline-size:90px;block-size:90px}
+  main .targets {grid-template-columns:repeat(auto-fit,minmax(min(100%,145px),1fr))}
+  main .macro strong {font-size:clamp(16px,4.4vw,19px)}
+  main .macro .info-heading {min-block-size:0}
+  main #normal-settings {min-inline-size:0}
+  main #dailyDish .daily-dish-body {flex-wrap:wrap}
+  main #dailyDish .daily-dish-info {flex:1 1 170px}
+  main #dailyDish #dailyDishArt {max-inline-size:100%;flex:0 0 clamp(76px,23vw,112px)}
+  main #dailyDishExports button {flex:1 1 8rem}
+  main .recipe-step {grid-template-columns:42px minmax(0,1fr)}
+  main .filters>* {flex-basis:100%}
+}
+@media screen and (max-width:380px){
+  main .macros {grid-template-columns:minmax(0,1fr)}
+  main .macro .info-heading {min-block-size:0}
+  main .fields,html[data-meal-embed="1"] main .fields {grid-template-columns:minmax(0,1fr)}
+  main .goal {grid-template-columns:repeat(2,minmax(0,1fr))}
+  main #dailyDish .daily-dish-info {flex-basis:100%}
+}
+@media screen and (orientation:landscape) and (max-height:540px){
+  main>header {position:static!important}
+  dialog[open] {max-block-size:calc(100dvh - 16px)}
 }
