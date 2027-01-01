@@ -2,14 +2,14 @@
 window.SUNLIGHT_CUISINES_SV={
   "labels": [
     "Världens kök",
-    "← Tillbaka",
+    "Tillbaka till kulinarik",
     "Sök efter rätter, ingredienser och länder",
     "Alla länder",
     "Ingredienser",
     "Tillagning",
-    "Rätter",
+    "Recept",
     "Länder",
-    "Traditionella och populära recept från hela världen.",
+    "Grundläggande receptbeskrivningar; mängder och tillagningstider kan variera. Kontrollera allergener, skölj råvaror, kyl matrester snabbt och följ anvisningar för säker matlagning.",
     "Inga rätter hittades."
   ],
   "entries": {
