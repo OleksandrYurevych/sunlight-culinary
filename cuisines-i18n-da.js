@@ -1,4 +1,4 @@
-/* Danish translation in progress: 100/1000. Not enabled until complete. */
+/* Danish translation in progress: 200/1000. Not enabled until complete. */
 window.SUNLIGHT_CUISINES_DA={
   "labels": [
     "Verdens køkkener",
@@ -612,6 +612,606 @@ window.SUNLIGHT_CUISINES_DA={
       "name": "Gryde i romazavastil",
       "ingredients": "oksekød, spiselige bladgrøntsager, tomat, ingefær",
       "preparation": "Lad oksekød simre med tomat og ingefær til det er mørt; tilsæt skyllede spiselige bladgrøntsager og tilbered færdigt."
+    },
+    "100": {
+      "source": "US:Cornbread",
+      "name": "Majsbrød",
+      "ingredients": "majsgryn, mel, mælk, æg, bagepulver",
+      "preparation": "Bland tørre og våde ingredienser og bag ved 200°C til midten er fast."
+    },
+    "101": {
+      "source": "CA:Poutine",
+      "name": "Poutine",
+      "ingredients": "kartofler, ostekorn, skysauce",
+      "preparation": "Bag eller fritér kartoffelstrimler, top med pastøriserede ostekorn og varm skysauce."
+    },
+    "102": {
+      "source": "CU:Moros y cristianos",
+      "name": "Moros y cristianos",
+      "ingredients": "ris, kogte sorte bønner, løg, spidskommen",
+      "preparation": "Svits løg og spidskommen, tilsæt ris, kogte bønner og vand, lad simre til risene er møre."
+    },
+    "103": {
+      "source": "JM:Rice and peas",
+      "name": "Ris med bønner",
+      "ingredients": "ris, kogte kidneybønner, kokosmælk, timian",
+      "preparation": "Lad ris simre med kogte bønner, kokosmælk og timian til risene er møre."
+    },
+    "104": {
+      "source": "DO:Mangú",
+      "name": "Mangú",
+      "ingredients": "grønne madbananer, løg, olie, eddike",
+      "preparation": "Kog skrællede madbananer, mos med lidt kogevand, top med blødgjorte løg og eddike."
+    },
+    "105": {
+      "source": "CR:Gallo pinto",
+      "name": "Gallo pinto",
+      "ingredients": "kogte ris, kogte bønner, løg, koriander",
+      "preparation": "Svits løg, tilsæt nykogte eller forsvarligt nedkølede ris og bønner, varm grundigt igennem og tilsæt koriander."
+    },
+    "106": {
+      "source": "CL:Porotos granados",
+      "name": "Porotos granados",
+      "ingredients": "kogte bønner, majs, græskar, basilikum",
+      "preparation": "Lad græskar og majs simre til de er møre, tilsæt kogte bønner og basilikum og varm igennem."
+    },
+    "107": {
+      "source": "EC:Llapingachos",
+      "name": "Llapingachos",
+      "ingredients": "kartofler, ost, løg, annatto-olie",
+      "preparation": "Mos kogte kartofler med tilberedt løg, form ostefyldte bøffer og steg på pande til gennemvarme."
+    },
+    "108": {
+      "source": "BO:Sopa de maní",
+      "name": "Sopa de maní",
+      "ingredients": "malede jordnødder, kartofler, gulerod, oksekød, bouillon",
+      "preparation": "Lad oksekød og grøntsager simre i bouillon, tilsæt jordnødder og tilbered alle ingredienser grundigt."
+    },
+    "109": {
+      "source": "PY:Sopa paraguaya",
+      "name": "Sopa paraguaya",
+      "ingredients": "majsgryn, ost, mælk, æg, løg",
+      "preparation": "Bland blødgjort løg med majsgryn, ost, mælk og æg; bag ved 180°C til stivnet."
+    },
+    "110": {
+      "source": "AU:Damper",
+      "name": "Damper",
+      "ingredients": "mel, bagepulver, mælk, smør",
+      "preparation": "Smuldr smør i mel og bagepulver, tilsæt mælk, form et brød og bag ved 200°C til gennemgræddet."
+    },
+    "111": {
+      "source": "NZ:Kūmara mash",
+      "name": "Kūmara-mos",
+      "ingredients": "søde kartofler, smør, mælk",
+      "preparation": "Skræl og kog søde kartofler møre, hæld vandet fra og mos med smør og varm mælk."
+    },
+    "112": {
+      "source": "FJ:Rourou-style spinach",
+      "name": "Spinat i rouroustil",
+      "ingredients": "spinat, kokosmælk, løg, hvidløg",
+      "preparation": "Skyl spinat og lad simre med blødgjort løg, hvidløg og kokosmælk. Varianten bruger spinat i stedet for taroblade."
+    },
+    "113": {
+      "source": "WS:Sapasui",
+      "name": "Sapasui",
+      "ingredients": "glasnudler, kylling, sojasauce, løg, hvidløg",
+      "preparation": "Tilbered kylling med løg og hvidløg til 74°C i midten, tilsæt tilberedte nudler og sojasauce, varm igennem."
+    },
+    "114": {
+      "source": "TO:Faikakai topai",
+      "name": "Faikakai topai",
+      "ingredients": "mel, vand, kokosmælk, sukker",
+      "preparation": "Bland mel og vand til bolledej, kog små boller til gennemkogte, servér med forsigtigt kogt kokoskaramelsauce."
+    },
+    "115": {
+      "source": "PG:Mumu-inspired baked vegetables",
+      "name": "Ovnbagte grøntsager inspireret af mumu",
+      "ingredients": "søde kartofler, græskar, madbananer, kokosmælk",
+      "preparation": "Læg skrællede grøntsager i en tildækket ildfast form med kokosmælk og bag til de er møre. Dette er en ovnvariant."
+    },
+    "116": {
+      "source": "VU:Laplap-inspired baked yam",
+      "name": "Ovnbagt yams inspireret af laplap",
+      "ingredients": "spiselig yams, kokosmælk, salt",
+      "preparation": "Riv skrællet yams beregnet til madlavning, bland med kokosmælk, bag tildækket til helt gennemtilberedt. Dette er en forenklet ovnvariant."
+    },
+    "117": {
+      "source": "SB:Fish with coconut milk",
+      "name": "Fisk med kokosmælk",
+      "ingredients": "fisk, kokosmælk, løg, lime",
+      "preparation": "Lad fisk simre med kokosmælk og løg til den når 63°C i midten, afslut med lime."
+    },
+    "118": {
+      "source": "BN:Ambuyat",
+      "name": "Ambuyat",
+      "ingredients": "sagostivelse af fødevarekvalitet, vand, dipsauce",
+      "preparation": "Tilbered sagostivelse med vand efter pakkens anvisning til den er geléagtig og gennemkogt; servér med dipsauce."
+    },
+    "119": {
+      "source": "TL:Batar daan",
+      "name": "Batar daan",
+      "ingredients": "majs, græskar, kogte mungbønner, løg",
+      "preparation": "Lad majs og græskar simre med løg til møre, tilsæt kogte mungbønner og varm igennem."
+    },
+    "120": {
+      "source": "BT:Ema datshi",
+      "name": "Ema datshi",
+      "ingredients": "chili, pastøriseret ost, løg, smør",
+      "preparation": "Lad skåret chili og løg simre med lidt vand, rør ost og smør i til smeltet."
+    },
+    "121": {
+      "source": "MV:Mas huni",
+      "name": "Mas huni",
+      "ingredients": "tun på dåse, revet kokos, løg, lime",
+      "preparation": "Dræn tunen, bland med kokos, hakket løg og lime; servér frisk med fladbrød."
+    },
+    "122": {
+      "source": "AF:Borani banjan",
+      "name": "Borani banjan",
+      "ingredients": "aubergine, tomat, hvidløg, yoghurt, olie",
+      "preparation": "Bag eller steg aubergine mør, lad simre med tomat, servér med pastøriseret hvidløgsyoghurt."
+    },
+    "123": {
+      "source": "TM:Dogroma-inspired bread and lamb soup",
+      "name": "Brød- og lammesuppe inspireret af dogroma",
+      "ingredients": "lammekød, fladbrød, løg, bouillon",
+      "preparation": "Lad lam simre til mørt og sikkert gennemtilberedt, trevl kødet, bland revet brød og løg med varm bouillon."
+    },
+    "124": {
+      "source": "KP:Pyongyang-style cold noodles",
+      "name": "Kolde nudler i Pyongyangstil",
+      "ingredients": "boghvedenudler, tilberedt oksekød, agurk, afkølet bouillon",
+      "preparation": "Kog nudler, skyl med koldt drikkevand, tilsæt korrekt afkølet bouillon og tilberedt oksekød, servér straks."
+    },
+    "125": {
+      "source": "BY:Draniki",
+      "name": "Draniki",
+      "ingredients": "kartofler, løg, æg, mel, olie",
+      "preparation": "Bland revne kartofler med løg, æg og mel; steg tynde pandekager til gennemstegte."
+    },
+    "126": {
+      "source": "RU:Buckwheat kasha",
+      "name": "Boghvedegrød",
+      "ingredients": "boghvedegryn, vand, smør",
+      "preparation": "Skyl grynene, lad simre i vand efter pakkens anvisning til møre, tilsæt eventuelt smør."
+    },
+    "127": {
+      "source": "AD:Trinxat",
+      "name": "Trinxat",
+      "ingredients": "kartofler, kål, hvidløg, bacon",
+      "preparation": "Kog kartofler og kål, mos sammen, steg med hvidløg og helt gennemtilberedt bacon til gyldent."
+    },
+    "128": {
+      "source": "MC:Barbagiuan",
+      "name": "Barbagiuan",
+      "ingredients": "tærtedej, bladbede, ricotta, løg",
+      "preparation": "Tilbered hakket bladbede og løg, bland med ricotta, fyld små dejlommer og fritér til dejen er gennemtilberedt."
+    },
+    "129": {
+      "source": "SM:Piadina",
+      "name": "Piadina",
+      "ingredients": "mel, vand, olivenolie, salt",
+      "preparation": "Ælt en blød dej, lad hvile, rul til tynde cirkler og steg på en varm pande til færdige på begge sider."
+    },
+    "130": {
+      "source": "LI:Käsknöpfle",
+      "name": "Käsknöpfle",
+      "ingredients": "mel, æg, vand, ost, løg",
+      "preparation": "Pres tyk æggedej gennem et spätzleredskab ned i kogende vand; kog helt igennem, hæld vandet fra og vend med ost og stegte løg."
+    },
+    "131": {
+      "source": "VA:Roman-style cacio e pepe",
+      "name": "Cacio e pepe i romersk stil",
+      "ingredients": "pasta, pecorinoost, sort peber",
+      "preparation": "Kog pasta, vend uden for varmen med fintrevet ost, peber og lidt pastavand. En regional romersk ret, ikke en særskilt tradition fra Vatikanet."
+    },
+    "132": {
+      "source": "UY:Tortas fritas",
+      "name": "Tortas fritas",
+      "ingredients": "mel, vand, salt, bagepulver, olie",
+      "preparation": "Ælt dej, form tynde skiver og fritér i olie til gyldne og helt gennemtilberedte."
+    },
+    "133": {
+      "source": "VE:Cachapas",
+      "name": "Cachapas",
+      "ingredients": "sukkermajs, mælk, majsmel, ost",
+      "preparation": "Blend majs med mælk og mel, steg tykke pandekager på pande til færdige og fold omkring ost."
+    },
+    "134": {
+      "source": "GY:Cook-up rice",
+      "name": "Cook-up-ris",
+      "ingredients": "ris, kogte sortøjebønner, kokosmælk, løg, timian",
+      "preparation": "Lad ris simre med kokosmælk, løg, timian og kogte bønner til møre."
+    },
+    "135": {
+      "source": "SR:Nasi goreng",
+      "name": "Nasi goreng",
+      "ingredients": "kogte ris, sojasauce, løg, hvidløg, æg",
+      "preparation": "Steg løg og hvidløg, tilbered æg helt, tilsæt nykogte eller forsvarligt nedkølede ris og sojasauce, varm grundigt igennem."
+    },
+    "136": {
+      "source": "PA:Sancocho",
+      "name": "Sancocho",
+      "ingredients": "kylling, yams beregnet til madlavning, løg, culantro, bouillon",
+      "preparation": "Lad kylling og skrællet yams simre med løg og krydderurter til yams er mør og kyllingen når 74°C."
+    },
+    "137": {
+      "source": "NI:Güirilas",
+      "name": "Güirilas",
+      "ingredients": "frisk sukkermajs, salt, ost",
+      "preparation": "Mal majs til en tyk dej, form pandekager og steg på pande til helt gennemstegte; servér med ost."
+    },
+    "138": {
+      "source": "HN:Baleadas",
+      "name": "Baleadas",
+      "ingredients": "hvedetortillas, kogte bønner, ost, cremefraiche",
+      "preparation": "Varm tortillas og mosede kogte bønner, fyld med bønner, ost og pastøriseret cremefraiche, fold og servér."
+    },
+    "139": {
+      "source": "SV:Pupusas",
+      "name": "Pupusas",
+      "ingredients": "masa harina, vand, ost, kogte bønner",
+      "preparation": "Bland masa med vand, form fyldte skiver med ost eller kogte bønner, steg på pande til dejen er helt gennemtilberedt."
+    },
+    "140": {
+      "source": "GT:Rellenitos de plátano",
+      "name": "Rellenitos de plátano",
+      "ingredients": "modne madbananer, kogte sorte bønner, sukker, olie",
+      "preparation": "Kog skrællede madbananer, mos, fyld med mosede kogte bønner, form og fritér til gyldne."
+    },
+    "141": {
+      "source": "BZ:Rice and beans",
+      "name": "Ris og bønner",
+      "ingredients": "ris, kogte kidneybønner, kokosmælk, løg, timian",
+      "preparation": "Lad ris simre med kogte bønner, kokosmælk og krydderier til møre."
+    },
+    "142": {
+      "source": "HT:Soup joumou",
+      "name": "Soup joumou",
+      "ingredients": "græskar, oksekød, gulerod, kål, kartoffel, pasta",
+      "preparation": "Lad oksekød simre til mørt, tilsæt græskarpuré og grøntsager, kog pasta i suppen til færdig."
+    },
+    "143": {
+      "source": "BS:Peas and rice",
+      "name": "Ris med dueærter",
+      "ingredients": "ris, kogte dueærter, tomat, løg, timian",
+      "preparation": "Svits løg og tomat, tilsæt ris, kogte ærter, timian og vand; lad simre til risene er møre."
+    },
+    "144": {
+      "source": "BB:Cou-cou",
+      "name": "Cou-cou",
+      "ingredients": "majsgryn, okra, vand, smør",
+      "preparation": "Lad skåret okra simre, rør gradvist majsgryn i og kog til glat og helt gennemkogt."
+    },
+    "145": {
+      "source": "TT:Doubles-inspired chickpea flatbread",
+      "name": "Kikærtefladbrød inspireret af doubles",
+      "ingredients": "mel, gær, gurkemeje, kogte kikærter, karrypulver",
+      "preparation": "Lav små hævede fladbrød og steg til færdige; lad kikærter simre med karry og servér mellem brødene."
+    },
+    "146": {
+      "source": "GD:Oil down-inspired vegetable stew",
+      "name": "Grøntsagsgryde inspireret af oil down",
+      "ingredients": "brødfrugt, græskar, kokosmælk, gurkemeje, bladgrøntsager",
+      "preparation": "Lad skrællet spiselig brødfrugt og græskar simre med kokosmælk og gurkemeje, tilsæt skyllede bladgrøntsager og tilbered møre. Kødfri variant."
+    },
+    "147": {
+      "source": "LC:Green fig and saltfish",
+      "name": "Grønne madbananer med saltfisk",
+      "ingredients": "grønne madbananer, saltet torsk, løg, tomat",
+      "preparation": "Udblød saltfisken i køleskab efter pakkens anvisning, tilbered grundigt og del i flager; servér med kogte skrællede bananer og svitsede grøntsager."
+    },
+    "148": {
+      "source": "VC:Roasted breadfruit and fish",
+      "name": "Ristet brødfrugt og fisk",
+      "ingredients": "spiselig brødfrugt, fisk, lime, olie",
+      "preparation": "Bag forberedt brødfrugt mør; tilbered fisk til 63°C i midten og servér med lime."
+    },
+    "149": {
+      "source": "AG:Fungee",
+      "name": "Fungee",
+      "ingredients": "majsgryn, okra, vand",
+      "preparation": "Kog skåret okra, rør gradvist majsgryn i og kog til tykt og helt gennemkogt."
+    },
+    "150": {
+      "source": "DM:Callaloo-style soup",
+      "name": "Suppe i callaloostil",
+      "ingredients": "spinat, kokosmælk, løg, okra",
+      "preparation": "Lad skyllet spinat, løg og okra simre med kokosmælk til møre; blend eventuelt. Variant med spinat."
+    },
+    "151": {
+      "source": "KN:Coconut dumplings",
+      "name": "Kokosboller",
+      "ingredients": "mel, revet kokos, vand, salt",
+      "preparation": "Bland ingredienserne til fast dej, form små boller og kog til helt gennemkogte."
+    },
+    "152": {
+      "source": "CM:Ndolé-inspired greens",
+      "name": "Bladgrøntsager inspireret af ndolé",
+      "ingredients": "spinat, malede jordnødder, løg, kogte rejer",
+      "preparation": "Lad skyllede bladgrøntsager simre med løg og malede jordnødder til helt gennemtilberedte, tilsæt kogte rejer og varm igennem. Variant med spinat."
+    },
+    "153": {
+      "source": "CI:Alloco",
+      "name": "Alloco",
+      "ingredients": "modne madbananer, olie, salt",
+      "preparation": "Skræl og skær modne madbananer i skiver, fritér i olie til gyldne og møre, lad dryppe af og krydr."
+    },
+    "154": {
+      "source": "BJ:Amiwo",
+      "name": "Amiwo",
+      "ingredients": "majsmel, tomat, løg, olie, bouillon",
+      "preparation": "Tilbered tomat og løg i olie, tilsæt bouillon og rør gradvist majsmel i; kog grundigt til tykt."
+    },
+    "155": {
+      "source": "TG:Djenkoume",
+      "name": "Djenkoume",
+      "ingredients": "majsmel, tomat, løg, bouillon, olie",
+      "preparation": "Lad tomat og løg simre med bouillon, pisk majsmel i og kog til fast og færdig."
+    },
+    "156": {
+      "source": "BF:Riz gras",
+      "name": "Riz gras",
+      "ingredients": "ris, tomat, løg, peberfrugt, kylling",
+      "preparation": "Tilbered kylling med grøntsager til 74°C i midten, tilsæt ris og bouillon og lad simre til risene er møre."
+    },
+    "157": {
+      "source": "ML:Tiguadege na",
+      "name": "Tiguadege na",
+      "ingredients": "oksekød, jordnøddepasta, tomat, løg, gulerod",
+      "preparation": "Lad oksekød simre med tomat og grøntsager, rør jordnøddepasta i og tilbered til kødet er mørt."
+    },
+    "158": {
+      "source": "NE:Dambou",
+      "name": "Dambou",
+      "ingredients": "hirsecouscous, moringablade, løg, olie",
+      "preparation": "Tilbered hirsecouscous efter anvisningen, tilbered moringablade af fødevarekvalitet og løg grundigt, bland og servér."
+    },
+    "159": {
+      "source": "TD:Daraba",
+      "name": "Daraba",
+      "ingredients": "okra, bladgrøntsager, sød kartoffel, tomat, jordnøddepasta",
+      "preparation": "Lad forberedte grøntsager simre til møre, rør jordnøddepasta i og varm grundigt igennem."
+    },
+    "160": {
+      "source": "GN:Poulet yassa",
+      "name": "Poulet yassa",
+      "ingredients": "kylling, løg, citron, sennep, olie",
+      "preparation": "Marinér kylling i køleskab med citron og sennep, tilbered med løg til 74°C i midten."
+    },
+    "161": {
+      "source": "SL:Groundnut stew",
+      "name": "Jordnøddegryde",
+      "ingredients": "jordnøddepasta, kylling, tomat, løg, peberfrugt",
+      "preparation": "Lad kylling simre med grøntsager og jordnøddepasta, sørg for at kyllingen når 74°C i midten."
+    },
+    "162": {
+      "source": "LR:Palava sauce-inspired greens",
+      "name": "Bladgrøntsager inspireret af palavasauce",
+      "ingredients": "spinat, løg, tomat, palmeolie, tilberedt fisk",
+      "preparation": "Lad løg, tomat og skyllet spinat simre til møre, tilsæt tilberedt fisk og varm igennem. Forenklet variant."
+    },
+    "163": {
+      "source": "GM:Domoda",
+      "name": "Domoda",
+      "ingredients": "jordnøddepasta, græskar, tomat, løg, kylling",
+      "preparation": "Lad græskar, tomat, løg og kylling simre med jordnøddepasta til grøntsagerne er møre og kyllingen når 74°C."
+    },
+    "164": {
+      "source": "GW:Caldo de mancarra",
+      "name": "Caldo de mancarra",
+      "ingredients": "malet jordnøddepasta, kylling, løg, tomat, ris",
+      "preparation": "Lad kylling simre med løg, tomat og jordnøddepasta til 74°C i midten; servér over kogte ris."
+    },
+    "165": {
+      "source": "CV:Cachupa",
+      "name": "Cachupa",
+      "ingredients": "hominymajs, kogte bønner, sød kartoffel, løg, fisk",
+      "preparation": "Kog forberedte hominymajskorn møre, tilsæt bønner og grøntsager, og tilbered derefter fisken til 63°C i midten."
+    },
+    "166": {
+      "source": "MR:Fish and rice",
+      "name": "Fisk og ris",
+      "ingredients": "fisk, ris, tomat, gulerod, løg",
+      "preparation": "Lad ris og grøntsager simre i bouillon til møre; tilbered fisk separat til 63°C og servér sammen."
+    },
+    "167": {
+      "source": "RW:Isombe-inspired greens",
+      "name": "Bladgrøntsager inspireret af isombe",
+      "ingredients": "spinat, jordnøddepasta, løg, hvidløg",
+      "preparation": "Tilbered skyllet spinat med løg og hvidløg, tilsæt jordnøddepasta og lad simre. Varianten undgår kassavablade."
+    },
+    "168": {
+      "source": "BI:Ibiharage",
+      "name": "Ibiharage",
+      "ingredients": "kogte røde bønner, løg, hvidløg, tomat, olie",
+      "preparation": "Svits løg og hvidløg, tilsæt tomat og helt gennemkogte bønner, lad simre til smagene er blandet."
+    },
+    "169": {
+      "source": "MW:Nsima",
+      "name": "Nsima",
+      "ingredients": "majsgryn, vand",
+      "preparation": "Pisk gradvist majsgryn i varmt vand og kog under omrøring til tykt og helt gennemkogt."
+    },
+    "170": {
+      "source": "AO:Funje",
+      "name": "Funje",
+      "ingredients": "kommercielt spiseligt kassavamel, vand",
+      "preparation": "Brug kommercielt behandlet spiseligt kassavamel; kog i vand efter pakkens anvisning til tykt."
+    },
+    "171": {
+      "source": "MZ:Matapa-inspired spinach",
+      "name": "Spinat inspireret af matapa",
+      "ingredients": "spinat, kokosmælk, jordnødder, hvidløg",
+      "preparation": "Lad skyllet spinat simre med kokosmælk, malede jordnødder og hvidløg til helt gennemtilberedt. Variant, der erstatter kassavablade."
+    },
+    "172": {
+      "source": "NA:Mahangu porridge",
+      "name": "Mahangu-grød",
+      "ingredients": "perlehirsemel, vand",
+      "preparation": "Rør mel i varmt vand og kog efter pakkens anvisning."
+    },
+    "173": {
+      "source": "BW:Seswaa",
+      "name": "Seswaa",
+      "ingredients": "oksekød, vand, salt",
+      "preparation": "Lad oksekød simre til helt gennemtilberedt og meget mørt, fjern ben og trevl kødet."
+    },
+    "174": {
+      "source": "LS:Papa and moroho",
+      "name": "Papa og moroho",
+      "ingredients": "majsgryn, bladgrøntsager, løg",
+      "preparation": "Kog majsgryn efter pakkens anvisning; svits skyllede bladgrøntsager med løg til møre."
+    },
+    "175": {
+      "source": "SZ:Sishwala",
+      "name": "Sishwala",
+      "ingredients": "majsgryn, vand, kogte bønner",
+      "preparation": "Kog majsgrød til tyk og helt gennemkogt; servér med varme kogte bønner."
+    },
+    "176": {
+      "source": "CD:Pondu-inspired spinach",
+      "name": "Spinat inspireret af pondu",
+      "ingredients": "spinat, løg, aubergine, palmeolie",
+      "preparation": "Lad skyllet spinat, løg og aubergine simre i olie til møre. Variant, der erstatter kassavablade."
+    },
+    "177": {
+      "source": "CG:Saka-saka-inspired stew",
+      "name": "Gryde inspireret af saka-saka",
+      "ingredients": "spinat, løg, tomat, jordnøddepasta",
+      "preparation": "Tilbered løg og tomat, tilsæt skyllet spinat og jordnøddepasta, lad simre til mørt. Variant med spinat."
+    },
+    "178": {
+      "source": "GA:Poulet nyembwe",
+      "name": "Poulet nyembwe",
+      "ingredients": "kylling, færdig palmenøddesauce, løg, hvidløg",
+      "preparation": "Lad kylling simre med løg, hvidløg og sauce til kyllingen når 74°C i midten."
+    },
+    "179": {
+      "source": "GQ:Fish in peanut sauce",
+      "name": "Fisk i jordnøddesauce",
+      "ingredients": "fisk, jordnøddepasta, tomat, løg",
+      "preparation": "Lad løg og tomat simre med jordnøddepasta, tilsæt fisk og tilbered til 63°C i midten."
+    },
+    "180": {
+      "source": "CF:Kanda",
+      "name": "Kanda",
+      "ingredients": "hakket oksekød, græskarkerner, løg, tomat",
+      "preparation": "Bland oksekød med malede kerner og løg, form boller og lad simre i tomatsauce til 71°C i midten."
+    },
+    "181": {
+      "source": "ST:Calulu-inspired fish stew",
+      "name": "Fiskegryde inspireret af calulu",
+      "ingredients": "fisk, okra, tomat, løg, spinat",
+      "preparation": "Lad skyllede grøntsager simre til møre, tilsæt fisk og tilbered til 63°C i midten. Forenklet variant."
+    },
+    "182": {
+      "source": "SS:Kisra-inspired flatbread",
+      "name": "Fladbrød inspireret af kisra",
+      "ingredients": "sorghummel, vand, bagepulver",
+      "preparation": "Bland dej, fordel tyndt på varm stegeplade og tilbered grundigt. Ufermenteret variant."
+    },
+    "183": {
+      "source": "ER:Shiro",
+      "name": "Shiro",
+      "ingredients": "kikærtemel, løg, tomat, berbere",
+      "preparation": "Svits løg, tomat og krydderier; pisk kikærtemel og vand i og kog grundigt."
+    },
+    "184": {
+      "source": "DJ:Skoudehkaris",
+      "name": "Skoudehkaris",
+      "ingredients": "ris, lammekød, løg, tomat, kardemomme",
+      "preparation": "Lad lam simre med grøntsager og krydderier til mørt, tilsæt ris og bouillon og kog til færdigt."
+    },
+    "185": {
+      "source": "SO:Bariis iskukaris",
+      "name": "Bariis iskukaris",
+      "ingredients": "ris, løg, tomat, spidskommen, kardemomme",
+      "preparation": "Svits løg og krydderier, tilsæt tomat, ris og bouillon, lad simre til risene er møre."
+    },
+    "186": {
+      "source": "KM:Coconut fish curry",
+      "name": "Fiskekarry med kokos",
+      "ingredients": "fisk, kokosmælk, løg, gurkemeje, lime",
+      "preparation": "Lad løg og krydderier simre i kokosmælk, tilsæt fisk og tilbered til 63°C; afslut med lime."
+    },
+    "187": {
+      "source": "MU:Rougaille",
+      "name": "Rougaille",
+      "ingredients": "tomater, løg, hvidløg, ingefær, timian",
+      "preparation": "Svits løg, hvidløg og ingefær, tilsæt tomater og timian, lad simre til en tyk sauce."
+    },
+    "188": {
+      "source": "SC:Creole fish curry",
+      "name": "Kreolsk fiskekarry",
+      "ingredients": "fisk, kokosmælk, karrykrydderier, løg",
+      "preparation": "Tilbered løg og krydderier med kokosmælk, tilsæt fisk og lad simre til 63°C i midten."
+    },
+    "189": {
+      "source": "KI:Fish with coconut and rice",
+      "name": "Fisk med kokos og ris",
+      "ingredients": "fisk, kokosmælk, ris, lime",
+      "preparation": "Kog ris, lad fisk simre i kokosmælk til 63°C i midten, afslut med lime."
+    },
+    "190": {
+      "source": "TV:Coconut breadfruit",
+      "name": "Brødfrugt med kokos",
+      "ingredients": "spiselig brødfrugt, kokosmælk, vand",
+      "preparation": "Skræl brødfrugt og fjern kernen, kog mør og lad simre med kokosmælk."
+    },
+    "191": {
+      "source": "NR:Grilled fish with coconut",
+      "name": "Grillet fisk med kokos",
+      "ingredients": "fisk, kokos, lime, olie",
+      "preparation": "Grill fisk til 63°C i midten og servér med revet kokos og lime."
+    },
+    "192": {
+      "source": "PW:Taro with coconut milk",
+      "name": "Taro med kokosmælk",
+      "ingredients": "kommercielt spiselig taro, kokosmælk, vand",
+      "preparation": "Skræl spiselig taro, kog grundigt til helt mør, kassér kogevandet og lad simre med kokosmælk. Spis aldrig rå taro."
+    },
+    "193": {
+      "source": "FM:Breadfruit and coconut mash",
+      "name": "Brødfrugt- og kokosmos",
+      "ingredients": "spiselig brødfrugt, kokosmælk, salt",
+      "preparation": "Skræl brødfrugt og fjern kernen, kog til mør, mos med varm kokosmælk."
+    },
+    "194": {
+      "source": "MH:Fish and breadfruit",
+      "name": "Fisk og brødfrugt",
+      "ingredients": "fisk, spiselig brødfrugt, kokosmælk",
+      "preparation": "Kog skrællet brødfrugt uden kerne til mør; lad fisk simre i kokosmælk til 63°C i midten."
+    },
+    "195": {
+      "source": "UA:Varenyky with cherries",
+      "name": "Varenyky med kirsebær",
+      "ingredients": "mel, vand, udstenede kirsebær, sukker",
+      "preparation": "Ælt mel og vand til dej, fyld dejcirkler med kirsebær og sukker, luk og kog til dejen er gennemkogt."
+    },
+    "196": {
+      "source": "UA:Holubtsi",
+      "name": "Holubtsi",
+      "ingredients": "kål, hakket svine- eller oksekød, ris, tomat, løg",
+      "preparation": "Blødgør kålblade, fyld med kogte ris og hakket kød, rul og lad simre i tomatsauce til fyldet når 71°C."
+    },
+    "197": {
+      "source": "UA:Syrnyky",
+      "name": "Syrnyky",
+      "ingredients": "friskost, æg, mel, sukker, olie",
+      "preparation": "Bland ost, æg, sukker og mel, form små bøffer og steg ved middel varme til helt gennemstegte."
+    },
+    "198": {
+      "source": "UA:Banosh",
+      "name": "Banosh",
+      "ingredients": "majsgryn, cremefraiche, vand, brynzaost",
+      "preparation": "Varm cremefraiche fortyndet med vand, rør majsgryn i og kog forsigtigt til mørt; top med ost."
+    },
+    "199": {
+      "source": "MD:Plăcinte with cheese",
+      "name": "Plăcinte med ost",
+      "ingredients": "mel, vand, olie, friskost, dild",
+      "preparation": "Ælt en blød dej, lad hvile, rul tyndt ud, fyld med ost og dild, fold og steg på pande til dejen er helt gennemtilberedt."
     }
   }
 };
