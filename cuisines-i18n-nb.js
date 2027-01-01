@@ -1,4 +1,4 @@
-/* Norsk bokmål, batches 1–3: 560/1000 exact source recipe rows. Incomplete; do not enable before all source IDs and fields validate. */
+/* Norsk bokmål: 660/1000 exact recipe rows. Incomplete; not enabled. */
 window.SUNLIGHT_CUISINES_NB={
   "labels": [
     "Verdens kjøkken",
@@ -3372,6 +3372,606 @@ window.SUNLIGHT_CUISINES_NB={
       "name": "Githeri",
       "ingredients": "kokt mais, kokte bønner, løk, tomat",
       "preparation": "Fres løk og tomat, tilsett kokt mais og bønner og la småkoke til alt er varmt helt igjennom."
+    },
+    "560": {
+      "source": "KE:Irio",
+      "name": "Irio",
+      "ingredients": "poteter, grønne erter, mais, smør",
+      "preparation": "Kok poteter og erter møre, mos med smør og vend inn kokt mais."
+    },
+    "561": {
+      "source": "KE:Kachumbari",
+      "name": "Kachumbari",
+      "ingredients": "tomater, løk, chili, sitron, koriander",
+      "preparation": "Vask grønnsakene, hakk tomater og skrelt løk, bland med chili, koriander og sitron og server ferskt."
+    },
+    "562": {
+      "source": "KE:Mandazi",
+      "name": "Mandazi",
+      "ingredients": "mel, gjær, kokosmelk, sukker, kardemomme",
+      "preparation": "Elt deigen, la den heve, skjær i trekanter og frityrstek til de er gjennomstekte."
+    },
+    "563": {
+      "source": "TZ:Mchuzi wa samaki",
+      "name": "Mchuzi wa samaki",
+      "ingredients": "fisk, kokosmelk, tomat, løk, gurkemeie",
+      "preparation": "La grønnsakene småkoke i kokosmelk med gurkemeie, tilsett fisk og kok til kjernetemperaturen er 63°C."
+    },
+    "564": {
+      "source": "TZ:Chipsi mayai",
+      "name": "Chipsi mayai",
+      "ingredients": "poteter, egg, olje, salt",
+      "preparation": "Stek potetstrimlene til de er møre, hell over sammenvispede egg og stek til eggene har stivnet helt."
+    },
+    "565": {
+      "source": "TZ:Maharage ya nazi",
+      "name": "Maharage ya nazi",
+      "ingredients": "kokte bønner, kokosmelk, løk, tomat",
+      "preparation": "Fres løk og tomat, tilsett kokte bønner og kokosmelk og la småkoke til tykt."
+    },
+    "566": {
+      "source": "TZ:Vitumbua",
+      "name": "Vitumbua",
+      "ingredients": "rismel, kokosmelk, gjær, sukker, kardemomme",
+      "preparation": "La røren heve, stek i en liten panne med runde fordypninger og snu til helt gjennomstekt."
+    },
+    "567": {
+      "source": "UG:Rolex",
+      "name": "Rolex",
+      "ingredients": "chapati, egg, kål, tomat, løk",
+      "preparation": "Stek en omelett med vaskede, hakkede grønnsaker til den stivner, og rull den inn i en varm chapati."
+    },
+    "568": {
+      "source": "UG:Groundnut sauce",
+      "name": "Peanøttsaus",
+      "ingredients": "peanøttpasta, løk, tomat, vann",
+      "preparation": "La løk og tomat småkoke, visp inn peanøttpasta og vann og kok til sausen er jevn og tykk."
+    },
+    "569": {
+      "source": "UG:Posho",
+      "name": "Posho",
+      "ingredients": "maismel, vann",
+      "preparation": "Rør maismel gradvis inn i varmt vann og kok etter pakningsanvisningen til tykt og gjennomkokt."
+    },
+    "570": {
+      "source": "UG:Luwombo-inspired chicken",
+      "name": "Kylling inspirert av luwombo",
+      "ingredients": "kylling, peanøttpasta, tomat, løk, bananblader",
+      "preparation": "Pakk kylling og saus inn i rengjorte bananblader egnet til matlaging, og damp til kyllingen holder 74°C gjennom hele kjøttet."
+    },
+    "571": {
+      "source": "GH:Waakye",
+      "name": "Waakye",
+      "ingredients": "ris, kokte svartøyebønner, vann, salt",
+      "preparation": "La ris småkoke med kokte bønner til risen er mør. Forenklet variant uten durra­blader."
+    },
+    "572": {
+      "source": "GH:Kelewele",
+      "name": "Kelewele",
+      "ingredients": "modne kokebananer, ingefær, chili, olje",
+      "preparation": "Skrell kokebananene og skjær i terninger, krydre med ingefær og chili og stek til gylne og møre."
+    },
+    "573": {
+      "source": "GH:Kontomire-inspired stew",
+      "name": "Gryte inspirert av kontomire",
+      "ingredients": "spinat, tomat, løk, kokte egg, palmeolje",
+      "preparation": "Kok vasket spinat med tomat og løk, tilsett kokte egg og varm godt gjennom. Tilpasset med spinat."
+    },
+    "574": {
+      "source": "GH:Nkatenkwan",
+      "name": "Nkatenkwan",
+      "ingredients": "kylling, peanøttpasta, tomat, løk, kraft",
+      "preparation": "La kylling småkoke med grønnsaker og peanøttpasta til kjøttet når 74°C og suppen tykner."
+    },
+    "575": {
+      "source": "SN:Ceebu jën-inspired fish rice",
+      "name": "Fiskeris inspirert av ceebu jën",
+      "ingredients": "fisk, ris, tomat, gulrot, kål",
+      "preparation": "Kok grønnsaker og ris i tomatkraft, tilbered fisk til kjernetemperaturen er 63°C og server sammen."
+    },
+    "576": {
+      "source": "SN:Mafé",
+      "name": "Mafé",
+      "ingredients": "storfekjøtt, peanøttpasta, tomat, søtpotet, løk",
+      "preparation": "La storfekjøtt småkoke med løk og tomat til mørt, tilsett søtpotet og peanøttpasta og kok alt ferdig."
+    },
+    "577": {
+      "source": "SN:Pastels with fish",
+      "name": "Pastels med fisk",
+      "ingredients": "mel, vann, kokt fisk, løk, persille",
+      "preparation": "Fyll deigrundinger med flaket, kokt beinfri fisk og tilberedt løk, lukk og frityrstek til deigen er gjennomstekt."
+    },
+    "578": {
+      "source": "SN:Thiakry",
+      "name": "Thiakry",
+      "ingredients": "hirsecouscous, yoghurt, sukker, vanilje",
+      "preparation": "Kok hirsecouscous etter pakningsanvisningen, avkjøl raskt, bland med pasteurisert yoghurt og sukker og sett kaldt."
+    },
+    "579": {
+      "source": "ZA:Bobotie",
+      "name": "Bobotie",
+      "ingredients": "kjøttdeig av storfe, løk, karripulver, brød, melk, egg",
+      "preparation": "Stek kjøttdeigen til 71°C med løk og krydder, bland med bløtlagt brød, topp med egg og melk og bak til toppingen når 71°C."
+    },
+    "580": {
+      "source": "ZA:Bunny chow",
+      "name": "Bunny chow",
+      "ingredients": "brød, kylling, potet, tomat, karrikrydder",
+      "preparation": "La kyllingkarrien småkoke til potetene er møre og kyllingen når 74°C, og server i uthulet brød."
+    },
+    "581": {
+      "source": "ZA:Melktert",
+      "name": "Melktert",
+      "ingredients": "paideig, melk, egg, sukker, mel, kanel",
+      "preparation": "Fyll deigen med melkekrem, bak til midten når 71°C, avkjøl raskt og dryss med kanel."
+    },
+    "582": {
+      "source": "ZA:Malva pudding",
+      "name": "Malvapudding",
+      "ingredients": "mel, egg, sukker, aprikossyltetøy, fløte, smør",
+      "preparation": "Bland røren med syltetøy, bak til gjennomstekt og hell over varm saus av fløte og smør."
+    },
+    "583": {
+      "source": "ZW:Muriwo une dovi",
+      "name": "Muriwo une dovi",
+      "ingredients": "bladgrønnsaker, peanøttsmør, løk, tomat",
+      "preparation": "La vaskede bladgrønnsaker småkoke med løk og tomat, tilsett peanøttsmør og kok til mørt."
+    },
+    "584": {
+      "source": "ZW:Dovi chicken",
+      "name": "Dovi-kylling",
+      "ingredients": "kylling, peanøttsmør, tomat, løk",
+      "preparation": "La kyllingen småkoke med tomat, løk og peanøttsmør til kjernetemperaturen i kjøttet er 74°C."
+    },
+    "585": {
+      "source": "ZW:Mupunga une dovi",
+      "name": "Mupunga une dovi",
+      "ingredients": "ris, peanøttsmør, vann, salt",
+      "preparation": "Kok risen mør, rør inn fortynnet peanøttsmør og varm godt gjennom."
+    },
+    "586": {
+      "source": "ZW:Mutakura",
+      "name": "Mutakura",
+      "ingredients": "kokt mais, kokte bønner, kokte peanøtter",
+      "preparation": "Bland helt ferdigkokt mais, bønner og peanøtter, og la småkoke i vann til rykende varmt og mørt."
+    },
+    "587": {
+      "source": "ZM:Nshima",
+      "name": "Nshima",
+      "ingredients": "maismel, vann",
+      "preparation": "Rør maismel inn i varmt vann og kok etter pakningsanvisningen til massen er jevn og fast."
+    },
+    "588": {
+      "source": "ZM:Chikanda-inspired peanut loaf",
+      "name": "Peanøttbrød inspirert av chikanda",
+      "ingredients": "malte peanøtter, potetstivelse, vann, chili",
+      "preparation": "Kok blandingen av peanøtter og stivelse under omrøring til gjennomkokt og tykk, og avkjøl i en form. Tilpasset uten ville orkidéknoller."
+    },
+    "589": {
+      "source": "ZM:Kapenta-style dried fish stew",
+      "name": "Gryte med tørket fisk i kapenta-stil",
+      "ingredients": "kommersielt tørket småfisk, tomat, løk, olje",
+      "preparation": "Tilbered fisken etter pakningsanvisningen, la småkoke med løk og tomat til gjennomkokt; se etter harde fiskebein."
+    },
+    "590": {
+      "source": "ZM:Chibwabwa with groundnuts",
+      "name": "Chibwabwa med peanøtter",
+      "ingredients": "spiselige gresskarblader av matkvalitet, peanøttpasta, tomat, løk",
+      "preparation": "Vask de spiselige bladene og fjern grove stilker, la småkoke med løk, tomat og peanøttpasta til helt møre."
+    },
+    "591": {
+      "source": "MG:Ravitoto-inspired greens",
+      "name": "Grønnsaker inspirert av ravitoto",
+      "ingredients": "spinat, svinekjøtt, hvitløk, løk",
+      "preparation": "La svinekjøtt småkoke til mørt og trygt gjennomkokt, tilsett vasket hakket spinat og hvitløk og kok godt gjennom. Tilpasset med spinat i stedet for kassavablader."
+    },
+    "592": {
+      "source": "MG:Akoho sy voanio",
+      "name": "Akoho sy voanio",
+      "ingredients": "kylling, kokosmelk, tomat, løk, ingefær",
+      "preparation": "La kyllingen småkoke med kokosmelk, grønnsaker og ingefær til kjøttet holder 74°C i kjernen."
+    },
+    "593": {
+      "source": "MG:Mofo gasy",
+      "name": "Mofo gasy",
+      "ingredients": "rismel, gjær, sukker, vann",
+      "preparation": "La røren heve, stek små porsjoner i en panne med runde fordypninger til gjennomstekte på begge sider."
+    },
+    "594": {
+      "source": "MG:Lasary voatabia",
+      "name": "Lasary voatabia",
+      "ingredients": "tomater, løk, lime, salt",
+      "preparation": "Vask tomatene, hakk med skrelt løk, smak til med lime og server ferskt."
+    },
+    "595": {
+      "source": "US:Mac and cheese",
+      "name": "Makaroni og ost",
+      "ingredients": "pasta, melk, mel, cheddar",
+      "preparation": "Kok pastaen, lag en saus av melk og mel, smelt osten i sausen og bland sammen."
+    },
+    "596": {
+      "source": "US:Blueberry pancakes",
+      "name": "Blåbærpannekaker",
+      "ingredients": "mel, melk, egg, blåbær, bakepulver",
+      "preparation": "Bland røren, vend inn vaskede bær og stek små pannekaker til gjennomstekte."
+    },
+    "597": {
+      "source": "US:New England clam chowder",
+      "name": "Muslingsuppe fra New England",
+      "ingredients": "kokte muslinger, poteter, løk, melk, fløte",
+      "preparation": "La poteter og løk småkoke til møre, tilsett melk, fløte og kokte muslinger og varm godt gjennom."
+    },
+    "598": {
+      "source": "US:Apple pie",
+      "name": "Eplepai",
+      "ingredients": "paideig, epler, sukker, kanel",
+      "preparation": "Fyll deigen med epleskiver og kanelsukker, dekk med paideig og bak til gjennomstekt."
+    },
+    "599": {
+      "source": "CA:Tourtière",
+      "name": "Tourtière",
+      "ingredients": "paideig, svinekjøttdeig, løk, potet, krydder",
+      "preparation": "Stek kjøttdeigen til 71°C med løk og potet, pakk inn i paideig og bak til gjennomstekt."
+    },
+    "600": {
+      "source": "CA:Butter tarts",
+      "name": "Smørterter",
+      "ingredients": "paideig, smør, brunt sukker, egg",
+      "preparation": "Fyll små paiformer med en blanding av smør, sukker og egg; bak til fyllet når 71°C."
+    },
+    "601": {
+      "source": "CA:Split pea soup",
+      "name": "Ertesuppe med skinke",
+      "ingredients": "splittede erter, gulrot, løk, kokt skinke",
+      "preparation": "La erter og grønnsaker småkoke til møre, tilsett skinke og varm helt gjennom."
+    },
+    "602": {
+      "source": "CA:Maple baked beans",
+      "name": "Ovnsbakte bønner med lønnesirup",
+      "ingredients": "kokte små hvite bønner, lønnesirup, løk, sennep",
+      "preparation": "Bland kokte bønner med løk, sirup og sennep, og bak under lokk til det bobler."
+    },
+    "603": {
+      "source": "CU:Ropa vieja",
+      "name": "Ropa vieja",
+      "ingredients": "storfekjøtt, tomat, paprika, løk, spisskummen",
+      "preparation": "La storfekjøtt småkoke til mørt, riv det i strimler og kok videre med tomat, paprika og løk."
+    },
+    "604": {
+      "source": "CU:Picadillo",
+      "name": "Picadillo",
+      "ingredients": "kjøttdeig av storfe, tomat, løk, oliven, rosiner",
+      "preparation": "Stek kjøttdeigen til 71°C, tilsett tomat, løk, oliven og rosiner og la småkoke."
+    },
+    "605": {
+      "source": "CU:Tostones",
+      "name": "Tostones",
+      "ingredients": "grønne kokebananer, olje, salt",
+      "preparation": "Stek skrelte bananbiter til myke, trykk dem flate og stek igjen til sprø."
+    },
+    "606": {
+      "source": "CU:Flan cubano",
+      "name": "Flan cubano",
+      "ingredients": "egg, kondensert melk, melk, sukker",
+      "preparation": "Hell egg- og melkeblandingen over karamell i en form, bak i vannbad til kjernen når 71°C og avkjøl raskt."
+    },
+    "607": {
+      "source": "JM:Jerk chicken",
+      "name": "Jerk-kylling",
+      "ingredients": "kylling, allehånde, timian, chili, vårløk",
+      "preparation": "Mariner kylling med krydder i kjøleskapet, og stek i ovn eller grill til kjernetemperaturen er 74°C."
+    },
+    "608": {
+      "source": "JM:Jamaican beef patty",
+      "name": "Jamaicansk kjøttpai",
+      "ingredients": "paideig, kjøttdeig av storfe, løk, karrikrydder",
+      "preparation": "Stek kjøttdeigen til 71°C med krydder, fyll runde deigstykker og bak til gjennomstekt."
+    },
+    "609": {
+      "source": "JM:Festival",
+      "name": "Festival",
+      "ingredients": "mel, maismel, sukker, bakepulver, vann",
+      "preparation": "Bland deigen, form små avlange biter og frityrstek til gjennomstekte."
+    },
+    "610": {
+      "source": "JM:Callaloo-style greens",
+      "name": "Grønnsaker i callaloo-stil",
+      "ingredients": "spinat, tomat, løk, timian",
+      "preparation": "Fres vasket spinat med løk, tomat og timian til mørt. Tilpasset med spinat."
+    },
+    "611": {
+      "source": "DO:Sancocho dominicano",
+      "name": "Sancocho dominicano",
+      "ingredients": "kylling, storfekjøtt, gresskar, kokebanan, potet",
+      "preparation": "La storfekjøtt småkoke til mørt, tilsett kylling og grønnsaker og kok til kyllingen når 74°C og grønnsakene er møre."
+    },
+    "612": {
+      "source": "DO:Habichuelas guisadas",
+      "name": "Habichuelas guisadas",
+      "ingredients": "kokte bønner, tomat, løk, hvitløk, oregano",
+      "preparation": "La kokte bønner småkoke med freste smakstilsetninger og tomat til tykt."
+    },
+    "613": {
+      "source": "DO:Pollo guisado",
+      "name": "Pollo guisado",
+      "ingredients": "kylling, tomat, paprika, løk, oregano",
+      "preparation": "Brun kyllingen, tilsett grønnsaker og la småkoke til kjøttet når 74°C."
+    },
+    "614": {
+      "source": "DO:Habichuelas con dulce",
+      "name": "Habichuelas con dulce",
+      "ingredients": "kokte røde bønner, melk, kokosmelk, sukker, kanel",
+      "preparation": "Kjør kokte bønner og melk i blender, la småkoke med kokosmelk, sukker og kanel til kremet."
+    },
+    "615": {
+      "source": "CR:Olla de carne",
+      "name": "Olla de carne",
+      "ingredients": "storfekjøtt, mais, potet, gulrot, squash",
+      "preparation": "La storfekjøtt småkoke til mørt, tilsett grønnsakene og kok til myke."
+    },
+    "616": {
+      "source": "CR:Chorreadas",
+      "name": "Chorreadas",
+      "ingredients": "fersk mais, mel, melk, olje",
+      "preparation": "Kjør maisen sammen med mel og melk i blender, stek små pannekaker til gjennomstekte."
+    },
+    "617": {
+      "source": "CR:Picadillo de chayote",
+      "name": "Picadillo de chayote",
+      "ingredients": "chayote, løk, kjøttdeig av storfe, hvitløk",
+      "preparation": "Stek kjøttdeigen til 71°C, tilsett skrelt chayote i terninger og løk og la småkoke til mørt."
+    },
+    "618": {
+      "source": "CR:Arroz con pollo",
+      "name": "Arroz con pollo",
+      "ingredients": "ris, kylling, gulrot, paprika, erter",
+      "preparation": "Kok kyllingen til 74°C, riv kjøttet i strimler, bland med ris og grønnsaker kokt i kraft."
+    },
+    "619": {
+      "source": "CL:Pastel de choclo",
+      "name": "Pastel de choclo",
+      "ingredients": "mais, melk, kjøttdeig av storfe, løk",
+      "preparation": "Stek kjøttdeig og løk til 71°C, dekk med kokt maispuré og bak til varmt og gyllent."
+    },
+    "620": {
+      "source": "CL:Cazuela de ave",
+      "name": "Cazuela de ave",
+      "ingredients": "kylling, potet, gresskar, mais, ris",
+      "preparation": "La kyllingen småkoke med grønnsaker og ris til mørt og kyllingen når 74°C."
+    },
+    "621": {
+      "source": "CL:Sopaipillas",
+      "name": "Sopaipillas",
+      "ingredients": "mel, kokt gresskar, smør, olje",
+      "preparation": "Elt deig av gresskar og mel, skjær ut rundinger og frityrstek til gjennomstekte."
+    },
+    "622": {
+      "source": "CL:Leche asada",
+      "name": "Leche asada",
+      "ingredients": "melk, egg, sukker, vanilje",
+      "preparation": "Visp sammen ingrediensene, bak i en form til midten når 71°C og avkjøl raskt."
+    },
+    "623": {
+      "source": "EC:Locro de papa",
+      "name": "Locro de papa",
+      "ingredients": "potet, melk, løk, ost, achiote",
+      "preparation": "La poteter småkoke med løk og achiote, mos dem delvis, tilsett melk og ost og varm gjennom."
+    },
+    "624": {
+      "source": "EC:Encebollado",
+      "name": "Encebollado",
+      "ingredients": "tunfisk, kommersielt bearbeidet skrelt spiselig kassava, tomat, løk, lime",
+      "preparation": "Bruk kommersielt bearbeidet spiselig kassava tilberedt som anvist; la tunfisken småkoke i tomatkraft til 63°C, tilsett kassava og topping av lime og løk."
+    },
+    "625": {
+      "source": "EC:Bolón de verde",
+      "name": "Bolón de verde",
+      "ingredients": "grønne kokebananer, ost, olje",
+      "preparation": "Kok skrelte kokebananer til myke, mos med ost, form kuler og stek til varme hele veien gjennom."
+    },
+    "626": {
+      "source": "EC:Arroz con menestra",
+      "name": "Arroz con menestra",
+      "ingredients": "ris, linser, tomat, løk, spisskummen",
+      "preparation": "La linser småkoke med grønnsaker til møre, server med kokt ris."
+    },
+    "627": {
+      "source": "BO:Silpancho",
+      "name": "Silpancho",
+      "ingredients": "hel biffskive, brødsmuler, ris, potet, egg",
+      "preparation": "Vend den hele biffskiven i brødsmuler, stek til 63°C med tre minutters hviletid; server med kokt ris, poteter og gjennomkokt egg."
+    },
+    "628": {
+      "source": "BO:Salteñas-inspired pastry",
+      "name": "Pai inspirert av salteñas",
+      "ingredients": "paideig, kjøttdeig av storfe, potet, erter, løk",
+      "preparation": "Stek fyllet av kjøttdeig og grønnsaker til 71°C, avkjøl raskt, fyll paideigen og bak til gjennomstekt."
+    },
+    "629": {
+      "source": "BO:Majadito",
+      "name": "Majadito",
+      "ingredients": "ris, kokt storfekjøtt, løk, tomat, egg",
+      "preparation": "Kok ris med tomat og løk, tilsett strimlet kokt storfekjøtt og varm gjennom; server med kokt egg."
+    },
+    "630": {
+      "source": "BO:Humintas al horno",
+      "name": "Humintas al horno",
+      "ingredients": "fersk mais, ost, smør, anis",
+      "preparation": "Mal maisen, bland med ost, smør og anis, bak i små former til blandingen stivner."
+    },
+    "631": {
+      "source": "PY:Chipa",
+      "name": "Chipa",
+      "ingredients": "kommersiell spiselig kassavastivelse, ost, egg, smør",
+      "preparation": "Bland deigen, form ringer og bak til gjennomstekte."
+    },
+    "632": {
+      "source": "PY:Mbejú",
+      "name": "Mbejú",
+      "ingredients": "kommersiell spiselig kassavastivelse, ost, smør, melk",
+      "preparation": "Bland en smuldrete deig, press den ned i stekepannen og stek begge sider til helt gjennomstekt."
+    },
+    "633": {
+      "source": "PY:Bori bori",
+      "name": "Bori bori",
+      "ingredients": "kylling, kraft, maismel, ost, grønnsaker",
+      "preparation": "La kylling og grønnsaker småkoke til kyllingen når 74°C i kjernen, tilsett små boller av maismel og ost og kok gjennom."
+    },
+    "634": {
+      "source": "PY:Chipa guasu",
+      "name": "Chipa guasu",
+      "ingredients": "fersk mais, melk, ost, egg, løk",
+      "preparation": "Kjør mais med melk i blender, tilsett myknet løk, ost og egg, bak til kjernetemperaturen er 71°C."
+    },
+    "635": {
+      "source": "AU:Lamingtons",
+      "name": "Lamingtons",
+      "ingredients": "sukkerbrød, kakao, melis, kokos",
+      "preparation": "Skjær ferdigbakt sukkerbrød i terninger, dypp i kakaoglasur og rull i kokos."
+    },
+    "636": {
+      "source": "AU:Australian meat pie",
+      "name": "Australsk kjøttpai",
+      "ingredients": "paideig, kjøttdeig av storfe, løk, brun saus",
+      "preparation": "Stek kjøttdeigen til 71°C med løk og brun saus, fyll paideig og bak til gjennomstekt."
+    },
+    "637": {
+      "source": "AU:ANZAC biscuits",
+      "name": "ANZAC-kjeks",
+      "ingredients": "havregryn, mel, kokos, lys sirup, smør",
+      "preparation": "Bland tørre ingredienser med smeltet smør og sirup, form kjeks og bak til gjennomstekte."
+    },
+    "638": {
+      "source": "AU:Pumpkin soup",
+      "name": "Gresskarsuppe",
+      "ingredients": "gresskar, løk, kraft, fløte",
+      "preparation": "La gresskar og løk småkoke i kraft til møre, kjør i blender, tilsett fløte og varm gjennom."
+    },
+    "639": {
+      "source": "NZ:Hāngī-inspired oven meal",
+      "name": "Ovnsrett inspirert av hāngī",
+      "ingredients": "kylling, søtpotet, gresskar, kål",
+      "preparation": "Stek kylling og grønnsaker i en tildekket form til grønnsakene er møre og kyllingen når 74°C. Tilpasset stekeovn."
+    },
+    "640": {
+      "source": "NZ:Pavlova",
+      "name": "Pavlova",
+      "ingredients": "eggehviter, sukker, maisstivelse, fløte, frukt",
+      "preparation": "Bruk pasteuriserte eggehviter, pisk med sukker, bak marengsen til den stivner, avkjøl og topp med pisket krem og vasket frukt."
+    },
+    "641": {
+      "source": "NZ:Afghan biscuits",
+      "name": "Afghan-kjeks",
+      "ingredients": "mel, smør, kakao, maisflak, sjokolade",
+      "preparation": "Bland deig med maisflak, bak små kjeks til gjennomstekte, avkjøl og topp med sjokoladeglasur."
+    },
+    "642": {
+      "source": "NZ:Māori fry bread",
+      "name": "Maorisk frityrbrød",
+      "ingredients": "mel, gjær, vann, salt, olje",
+      "preparation": "La gjærdeigen heve, form små biter og frityrstek til de er gjennomstekte."
+    },
+    "643": {
+      "source": "FJ:Fish lolo",
+      "name": "Fisk lolo",
+      "ingredients": "fisk, kokosmelk, løk, tomat",
+      "preparation": "La fisk småkoke med grønnsaker og kokosmelk til kjernetemperaturen er 63°C."
+    },
+    "644": {
+      "source": "FJ:Fijian chicken curry",
+      "name": "Fijiansk kyllingkarri",
+      "ingredients": "kylling, potet, løk, hvitløk, karrikrydder",
+      "preparation": "La kylling og poteter småkoke med krydder til potetene er møre og kjøttet når 74°C."
+    },
+    "645": {
+      "source": "FJ:Vakalolo-inspired coconut pudding",
+      "name": "Kokospudding inspirert av vakalolo",
+      "ingredients": "kommersielt bearbeidet spiselig kassavamel, kokosmelk, sukker",
+      "preparation": "Bruk kommersielt bearbeidet kassavamel, tilbered etter pakningsanvisningen med kokosmelk og sukker til gjennomkokt. Tilpasset variant."
+    },
+    "646": {
+      "source": "FJ:Lovo-inspired roasted vegetables",
+      "name": "Ovnsbakte grønnsaker inspirert av lovo",
+      "ingredients": "søtpotet, gresskar, kokebanan, kokosmelk",
+      "preparation": "Bak skrelte grønnsaker i en tildekket form med kokosmelk til møre. Tilpasset stekeovn."
+    },
+    "647": {
+      "source": "WS:Pani popo",
+      "name": "Pani popo",
+      "ingredients": "mel, gjær, vann, kokosmelk, sukker",
+      "preparation": "Form hevet deig til boller, hell søtet kokosmelk rundt dem og bak til gjennomstekte."
+    },
+    "648": {
+      "source": "WS:Fa'alifu fa'i",
+      "name": "Fa'alifu fa'i",
+      "ingredients": "grønne kokebananer, kokosmelk, løk",
+      "preparation": "Kok skrelte bananer til møre, hell av vannet og la småkoke med kokosmelk og løk."
+    },
+    "649": {
+      "source": "WS:Koko alaisa",
+      "name": "Koko alaisa",
+      "ingredients": "ris, kakao, kokosmelk, sukker",
+      "preparation": "Kok risen myk, rør inn kakao, kokosmelk og sukker og la småkoke til kremet."
+    },
+    "650": {
+      "source": "WS:Palusami-inspired spinach",
+      "name": "Spinat inspirert av palusami",
+      "ingredients": "spinat, kokoskrem, løk",
+      "preparation": "Bak vasket spinat og løk med kokoskrem i en tildekket form til mørt. Tilpasset med spinat."
+    },
+    "651": {
+      "source": "TO:Lu pulu-inspired beef",
+      "name": "Storfekjøtt inspirert av lu pulu",
+      "ingredients": "kokt saltet storfekjøtt, spinat, kokosmelk, løk",
+      "preparation": "Bak kokt storfekjøtt, vasket spinat og løk med kokosmelk til rykende varmt. Tilpasset med spinat."
+    },
+    "652": {
+      "source": "TO:'Otai",
+      "name": "'Otai",
+      "ingredients": "vannmelon, kokosmelk, lime",
+      "preparation": "Vask skallet på melonen før den skjæres opp, mos fruktkjøttet med avkjølt kokosmelk og lime og server straks."
+    },
+    "653": {
+      "source": "TO:Topai",
+      "name": "Topai",
+      "ingredients": "mel, vann, bakepulver, kokosmelk",
+      "preparation": "Bland deigen, kok små deigboller til gjennomkokte og server med oppvarmet kokosmelk."
+    },
+    "654": {
+      "source": "TO:Faikakai mei",
+      "name": "Faikakai mei",
+      "ingredients": "spiselig brødfrukt, kokosmelk, sukker",
+      "preparation": "Skrell brødfrukten og fjern kjernen, kok til mør og server med forsiktig kokt kokos- og sukkersaus."
+    },
+    "655": {
+      "source": "PG:Kaukau with coconut",
+      "name": "Kaukau med kokos",
+      "ingredients": "søtpotet, kokosmelk, salt",
+      "preparation": "La skrelt søtpotet småkoke i kokosmelk til mør."
+    },
+    "656": {
+      "source": "PG:Saksak-inspired dumplings",
+      "name": "Deigboller inspirert av saksak",
+      "ingredients": "kommersiell sagostivelse, banan, kokosmelk",
+      "preparation": "Bland most banan og sagostivelse, damp små porsjoner til gjennomkokte og server med oppvarmet kokosmelk."
+    },
+    "657": {
+      "source": "PG:Coconut fish stew",
+      "name": "Fiskegryte med kokosmelk",
+      "ingredients": "fisk, kokosmelk, tomat, løk",
+      "preparation": "La grønnsakene småkoke i kokosmelk, tilsett fisk og kok til kjernetemperaturen er 63°C."
+    },
+    "658": {
+      "source": "PG:Pumpkin and greens",
+      "name": "Gresskar og bladgrønnsaker",
+      "ingredients": "gresskar, spinat, kokosmelk",
+      "preparation": "La gresskar småkoke til mykt, tilsett vasket spinat og kokosmelk og kok godt gjennom."
+    },
+    "659": {
+      "source": "VU:Tuluk-inspired parcels",
+      "name": "Pakker inspirert av tuluk",
+      "ingredients": "kommersielt bearbeidet spiselig kassavamel, kjøttdeig av storfe, løk, kokosmelk",
+      "preparation": "Tilbered kassavadeigen etter pakningsanvisningen, fyll med stekt kjøttdeig og løk, damp til deigen er gjennomkokt og fyllet når 74°C."
     }
   }
 };
