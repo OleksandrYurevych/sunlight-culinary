@@ -1,4 +1,4 @@
-/* Norsk bokmål: 660/1000 exact recipe rows. Incomplete; not enabled. */
+/* Norsk bokmål: complete 1000/1000 verified World cuisines recipes. */
 window.SUNLIGHT_CUISINES_NB={
   "labels": [
     "Verdens kjøkken",
@@ -3972,6 +3972,2046 @@ window.SUNLIGHT_CUISINES_NB={
       "name": "Pakker inspirert av tuluk",
       "ingredients": "kommersielt bearbeidet spiselig kassavamel, kjøttdeig av storfe, løk, kokosmelk",
       "preparation": "Tilbered kassavadeigen etter pakningsanvisningen, fyll med stekt kjøttdeig og løk, damp til deigen er gjennomkokt og fyllet når 74°C."
+    },
+    "660": {
+      "source": "VU:Simboro-inspired rolls",
+      "name": "Ruller inspirert av simboro",
+      "ingredients": "søtpotet, kålblader, kokosmelk",
+      "preparation": "Pakk revet søtpotet i forvellede kålblader og la småkoke i kokosmelk til mørt."
+    },
+    "661": {
+      "source": "VU:Island fish parcels",
+      "name": "Fiskepakker fra øyriket",
+      "ingredients": "fisk, kokosmelk, lime, bananblader av matkvalitet",
+      "preparation": "Pakk fisk med kokosmelk i rengjorte blader, damp til 63°C i kjernen og tilsett lime."
+    },
+    "662": {
+      "source": "VU:Breadfruit with coconut",
+      "name": "Brødfrukt med kokos",
+      "ingredients": "spiselig brødfrukt, kokosmelk, salt",
+      "preparation": "Skrell brødfrukten og fjern kjernen, kok til mør, tilsett kokosmelk og varm opp."
+    },
+    "663": {
+      "source": "SB:Coconut sweet potato mash",
+      "name": "Søtpotetmos med kokos",
+      "ingredients": "søtpotet, kokoskrem, salt",
+      "preparation": "Kok skrelt søtpotet, mos med kokoskrem og varm godt gjennom."
+    },
+    "664": {
+      "source": "SB:Baked plantains",
+      "name": "Ovnsbakte kokebananer",
+      "ingredients": "modne kokebananer, kokosmelk",
+      "preparation": "Skrell og skjær kokebananer i skiver, bak med kokosmelk til de er møre."
+    },
+    "665": {
+      "source": "SB:Tuna and pumpkin soup",
+      "name": "Tunfisk- og gresskarsuppe",
+      "ingredients": "tunfisk, gresskar, løk, kokosmelk",
+      "preparation": "La gresskar og løk småkoke til møre, tilsett tunfisk og kokosmelk, tilbered fisken til 63°C i kjernen."
+    },
+    "666": {
+      "source": "SB:Island greens with coconut",
+      "name": "Bladgrønnsaker med kokos fra øyriket",
+      "ingredients": "spinat, løk, kokosmelk",
+      "preparation": "La vasket spinat og løk småkoke i kokosmelk til mørt."
+    },
+    "667": {
+      "source": "BN:Nasi katok",
+      "name": "Nasi katok",
+      "ingredients": "ris, kylling, chili, løk",
+      "preparation": "Kok ris, stek eller ovnsstek kylling til 74°C i kjernen, server med kokt chili- og løksaus."
+    },
+    "668": {
+      "source": "BN:Kelupis",
+      "name": "Kelupis",
+      "ingredients": "klebrig ris, kokosmelk, bananblader av matkvalitet",
+      "preparation": "Pakk bløtlagt ris med kokosmelk i rengjorte blader og damp til risen er mør."
+    },
+    "669": {
+      "source": "BN:Pulut panggang",
+      "name": "Pulut panggang",
+      "ingredients": "klebrig ris, kokte reker, kokos, bananblader",
+      "preparation": "Fyll kokt klebrig ris med kokte reker og kokos, pakk i rengjorte blader av matkvalitet og grill til rykende varmt."
+    },
+    "670": {
+      "source": "BN:Kuih cincin",
+      "name": "Kuih cincin",
+      "ingredients": "rismel, palmesukker, vann, olje",
+      "preparation": "Bland mel med oppløst sukker, form små ringer og friter til helt gjennomstekte."
+    },
+    "671": {
+      "source": "TL:Ikan sabuko-inspired fish",
+      "name": "Fisk inspirert av ikan sabuko",
+      "ingredients": "fisk, tamarind, chili, hvitløk",
+      "preparation": "Krydre fisk med tamarind og krydder, grill til 63°C i kjernen."
+    },
+    "672": {
+      "source": "TL:Feijoada",
+      "name": "Feijoada",
+      "ingredients": "kokte bønner, svinekjøtt, tomat, løk",
+      "preparation": "La svinekjøtt småkoke med grønnsaker til trygt gjennomkokt og mørt, tilsett bønner og varm gjennom."
+    },
+    "673": {
+      "source": "TL:Bibinka-inspired coconut cake",
+      "name": "Kokoskake inspirert av bibinka",
+      "ingredients": "rismel, kokosmelk, egg, sukker",
+      "preparation": "Visp røren, bak til helt stivnet og midten når 71°C."
+    },
+    "674": {
+      "source": "TL:Corn and pumpkin soup",
+      "name": "Mais- og gresskarsuppe",
+      "ingredients": "mais, gresskar, løk, kraft",
+      "preparation": "La grønnsakene småkoke i kraft til møre."
+    },
+    "675": {
+      "source": "BT:Kewa datshi",
+      "name": "Kewa datshi",
+      "ingredients": "poteter, ost, chili, smør",
+      "preparation": "La potetskiver småkoke med chili til møre, tilsett pasteurisert ost og la smelte."
+    },
+    "676": {
+      "source": "BT:Shamu datshi",
+      "name": "Shamu datshi",
+      "ingredients": "dyrket sopp, ost, chili, løk",
+      "preparation": "Tilbered sopp med løk og chili grundig, tilsett ost og la smelte."
+    },
+    "677": {
+      "source": "BT:Jasha maru",
+      "name": "Jasha maru",
+      "ingredients": "kylling, ingefær, tomat, hvitløk, chili",
+      "preparation": "La kylling i terninger småkoke med grønnsaker og krydder til kyllingen når 74°C."
+    },
+    "678": {
+      "source": "BT:Hoentay-inspired dumplings",
+      "name": "Melboller inspirert av hoentay",
+      "ingredients": "bokhvetemel, nepeblader, ost, løk",
+      "preparation": "Fyll bokhvetedeig med tilberedte spiselige bladgrønnsaker og ost, damp til helt gjennomkokt."
+    },
+    "679": {
+      "source": "MV:Garudhiya",
+      "name": "Garudhiya",
+      "ingredients": "tunfisk, vann, salt, lime, løk",
+      "preparation": "La tunfisk småkoke til 63°C i kjernen, server kraften med lime og løk."
+    },
+    "680": {
+      "source": "MV:Mas riha",
+      "name": "Mas riha",
+      "ingredients": "tunfisk, kokosmelk, karrikrydder, løk",
+      "preparation": "La løk og krydder småkoke i kokosmelk, tilsett tunfisk og tilbered til 63°C."
+    },
+    "681": {
+      "source": "MV:Bajiya",
+      "name": "Bajiya",
+      "ingredients": "paideig, tilberedt tunfisk, løk, karrikrydder",
+      "preparation": "Fyll deigen med tilberedt tunfisk og løk, lukk og friter til helt gjennomstekt."
+    },
+    "682": {
+      "source": "MV:Saagu bondibai",
+      "name": "Saagu bondibai",
+      "ingredients": "sago av matkvalitet, kokosmelk, sukker, kardemomme",
+      "preparation": "Kok sago etter anvisning til gjennomsiktig, tilsett kokosmelk og krydder, la småkoke til tykt."
+    },
+    "683": {
+      "source": "AF:Kabuli palaw",
+      "name": "Kabuli palaw",
+      "ingredients": "ris, lammekjøtt, gulrøtter, rosiner, spisskummen",
+      "preparation": "La lam småkoke til mørt, kok ris i kraften, topp med stekte gulrøtter og rosiner."
+    },
+    "684": {
+      "source": "AF:Bolani",
+      "name": "Bolani",
+      "ingredients": "mel, vann, potet, vårløk",
+      "preparation": "Fyll tynn deig med kokt potetmos og vårløk, brett og stek til gjennomstekt."
+    },
+    "685": {
+      "source": "AF:Ashak",
+      "name": "Ashak",
+      "ingredients": "deig til fylte boller, purre, yoghurt, kjøttdeig av storfe",
+      "preparation": "Kok purrefylte boller til ferdige, server med yoghurt og kjøttsaus tilberedt til 71°C."
+    },
+    "686": {
+      "source": "AF:Firni",
+      "name": "Firni",
+      "ingredients": "melk, rismel, sukker, kardemomme",
+      "preparation": "Visp rismel inn i melk, la småkoke til helt gjennomkokt og tykt, avkjøl raskt."
+    },
+    "687": {
+      "source": "TM:Palaw",
+      "name": "Palaw",
+      "ingredients": "ris, lammekjøtt, gulrot, løk",
+      "preparation": "La lam og grønnsaker småkoke til møre, tilsett ris og vann, kok til mykt."
+    },
+    "688": {
+      "source": "TM:Ichlekli",
+      "name": "Ichlekli",
+      "ingredients": "mel, lammekjøttdeig, løk, vann",
+      "preparation": "Pakk krydret kjøtt i tynn deig og bak til fyllet når 71°C."
+    },
+    "689": {
+      "source": "TM:Gutap with greens",
+      "name": "Gutap med bladgrønnsaker",
+      "ingredients": "mel, vann, spinat, løk",
+      "preparation": "Fyll tynn deig med tilberedt spinat og løk, brett og stek til gjennomstekt."
+    },
+    "690": {
+      "source": "TM:Pishme",
+      "name": "Pishme",
+      "ingredients": "mel, gjær, melk, olje",
+      "preparation": "La deigen heve, skjær små biter og friter til helt gjennomstekte."
+    },
+    "691": {
+      "source": "KP:Onban-inspired rice soup",
+      "name": "Rissuppe inspirert av onban",
+      "ingredients": "ris, kylling, sopp, kraft",
+      "preparation": "Kok kylling til 74°C i kraft, tilsett tilberedt sopp og server over ris."
+    },
+    "692": {
+      "source": "KP:Nokdujeon",
+      "name": "Nokdujeon",
+      "ingredients": "mungbønner, løk, kimchi, olje",
+      "preparation": "Legg mungbønner i bløt i kjøleskap, mal dem, bland med grønnsaker og stek pannekaker til helt gjennomstekte."
+    },
+    "693": {
+      "source": "KP:Dubu bap-inspired tofu rice",
+      "name": "Tofuris inspirert av dubu bap",
+      "ingredients": "fast tofu, ris, chili, vårløk",
+      "preparation": "Stek tofulommer til varme, fyll med nykokt ris og krydre med chili og vårløk."
+    },
+    "694": {
+      "source": "KP:Songpyeon-inspired rice cakes",
+      "name": "Riskaker inspirert av songpyeon",
+      "ingredients": "rismel, vann, sesam, sukker",
+      "preparation": "Fyll risdeig med sesam og sukker, lukk og damp til helt gjennomkokt."
+    },
+    "695": {
+      "source": "BY:Machanka",
+      "name": "Machanka",
+      "ingredients": "svinekjøtt, løk, mel, rømme",
+      "preparation": "La svinekjøtt småkoke til mørt og trygt gjennomkokt, jevn sausen med mel og rømme, kok gjennom."
+    },
+    "696": {
+      "source": "BY:Kartofelnaya babka",
+      "name": "Kartofelnaya babka",
+      "ingredients": "potet, løk, egg, stekt bacon",
+      "preparation": "Bland revne poteter med løk, egg og bacon, bak til potetene er møre og midten når 71°C."
+    },
+    "697": {
+      "source": "BY:Kolduny",
+      "name": "Kolduny",
+      "ingredients": "poteter, svinekjøttdeig, løk, stivelse",
+      "preparation": "Pakk krydret svinekjøtt i revet potetblanding, stek forsiktig til fyllet når 71°C."
+    },
+    "698": {
+      "source": "BY:Krambambula-inspired spiced tea",
+      "name": "Krydderte inspirert av krambambula",
+      "ingredients": "te, honning, kanel, nellik",
+      "preparation": "La te trekke med krydder, sil og tilsett honning. Alkoholfri variant."
+    },
+    "699": {
+      "source": "RU:Shchi",
+      "name": "Shchi",
+      "ingredients": "kål, potet, gulrot, løk, kraft",
+      "preparation": "La hakkede grønnsaker småkoke i kraft til møre."
+    },
+    "700": {
+      "source": "RU:Pelmeni",
+      "name": "Pelmeni",
+      "ingredients": "mel, vann, kjøttdeig av storfe og svin, løk",
+      "preparation": "Fyll deigsirkler med kjøtt, lukk og kok til fyllet når 71°C."
+    },
+    "701": {
+      "source": "RU:Blini",
+      "name": "Blini",
+      "ingredients": "mel, melk, egg, smør",
+      "preparation": "Visp røren og stek tynne pannekaker til gjennomstekte på begge sider."
+    },
+    "702": {
+      "source": "RU:Rassolnik",
+      "name": "Rassolnik",
+      "ingredients": "byggryn, poteter, sylteagurk, gulrot, kraft",
+      "preparation": "La bygg og grønnsaker småkoke til møre, tilsett sylteagurk og varm gjennom."
+    },
+    "703": {
+      "source": "AD:Escudella",
+      "name": "Escudella",
+      "ingredients": "storfekjøtt, kylling, kokte kikerter, potet, kål",
+      "preparation": "La storfekjøtt småkoke til mørt, tilsett kylling og grønnsaker, tilbered kyllingen til 74°C, tilsett kikerter og varm opp."
+    },
+    "704": {
+      "source": "AD:Trout with almonds",
+      "name": "Ørret med mandler",
+      "ingredients": "ørret, mandler, sitron, smør",
+      "preparation": "Tilbered ørret til 63°C i kjernen og server med ristede mandler og sitron."
+    },
+    "705": {
+      "source": "AD:Canelons",
+      "name": "Canelons",
+      "ingredients": "pastarør, tilberedt kjøttdeig, melk, mel, ost",
+      "preparation": "Fyll pasta med tilberedt kjøtt, dekk med melkesaus og ost, bak til pastaen er mør og fyllet når 74°C."
+    },
+    "706": {
+      "source": "AD:Coca with apple",
+      "name": "Coca med eple",
+      "ingredients": "mel, gjær, olje, epler, sukker",
+      "preparation": "Kjevle hevet deig, topp med epleskiver og sukker, bak til gjennomstekt."
+    },
+    "707": {
+      "source": "MC:Socca",
+      "name": "Socca",
+      "ingredients": "kikertmel, vann, olivenolje, salt",
+      "preparation": "Bland røren og stek tynt i varm ovn til helt gjennomstekt og sprø."
+    },
+    "708": {
+      "source": "MC:Pissaladière",
+      "name": "Pissaladière",
+      "ingredients": "brøddeig, løk, ansjos, oliven",
+      "preparation": "Topp deigen med mykstekt løk, spiseklar ansjos og oliven, bak til deigen er gjennomstekt."
+    },
+    "709": {
+      "source": "MC:Fougasse monégasque-inspired bread",
+      "name": "Brød inspirert av fougasse monégasque",
+      "ingredients": "mel, gjær, sukker, anis, appelsinblomstvann",
+      "preparation": "Elt søt deig med blomstervann av matkvalitet, la heve og bak til gjennomstekt."
+    },
+    "710": {
+      "source": "MC:Mediterranean stuffed vegetables",
+      "name": "Fylte middelhavsgrønnsaker",
+      "ingredients": "squash, tomat, kjøttdeig av storfe, løk, urter",
+      "preparation": "Fyll uthulte grønnsaker med krydret kjøtt og bak til fyllet når 71°C."
+    },
+    "711": {
+      "source": "SM:Torta tre monti-inspired wafers",
+      "name": "Vaffelkjeks inspirert av torta tre monti",
+      "ingredients": "vaffelplater, hasselnøttkrem, sjokolade",
+      "preparation": "Legg ferdige vaffelplater lagvis med hasselnøttkrem og dekk kantene med smeltet sjokolade."
+    },
+    "712": {
+      "source": "SM:Passatelli in broth",
+      "name": "Passatelli i kraft",
+      "ingredients": "brødsmuler, parmesan, egg, kraft",
+      "preparation": "Bland smuler, ost og egg, press til korte strimler og la småkoke til gjennomkokt."
+    },
+    "713": {
+      "source": "SM:Strozzapreti with tomato",
+      "name": "Strozzapreti med tomat",
+      "ingredients": "mel, vann, tomat, hvitløk, olivenolje",
+      "preparation": "Tvinn deigstrimler, kok til ferdige og server med småkokt tomatsaus."
+    },
+    "714": {
+      "source": "SM:Bustrengo-inspired cake",
+      "name": "Kake inspirert av bustrengo",
+      "ingredients": "maismel, mel, melk, eple, rosiner, egg",
+      "preparation": "Bland røren med frukt og bak til helt gjennomstekt og midten når 71°C."
+    },
+    "715": {
+      "source": "UA:Deruny",
+      "name": "Deruny",
+      "ingredients": "poteter, løk, egg, mel, olje",
+      "preparation": "Riv poteter og løk, press ut overflødig væske, bland med egg og mel. Stek små pannekaker på begge sider til gjennomstekte."
+    },
+    "716": {
+      "source": "UA:Kapusniak",
+      "name": "Kapusniak",
+      "ingredients": "surkål, poteter, hirse, løk, gulrot, kraft",
+      "preparation": "La poteter og skylt hirse småkoke i kraft, tilsett stekte grønnsaker og surkål, kok til mørt."
+    },
+    "717": {
+      "source": "MD:Colțunași with cheese",
+      "name": "Colțunași med ost",
+      "ingredients": "mel, vann, egg, ferskost, salt",
+      "preparation": "Elt deigen, kjevle tynt, fyll sirkler med ost og lukk. Kok til deigen er gjennomkokt."
+    },
+    "718": {
+      "source": "GE:Ajapsandali",
+      "name": "Ajapsandali",
+      "ingredients": "aubergine, paprika, tomater, løk, hvitløk, basilikum",
+      "preparation": "Stek grønnsaksterninger hver for seg, bland med tomater og hvitløk, la småkoke til mørt og tilsett basilikum."
+    },
+    "719": {
+      "source": "AM:Gata",
+      "name": "Gata",
+      "ingredients": "mel, smør, sukker, yoghurt, egg",
+      "preparation": "Lag en myk yoghurtdeig, fyll med en smuldrete blanding av smør, mel og sukker, lukk og bak ved 180°C til gyllen og gjennomstekt."
+    },
+    "720": {
+      "source": "PL:Żurek",
+      "name": "Żurek",
+      "ingredients": "surdeigsstarter av rug, poteter, merian, kraft, tilberedt pølse",
+      "preparation": "Kok poteter i kraft, rør inn rugstarter og merian, la småkoke og tilsett tilberedt pølse; varm gjennom."
+    },
+    "721": {
+      "source": "IT:Pasta alla Norma",
+      "name": "Pasta alla Norma",
+      "ingredients": "pasta, aubergine, tomater, basilikum, saltet ricotta",
+      "preparation": "Stek eller ovnsbak aubergine, la tomatsaus småkoke, bland med kokt pasta og avslutt med basilikum og revet ricotta."
+    },
+    "722": {
+      "source": "FR:Tarte Tatin",
+      "name": "Tarte Tatin",
+      "ingredients": "epler, smør, sukker, paideig",
+      "preparation": "Karamelliser eplene i smør og sukker i en ildfast panne, dekk med paideig og bak til gyllen. Avkjøl kort før den vendes forsiktig."
+    },
+    "723": {
+      "source": "GR:Briam",
+      "name": "Briam",
+      "ingredients": "poteter, squash, tomater, løk, olivenolje, oregano",
+      "preparation": "Skjær grønnsaker i skiver, vend med olje og oregano og bak ved 190°C til alle grønnsakene er møre."
+    },
+    "724": {
+      "source": "TR:Piyaz",
+      "name": "Piyaz",
+      "ingredients": "kokte hvite bønner, løk, persille, sitron, olivenolje",
+      "preparation": "Bland avrente kokte bønner med løkskiver og persille. Vend med sitron og olivenolje; server avkjølt."
+    },
+    "725": {
+      "source": "JP:Kinpira gobo",
+      "name": "Kinpira gobo",
+      "ingredients": "borrerot, gulrot, soyasaus, mirin, sesamolje",
+      "preparation": "Skjær vasket borrerot av matkvalitet og gulrot i tynne staver, wokstek i sesamolje, tilsett soyasaus og mirin og stek til møre med tyggemotstand."
+    },
+    "726": {
+      "source": "ES:Pan con tomate",
+      "name": "Pan con tomate",
+      "ingredients": "brød, moden tomat, olivenolje, hvitløk, salt",
+      "preparation": "Rist brødet, gni med hvitløk og snittflaten av tomaten, drypp over olje og krydre."
+    },
+    "727": {
+      "source": "PT:Migas",
+      "name": "Migas",
+      "ingredients": "gammelt brød, hvitløk, olivenolje, vann, salt",
+      "preparation": "Mykne brødet med vann, stek hvitløk i olje, tilsett brød og rør til en sammenhengende gyllen blanding dannes."
+    },
+    "728": {
+      "source": "DE:Rote Grütze",
+      "name": "Rote Grütze",
+      "ingredients": "røde bær, sukker, vann, maisstivelse",
+      "preparation": "La bær småkoke med sukker, rør inn stivelse oppløst i kaldt vann, kok kort til tykt og avkjøl."
+    },
+    "729": {
+      "source": "AT:Käsespätzle",
+      "name": "Käsespätzle",
+      "ingredients": "mel, egg, vann, ost, løk",
+      "preparation": "Press myk eggedeig i kokende vann, kok til ferdig, la renne av og legg lagvis med ost og stekt løk."
+    },
+    "730": {
+      "source": "RO:Salată de boeuf",
+      "name": "Salată de boeuf",
+      "ingredients": "tilberedt storfekjøtt, kokte poteter, gulrøtter, sylteagurk, erter, majones",
+      "preparation": "Skjær avkjølte kokte ingredienser i terninger, bland med sylteagurk, erter og majones; oppbevar i kjøleskap til servering."
+    },
+    "731": {
+      "source": "BG:Kavarma",
+      "name": "Kavarma",
+      "ingredients": "svinekjøtt, løk, paprika, sopp, tomat, paprikapulver",
+      "preparation": "Brun svinekjøtt i terninger, tilsett grønnsaker og krydder, dekk til og la småkoke til mørt og kjøttet når minst 63°C med tre minutters hvile."
+    },
+    "732": {
+      "source": "HU:Rakott krumpli",
+      "name": "Rakott krumpli",
+      "ingredients": "kokte poteter, hardkokte egg, tilberedt pølse, rømme",
+      "preparation": "Legg potetskiver, egg og pølse lagvis med rømme i ildfast form; bak ved 180°C til rykende varmt."
+    },
+    "733": {
+      "source": "CZ:Šopský salát",
+      "name": "Šopský salát",
+      "ingredients": "tomater, agurk, paprika, løk, ost i saltlake",
+      "preparation": "Hakk vaskede grønnsaker, vend med olje og eddik og topp med revet ost; en tsjekkisk variant av balkansalaten."
+    },
+    "734": {
+      "source": "SK:Bryndzové pirohy",
+      "name": "Bryndzové pirohy",
+      "ingredients": "mel, poteter, bryndzaost, egg, rømme",
+      "preparation": "Lag potetfyll med bryndza, lukk inne i tynne deigsirkler, kok til deigen er helt gjennomkokt og server med rømme."
+    },
+    "735": {
+      "source": "RS:Sataraš",
+      "name": "Sataraš",
+      "ingredients": "paprika, tomater, løk, olje, salt",
+      "preparation": "Stek løk og paprikaskiver, tilsett tomater og la småkoke til grønnsakene mykner og væsken reduseres."
+    },
+    "736": {
+      "source": "IN:Poha",
+      "name": "Poha",
+      "ingredients": "risflak, løk, sennepsfrø, gurkemeie, erter, sitron",
+      "preparation": "Skyll risflakene kort og la renne av. Fres sennepsfrø i olje, tilbered løk og erter, tilsett gurkemeie og ris, damp til varmt og avslutt med sitron."
+    },
+    "737": {
+      "source": "CN:Di san xian",
+      "name": "Di san xian",
+      "ingredients": "potet, aubergine, grønn paprika, hvitløk, soyasaus, stivelse",
+      "preparation": "Tilbered oppskårne grønnsaker til møre, bland deretter i varm panne med hvitløk, soyasaus og litt stivelsesjevning til blankt."
+    },
+    "738": {
+      "source": "KR:Oi muchim",
+      "name": "Oi muchim",
+      "ingredients": "agurk, hvitløk, gochugaru, eddik, sesamolje",
+      "preparation": "Skjær vasket agurk i skiver, bland med hvitløk, chili, eddik og sesamolje og server avkjølt."
+    },
+    "739": {
+      "source": "TH:Som tam",
+      "name": "Som tam",
+      "ingredients": "grønn papaya, tomater, lime, chili, hvitløk, fiskesaus, peanøtter",
+      "preparation": "Støt hvitløk og chili lett, tilsett strimlet vasket papaya og tomater, smak til med lime og fiskesaus, topp med peanøtter."
+    },
+    "740": {
+      "source": "VN:Đậu hũ sốt cà chua",
+      "name": "Đậu hũ sốt cà chua",
+      "ingredients": "fast tofu, tomater, vårløk, hvitløk, soyasaus",
+      "preparation": "Stek tofuterninger, la tomater småkoke med hvitløk og soyasaus, tilsett tofu og varm gjennom; avslutt med vårløk."
+    },
+    "741": {
+      "source": "MX:Calabacitas",
+      "name": "Calabacitas",
+      "ingredients": "squash, mais, tomater, løk, chili, ost",
+      "preparation": "Stek løk og squash, tilsett mais, tomater og chili, tilbered til mørt og dryss over ost."
+    },
+    "742": {
+      "source": "BR:Beijinho",
+      "name": "Beijinho",
+      "ingredients": "søtet kondensert melk, revet kokos, smør",
+      "preparation": "Rør kondensert melk, kokos og smør over svak varme til tykt. Avkjøl, trill til kuler og dekk med kokos."
+    },
+    "743": {
+      "source": "PE:Solterito",
+      "name": "Solterito",
+      "ingredients": "kokte bondebønner, mais, tomat, løk, ferskost, oliven",
+      "preparation": "Bland avkjølte kokte bønner og mais med grønnsaksterninger, ost og oliven; smak til med eddik og olje."
+    },
+    "744": {
+      "source": "LB:Fattoush",
+      "name": "Fattoush",
+      "ingredients": "salat, agurk, tomat, reddik, pitabrød, sumak, sitron",
+      "preparation": "Rist pitabrødbiter, hakk vaskede grønnsaker og vend med sitron, olje og sumak; tilsett pitabrød rett før servering."
+    },
+    "745": {
+      "source": "MA:Taktouka",
+      "name": "Taktouka",
+      "ingredients": "grønn paprika, tomater, hvitløk, paprikapulver, olivenolje",
+      "preparation": "Ovnsbak og skrell paprika, hakk og la småkoke med tomater, hvitløk, olje og paprikapulver til tykt."
+    },
+    "746": {
+      "source": "EG:Dukkah",
+      "name": "Dukkah",
+      "ingredients": "hasselnøtter, sesam, korianderfrø, spisskummen, salt",
+      "preparation": "Rist nøtter og krydder hver for seg, avkjøl og knus grovt. Server som krydderblanding med brød og olivenolje."
+    },
+    "747": {
+      "source": "KE:Maharagwe",
+      "name": "Maharagwe",
+      "ingredients": "kokte kidneybønner, kokosmelk, tomat, løk, karrikrydder",
+      "preparation": "Stek løk og tomater, tilsett kokte bønner, krydder og kokosmelk, la småkoke til varmt og kremet."
+    },
+    "748": {
+      "source": "ZA:Morogo",
+      "name": "Morogo",
+      "ingredients": "spiselige bladgrønnsaker, løk, tomat, olje",
+      "preparation": "Vask spiselige bladgrønnsaker grundig, stek løk og tomat, tilsett hakkede blader og tilbered til mørt."
+    },
+    "749": {
+      "source": "US:Succotash",
+      "name": "Succotash",
+      "ingredients": "mais, kokte limabønner, løk, paprika, smør",
+      "preparation": "Stek løk og paprika i smør, tilsett mais og helt gjennomkokte bønner og varm til grønnsakene er møre."
+    },
+    "750": {
+      "source": "CA:Nanaimo bars",
+      "name": "Nanaimo-ruter",
+      "ingredients": "kjekssmuler, kakao, kokos, smør, vaniljekrempulver, sjokolade, melis",
+      "preparation": "Press en eggfri smulebunn med kakao, kokos og smeltet smør i en form. Avkjøl, bre over smørkrem med vaniljekrempulver, topp med smeltet sjokolade og sett i kjøleskap."
+    },
+    "751": {
+      "source": "AU:Pikelets",
+      "name": "Pikelets",
+      "ingredients": "mel, melk, egg, sukker, bakepulver",
+      "preparation": "Visp ingrediensene til en glatt røre og stek små pannekaker på en lett smurt panne til begge sider er gylne og midten er gjennomstekt."
+    },
+    "752": {
+      "source": "UA:Kutia",
+      "name": "Kutia",
+      "ingredients": "hele hvetekorn, valmuefrø, honning, valnøtter",
+      "preparation": "Kok bløtlagt hvete til mør. Bland med malte valmuefrø, honning og hakkede nøtter."
+    },
+    "753": {
+      "source": "UA:Uzvar",
+      "name": "Uzvar",
+      "ingredients": "tørkede epler, pærer, svisker, vann",
+      "preparation": "Skyll tørket frukt, la småkoke i vann til myk, dekk til og la trekke. Server avkjølt."
+    },
+    "754": {
+      "source": "UA:Pampushky with garlic",
+      "name": "Pampushky med hvitløk",
+      "ingredients": "mel, gjær, vann, olje, hvitløk, dill",
+      "preparation": "Elt gjærdeig, la heve, form boller og bak ved 190°C til gjennomstekte. Pensle med hvitløksolje og dill."
+    },
+    "755": {
+      "source": "MD:Învârtită with pumpkin",
+      "name": "Învârtită med gresskar",
+      "ingredients": "mel, vann, olje, gresskar, sukker",
+      "preparation": "Strekk den myke deigen tynt, strø over revet gresskar og sukker, rull til spiral og bak ved 180°C til gjennomstekt."
+    },
+    "756": {
+      "source": "GE:Chvishtari",
+      "name": "Chvishtari",
+      "ingredients": "maismel, vann, sulguniost, olje",
+      "preparation": "Bland maismel med vann og revet ost, form kaker og stek i panne til gylne og gjennomstekte."
+    },
+    "757": {
+      "source": "GE:Badrijani nigvzit",
+      "name": "Badrijani nigvzit",
+      "ingredients": "aubergine, valnøtter, hvitløk, koriander, eddik",
+      "preparation": "Ovnsbak tynne aubergineskiver til møre. Blend valnøtter med hvitløk, krydder og eddik, bre på skivene og rull sammen."
+    },
+    "758": {
+      "source": "AM:Mshosh",
+      "name": "Mshosh",
+      "ingredients": "linser, tørkede aprikoser, valnøtter, løk",
+      "preparation": "Kok linser til møre, tilsett stekt løk, hakkede aprikoser og valnøtter og varm gjennom."
+    },
+    "759": {
+      "source": "PL:Krupnik",
+      "name": "Krupnik",
+      "ingredients": "byggryn, poteter, gulrøtter, løk, kraft",
+      "preparation": "La skylte byggryn småkoke i kraft, tilsett grønnsaksterninger og kok til bygg og poteter er møre."
+    },
+    "760": {
+      "source": "PL:Racuchy with apples",
+      "name": "Racuchy med epler",
+      "ingredients": "mel, melk, egg, gjær, epler",
+      "preparation": "Bland en gjærrøre, la den heve, vend inn epler i skiver og stek små pannekaker til de er gjennomstekte."
+    },
+    "761": {
+      "source": "IT:Panzanella",
+      "name": "Panzanella-brødsalat",
+      "ingredients": "gammelt brød, tomater, agurk, rødløk, basilikum, olivenolje",
+      "preparation": "Mykne brødet kort i vann, klem ut vannet og vend det med hakkede grønnsaker, basilikum, eddik og olje."
+    },
+    "762": {
+      "source": "IT:Pasta e ceci",
+      "name": "Pasta e ceci med kikerter",
+      "ingredients": "pasta, kokte kikerter, hvitløk, rosmarin, tomat",
+      "preparation": "La kikertene småkoke med hvitløk, rosmarin og tomater. Tilsett pasta og nok vann til å koke den mør."
+    },
+    "763": {
+      "source": "FR:Soupe à l’oignon",
+      "name": "Fransk løksuppe",
+      "ingredients": "løk, smør, kraft, brød, ost",
+      "preparation": "Karamelliser løk i skiver langsomt, tilsett kraft og la det småkoke. Topp med ristet brød og ost, og gratiner under grillen til osten smelter."
+    },
+    "764": {
+      "source": "FR:Clafoutis",
+      "name": "Clafoutis med kirsebær",
+      "ingredients": "steinfrie kirsebær, melk, egg, mel, sukker",
+      "preparation": "Legg kirsebærene i en smurt form, hell over eggerøren og stek ved 180°C til den har stivnet og er gjennomstekt."
+    },
+    "765": {
+      "source": "GR:Revithada",
+      "name": "Revithada-kikertgryte",
+      "ingredients": "kikerter, løk, olivenolje, sitron",
+      "preparation": "Bløtlegg kikertene, hell av vannet og kok i friskt vann med løk og olje til de er helt møre. Avslutt med sitron."
+    },
+    "766": {
+      "source": "TR:Ezogelin soup",
+      "name": "Ezogelin-linsesuppe",
+      "ingredients": "røde linser, bulgur, ris, løk, tomatpuré, mynte",
+      "preparation": "Fres løk og tomatpuré, tilsett skylte linser, bulgur, ris og vann, la det småkoke til alt er mørt, og smak til med tørket mynte."
+    },
+    "767": {
+      "source": "JP:Nasu dengaku",
+      "name": "Nasu dengaku-misobakt aubergine",
+      "ingredients": "aubergine, miso, mirin, sukker, olje",
+      "preparation": "Del auberginen i to, snitt fruktkjøttet og bak til det er mykt. Pensle med en glasur av miso, mirin og sukker og gratiner kort under grillen."
+    },
+    "768": {
+      "source": "JP:Okayu",
+      "name": "Okayu-risgrøt",
+      "ingredients": "ris, vann, salt",
+      "preparation": "Skyll risen og la den småkoke forsiktig i rikelig vann til den er svært myk og grøtaktig. Krydre lett."
+    },
+    "769": {
+      "source": "IN:Besan chilla",
+      "name": "Besan chilla-kikertpannekaker",
+      "ingredients": "kikertmel, vann, løk, spisskummen, chili",
+      "preparation": "Visp sammen mel, vann, hakket løk og krydder. Stek tynne pannekaker på begge sider til røren er helt stivnet."
+    },
+    "770": {
+      "source": "IN:Lemon rice",
+      "name": "Sitronris",
+      "ingredients": "kokt ris, sitron, sennepsfrø, gurkemeie, peanøtter",
+      "preparation": "Rist sennepsfrø og peanøtter i olje, tilsett gurkemeie og nykokt ris, vend sammen og avslutt med sitronsaft."
+    },
+    "771": {
+      "source": "CN:Smashed cucumber salad",
+      "name": "Knust agurksalat",
+      "ingredients": "agurk, hvitløk, riseddik, soyasaus, sesamolje",
+      "preparation": "Vask agurken, knus den lett og skjær den i biter, og vend sammen med hvitløk, eddik, soyasaus og olje."
+    },
+    "772": {
+      "source": "KR:Hobak bokkeum",
+      "name": "Hobak bokkeum-stekt squash",
+      "ingredients": "squash, hvitløk, vårløk, sesamolje, salt",
+      "preparation": "Skjær squashen i skiver og fres den med hvitløk til den er mør med litt tyggemotstand, og tilsett vårløk og sesamolje."
+    },
+    "773": {
+      "source": "TH:Kluai buat chi",
+      "name": "Kluai buat chi-bananer i kokosmelk",
+      "ingredients": "bananer, kokosmelk, sukker, salt",
+      "preparation": "La bananene i skiver småkoke forsiktig i kokosmelk med sukker og en klype salt til de er møre."
+    },
+    "774": {
+      "source": "VN:Rau muống xào tỏi",
+      "name": "Rau muống xào tỏi-vannspinat med hvitløk",
+      "ingredients": "dyrket vannspinat, hvitløk, olje, salt",
+      "preparation": "Vask de dyrkede bladgrønnsakene grundig, forvell dem i kokende vann og wok dem deretter med hvitløk til de er gjennomkokte."
+    },
+    "775": {
+      "source": "MX:Sopa de tortilla",
+      "name": "Sopa de tortilla-tortillasuppe",
+      "ingredients": "maistortillaer, tomater, kraft, løk, chili, avokado",
+      "preparation": "Rist tortillaremsene. Kjør kokte tomater og løk til en jevn blanding, la den småkoke med kraft og chili, og server med remsene og avokado."
+    },
+    "776": {
+      "source": "BR:Cuscuz nordestino",
+      "name": "Cuscuz nordestino-maiscouscous",
+      "ingredients": "maismel i flak, vann, salt, smør",
+      "preparation": "Fukt maismelet med saltet vann, la det hvile kort og damp til det er helt gjennomkokt. Server med smør."
+    },
+    "777": {
+      "source": "AR:Pastel de papa",
+      "name": "Pastel de papa-potetform",
+      "ingredients": "poteter, kjøttdeig av storfe, løk, paprika, smør",
+      "preparation": "Stek kjøttdeigen sammen med løken til den når 71°C. Dekk med potetmos og bak til retten er rykende varm og gyllen."
+    },
+    "778": {
+      "source": "PE:Arroz con leche peruano",
+      "name": "Peruansk risgrøt",
+      "ingredients": "ris, melk, kondensert melk, kanel, nellik",
+      "preparation": "Kok risen med vann og krydder til den er mør, tilsett melk og kondensert melk og rør på svak varme til grøten er kremet."
+    },
+    "779": {
+      "source": "LB:Loubieh bi zeit",
+      "name": "Loubieh bi zeit-grønne bønner",
+      "ingredients": "grønne bønner, tomater, løk, hvitløk, olivenolje",
+      "preparation": "Fres løk og hvitløk, tilsett rensede bønner og tomater, og la det småkoke til bønnene er helt møre."
+    },
+    "780": {
+      "source": "EG:Bessara",
+      "name": "Bessara-bønnepuré",
+      "ingredients": "delte favabønner, løk, hvitløk, koriander, urter",
+      "preparation": "Kok bløtlagte, delte favabønner med løk til de er myke, kjør til en puré med urter og krydder, varm opp og topp med stekt løk."
+    },
+    "781": {
+      "source": "MA:Harcha",
+      "name": "Harcha-semuljebrød",
+      "ingredients": "semulegryn, smør, melk, bakepulver, salt",
+      "preparation": "Smuldre smøret inn i semulegrynene, tilsett melk til en myk deig, form flate rundstykker og stek på takke til de er gjennomstekte."
+    },
+    "782": {
+      "source": "ET:Fosolia",
+      "name": "Fosolia-bønner og gulrøtter",
+      "ingredients": "grønne bønner, gulrøtter, løk, hvitløk, olje",
+      "preparation": "Fres løk og hvitløk, tilsett gulrøtter i skiver og rensede bønner, dekk til og kok til de er møre."
+    },
+    "783": {
+      "source": "NG:Ewa agoyin",
+      "name": "Ewa agoyin-bønnemos",
+      "ingredients": "svartøyebønner, løk, tørket chili, olje",
+      "preparation": "Kok bløtlagte bønner i friskt vann til de er svært myke, og mos dem. Tilbered finhakket løk og chili i olje separat til sausen."
+    },
+    "784": {
+      "source": "US:Hush puppies",
+      "name": "Hush puppies-friterte maisboller",
+      "ingredients": "maismel, mel, egg, melk, løk, bakepulver",
+      "preparation": "Bland en tykk røre med finhakket løk, og friter små skjeer av røren i olje til de er gylne og gjennomstekte."
+    },
+    "785": {
+      "source": "CA:Toutons",
+      "name": "Toutons-stekte brødkaker",
+      "ingredients": "brøddeig, olje, melasse",
+      "preparation": "Flat ut små porsjoner hevet brøddeig, stek dem på begge sider i panne til de er gjennomstekte, og server med melasse."
+    },
+    "786": {
+      "source": "NZ:Cheese scones",
+      "name": "Ostescones",
+      "ingredients": "mel, bakepulver, smør, melk, ost",
+      "preparation": "Smuldre smøret i mel og bakepulver, bland inn ost og melk, del deigen i porsjoner og stek ved 200°C til de er gjennomstekte."
+    },
+    "787": {
+      "source": "SE:Äppelkaka",
+      "name": "Svensk eplekake",
+      "ingredients": "epler, mel, smør, sukker, kanel",
+      "preparation": "Dekk eplene i skiver med smuldredeig av smør og mel, og bak ved 180°C til eplene er møre."
+    },
+    "788": {
+      "source": "SE:Kladdkaka",
+      "name": "Kladdkaka-svensk sjokoladekake",
+      "ingredients": "smør, kakao, mel, sukker, egg",
+      "preparation": "Bland smeltet smør med resten av ingrediensene og stek ved 175°C til kaken har stivnet og midten når 71°C."
+    },
+    "789": {
+      "source": "NO:Tilslørte bondepiker",
+      "name": "Tilslørte bondepiker",
+      "ingredients": "eplekompott, brødsmuler, smør, pisket krem",
+      "preparation": "Rist brødsmulene i smør, avkjøl og legg lagvis med eplekompott og krem. Oppbevar i kjøleskap."
+    },
+    "790": {
+      "source": "FI:Vispipuuro",
+      "name": "Vispipuuro-pisket tyttebærgrøt",
+      "ingredients": "tyttebær, vann, semulegryn, sukker",
+      "preparation": "Kok bærene i vann, visp inn semulegryn og kok til grøten tykner. Avkjøl og pisk til den er luftig."
+    },
+    "791": {
+      "source": "DK:Koldskål",
+      "name": "Dansk koldskål",
+      "ingredients": "kjernemelk, yoghurt, sitron, vanilje, sukker",
+      "preparation": "Visp pasteuriserte meieriprodukter sammen med sitron, sukker og vanilje, avkjøl og server med kjeks."
+    },
+    "792": {
+      "source": "IS:Hrísgrjónagrautur",
+      "name": "Hrísgrjónagrautur-islandsk risgrøt",
+      "ingredients": "ris, melk, vann, kanel, salt",
+      "preparation": "La risen småkoke i vann, tilsett melk og kok forsiktig til grøten er kremet. Dryss med kanel."
+    },
+    "793": {
+      "source": "NL:Wentelteefjes",
+      "name": "Wentelteefjes-arme riddere",
+      "ingredients": "brød, melk, egg, kanel, smør",
+      "preparation": "Dypp brødet i sammenvispet egg og melk, stek på begge sider til egget er helt gjennomstekt."
+    },
+    "794": {
+      "source": "BE:Speculoos",
+      "name": "Speculoos-krydderkjeks",
+      "ingredients": "mel, smør, brunt sukker, kanel, krydder",
+      "preparation": "Bland en krydret kjeksdeig, avkjøl, kjevle tynt og stek ved 175°C til kjeksene er sprø."
+    },
+    "795": {
+      "source": "CH:Maluns",
+      "name": "Maluns-potetsmuler",
+      "ingredients": "kokte poteter, mel, smør, salt",
+      "preparation": "Riv avkjølte, kokte poteter, gni dem sammen med mel og stek i smør under omrøring til det dannes gylne smuler."
+    },
+    "796": {
+      "source": "HR:Zagorski štrukli",
+      "name": "Zagorski štrukli-ostefylt bakverk",
+      "ingredients": "mel, vann, ferskost, egg, rømme",
+      "preparation": "Rull tynn deig rundt et fyll av ost og egg, skjær i porsjoner og bak med rømme til alt er gjennomstekt."
+    },
+    "797": {
+      "source": "SI:Prežganka",
+      "name": "Prežganka-melsuppe",
+      "ingredients": "mel, smør, vann, karve, egg",
+      "preparation": "Rist melet i smør, visp inn vann og karve, la det småkoke og rør inn sammenvispet egg til egget er kokt."
+    },
+    "798": {
+      "source": "EE:Kissell",
+      "name": "Kissell-bærdessert",
+      "ingredients": "bær, vann, sukker, potetstivelse",
+      "preparation": "La bærene småkoke, tilsett stivelsen utrørt i kaldt vann, rør til desserten tykner og avkjøl."
+    },
+    "799": {
+      "source": "LV:Debesmanna",
+      "name": "Debesmanna-pisket tranebærgrøt",
+      "ingredients": "tranebær, semulegryn, vann, sukker",
+      "preparation": "Kok tranebærene i vann, sil om ønskelig, tilsett semulegryn og kok. Avkjøl og pisk."
+    },
+    "800": {
+      "source": "LT:Kepta duona",
+      "name": "Kepta duona-stekt rugbrød",
+      "ingredients": "rugbrød, olje, hvitløk, salt",
+      "preparation": "Skjær brødet i strimler, stek til det er sprøtt og gni med hvitløk. Krydre lett."
+    },
+    "801": {
+      "source": "GB:Pease pudding",
+      "name": "Pease pudding-ertemos",
+      "ingredients": "gule splitterter, løk, smør, salt",
+      "preparation": "La skylte splitterter småkoke med løk til de er svært myke, hell av overflødig vann og mos med smør."
+    },
+    "802": {
+      "source": "IE:Barmbrack",
+      "name": "Barmbrack-rosinbrød",
+      "ingredients": "mel, rosiner, te, sukker, egg, bakepulver",
+      "preparation": "Bløtlegg rosinene i te, bland med mel, egg og hevemiddel, og stek ved 170°C til brødet er gjennomstekt."
+    },
+    "803": {
+      "source": "ID:Perkedel kentang",
+      "name": "Perkedel kentang-potetkaker",
+      "ingredients": "poteter, sjalottløk, hvitløk, egg, olje",
+      "preparation": "Mos kokte poteter med stekt sjalottløk og hvitløk, form kaker, dypp dem i egg og stek til de er gjennomstekte."
+    },
+    "804": {
+      "source": "PH:Ginataang kalabasa",
+      "name": "Ginataang kalabasa-grønnsaker i kokosmelk",
+      "ingredients": "gresskar, kokosmelk, hvitløk, løk, grønne bønner",
+      "preparation": "Fres løk og hvitløk, tilsett gresskar og kokosmelk og la det småkoke med bønnene til alle grønnsakene er møre."
+    },
+    "805": {
+      "source": "MY:Kuih ketayap",
+      "name": "Kuih ketayap-pandanpannekaker",
+      "ingredients": "mel, egg, kokosmelk, pandan, revet kokos, palmesukker",
+      "preparation": "Stek tynne pandanpannekaker. La kokos småkoke med sukker, fyll pannekakene og rull dem sammen."
+    },
+    "806": {
+      "source": "SG:Tau suan",
+      "name": "Tau suan-mungbønnedessert",
+      "ingredients": "delte mungbønner, vann, sukker, stivelse, pandan",
+      "preparation": "Kok bløtlagte mungbønner til de er møre, tilsett pandansirup og jevn med stivelse utrørt i vann."
+    },
+    "807": {
+      "source": "PK:Aloo palak",
+      "name": "Aloo palak-poteter med spinat",
+      "ingredients": "poteter, spinat, løk, hvitløk, spisskummen, gurkemeie",
+      "preparation": "Fres løk og krydder, tilsett poteter og vann, la det småkoke til potetene er møre, rør inn spinaten og kok ferdig."
+    },
+    "808": {
+      "source": "BD:Begun bhaja",
+      "name": "Begun bhaja-stekt aubergine",
+      "ingredients": "aubergine, gurkemeie, salt, olje",
+      "preparation": "Skjær auberginen i skiver, smak til med gurkemeie og salt og stek på begge sider til den er mør."
+    },
+    "809": {
+      "source": "LK:Seeni sambol",
+      "name": "Seeni sambol-karamellisert løk",
+      "ingredients": "løk, chili, tamarind, sukker, olje",
+      "preparation": "Stek løk i skiver langsomt med chili og olje, tilsett tamarind og sukker og la blandingen koke inn til den er karamellisert."
+    },
+    "810": {
+      "source": "NP:Aloo achar",
+      "name": "Aloo achar-potetsalat",
+      "ingredients": "kokte poteter, sesamfrø, sitron, chili, gurkemeie",
+      "preparation": "Vend kokte poteter i terninger med ristede, malte sesamfrø, sitron og krydder som er frest i olje."
+    },
+    "811": {
+      "source": "IR:Shirazi salad",
+      "name": "Shirazi-salat",
+      "ingredients": "agurk, tomat, løk, tørket mynte, sitron",
+      "preparation": "Skjær de vaskede grønnsakene i små terninger, og vend dem med sitronsaft, tørket mynte og salt."
+    },
+    "812": {
+      "source": "IQ:Timman bagilla",
+      "name": "Timman bagilla-ris med favabønner",
+      "ingredients": "ris, favabønner, dill, olje, salt",
+      "preparation": "Kok favabønnene til de er møre, bland med ris og dill og damp til risen er helt gjennomkokt."
+    },
+    "813": {
+      "source": "JO:Rummaniyeh-style lentils",
+      "name": "Linser i rummaniyeh-stil",
+      "ingredients": "linser, aubergine, hvitløk, granateplesirup, spisskummen",
+      "preparation": "Kok linser og aubergine i terninger til de er møre, smak til med hvitløk, spisskummen og granateplesirup. En levantinsk variant."
+    },
+    "814": {
+      "source": "TN:Slata tounsia",
+      "name": "Slata tounsia-salat",
+      "ingredients": "agurk, tomat, løk, mynte, sitron, olivenolje",
+      "preparation": "Skjær vaskede grønnsaker i terninger, vend dem med mynte, sitron og olje og server ferskt."
+    },
+    "815": {
+      "source": "GH:Oto",
+      "name": "Oto-yamsmos",
+      "ingredients": "yam, palmeolje, løk, kokt egg",
+      "preparation": "Skrell spiselig yam og kok til den er myk, mos sammen med kokt løk og olje, og server med hardkokt egg."
+    },
+    "816": {
+      "source": "SN:Ngalakh",
+      "name": "Ngalakh-hirse med peanøttsmør",
+      "ingredients": "hirsecouscous, peanøttsmør, baobabpulver, sukker, vann",
+      "preparation": "Damp hirsecouscous til den er gjennomkokt, avkjøl og bland med peanøttsmør, baobabpulver beregnet på mat og vann. Oppbevar kjølig."
+    },
+    "817": {
+      "source": "TZ:Mchicha",
+      "name": "Mchicha-bladgrønnsaker",
+      "ingredients": "dyrkede amarantblader, løk, tomat, kokosmelk",
+      "preparation": "Vask de spiselige bladene, fres løk og tomater, tilsett bladgrønnsaker og kokosmelk, og kok til de er møre."
+    },
+    "818": {
+      "source": "UG:Kabalagala",
+      "name": "Kabalagala-banankaker",
+      "ingredients": "modne bananer, kommersielt bearbeidet kassavamel, olje",
+      "preparation": "Mos bananene med kassavamel beregnet på mat, form små flate kaker og stek til de er gjennomstekte."
+    },
+    "819": {
+      "source": "CO:Hogao",
+      "name": "Hogao-tomatsaus",
+      "ingredients": "tomater, vårløk, hvitløk, spisskummen, olje",
+      "preparation": "Fres vårløk og hvitløk, tilsett tomater i terninger og spisskummen, og la det småkoke til sausen er tykk."
+    },
+    "820": {
+      "source": "CL:Ensalada chilena",
+      "name": "Ensalada chilena-tomatsalat",
+      "ingredients": "tomater, løk, koriander, olje, salt",
+      "preparation": "Skjær vaskede tomater og løk i skiver, skyll løken for å mildne smaken, og vend med koriander og olje."
+    },
+    "821": {
+      "source": "EC:Mote pillo",
+      "name": "Mote pillo-mais med egg",
+      "ingredients": "kokt hominymais, egg, vårløk, melk, annatto-olje",
+      "preparation": "Fres vårløken i annatto-olje, tilsett kokt hominymais og sammenvispede egg med melk, og rør til eggene har stivnet."
+    },
+    "822": {
+      "source": "CU:Yuca con mojo",
+      "name": "Yuca con mojo-kassava med hvitløk",
+      "ingredients": "kommersielt tilberedt frossen søt kassava, hvitløk, lime, olje",
+      "preparation": "Kok den tilberedte kassavaen etter anvisningen på pakken til den er mør, kast kokevannet og den fiberrike kjernen, og smak til med hvitløk, lime og olje."
+    },
+    "823": {
+      "source": "JM:Coconut drops",
+      "name": "Kokosdrops",
+      "ingredients": "kokos i terninger, brunt sukker, ingefær, vann",
+      "preparation": "La kokos småkoke med sukker, ingefær og vann til sirupen tykner, legg skjeer av blandingen på bakepapir og avkjøl."
+    },
+    "824": {
+      "source": "DO:Arepitas de maíz",
+      "name": "Arepitas de maíz-maiskaker",
+      "ingredients": "maismel, egg, melk, anis, sukker, olje",
+      "preparation": "Bland en tykk røre og stek små porsjoner til de er gylne og gjennomstekte."
+    },
+    "825": {
+      "source": "CR:Enyucados",
+      "name": "Enyucados-kassavakaker med ost",
+      "ingredients": "kommersielt tilberedt, kokt søt kassava, ost, olje",
+      "preparation": "Mos helt gjennomkokt kassava, form deigen rundt osten og stek til kakene er gylne og gjennomvarme."
+    },
+    "826": {
+      "source": "BO:Api morado",
+      "name": "Api morado-lilla maisdrikk",
+      "ingredients": "lilla maismel, vann, kanel, nellik, sukker",
+      "preparation": "Visp melet inn i vannet, og la det småkoke med krydder og sukker til blandingen er tykk og melet helt gjennomkokt."
+    },
+    "827": {
+      "source": "PY:Kivevé",
+      "name": "Kivevé-gresskargrøt",
+      "ingredients": "gresskar, maismel, melk, ost, sukker",
+      "preparation": "Kok og mos gresskaret, tilsett melk og maismel gradvis, rør til det er gjennomkokt og avslutt med ost."
+    },
+    "828": {
+      "source": "IT:Caponata",
+      "name": "Caponata-auberginegryte",
+      "ingredients": "aubergine, selleri, tomat, oliven, kapers, eddik",
+      "preparation": "Fres aubergine og selleri, tilsett tomater, oliven og kapers, la det småkoke og smak til med eddik."
+    },
+    "829": {
+      "source": "IT:Polenta",
+      "name": "Polenta-maisgrøt",
+      "ingredients": "maismel, vann, salt, smør",
+      "preparation": "Visp maismelet inn i kokende saltet vann og la grøten småkoke under omrøring til den er helt gjennomkokt. Tilsett smør."
+    },
+    "830": {
+      "source": "IT:Ribollita",
+      "name": "Ribollita-bønnesuppe",
+      "ingredients": "kokte hvite bønner, grønnkål, gulrot, tomat, gammelt brød",
+      "preparation": "La grønnsaker og bønner småkoke til de er møre, tilsett brød og varm opp igjen til suppen tykner."
+    },
+    "831": {
+      "source": "FR:Aligot",
+      "name": "Aligot-potetmos med ost",
+      "ingredients": "poteter, ost, fløte, hvitløk",
+      "preparation": "Mos kokte poteter med varm fløte og hvitløk, rør inn revet ost som smelter lett, til mosen er glatt og elastisk."
+    },
+    "832": {
+      "source": "FR:Gougères",
+      "name": "Gougères-osteboller",
+      "ingredients": "mel, smør, vann, egg, ost",
+      "preparation": "Kok opp vann og smør, rør inn melet, avkjøl litt og pisk inn egg og ost. Stek små porsjoner ved 190°C til de er gjennomstekte."
+    },
+    "833": {
+      "source": "ES:Salmorejo",
+      "name": "Salmorejo-kald tomatsuppe",
+      "ingredients": "tomater, brød, hvitløk, olivenolje, kokt egg",
+      "preparation": "Kjør vaskede tomater, brød, hvitløk og olje til en jevn suppe. Avkjøl og server med hardkokt egg."
+    },
+    "834": {
+      "source": "ES:Escalivada",
+      "name": "Escalivada-bakte grønnsaker",
+      "ingredients": "aubergine, rød paprika, løk, olivenolje",
+      "preparation": "Bak grønnsakene til de er myke, skrell paprika og aubergine, skjær i skiver og smak til med olivenolje."
+    },
+    "835": {
+      "source": "PT:Bolo de arroz",
+      "name": "Bolo de arroz-riskake",
+      "ingredients": "rismel, hvetemel, smør, egg, sukker, melk",
+      "preparation": "Pisk smør og sukker lyst, tilsett egg, mel og melk, og stek i muffinsformer ved 180°C til kakene er gjennomstekte."
+    },
+    "836": {
+      "source": "GR:Prasorizo",
+      "name": "Prasorizo-ris med purre",
+      "ingredients": "purre, ris, olivenolje, sitron, dill",
+      "preparation": "Fres purre i skiver, tilsett ris og vann, la det småkoke til risen er mør og avslutt med sitron og dill."
+    },
+    "837": {
+      "source": "TR:Mercimek köftesi",
+      "name": "Mercimek köftesi-linsekaker",
+      "ingredients": "røde linser, fin bulgur, løk, tomatpuré, persille",
+      "preparation": "Kok linsene til de er myke, rør inn bulgur og la den trekke til den er helt oppbløtt. Bland med kokt løk og urter og form porsjoner."
+    },
+    "838": {
+      "source": "UA:Hrechanyky",
+      "name": "Hrechanyky-bokhvetekaker",
+      "ingredients": "kokt bokhvete, kjøttdeig av storfe, løk, egg",
+      "preparation": "Bland avkjølt bokhvete med kjøttdeig, løk og egg, form kaker og stek til kjernetemperaturen er 71°C."
+    },
+    "839": {
+      "source": "UA:Lazy varenyky",
+      "name": "Enkle varenyky-ostedumplings",
+      "ingredients": "ferskost, mel, egg, salt",
+      "preparation": "Bland ost, egg og mel til en myk deig, skjær den i små biter og kok til de er helt gjennomkokte."
+    },
+    "840": {
+      "source": "MD:Plăcintă with cabbage",
+      "name": "Plăcintă med kål",
+      "ingredients": "mel, vann, olje, kål, løk",
+      "preparation": "Kok strimlet kål med løk, avkjøl, pakk inn i tynn deig og stek i panne til begge sider og deigen er gjennomstekte."
+    },
+    "841": {
+      "source": "GE:Mchadi",
+      "name": "Mchadi-maisbrød",
+      "ingredients": "maismel, vann, salt, olje",
+      "preparation": "Bland maismel med varmt vann, form flate kaker og stek i panne eller ovn til de er gjennomstekte."
+    },
+    "842": {
+      "source": "AM:Topik",
+      "name": "Topik-kikertkaker",
+      "ingredients": "kokte kikerter, poteter, tahini, løk, rosiner",
+      "preparation": "Mos kikertene og kokt potet, form rundt karamellisert løk med tahini og rosiner, og avkjøl."
+    },
+    "843": {
+      "source": "JP:Yaki onigiri",
+      "name": "Yaki onigiri-grillede riskaker",
+      "ingredients": "nykokt ris, soyasaus, olje",
+      "preparation": "Form varm ris til trekanter, grill på begge sider, pensle med soyasaus og grill kort en gang til."
+    },
+    "844": {
+      "source": "JP:Kabocha no nimono",
+      "name": "Kabocha no nimono-gresskar i dashi",
+      "ingredients": "kabocha-gresskar, dashi, soyasaus, mirin",
+      "preparation": "La gresskarbitene småkoke i krydret dashi til de er møre uten å falle fra hverandre."
+    },
+    "845": {
+      "source": "IN:Vegetable upma",
+      "name": "Upma med grønnsaker",
+      "ingredients": "semulegryn, løk, gulrot, erter, sennepsfrø",
+      "preparation": "Rist semulegrynene, fres grønnsaker og krydder, tilsett vann og semulegryn, og rør til alt er gjennomkokt og tykt."
+    },
+    "846": {
+      "source": "IN:Aloo jeera",
+      "name": "Aloo jeera-poteter med spisskummen",
+      "ingredients": "poteter, spisskummen, gurkemeie, olje, koriander",
+      "preparation": "Kok potetene, skjær dem i terninger og fres med spisskummen og gurkemeie til de er gylne. Tilsett koriander."
+    },
+    "847": {
+      "source": "CN:Dry-fried green beans",
+      "name": "Tørrstekte grønne bønner",
+      "ingredients": "grønne bønner, hvitløk, ingefær, chili, olje",
+      "preparation": "Kok rensede bønner til de er helt møre, hell av vannet og wok dem deretter med hvitløk, ingefær og chili."
+    },
+    "848": {
+      "source": "KR:Kongnamul muchim",
+      "name": "Kongnamul muchim-soyabønnespirer",
+      "ingredients": "soyabønnespirer, hvitløk, sesamolje, vårløk, salt",
+      "preparation": "Kok spirene grundig til de er gjennomkokte, hell av vannet og smak til med hvitløk, olje og vårløk."
+    },
+    "849": {
+      "source": "TH:Khao tom",
+      "name": "Khao tom-rissuppe",
+      "ingredients": "ris, kraft, ingefær, hvitløk, vårløk",
+      "preparation": "La risen småkoke i kraft med ingefær til den er myk, og pynt med tilberedt hvitløk og vårløk."
+    },
+    "850": {
+      "source": "VN:Bánh chuối nướng",
+      "name": "Bánh chuối nướng-banankake",
+      "ingredients": "bananer, brød, kokosmelk, sukker",
+      "preparation": "Bløtlegg brødet i kokosmelk, legg det lagvis med bananer i skiver og stek ved 175°C til kaken har stivnet og er gyllen."
+    },
+    "851": {
+      "source": "MX:Esquites",
+      "name": "Esquites-maissalat",
+      "ingredients": "maiskorn, lime, chili, ost, majones",
+      "preparation": "Kok maisen til den er mør, hell av vannet og vend den med lime, chili, ost og majones like før servering."
+    },
+    "852": {
+      "source": "BR:Romeu e Julieta",
+      "name": "Romeu e Julieta-guava og ost",
+      "ingredients": "guavapasta, fersk pasteurisert ost",
+      "preparation": "Skjær guavapasta og ost i skiver, sett sammen like store stykker og server avkjølt."
+    },
+    "853": {
+      "source": "AR:Fainá",
+      "name": "Fainá-kikertflatbrød",
+      "ingredients": "kikertmel, vann, olivenolje, salt",
+      "preparation": "Visp melet med vann og olje, la røren hvile, hell den i en varm oljet form og bak til den er helt stivnet."
+    },
+    "854": {
+      "source": "PE:Choclo con queso",
+      "name": "Choclo con queso-mais med ost",
+      "ingredients": "mais med store korn, ferskost",
+      "preparation": "Kok maisen til den er mør og server varm med pasteurisert ferskost."
+    },
+    "855": {
+      "source": "US:Buttermilk biscuits",
+      "name": "Kjernemelksbrød",
+      "ingredients": "mel, kjernemelk, smør, bakepulver",
+      "preparation": "Smuldre kaldt smør inn i melet og hevemiddelet, tilsett kjernemelk, stikk ut runde emner og stek ved 220°C til de er gjennomstekte."
+    },
+    "856": {
+      "source": "CA:Pouding chômeur",
+      "name": "Pouding chômeur-lønnesirupskake",
+      "ingredients": "mel, melk, smør, bakepulver, lønnesirup",
+      "preparation": "Lag en kakerøre, hell varm lønnesirupsaus rundt den og stek ved 180°C til kaken er helt gjennomstekt."
+    },
+    "857": {
+      "source": "AU:Fairy bread",
+      "name": "Fairy bread-brød med sukkerstrø",
+      "ingredients": "lyst brød, smør, fargerikt sukkerstrø",
+      "preparation": "Smør brødet med smør, dekk med sukkerstrø og skjær det i trekanter."
+    },
+    "858": {
+      "source": "NZ:Lolly cake",
+      "name": "Lolly cake-godterirull",
+      "ingredients": "maltkjeks, smør, kondensert melk, mykt godteri, kokos",
+      "preparation": "Bland knuste kjeks med smeltet smør og kondensert melk, vend inn godteri, rull i kokos og oppbevar i kjøleskap til rullen er fast."
+    },
+    "859": {
+      "source": "PL:Kluski śląskie",
+      "name": "Kluski śląskie-potetdumplings",
+      "ingredients": "poteter, potetstivelse, salt",
+      "preparation": "Bland mosede kokte poteter med stivelse, form kuler med fordypning og kok til de er gjennomkokte."
+    },
+    "860": {
+      "source": "PL:Zupa ogórkowa",
+      "name": "Zupa ogórkowa (polsk sylteagurksuppe)",
+      "ingredients": "syltede agurker, poteter, gulrøtter, kraft, rømme",
+      "preparation": "Kok potet- og gulrotterninger i kraft, tilsett revne sylteagurker, la det småkoke og avslutt med rømme."
+    },
+    "861": {
+      "source": "RO:Dovlecei pane",
+      "name": "Dovlecei pane (panert squash)",
+      "ingredients": "squash, mel, egg, brødsmuler, olje",
+      "preparation": "Vend squashskivene i mel, egg og brødsmuler, og stek dem til de er møre og gylne."
+    },
+    "862": {
+      "source": "RO:Ciorbă de fasole",
+      "name": "Ciorbă de fasole (bønnesuppe)",
+      "ingredients": "kokte hvite bønner, løk, gulrot, stangselleri, tomat",
+      "preparation": "La grønnsakene småkoke i vann til de er møre, tilsett kokte bønner og tomater og varm godt gjennom."
+    },
+    "863": {
+      "source": "DE:Bratkartoffeln",
+      "name": "Bratkartoffeln (stekte poteter)",
+      "ingredients": "kokte poteter, løk, olje, salt",
+      "preparation": "Skjær de avkjølte potetene i skiver, og stek dem med løk til de er sprø og gjennomvarme."
+    },
+    "864": {
+      "source": "DE:Grießbrei",
+      "name": "Grießbrei (semulegrøt)",
+      "ingredients": "melk, semulegryn, sukker, vanilje",
+      "preparation": "Visp semulegrynene i varm melk, og la grøten småkoke til den tykner. Tilsett sukker og vanilje."
+    },
+    "865": {
+      "source": "AT:Topfenknödel",
+      "name": "Topfenknödel (kvarkboller)",
+      "ingredients": "ferskost, egg, semulegryn, smør, brødsmuler",
+      "preparation": "Bland osten med egg og semulegryn, la blandingen hvile kjølig, form boller og la dem trekke til de er gjennomkokte. Rull i ristede brødsmuler."
+    },
+    "866": {
+      "source": "CZ:Květákové placičky",
+      "name": "Květákové placičky (blomkålkaker)",
+      "ingredients": "blomkål, egg, mel, brødsmuler, olje",
+      "preparation": "Kok blomkålen, mos den og bland med egg og mel, form kaker og stek til de er gjennomstekte."
+    },
+    "867": {
+      "source": "SK:Demikát",
+      "name": "Demikát (bryndzasuppe)",
+      "ingredients": "bryndzaost, poteter, løk, vann, paprikapulver",
+      "preparation": "Kok poteter og løk møre, mos dem lett, rør inn ost og paprikapulver og varm forsiktig opp."
+    },
+    "868": {
+      "source": "HU:Káposztás tészta",
+      "name": "Káposztás tészta (pasta med kål)",
+      "ingredients": "pasta, kål, olje, salt, svart pepper",
+      "preparation": "Stek finsnittet kål langsomt til den er gyllen og mør, og vend den sammen med kokt pasta og pepper."
+    },
+    "869": {
+      "source": "BG:Sirene po shopski",
+      "name": "Sirene po shopski (ovnsbakt ost)",
+      "ingredients": "saltlakeost, tomater, egg, smør, paprikapulver",
+      "preparation": "Bak ost og tomater i en liten form, tilsett egg og bak videre til egget har stivnet helt."
+    },
+    "870": {
+      "source": "RS:Popara",
+      "name": "Popara",
+      "ingredients": "tørt brød, vann, smør, ost",
+      "preparation": "La brødbitene småkoke i vann til de er myke, og rør inn smør og smuldret ost."
+    },
+    "871": {
+      "source": "AZ:Badambura",
+      "name": "Badambura",
+      "ingredients": "mel, smør, melk, mandler, sukker, kardemomme",
+      "preparation": "Legg tynne deiglag med smør mellom, fyll porsjonene med malte mandler og sukker, og bak til de er gjennomstekte."
+    },
+    "872": {
+      "source": "UZ:Tuxum barak",
+      "name": "Tuxum barak",
+      "ingredients": "mel, vann, egg, melk, olje",
+      "preparation": "Lag tynne deiglommer, fyll dem med sammenpiskede egg og melk, forsegl og la dem trekke til både deig og fyll er helt gjennomkokt."
+    },
+    "873": {
+      "source": "KZ:Irimshik",
+      "name": "Irimshik (ferskost)",
+      "ingredients": "pasteurisert melk, syrnet melk",
+      "preparation": "Varm melken og tilsett syrnet melk slik at ostemassen skiller seg ut. Sil gjennom et rent klede, avkjøl raskt og oppbevar i kjøleskap."
+    },
+    "874": {
+      "source": "KG:Kattama",
+      "name": "Kattama",
+      "ingredients": "mel, vann, olje, løk, salt",
+      "preparation": "Kjevle deigen tynt med olje og finhakket løk, rull den sammen i en spiral, trykk flat og stek i panne til den er gjennomstekt."
+    },
+    "875": {
+      "source": "TJ:Non",
+      "name": "Non (rundt flatbrød)",
+      "ingredients": "mel, vann, gjær, salt",
+      "preparation": "Elt en gjærdeig, la den heve, form et rundt flatbrød, prikk midten og bak ved 220°C til brødet er gjennomstekt."
+    },
+    "876": {
+      "source": "MN:Bantan",
+      "name": "Bantan",
+      "ingredients": "kjøttdeig av storfe, mel, løk, vann, salt",
+      "preparation": "La kjøttdeig og løk småkoke i vann til kjøttet når 71°C. Smuldre melet med litt vann, tilsett smulene og kok til de er ferdige."
+    },
+    "877": {
+      "source": "IR:Kashk-e bademjan",
+      "name": "Kashk-e bademjan",
+      "ingredients": "aubergine, løk, hvitløk, mynte, pasteurisert kashk",
+      "preparation": "Bak auberginen, mos den sammen med stekt løk og hvitløk, tilsett kashk etter anvisningen på pakken og pynt med mynte."
+    },
+    "878": {
+      "source": "IR:Shole zard",
+      "name": "Shole zard (safranrisdessert)",
+      "ingredients": "ris, safran, sukker, rosevann, mandler",
+      "preparation": "Kok risen i rikelig vann til den er svært myk, tilsett safran og sukker, la den småkoke til den tykner og avslutt med rosevann."
+    },
+    "879": {
+      "source": "AF:Sabzi chalaw",
+      "name": "Sabzi chalaw",
+      "ingredients": "ris, spinat, løk, hvitløk, dill",
+      "preparation": "Kok risen for seg. Fres løk og hvitløk, tilsett spinat og dill og la det småkoke til det er mørt. Server sammen."
+    },
+    "880": {
+      "source": "PK:Sooji halwa",
+      "name": "Sooji halwa",
+      "ingredients": "semulegryn, ghee, sukker, vann, kardemomme",
+      "preparation": "Rist semulegrynene i ghee, tilsett forsiktig varm sukkersirup og rør til grynene er gjennomkokte og blandingen er tykk."
+    },
+    "881": {
+      "source": "BD:Cholar dal",
+      "name": "Cholar dal",
+      "ingredients": "splittede kikerter, kokos, ingefær, spisskummen, gurkemeie",
+      "preparation": "Kok de bløtlagte, splittede kikertene møre, tilsett ristet kokos og krydder som er varmet i olje."
+    },
+    "882": {
+      "source": "NP:Gundruk soup",
+      "name": "Gundruk-suppe",
+      "ingredients": "industrielt tilberedt gundruk, tomat, løk, hvitløk, vann",
+      "preparation": "Bruk industrielt tilberedte grønne blader, skyll dem som anvist og la dem småkoke med frest løk, tomat og hvitløk til de er møre."
+    },
+    "883": {
+      "source": "LK:Wambatu moju",
+      "name": "Wambatu moju (auberginesalat)",
+      "ingredients": "aubergine, løk, eddik, sennep, sukker, olje",
+      "preparation": "Stek auberginen mør, tilbered løk med eddik og krydder, bland og sett i kjøleskap. Dette er ikke en konservering som holder seg i romtemperatur."
+    },
+    "884": {
+      "source": "ID:Bubur sumsum",
+      "name": "Bubur sumsum (risgrøt)",
+      "ingredients": "rismel, kokosmelk, pandan, palmesukker",
+      "preparation": "Visp melet inn i kokosmelken, og kok under omrøring til grøten er tykk og melet gjennomkokt. Server med palmesukkersirup."
+    },
+    "885": {
+      "source": "PH:Pandesal",
+      "name": "Pandesal",
+      "ingredients": "mel, gjær, melk, sukker, olje, brødsmuler",
+      "preparation": "Elt en myk gjærdeig, la den heve, form boller, vend dem i brødsmuler og bak ved 180°C til de er gjennomstekte."
+    },
+    "886": {
+      "source": "MY:Kuih sago",
+      "name": "Kuih sago",
+      "ingredients": "små sagoperler, sukker, vann, revet kokos",
+      "preparation": "Kok sago i vann til perlene er gjennomsiktige og møre, smak til med sukker, avkjøl i en form og vend porsjonene i kokos."
+    },
+    "887": {
+      "source": "SG:Red bean soup",
+      "name": "Søt rød bønnesuppe",
+      "ingredients": "adzukibønner, vann, sukker, pandan",
+      "preparation": "Bløtlegg adzukibønnene, hell av vannet og kok dem i friskt vann til de er helt møre. Tilsett sukker og pandan."
+    },
+    "888": {
+      "source": "KH:Num krok",
+      "name": "Num krok",
+      "ingredients": "rismel, kokosmelk, vårløk, olje",
+      "preparation": "Bland røren, og stek små kaker i en smurt panne med runde fordypninger til midten har stivnet helt."
+    },
+    "889": {
+      "source": "LA:Khao nom kok",
+      "name": "Khao nom kok",
+      "ingredients": "rismel, kokosmelk, sukker, vårløk",
+      "preparation": "Visp røren, hell den i en smurt panne med fordypninger, dryss over vårløk og stek til kakene har stivnet."
+    },
+    "890": {
+      "source": "MM:Mont lone yay paw",
+      "name": "Mont lone yay paw",
+      "ingredients": "klebrig rismel, palmesukker, kokos, vann",
+      "preparation": "Pakk små sukkerbiter inn i risdeig, kok dem til de er gjennomkokte og server med kokos."
+    },
+    "891": {
+      "source": "SA:Areeka",
+      "name": "Areeka",
+      "ingredients": "sammalt hvetemel, vann, dadler, ghee, honning",
+      "preparation": "Stek hveteflatbrødet grundig, riv det i biter og mos sammen med myke dadler. Server med ghee og honning."
+    },
+    "892": {
+      "source": "AE:Khabeesa",
+      "name": "Khabeesa",
+      "ingredients": "semulegryn, ghee, sukker, vann, kardemomme, safran",
+      "preparation": "Rist semulegrynene, rør forsiktig inn varm krydret sirup og kok til blandingen er tykk og glatt."
+    },
+    "893": {
+      "source": "OM:Omani date porridge",
+      "name": "Omansk daddelgrøt",
+      "ingredients": "dadler, sammalt hvetemel, vann, ghee, kardemomme",
+      "preparation": "La dadlene uten stein småkoke til de er myke, visp inn melet og kok grundig. Avslutt med ghee og kardemomme."
+    },
+    "894": {
+      "source": "SY:Yalanji",
+      "name": "Yalanji",
+      "ingredients": "vinblader, ris, tomat, persille, sitron, olivenolje",
+      "preparation": "Pakk ris og urter løst inn i klargjorte vinblader, og la dem småkoke under lokk med vann og sitron til risen er mør."
+    },
+    "895": {
+      "source": "PS:Rummaniyeh",
+      "name": "Rummaniyeh",
+      "ingredients": "linser, aubergine, hvitløk, granateplesirup, olivenolje",
+      "preparation": "La linser småkoke med aubergineterninger til de er møre, og smak til med stekt hvitløk og granateplesirup."
+    },
+    "896": {
+      "source": "IL:Malabi",
+      "name": "Malabi (melkepudding)",
+      "ingredients": "melk, maisstivelse, sukker, rosevann, pistasjnøtter",
+      "preparation": "Visp stivelsen inn i kald melk, varm under omrøring til blandingen tykner, tilsett rosevann, avkjøl og pynt med nøtter."
+    },
+    "897": {
+      "source": "LB:Mouhalabieh",
+      "name": "Mouhalabieh (melkepudding)",
+      "ingredients": "melk, rismel, sukker, appelsinblomstvann",
+      "preparation": "Kok melk og rismel under omrøring til blandingen tykner og melet er gjennomkokt, tilsett appelsinblomstvann og avkjøl."
+    },
+    "898": {
+      "source": "MA:Batbout",
+      "name": "Batbout (marokkansk flatbrød)",
+      "ingredients": "mel, semulegryn, gjær, vann, salt",
+      "preparation": "Elt en gjærdeig, la den heve, kjevle ut og stikk ut runde brød. La dem heve igjen, og stek i en varm, tørr panne til de er gjennomstekte."
+    },
+    "899": {
+      "source": "TN:Bsissa",
+      "name": "Bsissa",
+      "ingredients": "industrielt tilberedt melblanding av ristede korn og belgfrukter, olivenolje, honning",
+      "preparation": "Bruk spiseklart bsissamel, bland med olivenolje og honning til en tykk masse og server ferskt."
+    },
+    "900": {
+      "source": "DZ:Kesra",
+      "name": "Kesra",
+      "ingredients": "semulegryn, olje, vann, salt",
+      "preparation": "Gni oljen inn i semulegrynene, tilsett vann, form et flatbrød og stek på begge sider til det er gjennomstekt."
+    },
+    "901": {
+      "source": "ET:Azifa",
+      "name": "Azifa (linsesalat)",
+      "ingredients": "linser, løk, sennep, sitron, grønn chili",
+      "preparation": "Kok linsene møre, avkjøl raskt, og vend sammen med hakket løk, sennep, sitron og chili."
+    },
+    "902": {
+      "source": "NG:Puff puff",
+      "name": "Puff puff (små smultringer)",
+      "ingredients": "mel, gjær, sukker, vann, olje",
+      "preparation": "Rør en gjærrøre, la den heve, og friter små skjeer til de er gylne og gjennomstekte."
+    },
+    "903": {
+      "source": "GH:Tatale",
+      "name": "Tatale",
+      "ingredients": "modne kokebananer, mel, løk, ingefær, olje",
+      "preparation": "Mos kokebananene, bland med mel, revet løk og ingefær, og stek små pannekaker til de er gjennomstekte."
+    },
+    "904": {
+      "source": "KE:Mahamri",
+      "name": "Mahamri",
+      "ingredients": "mel, kokosmelk, gjær, sukker, kardemomme, olje",
+      "preparation": "Elt en gjærdeig med kokosmelk, la den heve, skjær trekanter og friter til de er gylne og gjennomstekte."
+    },
+    "905": {
+      "source": "TZ:Kachori with potatoes",
+      "name": "Kachori med poteter",
+      "ingredients": "poteter, kikertmel, chili, koriander, olje",
+      "preparation": "Mos kokte poteter med krydder, form boller, vend i en røre med kikertmel og friter til de er gjennomstekte."
+    },
+    "906": {
+      "source": "UG:Katogo with beans",
+      "name": "Katogo med bønner",
+      "ingredients": "grønne kokebananer, kokte bønner, løk, tomat",
+      "preparation": "Skrell bananene, la dem småkoke med løk og tomat til de er møre, tilsett gjennomkokte bønner og varm godt gjennom."
+    },
+    "907": {
+      "source": "ZA:Vetkoek",
+      "name": "Vetkoek",
+      "ingredients": "mel, gjær, vann, salt, olje",
+      "preparation": "Elt en gjærdeig, la den heve, del i små stykker og friter til de er gjennomstekte og gylne."
+    },
+    "908": {
+      "source": "ZA:Soetkoekies",
+      "name": "Soetkoekies (søte småkaker)",
+      "ingredients": "mel, smør, sukker, egg, kanel, ingefær",
+      "preparation": "Bland en krydret kakedeig, avkjøl, kjevle ut og stikk ut figurer. Bak ved 175°C til kakene er ferdigbakte."
+    },
+    "909": {
+      "source": "IT:Pasta aglio e olio",
+      "name": "Pasta aglio e olio",
+      "ingredients": "pasta, hvitløk, olivenolje, chili",
+      "preparation": "Kok pastaen. Fres hvitløk og chili forsiktig i olje, og vend sammen med pastaen og litt av kokevannet."
+    },
+    "910": {
+      "source": "IT:Pasta e fagioli",
+      "name": "Pasta e fagioli (pasta med bønner)",
+      "ingredients": "pasta, kokte bønner, tomat, løk, rosmarin",
+      "preparation": "La bønnene småkoke med tomat og løk, tilsett pasta og vann og kok til pastaen er mør."
+    },
+    "911": {
+      "source": "IT:Farinata",
+      "name": "Farinata (kikertpannekake)",
+      "ingredients": "kikertmel, vann, olivenolje, salt",
+      "preparation": "La en tynn røre hvile, hell den i en oljet form og bak ved høy varme til den har stivnet helt."
+    },
+    "912": {
+      "source": "IT:Gnocchi di patate",
+      "name": "Gnocchi di patate (potetgnocchi)",
+      "ingredients": "poteter, mel, egg, salt",
+      "preparation": "Mos kokte poteter, bland med mel og egg, form små boller og kok til de er gjennomkokte."
+    },
+    "913": {
+      "source": "FR:Madeleines",
+      "name": "Madeleines",
+      "ingredients": "mel, smør, egg, sukker, revet sitronskall",
+      "preparation": "Visp egg og sukker, vend inn mel, smør og sitronskall, og bak i former til kakene er gjennomstekte."
+    },
+    "914": {
+      "source": "FR:Pain perdu",
+      "name": "Pain perdu (arme riddere)",
+      "ingredients": "brød, egg, melk, sukker, smør",
+      "preparation": "Dypp brødet i en blanding av egg og melk, og stek på begge sider til det er gjennomstekt."
+    },
+    "915": {
+      "source": "FR:Carottes râpées",
+      "name": "Carottes râpées (revet gulrotsalat)",
+      "ingredients": "gulrøtter, sitron, olje, persille",
+      "preparation": "Skyll og riv gulrøttene, og vend dem med sitronsaft, olje og persille."
+    },
+    "916": {
+      "source": "ES:Papas arrugadas",
+      "name": "Papas arrugadas (rynket potet)",
+      "ingredients": "små poteter, salt, vann",
+      "preparation": "Kok vaskede poteter i saltet vann til de er møre, hell av vannet og la dem tørke kort i den varme gryten."
+    },
+    "917": {
+      "source": "ES:Espinacas con garbanzos",
+      "name": "Espinacas con garbanzos (spinat med kikerter)",
+      "ingredients": "spinat, kokte kikerter, hvitløk, brød, spisskummen",
+      "preparation": "Fres hvitløk og brød, mos med spisskummen, tilsett spinat og kikerter og kok til alt er gjennomvarmt."
+    },
+    "918": {
+      "source": "ES:Churros",
+      "name": "Churros",
+      "ingredients": "mel, vann, salt, olje, sukker",
+      "preparation": "Rør melet inn i varmt, saltet vann, sprøyt ut korte strimler og friter til de er gjennomstekte. Dryss over sukker."
+    },
+    "919": {
+      "source": "PT:Pão de ló",
+      "name": "Pão de ló (sukkerbrød)",
+      "ingredients": "egg, sukker, mel",
+      "preparation": "Visp egg og sukker til luftig eggedosis, vend inn melet og bak til midten har stivnet helt."
+    },
+    "920": {
+      "source": "PT:Salada de grão",
+      "name": "Salada de grão (kikertsalat)",
+      "ingredients": "kokte kikerter, løk, persille, olivenolje, eddik",
+      "preparation": "Vend avkjølte kikerter sammen med finhakket løk, persille, olje og eddik."
+    },
+    "921": {
+      "source": "GR:Fakes soupa",
+      "name": "Fakes soupa (gresk linsesuppe)",
+      "ingredients": "linser, løk, gulrot, hvitløk, tomat, laurbærblad",
+      "preparation": "La skylte linser småkoke med grønnsaker og laurbærblad til de er møre, fjern bladet og smak til."
+    },
+    "922": {
+      "source": "GR:Kolokithokeftedes",
+      "name": "Kolokithokeftedes (squashkaker)",
+      "ingredients": "squash, fetaost, egg, mel, dill",
+      "preparation": "Press væsken ut av revet squash, bland med feta, egg, mel og dill, og stek små kaker til de er gjennomstekte."
+    },
+    "923": {
+      "source": "TR:Sütlaç",
+      "name": "Sütlaç (tyrkisk rispudding)",
+      "ingredients": "ris, melk, sukker, stivelse",
+      "preparation": "Kok risen myk, tilsett melk og sukker, jevn med stivelse rørt ut i væske og avkjøl."
+    },
+    "924": {
+      "source": "TR:Mücver",
+      "name": "Mücver (squashlapper)",
+      "ingredients": "squash, egg, mel, dill, vårløk",
+      "preparation": "Press væsken ut av revet squash, bland med egg, mel og urter, og stek små lapper til de er gjennomstekte."
+    },
+    "925": {
+      "source": "UA:Shulyky",
+      "name": "Shulyky",
+      "ingredients": "mel, vann, olje, valmuefrø, honning",
+      "preparation": "Bak et tynt, usyret flatbrød, bryt det i biter og la dem trekke kort i en blanding av malte valmuefrø og honning."
+    },
+    "926": {
+      "source": "UA:Kulesh",
+      "name": "Kulesh (hirsegryte)",
+      "ingredients": "hirse, poteter, løk, gulrøtter, olje",
+      "preparation": "La skylte hirsegryn og potetterninger småkoke i vann, tilsett frest løk og gulrot og kok til alt er mørt."
+    },
+    "927": {
+      "source": "MD:Mucenici moldovenești",
+      "name": "Mucenici moldovenești",
+      "ingredients": "mel, gjær, melk, sukker, honning, valnøtter",
+      "preparation": "Form den hevede søte deigen til åttetall, bak til de er gjennomstekte og pensle med honning og nøtter."
+    },
+    "928": {
+      "source": "GE:Gozinaki",
+      "name": "Gozinaki",
+      "ingredients": "valnøtter, honning, sukker",
+      "preparation": "Rist hakkede valnøtter, rør dem inn i tykk, varm honningsirup, spre blandingen forsiktig utover bakepapir og avkjøl før den skjæres i biter."
+    },
+    "929": {
+      "source": "AM:Anoush abour",
+      "name": "Anoush abour",
+      "ingredients": "hele hvetekorn, tørkede aprikoser, rosiner, sukker, nøtter",
+      "preparation": "Kok bløtlagte hvetekorn til de er svært møre, tilsett tørket frukt og sukker, la det småkoke og pynt med nøtter."
+    },
+    "930": {
+      "source": "JP:Goma-ae",
+      "name": "Goma-ae (spinat med sesam)",
+      "ingredients": "spinat, sesamfrø, soyasaus, sukker",
+      "preparation": "Forvell spinaten, la den renne av, press ut væsken og vend med malte, ristede sesamfrø, soyasaus og sukker."
+    },
+    "931": {
+      "source": "JP:Dorayaki",
+      "name": "Dorayaki",
+      "ingredients": "mel, egg, sukker, bakepulver, søt adzukibønnepasta",
+      "preparation": "Stek små søte pannekaker til de er gjennomstekte, og legg dem sammen to og to med ferdig bønnepasta mellom."
+    },
+    "932": {
+      "source": "JP:Korokke",
+      "name": "Korokke (potetkroketter)",
+      "ingredients": "poteter, løk, mel, egg, panko",
+      "preparation": "Mos kokte poteter med frest løk, form kroketter, vend dem i mel, egg og panko, og friter til de er gjennomstekte."
+    },
+    "933": {
+      "source": "IN:Dhokla",
+      "name": "Dhokla",
+      "ingredients": "kikertmel, vann, yoghurt, hevemiddel, sennepsfrø",
+      "preparation": "Bland røren med hevemiddel, damp den i en lav form til den har stivnet helt, og pynt med sennepsfrø som er varmet i olje."
+    },
+    "934": {
+      "source": "IN:Rajma",
+      "name": "Rajma",
+      "ingredients": "helt gjennomkokte kidneybønner, løk, tomater, ingefær, krydder",
+      "preparation": "Kok løk, ingefær, tomater og krydder til en saus, tilsett helt gjennomkokte bønner og la det småkoke."
+    },
+    "935": {
+      "source": "IN:Carrot halwa",
+      "name": "Gulrothalwa",
+      "ingredients": "gulrøtter, melk, ghee, sukker, kardemomme",
+      "preparation": "La revne gulrøtter småkoke i melk til de er møre, tilsett ghee og sukker og kok til blandingen er tykk."
+    },
+    "936": {
+      "source": "CN:Congee with pumpkin",
+      "name": "Risgrøt med gresskar (congee)",
+      "ingredients": "ris, gresskar, vann",
+      "preparation": "La skylt ris og gresskarterninger småkoke i rikelig vann til begge deler er svært myke."
+    },
+    "937": {
+      "source": "CN:Garlic bok choy",
+      "name": "Pak choi med hvitløk",
+      "ingredients": "pak choi, hvitløk, olje, soyasaus",
+      "preparation": "Skyll og skill bladene, wok hvitløk og bladstilker, tilsett bladene og stek til de er møre."
+    },
+    "938": {
+      "source": "CN:Steamed egg custard",
+      "name": "Dampet eggepudding",
+      "ingredients": "egg, vann, salt, sesamolje",
+      "preparation": "Visp eggene sammen med vann, sil blandingen og damp forsiktig til den har stivnet helt og kjernen holder 71°C."
+    },
+    "939": {
+      "source": "KR:Gamja jorim",
+      "name": "Gamja jorim",
+      "ingredients": "poteter, soyasaus, sukker, hvitløk, sesam",
+      "preparation": "La potetterninger småkoke med soyasaus, sukker og hvitløk til de er møre og glaserte."
+    },
+    "940": {
+      "source": "KR:Sigeumchi namul",
+      "name": "Sigeumchi namul",
+      "ingredients": "spinat, hvitløk, sesamolje, soyasaus",
+      "preparation": "Forvell skylte spinatblader, press ut væsken og smak til med hvitløk, sesamolje og soyasaus."
+    },
+    "941": {
+      "source": "TH:Khanom chan",
+      "name": "Khanom chan",
+      "ingredients": "tapiokastivelse, rismel, kokosmelk, sukker, pandan",
+      "preparation": "Bland røren, del den og smak til én del med pandan. Damp tynne lag etter hverandre til de er gjennomkokte."
+    },
+    "942": {
+      "source": "TH:Khao niao sangkhaya",
+      "name": "Khao niao sangkhaya",
+      "ingredients": "klebrig ris, kokosmelk, egg, palmesukker",
+      "preparation": "Damp den bløtlagte risen til den er mør. Damp eggepudding med kokos separat til den har stivnet helt ved 71°C, og server sammen."
+    },
+    "943": {
+      "source": "VN:Chè đậu xanh",
+      "name": "Chè đậu xanh",
+      "ingredients": "splittede mungbønner, kokosmelk, sukker, vann",
+      "preparation": "Kok de bløtlagte mungbønnene myke, tilsett kokosmelk og sukker, og la det småkoke til desserten er kremet."
+    },
+    "944": {
+      "source": "VN:Bánh khoai lang",
+      "name": "Bánh khoai lang",
+      "ingredients": "søtpotet, mel, vann, sukker, olje",
+      "preparation": "Vend tynne søtpotetstrimler i en lett røre, og friter små porsjoner til de er møre og gjennomstekte."
+    },
+    "945": {
+      "source": "MX:Sopa de fideo",
+      "name": "Sopa de fideo (nudelsuppe)",
+      "ingredients": "tynne nudler, tomat, løk, hvitløk, kraft",
+      "preparation": "Rist nudlene i olje, tilsett moste tomater og kraft, og la det småkoke til nudlene er møre."
+    },
+    "946": {
+      "source": "MX:Molletes",
+      "name": "Molletes",
+      "ingredients": "rundstykker, kokt bønnestuing, ost, salsa",
+      "preparation": "Del rundstykkene, smør på bønnestuing, topp med ost og bak til alt er gjennomvarmt og osten er smeltet. Tilsett salsa."
+    },
+    "947": {
+      "source": "BR:Canjica",
+      "name": "Canjica (søt maisgrøt)",
+      "ingredients": "hvite avskallede maiskorn (hominy), melk, kokosmelk, sukker, kanel",
+      "preparation": "Bløtlegg og kok maiskornene etter anvisningen på pakken til de er møre, tilsett begge melketypene og sukker og la det småkoke."
+    },
+    "948": {
+      "source": "BR:Bolo de fubá",
+      "name": "Bolo de fubá (maiskake)",
+      "ingredients": "maismel, mel, egg, melk, sukker, bakepulver",
+      "preparation": "Bland kakedeigen og bak ved 180°C til en kakepinne kommer ut ren."
+    },
+    "949": {
+      "source": "AR:Chimichurri",
+      "name": "Chimichurri",
+      "ingredients": "persille, hvitløk, oregano, eddik, olje",
+      "preparation": "Hakk skylte urter og hvitløk, bland med eddik og olje, sett i kjøleskap og bruk raskt."
+    },
+    "950": {
+      "source": "PE:Mazamorra morada",
+      "name": "Mazamorra morada",
+      "ingredients": "lilla mais, ananas, kanel, sukker, stivelse",
+      "preparation": "Kok den lilla maisen med krydder, sil væsken, tilsett hakket ananas og sukker og jevn med stivelse."
+    },
+    "951": {
+      "source": "US:Coleslaw",
+      "name": "Coleslaw (kålsalat)",
+      "ingredients": "kål, gulrøtter, majones, eddik, sukker",
+      "preparation": "Strimle skylte grønnsaker, vend dem med dressingen og oppbevar i kjøleskap frem til servering."
+    },
+    "952": {
+      "source": "US:Pumpkin pie",
+      "name": "Gresskarpai",
+      "ingredients": "paideig, gresskarpuré, egg, melk, sukker, krydder",
+      "preparation": "Fyll paiskallet med gresskarkrem, og bak til fyllet har stivnet helt og midten når 71°C."
+    },
+    "953": {
+      "source": "CA:BeaverTails-style pastry",
+      "name": "Bakverk i BeaverTails-stil",
+      "ingredients": "mel, gjær, melk, sukker, olje, kanel",
+      "preparation": "Form den hevede deigen til tynne ovaler, friter til de er gjennomstekte, og dryss med kanelsukker."
+    },
+    "954": {
+      "source": "AU:Vanilla slice",
+      "name": "Vaniljesnitter",
+      "ingredients": "butterdeig, melk, vaniljekrempulver, sukker, vanilje",
+      "preparation": "Bak butterdeigsplatene sprø, tilbered en tykk vaniljekrem etter anvisningen, legg lagvis og sett i kjøleskap til kremen har stivnet."
+    },
+    "955": {
+      "source": "NZ:Hokey pokey",
+      "name": "Hokey pokey (sprø karamell)",
+      "ingredients": "sukker, lys sirup, natron",
+      "preparation": "Kok sukker og sirup til hardt knekkstadium, ta kjelen av varmen, rør inn natron og hell forsiktig på bakepapir for å avkjøles."
+    },
+    "956": {
+      "source": "PL:Sernik",
+      "name": "Sernik (polsk ostekake)",
+      "ingredients": "ferskost, egg, sukker, smør, stivelse",
+      "preparation": "Bland osten med egg og sukker til en glatt masse, tilsett smør og stivelse, og bak til kaken har stivnet og midten når 71°C."
+    },
+    "957": {
+      "source": "DE:Ofenschlupfer",
+      "name": "Ofenschlupfer (brød- og eplepudding)",
+      "ingredients": "brød, epler, melk, egg, sukker",
+      "preparation": "Legg brød og epler lagvis, hell over egg- og melkeblandingen og bak til midten når 71°C."
+    },
+    "958": {
+      "source": "GB:Rock cakes",
+      "name": "Rock cakes (rustikke småkaker)",
+      "ingredients": "mel, smør, tørket frukt, sukker, egg, bakepulver",
+      "preparation": "Smuldre smøret i melet, tilsett frukt, sukker og egg, sett ujevne topper på et stekebrett og bak til kakene er gjennomstekte."
+    },
+    "959": {
+      "source": "IE:Brown bread",
+      "name": "Irsk grovbrød",
+      "ingredients": "sammalt hvetemel, kjernemelk, natron, salt",
+      "preparation": "Bland ingrediensene kort, form et brød og bak ved 200°C til det er gjennomstekt."
+    },
+    "960": {
+      "source": "RO:Griș cu lapte",
+      "name": "Griș cu lapte – semulegrøt",
+      "ingredients": "semulegryn, melk, sukker, vanilje, syltetøy",
+      "preparation": "Visp semulegryn inn i varm melk, kok til grøten tykner, søt den og server med syltetøy."
+    },
+    "961": {
+      "source": "HU:Mákos guba",
+      "name": "Mákos guba – rundstykker med valmuefrø",
+      "ingredients": "rundstykker, melk, malte valmuefrø, sukker",
+      "preparation": "Bløtlegg rundstykker i skiver i varm melk, bland med malte valmuefrø og sukker, og stek kort i ovnen til retten er gjennomvarm."
+    },
+    "962": {
+      "source": "IT:Pasta alla puttanesca",
+      "name": "Pasta alla puttanesca",
+      "ingredients": "pasta, tomater, oliven, kapers, hvitløk, ansjos",
+      "preparation": "La tomater småkoke med hvitløk, oliven, kapers og ansjos; bland sausen med kokt pasta."
+    },
+    "963": {
+      "source": "IT:Crostini ai funghi",
+      "name": "Crostini ai funghi – sopptoast",
+      "ingredients": "brød, dyrket sopp, hvitløk, persille, olje",
+      "preparation": "Stek hakket sopp med hvitløk til soppen er mør, smak til med persille og legg blandingen på ristet brød."
+    },
+    "964": {
+      "source": "FR:Financiers",
+      "name": "Financiers – små mandelkaker",
+      "ingredients": "mandelmel, hvetemel, eggehviter, smør, sukker",
+      "preparation": "Bland begge melsortene og sukker med eggehviter og brunet smør, og stek i små former til kakene er gjennomstekte."
+    },
+    "965": {
+      "source": "FR:Purée de carottes",
+      "name": "Purée de carottes – gulrotpuré",
+      "ingredients": "gulrøtter, smør, fløte, salt",
+      "preparation": "Kok gulrøttene møre, hell av vannet og kjør dem til puré med smør og varm fløte."
+    },
+    "966": {
+      "source": "ES:Ajo blanco",
+      "name": "Ajo blanco – kald mandelsuppe",
+      "ingredients": "skåldede mandler, brød, hvitløk, olivenolje, eddik, vann",
+      "preparation": "Kjør mandler, oppbløtt brød og hvitløk med vann, olje og eddik til suppen er glatt; sett den kaldt."
+    },
+    "967": {
+      "source": "ES:Pimientos de Padrón",
+      "name": "Pimientos de Padrón – stekte små paprika",
+      "ingredients": "Padrón-paprika, olivenolje, grovt salt",
+      "preparation": "Vask og tørk paprikaene, stek dem i panne til skallet får blemmer og de er møre, og dryss over salt."
+    },
+    "968": {
+      "source": "PT:Sopa de pedra-style bean soup",
+      "name": "Bønnesuppe inspirert av sopa de pedra",
+      "ingredients": "kokte kidneybønner, poteter, gulrøtter, kokt pølse, løk",
+      "preparation": "La grønnsakene småkoke til de er møre, tilsett kokte bønner og pølse, varm alt godt opp og smak til."
+    },
+    "969": {
+      "source": "GR:Fava Santorinis-style purée",
+      "name": "Ertepuré inspirert av fava fra Santorini",
+      "ingredients": "gule splittede erter, løk, olivenolje, sitron",
+      "preparation": "La ertene småkoke med løk til de er svært møre, kjør til puré og server med sitron og olivenolje."
+    },
+    "970": {
+      "source": "TR:Zeytinyağlı taze fasulye",
+      "name": "Zeytinyağlı taze fasulye – grønne bønner i olivenolje",
+      "ingredients": "grønne bønner, tomater, løk, olivenolje",
+      "preparation": "Fres løken, tilsett rensede bønner og tomater, legg på lokk og la småkoke til bønnene er helt møre."
+    },
+    "971": {
+      "source": "UA:Varenyky with potatoes",
+      "name": "Varenyky med poteter",
+      "ingredients": "mel, vann, poteter, løk, olje",
+      "preparation": "Fyll tynne deigsirkler med potetmos og stekt løk, lukk dem godt og kok til deigen er gjennomkokt."
+    },
+    "972": {
+      "source": "UA:Yabluchnyk",
+      "name": "Yabluchnyk – eplekake",
+      "ingredients": "epler, mel, egg, sukker, smør",
+      "preparation": "Legg epleskiver i en bakeform, dekk med kakerøre og stek ved 180°C til kaken er gjennomstekt."
+    },
+    "973": {
+      "source": "MD:Plăcintă with potatoes",
+      "name": "Plăcintă med poteter",
+      "ingredients": "mel, vann, olje, poteter, løk",
+      "preparation": "Fyll utstrakt deig med kokte, moste poteter og frest løk, brett sammen og stek i panne til deigen er gjennomstekt."
+    },
+    "974": {
+      "source": "GE:Lobiani",
+      "name": "Lobiani – bønnefylt brød",
+      "ingredients": "mel, gjær, vann, helt gjennomkokte kidneybønner, løk",
+      "preparation": "Fyll hevet deig med moste, kokte bønner og frest løk, klem den flat og stek til deigen er gjennomstekt."
+    },
+    "975": {
+      "source": "AM:Tahn",
+      "name": "Tahn – yoghurtdrikk",
+      "ingredients": "pasteurisert naturell yoghurt, kaldt drikkevann, salt",
+      "preparation": "Visp yoghurt med kaldt vann og litt salt til drikken er jevn, og server avkjølt."
+    },
+    "976": {
+      "source": "JP:Daigaku imo",
+      "name": "Daigaku imo – glaserte søtpoteter",
+      "ingredients": "søtpotet, olje, sukker, soyasaus, sesamfrø",
+      "preparation": "Stek søtpotetbiter til de er møre og gylne, vend dem i en glasur av sukker og soyasaus og dryss over sesamfrø."
+    },
+    "977": {
+      "source": "JP:Satsumaimo gohan",
+      "name": "Satsumaimo gohan – ris med søtpotet",
+      "ingredients": "ris, søtpotet, vann, salt",
+      "preparation": "Skyll risen, tilsett søtpotet i terninger og vann, og kok under lokk til begge deler er møre."
+    },
+    "978": {
+      "source": "IN:Khichdi with mung dal",
+      "name": "Khichdi med mungdal",
+      "ingredients": "ris, splittede mungbønner, gurkemeie, spisskummen, ghee",
+      "preparation": "Skyll ris og dal, la småkoke med gurkemeie til alt er svært mørt, og avslutt med spisskummen frest i ghee."
+    },
+    "979": {
+      "source": "IN:Kanda bhaji",
+      "name": "Kanda bhaji – løkfritters",
+      "ingredients": "løk, kikertmel, chili, spisskummen, olje",
+      "preparation": "Bland løk i skiver med mel og krydder, tilsett litt vann og friter små porsjoner til de er gjennomstekte."
+    },
+    "980": {
+      "source": "CN:Tangyuan with sesame",
+      "name": "Tangyuan med sesam",
+      "ingredients": "klebrig rismel, vann, malt sesam, sukker",
+      "preparation": "Pakk søtt sesamfyll inn i boller av risdeig, og la dem småkoke til både deigen og fyllet er varme og gjennomkokte."
+    },
+    "981": {
+      "source": "CN:Snow peas with garlic",
+      "name": "Sukkererter med hvitløk",
+      "ingredients": "sukkererter, hvitløk, olje, salt",
+      "preparation": "Vask og rens de spiselige belgene, wok dem med hvitløk til de er møre, men fortsatt sprø, og smak til."
+    },
+    "982": {
+      "source": "KR:Dubu jorim",
+      "name": "Dubu jorim – brasert tofu",
+      "ingredients": "fast tofu, soyasaus, hvitløk, vårløk, chili",
+      "preparation": "Stek tofuskiver i panne, tilsett soyasaus, hvitløk, chili og vann, og la småkoke til tofuen er gjennomvarm og glasert."
+    },
+    "983": {
+      "source": "KR:Hobakjuk",
+      "name": "Hobakjuk – gresskargrøt",
+      "ingredients": "gresskar, klebrig rismel, vann, salt",
+      "preparation": "Kok gresskaret mørt, kjør det til puré, visp inn rismel utrørt i vann og la småkoke til melet er helt gjennomkokt."
+    },
+    "984": {
+      "source": "TH:Pad pak bung",
+      "name": "Pad pak bung – woket vannspinat",
+      "ingredients": "dyrket vannspinat, hvitløk, chili, soyasaus, olje",
+      "preparation": "Vask de dyrkede bladgrønnsakene grundig, forvell dem og wok med hvitløk, chili og saus til de er gjennomkokte."
+    },
+    "985": {
+      "source": "VN:Chè bắp",
+      "name": "Chè bắp – søt maisdessert",
+      "ingredients": "sukkermais, vann, sukker, tapiokastivelse, kokosmelk",
+      "preparation": "La maisen småkoke til den er mør, søt den og jevn med stivelse utrørt i vann, og server med oppvarmet kokosmelk."
+    },
+    "986": {
+      "source": "MX:Arroz rojo",
+      "name": "Arroz rojo – rød ris",
+      "ingredients": "ris, tomat, løk, hvitløk, kraft",
+      "preparation": "Rist risen kort i olje, tilsett moste tomater, løk og kraft, legg på lokk og kok til risen er mør."
+    },
+    "987": {
+      "source": "BR:Cocada",
+      "name": "Cocada – kokossøtsaker",
+      "ingredients": "revet kokos, sukker, vann",
+      "preparation": "La kokos småkoke med sukker og vann til blandingen tykner, legg porsjoner på bakepapir og la dem avkjøles."
+    },
+    "988": {
+      "source": "AR:Tortilla de papas argentina",
+      "name": "Argentinsk tortilla de papas – potetomelett",
+      "ingredients": "poteter, egg, løk, olje",
+      "preparation": "Stek potetskiver og løk, bland med sammenvispede egg og stek på begge sider til eggemassen har stivnet helt."
+    },
+    "989": {
+      "source": "PE:Quinua atamalada",
+      "name": "Quinua atamalada – kremet quinoa",
+      "ingredients": "quinoa, løk, hvitløk, gul chilipasta, ost",
+      "preparation": "Skyll quinoaen, la den småkoke med frest løk og hvitløk og vann til den er mør, og rør inn ost."
+    },
+    "990": {
+      "source": "US:Peach cobbler",
+      "name": "Peach cobbler – ferskendessert med bakt lokk",
+      "ingredients": "fersken, mel, smør, melk, sukker, bakepulver",
+      "preparation": "Legg ferskenskiver i en ildfast form, fordel røren over og stek til frukten er mør og rørelokket er gjennomstekt."
+    },
+    "991": {
+      "source": "US:Boston baked beans",
+      "name": "Boston baked beans – ovnsbakte bønner",
+      "ingredients": "helt gjennomkokte små hvite bønner, løk, melasse, sennep",
+      "preparation": "Bland kokte bønner med løk, melasse, sennep og vann, og stek tildekket til alt er gjennomvarmt og smakene har samlet seg."
+    },
+    "992": {
+      "source": "CA:Maple walnut fudge",
+      "name": "Lønnesirupfudge med valnøtter",
+      "ingredients": "lønnesirup, fløte, smør, valnøtter",
+      "preparation": "Varm sirup og fløte til mykkulestadiet, avkjøl litt, pisk med smør, vend inn nøttene og la massen stivne."
+    },
+    "993": {
+      "source": "AU:Pumpkin scones",
+      "name": "Gresskarscones",
+      "ingredients": "gresskarpuré, mel, smør, bakepulver, melk",
+      "preparation": "Bland mel og hevemiddel med smør, tilsett gresskar og melk til en deig, stikk ut sirkler og stek til de er gjennomstekte."
+    },
+    "994": {
+      "source": "NZ:Ginger crunch",
+      "name": "Ginger crunch – sprø ingefærkaker",
+      "ingredients": "mel, smør, sukker, malt ingefær, lys sirup",
+      "preparation": "Stek en mørdeigsbunn med ingefær, dekk med varm ingefærglasur av smør og sirup, og avkjøl før den skjæres i stykker."
+    },
+    "995": {
+      "source": "PL:Kompot z suszu",
+      "name": "Kompot z suszu – tørket fruktkompott",
+      "ingredients": "tørkede epler, pærer, svisker, kanel, vann",
+      "preparation": "Skyll den tørkede frukten, la småkoke med kanel til frukten er myk, legg på lokk og la trekke før servering."
+    },
+    "996": {
+      "source": "DE:Quarkkeulchen",
+      "name": "Quarkkeulchen – potet- og kvargkaker",
+      "ingredients": "kokte poteter, kvarg, egg, mel, sukker",
+      "preparation": "Mos potetene, bland med kvarg, egg og mel, form flate kaker og stek til de er gjennomstekte."
+    },
+    "997": {
+      "source": "GB:Flapjacks",
+      "name": "Flapjacks – havrekaker",
+      "ingredients": "havregryn, smør, lys sirup, brunt sukker",
+      "preparation": "Smelt smøret med sirup og sukker, rør inn havregryn, trykk blandingen ut i en form og stek til den er gyllen."
+    },
+    "998": {
+      "source": "IE:Coddle",
+      "name": "Coddle – irsk potet- og pølsegryte",
+      "ingredients": "poteter, løk, svinepølser, kraft",
+      "preparation": "Legg poteter, løk og pølser lagvis, tilsett kraft og la småkoke til potetene er møre og pølsene har nådd 71°C."
+    },
+    "999": {
+      "source": "RO:Mâncare de mazăre",
+      "name": "Mâncare de mazăre – erteragout",
+      "ingredients": "grønne erter, gulrøtter, løk, tomat, dill",
+      "preparation": "Fres løk og gulrøtter, tilsett erter, tomat og vann, la småkoke til grønnsakene er møre, og avslutt med dill."
     }
   }
 };
