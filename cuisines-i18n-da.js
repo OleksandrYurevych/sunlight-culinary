@@ -1,4 +1,4 @@
-/* Danish translation in progress: 200/1000. Not enabled until complete. */
+/* Danish translation in progress: 300/1000. Not enabled until complete. */
 window.SUNLIGHT_CUISINES_DA={
   "labels": [
     "Verdens køkkener",
@@ -1212,6 +1212,606 @@ window.SUNLIGHT_CUISINES_DA={
       "name": "Plăcinte med ost",
       "ingredients": "mel, vand, olie, friskost, dild",
       "preparation": "Ælt en blød dej, lad hvile, rul tyndt ud, fyld med ost og dild, fold og steg på pande til dejen er helt gennemtilberedt."
+    },
+    "200": {
+      "source": "MD:Zeamă",
+      "name": "Zeamă",
+      "ingredients": "kylling, nudler, gulerod, løg, løvstikke, syrnet klidvæske",
+      "preparation": "Lad kylling og grøntsager simre til kyllingen når 74°C, tilsæt nudler og syrnet klidvæske af fødevarekvalitet, kog til nudlerne er møre og tilsæt løvstikke."
+    },
+    "201": {
+      "source": "MD:Ghiveci",
+      "name": "Ghiveci",
+      "ingredients": "aubergine, squash, tomat, peberfrugt, løg, olie",
+      "preparation": "Svits løg og hakkede grøntsager, tilsæt tomat og lad simre under låg til mørt."
+    },
+    "202": {
+      "source": "MD:Sarmale",
+      "name": "Sarmale",
+      "ingredients": "kålblade, hakket kød, ris, løg, tomat",
+      "preparation": "Pak kogte ris og hakket svine- eller oksekød ind i blødgjorte kålblade, lad simre i tomatsauce til 71°C i midten."
+    },
+    "203": {
+      "source": "GE:Imeretian khachapuri",
+      "name": "Imeretisk khachapuri",
+      "ingredients": "mel, gær, vand, imeretisk ost",
+      "preparation": "Lav en gærdej, lad den hæve, omslut revet ost i et fladt rundt brød og bag ved 200°C til gyldent og gennemgræddet."
+    },
+    "204": {
+      "source": "GE:Khinkali",
+      "name": "Khinkali",
+      "ingredients": "mel, vand, hakket okse- og svinekød, løg, peber",
+      "preparation": "Ælt en fast dej, fyld dejcirkler med krydret kød og vand, fold og kog til kødet når 71°C i midten."
+    },
+    "205": {
+      "source": "GE:Pkhali with spinach",
+      "name": "Pkhali med spinat",
+      "ingredients": "spinat, valnødder, hvidløg, koriander, eddike",
+      "preparation": "Blanchér skyllet spinat, pres væden ud, hak og bland med malede valnødder, hvidløg og krydderier; køl hurtigt ned."
+    },
+    "206": {
+      "source": "GE:Chakhokhbili",
+      "name": "Chakhokhbili",
+      "ingredients": "kylling, tomat, løg, hvidløg, koriander",
+      "preparation": "Brun kyllingen, tilsæt løg og tomater, lad simre til kyllingen når 74°C i midten, afslut med hvidløg og krydderurter."
+    },
+    "207": {
+      "source": "AM:Ghapama",
+      "name": "Ghapama",
+      "ingredients": "græskar, ris, tørrede abrikoser, rosiner, smør",
+      "preparation": "Udhul græskar, fyld med kogte ris, tørret frugt og smør, bag ved 180°C til græskaret er mørt."
+    },
+    "208": {
+      "source": "AM:Spas",
+      "name": "Spas",
+      "ingredients": "naturel yoghurt, hele hvedekerner, æg, mel, mynte",
+      "preparation": "Kog hvedekerner møre, pisk yoghurt med æg og mel, varm under omrøring og bland med hvede; kog æggeblandingen helt igennem."
+    },
+    "209": {
+      "source": "AM:Harissa",
+      "name": "Harissa",
+      "ingredients": "hele hvedekerner, kylling, vand, smør",
+      "preparation": "Lad hvede og kylling simre til hveden er meget mør og kyllingen når 74°C; fjern ben, trevl kødet og rør det i grøden."
+    },
+    "210": {
+      "source": "AM:Jingalov hats",
+      "name": "Jingalov hats",
+      "ingredients": "mel, vand, spinat, persille, dild, olie",
+      "preparation": "Lav tynde dejcirkler, fyld med skyllede hakkede spiselige bladgrøntsager og olie, luk og steg på pande til dej og fyld er gennemtilberedt."
+    },
+    "211": {
+      "source": "PL:Bigos",
+      "name": "Bigos",
+      "ingredients": "surkål, kål, svinekød, pølse, svampe",
+      "preparation": "Lad kål simre med brunet svinekød, tilberedt pølse og spiselige dyrkede svampe til kødet er sikkert gennemtilberedt og mørt."
+    },
+    "212": {
+      "source": "PL:Placki ziemniaczane",
+      "name": "Placki ziemniaczane",
+      "ingredients": "kartofler, løg, æg, mel, olie",
+      "preparation": "Bland revne kartofler og løg med æg og mel, steg tynde kartoffelbøffer på begge sider til helt gennemstegte."
+    },
+    "213": {
+      "source": "PL:Mizeria",
+      "name": "Mizeria",
+      "ingredients": "agurk, cremefraiche, dild, citron",
+      "preparation": "Skyl agurken og skær i tynde skiver, bland med pasteuriseret cremefraiche, dild og citron; servér kold."
+    },
+    "214": {
+      "source": "PL:Kopytka",
+      "name": "Kopytka",
+      "ingredients": "kogte kartofler, mel, æg, smør",
+      "preparation": "Mos kartoflerne, ælt med mel og æg, skær små dejboller og kog gennem; servér med smør."
+    },
+    "215": {
+      "source": "RO:Mămăligă cu brânză",
+      "name": "Mămăligă cu brânză",
+      "ingredients": "majsgryn, vand, ost, cremefraiche",
+      "preparation": "Kog majsgryn efter pakkens anvisning til tykke, servér varme med pasteuriseret ost og cremefraiche."
+    },
+    "216": {
+      "source": "RO:Ciorbă de legume",
+      "name": "Ciorbă de legume",
+      "ingredients": "gulerod, selleri, kartoffel, tomat, løg, citron",
+      "preparation": "Lad hakkede grøntsager simre til møre, tilsæt tomat og citron efter smag, servér varm."
+    },
+    "217": {
+      "source": "RO:Papanași",
+      "name": "Papanași",
+      "ingredients": "friskost, æg, mel, bagepulver, cremefraiche, syltetøj",
+      "preparation": "Bland ost, æg, mel og bagepulver, form små ringe og fritér til gennemtilberedte; servér med cremefraiche og syltetøj."
+    },
+    "218": {
+      "source": "RO:Fasole bătută",
+      "name": "Fasole bătută",
+      "ingredients": "kogte hvide bønner, hvidløg, løg, olie, paprika",
+      "preparation": "Blend helt gennemkogte bønner med hvidløg og olie, top med blødgjort løg og paprika."
+    },
+    "219": {
+      "source": "IT:Risotto ai funghi",
+      "name": "Risotto ai funghi",
+      "ingredients": "arborioris, dyrkede svampe, løg, bouillon, parmesan",
+      "preparation": "Svits svampe og løg, rør risene i, tilsæt varm bouillon lidt ad gangen til risene er møre, afslut med parmesan."
+    },
+    "220": {
+      "source": "IT:Minestrone",
+      "name": "Minestrone",
+      "ingredients": "gulerod, selleri, tomat, squash, kogte bønner, pasta",
+      "preparation": "Lad grøntsager simre i bouillon, tilsæt kogte bønner og pasta, kog til mørt."
+    },
+    "221": {
+      "source": "IT:Caprese",
+      "name": "Caprese",
+      "ingredients": "tomater, pasteuriseret mozzarella, basilikum, olivenolie",
+      "preparation": "Skyl tomater og basilikum, skær tomater og mozzarella i skiver, anret og dryp med olie; servér frisk."
+    },
+    "222": {
+      "source": "IT:Focaccia",
+      "name": "Focaccia",
+      "ingredients": "mel, gær, vand, olivenolie, rosmarin, salt",
+      "preparation": "Bland gærdej, lad hæve, stræk ud i olieret form, lav fordybninger og krydr med rosmarin; bag ved 220°C til gennemgræddet."
+    },
+    "223": {
+      "source": "FR:Quiche Lorraine",
+      "name": "Quiche Lorraine",
+      "ingredients": "mørdej, æg, fløde, bacon",
+      "preparation": "Beklæd en form med dej, tilsæt tilberedt bacon og piskede æg med fløde, bag ved 180°C til fyldet når 71°C."
+    },
+    "224": {
+      "source": "FR:Gratin dauphinois",
+      "name": "Gratin dauphinois",
+      "ingredients": "kartofler, fløde, hvidløg, muskatnød",
+      "preparation": "Læg tynde kartoffelskiver lagvis med fløde, hvidløg og muskatnød, bag ved 170°C til kartoflerne er møre."
+    },
+    "225": {
+      "source": "FR:Crêpes",
+      "name": "Crêpes",
+      "ingredients": "mel, mælk, æg, smør",
+      "preparation": "Pisk dejen, lad den hvile kort i køleskab, steg tynde pandekager på begge sider til stivnede."
+    },
+    "226": {
+      "source": "FR:Salade niçoise",
+      "name": "Salade niçoise",
+      "ingredients": "tomat, oliven, tun på dåse, hårdkogte æg, olivenolie",
+      "preparation": "Anret skyllede tomater, oliven, afdryppet tun og helt gennemkogte æg, vend med olivenolie og servér straks."
+    },
+    "227": {
+      "source": "ES:Tortilla española",
+      "name": "Tortilla española",
+      "ingredients": "kartofler, æg, løg, olivenolie",
+      "preparation": "Tilbered skiveskårne kartofler og løg i olie til møre, bland med piskede æg og steg på begge sider til midten når 71°C."
+    },
+    "228": {
+      "source": "ES:Patatas bravas",
+      "name": "Patatas bravas",
+      "ingredients": "kartofler, tomat, hvidløg, røget paprika, olivenolie",
+      "preparation": "Bag kartoffeltern til møre og sprøde; kog tomat, hvidløg og paprika ind til sauce og servér sammen."
+    },
+    "229": {
+      "source": "ES:Pisto manchego",
+      "name": "Pisto manchego",
+      "ingredients": "squash, peberfrugt, tomat, løg, olivenolie",
+      "preparation": "Svits løg og peberfrugt, tilsæt squash og tomater, lad simre til mørt og tykt."
+    },
+    "230": {
+      "source": "ES:Arroz con leche",
+      "name": "Arroz con leche",
+      "ingredients": "ris, mælk, sukker, kanel, citronskal",
+      "preparation": "Lad ris simre i mælk med kanel og citronskal til møre, sød efter smag, servér varm eller sæt hurtigt på køl."
+    },
+    "231": {
+      "source": "DE:Spätzle",
+      "name": "Spätzle",
+      "ingredients": "mel, æg, vand, salt, smør",
+      "preparation": "Bland en tyk dej, pres ned i kogende vand med et spätzleredskab, kog igennem og vend med smør."
+    },
+    "232": {
+      "source": "DE:Rotkohl",
+      "name": "Rotkohl",
+      "ingredients": "rødkål, æble, løg, eddike, olie",
+      "preparation": "Svits løg, tilsæt snittet kål, æble og eddike, lad simre under låg med lidt vand til mørt."
+    },
+    "233": {
+      "source": "DE:Kartoffelpuffer",
+      "name": "Kartoffelpuffer",
+      "ingredients": "kartofler, æg, løg, mel, olie",
+      "preparation": "Bland revne kartofler med æg, løg og mel, steg tynde bøffer på begge sider til helt gennemstegte."
+    },
+    "234": {
+      "source": "DE:Apfelstrudel",
+      "name": "Apfelstrudel",
+      "ingredients": "strudeldej, æbler, rosiner, kanel, rasp",
+      "preparation": "Fyld tynd dej med skiveskårne æbler, rosiner, kanel og rasp, rul sammen og bag ved 190°C til dejen er gennemgræddet."
+    },
+    "235": {
+      "source": "GR:Fasolada",
+      "name": "Fasolada",
+      "ingredients": "kogte hvide bønner, gulerod, selleri, tomat, olivenolie",
+      "preparation": "Lad grøntsager simre med tomat til møre, tilsæt kogte bønner og olivenolie, varm grundigt igennem."
+    },
+    "236": {
+      "source": "GR:Spanakopita",
+      "name": "Spanakopita",
+      "ingredients": "filodej, spinat, feta, æg, olivenolie",
+      "preparation": "Lad skyllet spinat falde sammen, dræn og bland med feta og æg, læg lagvis i olieret filodej og bag ved 180°C til fyldet når 71°C."
+    },
+    "237": {
+      "source": "GR:Tzatziki",
+      "name": "Tzatziki",
+      "ingredients": "græsk yoghurt, agurk, hvidløg, dild, olivenolie",
+      "preparation": "Riv skyllet agurk, pres væden ud, bland med yoghurt, hvidløg, dild og olie; opbevar på køl."
+    },
+    "238": {
+      "source": "GR:Gigantes plaki",
+      "name": "Gigantes plaki",
+      "ingredients": "kogte kæmpebønner, tomat, løg, gulerod, olivenolie",
+      "preparation": "Lad grøntsager simre til tomatsauce, bland med helt gennemkogte bønner og bag til retten bobler."
+    },
+    "239": {
+      "source": "TR:Menemen",
+      "name": "Menemen",
+      "ingredients": "æg, tomat, grøn peberfrugt, olie",
+      "preparation": "Svits peberfrugt, tilsæt hakket tomat og lad simre; rør æggene i og tilbered til helt stivnede."
+    },
+    "240": {
+      "source": "TR:Kısır",
+      "name": "Kısır",
+      "ingredients": "fin bulgur, tomatpuré, persille, citron, olivenolie",
+      "preparation": "Tilbered bulgur efter pakken, køl hurtigt ned, bland med tomatpuré, skyllede krydderurter, citron og olie."
+    },
+    "241": {
+      "source": "TR:İmam bayıldı",
+      "name": "İmam bayıldı",
+      "ingredients": "aubergine, løg, tomat, hvidløg, olivenolie",
+      "preparation": "Blødgør auberginen i ovnen, fyld med svitsede løg, hvidløg og tomater, bag til mørt."
+    },
+    "242": {
+      "source": "TR:Cacık",
+      "name": "Cacık",
+      "ingredients": "yoghurt, agurk, hvidløg, mynte, vand",
+      "preparation": "Bland skyllet hakket agurk med yoghurt, hvidløg og mynte, fortynd med drikkevand og køl ned."
+    },
+    "243": {
+      "source": "IN:Aloo gobi",
+      "name": "Aloo gobi",
+      "ingredients": "kartofler, blomkål, tomat, gurkemeje, spidskommen",
+      "preparation": "Svits krydderier, tilsæt grøntsager og lidt vand, dæk til og tilbered til kartofler og blomkål er møre."
+    },
+    "244": {
+      "source": "IN:Palak paneer",
+      "name": "Palak paneer",
+      "ingredients": "spinat, paneerost, løg, ingefær, spidskommen",
+      "preparation": "Tilbered skyllet spinat og blend, svits løg, ingefær og spidskommen, bland med spinat og pasteuriseret paneer og varm igennem."
+    },
+    "245": {
+      "source": "IN:Jeera rice",
+      "name": "Jeera-ris",
+      "ingredients": "basmatiris, spidskommenfrø, ghee, vand",
+      "preparation": "Rist spidskommen i ghee, tilsæt skyllede ris og vand og lad simre til møre."
+    },
+    "246": {
+      "source": "IN:Moong dal chilla",
+      "name": "Moong dal chilla",
+      "ingredients": "flækkede mungbønner, ingefær, spidskommen, vand, olie",
+      "preparation": "Udblød mungbønner i køleskab, dræn og blend med krydderier og vand, steg tynde pandekager på begge sider til gennemstegte."
+    },
+    "247": {
+      "source": "JP:Onigiri",
+      "name": "Onigiri",
+      "ingredients": "nykogte kortkornede ris, nori, tun på dåse",
+      "preparation": "Form varme ris med rene redskaber omkring afdryppet tun, pak ind i nori og servér straks; sæt rester på køl."
+    },
+    "248": {
+      "source": "JP:Tamagoyaki",
+      "name": "Tamagoyaki",
+      "ingredients": "æg, dashi, sukker, sojasauce, olie",
+      "preparation": "Pisk æg med krydderier, steg tynde lag på pande og rul hvert lag; tilbered den færdige omelet helt igennem."
+    },
+    "249": {
+      "source": "JP:Yaki udon",
+      "name": "Yaki udon",
+      "ingredients": "udonnudler, kål, gulerod, løg, sojasauce",
+      "preparation": "Tilbered nudler efter anvisningen, lynsteg grøntsager møre, tilsæt nudler og sojasauce og varm igennem."
+    },
+    "250": {
+      "source": "JP:Oyakodon",
+      "name": "Oyakodon",
+      "ingredients": "kylling, æg, løg, dashi, sojasauce, ris",
+      "preparation": "Lad kylling og løg simre i krydret dashi til kyllingen når 74°C i midten; tilsæt æg og tilbered til stivnede, servér over ris."
+    },
+    "251": {
+      "source": "KR:Japchae",
+      "name": "Japchae",
+      "ingredients": "nudler af sød kartoffel, gulerod, spinat, svampe, sojasauce, sesamolie",
+      "preparation": "Kog nudler, svits grøntsager og dyrkede svampe separat, vend med sojasauce og sesamolie."
+    },
+    "252": {
+      "source": "KR:Pajeon",
+      "name": "Pajeon",
+      "ingredients": "mel, vand, æg, forårsløg, olie",
+      "preparation": "Bland dej med skyllede forårsløg, steg en tynd pandekage på begge sider til helt gennemstegt."
+    },
+    "253": {
+      "source": "KR:Doenjang jjigae",
+      "name": "Doenjang jjigae",
+      "ingredients": "sojabønnepasta, tofu, squash, løg, svampe",
+      "preparation": "Opløs pastaen i vand, tilsæt grøntsager og dyrkede svampe, lad simre til møre, tilsæt tofu og varm igennem."
+    },
+    "254": {
+      "source": "KR:Gyeran mari",
+      "name": "Gyeran mari",
+      "ingredients": "æg, gulerod, forårsløg, olie",
+      "preparation": "Pisk æg med finthakkede grøntsager, steg i tynde lag og rul sammen, sørg for at midten er helt stivnet."
+    },
+    "255": {
+      "source": "CN:Mapo tofu",
+      "name": "Mapo tofu",
+      "ingredients": "tofu, hakket svinekød, doubanjiang, sichuanpeber, hvidløg",
+      "preparation": "Tilbered hakket svinekød til 71°C, tilsæt hvidløg og bønnepasta, lad tofu simre forsigtigt i saucen og krydr."
+    },
+    "256": {
+      "source": "CN:Scallion pancakes",
+      "name": "Pandekager med forårsløg",
+      "ingredients": "mel, vand, forårsløg, olie, salt",
+      "preparation": "Ælt dej, rul med olie og forårsløg, rul til spiral og tryk flad, steg begge sider til dejen er helt gennemtilberedt."
+    },
+    "257": {
+      "source": "CN:Hot and sour soup",
+      "name": "Stærk og syrlig suppe",
+      "ingredients": "tofu, dyrkede svampe, bouillon, eddike, hvid peber, æg",
+      "preparation": "Lad svampe og tofu simre i bouillon, smag til med eddike og peber, hæld pisket æg i en tynd stråle og tilbered til stivnet."
+    },
+    "258": {
+      "source": "CN:Egg fried rice",
+      "name": "Stegte ris med æg",
+      "ingredients": "kogte ris, æg, forårsløg, olie, sojasauce",
+      "preparation": "Tilbered æg helt, tilsæt nykogte eller forsvarligt nedkølede ris og forårsløg, lynsteg til rygende varmt og krydr."
+    },
+    "259": {
+      "source": "MX:Chilaquiles rojos",
+      "name": "Chilaquiles rojos",
+      "ingredients": "majstortillas, tomat, chili, løg, ost",
+      "preparation": "Rist tortillastykker, kog blendet tomat, chili og løg ind til sauce, bland og top med ost."
+    },
+    "260": {
+      "source": "MX:Frijoles de la olla",
+      "name": "Frijoles de la olla",
+      "ingredients": "tørrede pintobønner, løg, hvidløg, vand",
+      "preparation": "Udblød bønner i køleskab, kassér iblødsætningsvandet, kog kraftigt i frisk vand i mindst 30 minutter, lad derefter simre til helt møre; tilsæt løg og hvidløg."
+    },
+    "261": {
+      "source": "MX:Quesadilla",
+      "name": "Quesadilla",
+      "ingredients": "tortillas, ost, tilberedte svampe",
+      "preparation": "Fyld tortilla med ost og tilberedte dyrkede svampe, fold og steg på pande til varm og osten er smeltet."
+    },
+    "262": {
+      "source": "MX:Pico de gallo",
+      "name": "Pico de gallo",
+      "ingredients": "tomat, løg, chili, koriander, lime",
+      "preparation": "Skyl råvarerne, skær fint i tern, bland med lime og servér frisk eller opbevar på køl."
+    },
+    "263": {
+      "source": "LB:Hummus",
+      "name": "Hummus",
+      "ingredients": "kogte kikærter, tahin, citron, hvidløg, olivenolie",
+      "preparation": "Blend kogte kikærter med tahin, citron og hvidløg, tilsæt drikkevand til ønsket konsistens og afslut med olie; opbevar på køl."
+    },
+    "264": {
+      "source": "LB:Baba ghanouj",
+      "name": "Baba ghanouj",
+      "ingredients": "aubergine, tahin, citron, hvidløg",
+      "preparation": "Bag aubergine mør, skræl og mos, bland med tahin, citron og hvidløg; køl hurtigt ned."
+    },
+    "265": {
+      "source": "LB:Mujaddara",
+      "name": "Mujaddara",
+      "ingredients": "linser, ris, løg, spidskommen, olie",
+      "preparation": "Kog linser og ris til møre, top med karamelliseret løg og spidskommen."
+    },
+    "266": {
+      "source": "LB:Batata harra",
+      "name": "Batata harra",
+      "ingredients": "kartofler, hvidløg, koriander, chili, citron",
+      "preparation": "Bag kartoffeltern møre og gyldne, vend med kort svitset hvidløg, chili og koriander, afslut med citron."
+    },
+    "267": {
+      "source": "EG:Koshari",
+      "name": "Koshari",
+      "ingredients": "ris, linser, pasta, kogte kikærter, tomat, løg",
+      "preparation": "Kog ris, linser og pasta separat; bland med varme kikærter, tomatsauce og stegte løg."
+    },
+    "268": {
+      "source": "EG:Ta'ameya",
+      "name": "Ta'ameya",
+      "ingredients": "tørrede flækkede hestebønner, løg, persille, koriander, spidskommen",
+      "preparation": "Udblød bønner i køleskab, dræn, mal med krydderurter, form små bøffer og fritér til helt gennemtilberedte. Undgå hestebønner ved G6PD-mangel."
+    },
+    "269": {
+      "source": "EG:Roz bel laban",
+      "name": "Roz bel laban",
+      "ingredients": "ris, mælk, sukker, vanilje",
+      "preparation": "Lad ris simre i mælk til møre, tilsæt sukker og vanilje, servér varm eller køl hurtigt ned i køleskab."
+    },
+    "270": {
+      "source": "EG:Basbousa",
+      "name": "Basbousa",
+      "ingredients": "semulje, yoghurt, smør, sukker, citronsirup",
+      "preparation": "Bland semulje, yoghurt, smør og sukker, bag ved 180°C til fast og gylden, hæld citronsirup over."
+    },
+    "271": {
+      "source": "BR:Feijão tropeiro",
+      "name": "Feijão tropeiro",
+      "ingredients": "kogte bønner, ristet kassavamel, bacon, æg, løg",
+      "preparation": "Tilbered bacon og løg, rør æggene på pande til helt stivnede, tilsæt kogte bønner og kommercielt forberedt ristet kassavamel, varm igennem."
+    },
+    "272": {
+      "source": "BR:Moqueca baiana",
+      "name": "Moqueca baiana",
+      "ingredients": "fisk, tomat, peberfrugt, løg, kokosmælk, palmeolie",
+      "preparation": "Lad grøntsager simre med kokosmælk og olie, tilsæt fisk og tilbered til 63°C i midten."
+    },
+    "273": {
+      "source": "BR:Brigadeiro",
+      "name": "Brigadeiro",
+      "ingredients": "sødet kondenseret mælk, kakao, smør, krymmel",
+      "preparation": "Kog kondenseret mælk, kakao og smør ved lav varme under omrøring til tykt, køl forsvarligt ned, rul til kugler og vend i krymmel."
+    },
+    "274": {
+      "source": "BR:Farofa",
+      "name": "Farofa",
+      "ingredients": "kommercielt behandlet ristet kassavamel, smør, løg",
+      "preparation": "Svits løg i smør, rør spiseklart ristet kassavamel i og varm til duftende."
+    },
+    "275": {
+      "source": "PT:Bacalhau à Brás",
+      "name": "Bacalhau à Brás",
+      "ingredients": "saltet torsk, kartofler, løg, æg, oliven",
+      "preparation": "Udblød torsken i køleskab efter pakkens anvisning, tilbered helt og del i flager. Bland med stegte kartoffelstrimler og løg, rør æg i og tilbered til stivnede."
+    },
+    "276": {
+      "source": "PT:Açorda alentejana",
+      "name": "Açorda alentejana",
+      "ingredients": "brød, hvidløg, koriander, olivenolie, æg, bouillon",
+      "preparation": "Knus hvidløg og skyllet koriander med olie, hæld varm bouillon over brød og servér med helt pocherede æg."
+    },
+    "277": {
+      "source": "PT:Arroz doce",
+      "name": "Arroz doce",
+      "ingredients": "ris, mælk, sukker, citronskal, kanel",
+      "preparation": "Lad ris simre med mælk og citronskal til møre, sød og afslut med kanel; køl hurtigt ned ved opbevaring."
+    },
+    "278": {
+      "source": "PT:Peixinhos da horta",
+      "name": "Peixinhos da horta",
+      "ingredients": "grønne bønner, mel, æg, vand, olie",
+      "preparation": "Kog grønne bønner møre, lad dryppe af, dyp i dej og fritér til sprøde og helt gennemtilberedte."
+    },
+    "279": {
+      "source": "AT:Wiener Schnitzel",
+      "name": "Wienerschnitzel",
+      "ingredients": "kalveschnitzel, mel, æg, rasp, olie",
+      "preparation": "Bank kalvekødet fladt, panér i mel, æg og rasp, steg til gyldent og mindst 63°C i midten med tre minutters hvile."
+    },
+    "280": {
+      "source": "AT:Marillenknödel",
+      "name": "Marillenknödel",
+      "ingredients": "friskost, mel, æg, abrikoser, rasp",
+      "preparation": "Lav ostedej, pak om udstenede abrikoser, lad simre til dejen er gennemkogt og vend i ristet rasp."
+    },
+    "281": {
+      "source": "AT:Frittatensuppe",
+      "name": "Frittatensuppe",
+      "ingredients": "mel, mælk, æg, bouillon, purløg",
+      "preparation": "Steg tynde pandekager helt igennem, rul og skær i strimler, hæld varm bouillon over og tilsæt purløg."
+    },
+    "282": {
+      "source": "AT:Erdäpfelgulasch",
+      "name": "Erdäpfelgulasch",
+      "ingredients": "kartofler, løg, paprika, merian, bouillon",
+      "preparation": "Blødgør løg, tilsæt paprika uden for varmen, tilsæt kartofler og bouillon, lad simre til mørt og krydr med merian."
+    },
+    "283": {
+      "source": "CH:Älplermagronen",
+      "name": "Älplermagronen",
+      "ingredients": "pasta, kartofler, fløde, ost, løg",
+      "preparation": "Kog pasta og kartofler møre, hæld vandet fra, bland med varm fløde og ost, top med stegte løg."
+    },
+    "284": {
+      "source": "CH:Bircher muesli",
+      "name": "Birchermüsli",
+      "ingredients": "havregryn, æble, yoghurt, citron, nødder",
+      "preparation": "Udblød havregryn i yoghurt i køleskab, tilsæt revet skyllet æble, citron og nødder før servering."
+    },
+    "285": {
+      "source": "CH:Zürcher Geschnetzeltes",
+      "name": "Zürcher Geschnetzeltes",
+      "ingredients": "kalvekødsstrimler, dyrkede svampe, løg, fløde, bouillon",
+      "preparation": "Svits kalvekød, løg og svampe, tilsæt bouillon og fløde, lad simre til kødet er sikkert gennemtilberedt og saucen tykner."
+    },
+    "286": {
+      "source": "CH:Zopf",
+      "name": "Zopf",
+      "ingredients": "mel, gær, mælk, smør, æg",
+      "preparation": "Ælt en beriget gærdej, lad hæve, flet, pensl med æg og bag ved 190°C til helt gennemgræddet."
+    },
+    "287": {
+      "source": "CZ:Česnečka",
+      "name": "Česnečka",
+      "ingredients": "kartofler, hvidløg, bouillon, merian, brød",
+      "preparation": "Lad kartofler simre i bouillon til møre, tilsæt knust hvidløg og merian, servér med ristet brød."
+    },
+    "288": {
+      "source": "CZ:Ovocné knedlíky",
+      "name": "Ovocné knedlíky",
+      "ingredients": "mel, friskost, æg, blommer, smør",
+      "preparation": "Lav blød ostedej, pak om udstenede blommer, kog til dejen er gennemkogt og servér med smør."
+    },
+    "289": {
+      "source": "CZ:Kulajda",
+      "name": "Kulajda",
+      "ingredients": "kartofler, dyrkede svampe, fløde, dild, eddike, æg",
+      "preparation": "Lad kartofler og svampe simre til møre, tilsæt fløde, dild og eddike, servér med helt gennemtilberedt æg."
+    },
+    "290": {
+      "source": "CZ:Houskové knedlíky",
+      "name": "Houskové knedlíky",
+      "ingredients": "mel, gær, mælk, æg, brødtern",
+      "preparation": "Ælt gærdej med brødtern, lad hæve, form små brød og damp eller kog til midten er helt gennemtilberedt."
+    },
+    "291": {
+      "source": "SK:Kapustnica",
+      "name": "Kapustnica",
+      "ingredients": "surkål, tilberedt røget pølse, dyrkede svampe, løg, paprika",
+      "preparation": "Lad surkål simre med løg og svampe til mørt, tilsæt pølse og paprika og varm grundigt igennem."
+    },
+    "292": {
+      "source": "SK:Lokše",
+      "name": "Lokše",
+      "ingredients": "kogte kartofler, mel, salt, smør",
+      "preparation": "Mos kartofler, ælt med mel og salt, rul tynde fladbrød, steg på tør pande til færdige og pensl med smør."
+    },
+    "293": {
+      "source": "SK:Šúľance",
+      "name": "Šúľance",
+      "ingredients": "kogte kartofler, mel, æg, valmuefrø, smør",
+      "preparation": "Lav kartoffeldej med æg og mel, rul små boller, kog igennem, vend med smør og malede valmuefrø af fødevarekvalitet."
+    },
+    "294": {
+      "source": "SK:Zemiaková polievka",
+      "name": "Zemiaková polievka",
+      "ingredients": "kartofler, gulerod, løg, hvidløg, merian",
+      "preparation": "Lad hakkede kartofler, gulerødder og løg simre til møre, krydr med hvidløg og merian."
+    },
+    "295": {
+      "source": "HU:Gulyás",
+      "name": "Gulyás",
+      "ingredients": "oksekød, kartoffel, løg, paprika, gulerod",
+      "preparation": "Blødgør løg, tilsæt paprika uden for varmen og oksekød, lad simre i vand til kødet er mørt, tilsæt grøntsager og tilbered igennem."
+    },
+    "296": {
+      "source": "HU:Paprikás csirke",
+      "name": "Paprikás csirke",
+      "ingredients": "kylling, løg, paprika, cremefraiche, bouillon",
+      "preparation": "Tilbered løg med paprika og kylling i bouillon til kyllingen når 74°C, rør cremefraiche i og varm forsigtigt."
+    },
+    "297": {
+      "source": "HU:Túrós csusza",
+      "name": "Túrós csusza",
+      "ingredients": "pasta, friskost, cremefraiche, bacon",
+      "preparation": "Kog pasta, hæld vandet fra, vend med pasteuriseret friskost og cremefraiche, top med helt gennemtilberedt bacon."
+    },
+    "298": {
+      "source": "HU:Lángos",
+      "name": "Lángos",
+      "ingredients": "mel, gær, vand, olie, hvidløg, cremefraiche",
+      "preparation": "Lav gærdej, lad hæve, stræk små flade cirkler og fritér til helt gennemtilberedte; top med hvidløg og cremefraiche."
+    },
+    "299": {
+      "source": "BG:Banitsa",
+      "name": "Banitsa",
+      "ingredients": "filodej, sireneost, æg, yoghurt, olie",
+      "preparation": "Fyld filoark med ost, æg og yoghurt, rul ned i en ildfast form og bag ved 180°C til gyldent og fyldet når 71°C."
     }
   }
 };
