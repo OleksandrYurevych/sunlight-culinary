@@ -1,4 +1,4 @@
-/* Swedish translation in progress: 900/1000. Not enabled until complete. */
+/* Swedish translation complete: 1000/1000 exact source IDs. */
 window.SUNLIGHT_CUISINES_SV={
   "labels": [
     "Världens kök",
@@ -5412,6 +5412,606 @@ window.SUNLIGHT_CUISINES_SV={
       "name": "Bsissa",
       "ingredients": "kommersiell rostad mjölblandning av spannmål och baljväxter, olivolja, honung",
       "preparation": "Använd ätfärdigt bsissamjöl, blanda med olivolja och honung till tjock pasta och servera färskt."
+    },
+    "900": {
+      "source": "DZ:Kesra",
+      "name": "Kesra",
+      "ingredients": "mannagryn, olja, vatten, salt",
+      "preparation": "Gnid in olja i mannagrynen, tillsätt vatten, forma tunnbröd och stek på båda sidor tills helt genomgräddat."
+    },
+    "901": {
+      "source": "ET:Azifa",
+      "name": "Azifa",
+      "ingredients": "linser, lök, senap, citron, grön chili",
+      "preparation": "Koka linser mjuka, kyl snabbt, blanda med hackad lök, senap, citron och chili."
+    },
+    "902": {
+      "source": "NG:Puff puff",
+      "name": "Puff puff",
+      "ingredients": "mjöl, jäst, socker, vatten, olja",
+      "preparation": "Blanda jästsmet, låt jäsa och fritera små skedar tills gyllene och helt genomlagade."
+    },
+    "903": {
+      "source": "GH:Tatale",
+      "name": "Tatale",
+      "ingredients": "mogna matbananer, mjöl, lök, ingefära, olja",
+      "preparation": "Mosa matbananer, blanda med mjöl, riven lök och ingefära, stek små pannkakor tills helt genomstekta."
+    },
+    "904": {
+      "source": "KE:Mahamri",
+      "name": "Mahamri",
+      "ingredients": "mjöl, kokosmjölk, jäst, socker, kardemumma, olja",
+      "preparation": "Knåda kokosjästdeg, låt jäsa, skär trianglar och fritera tills gyllene och helt genomlagade."
+    },
+    "905": {
+      "source": "TZ:Kachori with potatoes",
+      "name": "Kachori med potatis",
+      "ingredients": "potatis, kikärtsmjöl, chili, koriander, olja",
+      "preparation": "Mosa kokt potatis med kryddor, forma bollar, täck med kikärtssmet och fritera tills helt genomlagade."
+    },
+    "906": {
+      "source": "UG:Katogo with beans",
+      "name": "Katogo med bönor",
+      "ingredients": "gröna matbananer, kokta bönor, lök, tomat",
+      "preparation": "Skala bananer, sjud med lök och tomat tills mjuka, tillsätt helt genomkokta bönor och värm igenom."
+    },
+    "907": {
+      "source": "ZA:Vetkoek",
+      "name": "Vetkoek",
+      "ingredients": "mjöl, jäst, vatten, salt, olja",
+      "preparation": "Knåda jästdegen, låt jäsa, dela i små bitar och fritera tills genomlagade och gyllene."
+    },
+    "908": {
+      "source": "ZA:Soetkoekies",
+      "name": "Soetkoekies",
+      "ingredients": "mjöl, smör, socker, ägg, kanel, ingefära",
+      "preparation": "Blanda kryddad kakdeg, kyl, kavla och skär ut former, grädda vid 175°C tills färdiga."
+    },
+    "909": {
+      "source": "IT:Pasta aglio e olio",
+      "name": "Pasta aglio e olio",
+      "ingredients": "pasta, vitlök, olivolja, chili",
+      "preparation": "Koka pastan; fräs försiktigt vitlök och chili i olja, blanda med pasta och kokvatten."
+    },
+    "910": {
+      "source": "IT:Pasta e fagioli",
+      "name": "Pasta e fagioli",
+      "ingredients": "pasta, kokta bönor, tomat, lök, rosmarin",
+      "preparation": "Sjud bönor med tomat och lök, tillsätt pasta och vatten och koka tills mjukt."
+    },
+    "911": {
+      "source": "IT:Farinata",
+      "name": "Farinata",
+      "ingredients": "kikärtsmjöl, vatten, olivolja, salt",
+      "preparation": "Låt en tunn mjölsmet vila, häll i oljad panna och grädda i het ugn tills helt stelnad."
+    },
+    "912": {
+      "source": "IT:Gnocchi di patate",
+      "name": "Gnocchi di patate",
+      "ingredients": "potatis, mjöl, ägg, salt",
+      "preparation": "Mosa kokt potatis, blanda med mjöl och ägg, forma små klimpar och koka tills genomkokta."
+    },
+    "913": {
+      "source": "FR:Madeleines",
+      "name": "Madeleinekakor",
+      "ingredients": "mjöl, smör, ägg, socker, citronskal",
+      "preparation": "Vispa ägg och socker, vänd ner mjöl, smör och rivet citronskal, grädda i formar tills färdiga."
+    },
+    "914": {
+      "source": "FR:Pain perdu",
+      "name": "Fattiga riddare",
+      "ingredients": "bröd, ägg, mjölk, socker, smör",
+      "preparation": "Doppa bröd i ägg- och mjölkblandning, stek på båda sidor tills genomstekt."
+    },
+    "915": {
+      "source": "FR:Carottes râpées",
+      "name": "Riven morotssallad",
+      "ingredients": "morötter, citron, olja, persilja",
+      "preparation": "Skölj och riv morötter, blanda med citronsaft, olja och persilja."
+    },
+    "916": {
+      "source": "ES:Papas arrugadas",
+      "name": "Papas arrugadas",
+      "ingredients": "små potatisar, salt, vatten",
+      "preparation": "Koka sköljd potatis i saltat vatten tills mjuk, häll av och låt ånga av kort i den heta kastrullen."
+    },
+    "917": {
+      "source": "ES:Espinacas con garbanzos",
+      "name": "Espinacas con garbanzos",
+      "ingredients": "spenat, kokta kikärter, vitlök, bröd, spiskummin",
+      "preparation": "Fräs vitlök och bröd, mosa med spiskummin, tillsätt spenat och kikärter och tillaga tills varmt."
+    },
+    "918": {
+      "source": "ES:Churros",
+      "name": "Churros",
+      "ingredients": "mjöl, vatten, salt, olja, socker",
+      "preparation": "Rör ner mjöl i hett saltat vatten, spritsa korta strimlor och fritera tills helt genomlagade, pudra med socker."
+    },
+    "919": {
+      "source": "PT:Pão de ló",
+      "name": "Pão de ló",
+      "ingredients": "ägg, socker, mjöl",
+      "preparation": "Vispa ägg och socker fluffigt, vänd ner mjöl och grädda tills mitten stelnat helt."
+    },
+    "920": {
+      "source": "PT:Salada de grão",
+      "name": "Salada de grão",
+      "ingredients": "kokta kikärter, lök, persilja, olivolja, vinäger",
+      "preparation": "Blanda kylda kikärter med finhackad lök, persilja, olja och vinäger."
+    },
+    "921": {
+      "source": "GR:Fakes soupa",
+      "name": "Fakes soupa",
+      "ingredients": "linser, lök, morot, vitlök, tomat, lagerblad",
+      "preparation": "Sjud sköljda linser med grönsaker och lagerblad tills mjuka, ta bort bladet och krydda."
+    },
+    "922": {
+      "source": "GR:Kolokithokeftedes",
+      "name": "Kolokithokeftedes",
+      "ingredients": "zucchini, fetaost, ägg, mjöl, dill",
+      "preparation": "Krama ur riven zucchini, blanda med feta, ägg, mjöl och dill, stek biffar tills genomstekta."
+    },
+    "923": {
+      "source": "TR:Sütlaç",
+      "name": "Sütlaç",
+      "ingredients": "ris, mjölk, socker, stärkelse",
+      "preparation": "Koka riset mjukt, tillsätt mjölk och socker, red med stärkelse utrörd i vatten och kyl."
+    },
+    "924": {
+      "source": "TR:Mücver",
+      "name": "Mücver",
+      "ingredients": "zucchini, ägg, mjöl, dill, salladslök",
+      "preparation": "Krama ur riven zucchini, blanda med ägg, mjöl och örter, stek små plättar tills genomstekta."
+    },
+    "925": {
+      "source": "UA:Shulyky",
+      "name": "Shulyky",
+      "ingredients": "mjöl, vatten, olja, vallmofrön, honung",
+      "preparation": "Grädda tunt ojäst tunnbröd, bryt i bitar och blötlägg kort i blandning av malda vallmofrön och honung."
+    },
+    "926": {
+      "source": "UA:Kulesh",
+      "name": "Kulesh",
+      "ingredients": "hirs, potatis, lök, morötter, olja",
+      "preparation": "Sjud sköljd hirs och tärnad potatis i vatten, tillsätt fräst lök och morot, tillaga tills mjukt."
+    },
+    "927": {
+      "source": "MD:Mucenici moldovenești",
+      "name": "Mucenici moldovenești",
+      "ingredients": "mjöl, jäst, mjölk, socker, honung, valnötter",
+      "preparation": "Forma jäst söt deg till åttor, grädda tills färdiga och pensla med honung och nötter."
+    },
+    "928": {
+      "source": "GE:Gozinaki",
+      "name": "Gozinaki",
+      "ingredients": "valnötter, honung, socker",
+      "preparation": "Rosta hackade valnötter, rör ner i tjock het honungssirap, bred försiktigt på bakplåtspapper och låt svalna före skärning."
+    },
+    "929": {
+      "source": "AM:Anoush abour",
+      "name": "Anoush abour",
+      "ingredients": "hela vetekorn, torkade aprikoser, russin, socker, nötter",
+      "preparation": "Koka blötlagt vete mycket mjukt, tillsätt torkad frukt och socker, sjud och garnera med nötter."
+    },
+    "930": {
+      "source": "JP:Goma-ae",
+      "name": "Goma-ae",
+      "ingredients": "spenat, sesamfrön, soja, socker",
+      "preparation": "Förväll spenat, låt rinna av, krama ur och blanda med malda rostade sesamfrön, soja och socker."
+    },
+    "931": {
+      "source": "JP:Dorayaki",
+      "name": "Dorayaki",
+      "ingredients": "mjöl, ägg, socker, bakpulver, söt adzukipasta",
+      "preparation": "Stek små söta pannkakor tills färdiga och lägg ihop två med färdig bönpasta mellan."
+    },
+    "932": {
+      "source": "JP:Korokke",
+      "name": "Korokke",
+      "ingredients": "potatis, lök, mjöl, ägg, panko",
+      "preparation": "Mosa kokt potatis med fräst lök, forma, panera i mjöl, ägg och panko, fritera tills genomlagade."
+    },
+    "933": {
+      "source": "IN:Dhokla",
+      "name": "Dhokla",
+      "ingredients": "kikärtsmjöl, vatten, yoghurt, jäsmedel, senapsfrön",
+      "preparation": "Blanda smet med jäsmedel, ångkoka i en grund form tills helt stelnad, garnera med senapsfrön frästa i olja."
+    },
+    "934": {
+      "source": "IN:Rajma",
+      "name": "Rajma",
+      "ingredients": "helt genomkokta kidneybönor, lök, tomater, ingefära, kryddor",
+      "preparation": "Tillaga lök, ingefära, tomater och kryddor till en sås, tillsätt helt genomkokta bönor och sjud."
+    },
+    "935": {
+      "source": "IN:Carrot halwa",
+      "name": "Morotshalwa",
+      "ingredients": "morötter, mjölk, ghee, socker, kardemumma",
+      "preparation": "Sjud rivna morötter i mjölk tills mjuka, tillsätt ghee och socker, koka tills tjockt."
+    },
+    "936": {
+      "source": "CN:Congee with pumpkin",
+      "name": "Risgröt med pumpa",
+      "ingredients": "ris, pumpa, vatten",
+      "preparation": "Sjud sköljt ris och tärnad pumpa i rikligt med vatten tills båda är mycket mjuka."
+    },
+    "937": {
+      "source": "CN:Garlic bok choy",
+      "name": "Pak choi med vitlök",
+      "ingredients": "pak choi, vitlök, olja, soja",
+      "preparation": "Skölj och dela bladen, wokstek vitlök och stjälkar, tillsätt bladen och tillaga mjuka."
+    },
+    "938": {
+      "source": "CN:Steamed egg custard",
+      "name": "Ångkokt äggkräm",
+      "ingredients": "ägg, vatten, salt, sesamolja",
+      "preparation": "Vispa ägg med vatten, sila och ångkoka försiktigt tills helt stelnad och mitten når 71°C."
+    },
+    "939": {
+      "source": "KR:Gamja jorim",
+      "name": "Gamja jorim",
+      "ingredients": "potatis, soja, socker, vitlök, sesam",
+      "preparation": "Sjud potatiskuber med soja, socker och vitlök tills mjuka och glaserade."
+    },
+    "940": {
+      "source": "KR:Sigeumchi namul",
+      "name": "Sigeumchi namul",
+      "ingredients": "spenat, vitlök, sesamolja, soja",
+      "preparation": "Förväll sköljd spenat, krama ur och smaksätt med vitlök, sesamolja och soja."
+    },
+    "941": {
+      "source": "TH:Khanom chan",
+      "name": "Khanom chan",
+      "ingredients": "tapiokastärkelse, rismjöl, kokosmjölk, socker, pandan",
+      "preparation": "Blanda smeten, dela och smaksätt ena portionen med pandan; ångkoka tunna lager successivt tills helt genomkokta."
+    },
+    "942": {
+      "source": "TH:Khao niao sangkhaya",
+      "name": "Khao niao sangkhaya",
+      "ingredients": "klibbigt ris, kokosmjölk, ägg, palmsocker",
+      "preparation": "Ångkoka blötlagt ris mjukt; ångkoka kokosäggkrämen separat tills helt stelnad vid 71°C, servera tillsammans."
+    },
+    "943": {
+      "source": "VN:Chè đậu xanh",
+      "name": "Chè đậu xanh",
+      "ingredients": "delade mungbönor, kokosmjölk, socker, vatten",
+      "preparation": "Koka blötlagda mungbönor mjuka, tillsätt kokosmjölk och socker, sjud tills krämigt."
+    },
+    "944": {
+      "source": "VN:Bánh khoai lang",
+      "name": "Bánh khoai lang",
+      "ingredients": "sötpotatis, mjöl, vatten, socker, olja",
+      "preparation": "Täck tunna sötpotatisstrimlor med lätt smet, fritera små portioner tills mjuka och helt genomlagade."
+    },
+    "945": {
+      "source": "MX:Sopa de fideo",
+      "name": "Sopa de fideo",
+      "ingredients": "tunna nudlar, tomat, lök, vitlök, buljong",
+      "preparation": "Rosta nudlar i olja, tillsätt mixade tomater och buljong, sjud tills nudlarna är mjuka."
+    },
+    "946": {
+      "source": "MX:Molletes",
+      "name": "Molletes",
+      "ingredients": "brödbullar, kokta mosade bönor, ost, salsa",
+      "preparation": "Dela bullarna, bred på bönor, toppa med ost och grädda tills varmt och osten smält; tillsätt salsa."
+    },
+    "947": {
+      "source": "BR:Canjica",
+      "name": "Canjica",
+      "ingredients": "vita hominymajskorn, mjölk, kokosmjölk, socker, kanel",
+      "preparation": "Blötlägg och koka majskornen enligt förpackningen tills mjuka, tillsätt båda mjölksorterna och socker, sjud."
+    },
+    "948": {
+      "source": "BR:Bolo de fubá",
+      "name": "Bolo de fubá",
+      "ingredients": "majsgryn, mjöl, ägg, mjölk, socker, bakpulver",
+      "preparation": "Blanda kaksmet och grädda vid 180°C tills en provsticka kommer ut ren."
+    },
+    "949": {
+      "source": "AR:Chimichurri",
+      "name": "Chimichurri",
+      "ingredients": "persilja, vitlök, oregano, vinäger, olja",
+      "preparation": "Hacka sköljda örter och vitlök, blanda med vinäger och olja, förvara i kylskåp och använd snart."
+    },
+    "950": {
+      "source": "PE:Mazamorra morada",
+      "name": "Mazamorra morada",
+      "ingredients": "lila majs, ananas, kanel, socker, stärkelse",
+      "preparation": "Koka lila majs med kryddor, sila, tillsätt hackad ananas och socker, red med stärkelse."
+    },
+    "951": {
+      "source": "US:Coleslaw",
+      "name": "Coleslaw",
+      "ingredients": "kål, morötter, majonnäs, vinäger, socker",
+      "preparation": "Strimla sköljda grönsaker, blanda med dressing och förvara i kylskåp till servering."
+    },
+    "952": {
+      "source": "US:Pumpkin pie",
+      "name": "Pumpapaj",
+      "ingredients": "pajdeg, pumpapuré, ägg, mjölk, socker, kryddor",
+      "preparation": "Fyll pajdegen med pumpakräm och grädda tills helt stelnad och mitten når 71°C."
+    },
+    "953": {
+      "source": "CA:BeaverTails-style pastry",
+      "name": "Bakverk i BeaverTails-stil",
+      "ingredients": "mjöl, jäst, mjölk, socker, olja, kanel",
+      "preparation": "Forma jäst deg till tunna ovaler, fritera tills helt genomlagade och strö över kanelsocker."
+    },
+    "954": {
+      "source": "AU:Vanilla slice",
+      "name": "Vaniljrutor",
+      "ingredients": "smördeg, mjölk, vaniljkrämspulver, socker, vanilj",
+      "preparation": "Grädda smördegsplattor spröda, gör tjock vaniljkräm enligt anvisningarna, varva och kyl tills fast."
+    },
+    "955": {
+      "source": "NZ:Hokey pokey",
+      "name": "Hokey pokey",
+      "ingredients": "socker, ljus sirap, bikarbonat",
+      "preparation": "Koka socker och sirap till hårt karamellprov, ta från värmen, rör ner bikarbonat och häll försiktigt på bakplåtspapper för att svalna."
+    },
+    "956": {
+      "source": "PL:Sernik",
+      "name": "Sernik",
+      "ingredients": "färskost, ägg, socker, smör, stärkelse",
+      "preparation": "Mixa ost med ägg och socker, tillsätt smör och stärkelse, grädda tills stelnad vid 71°C i mitten."
+    },
+    "957": {
+      "source": "DE:Ofenschlupfer",
+      "name": "Ofenschlupfer",
+      "ingredients": "bröd, äpplen, mjölk, ägg, socker",
+      "preparation": "Varva bröd och äpplen, häll över ägg- och mjölkblandning och grädda tills mitten når 71°C."
+    },
+    "958": {
+      "source": "GB:Rock cakes",
+      "name": "Rock cakes",
+      "ingredients": "mjöl, smör, torkad frukt, socker, ägg, bakpulver",
+      "preparation": "Gnid in smör i mjöl, tillsätt frukt, socker och ägg, lägg ojämna klickar på en plåt och grädda tills färdiga."
+    },
+    "959": {
+      "source": "IE:Brown bread",
+      "name": "Grovt bröd",
+      "ingredients": "fullkornsmjöl, kärnmjölk, bikarbonat, salt",
+      "preparation": "Blanda ingredienserna kort, forma en limpa och grädda vid 200°C tills helt genomgräddad."
+    },
+    "960": {
+      "source": "RO:Griș cu lapte",
+      "name": "Griș cu lapte",
+      "ingredients": "mannagryn, mjölk, socker, vanilj, sylt",
+      "preparation": "Vispa ner mannagryn i het mjölk, koka tills tjockt, söta och servera med sylt."
+    },
+    "961": {
+      "source": "HU:Mákos guba",
+      "name": "Mákos guba",
+      "ingredients": "brödbullar, mjölk, malda vallmofrön, socker",
+      "preparation": "Mjuka upp skivade bullar i varm mjölk, blanda med malda vallmofrön och socker, grädda kort tills varmt."
+    },
+    "962": {
+      "source": "IT:Pasta alla puttanesca",
+      "name": "Pasta alla puttanesca",
+      "ingredients": "pasta, tomater, oliver, kapris, vitlök, ansjovis",
+      "preparation": "Sjud tomater med vitlök, oliver, kapris och ansjovis; blanda med kokt pasta."
+    },
+    "963": {
+      "source": "IT:Crostini ai funghi",
+      "name": "Crostini ai funghi",
+      "ingredients": "bröd, odlad svamp, vitlök, persilja, olja",
+      "preparation": "Tillaga hackad svamp med vitlök tills mjuk, smaksätt med persilja och lägg på rostat bröd."
+    },
+    "964": {
+      "source": "FR:Financiers",
+      "name": "Financiers",
+      "ingredients": "mandelmjöl, vetemjöl, äggvitor, smör, socker",
+      "preparation": "Blanda mjölsorterna och socker med äggvitor och brynt smör, grädda i små formar tills färdiga."
+    },
+    "965": {
+      "source": "FR:Purée de carottes",
+      "name": "Morotspuré",
+      "ingredients": "morötter, smör, grädde, salt",
+      "preparation": "Koka morötter mjuka, häll av och mixa med smör och varm grädde."
+    },
+    "966": {
+      "source": "ES:Ajo blanco",
+      "name": "Ajo blanco",
+      "ingredients": "skållad mandel, bröd, vitlök, olivolja, vinäger, vatten",
+      "preparation": "Mixa mandel, uppmjukat bröd och vitlök med vatten, olja och vinäger tills slätt; kyl."
+    },
+    "967": {
+      "source": "ES:Pimientos de Padrón",
+      "name": "Pimientos de Padrón",
+      "ingredients": "Padrónpaprikor, olivolja, grovt salt",
+      "preparation": "Skölj och torka paprikorna, stek i panna tills blåsiga och mjuka, strö över salt."
+    },
+    "968": {
+      "source": "PT:Sopa de pedra-style bean soup",
+      "name": "Bönsoppa i sopa de pedra-stil",
+      "ingredients": "kokta kidneybönor, potatis, morötter, tillagad korv, lök",
+      "preparation": "Sjud grönsaker mjuka, tillsätt kokta bönor och korv, värm igenom och krydda."
+    },
+    "969": {
+      "source": "GR:Fava Santorinis-style purée",
+      "name": "Ärtpuré i Fava Santorinis-stil",
+      "ingredients": "gula delade ärter, lök, olivolja, citron",
+      "preparation": "Sjud delade ärter med lök tills mycket mjuka, mixa och servera med citron och olivolja."
+    },
+    "970": {
+      "source": "TR:Zeytinyağlı taze fasulye",
+      "name": "Zeytinyağlı taze fasulye",
+      "ingredients": "gröna bönor, tomater, lök, olivolja",
+      "preparation": "Fräs lök, tillsätt ansade bönor och tomater, täck och sjud tills helt mjuka."
+    },
+    "971": {
+      "source": "UA:Varenyky with potatoes",
+      "name": "Varenyky med potatis",
+      "ingredients": "mjöl, vatten, potatis, lök, olja",
+      "preparation": "Fyll tunna degrundlar med potatismos och stekt lök, förslut och koka tills degen är genomkokt."
+    },
+    "972": {
+      "source": "UA:Yabluchnyk",
+      "name": "Yabluchnyk",
+      "ingredients": "äpplen, mjöl, ägg, socker, smör",
+      "preparation": "Lägg skivade äpplen i en ugnsform, täck med kaksmet och grädda vid 180°C tills färdig."
+    },
+    "973": {
+      "source": "MD:Plăcintă with potatoes",
+      "name": "Plăcintă med potatis",
+      "ingredients": "mjöl, vatten, olja, potatis, lök",
+      "preparation": "Fyll utsträckt deg med kokt mosad potatis och fräst lök, vik ihop och stek i panna tills genomstekt."
+    },
+    "974": {
+      "source": "GE:Lobiani",
+      "name": "Lobiani",
+      "ingredients": "mjöl, jäst, vatten, helt genomkokta kidneybönor, lök",
+      "preparation": "Fyll jäst deg med mosade kokta bönor och fräst lök, platta till och grädda tills degen är genomgräddad."
+    },
+    "975": {
+      "source": "AM:Tahn",
+      "name": "Tahn",
+      "ingredients": "pastöriserad naturell yoghurt, kallt dricksvatten, salt",
+      "preparation": "Vispa yoghurt med kallt vatten och lite salt tills slätt, servera kylt."
+    },
+    "976": {
+      "source": "JP:Daigaku imo",
+      "name": "Daigaku imo",
+      "ingredients": "sötpotatis, olja, socker, soja, sesam",
+      "preparation": "Tillaga sötpotatisbitar tills mjuka och gyllene, blanda i glasyr av socker och soja och strö över sesam."
+    },
+    "977": {
+      "source": "JP:Satsumaimo gohan",
+      "name": "Satsumaimo gohan",
+      "ingredients": "ris, sötpotatis, vatten, salt",
+      "preparation": "Skölj ris, tillsätt tärnad sötpotatis och vatten, koka under lock tills båda är mjuka."
+    },
+    "978": {
+      "source": "IN:Khichdi with mung dal",
+      "name": "Khichdi med mung dal",
+      "ingredients": "ris, delade mungbönor, gurkmeja, spiskummin, ghee",
+      "preparation": "Skölj ris och dal, sjud med gurkmeja tills mycket mjukt, avsluta med spiskummin fräst i ghee."
+    },
+    "979": {
+      "source": "IN:Kanda bhaji",
+      "name": "Kanda bhaji",
+      "ingredients": "lök, kikärtsmjöl, chili, spiskummin, olja",
+      "preparation": "Blanda skivad lök med mjöl och kryddor, tillsätt lite vatten och fritera små portioner tills helt genomlagade."
+    },
+    "980": {
+      "source": "CN:Tangyuan with sesame",
+      "name": "Tangyuan med sesam",
+      "ingredients": "klibbigt rismjöl, vatten, mald sesam, socker",
+      "preparation": "Omslut söt sesamfyllning med bollar av risdeg, sjud tills deg och fyllning är varma och helt genomkokta."
+    },
+    "981": {
+      "source": "CN:Snow peas with garlic",
+      "name": "Sockerärter med vitlök",
+      "ingredients": "sockerärter, vitlök, olja, salt",
+      "preparation": "Skölj och ansa ätbara ärtskidor, wokstek med vitlök tills mjuka med tuggmotstånd och krydda."
+    },
+    "982": {
+      "source": "KR:Dubu jorim",
+      "name": "Dubu jorim",
+      "ingredients": "fast tofu, soja, vitlök, salladslök, chili",
+      "preparation": "Stek tofuskivor i panna, tillsätt soja, vitlök, chili och vatten, sjud tills varmt och glaserat."
+    },
+    "983": {
+      "source": "KR:Hobakjuk",
+      "name": "Hobakjuk",
+      "ingredients": "pumpa, klibbigt rismjöl, vatten, salt",
+      "preparation": "Koka pumpa mjuk, mixa, vispa ner rismjöl utrört i vatten och sjud tills mjölet är helt genomkokt."
+    },
+    "984": {
+      "source": "TH:Pad pak bung",
+      "name": "Pad pak bung",
+      "ingredients": "odlad vattenspenat, vitlök, chili, soja, olja",
+      "preparation": "Skölj odlade bladgrönsaker noggrant, förväll och wokstek med vitlök, chili och sås tills färdiga."
+    },
+    "985": {
+      "source": "VN:Chè bắp",
+      "name": "Chè bắp",
+      "ingredients": "sockermajs, vatten, socker, tapiokastärkelse, kokosmjölk",
+      "preparation": "Sjud majsen mjuk, söta och red med stärkelse utrörd i vatten, servera med uppvärmd kokosmjölk."
+    },
+    "986": {
+      "source": "MX:Arroz rojo",
+      "name": "Arroz rojo",
+      "ingredients": "ris, tomat, lök, vitlök, buljong",
+      "preparation": "Rosta ris kort i olja, tillsätt mixade tomater, lök och buljong, täck och koka tills mjukt."
+    },
+    "987": {
+      "source": "BR:Cocada",
+      "name": "Cocada",
+      "ingredients": "riven kokos, socker, vatten",
+      "preparation": "Sjud kokos med socker och vatten tills tjockt, skeda upp portioner på bakplåtspapper och låt svalna."
+    },
+    "988": {
+      "source": "AR:Tortilla de papas argentina",
+      "name": "Argentinsk potatisomelett",
+      "ingredients": "potatis, ägg, lök, olja",
+      "preparation": "Tillaga skivad potatis och lök, blanda med uppvispade ägg och stek på båda sidor tills helt stelnat."
+    },
+    "989": {
+      "source": "PE:Quinua atamalada",
+      "name": "Quinua atamalada",
+      "ingredients": "quinoa, lök, vitlök, gul chilipasta, ost",
+      "preparation": "Skölj quinoa, sjud med fräst lök och vitlök och vatten tills mjuk, rör ner ost."
+    },
+    "990": {
+      "source": "US:Peach cobbler",
+      "name": "Persikopaj med kaklock",
+      "ingredients": "persikor, mjöl, smör, mjölk, socker, bakpulver",
+      "preparation": "Lägg skivade persikor i en form, toppa med smet och grädda tills frukten är mjuk och toppingen genomgräddad."
+    },
+    "991": {
+      "source": "US:Boston baked beans",
+      "name": "Ugnsbakade Bostonbönor",
+      "ingredients": "helt genomkokta små vita bönor, lök, melass, senap",
+      "preparation": "Blanda kokta bönor med lök, melass, senap och vatten, ugnsbaka under lock tills varmt och smakerna förenats."
+    },
+    "992": {
+      "source": "CA:Maple walnut fudge",
+      "name": "Lönnsirapsfudge med valnötter",
+      "ingredients": "lönnsirap, grädde, smör, valnötter",
+      "preparation": "Värm sirap och grädde till mjukt kulprov, låt svalna något, vispa med smör, vänd ner nötter och låt stelna."
+    },
+    "993": {
+      "source": "AU:Pumpkin scones",
+      "name": "Pumpascones",
+      "ingredients": "pumpapuré, mjöl, smör, bakpulver, mjölk",
+      "preparation": "Blanda mjöl och bakpulver med smör, tillsätt pumpa och mjölk för att forma en deg, skär rundlar och grädda tills färdiga."
+    },
+    "994": {
+      "source": "NZ:Ginger crunch",
+      "name": "Knapriga ingefärsrutor",
+      "ingredients": "mjöl, smör, socker, malen ingefära, ljus sirap",
+      "preparation": "Grädda en mördegsbotten med ingefära, täck med varm ingefärsglasyr av smör och sirap och låt svalna före skärning."
+    },
+    "995": {
+      "source": "PL:Kompot z suszu",
+      "name": "Kompot z suszu",
+      "ingredients": "torkade äpplen, päron, katrinplommon, kanel, vatten",
+      "preparation": "Skölj torkad frukt, sjud med kanel tills mjuk, täck och låt dra före servering."
+    },
+    "996": {
+      "source": "DE:Quarkkeulchen",
+      "name": "Quarkkeulchen",
+      "ingredients": "kokt potatis, kvarg, ägg, mjöl, socker",
+      "preparation": "Mosa potatis, blanda med kvarg, ägg och mjöl, forma plättar och stek tills genomstekta."
+    },
+    "997": {
+      "source": "GB:Flapjacks",
+      "name": "Flapjacks",
+      "ingredients": "havregryn, smör, ljus sirap, farinsocker",
+      "preparation": "Smält smör med sirap och socker, rör ner havregryn, tryck ut i en form och grädda tills gyllene."
+    },
+    "998": {
+      "source": "IE:Coddle",
+      "name": "Coddle",
+      "ingredients": "potatis, lök, fläskkorv, buljong",
+      "preparation": "Varva potatis och lök med korv, tillsätt buljong och sjud tills potatisen är mjuk och korven når 71°C."
+    },
+    "999": {
+      "source": "RO:Mâncare de mazăre",
+      "name": "Mâncare de mazăre",
+      "ingredients": "gröna ärter, morötter, lök, tomat, dill",
+      "preparation": "Fräs lök och morötter, tillsätt ärter, tomat och vatten, sjud tills mjukt och avsluta med dill."
     }
   }
 };
